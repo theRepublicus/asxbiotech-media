@@ -320,9 +320,9 @@ Automated selections may miss context. Check the original wording and later upda
 
 [EBR](https://asxbiotech.com/companies/ebr/)
 
-### [Public comments close on 18 December 2026 and the final decision is expected by 16 February 2027, with additional evidence to be collected through the proposed WiSE-CHOICE study.](https://announcements.asx.com.au/asxpdf/20261120/pdf/076v1395v8w590.pdf)
+### [EBR expected a final WiSE Medicare decision by 16 February 2027, earlier than its June forecast. The 18 November proposal would require eligible patients to enrol in a study. The decision was still pending.](https://announcements.asx.com.au/asxpdf/20261120/pdf/076v1395v8w590.pdf)
 
-20 Nov 2026 · Automated filing match
+20 Nov 2026 · ASX filing, p. 1
 
 [PME](https://asxbiotech.com/companies/pme/)
 
@@ -1151,6 +1151,12 @@ Automated selections may miss context. Check the original wording and later upda
 ### [Shares are expected to be allotted on or about Wednesday 30 September 2026.](https://announcements.asx.com.au/asxpdf/20260923/pdf/074dw8pqfcflww.pdf)
 
 23 Sep 2026 · Automated filing match
+
+[EBR](https://asxbiotech.com/companies/ebr/)
+
+### [EBR reported higher Medicare inpatient payment rates for eligible WiSE procedures from 1 October 2026. These rates determine what hospitals can receive for eligible procedures. National coverage remained under review.](https://announcements.asx.com.au/asxpdf/20260921/pdf/0749ngjrtp1skg.pdf)
+
+21 Sep 2026 · ASX filing, p. 1
 
 [NYR](https://asxbiotech.com/companies/nyr/)
 
@@ -2009,12 +2015,6 @@ Automated selections may miss context. Check the original wording and later upda
 ### [Oral Xanamem 10 mg daily continues to show a promising safety profile, and topline final results are expected in November 2026.](https://announcements.asx.com.au/asxpdf/20260618/pdf/070rfk86zrfhms.pdf)
 
 18 Jun 2026 · Automated filing match
-
-[EBR](https://asxbiotech.com/companies/ebr/)
-
-### [The retail offer is scheduled to close at 5.00pm AEST on Monday 22 June 2026.](https://announcements.asx.com.au/asxpdf/20260611/pdf/070jbgwzsl28d6.pdf)
-
-11 Jun 2026 · Automated filing match
 
 [IMR](https://asxbiotech.com/companies/imr/)
 

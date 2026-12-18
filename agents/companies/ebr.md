@@ -284,9 +284,9 @@ Management guidance history
 Statements reflect their publication dates. Automated matches may include context beyond management guidance.
 
 20 Nov 2026
-Public comments close on 18 December 2026 and the final decision is expected by 16 February 2027, with additional evidence to be collected through the proposed WiSE-CHOICE study.
+EBR expected a final WiSE Medicare decision by 16 February 2027, earlier than its June forecast. The 18 November proposal would require eligible patients to enrol in a study. The decision was still pending.
 
-[Automated filing match](https://announcements.asx.com.au/asxpdf/20261120/pdf/076v1395v8w590.pdf)
+[ASX filing, p. 1](https://announcements.asx.com.au/asxpdf/20261120/pdf/076v1395v8w590.pdf)
 
 10 Nov 2026
 EBR completed an A$150 million raise and held US$95.8 million (A$137.4 million) in cash and securities at 30 September 2026, with a proposed National Coverage Determination decision expected in early December 2026.
@@ -303,6 +303,11 @@ Q3 revenue is expected to be US$2.43M to US$2.53M versus US$2.6M in Q2, based on
 
 [Automated filing match](https://announcements.asx.com.au/asxpdf/20261012/pdf/07567q5yvqqjym.pdf)
 
+21 Sep 2026
+EBR reported higher Medicare inpatient payment rates for eligible WiSE procedures from 1 October 2026. These rates determine what hospitals can receive for eligible procedures. National coverage remained under review.
+
+[ASX filing, p. 1](https://announcements.asx.com.au/asxpdf/20260921/pdf/0749ngjrtp1skg.pdf)
+
 7 Sep 2026
 An FDA Pre-Approval Inspection of the new facility is scheduled for September 2026, with FDA approval of the facility anticipated by year end.
 
@@ -317,11 +322,6 @@ EBR completed the first two tranches of a fully underwritten A$150 million raise
 EBR expects Q2 2026 revenue of US$2.50 million to US$2.60 million, based on preliminary unaudited results.
 
 [Automated filing match](https://announcements.asx.com.au/asxpdf/20260730/pdf/0726vlmccs4k20.pdf)
-
-11 Jun 2026
-The retail offer is scheduled to close at 5.00pm AEST on Monday 22 June 2026.
-
-[Automated filing match](https://announcements.asx.com.au/asxpdf/20260611/pdf/070jbgwzsl28d6.pdf)
 
 Directors · 15 Dec 2026
 
