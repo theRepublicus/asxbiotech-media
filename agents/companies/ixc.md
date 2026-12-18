@@ -1,0 +1,177 @@
+# INVEX THERAPEUTICS LTD (ASX:IXC)
+
+Canonical source: https://asxbiotech.com/companies/ixc/
+
+## INVEX THERAPEUTICS LTD
+
+ASX · IXC / Life sciences
+
+A$0.080 Last price · retrieved 18 Dec 2026
+
+Market cap
+
+A$7.00m
+
+Volume
+
+488,026
+
+52-week range
+
+$0.071 – $0.140
+
+[Filings](https://asxbiotech.com/companies/ixc/#announcements) [Watch](https://asxbiotech.com/companies/ixc/#catalysts) [Financials](https://asxbiotech.com/companies/ixc/#financials) [Dilution](https://asxbiotech.com/companies/ixc/#ownership) [Company](https://asxbiotech.com/companies/ixc/#company)
+
+### Share price
+
+[Historical closes](https://query1.finance.yahoo.com/v8/finance/chart/IXC.AX?range=1y&interval=1d)
+
+### Snapshot
+
+[ASX profile](https://www.asx.com.au/markets/company/ixc)
+
+Biopharmaceuticals.
+
+Shares on issue
+
+86.40m
+
+Listed
+
+5 Jul 2019
+
+Price source
+
+[ASX snapshot](https://asx.api.markitdigital.com/asx-research/1.0/companies/IXC/header)
+
+### Announcements
+
+[All filings](https://www.asx.com.au/markets/company/ixc)
+
+14 Dec 2026 [Investor Presentation - Rekover Acquistion](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03178410)
+
+14 Dec 2026 [$9.1 Million Placement Oversubscribed and CEO Appointment](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03178343)
+
+10 Dec 2026 [Trading Halt](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177254)
+
+30 Oct 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261030/pdf/0761bwyylj2b1s.pdf)
+
+26 Oct 2026 [Invex to Acquire Rekover Therapeutics](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03156980)
+
+Earlier announcements
+
+22 Oct 2026 [Trading Halt](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03155598)
+
+31 Aug 2026 [Appendix 4E and Annual Report to shareholders](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03133795)
+
+23 Jul 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260723/pdf/071zzwsbjhlwq3.pdf)
+
+24 Apr 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260424/pdf/06ytwgrgjsf8pq.pdf)
+
+12 Feb 2026 [Appendix 4D and Half Year Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03059627)
+
+22 Jan 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03052089)
+
+### What to watch
+
+[Calendar →](https://asxbiotech.com/clinical-calendar/)
+
+Timing unconfirmed [Progress of the proposed acquisition and REVIVE study](https://announcements.asx.com.au/asxpdf/20261026/pdf/075s0fkyzv9wn3.pdf)
+Watch point from 26 Oct 2026. Check later filings for changes.
+
+### Cash position
+
+30 Sep 2026 · [Appendix 4C](https://announcements.asx.com.au/asxpdf/20261030/pdf/0761bwyylj2b1s.pdf)
+
+Cash
+A$3.591m
+
+Operating outflow
+A$0.425m
+
+[Sep 2026](https://announcements.asx.com.au/asxpdf/20261030/pdf/0761bwyylj2b1s.pdf) $3.591m
+
+Item 8.5 reported 8.4 quarters of funding. [Compare cash runway →](https://asxbiotech.com/cash-runway/)
+
+### Cash runway calculator
+
+From 30 Sep 2026 · constant outflow
+
+25.3 months
+
+Cash ÷ net quarterly operating outflow × 3. Excludes financing and other flows. This scenario starts at quarter end.
+
+### Share dilution
+
+[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/IXC/financials/balance-sheet/?p=quarterly)
+
+Share count change +0.00%
+
+Ownership dilution 0.00%
+
+Holding 10,000 shares throughout changes the stake from 0.013306% to 0.013306%.
+
+Period end | Shares outstanding | Your stake
+
+31 Dec 2021 | 75,153,848 | 0.013306%
+
+30 Jun 2022 | 75,153,848 | 0.013306%
+
+31 Dec 2022 | 75,153,848 | 0.013306%
+
+30 Jun 2023 | 75,153,848 | 0.013306%
+
+31 Dec 2023 | 75,153,848 | 0.013306%
+
+30 Jun 2024 | 75,153,848 | 0.013306%
+
+31 Dec 2024 | 75,153,848 | 0.013306%
+
+30 Jun 2025 | 75,153,848 | 0.013306%
+
+31 Dec 2025 | 75,153,848 | 0.013306%
+
+30 Jun 2026 | 75,153,848 | 0.013306%
+
+Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
+
+### Investor ownership
+
+No named holder disclosures are available in this dataset.
+
+### Annual results
+
+A$ million
+
+Year | Revenue | Net result
+
+[FY26](https://asx.api.markitdigital.com/asx-research/1.0/companies/IXC/key-statistics) | 0.18 | -1.35
+
+[FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/IXC/key-statistics) | 0.46 | -0.48
+
+[FY24](https://asx.api.markitdigital.com/asx-research/1.0/companies/IXC/key-statistics) | 1.70 | -1.64
+
+Pipeline and business activities
+
+Nalfurafine for multiple sclerosis REVIVE Phase 2a proposed [Source](https://announcements.asx.com.au/asxpdf/20261026/pdf/075s0fkyzv9wn3.pdf)
+
+Management guidance history
+
+Statements reflect their publication dates. Automated matches may include context beyond management guidance.
+
+26 Oct 2026
+Invex described the planned REVIVE study as part of the proposed Rekover acquisition.
+
+[Filing summary](https://announcements.asx.com.au/asxpdf/20261026/pdf/075s0fkyzv9wn3.pdf)
+
+Directors · 18 Dec 2026
+
+Mr David Wheeler Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/IXC/about)
+
+Mr Warren Harding Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/IXC/about)
+
+Mr Simon Owen Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/IXC/about)
+[Read the IXC research guide →](https://asxbiotech.com/company-research/ixc/)
+
+[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

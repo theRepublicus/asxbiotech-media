@@ -1,0 +1,189 @@
+# CAMBIUM BIO LIMITED (ASX:CMB)
+
+Canonical source: https://asxbiotech.com/companies/cmb/
+
+## CAMBIUM BIO LIMITED
+
+ASX · CMB / Life sciences
+
+A$0.320 Last price · retrieved 18 Dec 2026
+
+Market cap
+
+A$14.15m
+
+Volume
+
+0
+
+52-week range
+
+$0.300 – $0.600
+
+[Filings](https://asxbiotech.com/companies/cmb/#announcements) [Catalysts](https://asxbiotech.com/companies/cmb/#catalysts) [Financials](https://asxbiotech.com/companies/cmb/#financials) [Dilution](https://asxbiotech.com/companies/cmb/#ownership) [Company](https://asxbiotech.com/companies/cmb/#company)
+
+### Share price
+
+[Historical closes](https://query1.finance.yahoo.com/v8/finance/chart/CMB.AX?range=1y&interval=1d)
+
+### Snapshot
+
+[ASX profile](https://www.asx.com.au/markets/company/cmb)
+
+www.cambium.bio
+
+Cambium Bio is a patient-focused, clinical-stage, regenerative medicine company developing a pioneering platform in ophthalmology and tissue regeneration
+
+Shares on issue
+
+44.22m
+
+Listed
+
+19 Sep 2013
+
+Price source
+
+[ASX snapshot](https://asx.api.markitdigital.com/asx-research/1.0/companies/CMB/header)
+
+### Announcements
+
+[All filings](https://www.asx.com.au/markets/company/cmb)
+
+25 Nov 2026 [Corporate Presentation and Phase 3 Timeline Update](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03170375)
+
+28 Oct 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261028/pdf/075xkc3pzjt97b.pdf)
+
+16 Sep 2026 [Cambium Bio Secures A$10.85 Million Funding Package](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03140114)
+
+28 Aug 2026 [FY26 Appendix 4E and Annual Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03132566)
+
+30 Jul 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260730/pdf/0726m1nj49prdd.pdf)
+
+Earlier announcements
+
+22 Jul 2026 [Cambium Bio Raises A$1.0 Million via Placement](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03117044)
+
+28 Apr 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260428/pdf/06yxmzg4d9k82l.pdf)
+
+23 Apr 2026 [FDA Confirms Single Pivotal Trial Pathway for Elate Ocular](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03085663)
+
+20 Feb 2026 [Half Year Report and Accounts](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03062663)
+
+23 Jan 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03052269)
+
+20 Jan 2026 [Cambium Bio Secures A$2.4 Million Strategic Investment](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03051131)
+
+### Upcoming catalysts
+
+[Calendar →](https://asxbiotech.com/clinical-calendar/)
+
+Q1 2027 · Company target [CAMOMILE-2 first patient entry](https://announcements.asx.com.au/asxpdf/20261125/pdf/0771bxw9hfljm5.pdf)
+
+Q1 2028 · Company target [CAMOMILE-2 topline readout](https://announcements.asx.com.au/asxpdf/20261125/pdf/0771bxw9hfljm5.pdf)
+
+H2 2028 · Company target [Elate Ocular US biologics application target](https://announcements.asx.com.au/asxpdf/20261125/pdf/0771bxw9hfljm5.pdf)
+
+### Cash position
+
+30 Sep 2026 · [Appendix 4C](https://announcements.asx.com.au/asxpdf/20261028/pdf/075xkc3pzjt97b.pdf)
+
+Cash
+A$1.194m
+
+Operating outflow
+A$0.735m
+
+[Sep 2026](https://announcements.asx.com.au/asxpdf/20261028/pdf/075xkc3pzjt97b.pdf) $1.194m
+
+Item 8.5 reported 6.73 quarters of funding. [Compare cash runway →](https://asxbiotech.com/cash-runway/)
+
+### Cash runway calculator
+
+From 30 Sep 2026 · constant outflow
+
+4.9 months
+
+Cash ÷ net quarterly operating outflow × 3. Excludes financing and other flows. This scenario starts at quarter end.
+
+### Share dilution
+
+[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/CMB/financials/balance-sheet/?p=quarterly)
+
+Share count change +49.50%
+
+Ownership dilution 33.11%
+
+Holding 10,000 shares throughout changes the stake from 0.054697% to 0.036587%.
+
+Period end | Shares outstanding | Your stake
+
+31 Dec 2023 | 3,064,369 | 0.326331%
+
+30 Jun 2024 | 11,930,678 | 0.083818%
+
+31 Dec 2024 | 13,280,389 | 0.075299%
+
+30 Jun 2025 | 18,282,666 | 0.054697%
+
+31 Dec 2025 | 22,968,281 | 0.043538%
+
+30 Jun 2026 | 27,331,918 | 0.036587%
+
+Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
+
+### Investor ownership
+
+No named holder disclosures are available in this dataset.
+
+### Annual results
+
+A$ million
+
+Year | Revenue | Net result
+
+[FY26](https://asx.api.markitdigital.com/asx-research/1.0/companies/CMB/key-statistics) | 0.64 | -4.10
+
+[FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/CMB/key-statistics) | 0.67 | -3.84
+
+[FY24](https://asx.api.markitdigital.com/asx-research/1.0/companies/CMB/key-statistics) | 0.13 | -2.26
+
+Pipeline and business activities
+
+Elate Ocular for dry eye Phase 3 preparation [Source](https://announcements.asx.com.au/asxpdf/20261125/pdf/0771bxw9hfljm5.pdf)
+
+Management guidance history
+
+Statements reflect their publication dates. Automated matches may include context beyond management guidance.
+
+25 Nov 2026
+Cambium moved first patient entry from year-end 2026 to Q1 2027 and targeted Q1 2028 for topline results.
+
+[Filing summary](https://announcements.asx.com.au/asxpdf/20261125/pdf/0771bxw9hfljm5.pdf)
+
+28 Oct 2026
+The quarterly report targeted first patient entry by year-end 2026 and topline data in Q4 2027. Cambium later revised both targets.
+
+[Filing summary](https://announcements.asx.com.au/asxpdf/20261028/pdf/075xkc3pzjt97b.pdf)
+
+Directors · 18 Dec 2026
+
+Mr Edmund Waller Executive Chair, Executive Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/CMB/about)
+
+Mr Karolis Rosickas CEO [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/CMB/about)
+
+Dr Chandrashekar Balachandran Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/CMB/about)
+
+Mr Chi-Tai Chang Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/CMB/about)
+
+Mr Li-Chien Chiu Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/CMB/about)
+
+Mr Denese C Marks Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/CMB/about)
+
+Dr Yu-Hung Sebastian Tseng Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/CMB/about)
+
+Mr Terence Walts Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/CMB/about)
+[Read the CMB research guide →](https://asxbiotech.com/company-research/cmb/)
+
+[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

@@ -1,0 +1,181 @@
+# OCEAN SCIENCES LTD (ASX:OSS)
+
+Canonical source: https://asxbiotech.com/companies/oss/
+
+## OCEAN SCIENCES LTD
+
+ASX · OSS / Life sciences
+
+A$0.010 Last price · retrieved 18 Dec 2026
+
+Market cap
+
+A$2.84m
+
+Volume
+
+640,000
+
+52-week range
+
+$0.010 – $0.030
+
+[Filings](https://asxbiotech.com/companies/oss/#announcements) [Watch](https://asxbiotech.com/companies/oss/#catalysts) [Financials](https://asxbiotech.com/companies/oss/#financials) [Dilution](https://asxbiotech.com/companies/oss/#ownership) [Company](https://asxbiotech.com/companies/oss/#company)
+
+### Share price
+
+[Historical closes](https://query1.finance.yahoo.com/v8/finance/chart/OSS.AX?range=1y&interval=1d)
+
+### Snapshot
+
+[ASX profile](https://www.asx.com.au/markets/company/oss)
+
+Commercialisation of dendrobium stem cell extraction
+
+Shares on issue
+
+284.33m
+
+Listed
+
+13 Jun 2000
+
+Price source
+
+[ASX snapshot](https://asx.api.markitdigital.com/asx-research/1.0/companies/OSS/header)
+
+### Announcements
+
+[All filings](https://www.asx.com.au/markets/company/oss)
+
+4 Nov 2026 [Ocean Sciences secures commitments for $700,000 Placement](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03161914)
+
+2 Nov 2026 [Trading Halt](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03160982)
+
+30 Oct 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261030/pdf/076236lmvgmcf0.pdf)
+
+28 Oct 2026 [R&D PROGRAM TO TARGET RETIRED DATA CENTRE RECYCLING](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03158327)
+
+21 Oct 2026 [First commercial sale of Spinosum seaweed to China](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03155079)
+
+Earlier announcements
+
+20 Oct 2026 [Non-Binding MOU with Australia-Indonesia Centre](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03154501)
+
+31 Aug 2026 [Preliminary Final Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03133633)
+
+11 Aug 2026 [Notice of General Meeting, Proxy Form & Access Letter](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03124070)
+
+31 Jul 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260731/pdf/072984lflhs7vg.pdf)
+
+13 Jul 2026 [Seaweed Trading Results - Direct China Exports Commence](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03114295)
+
+28 May 2026 [Strong seaweed trading results A$3.33M over first 12 months](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03098468)
+
+7 May 2026 [Update to Quarterly Activities Report](https://announcements.asx.com.au/asxpdf/20260507/pdf/06zchbky25xnx7.pdf)
+
+### What to watch
+
+[Calendar →](https://asxbiotech.com/clinical-calendar/)
+
+Timing unconfirmed [Harvest volumes and trading activity](https://announcements.asx.com.au/asxpdf/20260731/pdf/072984lflhs7vg.pdf)
+Watch point from 31 Jul 2026. Check later filings for changes.
+
+### Cash position
+
+30 Sep 2026 · [Appendix 4C](https://announcements.asx.com.au/asxpdf/20261030/pdf/076236lmvgmcf0.pdf)
+
+Cash
+A$0.072m
+
+Operating outflow
+A$0.177m
+
+[Sep 2026](https://announcements.asx.com.au/asxpdf/20261030/pdf/076236lmvgmcf0.pdf) $0.072m
+
+[Jun 2026](https://announcements.asx.com.au/asxpdf/20260731/pdf/072984lflhs7vg.pdf) $0.253m
+
+Item 8.5 reported 0.4 quarters of funding. [Compare cash runway →](https://asxbiotech.com/cash-runway/)
+
+### Cash runway calculator
+
+From 30 Sep 2026 · constant outflow
+
+1.2 months
+
+Cash ÷ net quarterly operating outflow × 3. Excludes financing and other flows. This scenario starts at quarter end.
+
+### Share dilution
+
+[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/OSS/financials/balance-sheet/?p=quarterly)
+
+Share count change +123.93%
+
+Ownership dilution 55.34%
+
+Holding 10,000 shares throughout changes the stake from 0.009515% to 0.004249%.
+
+Period end | Shares outstanding | Your stake
+
+31 Dec 2021 | 20,866,413 | 0.047924%
+
+30 Jun 2022 | 20,995,687 | 0.047629%
+
+31 Dec 2022 | 22,777,909 | 0.043902%
+
+30 Jun 2023 | 25,694,596 | 0.038919%
+
+31 Dec 2023 | 36,711,262 | 0.02724%
+
+30 Jun 2024 | 39,664,148 | 0.025212%
+
+31 Dec 2024 | 47,330,815 | 0.021128%
+
+30 Jun 2025 | 105,098,465 | 0.009515%
+
+31 Dec 2025 | 185,348,465 | 0.005395%
+
+30 Jun 2026 | 235,348,465 | 0.004249%
+
+Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
+
+### Investor ownership
+
+No named holder disclosures are available in this dataset.
+
+### Annual results
+
+A$ million
+
+Year | Revenue | Net result
+
+[FY26](https://asx.api.markitdigital.com/asx-research/1.0/companies/OSS/key-statistics) | 3.44 | -1.74
+
+[FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/OSS/key-statistics) | 0.24 | -1.49
+
+[FY24](https://asx.api.markitdigital.com/asx-research/1.0/companies/OSS/key-statistics) | 0.11 | -2.65
+
+Pipeline and business activities
+
+Seaweed harvesting and trading Commercial operations under former name BPH Global [Source](https://announcements.asx.com.au/asxpdf/20260731/pdf/072984lflhs7vg.pdf)
+
+Management guidance history
+
+Statements reflect their publication dates. Automated matches may include context beyond management guidance.
+
+31 Jul 2026
+Before the name change, BPH Global expected continued strength in harvesting volumes and trading during the dry season.
+
+[Filing summary](https://announcements.asx.com.au/asxpdf/20260731/pdf/072984lflhs7vg.pdf)
+
+Directors · 18 Dec 2026
+
+Mr Paul Stephenson Chair, Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/OSS/about)
+
+Mr Matthew Leonard Managing Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/OSS/about)
+
+Mr Frank Cannavo Executive Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/OSS/about)
+[Read the OSS research guide →](https://asxbiotech.com/company-research/oss/)
+
+[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

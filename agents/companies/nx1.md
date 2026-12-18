@@ -1,0 +1,179 @@
+# NEXALIS THERAPEUTICS LTD (ASX:NX1)
+
+Canonical source: https://asxbiotech.com/companies/nx1/
+
+## NEXALIS THERAPEUTICS LTD
+
+ASX · NX1 / Life sciences
+
+A$0.011 Last price · retrieved 18 Dec 2026
+
+Market cap
+
+A$2.53m
+
+Volume
+
+10,000
+
+52-week range
+
+$0.0070 – $0.030
+
+[Filings](https://asxbiotech.com/companies/nx1/#announcements) [Watch](https://asxbiotech.com/companies/nx1/#catalysts) [Financials](https://asxbiotech.com/companies/nx1/#financials) [Dilution](https://asxbiotech.com/companies/nx1/#ownership) [Company](https://asxbiotech.com/companies/nx1/#company)
+
+### Share price
+
+[Historical closes](https://query1.finance.yahoo.com/v8/finance/chart/NX1.AX?range=1y&interval=1d)
+
+### Snapshot
+
+[ASX profile](https://www.asx.com.au/markets/company/nx1)
+
+Australian clinical stage drug development company that is developing rapid onset therapies to address unmet medical needs in pain management and mental health sectors.
+
+Shares on issue
+
+253.04m
+
+Listed
+
+11 Jan 2017
+
+Price source
+
+[ASX snapshot](https://asx.api.markitdigital.com/asx-research/1.0/companies/NX1/header)
+
+### Announcements
+
+[All filings](https://www.asx.com.au/markets/company/nx1)
+
+14 Dec 2026 [PATH CLEARED AND RDTI FORWARD FUNDING SECURED](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03178254)
+
+10 Dec 2026 [SETTLEMENT WITH CRO PARTNER FOR IRX-211 AND IRX-616A](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177261)
+
+30 Oct 2026 [Sep26 Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760lzwsg44fyd.pdf)
+
+30 Oct 2026 [Sep26 Quarterly Activities Report](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760l94jlh0p8z.pdf)
+
+1 Sep 2026 [Removal of draft wording in the directors report HY accounts](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03134268)
+
+Earlier announcements
+
+31 Aug 2026 [Half Yearly Report and Accounts](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03133691)
+
+31 Jul 2026 [Jun26 Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260731/pdf/072901nvfg1vpy.pdf)
+
+31 Jul 2026 [Jun26 Quarterly Activities Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03120654)
+
+6 Jul 2026 [Update on Funding Facility and Clinical Program](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03112058)
+
+28 May 2026 [Reinstatement to Official Quotation](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03098471)
+
+28 May 2026 [Binding Letter of Intent to replace existing $53m facility](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03098470)
+
+26 May 2026 [Suspension from Quotation](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03097579)
+
+### What to watch
+
+[Calendar →](https://asxbiotech.com/clinical-calendar/)
+
+Timing unconfirmed [IRX-616a close-out](https://announcements.asx.com.au/asxpdf/20261214/pdf/077syn8kpq930m.pdf)
+Watch point from 14 Dec 2026. Check later filings for changes.
+
+### Cash position
+
+30 Sep 2026 · [Appendix 4C](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760lzwsg44fyd.pdf)
+
+Cash
+A$0.371m
+
+Operating outflow
+A$0.419m
+
+[Sep 2026](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760lzwsg44fyd.pdf) $0.371m
+
+Item 8.5 reported 0.9 quarters of funding. [Compare cash runway →](https://asxbiotech.com/cash-runway/)
+
+### Cash runway calculator
+
+From 30 Sep 2026 · constant outflow
+
+2.7 months
+
+Cash ÷ net quarterly operating outflow × 3. Excludes financing and other flows. This scenario starts at quarter end.
+
+### Share dilution
+
+[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/NX1/financials/balance-sheet/?p=quarterly)
+
+Share count change +18.55%
+
+Ownership dilution 15.65%
+
+Holding 10,000 shares throughout changes the stake from 0.004685% to 0.003952%.
+
+Period end | Shares outstanding | Your stake
+
+31 Dec 2021 | 168,466,957 | 0.005936%
+
+30 Jun 2022 | 168,466,957 | 0.005936%
+
+31 Dec 2022 | 187,266,957 | 0.00534%
+
+30 Jun 2023 | 189,766,957 | 0.00527%
+
+31 Dec 2023 | 189,766,957 | 0.00527%
+
+30 Jun 2024 | 189,766,957 | 0.00527%
+
+31 Dec 2024 | 213,448,224 | 0.004685%
+
+30 Jun 2025 | 213,448,224 | 0.004685%
+
+31 Dec 2025 | 239,357,323 | 0.004178%
+
+30 Jun 2026 | 253,037,323 | 0.003952%
+
+Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
+
+### Investor ownership
+
+No named holder disclosures are available in this dataset.
+
+### Annual results
+
+A$ million
+
+Year | Revenue | Net result
+
+[FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/NX1/key-statistics) | 0.99 | -1.62
+
+[FY24](https://asx.api.markitdigital.com/asx-research/1.0/companies/NX1/key-statistics) | 0.41 | -1.21
+
+[FY23](https://asx.api.markitdigital.com/asx-research/1.0/companies/NX1/key-statistics) | 1.21 | -1.44
+
+Pipeline and business activities
+
+IRX-616a for panic disorder Close-out [Source](https://announcements.asx.com.au/asxpdf/20261214/pdf/077syn8kpq930m.pdf)
+
+Management guidance history
+
+Statements reflect their publication dates. Automated matches may include context beyond management guidance.
+
+14 Dec 2026
+Nexalis said funding would support close-out activities and working capital while it explored alternative opportunities.
+
+[Filing summary](https://announcements.asx.com.au/asxpdf/20261214/pdf/077syn8kpq930m.pdf)
+
+Directors · 18 Dec 2026
+
+Mr Niv Dagan Non Exec. Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/NX1/about)
+
+Mr Darryl Davies CEO, Executive Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/NX1/about)
+
+Mr James Barrie Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/NX1/about)
+[Read the NX1 research guide →](https://asxbiotech.com/company-research/nx1/)
+
+[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

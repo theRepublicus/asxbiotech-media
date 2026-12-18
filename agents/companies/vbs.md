@@ -1,0 +1,177 @@
+# VECTUS BIOSYSTEMS LIMITED (ASX:VBS)
+
+Canonical source: https://asxbiotech.com/companies/vbs/
+
+## VECTUS BIOSYSTEMS LIMITED
+
+ASX · VBS / Life sciences
+
+A$0.038 Last price · retrieved 18 Dec 2026
+
+Market cap
+
+A$2.18m
+
+Volume
+
+12,000
+
+52-week range
+
+$0.035 – $0.220
+
+[Filings](https://asxbiotech.com/companies/vbs/#announcements) [Watch](https://asxbiotech.com/companies/vbs/#catalysts) [Financials](https://asxbiotech.com/companies/vbs/#financials) [Dilution](https://asxbiotech.com/companies/vbs/#ownership) [Company](https://asxbiotech.com/companies/vbs/#company)
+
+### Share price
+
+[Historical closes](https://query1.finance.yahoo.com/v8/finance/chart/VBS.AX?range=1y&interval=1d)
+
+### Snapshot
+
+[ASX profile](https://www.asx.com.au/markets/company/vbs)
+
+Medical research and development. Phase I human trials for anti-fibrotic drug VB0004 completed.
+
+Shares on issue
+
+62.18m
+
+Listed
+
+23 Feb 2016
+
+Price source
+
+[ASX snapshot](https://asx.api.markitdigital.com/asx-research/1.0/companies/VBS/header)
+
+### Announcements
+
+[All filings](https://www.asx.com.au/markets/company/vbs)
+
+10 Dec 2026 [Vectus completes Placement](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177334)
+
+8 Dec 2026 [Trading Halt](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176223)
+
+29 Oct 2026 [Quarterly Activities & Appendix 4C Cash Flow Reports](https://announcements.asx.com.au/asxpdf/20261029/pdf/075zh5nkf724m8.pdf)
+
+30 Sep 2026 [FDA Pre-IND Meeting Request Granted for VB0004](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03145898)
+
+31 Aug 2026 [Preliminary Final Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03132769)
+
+Earlier announcements
+
+28 Jul 2026 [Quarterly Activities & Appendix 4C Cash Flow Reports](https://announcements.asx.com.au/asxpdf/20260728/pdf/0724j1sbls9bqk.pdf)
+
+22 May 2026 [Placement of Shares](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03096750)
+
+7 May 2026 [Appointment of Dr Tara Speranza as CEO & CTO](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03091759)
+
+30 Apr 2026 [Quarterly Activities & Appendix 4C Cash Flow Reports](https://announcements.asx.com.au/asxpdf/20260430/pdf/06z2nngt84z735.pdf)
+
+14 Apr 2026 [VB4-P5 Renal Compound Transaction Settled](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03082128)
+
+26 Feb 2026 [Half Year Report & Appendix 4D](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03065708)
+
+30 Jan 2026 [Quarterly Activities & Appendix 4C Cash Flow Reports](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03055015)
+
+### What to watch
+
+[Calendar →](https://asxbiotech.com/clinical-calendar/)
+
+Timing unconfirmed [Confirmation of FDA feedback on VB0004](https://announcements.asx.com.au/asxpdf/20261029/pdf/075zh5nkf724m8.pdf)
+Watch point from 29 Oct 2026. Check later filings for changes.
+
+### Cash position
+
+Quarterly · 30 Sep 2026 · AUD
+
+Cash and equivalents
+0.410m
+
+Net operating flow
+-0.309m
+
+[Cash flow](https://announcements.asx.com.au/asxpdf/20261029/pdf/075zh5nkf724m8.pdf)
+
+### Cash runway calculator
+
+Quarterly basis · from 30 Sep 2026
+
+4.0 months
+
+Cash ÷ net operating outflow × 3 months. Assumes constant spending from period end and excludes later funding.
+
+### Share dilution
+
+[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/VBS/financials/balance-sheet/?p=quarterly)
+
+Share count change +15.79%
+
+Ownership dilution 13.64%
+
+Holding 10,000 shares throughout changes the stake from 0.018769% to 0.01621%.
+
+Period end | Shares outstanding | Your stake
+
+31 Dec 2021 | 31,948,414 | 0.0313%
+
+30 Jun 2022 | 36,263,658 | 0.027576%
+
+31 Dec 2022 | 42,443,541 | 0.023561%
+
+30 Jun 2023 | 53,189,519 | 0.018801%
+
+31 Dec 2023 | 53,192,538 | 0.0188%
+
+30 Jun 2024 | 53,210,521 | 0.018793%
+
+31 Dec 2024 | 53,230,986 | 0.018786%
+
+30 Jun 2025 | 53,278,312 | 0.018769%
+
+31 Dec 2025 | 53,340,340 | 0.018748%
+
+30 Jun 2026 | 61,690,348 | 0.01621%
+
+Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
+
+### Investor ownership
+
+No named holder disclosures are available in this dataset.
+
+### Annual results
+
+A$ million
+
+Year | Revenue | Net result
+
+[FY26](https://asx.api.markitdigital.com/asx-research/1.0/companies/VBS/key-statistics) | 0.01 | 1.56
+
+[FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/VBS/key-statistics) | 0.02 | -1.78
+
+[FY24](https://asx.api.markitdigital.com/asx-research/1.0/companies/VBS/key-statistics) | 0.08 | -2.34
+
+Pipeline and business activities
+
+VB0004 for idiopathic pulmonary fibrosis Pre-IND [Source](https://announcements.asx.com.au/asxpdf/20261029/pdf/075zh5nkf724m8.pdf)
+
+Management guidance history
+
+Statements reflect their publication dates. Automated matches may include context beyond management guidance.
+
+29 Oct 2026
+Vectus previously expected FDA written responses by mid-November 2026. This report does not establish receipt.
+
+[Filing summary](https://announcements.asx.com.au/asxpdf/20261029/pdf/075zh5nkf724m8.pdf)
+
+Directors · 18 Dec 2026
+
+Dr Ronald Shnier Non Exec. Chair, Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/VBS/about)
+
+Mr Maurie Stang Deputy Chair, Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/VBS/about)
+
+Ms Linda Walters Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/VBS/about)
+[Read the VBS research guide →](https://asxbiotech.com/company-research/vbs/)
+
+[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

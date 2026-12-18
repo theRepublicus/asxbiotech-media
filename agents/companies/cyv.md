@@ -1,0 +1,163 @@
+# CERYVYN THERAPEUTICS LIMITED (ASX:CYV)
+
+Canonical source: https://asxbiotech.com/companies/cyv/
+
+## CERYVYN THERAPEUTICS LIMITED
+
+ASX · CYV / Life sciences
+
+A$0.010 Last price · retrieved 18 Dec 2026
+
+Market cap
+
+A$13.00m
+
+Volume
+
+305,096
+
+52-week range
+
+$0.0080 – $0.025
+
+[Filings](https://asxbiotech.com/companies/cyv/#announcements) [Watch](https://asxbiotech.com/companies/cyv/#catalysts) [Financials](https://asxbiotech.com/companies/cyv/#financials) [Dilution](https://asxbiotech.com/companies/cyv/#ownership) [Company](https://asxbiotech.com/companies/cyv/#company)
+
+### Share price
+
+[Historical closes](https://query1.finance.yahoo.com/v8/finance/chart/CYV.AX?range=1y&interval=1d)
+
+### Snapshot
+
+[ASX profile](https://www.asx.com.au/markets/company/cyv)
+
+Ceryvyn Therapeutics is a clinical-stage biopharmaceutical company developing innovative therapies by translating advances in human biology into transformative medicines for patients with serious diseases. The Company seeks to identify biological mechanis
+
+Shares on issue
+
+1,367.98m
+
+Listed
+
+18 Apr 1991
+
+Price source
+
+[ASX snapshot](https://asx.api.markitdigital.com/asx-research/1.0/companies/CYV/header)
+
+### Announcements
+
+[All filings](https://www.asx.com.au/markets/company/cyv)
+
+2 Dec 2026 [Ceryvyn Completes First Scientific Decision Gate](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03173891)
+
+29 Oct 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261029/pdf/075ygzh61hdwvx.pdf)
+
+31 Aug 2026 [Appendix 4E and 2026 Annual Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03133728)
+
+27 Jul 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260727/pdf/0722qcvf9c0bcj.pdf)
+
+### What to watch
+
+[Calendar →](https://asxbiotech.com/clinical-calendar/)
+
+Timing unconfirmed [Second scientific decision on CYV-101](https://announcements.asx.com.au/asxpdf/20261202/pdf/077ccpk6zcytgs.pdf)
+Watch point from 2 Dec 2026. Check later filings for changes.
+
+### Cash position
+
+30 Sep 2026 · [Appendix 4C](https://announcements.asx.com.au/asxpdf/20261029/pdf/075ygzh61hdwvx.pdf)
+
+Cash
+A$27.463m
+
+Operating outflow
+A$2.364m
+
+[Sep 2026](https://announcements.asx.com.au/asxpdf/20261029/pdf/075ygzh61hdwvx.pdf) $27.463m
+
+[Jun 2026](https://announcements.asx.com.au/asxpdf/20260727/pdf/0722qcvf9c0bcj.pdf) $30.021m
+
+Item 8.5 reported 11.6 quarters of funding. [Compare cash runway →](https://asxbiotech.com/cash-runway/)
+
+### Cash runway calculator
+
+From 30 Sep 2026 · constant outflow
+
+34.9 months
+
+Cash ÷ net quarterly operating outflow × 3. Excludes financing and other flows. This scenario starts at quarter end.
+
+### Share dilution
+
+[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/CYV/financials/balance-sheet/?p=quarterly)
+
+Share count change +11.10%
+
+Ownership dilution 9.99%
+
+Holding 10,000 shares throughout changes the stake from 0.000812% to 0.000731%.
+
+Period end | Shares outstanding | Your stake
+
+31 Dec 2021 | 351,939,280 | 0.002841%
+
+30 Jun 2022 | 352,152,542 | 0.00284%
+
+31 Dec 2022 | 466,918,460 | 0.002142%
+
+30 Jun 2023 | 467,159,434 | 0.002141%
+
+31 Dec 2023 | 662,808,634 | 0.001509%
+
+30 Jun 2024 | 1,091,466,771 | 0.000916%
+
+31 Dec 2024 | 1,231,250,867 | 0.000812%
+
+30 Jun 2025 | 1,231,317,008 | 0.000812%
+
+31 Dec 2025 | 1,367,978,173 | 0.000731%
+
+30 Jun 2026 | 1,367,978,173 | 0.000731%
+
+Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
+
+### Investor ownership
+
+No named holder disclosures are available in this dataset.
+
+### Annual results
+
+A$ million
+
+Year | Revenue | Net result
+
+[FY26](https://asx.api.markitdigital.com/asx-research/1.0/companies/CYV/key-statistics) | 0.00 | 330.44
+
+[FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/CYV/key-statistics) | 0.23 | -251.15
+
+[FY24](https://asx.api.markitdigital.com/asx-research/1.0/companies/CYV/key-statistics) | 0.19 | -336.06
+
+Pipeline and business activities
+
+CYV-101 for LAM Preclinical [Source](https://announcements.asx.com.au/asxpdf/20261202/pdf/077ccpk6zcytgs.pdf)
+
+Management guidance history
+
+Statements reflect their publication dates. Automated matches may include context beyond management guidance.
+
+2 Dec 2026
+Ceryvyn said progression towards human testing depended on evidence at its second scientific decision point.
+
+[Filing summary](https://announcements.asx.com.au/asxpdf/20261202/pdf/077ccpk6zcytgs.pdf)
+
+Directors · 18 Dec 2026
+
+Dr Jeremy Levin Executive Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/CYV/about)
+
+Ms Katherine Ellen Danielle Connell Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/CYV/about)
+
+Mr Lawrence Gozlan Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/CYV/about)
+[Read the CYV research guide →](https://asxbiotech.com/company-research/cyv/)
+
+[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

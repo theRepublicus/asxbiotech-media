@@ -1,0 +1,44 @@
+# Australian biotech news and market data
+
+Canonical source: https://asxbiotech.com/
+
+[RAC / Analysis Racura opens three more Australian sites for its HARNESS-1 lung cancer trial 18 Dec 2026](https://asxbiotech.com/news/rac-03180357/)
+
+### Latest announcements
+
+[All news →](https://asxbiotech.com/news/)
+
+[COH 18 Dec 2026 Anthony Bishop to succeed Dig Howitt as CEO & President](https://asxbiotech.com/companies/coh/) [1AD 17 Dec 2026 AdAlta investor webinar presentation](https://asxbiotech.com/companies/1ad/) [DXB 17 Dec 2026 Dimerix DMX-652 Phase 2 Trial Blinded Analysis Due H2 2027](https://asxbiotech.com/companies/dxb/)
+
+### Close · 18 Dec 2026
+
+[All prices →](https://asxbiotech.com/market-data/)
+
+Company Close Day 20 sessions
+[RAC Racura Oncology $1.40 -1.41%](https://asxbiotech.com/companies/rac/) [TLX Telix Pharmaceuticals $13.55 +2.11%](https://asxbiotech.com/companies/tlx/) [NEU Neuren Pharmaceuticals $22.43 +2.33%](https://asxbiotech.com/companies/neu/) [MSB Mesoblast $1.73 +3.28%](https://asxbiotech.com/companies/msb/) [CUV Clinuvel $5.28 -2.04%](https://asxbiotech.com/companies/cuv/)
+
+### Upcoming catalysts
+
+[Calendar →](https://asxbiotech.com/clinical-calendar/)
+
+[ACL](https://asxbiotech.com/companies/acl/) By 31 Dec 2026
+Bank facility renewal or refinance
+[Source](https://announcements.asx.com.au/asxpdf/20260817/pdf/072t65zr65ph87.pdf)
+
+[ATH](https://asxbiotech.com/companies/ath/) By year-end 2026
+Phase 3 trial start-up activities under way
+[Source](https://announcements.asx.com.au/asxpdf/20261030/pdf/07618qz0t18b2g.pdf)
+
+[ATX](https://asxbiotech.com/companies/atx/) Late 2026
+First patient dosed in the Lilly olomorasib lung trial
+[Source](https://announcements.asx.com.au/asxpdf/20261127/pdf/0774ss8jx9r2pm.pdf)
+
+[AVH](https://asxbiotech.com/companies/avh/) Q4 2026
+Cash-flow breakeven in Q4 2026
+[Source](https://announcements.asx.com.au/asxpdf/20261106/pdf/0769b2p1xrdk35.pdf)
+
+### Sector analysis
+
+[Company guides →](https://asxbiotech.com/company-research/)
+
+[How quarterly operating cash outflows changed across ASX biotech Quarterly operating cash outflows increased at 15 of the 34 companies with comparable reports and fell at 19. The median change was -15.0%.](https://asxbiotech.com/sector/quarterly-cash-flows/) [Which ASX companies have multiple clinical milestones ahead? 46 of 118 covered issuers have a dated clinical or regulatory milestone. Together they account for 92 entries. The five issuers with the most entries account for 28% of the calendar.](https://asxbiotech.com/sector/clinical-outlook/)
