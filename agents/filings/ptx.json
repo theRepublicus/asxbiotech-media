@@ -1,0 +1,144 @@
+{
+  "ticker": "PTX",
+  "company": "Prescient Therapeutics",
+  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "filings": [
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261125/pdf/07710xpxr852qy.pdf",
+      "asxPathDate": "2026-11-25",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ptx/",
+        "https://asxbiotech.com/company-research/ptx/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261124/pdf/076z5x5ldvwbb6.pdf",
+      "asxPathDate": "2026-11-24",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ptx/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261112/pdf/076j2njfd2qs97.pdf",
+      "asxPathDate": "2026-11-12",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ptx/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261013/pdf/0757wycx471znb.pdf",
+      "asxPathDate": "2026-10-13",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ptx/",
+        "https://asxbiotech.com/company-research/ptx/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261006/pdf/074znjnpb3fkrv.pdf",
+      "asxPathDate": "2026-10-06",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ptx/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261006/pdf/074zng8f46qfwq.pdf",
+      "asxPathDate": "2026-10-06",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ptx/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261006/pdf/074znd0r2p2r00.pdf",
+      "asxPathDate": "2026-10-06",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ptx/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260923/pdf/074dw8pqfcflww.pdf",
+      "asxPathDate": "2026-09-23",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ptx/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260921/pdf/0749rtxp75mh70.pdf",
+      "asxPathDate": "2026-09-21",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ptx/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260915/pdf/0743bbk74t8rd0.pdf",
+      "asxPathDate": "2026-09-15",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ptx/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260908/pdf/073vf2bj12strx.pdf",
+      "asxPathDate": "2026-09-08",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ptx/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260902/pdf/073mrz86c85q8l.pdf",
+      "asxPathDate": "2026-09-02",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ptx/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260826/pdf/07379jc1mxtyhb.pdf",
+      "asxPathDate": "2026-08-26",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ptx/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260825/pdf/0735hxswxy8jxb.pdf",
+      "asxPathDate": "2026-08-25",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ptx/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260821/pdf/07316nmtn8bzb4.pdf",
+      "asxPathDate": "2026-08-21",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ptx/",
+        "https://asxbiotech.com/company-research/ptx/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260727/pdf/0722wpyrzfjrkl.pdf",
+      "asxPathDate": "2026-07-27",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ptx/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260430/pdf/06z1m1khqy0jrw.pdf",
+      "asxPathDate": "2026-04-30",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ptx/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250820/pdf/06n38d4tccxhy8.pdf",
+      "asxPathDate": "2025-08-20",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ptx/",
+        "https://asxbiotech.com/company-research/ptx/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20240826/pdf/06717lhf22wck9.pdf",
+      "asxPathDate": "2024-08-26",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ptx/"
+      ]
+    }
+  ]
+}

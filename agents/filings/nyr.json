@@ -1,0 +1,180 @@
+{
+  "ticker": "NYR",
+  "company": "Nyrada",
+  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "filings": [
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261217/pdf/077y82lnk4c0c7.pdf",
+      "asxPathDate": "2026-12-17",
+      "citedBy": [
+        "https://asxbiotech.com/companies/nyr/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261201/pdf/0779v2sncz6j5p.pdf",
+      "asxPathDate": "2026-12-01",
+      "citedBy": [
+        "https://asxbiotech.com/companies/nyr/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261130/pdf/0777kv39g678j5.pdf",
+      "asxPathDate": "2026-11-30",
+      "citedBy": [
+        "https://asxbiotech.com/companies/nyr/",
+        "https://asxbiotech.com/company-research/nyr/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261113/pdf/076kbfvd2w1wjt.pdf",
+      "asxPathDate": "2026-11-13",
+      "citedBy": [
+        "https://asxbiotech.com/companies/nyr/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261102/pdf/0764kvx2njghdr.pdf",
+      "asxPathDate": "2026-11-02",
+      "citedBy": [
+        "https://asxbiotech.com/companies/nyr/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261019/pdf/075gw9hvywcy92.pdf",
+      "asxPathDate": "2026-10-19",
+      "citedBy": [
+        "https://asxbiotech.com/companies/nyr/",
+        "https://asxbiotech.com/company-research/nyr/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261013/pdf/0757kll019sh77.pdf",
+      "asxPathDate": "2026-10-13",
+      "citedBy": [
+        "https://asxbiotech.com/companies/nyr/",
+        "https://asxbiotech.com/company-research/nyr/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261012/pdf/0756b7fcqj63mt.pdf",
+      "asxPathDate": "2026-10-12",
+      "citedBy": [
+        "https://asxbiotech.com/companies/nyr/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260921/pdf/0749rbrfn5z5p8.pdf",
+      "asxPathDate": "2026-09-21",
+      "citedBy": [
+        "https://asxbiotech.com/companies/nyr/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260921/pdf/0749r6h0rww3kw.pdf",
+      "asxPathDate": "2026-09-21",
+      "citedBy": [
+        "https://asxbiotech.com/companies/nyr/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260917/pdf/0746099x44pb26.pdf",
+      "asxPathDate": "2026-09-17",
+      "citedBy": [
+        "https://asxbiotech.com/companies/nyr/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260828/pdf/073d3ydthpttz4.pdf",
+      "asxPathDate": "2026-08-28",
+      "citedBy": [
+        "https://asxbiotech.com/companies/nyr/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260821/pdf/07311pyg3z1wpq.pdf",
+      "asxPathDate": "2026-08-21",
+      "citedBy": [
+        "https://asxbiotech.com/companies/nyr/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260818/pdf/072wfq1smlvfs7.pdf",
+      "asxPathDate": "2026-08-18",
+      "citedBy": [
+        "https://asxbiotech.com/companies/nyr/",
+        "https://asxbiotech.com/company-research/nyr/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260818/pdf/072wfmd5zrt089.pdf",
+      "asxPathDate": "2026-08-18",
+      "citedBy": [
+        "https://asxbiotech.com/companies/nyr/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260805/pdf/072frvt24sdfzc.pdf",
+      "asxPathDate": "2026-08-05",
+      "citedBy": [
+        "https://asxbiotech.com/companies/nyr/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260727/pdf/0722df910d4ry6.pdf",
+      "asxPathDate": "2026-07-27",
+      "citedBy": [
+        "https://asxbiotech.com/companies/nyr/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260715/pdf/071r31136kx5jf.pdf",
+      "asxPathDate": "2026-07-15",
+      "citedBy": [
+        "https://asxbiotech.com/companies/nyr/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260415/pdf/06yhgrkwl2x6nc.pdf",
+      "asxPathDate": "2026-04-15",
+      "citedBy": [
+        "https://asxbiotech.com/companies/nyr/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260129/pdf/06vqf4nwx5qknz.pdf",
+      "asxPathDate": "2026-01-29",
+      "citedBy": [
+        "https://asxbiotech.com/companies/nyr/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260129/pdf/06vqdtz9zq5kxv.pdf",
+      "asxPathDate": "2026-01-29",
+      "citedBy": [
+        "https://asxbiotech.com/companies/nyr/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260123/pdf/06vj2jxxrg4kph.pdf",
+      "asxPathDate": "2026-01-23",
+      "citedBy": [
+        "https://asxbiotech.com/companies/nyr/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250822/pdf/06n64cnm8fmyyq.pdf",
+      "asxPathDate": "2025-08-22",
+      "citedBy": [
+        "https://asxbiotech.com/companies/nyr/",
+        "https://asxbiotech.com/company-research/nyr/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20240822/pdf/066xyqrjllps9z.pdf",
+      "asxPathDate": "2024-08-22",
+      "citedBy": [
+        "https://asxbiotech.com/companies/nyr/"
+      ]
+    }
+  ]
+}

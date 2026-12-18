@@ -1,0 +1,38 @@
+{
+  "ticker": "COV",
+  "company": "CLEO DIAGNOSTICS LTD",
+  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "filings": [
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261112/pdf/076j16k8172r1q.pdf",
+      "asxPathDate": "2026-11-12",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cov/",
+        "https://asxbiotech.com/company-research/cov/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261030/pdf/0761xqrrdsnwhn.pdf",
+      "asxPathDate": "2026-10-30",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cov/",
+        "https://asxbiotech.com/company-research/cov/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260729/pdf/0725bk3h1v57mw.pdf",
+      "asxPathDate": "2026-07-29",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cov/",
+        "https://asxbiotech.com/company-research/cov/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260429/pdf/06yzkpq6ftfng9.pdf",
+      "asxPathDate": "2026-04-29",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cov/"
+      ]
+    }
+  ]
+}

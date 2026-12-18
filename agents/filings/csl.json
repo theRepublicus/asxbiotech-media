@@ -1,0 +1,136 @@
+{
+  "ticker": "CSL",
+  "company": "CSL Limited",
+  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "filings": [
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261022/pdf/075mkm99xb7rjc.pdf",
+      "asxPathDate": "2026-10-22",
+      "citedBy": [
+        "https://asxbiotech.com/companies/csl/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261021/pdf/075ls88gvn0xhw.pdf",
+      "asxPathDate": "2026-10-21",
+      "citedBy": [
+        "https://asxbiotech.com/companies/csl/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261005/pdf/074xvfl9g0h32c.pdf",
+      "asxPathDate": "2026-10-05",
+      "citedBy": [
+        "https://asxbiotech.com/companies/csl/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260818/pdf/072vq7zfyd3zhp.pdf",
+      "asxPathDate": "2026-08-18",
+      "citedBy": [
+        "https://asxbiotech.com/companies/csl/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260818/pdf/072vps0nphgdnj.pdf",
+      "asxPathDate": "2026-08-18",
+      "citedBy": [
+        "https://asxbiotech.com/companies/csl/",
+        "https://asxbiotech.com/company-research/csl/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260818/pdf/072vppn8s55bwq.pdf",
+      "asxPathDate": "2026-08-18",
+      "citedBy": [
+        "https://asxbiotech.com/companies/csl/",
+        "https://asxbiotech.com/company-research/csl/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260729/pdf/07257sm52ttd3q.pdf",
+      "asxPathDate": "2026-07-29",
+      "citedBy": [
+        "https://asxbiotech.com/companies/csl/",
+        "https://asxbiotech.com/company-research/csl/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260511/pdf/06zfvkkjj67msw.pdf",
+      "asxPathDate": "2026-05-11",
+      "citedBy": [
+        "https://asxbiotech.com/companies/csl/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260507/pdf/06zcdmpmtynjqh.pdf",
+      "asxPathDate": "2026-05-07",
+      "citedBy": [
+        "https://asxbiotech.com/companies/csl/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260211/pdf/06w5hx0jm6vzwh.pdf",
+      "asxPathDate": "2026-02-11",
+      "citedBy": [
+        "https://asxbiotech.com/companies/csl/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260211/pdf/06w5hqvnjn14mw.pdf",
+      "asxPathDate": "2026-02-11",
+      "citedBy": [
+        "https://asxbiotech.com/companies/csl/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260211/pdf/06w5hnnghg3wtg.pdf",
+      "asxPathDate": "2026-02-11",
+      "citedBy": [
+        "https://asxbiotech.com/companies/csl/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260210/pdf/06w50ddsl71vnj.pdf",
+      "asxPathDate": "2026-02-10",
+      "citedBy": [
+        "https://asxbiotech.com/companies/csl/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20251028/pdf/06r459cngx8vhc.pdf",
+      "asxPathDate": "2025-10-28",
+      "citedBy": [
+        "https://asxbiotech.com/companies/csl/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250819/pdf/06n0jk4w16g110.pdf",
+      "asxPathDate": "2025-08-19",
+      "citedBy": [
+        "https://asxbiotech.com/companies/csl/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250211/pdf/06fcwyntz8ysvl.pdf",
+      "asxPathDate": "2025-02-11",
+      "citedBy": [
+        "https://asxbiotech.com/companies/csl/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20241219/pdf/06ctpwpq5683vy.pdf",
+      "asxPathDate": "2024-12-19",
+      "citedBy": [
+        "https://asxbiotech.com/companies/csl/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20240319/pdf/061nwnb3b34f9l.pdf",
+      "asxPathDate": "2024-03-19",
+      "citedBy": [
+        "https://asxbiotech.com/companies/csl/"
+      ]
+    }
+  ]
+}

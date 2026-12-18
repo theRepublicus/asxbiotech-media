@@ -1,0 +1,30 @@
+{
+  "ticker": "ACR",
+  "company": "ACRUX LIMITED",
+  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "filings": [
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261215/pdf/077vtl651g2dvf.pdf",
+      "asxPathDate": "2026-12-15",
+      "citedBy": [
+        "https://asxbiotech.com/companies/acr/",
+        "https://asxbiotech.com/company-research/acr/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261019/pdf/075gy469kxc6s0.pdf",
+      "asxPathDate": "2026-10-19",
+      "citedBy": [
+        "https://asxbiotech.com/companies/acr/",
+        "https://asxbiotech.com/company-research/acr/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260731/pdf/0728m7dx2xm4rg.pdf",
+      "asxPathDate": "2026-07-31",
+      "citedBy": [
+        "https://asxbiotech.com/companies/acr/"
+      ]
+    }
+  ]
+}

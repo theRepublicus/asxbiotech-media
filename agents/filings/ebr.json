@@ -1,0 +1,158 @@
+{
+  "ticker": "EBR",
+  "company": "EBR Systems",
+  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "filings": [
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261120/pdf/076v1395v8w590.pdf",
+      "asxPathDate": "2026-11-20",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ebr/",
+        "https://asxbiotech.com/company-research/ebr/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261110/pdf/076f28g39wtmhs.pdf",
+      "asxPathDate": "2026-11-10",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ebr/",
+        "https://asxbiotech.com/company-research/ebr/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261020/pdf/075jd4gcpn73kw.pdf",
+      "asxPathDate": "2026-10-20",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ebr/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261012/pdf/07567q5yvqqjym.pdf",
+      "asxPathDate": "2026-10-12",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ebr/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260922/pdf/074cp86cqwgvh6.pdf",
+      "asxPathDate": "2026-09-22",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ebr/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260921/pdf/0749ngjrtp1skg.pdf",
+      "asxPathDate": "2026-09-21",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ebr/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260907/pdf/073stx41zrvb7d.pdf",
+      "asxPathDate": "2026-09-07",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ebr/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260812/pdf/072nmtxg53375t.pdf",
+      "asxPathDate": "2026-08-12",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ebr/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260731/pdf/072897xvl1lg72.pdf",
+      "asxPathDate": "2026-07-31",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ebr/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260730/pdf/0726vlmccs4k20.pdf",
+      "asxPathDate": "2026-07-30",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ebr/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260724/pdf/0720lc6wbjt3t0.pdf",
+      "asxPathDate": "2026-07-24",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ebr/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260716/pdf/071rthpgdc9pr0.pdf",
+      "asxPathDate": "2026-07-16",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ebr/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260611/pdf/070jbgwzsl28d6.pdf",
+      "asxPathDate": "2026-06-11",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ebr/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260605/pdf/070bx1d58v370f.pdf",
+      "asxPathDate": "2026-06-05",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ebr/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260331/pdf/06xzsykx2k97jf.pdf",
+      "asxPathDate": "2026-03-31",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ebr/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260319/pdf/06xl8pxgvdrmjm.pdf",
+      "asxPathDate": "2026-03-19",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ebr/",
+        "https://asxbiotech.com/company-research/ebr/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250605/pdf/06kg5zw4b1m5l6.pdf",
+      "asxPathDate": "2025-06-05",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ebr/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250325/pdf/06gz1y89hcqsk0.pdf",
+      "asxPathDate": "2025-03-25",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ebr/",
+        "https://asxbiotech.com/company-research/ebr/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20241022/pdf/069drzwd83fqsl.pdf",
+      "asxPathDate": "2024-10-22",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ebr/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20240228/pdf/060xp08wx3pvj4.pdf",
+      "asxPathDate": "2024-02-28",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ebr/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20230726/pdf/05rzqlxs39rrxg.pdf",
+      "asxPathDate": "2023-07-26",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ebr/"
+      ]
+    }
+  ]
+}

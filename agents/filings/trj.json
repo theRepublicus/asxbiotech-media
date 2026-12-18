@@ -1,0 +1,122 @@
+{
+  "ticker": "TRJ",
+  "company": "Trajan Group Holdings",
+  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "filings": [
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261028/pdf/075wmvkwhbth30.pdf",
+      "asxPathDate": "2026-10-28",
+      "citedBy": [
+        "https://asxbiotech.com/companies/trj/",
+        "https://asxbiotech.com/company-research/trj/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261008/pdf/0752jxjrrkr2jp.pdf",
+      "asxPathDate": "2026-10-08",
+      "citedBy": [
+        "https://asxbiotech.com/companies/trj/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260827/pdf/07397zprjqj5nh.pdf",
+      "asxPathDate": "2026-08-27",
+      "citedBy": [
+        "https://asxbiotech.com/companies/trj/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260827/pdf/073970dbxn4z3k.pdf",
+      "asxPathDate": "2026-08-27",
+      "citedBy": [
+        "https://asxbiotech.com/companies/trj/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260827/pdf/07396w47btvy2h.pdf",
+      "asxPathDate": "2026-08-27",
+      "citedBy": [
+        "https://asxbiotech.com/companies/trj/",
+        "https://asxbiotech.com/company-research/trj/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260629/pdf/0714bnzm15jdy8.pdf",
+      "asxPathDate": "2026-06-29",
+      "citedBy": [
+        "https://asxbiotech.com/companies/trj/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260527/pdf/0700509t3z56rk.pdf",
+      "asxPathDate": "2026-05-27",
+      "citedBy": [
+        "https://asxbiotech.com/companies/trj/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260226/pdf/06ws9klns40wb3.pdf",
+      "asxPathDate": "2026-02-26",
+      "citedBy": [
+        "https://asxbiotech.com/companies/trj/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260226/pdf/06ws9hdxbvc7sf.pdf",
+      "asxPathDate": "2026-02-26",
+      "citedBy": [
+        "https://asxbiotech.com/companies/trj/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260226/pdf/06ws92c1ntwqbj.pdf",
+      "asxPathDate": "2026-02-26",
+      "citedBy": [
+        "https://asxbiotech.com/companies/trj/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260205/pdf/06vzrvbl2zsh37.pdf",
+      "asxPathDate": "2026-02-05",
+      "citedBy": [
+        "https://asxbiotech.com/companies/trj/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250828/pdf/06ng8szz02l053.pdf",
+      "asxPathDate": "2025-08-28",
+      "citedBy": [
+        "https://asxbiotech.com/companies/trj/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250828/pdf/06ng8gjwcz897g.pdf",
+      "asxPathDate": "2025-08-28",
+      "citedBy": [
+        "https://asxbiotech.com/companies/trj/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250828/pdf/06ng8dfldklhpb.pdf",
+      "asxPathDate": "2025-08-28",
+      "citedBy": [
+        "https://asxbiotech.com/companies/trj/",
+        "https://asxbiotech.com/company-research/trj/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250805/pdf/06mjsj4r23w7yb.pdf",
+      "asxPathDate": "2025-08-05",
+      "citedBy": [
+        "https://asxbiotech.com/companies/trj/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250529/pdf/06k6smv07n04y6.pdf",
+      "asxPathDate": "2025-05-29",
+      "citedBy": [
+        "https://asxbiotech.com/companies/trj/"
+      ]
+    }
+  ]
+}

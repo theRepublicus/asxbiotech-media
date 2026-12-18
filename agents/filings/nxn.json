@@ -1,0 +1,22 @@
+{
+  "ticker": "NXN",
+  "company": "NEXSEN LIMITED",
+  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "filings": [
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261102/pdf/076414nkhvx8gt.pdf",
+      "asxPathDate": "2026-11-02",
+      "citedBy": [
+        "https://asxbiotech.com/companies/nxn/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261028/pdf/075w529ymrcst6.pdf",
+      "asxPathDate": "2026-10-28",
+      "citedBy": [
+        "https://asxbiotech.com/companies/nxn/",
+        "https://asxbiotech.com/company-research/nxn/"
+      ]
+    }
+  ]
+}

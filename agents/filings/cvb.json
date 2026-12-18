@@ -1,0 +1,286 @@
+{
+  "ticker": "CVB",
+  "company": "CurveBeam AI",
+  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "filings": [
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261201/pdf/077bhwhwfykw3c.pdf",
+      "asxPathDate": "2026-12-01",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cvb/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261126/pdf/0772sy1kkf8v8h.pdf",
+      "asxPathDate": "2026-11-26",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cvb/",
+        "https://asxbiotech.com/company-research/cvb/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261119/pdf/076sbrvtrf5vg8.pdf",
+      "asxPathDate": "2026-11-19",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cvb/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261030/pdf/0761gz4grqb0vv.pdf",
+      "asxPathDate": "2026-10-30",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cvb/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261026/pdf/075s1gp8sw84fs.pdf",
+      "asxPathDate": "2026-10-26",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cvb/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261021/pdf/075ktznm6dgsdm.pdf",
+      "asxPathDate": "2026-10-21",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cvb/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261021/pdf/075ktxjwl30cgy.pdf",
+      "asxPathDate": "2026-10-21",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cvb/",
+        "https://asxbiotech.com/company-research/cvb/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261013/pdf/0758kkl0lt177m.pdf",
+      "asxPathDate": "2026-10-13",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cvb/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261013/pdf/0758csdgpvhjq1.pdf",
+      "asxPathDate": "2026-10-13",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cvb/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261013/pdf/0757t4q7zxhxx4.pdf",
+      "asxPathDate": "2026-10-13",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cvb/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261012/pdf/0756hm1s3rh14w.pdf",
+      "asxPathDate": "2026-10-12",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cvb/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260918/pdf/07477yqgc1hrzx.pdf",
+      "asxPathDate": "2026-09-18",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cvb/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260915/pdf/07433lqzr0p5l2.pdf",
+      "asxPathDate": "2026-09-15",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cvb/",
+        "https://asxbiotech.com/company-research/cvb/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260904/pdf/073r5h1x3v84qx.pdf",
+      "asxPathDate": "2026-09-04",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cvb/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260904/pdf/073r5blbh39k9p.pdf",
+      "asxPathDate": "2026-09-04",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cvb/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260904/pdf/073qntgw5bg7xv.pdf",
+      "asxPathDate": "2026-09-04",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cvb/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260903/pdf/073ph4b06wpwhs.pdf",
+      "asxPathDate": "2026-09-03",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cvb/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260901/pdf/073lkby5v98xrf.pdf",
+      "asxPathDate": "2026-09-01",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cvb/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260901/pdf/073l8zlmy2281n.pdf",
+      "asxPathDate": "2026-09-01",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cvb/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260901/pdf/073l46lc65hsf0.pdf",
+      "asxPathDate": "2026-09-01",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cvb/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260901/pdf/073kgtgpqt2pyz.pdf",
+      "asxPathDate": "2026-09-01",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cvb/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260831/pdf/073h2l0hdhyktj.pdf",
+      "asxPathDate": "2026-08-31",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cvb/",
+        "https://asxbiotech.com/company-research/cvb/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260708/pdf/071hk0pzjwlvn4.pdf",
+      "asxPathDate": "2026-07-08",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cvb/",
+        "https://asxbiotech.com/company-research/cvb/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260708/pdf/071hjnjsd1y16d.pdf",
+      "asxPathDate": "2026-07-08",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cvb/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260706/pdf/071f8pwr59cj9d.pdf",
+      "asxPathDate": "2026-07-06",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cvb/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260518/pdf/06zq77sjvgp7bc.pdf",
+      "asxPathDate": "2026-05-18",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cvb/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260430/pdf/06z0z1yglsfd5l.pdf",
+      "asxPathDate": "2026-04-30",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cvb/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260430/pdf/06z0yqfn23wn8s.pdf",
+      "asxPathDate": "2026-04-30",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cvb/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260227/pdf/06wvcq4gdtdljk.pdf",
+      "asxPathDate": "2026-02-27",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cvb/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260209/pdf/06w3thrnl3csh0.pdf",
+      "asxPathDate": "2026-02-09",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cvb/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20251009/pdf/06qbbz11k2pqx5.pdf",
+      "asxPathDate": "2025-10-09",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cvb/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20251009/pdf/06qb717x5flfcr.pdf",
+      "asxPathDate": "2025-10-09",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cvb/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250930/pdf/06pvqkkpgz1hh6.pdf",
+      "asxPathDate": "2025-09-30",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cvb/",
+        "https://asxbiotech.com/company-research/cvb/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250610/pdf/06klxb6xm6wv47.pdf",
+      "asxPathDate": "2025-06-10",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cvb/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20241023/pdf/069gwtjxx9r712.pdf",
+      "asxPathDate": "2024-10-23",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cvb/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20240930/pdf/068gwtd9l0trwq.pdf",
+      "asxPathDate": "2024-09-30",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cvb/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20240820/pdf/066szpw9n0pfwd.pdf",
+      "asxPathDate": "2024-08-20",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cvb/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20240819/pdf/066rvf5sz9946w.pdf",
+      "asxPathDate": "2024-08-19",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cvb/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20240816/pdf/066prn92sjgrrj.pdf",
+      "asxPathDate": "2024-08-16",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cvb/"
+      ]
+    }
+  ]
+}

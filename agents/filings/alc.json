@@ -1,0 +1,131 @@
+{
+  "ticker": "ALC",
+  "company": "Alcidion Group",
+  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "filings": [
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261112/pdf/076jmktxcpr2v1.pdf",
+      "asxPathDate": "2026-11-12",
+      "citedBy": [
+        "https://asxbiotech.com/companies/alc/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261029/pdf/075y3j08z9kzlk.pdf",
+      "asxPathDate": "2026-10-29",
+      "citedBy": [
+        "https://asxbiotech.com/companies/alc/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261027/pdf/075tct448l5fcg.pdf",
+      "asxPathDate": "2026-10-27",
+      "citedBy": [
+        "https://asxbiotech.com/companies/alc/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261009/pdf/0753w0rs5d6bpp.pdf",
+      "asxPathDate": "2026-10-09",
+      "citedBy": [
+        "https://asxbiotech.com/companies/alc/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261009/pdf/0753vtf8mg701t.pdf",
+      "asxPathDate": "2026-10-09",
+      "citedBy": [
+        "https://asxbiotech.com/companies/alc/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260930/pdf/074q3vw93t7dbt.pdf",
+      "asxPathDate": "2026-09-30",
+      "citedBy": [
+        "https://asxbiotech.com/companies/alc/",
+        "https://asxbiotech.com/company-research/alc/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260824/pdf/0734d39f3sbndq.pdf",
+      "asxPathDate": "2026-08-24",
+      "citedBy": [
+        "https://asxbiotech.com/companies/alc/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260819/pdf/072x6mjmnh6z0d.pdf",
+      "asxPathDate": "2026-08-19",
+      "citedBy": [
+        "https://asxbiotech.com/companies/alc/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260819/pdf/072x6kdhwcr1d4.pdf",
+      "asxPathDate": "2026-08-19",
+      "citedBy": [
+        "https://asxbiotech.com/companies/alc/",
+        "https://asxbiotech.com/company-research/alc/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260819/pdf/072x6bmdh42kb8.pdf",
+      "asxPathDate": "2026-08-19",
+      "citedBy": [
+        "https://asxbiotech.com/companies/alc/",
+        "https://asxbiotech.com/company-research/alc/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260723/pdf/071z7fnh1b6f8t.pdf",
+      "asxPathDate": "2026-07-23",
+      "citedBy": [
+        "https://asxbiotech.com/companies/alc/",
+        "https://asxbiotech.com/company-research/alc/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260629/pdf/0713dqlcc8xq7s.pdf",
+      "asxPathDate": "2026-06-29",
+      "citedBy": [
+        "https://asxbiotech.com/companies/alc/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260525/pdf/06zxjp8140vbrr.pdf",
+      "asxPathDate": "2026-05-25",
+      "citedBy": [
+        "https://asxbiotech.com/companies/alc/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260123/pdf/06vj0h76757wz4.pdf",
+      "asxPathDate": "2026-01-23",
+      "citedBy": [
+        "https://asxbiotech.com/companies/alc/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260119/pdf/06vdbkdcf4gtx0.pdf",
+      "asxPathDate": "2026-01-19",
+      "citedBy": [
+        "https://asxbiotech.com/companies/alc/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250828/pdf/06ng56klr9zfw0.pdf",
+      "asxPathDate": "2025-08-28",
+      "citedBy": [
+        "https://asxbiotech.com/companies/alc/",
+        "https://asxbiotech.com/company-research/alc/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20240829/pdf/0676q3ctmf1ttm.pdf",
+      "asxPathDate": "2024-08-29",
+      "citedBy": [
+        "https://asxbiotech.com/companies/alc/"
+      ]
+    }
+  ]
+}

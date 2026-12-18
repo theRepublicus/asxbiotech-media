@@ -1,0 +1,29 @@
+{
+  "ticker": "VBS",
+  "company": "VECTUS BIOSYSTEMS LIMITED",
+  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "filings": [
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261029/pdf/075zh5nkf724m8.pdf",
+      "asxPathDate": "2026-10-29",
+      "citedBy": [
+        "https://asxbiotech.com/companies/vbs/",
+        "https://asxbiotech.com/company-research/vbs/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260728/pdf/0724j1sbls9bqk.pdf",
+      "asxPathDate": "2026-07-28",
+      "citedBy": [
+        "https://asxbiotech.com/companies/vbs/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260430/pdf/06z2nngt84z735.pdf",
+      "asxPathDate": "2026-04-30",
+      "citedBy": [
+        "https://asxbiotech.com/companies/vbs/"
+      ]
+    }
+  ]
+}

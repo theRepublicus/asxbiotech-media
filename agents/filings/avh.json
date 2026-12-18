@@ -1,0 +1,149 @@
+{
+  "ticker": "AVH",
+  "company": "AVITA Medical",
+  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "filings": [
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261215/pdf/077v8dwgl4x1wm.pdf",
+      "asxPathDate": "2026-12-15",
+      "citedBy": [
+        "https://asxbiotech.com/companies/avh/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261106/pdf/0769bc55k0jn06.pdf",
+      "asxPathDate": "2026-11-06",
+      "citedBy": [
+        "https://asxbiotech.com/companies/avh/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261106/pdf/0769b6xm71nxts.pdf",
+      "asxPathDate": "2026-11-06",
+      "citedBy": [
+        "https://asxbiotech.com/companies/avh/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261106/pdf/0769b2p1xrdk35.pdf",
+      "asxPathDate": "2026-11-06",
+      "citedBy": [
+        "https://asxbiotech.com/companies/avh/",
+        "https://asxbiotech.com/company-research/avh/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261006/pdf/074zkxjc02t4zl.pdf",
+      "asxPathDate": "2026-10-06",
+      "citedBy": [
+        "https://asxbiotech.com/companies/avh/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260819/pdf/072x79nv1sm9hr.pdf",
+      "asxPathDate": "2026-08-19",
+      "citedBy": [
+        "https://asxbiotech.com/companies/avh/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260807/pdf/072j0j5fhp3zcf.pdf",
+      "asxPathDate": "2026-08-07",
+      "citedBy": [
+        "https://asxbiotech.com/companies/avh/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260807/pdf/072j0g1bymljf5.pdf",
+      "asxPathDate": "2026-08-07",
+      "citedBy": [
+        "https://asxbiotech.com/companies/avh/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260807/pdf/072j0cx9c7v7bd.pdf",
+      "asxPathDate": "2026-08-07",
+      "citedBy": [
+        "https://asxbiotech.com/companies/avh/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260807/pdf/072j07pbqr13y0.pdf",
+      "asxPathDate": "2026-08-07",
+      "citedBy": [
+        "https://asxbiotech.com/companies/avh/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260611/pdf/070jddhrl5qwmm.pdf",
+      "asxPathDate": "2026-06-11",
+      "citedBy": [
+        "https://asxbiotech.com/companies/avh/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260515/pdf/06zm4cd4gf5wfq.pdf",
+      "asxPathDate": "2026-05-15",
+      "citedBy": [
+        "https://asxbiotech.com/companies/avh/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260515/pdf/06zm498chzp15s.pdf",
+      "asxPathDate": "2026-05-15",
+      "citedBy": [
+        "https://asxbiotech.com/companies/avh/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260515/pdf/06zm47548gclx2.pdf",
+      "asxPathDate": "2026-05-15",
+      "citedBy": [
+        "https://asxbiotech.com/companies/avh/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260501/pdf/06z3mn4kc36mkm.pdf",
+      "asxPathDate": "2026-05-01",
+      "citedBy": [
+        "https://asxbiotech.com/companies/avh/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260430/pdf/06z0wr80qdhw7k.pdf",
+      "asxPathDate": "2026-04-30",
+      "citedBy": [
+        "https://asxbiotech.com/companies/avh/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260423/pdf/06yrwbbz58mm99.pdf",
+      "asxPathDate": "2026-04-23",
+      "citedBy": [
+        "https://asxbiotech.com/companies/avh/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260409/pdf/06y913d62mdsm4.pdf",
+      "asxPathDate": "2026-04-09",
+      "citedBy": [
+        "https://asxbiotech.com/companies/avh/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260213/pdf/06w8jf5yqmycpg.pdf",
+      "asxPathDate": "2026-02-13",
+      "citedBy": [
+        "https://asxbiotech.com/companies/avh/",
+        "https://asxbiotech.com/company-research/avh/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20240223/pdf/060qfq206g4jyv.pdf",
+      "asxPathDate": "2024-02-23",
+      "citedBy": [
+        "https://asxbiotech.com/companies/avh/"
+      ]
+    }
+  ]
+}

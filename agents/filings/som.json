@@ -1,0 +1,143 @@
+{
+  "ticker": "SOM",
+  "company": "SomnoMed",
+  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "filings": [
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261215/pdf/077w7hn42zgyqj.pdf",
+      "asxPathDate": "2026-12-15",
+      "citedBy": [
+        "https://asxbiotech.com/companies/som/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261207/pdf/077jk0smsltb1l.pdf",
+      "asxPathDate": "2026-12-07",
+      "citedBy": [
+        "https://asxbiotech.com/companies/som/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261123/pdf/076y4m65pyywc1.pdf",
+      "asxPathDate": "2026-11-23",
+      "citedBy": [
+        "https://asxbiotech.com/companies/som/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261123/pdf/076y470mkr79kk.pdf",
+      "asxPathDate": "2026-11-23",
+      "citedBy": [
+        "https://asxbiotech.com/companies/som/",
+        "https://asxbiotech.com/company-research/som/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261120/pdf/076vr188byh6d4.pdf",
+      "asxPathDate": "2026-11-20",
+      "citedBy": [
+        "https://asxbiotech.com/companies/som/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260928/pdf/074mbxzrw933dg.pdf",
+      "asxPathDate": "2026-09-28",
+      "citedBy": [
+        "https://asxbiotech.com/companies/som/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260828/pdf/073crck21kdxcc.pdf",
+      "asxPathDate": "2026-08-28",
+      "citedBy": [
+        "https://asxbiotech.com/companies/som/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260828/pdf/073cr0wg037r5w.pdf",
+      "asxPathDate": "2026-08-28",
+      "citedBy": [
+        "https://asxbiotech.com/companies/som/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260828/pdf/073cq1hb43450y.pdf",
+      "asxPathDate": "2026-08-28",
+      "citedBy": [
+        "https://asxbiotech.com/companies/som/",
+        "https://asxbiotech.com/company-research/som/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260727/pdf/07238qk4x0bg7q.pdf",
+      "asxPathDate": "2026-07-27",
+      "citedBy": [
+        "https://asxbiotech.com/companies/som/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260227/pdf/06wv6nxyw9b491.pdf",
+      "asxPathDate": "2026-02-27",
+      "citedBy": [
+        "https://asxbiotech.com/companies/som/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260227/pdf/06wv6gjpznpp56.pdf",
+      "asxPathDate": "2026-02-27",
+      "citedBy": [
+        "https://asxbiotech.com/companies/som/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260227/pdf/06wv686q8cgbr1.pdf",
+      "asxPathDate": "2026-02-27",
+      "citedBy": [
+        "https://asxbiotech.com/companies/som/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20251127/pdf/06sll0lx65s4h0.pdf",
+      "asxPathDate": "2025-11-27",
+      "citedBy": [
+        "https://asxbiotech.com/companies/som/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20251030/pdf/06r823t8z1w6h0.pdf",
+      "asxPathDate": "2025-10-30",
+      "citedBy": [
+        "https://asxbiotech.com/companies/som/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250828/pdf/06ngy8lgdbqbzy.pdf",
+      "asxPathDate": "2025-08-28",
+      "citedBy": [
+        "https://asxbiotech.com/companies/som/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250828/pdf/06ngxb1gm8d0wc.pdf",
+      "asxPathDate": "2025-08-28",
+      "citedBy": [
+        "https://asxbiotech.com/companies/som/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250828/pdf/06ngx5sm27b63l.pdf",
+      "asxPathDate": "2025-08-28",
+      "citedBy": [
+        "https://asxbiotech.com/companies/som/",
+        "https://asxbiotech.com/company-research/som/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20240828/pdf/0674d0682xlf1r.pdf",
+      "asxPathDate": "2024-08-28",
+      "citedBy": [
+        "https://asxbiotech.com/companies/som/"
+      ]
+    }
+  ]
+}

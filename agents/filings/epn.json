@@ -1,0 +1,29 @@
+{
+  "ticker": "EPN",
+  "company": "EPSILON HEALTHCARE LIMITED",
+  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "filings": [
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261030/pdf/07617993q0dvm8.pdf",
+      "asxPathDate": "2026-10-30",
+      "citedBy": [
+        "https://asxbiotech.com/companies/epn/",
+        "https://asxbiotech.com/company-research/epn/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260925/pdf/074hr5vhkhv5jb.pdf",
+      "asxPathDate": "2026-09-25",
+      "citedBy": [
+        "https://asxbiotech.com/companies/epn/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260730/pdf/07275jp9csxpy0.pdf",
+      "asxPathDate": "2026-07-30",
+      "citedBy": [
+        "https://asxbiotech.com/companies/epn/"
+      ]
+    }
+  ]
+}

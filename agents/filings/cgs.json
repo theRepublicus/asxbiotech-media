@@ -1,0 +1,150 @@
+{
+  "ticker": "CGS",
+  "company": "Cogstate",
+  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "filings": [
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261029/pdf/075yx3yz84kgrt.pdf",
+      "asxPathDate": "2026-10-29",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cgs/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261027/pdf/075tdffqlqxy4d.pdf",
+      "asxPathDate": "2026-10-27",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cgs/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261012/pdf/075646kvlqvh1t.pdf",
+      "asxPathDate": "2026-10-12",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cgs/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260820/pdf/072zh9y6hyx305.pdf",
+      "asxPathDate": "2026-08-20",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cgs/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260818/pdf/072vwng814dh1v.pdf",
+      "asxPathDate": "2026-08-18",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cgs/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260818/pdf/072vvqt4lj74ny.pdf",
+      "asxPathDate": "2026-08-18",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cgs/",
+        "https://asxbiotech.com/company-research/cgs/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260818/pdf/072vvjcvtywvmk.pdf",
+      "asxPathDate": "2026-08-18",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cgs/",
+        "https://asxbiotech.com/company-research/cgs/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260818/pdf/072vv7y6qj467j.pdf",
+      "asxPathDate": "2026-08-18",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cgs/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260708/pdf/071hb6dzn3rw8z.pdf",
+      "asxPathDate": "2026-07-08",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cgs/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260703/pdf/071bmh4hq456c5.pdf",
+      "asxPathDate": "2026-07-03",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cgs/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260408/pdf/06y7hvf4s7ztb5.pdf",
+      "asxPathDate": "2026-04-08",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cgs/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260219/pdf/06wgr866x8n24b.pdf",
+      "asxPathDate": "2026-02-19",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cgs/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260219/pdf/06wgr638bz08f5.pdf",
+      "asxPathDate": "2026-02-19",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cgs/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260219/pdf/06wgr1xdh1zg08.pdf",
+      "asxPathDate": "2026-02-19",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cgs/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260122/pdf/06vgwttdpgb767.pdf",
+      "asxPathDate": "2026-01-22",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cgs/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20251210/pdf/06t4zz0hy91d3j.pdf",
+      "asxPathDate": "2025-12-10",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cgs/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20251016/pdf/06qlwp3tm23z28.pdf",
+      "asxPathDate": "2025-10-16",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cgs/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250822/pdf/06n5q0yp7j5rv0.pdf",
+      "asxPathDate": "2025-08-22",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cgs/",
+        "https://asxbiotech.com/company-research/cgs/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250624/pdf/06l147yzs133bq.pdf",
+      "asxPathDate": "2025-06-24",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cgs/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20240822/pdf/066wsdcgvf5zg7.pdf",
+      "asxPathDate": "2024-08-22",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cgs/"
+      ]
+    }
+  ]
+}

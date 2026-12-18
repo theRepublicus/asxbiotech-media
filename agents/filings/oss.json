@@ -1,0 +1,30 @@
+{
+  "ticker": "OSS",
+  "company": "OCEAN SCIENCES LTD",
+  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "filings": [
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261030/pdf/076236lmvgmcf0.pdf",
+      "asxPathDate": "2026-10-30",
+      "citedBy": [
+        "https://asxbiotech.com/companies/oss/",
+        "https://asxbiotech.com/company-research/oss/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260731/pdf/072984lflhs7vg.pdf",
+      "asxPathDate": "2026-07-31",
+      "citedBy": [
+        "https://asxbiotech.com/companies/oss/",
+        "https://asxbiotech.com/company-research/oss/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260507/pdf/06zchbky25xnx7.pdf",
+      "asxPathDate": "2026-05-07",
+      "citedBy": [
+        "https://asxbiotech.com/companies/oss/"
+      ]
+    }
+  ]
+}

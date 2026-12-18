@@ -1,0 +1,45 @@
+{
+  "ticker": "MEM",
+  "company": "MEMPHASYS LIMITED",
+  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "filings": [
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261215/pdf/077vnvr6by332k.pdf",
+      "asxPathDate": "2026-12-15",
+      "citedBy": [
+        "https://asxbiotech.com/companies/mem/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261209/pdf/077n25gpfmtn5g.pdf",
+      "asxPathDate": "2026-12-09",
+      "citedBy": [
+        "https://asxbiotech.com/companies/mem/",
+        "https://asxbiotech.com/company-research/mem/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261013/pdf/0757scxnh319yp.pdf",
+      "asxPathDate": "2026-10-13",
+      "citedBy": [
+        "https://asxbiotech.com/companies/mem/",
+        "https://asxbiotech.com/company-research/mem/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260716/pdf/071rpv0wb2fqqv.pdf",
+      "asxPathDate": "2026-07-16",
+      "citedBy": [
+        "https://asxbiotech.com/companies/mem/",
+        "https://asxbiotech.com/company-research/mem/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260417/pdf/06yl7ch1mg5c74.pdf",
+      "asxPathDate": "2026-04-17",
+      "citedBy": [
+        "https://asxbiotech.com/companies/mem/"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "ticker": "CYC",
+  "company": "Cyclopharm",
+  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "filings": [
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261208/pdf/077mcb7pqfpfz2.pdf",
+      "asxPathDate": "2026-12-08",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cyc/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261125/pdf/077247ynjjjtcb.pdf",
+      "asxPathDate": "2026-11-25",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cyc/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261124/pdf/076z0yyjrgvp0n.pdf",
+      "asxPathDate": "2026-11-24",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cyc/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261029/pdf/075yqyj53ww69c.pdf",
+      "asxPathDate": "2026-10-29",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cyc/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261012/pdf/0756k8n09nl6yj.pdf",
+      "asxPathDate": "2026-10-12",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cyc/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261007/pdf/0750qz91tynnmj.pdf",
+      "asxPathDate": "2026-10-07",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cyc/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260824/pdf/073390qwy34w7k.pdf",
+      "asxPathDate": "2026-08-24",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cyc/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260824/pdf/07338ymcb7gyhb.pdf",
+      "asxPathDate": "2026-08-24",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cyc/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260729/pdf/07250m8x8b444h.pdf",
+      "asxPathDate": "2026-07-29",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cyc/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260715/pdf/071qghs58h01bt.pdf",
+      "asxPathDate": "2026-07-15",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cyc/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260702/pdf/07190xctc64f4p.pdf",
+      "asxPathDate": "2026-07-02",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cyc/",
+        "https://asxbiotech.com/company-research/cyc/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260625/pdf/0710k4vcxmbgcg.pdf",
+      "asxPathDate": "2026-06-25",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cyc/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260504/pdf/06z6cg1kdm32hk.pdf",
+      "asxPathDate": "2026-05-04",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cyc/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260422/pdf/06yqs15swksn0n.pdf",
+      "asxPathDate": "2026-04-22",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cyc/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260331/pdf/06xzmst19rrsn2.pdf",
+      "asxPathDate": "2026-03-31",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cyc/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260327/pdf/06xws3prftry22.pdf",
+      "asxPathDate": "2026-03-27",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cyc/",
+        "https://asxbiotech.com/company-research/cyc/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260324/pdf/06xqwsgnkmb57j.pdf",
+      "asxPathDate": "2026-03-24",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cyc/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260323/pdf/06xprx4f1z1jhg.pdf",
+      "asxPathDate": "2026-03-23",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cyc/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260225/pdf/06wrft8plnxq7j.pdf",
+      "asxPathDate": "2026-02-25",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cyc/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260219/pdf/06whhxdm63ny1y.pdf",
+      "asxPathDate": "2026-02-19",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cyc/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260218/pdf/06wfwxm7wns08f.pdf",
+      "asxPathDate": "2026-02-18",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cyc/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260202/pdf/06vvlpdp1qnk41.pdf",
+      "asxPathDate": "2026-02-02",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cyc/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260129/pdf/06vp7pmc6zd1p1.pdf",
+      "asxPathDate": "2026-01-29",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cyc/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260127/pdf/06vlh78w7356j3.pdf",
+      "asxPathDate": "2026-01-27",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cyc/"
+      ]
+    }
+  ]
+}

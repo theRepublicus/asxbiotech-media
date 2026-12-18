@@ -1,0 +1,136 @@
+{
+  "ticker": "NUZ",
+  "company": "Neurizon Therapeutics",
+  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "filings": [
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261211/pdf/077qwdsvmd1c0s.pdf",
+      "asxPathDate": "2026-12-11",
+      "citedBy": [
+        "https://asxbiotech.com/companies/nuz/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261130/pdf/0777rrtjz5q678.pdf",
+      "asxPathDate": "2026-11-30",
+      "citedBy": [
+        "https://asxbiotech.com/companies/nuz/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261116/pdf/076mf56yr3nd6j.pdf",
+      "asxPathDate": "2026-11-16",
+      "citedBy": [
+        "https://asxbiotech.com/companies/nuz/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261113/pdf/076kk1znxf8yy7.pdf",
+      "asxPathDate": "2026-11-13",
+      "citedBy": [
+        "https://asxbiotech.com/companies/nuz/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261111/pdf/076gxrjvhntmk0.pdf",
+      "asxPathDate": "2026-11-11",
+      "citedBy": [
+        "https://asxbiotech.com/companies/nuz/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261102/pdf/076443wsvwq2p5.pdf",
+      "asxPathDate": "2026-11-02",
+      "citedBy": [
+        "https://asxbiotech.com/companies/nuz/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261102/pdf/07643bh23g0nvx.pdf",
+      "asxPathDate": "2026-11-02",
+      "citedBy": [
+        "https://asxbiotech.com/companies/nuz/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261029/pdf/075yfq5mb34c8r.pdf",
+      "asxPathDate": "2026-10-29",
+      "citedBy": [
+        "https://asxbiotech.com/companies/nuz/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261028/pdf/075wkwkcr6tdlb.pdf",
+      "asxPathDate": "2026-10-28",
+      "citedBy": [
+        "https://asxbiotech.com/companies/nuz/",
+        "https://asxbiotech.com/company-research/nuz/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261006/pdf/074zjxynqbt5zq.pdf",
+      "asxPathDate": "2026-10-06",
+      "citedBy": [
+        "https://asxbiotech.com/companies/nuz/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260910/pdf/073ygtd40sq3rg.pdf",
+      "asxPathDate": "2026-09-10",
+      "citedBy": [
+        "https://asxbiotech.com/companies/nuz/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260909/pdf/073x1dqw27rzm9.pdf",
+      "asxPathDate": "2026-09-09",
+      "citedBy": [
+        "https://asxbiotech.com/companies/nuz/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260907/pdf/073sr6kt3p5qby.pdf",
+      "asxPathDate": "2026-09-07",
+      "citedBy": [
+        "https://asxbiotech.com/companies/nuz/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260825/pdf/07364449qmqfb2.pdf",
+      "asxPathDate": "2026-08-25",
+      "citedBy": [
+        "https://asxbiotech.com/companies/nuz/",
+        "https://asxbiotech.com/company-research/nuz/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260731/pdf/072993jl7nc9rx.pdf",
+      "asxPathDate": "2026-07-31",
+      "citedBy": [
+        "https://asxbiotech.com/companies/nuz/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260513/pdf/06zjtw2g2frmp4.pdf",
+      "asxPathDate": "2026-05-13",
+      "citedBy": [
+        "https://asxbiotech.com/companies/nuz/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250826/pdf/06nbsr5kvmcyqw.pdf",
+      "asxPathDate": "2025-08-26",
+      "citedBy": [
+        "https://asxbiotech.com/companies/nuz/",
+        "https://asxbiotech.com/company-research/nuz/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20240830/pdf/067bjzg3xb3pf1.pdf",
+      "asxPathDate": "2024-08-30",
+      "citedBy": [
+        "https://asxbiotech.com/companies/nuz/"
+      ]
+    }
+  ]
+}

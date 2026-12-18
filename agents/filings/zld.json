@@ -1,0 +1,131 @@
+{
+  "ticker": "ZLD",
+  "company": "Zelira Therapeutics",
+  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "filings": [
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261030/pdf/0761d3zznhklz5.pdf",
+      "asxPathDate": "2026-10-30",
+      "citedBy": [
+        "https://asxbiotech.com/companies/zld/",
+        "https://asxbiotech.com/company-research/zld/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261016/pdf/075f5pnch7qkw0.pdf",
+      "asxPathDate": "2026-10-16",
+      "citedBy": [
+        "https://asxbiotech.com/companies/zld/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260824/pdf/0733yx14891c1p.pdf",
+      "asxPathDate": "2026-08-24",
+      "citedBy": [
+        "https://asxbiotech.com/companies/zld/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260730/pdf/07270cn9hxft85.pdf",
+      "asxPathDate": "2026-07-30",
+      "citedBy": [
+        "https://asxbiotech.com/companies/zld/",
+        "https://asxbiotech.com/company-research/zld/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260710/pdf/071ll17cbg3cpx.pdf",
+      "asxPathDate": "2026-07-10",
+      "citedBy": [
+        "https://asxbiotech.com/companies/zld/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260429/pdf/06yzx3k5lhpg00.pdf",
+      "asxPathDate": "2026-04-29",
+      "citedBy": [
+        "https://asxbiotech.com/companies/zld/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260302/pdf/06wymw1chz2plm.pdf",
+      "asxPathDate": "2026-03-02",
+      "citedBy": [
+        "https://asxbiotech.com/companies/zld/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260129/pdf/06vpk9z41ql23m.pdf",
+      "asxPathDate": "2026-01-29",
+      "citedBy": [
+        "https://asxbiotech.com/companies/zld/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260116/pdf/06vb071nv440xh.pdf",
+      "asxPathDate": "2026-01-16",
+      "citedBy": [
+        "https://asxbiotech.com/companies/zld/",
+        "https://asxbiotech.com/company-research/zld/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20251125/pdf/06sgvdpmz4368m.pdf",
+      "asxPathDate": "2025-11-25",
+      "citedBy": [
+        "https://asxbiotech.com/companies/zld/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20251027/pdf/06r2tkgyv594z0.pdf",
+      "asxPathDate": "2025-10-27",
+      "citedBy": [
+        "https://asxbiotech.com/companies/zld/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250926/pdf/06pqjty14n1jyg.pdf",
+      "asxPathDate": "2025-09-26",
+      "citedBy": [
+        "https://asxbiotech.com/companies/zld/",
+        "https://asxbiotech.com/company-research/zld/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250829/pdf/06nlcccxj3zckx.pdf",
+      "asxPathDate": "2025-08-29",
+      "citedBy": [
+        "https://asxbiotech.com/companies/zld/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250724/pdf/06m3980gq0vqvp.pdf",
+      "asxPathDate": "2025-07-24",
+      "citedBy": [
+        "https://asxbiotech.com/companies/zld/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250130/pdf/06dzlp2yyp624l.pdf",
+      "asxPathDate": "2025-01-30",
+      "citedBy": [
+        "https://asxbiotech.com/companies/zld/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20240828/pdf/06759508n0lb5s.pdf",
+      "asxPathDate": "2024-08-28",
+      "citedBy": [
+        "https://asxbiotech.com/companies/zld/",
+        "https://asxbiotech.com/company-research/zld/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20230831/pdf/05tc5pzv0czy84.pdf",
+      "asxPathDate": "2023-08-31",
+      "citedBy": [
+        "https://asxbiotech.com/companies/zld/"
+      ]
+    }
+  ]
+}

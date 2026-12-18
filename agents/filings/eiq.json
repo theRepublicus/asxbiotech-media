@@ -1,0 +1,166 @@
+{
+  "ticker": "EIQ",
+  "company": "Echo IQ",
+  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "filings": [
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261123/pdf/076xj07txygfzj.pdf",
+      "asxPathDate": "2026-11-23",
+      "citedBy": [
+        "https://asxbiotech.com/companies/eiq/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261119/pdf/076t59sgfhknm0.pdf",
+      "asxPathDate": "2026-11-19",
+      "citedBy": [
+        "https://asxbiotech.com/companies/eiq/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261119/pdf/076spppmbhvq00.pdf",
+      "asxPathDate": "2026-11-19",
+      "citedBy": [
+        "https://asxbiotech.com/companies/eiq/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261119/pdf/076sn6lyhqp479.pdf",
+      "asxPathDate": "2026-11-19",
+      "citedBy": [
+        "https://asxbiotech.com/companies/eiq/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261117/pdf/076pm3hfd64dgd.pdf",
+      "asxPathDate": "2026-11-17",
+      "citedBy": [
+        "https://asxbiotech.com/companies/eiq/",
+        "https://asxbiotech.com/company-research/eiq/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261026/pdf/075rh4w2nf0yd9.pdf",
+      "asxPathDate": "2026-10-26",
+      "citedBy": [
+        "https://asxbiotech.com/companies/eiq/",
+        "https://asxbiotech.com/company-research/eiq/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261012/pdf/0756g5dcfcg4ym.pdf",
+      "asxPathDate": "2026-10-12",
+      "citedBy": [
+        "https://asxbiotech.com/companies/eiq/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260917/pdf/074615rnk3qgnz.pdf",
+      "asxPathDate": "2026-09-17",
+      "citedBy": [
+        "https://asxbiotech.com/companies/eiq/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260908/pdf/073w1vm96np9kz.pdf",
+      "asxPathDate": "2026-09-08",
+      "citedBy": [
+        "https://asxbiotech.com/companies/eiq/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260907/pdf/073t2dt4s89v5b.pdf",
+      "asxPathDate": "2026-09-07",
+      "citedBy": [
+        "https://asxbiotech.com/companies/eiq/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260907/pdf/073t0x0xr6196g.pdf",
+      "asxPathDate": "2026-09-07",
+      "citedBy": [
+        "https://asxbiotech.com/companies/eiq/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260901/pdf/073k9n4dtptk51.pdf",
+      "asxPathDate": "2026-09-01",
+      "citedBy": [
+        "https://asxbiotech.com/companies/eiq/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260828/pdf/073dq389ky31nj.pdf",
+      "asxPathDate": "2026-08-28",
+      "citedBy": [
+        "https://asxbiotech.com/companies/eiq/",
+        "https://asxbiotech.com/company-research/eiq/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260828/pdf/073dpq7hl0ry3j.pdf",
+      "asxPathDate": "2026-08-28",
+      "citedBy": [
+        "https://asxbiotech.com/companies/eiq/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260727/pdf/0722n2d14bmv01.pdf",
+      "asxPathDate": "2026-07-27",
+      "citedBy": [
+        "https://asxbiotech.com/companies/eiq/",
+        "https://asxbiotech.com/company-research/eiq/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260702/pdf/0718pfhhpkjf5x.pdf",
+      "asxPathDate": "2026-07-02",
+      "citedBy": [
+        "https://asxbiotech.com/companies/eiq/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260701/pdf/07170x3zbnyqwv.pdf",
+      "asxPathDate": "2026-07-01",
+      "citedBy": [
+        "https://asxbiotech.com/companies/eiq/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260625/pdf/070zqvs6lwttpp.pdf",
+      "asxPathDate": "2026-06-25",
+      "citedBy": [
+        "https://asxbiotech.com/companies/eiq/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260430/pdf/06z0tbqyq3cjhn.pdf",
+      "asxPathDate": "2026-04-30",
+      "citedBy": [
+        "https://asxbiotech.com/companies/eiq/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260123/pdf/06vjg6sqzqv95x.pdf",
+      "asxPathDate": "2026-01-23",
+      "citedBy": [
+        "https://asxbiotech.com/companies/eiq/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250925/pdf/06ppktqtnjn7n0.pdf",
+      "asxPathDate": "2025-09-25",
+      "citedBy": [
+        "https://asxbiotech.com/companies/eiq/",
+        "https://asxbiotech.com/company-research/eiq/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250701/pdf/06l9z3w9dg65y0.pdf",
+      "asxPathDate": "2025-07-01",
+      "citedBy": [
+        "https://asxbiotech.com/companies/eiq/"
+      ]
+    }
+  ]
+}

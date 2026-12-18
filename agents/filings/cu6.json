@@ -1,0 +1,292 @@
+{
+  "ticker": "CU6",
+  "company": "Clarity Pharmaceuticals",
+  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "filings": [
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261202/pdf/077cyb0jmc9hrk.pdf",
+      "asxPathDate": "2026-12-02",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cu6/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261202/pdf/077cj88jlrklk0.pdf",
+      "asxPathDate": "2026-12-02",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cu6/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261201/pdf/0779s045gb8y62.pdf",
+      "asxPathDate": "2026-12-01",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cu6/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261125/pdf/0771610vtrnff0.pdf",
+      "asxPathDate": "2026-11-25",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cu6/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261125/pdf/0771408z01jdpf.pdf",
+      "asxPathDate": "2026-11-25",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cu6/",
+        "https://asxbiotech.com/company-research/cu6/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261119/pdf/076s8cdbb8db0l.pdf",
+      "asxPathDate": "2026-11-19",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cu6/",
+        "https://asxbiotech.com/company-research/cu6/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261112/pdf/076j7l21cb6syq.pdf",
+      "asxPathDate": "2026-11-12",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cu6/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261111/pdf/076gvd866jvpv6.pdf",
+      "asxPathDate": "2026-11-11",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cu6/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261111/pdf/076gt3rw119rm5.pdf",
+      "asxPathDate": "2026-11-11",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cu6/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261030/pdf/0761tsnzbk6sgg.pdf",
+      "asxPathDate": "2026-10-30",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cu6/",
+        "https://asxbiotech.com/company-research/cu6/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261027/pdf/075tm0qd756xz4.pdf",
+      "asxPathDate": "2026-10-27",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cu6/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261008/pdf/0752tmsf2l9qbm.pdf",
+      "asxPathDate": "2026-10-08",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cu6/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260930/pdf/074r4rs6j4f8rf.pdf",
+      "asxPathDate": "2026-09-30",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cu6/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260827/pdf/073bcngdky59k8.pdf",
+      "asxPathDate": "2026-08-27",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cu6/",
+        "https://asxbiotech.com/company-research/cu6/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260806/pdf/072h2kvyblks03.pdf",
+      "asxPathDate": "2026-08-06",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cu6/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260805/pdf/072frslrhh1b28.pdf",
+      "asxPathDate": "2026-08-05",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cu6/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260618/pdf/070s2k8419sj5r.pdf",
+      "asxPathDate": "2026-06-18",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cu6/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260514/pdf/06zl44p3zlqlr7.pdf",
+      "asxPathDate": "2026-05-14",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cu6/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260414/pdf/06yg127rxk941f.pdf",
+      "asxPathDate": "2026-04-14",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cu6/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260325/pdf/06xscqkkc2qfl3.pdf",
+      "asxPathDate": "2026-03-25",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cu6/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260212/pdf/06w7sstlr0f8x7.pdf",
+      "asxPathDate": "2026-02-12",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cu6/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20251105/pdf/06rj7072zbg6bm.pdf",
+      "asxPathDate": "2025-11-05",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cu6/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20251104/pdf/06rht5ptdlznh3.pdf",
+      "asxPathDate": "2025-11-04",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cu6/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20251008/pdf/06q7xt159gwcd9.pdf",
+      "asxPathDate": "2025-10-08",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cu6/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250905/pdf/06nw5ypmcx6tck.pdf",
+      "asxPathDate": "2025-09-05",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cu6/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250902/pdf/06nq69kn7z2bhx.pdf",
+      "asxPathDate": "2025-09-02",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cu6/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250828/pdf/06nht4by8r6fh6.pdf",
+      "asxPathDate": "2025-08-28",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cu6/",
+        "https://asxbiotech.com/company-research/cu6/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250808/pdf/06mnnl6nng5qpt.pdf",
+      "asxPathDate": "2025-08-08",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cu6/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250724/pdf/06m2qp2cwc9h4w.pdf",
+      "asxPathDate": "2025-07-24",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cu6/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250701/pdf/06l9f5rgg5tknr.pdf",
+      "asxPathDate": "2025-07-01",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cu6/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250613/pdf/06kq2t8kzz5g73.pdf",
+      "asxPathDate": "2025-06-13",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cu6/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250502/pdf/06jb3ybrhrm620.pdf",
+      "asxPathDate": "2025-05-02",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cu6/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250422/pdf/06hygxkgzwq41k.pdf",
+      "asxPathDate": "2025-04-22",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cu6/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20240930/pdf/068j43c7czdw6t.pdf",
+      "asxPathDate": "2024-09-30",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cu6/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20240823/pdf/066yx4f4sxzrgt.pdf",
+      "asxPathDate": "2024-08-23",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cu6/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20240415/pdf/062jjw9nsdvgr7.pdf",
+      "asxPathDate": "2024-04-15",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cu6/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20240415/pdf/062hwgvvj3rmt8.pdf",
+      "asxPathDate": "2024-04-15",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cu6/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20230929/pdf/05vgsrgx55whh1.pdf",
+      "asxPathDate": "2023-09-29",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cu6/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20230906/pdf/05tl589r8l2t0g.pdf",
+      "asxPathDate": "2023-09-06",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cu6/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20220915/pdf/45f3xnxq4n6m0l.pdf",
+      "asxPathDate": "2022-09-15",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cu6/"
+      ]
+    }
+  ]
+}

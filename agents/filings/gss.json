@@ -1,0 +1,46 @@
+{
+  "ticker": "GSS",
+  "company": "GENETIC SIGNATURES LIMITED",
+  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "filings": [
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261118/pdf/076qwpgdxx6zbc.pdf",
+      "asxPathDate": "2026-11-18",
+      "citedBy": [
+        "https://asxbiotech.com/companies/gss/",
+        "https://asxbiotech.com/company-research/gss/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261008/pdf/075307199c6bkp.pdf",
+      "asxPathDate": "2026-10-08",
+      "citedBy": [
+        "https://asxbiotech.com/companies/gss/",
+        "https://asxbiotech.com/company-research/gss/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260922/pdf/074c69tx34knzq.pdf",
+      "asxPathDate": "2026-09-22",
+      "citedBy": [
+        "https://asxbiotech.com/companies/gss/",
+        "https://asxbiotech.com/company-research/gss/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260723/pdf/071zr10n2dqg3l.pdf",
+      "asxPathDate": "2026-07-23",
+      "citedBy": [
+        "https://asxbiotech.com/companies/gss/",
+        "https://asxbiotech.com/company-research/gss/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260429/pdf/06yz2thj1k6yq4.pdf",
+      "asxPathDate": "2026-04-29",
+      "citedBy": [
+        "https://asxbiotech.com/companies/gss/"
+      ]
+    }
+  ]
+}

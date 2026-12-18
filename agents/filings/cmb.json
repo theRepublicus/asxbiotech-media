@@ -1,0 +1,37 @@
+{
+  "ticker": "CMB",
+  "company": "CAMBIUM BIO LIMITED",
+  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "filings": [
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261125/pdf/0771bxw9hfljm5.pdf",
+      "asxPathDate": "2026-11-25",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cmb/",
+        "https://asxbiotech.com/company-research/cmb/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261028/pdf/075xkc3pzjt97b.pdf",
+      "asxPathDate": "2026-10-28",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cmb/",
+        "https://asxbiotech.com/company-research/cmb/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260730/pdf/0726m1nj49prdd.pdf",
+      "asxPathDate": "2026-07-30",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cmb/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260428/pdf/06yxmzg4d9k82l.pdf",
+      "asxPathDate": "2026-04-28",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cmb/"
+      ]
+    }
+  ]
+}

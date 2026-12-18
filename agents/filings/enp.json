@@ -1,0 +1,30 @@
+{
+  "ticker": "ENP",
+  "company": "ENTROPY NEURODYNAMICS LIMITED",
+  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "filings": [
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261210/pdf/077pdy76y15l1c.pdf",
+      "asxPathDate": "2026-12-10",
+      "citedBy": [
+        "https://asxbiotech.com/companies/enp/",
+        "https://asxbiotech.com/company-research/enp/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261028/pdf/075w5pd3kvncpr.pdf",
+      "asxPathDate": "2026-10-28",
+      "citedBy": [
+        "https://asxbiotech.com/companies/enp/",
+        "https://asxbiotech.com/company-research/enp/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260722/pdf/071y077yhb32gr.pdf",
+      "asxPathDate": "2026-07-22",
+      "citedBy": [
+        "https://asxbiotech.com/companies/enp/"
+      ]
+    }
+  ]
+}

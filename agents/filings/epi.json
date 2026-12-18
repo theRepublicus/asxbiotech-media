@@ -1,0 +1,144 @@
+{
+  "ticker": "EPI",
+  "company": "Epiminder",
+  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "filings": [
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261203/pdf/077f81fd93qqty.pdf",
+      "asxPathDate": "2026-12-03",
+      "citedBy": [
+        "https://asxbiotech.com/companies/epi/",
+        "https://asxbiotech.com/company-research/epi/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261117/pdf/076p3n5mt462q7.pdf",
+      "asxPathDate": "2026-11-17",
+      "citedBy": [
+        "https://asxbiotech.com/companies/epi/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261106/pdf/0769mzvpt6rmf6.pdf",
+      "asxPathDate": "2026-11-06",
+      "citedBy": [
+        "https://asxbiotech.com/companies/epi/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261030/pdf/07616hn0ctcnz0.pdf",
+      "asxPathDate": "2026-10-30",
+      "citedBy": [
+        "https://asxbiotech.com/companies/epi/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261030/pdf/0760x8v5p3w96t.pdf",
+      "asxPathDate": "2026-10-30",
+      "citedBy": [
+        "https://asxbiotech.com/companies/epi/",
+        "https://asxbiotech.com/company-research/epi/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261028/pdf/075wd5rq530c8b.pdf",
+      "asxPathDate": "2026-10-28",
+      "citedBy": [
+        "https://asxbiotech.com/companies/epi/",
+        "https://asxbiotech.com/company-research/epi/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261015/pdf/075c0f9c6r4ql3.pdf",
+      "asxPathDate": "2026-10-15",
+      "citedBy": [
+        "https://asxbiotech.com/companies/epi/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261002/pdf/074vx5dfp90jnr.pdf",
+      "asxPathDate": "2026-10-02",
+      "citedBy": [
+        "https://asxbiotech.com/companies/epi/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260917/pdf/0745z6xv4d7g29.pdf",
+      "asxPathDate": "2026-09-17",
+      "citedBy": [
+        "https://asxbiotech.com/companies/epi/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260904/pdf/073qf62npz3nwp.pdf",
+      "asxPathDate": "2026-09-04",
+      "citedBy": [
+        "https://asxbiotech.com/companies/epi/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260826/pdf/07377xbw7gdx0s.pdf",
+      "asxPathDate": "2026-08-26",
+      "citedBy": [
+        "https://asxbiotech.com/companies/epi/",
+        "https://asxbiotech.com/company-research/epi/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260820/pdf/072zwjkbffmwh2.pdf",
+      "asxPathDate": "2026-08-20",
+      "citedBy": [
+        "https://asxbiotech.com/companies/epi/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260812/pdf/072p1shx82jqz0.pdf",
+      "asxPathDate": "2026-08-12",
+      "citedBy": [
+        "https://asxbiotech.com/companies/epi/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260730/pdf/0726jsg5jcm7nh.pdf",
+      "asxPathDate": "2026-07-30",
+      "citedBy": [
+        "https://asxbiotech.com/companies/epi/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260730/pdf/0726hjxfxpdxt9.pdf",
+      "asxPathDate": "2026-07-30",
+      "citedBy": [
+        "https://asxbiotech.com/companies/epi/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260716/pdf/071rqrztsd57lt.pdf",
+      "asxPathDate": "2026-07-16",
+      "citedBy": [
+        "https://asxbiotech.com/companies/epi/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260601/pdf/07055qdzyjhyh0.pdf",
+      "asxPathDate": "2026-06-01",
+      "citedBy": [
+        "https://asxbiotech.com/companies/epi/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260518/pdf/06zpgwdrs9sn8q.pdf",
+      "asxPathDate": "2026-05-18",
+      "citedBy": [
+        "https://asxbiotech.com/companies/epi/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20251127/pdf/06smgc07qtdjls.pdf",
+      "asxPathDate": "2025-11-27",
+      "citedBy": [
+        "https://asxbiotech.com/companies/epi/"
+      ]
+    }
+  ]
+}

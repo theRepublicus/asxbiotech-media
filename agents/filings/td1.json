@@ -1,0 +1,129 @@
+{
+  "ticker": "TD1",
+  "company": "TALi Digital",
+  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "filings": [
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261203/pdf/077f88kmnz65nn.pdf",
+      "asxPathDate": "2026-12-03",
+      "citedBy": [
+        "https://asxbiotech.com/companies/td1/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261030/pdf/0760g853wwfs3d.pdf",
+      "asxPathDate": "2026-10-30",
+      "citedBy": [
+        "https://asxbiotech.com/companies/td1/",
+        "https://asxbiotech.com/company-research/td1/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261027/pdf/075ttspnth18rw.pdf",
+      "asxPathDate": "2026-10-27",
+      "citedBy": [
+        "https://asxbiotech.com/companies/td1/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261007/pdf/0750y56lhh3r31.pdf",
+      "asxPathDate": "2026-10-07",
+      "citedBy": [
+        "https://asxbiotech.com/companies/td1/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260901/pdf/073l10smb66ccs.pdf",
+      "asxPathDate": "2026-09-01",
+      "citedBy": [
+        "https://asxbiotech.com/companies/td1/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260826/pdf/0737lqmxn341n4.pdf",
+      "asxPathDate": "2026-08-26",
+      "citedBy": [
+        "https://asxbiotech.com/companies/td1/",
+        "https://asxbiotech.com/company-research/td1/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260824/pdf/0733n7hn4fbxth.pdf",
+      "asxPathDate": "2026-08-24",
+      "citedBy": [
+        "https://asxbiotech.com/companies/td1/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260820/pdf/072z9hx2w0ckj0.pdf",
+      "asxPathDate": "2026-08-20",
+      "citedBy": [
+        "https://asxbiotech.com/companies/td1/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260730/pdf/0727fpgfl44zbm.pdf",
+      "asxPathDate": "2026-07-30",
+      "citedBy": [
+        "https://asxbiotech.com/companies/td1/",
+        "https://asxbiotech.com/company-research/td1/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260723/pdf/071zhzx6q4y53l.pdf",
+      "asxPathDate": "2026-07-23",
+      "citedBy": [
+        "https://asxbiotech.com/companies/td1/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260622/pdf/070wgq4k4r9432.pdf",
+      "asxPathDate": "2026-06-22",
+      "citedBy": [
+        "https://asxbiotech.com/companies/td1/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260428/pdf/06yxfgs9l9mq8v.pdf",
+      "asxPathDate": "2026-04-28",
+      "citedBy": [
+        "https://asxbiotech.com/companies/td1/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260219/pdf/06whbqz69ytqd6.pdf",
+      "asxPathDate": "2026-02-19",
+      "citedBy": [
+        "https://asxbiotech.com/companies/td1/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260219/pdf/06whb7w88nwzws.pdf",
+      "asxPathDate": "2026-02-19",
+      "citedBy": [
+        "https://asxbiotech.com/companies/td1/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250131/pdf/06f12v2gtg7ww4.pdf",
+      "asxPathDate": "2025-01-31",
+      "citedBy": [
+        "https://asxbiotech.com/companies/td1/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20240819/pdf/066rwxmnsy7x56.pdf",
+      "asxPathDate": "2024-08-19",
+      "citedBy": [
+        "https://asxbiotech.com/companies/td1/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20230224/pdf/45m05hmxltlw88.pdf",
+      "asxPathDate": "2023-02-24",
+      "citedBy": [
+        "https://asxbiotech.com/companies/td1/"
+      ]
+    }
+  ]
+}

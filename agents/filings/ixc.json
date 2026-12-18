@@ -1,0 +1,37 @@
+{
+  "ticker": "IXC",
+  "company": "INVEX THERAPEUTICS LTD",
+  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "filings": [
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261030/pdf/0761bwyylj2b1s.pdf",
+      "asxPathDate": "2026-10-30",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ixc/",
+        "https://asxbiotech.com/company-research/ixc/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261026/pdf/075s0fkyzv9wn3.pdf",
+      "asxPathDate": "2026-10-26",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ixc/",
+        "https://asxbiotech.com/company-research/ixc/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260723/pdf/071zzwsbjhlwq3.pdf",
+      "asxPathDate": "2026-07-23",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ixc/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260424/pdf/06ytwgrgjsf8pq.pdf",
+      "asxPathDate": "2026-04-24",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ixc/"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "ticker": "CYP",
+  "company": "CYNATA THERAPEUTICS LIMITED",
+  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "filings": [
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261027/pdf/075ts9g6hvpq55.pdf",
+      "asxPathDate": "2026-10-27",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cyp/",
+        "https://asxbiotech.com/company-research/cyp/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260831/pdf/073hjt4rvl1zv5.pdf",
+      "asxPathDate": "2026-08-31",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cyp/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260730/pdf/07270j986w0198.pdf",
+      "asxPathDate": "2026-07-30",
+      "citedBy": [
+        "https://asxbiotech.com/companies/cyp/"
+      ]
+    }
+  ]
+}

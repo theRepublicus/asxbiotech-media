@@ -1,0 +1,29 @@
+{
+  "ticker": "ANR",
+  "company": "ANATARA LIFESCIENCES LTD",
+  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "filings": [
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261013/pdf/07582jfp0yndtg.pdf",
+      "asxPathDate": "2026-10-13",
+      "citedBy": [
+        "https://asxbiotech.com/companies/anr/",
+        "https://asxbiotech.com/company-research/anr/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260731/pdf/0729j1pkyhpkj0.pdf",
+      "asxPathDate": "2026-07-31",
+      "citedBy": [
+        "https://asxbiotech.com/companies/anr/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260429/pdf/06z0cjrfgz3vnj.pdf",
+      "asxPathDate": "2026-04-29",
+      "citedBy": [
+        "https://asxbiotech.com/companies/anr/"
+      ]
+    }
+  ]
+}

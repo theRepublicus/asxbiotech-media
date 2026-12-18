@@ -1,0 +1,38 @@
+{
+  "ticker": "RAD",
+  "company": "RADIOPHARM THERANOSTICS LIMITED",
+  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "filings": [
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261216/pdf/077xln8xlf0qpg.pdf",
+      "asxPathDate": "2026-12-16",
+      "citedBy": [
+        "https://asxbiotech.com/companies/rad/",
+        "https://asxbiotech.com/company-research/rad/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261104/pdf/0766j0y9gh6xgh.pdf",
+      "asxPathDate": "2026-11-04",
+      "citedBy": [
+        "https://asxbiotech.com/companies/rad/",
+        "https://asxbiotech.com/company-research/rad/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261030/pdf/07620p3xf4sxd2.pdf",
+      "asxPathDate": "2026-10-30",
+      "citedBy": [
+        "https://asxbiotech.com/companies/rad/",
+        "https://asxbiotech.com/company-research/rad/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260731/pdf/0728qncfkmpf0h.pdf",
+      "asxPathDate": "2026-07-31",
+      "citedBy": [
+        "https://asxbiotech.com/companies/rad/"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "ticker": "IDT",
+  "company": "IDT AUSTRALIA LIMITED",
+  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "filings": [
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261118/pdf/076qsnrvznjq0z.pdf",
+      "asxPathDate": "2026-11-18",
+      "citedBy": [
+        "https://asxbiotech.com/companies/idt/",
+        "https://asxbiotech.com/company-research/idt/"
+      ]
+    }
+  ]
+}

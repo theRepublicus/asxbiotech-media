@@ -1,0 +1,38 @@
+{
+  "ticker": "PAB",
+  "company": "PATRYS LIMITED",
+  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "filings": [
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261217/pdf/077ydk9btnnyx5.pdf",
+      "asxPathDate": "2026-12-17",
+      "citedBy": [
+        "https://asxbiotech.com/companies/pab/",
+        "https://asxbiotech.com/company-research/pab/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261029/pdf/075xypmjckm9f1.pdf",
+      "asxPathDate": "2026-10-29",
+      "citedBy": [
+        "https://asxbiotech.com/companies/pab/",
+        "https://asxbiotech.com/company-research/pab/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260722/pdf/071y9mkclv2cx9.pdf",
+      "asxPathDate": "2026-07-22",
+      "citedBy": [
+        "https://asxbiotech.com/companies/pab/",
+        "https://asxbiotech.com/company-research/pab/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260515/pdf/06zn1cnyxwjs2z.pdf",
+      "asxPathDate": "2026-05-15",
+      "citedBy": [
+        "https://asxbiotech.com/companies/pab/"
+      ]
+    }
+  ]
+}

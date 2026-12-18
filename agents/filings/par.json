@@ -1,0 +1,45 @@
+{
+  "ticker": "PAR",
+  "company": "PARADIGM BIOPHARMACEUTICALS LIMITED",
+  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "filings": [
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261218/pdf/0780mlzs530cmn.pdf",
+      "asxPathDate": "2026-12-18",
+      "citedBy": [
+        "https://asxbiotech.com/companies/par/",
+        "https://asxbiotech.com/company-research/par/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261119/pdf/076s8rlckhntwc.pdf",
+      "asxPathDate": "2026-11-19",
+      "citedBy": [
+        "https://asxbiotech.com/companies/par/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261030/pdf/07616s8264lg0s.pdf",
+      "asxPathDate": "2026-10-30",
+      "citedBy": [
+        "https://asxbiotech.com/companies/par/",
+        "https://asxbiotech.com/company-research/par/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260730/pdf/0726x0h0vsbj3j.pdf",
+      "asxPathDate": "2026-07-30",
+      "citedBy": [
+        "https://asxbiotech.com/companies/par/",
+        "https://asxbiotech.com/company-research/par/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260427/pdf/06ywpjdp7hm5r9.pdf",
+      "asxPathDate": "2026-04-27",
+      "citedBy": [
+        "https://asxbiotech.com/companies/par/"
+      ]
+    }
+  ]
+}

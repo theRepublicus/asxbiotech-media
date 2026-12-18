@@ -1,0 +1,30 @@
+{
+  "ticker": "BDX",
+  "company": "BCAL DIAGNOSTICS LIMITED",
+  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "filings": [
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261030/pdf/076190l2gcb5mz.pdf",
+      "asxPathDate": "2026-10-30",
+      "citedBy": [
+        "https://asxbiotech.com/companies/bdx/",
+        "https://asxbiotech.com/company-research/bdx/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260730/pdf/0726k24cmsdld4.pdf",
+      "asxPathDate": "2026-07-30",
+      "citedBy": [
+        "https://asxbiotech.com/companies/bdx/",
+        "https://asxbiotech.com/company-research/bdx/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260422/pdf/06yqq8c1f441bw.pdf",
+      "asxPathDate": "2026-04-22",
+      "citedBy": [
+        "https://asxbiotech.com/companies/bdx/"
+      ]
+    }
+  ]
+}

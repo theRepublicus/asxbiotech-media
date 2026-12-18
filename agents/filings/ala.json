@@ -1,0 +1,151 @@
+{
+  "ticker": "ALA",
+  "company": "Arovella Therapeutics",
+  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "filings": [
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261207/pdf/077jxbc3fc8szv.pdf",
+      "asxPathDate": "2026-12-07",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ala/",
+        "https://asxbiotech.com/company-research/ala/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261119/pdf/076scdqtclwc1r.pdf",
+      "asxPathDate": "2026-11-19",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ala/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261116/pdf/076n9vcrhcg7sf.pdf",
+      "asxPathDate": "2026-11-16",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ala/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261104/pdf/0766rkn41ykq22.pdf",
+      "asxPathDate": "2026-11-04",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ala/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261029/pdf/075y66fq99gk2n.pdf",
+      "asxPathDate": "2026-10-29",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ala/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261027/pdf/075tfx1xb20hvn.pdf",
+      "asxPathDate": "2026-10-27",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ala/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261023/pdf/075nyk65qdk1dd.pdf",
+      "asxPathDate": "2026-10-23",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ala/",
+        "https://asxbiotech.com/company-research/ala/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261022/pdf/075mhflnpqphl6.pdf",
+      "asxPathDate": "2026-10-22",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ala/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261007/pdf/0750xj0jwhdb61.pdf",
+      "asxPathDate": "2026-10-07",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ala/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261001/pdf/074tkrj7q4ydh9.pdf",
+      "asxPathDate": "2026-10-01",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ala/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260907/pdf/073sqn98tzslyg.pdf",
+      "asxPathDate": "2026-09-07",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ala/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260820/pdf/072zv03q8lwnf8.pdf",
+      "asxPathDate": "2026-08-20",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ala/",
+        "https://asxbiotech.com/company-research/ala/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260727/pdf/0722w6x33lgk8k.pdf",
+      "asxPathDate": "2026-07-27",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ala/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260507/pdf/06zbf7dtvbxttw.pdf",
+      "asxPathDate": "2026-05-07",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ala/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260504/pdf/06z6dj7cbtnf57.pdf",
+      "asxPathDate": "2026-05-04",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ala/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260428/pdf/06yyblzll6w4jr.pdf",
+      "asxPathDate": "2026-04-28",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ala/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260123/pdf/06vj2gsbb9fgwh.pdf",
+      "asxPathDate": "2026-01-23",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ala/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20251028/pdf/06r42c5t4m0ywt.pdf",
+      "asxPathDate": "2025-10-28",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ala/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250822/pdf/06n5v4m6fy3337.pdf",
+      "asxPathDate": "2025-08-22",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ala/",
+        "https://asxbiotech.com/company-research/ala/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20240822/pdf/066x8zkbyvcr0d.pdf",
+      "asxPathDate": "2024-08-22",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ala/"
+      ]
+    }
+  ]
+}

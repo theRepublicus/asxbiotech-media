@@ -1,0 +1,30 @@
+{
+  "ticker": "PIQ",
+  "company": "PROTEOMICS INTERNATIONAL LABORATORIES LTD",
+  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "filings": [
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261102/pdf/0763znlcnynd0n.pdf",
+      "asxPathDate": "2026-11-02",
+      "citedBy": [
+        "https://asxbiotech.com/companies/piq/",
+        "https://asxbiotech.com/company-research/piq/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261030/pdf/07625c3cw5tlz3.pdf",
+      "asxPathDate": "2026-10-30",
+      "citedBy": [
+        "https://asxbiotech.com/companies/piq/",
+        "https://asxbiotech.com/company-research/piq/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260727/pdf/0722nmwc1wp6k0.pdf",
+      "asxPathDate": "2026-07-27",
+      "citedBy": [
+        "https://asxbiotech.com/companies/piq/"
+      ]
+    }
+  ]
+}

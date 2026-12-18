@@ -1,0 +1,318 @@
+{
+  "ticker": "HLS",
+  "company": "Healius",
+  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "filings": [
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261210/pdf/077pz9k2p3jms4.pdf",
+      "asxPathDate": "2026-12-10",
+      "citedBy": [
+        "https://asxbiotech.com/companies/hls/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261123/pdf/076y9sjsffqvb1.pdf",
+      "asxPathDate": "2026-11-23",
+      "citedBy": [
+        "https://asxbiotech.com/companies/hls/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261120/pdf/076vsn93y1gcqx.pdf",
+      "asxPathDate": "2026-11-20",
+      "citedBy": [
+        "https://asxbiotech.com/companies/hls/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261120/pdf/076v2q000f2kt2.pdf",
+      "asxPathDate": "2026-11-20",
+      "citedBy": [
+        "https://asxbiotech.com/companies/hls/",
+        "https://asxbiotech.com/company-research/hls/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261119/pdf/076tg353fdxf69.pdf",
+      "asxPathDate": "2026-11-19",
+      "citedBy": [
+        "https://asxbiotech.com/companies/hls/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261118/pdf/076rkdncq59b5h.pdf",
+      "asxPathDate": "2026-11-18",
+      "citedBy": [
+        "https://asxbiotech.com/companies/hls/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261117/pdf/076pq4vwsl4wk7.pdf",
+      "asxPathDate": "2026-11-17",
+      "citedBy": [
+        "https://asxbiotech.com/companies/hls/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261116/pdf/076ndpkn55rd0d.pdf",
+      "asxPathDate": "2026-11-16",
+      "citedBy": [
+        "https://asxbiotech.com/companies/hls/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261026/pdf/075sqcd2fvmr10.pdf",
+      "asxPathDate": "2026-10-26",
+      "citedBy": [
+        "https://asxbiotech.com/companies/hls/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260928/pdf/074lv58y0mhwj9.pdf",
+      "asxPathDate": "2026-09-28",
+      "citedBy": [
+        "https://asxbiotech.com/companies/hls/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260925/pdf/074jmvkgdvby40.pdf",
+      "asxPathDate": "2026-09-25",
+      "citedBy": [
+        "https://asxbiotech.com/companies/hls/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260925/pdf/074hx50hndcdbv.pdf",
+      "asxPathDate": "2026-09-25",
+      "citedBy": [
+        "https://asxbiotech.com/companies/hls/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260924/pdf/074h6m380zwv9p.pdf",
+      "asxPathDate": "2026-09-24",
+      "citedBy": [
+        "https://asxbiotech.com/companies/hls/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260924/pdf/074gfj8km1tbtz.pdf",
+      "asxPathDate": "2026-09-24",
+      "citedBy": [
+        "https://asxbiotech.com/companies/hls/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260923/pdf/074fc602b2d8p6.pdf",
+      "asxPathDate": "2026-09-23",
+      "citedBy": [
+        "https://asxbiotech.com/companies/hls/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260923/pdf/074fb21bp7dvl1.pdf",
+      "asxPathDate": "2026-09-23",
+      "citedBy": [
+        "https://asxbiotech.com/companies/hls/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260923/pdf/074dbsypwkvfjb.pdf",
+      "asxPathDate": "2026-09-23",
+      "citedBy": [
+        "https://asxbiotech.com/companies/hls/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260922/pdf/074cq9qxlxr9t6.pdf",
+      "asxPathDate": "2026-09-22",
+      "citedBy": [
+        "https://asxbiotech.com/companies/hls/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260922/pdf/074cjmbvq3n00q.pdf",
+      "asxPathDate": "2026-09-22",
+      "citedBy": [
+        "https://asxbiotech.com/companies/hls/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260916/pdf/0745bs76ldxf0f.pdf",
+      "asxPathDate": "2026-09-16",
+      "citedBy": [
+        "https://asxbiotech.com/companies/hls/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260903/pdf/073prfwqxc3hv0.pdf",
+      "asxPathDate": "2026-09-03",
+      "citedBy": [
+        "https://asxbiotech.com/companies/hls/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260828/pdf/073f3rhrl5xs53.pdf",
+      "asxPathDate": "2026-08-28",
+      "citedBy": [
+        "https://asxbiotech.com/companies/hls/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260819/pdf/072xsmcx3ph4qv.pdf",
+      "asxPathDate": "2026-08-19",
+      "citedBy": [
+        "https://asxbiotech.com/companies/hls/",
+        "https://asxbiotech.com/company-research/hls/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260819/pdf/072xs44l0thw5k.pdf",
+      "asxPathDate": "2026-08-19",
+      "citedBy": [
+        "https://asxbiotech.com/companies/hls/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260819/pdf/072xpmk9rkjq2s.pdf",
+      "asxPathDate": "2026-08-19",
+      "citedBy": [
+        "https://asxbiotech.com/companies/hls/",
+        "https://asxbiotech.com/company-research/hls/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260626/pdf/07121s4wygj08k.pdf",
+      "asxPathDate": "2026-06-26",
+      "citedBy": [
+        "https://asxbiotech.com/companies/hls/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260626/pdf/0711zv3sqychjj.pdf",
+      "asxPathDate": "2026-06-26",
+      "citedBy": [
+        "https://asxbiotech.com/companies/hls/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260615/pdf/070n7wwhthyp92.pdf",
+      "asxPathDate": "2026-06-15",
+      "citedBy": [
+        "https://asxbiotech.com/companies/hls/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260612/pdf/070l70fqcd74n4.pdf",
+      "asxPathDate": "2026-06-12",
+      "citedBy": [
+        "https://asxbiotech.com/companies/hls/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260519/pdf/06zr9y0kjhvpc1.pdf",
+      "asxPathDate": "2026-05-19",
+      "citedBy": [
+        "https://asxbiotech.com/companies/hls/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260518/pdf/06zq25d1s94bfs.pdf",
+      "asxPathDate": "2026-05-18",
+      "citedBy": [
+        "https://asxbiotech.com/companies/hls/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260513/pdf/06zjj6x00mzyd3.pdf",
+      "asxPathDate": "2026-05-13",
+      "citedBy": [
+        "https://asxbiotech.com/companies/hls/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260428/pdf/06yydflr9wvvpc.pdf",
+      "asxPathDate": "2026-04-28",
+      "citedBy": [
+        "https://asxbiotech.com/companies/hls/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260325/pdf/06xs110cf9t3fb.pdf",
+      "asxPathDate": "2026-03-25",
+      "citedBy": [
+        "https://asxbiotech.com/companies/hls/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260304/pdf/06x2413m5b81x5.pdf",
+      "asxPathDate": "2026-03-04",
+      "citedBy": [
+        "https://asxbiotech.com/companies/hls/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260223/pdf/06wml6xf31g05q.pdf",
+      "asxPathDate": "2026-02-23",
+      "citedBy": [
+        "https://asxbiotech.com/companies/hls/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260218/pdf/06wf8l94h5cvbs.pdf",
+      "asxPathDate": "2026-02-18",
+      "citedBy": [
+        "https://asxbiotech.com/companies/hls/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260218/pdf/06wf8g3869z8z3.pdf",
+      "asxPathDate": "2026-02-18",
+      "citedBy": [
+        "https://asxbiotech.com/companies/hls/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260218/pdf/06wf8cz6v8jw5t.pdf",
+      "asxPathDate": "2026-02-18",
+      "citedBy": [
+        "https://asxbiotech.com/companies/hls/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260206/pdf/06w1rf3msdw0m3.pdf",
+      "asxPathDate": "2026-02-06",
+      "citedBy": [
+        "https://asxbiotech.com/companies/hls/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20251201/pdf/06srgqd16kb325.pdf",
+      "asxPathDate": "2025-12-01",
+      "citedBy": [
+        "https://asxbiotech.com/companies/hls/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250821/pdf/06n4r2p612vcnf.pdf",
+      "asxPathDate": "2025-08-21",
+      "citedBy": [
+        "https://asxbiotech.com/companies/hls/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250417/pdf/06hvln1mdk0z7k.pdf",
+      "asxPathDate": "2025-04-17",
+      "citedBy": [
+        "https://asxbiotech.com/companies/hls/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20240821/pdf/066v6q78rh9zzx.pdf",
+      "asxPathDate": "2024-08-21",
+      "citedBy": [
+        "https://asxbiotech.com/companies/hls/"
+      ]
+    }
+  ]
+}

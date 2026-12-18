@@ -1,0 +1,30 @@
+{
+  "ticker": "1AI",
+  "company": "ALGORAE PHARMACEUTICALS LIMITED",
+  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "filings": [
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261207/pdf/077jqlb3g1y379.pdf",
+      "asxPathDate": "2026-12-07",
+      "citedBy": [
+        "https://asxbiotech.com/companies/1ai/",
+        "https://asxbiotech.com/company-research/1ai/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261030/pdf/0760kqt0bvyh30.pdf",
+      "asxPathDate": "2026-10-30",
+      "citedBy": [
+        "https://asxbiotech.com/companies/1ai/",
+        "https://asxbiotech.com/company-research/1ai/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260731/pdf/07289yky02wmn3.pdf",
+      "asxPathDate": "2026-07-31",
+      "citedBy": [
+        "https://asxbiotech.com/companies/1ai/"
+      ]
+    }
+  ]
+}

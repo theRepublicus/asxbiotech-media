@@ -1,0 +1,46 @@
+{
+  "ticker": "1AD",
+  "company": "ADALTA LIMITED",
+  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "filings": [
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261217/pdf/077y40ry24nj07.pdf",
+      "asxPathDate": "2026-12-17",
+      "citedBy": [
+        "https://asxbiotech.com/companies/1ad/",
+        "https://asxbiotech.com/company-research/1ad/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261126/pdf/0772rx3n33syl1.pdf",
+      "asxPathDate": "2026-11-26",
+      "citedBy": [
+        "https://asxbiotech.com/companies/1ad/",
+        "https://asxbiotech.com/company-research/1ad/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261026/pdf/075s1rbzvcfvjh.pdf",
+      "asxPathDate": "2026-10-26",
+      "citedBy": [
+        "https://asxbiotech.com/companies/1ad/",
+        "https://asxbiotech.com/company-research/1ad/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260729/pdf/072582c21my9gx.pdf",
+      "asxPathDate": "2026-07-29",
+      "citedBy": [
+        "https://asxbiotech.com/companies/1ad/",
+        "https://asxbiotech.com/company-research/1ad/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260430/pdf/06z15tv3ml2v8p.pdf",
+      "asxPathDate": "2026-04-30",
+      "citedBy": [
+        "https://asxbiotech.com/companies/1ad/"
+      ]
+    }
+  ]
+}

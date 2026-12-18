@@ -1,0 +1,37 @@
+{
+  "ticker": "AGN",
+  "company": "ARGENICA THERAPEUTICS LIMITED",
+  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "filings": [
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261119/pdf/076tb2sn23mtrg.pdf",
+      "asxPathDate": "2026-11-19",
+      "citedBy": [
+        "https://asxbiotech.com/companies/agn/",
+        "https://asxbiotech.com/company-research/agn/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261030/pdf/0760m6ch08w9c1.pdf",
+      "asxPathDate": "2026-10-30",
+      "citedBy": [
+        "https://asxbiotech.com/companies/agn/",
+        "https://asxbiotech.com/company-research/agn/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260724/pdf/0720gqlkzjg0t0.pdf",
+      "asxPathDate": "2026-07-24",
+      "citedBy": [
+        "https://asxbiotech.com/companies/agn/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260429/pdf/06yz13ydc9z7lw.pdf",
+      "asxPathDate": "2026-04-29",
+      "citedBy": [
+        "https://asxbiotech.com/companies/agn/"
+      ]
+    }
+  ]
+}

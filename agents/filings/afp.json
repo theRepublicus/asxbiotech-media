@@ -1,0 +1,150 @@
+{
+  "ticker": "AFP",
+  "company": "AFT Pharmaceuticals",
+  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "filings": [
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261126/pdf/0772kgy1t78lyz.pdf",
+      "asxPathDate": "2026-11-26",
+      "citedBy": [
+        "https://asxbiotech.com/companies/afp/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261126/pdf/0772kbm0npwfxk.pdf",
+      "asxPathDate": "2026-11-26",
+      "citedBy": [
+        "https://asxbiotech.com/companies/afp/",
+        "https://asxbiotech.com/company-research/afp/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261126/pdf/0772k8fg8qshxw.pdf",
+      "asxPathDate": "2026-11-26",
+      "citedBy": [
+        "https://asxbiotech.com/companies/afp/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260928/pdf/074l1shv5zvs9w.pdf",
+      "asxPathDate": "2026-09-28",
+      "citedBy": [
+        "https://asxbiotech.com/companies/afp/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260728/pdf/0723hbbcthcddn.pdf",
+      "asxPathDate": "2026-07-28",
+      "citedBy": [
+        "https://asxbiotech.com/companies/afp/",
+        "https://asxbiotech.com/company-research/afp/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260721/pdf/071ww18cy1mpfh.pdf",
+      "asxPathDate": "2026-07-21",
+      "citedBy": [
+        "https://asxbiotech.com/companies/afp/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260624/pdf/070y22y043d389.pdf",
+      "asxPathDate": "2026-06-24",
+      "citedBy": [
+        "https://asxbiotech.com/companies/afp/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260521/pdf/06ztm6cmxqxy41.pdf",
+      "asxPathDate": "2026-05-21",
+      "citedBy": [
+        "https://asxbiotech.com/companies/afp/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260521/pdf/06zt398ndkwd90.pdf",
+      "asxPathDate": "2026-05-21",
+      "citedBy": [
+        "https://asxbiotech.com/companies/afp/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260521/pdf/06zt3513wdtfgj.pdf",
+      "asxPathDate": "2026-05-21",
+      "citedBy": [
+        "https://asxbiotech.com/companies/afp/",
+        "https://asxbiotech.com/company-research/afp/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260521/pdf/06zt2yp84vpmc2.pdf",
+      "asxPathDate": "2026-05-21",
+      "citedBy": [
+        "https://asxbiotech.com/companies/afp/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260521/pdf/06zt2tg7cvmnqx.pdf",
+      "asxPathDate": "2026-05-21",
+      "citedBy": [
+        "https://asxbiotech.com/companies/afp/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20251120/pdf/06s7m8q8ly40tj.pdf",
+      "asxPathDate": "2025-11-20",
+      "citedBy": [
+        "https://asxbiotech.com/companies/afp/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20251120/pdf/06s7m6kyrsl1yt.pdf",
+      "asxPathDate": "2025-11-20",
+      "citedBy": [
+        "https://asxbiotech.com/companies/afp/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20251120/pdf/06s7m4gr1sjb00.pdf",
+      "asxPathDate": "2025-11-20",
+      "citedBy": [
+        "https://asxbiotech.com/companies/afp/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250522/pdf/06k04wvb2h2g9d.pdf",
+      "asxPathDate": "2025-05-22",
+      "citedBy": [
+        "https://asxbiotech.com/companies/afp/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250522/pdf/06jzhgsn85x5gt.pdf",
+      "asxPathDate": "2025-05-22",
+      "citedBy": [
+        "https://asxbiotech.com/companies/afp/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250522/pdf/06jzhbmckq6hm4.pdf",
+      "asxPathDate": "2025-05-22",
+      "citedBy": [
+        "https://asxbiotech.com/companies/afp/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20241107/pdf/06b4ptwlx276j1.pdf",
+      "asxPathDate": "2024-11-07",
+      "citedBy": [
+        "https://asxbiotech.com/companies/afp/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20240523/pdf/063tzclyw17v4c.pdf",
+      "asxPathDate": "2024-05-23",
+      "citedBy": [
+        "https://asxbiotech.com/companies/afp/"
+      ]
+    }
+  ]
+}

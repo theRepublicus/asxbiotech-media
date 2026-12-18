@@ -1,0 +1,37 @@
+{
+  "ticker": "IVX",
+  "company": "INVION LIMITED",
+  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "filings": [
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261130/pdf/0777krt7yz2bbr.pdf",
+      "asxPathDate": "2026-11-30",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ivx/",
+        "https://asxbiotech.com/company-research/ivx/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261029/pdf/075ybnvt9gjzh4.pdf",
+      "asxPathDate": "2026-10-29",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ivx/",
+        "https://asxbiotech.com/company-research/ivx/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260731/pdf/0728z2bjvwt9s9.pdf",
+      "asxPathDate": "2026-07-31",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ivx/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260430/pdf/06z2503jhycfxg.pdf",
+      "asxPathDate": "2026-04-30",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ivx/"
+      ]
+    }
+  ]
+}

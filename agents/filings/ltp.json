@@ -1,0 +1,158 @@
+{
+  "ticker": "LTP",
+  "company": "LTR Pharma",
+  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "filings": [
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261211/pdf/077qp2pvqcktjw.pdf",
+      "asxPathDate": "2026-12-11",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ltp/",
+        "https://asxbiotech.com/company-research/ltp/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261123/pdf/076xgjbmjqddd9.pdf",
+      "asxPathDate": "2026-11-23",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ltp/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261109/pdf/076crl9tlv8dw2.pdf",
+      "asxPathDate": "2026-11-09",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ltp/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261028/pdf/075w6ky8x0zh6n.pdf",
+      "asxPathDate": "2026-10-28",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ltp/",
+        "https://asxbiotech.com/company-research/ltp/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261022/pdf/075mft3bdf5bp7.pdf",
+      "asxPathDate": "2026-10-22",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ltp/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261021/pdf/075ky5bsl6h284.pdf",
+      "asxPathDate": "2026-10-21",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ltp/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261006/pdf/074z5gqjrzc8pt.pdf",
+      "asxPathDate": "2026-10-06",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ltp/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261001/pdf/074srksy3nn88g.pdf",
+      "asxPathDate": "2026-10-01",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ltp/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260828/pdf/073cg7dzk6q4y0.pdf",
+      "asxPathDate": "2026-08-28",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ltp/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260828/pdf/073cfytv1skrt4.pdf",
+      "asxPathDate": "2026-08-28",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ltp/",
+        "https://asxbiotech.com/company-research/ltp/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260811/pdf/072mg3s56ckgkp.pdf",
+      "asxPathDate": "2026-08-11",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ltp/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260728/pdf/0723sm2q6mlkjr.pdf",
+      "asxPathDate": "2026-07-28",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ltp/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260720/pdf/071vl61y4jbwd7.pdf",
+      "asxPathDate": "2026-07-20",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ltp/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260717/pdf/071sqb5kdnnnt3.pdf",
+      "asxPathDate": "2026-07-17",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ltp/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260615/pdf/070n1tbwqzmsm2.pdf",
+      "asxPathDate": "2026-06-15",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ltp/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260609/pdf/070fb85g7mtxnw.pdf",
+      "asxPathDate": "2026-06-09",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ltp/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260501/pdf/06z3x6mh2j028y.pdf",
+      "asxPathDate": "2026-05-01",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ltp/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260428/pdf/06yxk54swv1kln.pdf",
+      "asxPathDate": "2026-04-28",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ltp/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260305/pdf/06x2knnlmhl34l.pdf",
+      "asxPathDate": "2026-03-05",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ltp/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250829/pdf/06nk7ww17ywlpc.pdf",
+      "asxPathDate": "2025-08-29",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ltp/",
+        "https://asxbiotech.com/company-research/ltp/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20241028/pdf/069nyn4rjb8bz0.pdf",
+      "asxPathDate": "2024-10-28",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ltp/"
+      ]
+    }
+  ]
+}

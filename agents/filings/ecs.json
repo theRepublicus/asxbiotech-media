@@ -1,0 +1,37 @@
+{
+  "ticker": "ECS",
+  "company": "ECS BOTANICS HOLDINGS LTD",
+  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "filings": [
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261019/pdf/075grwrh7clwgt.pdf",
+      "asxPathDate": "2026-10-19",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ecs/",
+        "https://asxbiotech.com/company-research/ecs/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261007/pdf/07510wrpx7836g.pdf",
+      "asxPathDate": "2026-10-07",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ecs/",
+        "https://asxbiotech.com/company-research/ecs/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260720/pdf/071vh17n9q6gvn.pdf",
+      "asxPathDate": "2026-07-20",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ecs/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260428/pdf/06yx8c74p73lvs.pdf",
+      "asxPathDate": "2026-04-28",
+      "citedBy": [
+        "https://asxbiotech.com/companies/ecs/"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "ticker": "ID1",
+  "company": "Identifai Genetics",
+  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "filings": [
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261211/pdf/077qvw6grn4j9y.pdf",
+      "asxPathDate": "2026-12-11",
+      "citedBy": [
+        "https://asxbiotech.com/companies/id1/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261211/pdf/077qvhlznx9jnq.pdf",
+      "asxPathDate": "2026-12-11",
+      "citedBy": [
+        "https://asxbiotech.com/companies/id1/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261014/pdf/0759qj564b39wc.pdf",
+      "asxPathDate": "2026-10-14",
+      "citedBy": [
+        "https://asxbiotech.com/companies/id1/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261013/pdf/0758cq31kq15jw.pdf",
+      "asxPathDate": "2026-10-13",
+      "citedBy": [
+        "https://asxbiotech.com/companies/id1/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261013/pdf/07586j4xf5kc60.pdf",
+      "asxPathDate": "2026-10-13",
+      "citedBy": [
+        "https://asxbiotech.com/companies/id1/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261009/pdf/0754l570pfbr5b.pdf",
+      "asxPathDate": "2026-10-09",
+      "citedBy": [
+        "https://asxbiotech.com/companies/id1/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261009/pdf/0754kvtnl0l8d1.pdf",
+      "asxPathDate": "2026-10-09",
+      "citedBy": [
+        "https://asxbiotech.com/companies/id1/",
+        "https://asxbiotech.com/company-research/id1/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261009/pdf/0754kdq8v160wg.pdf",
+      "asxPathDate": "2026-10-09",
+      "citedBy": [
+        "https://asxbiotech.com/companies/id1/",
+        "https://asxbiotech.com/company-research/id1/"
+      ]
+    }
+  ]
+}

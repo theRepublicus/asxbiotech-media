@@ -1,0 +1,138 @@
+{
+  "ticker": "BOT",
+  "company": "Botanix Pharmaceuticals",
+  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "filings": [
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261210/pdf/077pd4lqt54dr2.pdf",
+      "asxPathDate": "2026-12-10",
+      "citedBy": [
+        "https://asxbiotech.com/companies/bot/",
+        "https://asxbiotech.com/company-research/bot/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261130/pdf/0778ybw4ft0c7l.pdf",
+      "asxPathDate": "2026-11-30",
+      "citedBy": [
+        "https://asxbiotech.com/companies/bot/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261124/pdf/076zbn81z2nrb1.pdf",
+      "asxPathDate": "2026-11-24",
+      "citedBy": [
+        "https://asxbiotech.com/companies/bot/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261117/pdf/076p7v6by9bzcp.pdf",
+      "asxPathDate": "2026-11-17",
+      "citedBy": [
+        "https://asxbiotech.com/companies/bot/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261027/pdf/075tpcwqc84108.pdf",
+      "asxPathDate": "2026-10-27",
+      "citedBy": [
+        "https://asxbiotech.com/companies/bot/",
+        "https://asxbiotech.com/company-research/bot/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260826/pdf/0738j8rhsrj599.pdf",
+      "asxPathDate": "2026-08-26",
+      "citedBy": [
+        "https://asxbiotech.com/companies/bot/",
+        "https://asxbiotech.com/company-research/bot/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260727/pdf/0722hxxgfcvbfw.pdf",
+      "asxPathDate": "2026-07-27",
+      "citedBy": [
+        "https://asxbiotech.com/companies/bot/",
+        "https://asxbiotech.com/company-research/bot/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260713/pdf/071n168hyqx25j.pdf",
+      "asxPathDate": "2026-07-13",
+      "citedBy": [
+        "https://asxbiotech.com/companies/bot/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260707/pdf/071g2frpx7j5lt.pdf",
+      "asxPathDate": "2026-07-07",
+      "citedBy": [
+        "https://asxbiotech.com/companies/bot/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260429/pdf/06yz9ly4n8rw4n.pdf",
+      "asxPathDate": "2026-04-29",
+      "citedBy": [
+        "https://asxbiotech.com/companies/bot/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260416/pdf/06yjv1nqgxyrb0.pdf",
+      "asxPathDate": "2026-04-16",
+      "citedBy": [
+        "https://asxbiotech.com/companies/bot/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260331/pdf/06y0l7hxbdpx1p.pdf",
+      "asxPathDate": "2026-03-31",
+      "citedBy": [
+        "https://asxbiotech.com/companies/bot/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260330/pdf/06xy83yf9108zd.pdf",
+      "asxPathDate": "2026-03-30",
+      "citedBy": [
+        "https://asxbiotech.com/companies/bot/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260227/pdf/06wwmd6z6013tl.pdf",
+      "asxPathDate": "2026-02-27",
+      "citedBy": [
+        "https://asxbiotech.com/companies/bot/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260217/pdf/06wd7dh5wy4wn3.pdf",
+      "asxPathDate": "2026-02-17",
+      "citedBy": [
+        "https://asxbiotech.com/companies/bot/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260127/pdf/06vl88qmr5n6fq.pdf",
+      "asxPathDate": "2026-01-27",
+      "citedBy": [
+        "https://asxbiotech.com/companies/bot/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250829/pdf/06nmgnc37sdxzm.pdf",
+      "asxPathDate": "2025-08-29",
+      "citedBy": [
+        "https://asxbiotech.com/companies/bot/",
+        "https://asxbiotech.com/company-research/bot/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20240919/pdf/06827yt2774mbl.pdf",
+      "asxPathDate": "2024-09-19",
+      "citedBy": [
+        "https://asxbiotech.com/companies/bot/"
+      ]
+    }
+  ]
+}
