@@ -11,7 +11,7 @@
     "title": "ASX biotech cash runway tracker | Quarterly cash burn",
     "url": "https://asxbiotech.com.au/cash-runway/",
     "markdown": "https://asxbiotech.com.au/agents/cash-runway.md",
-    "sha256": "c12bac1c50ae440a7f9f0e568b952f59927414af61c7a1ee701a7c2c2c22d7d2",
+    "sha256": "33c036714ebf62e4ac64a1661725a7aca17d54bc37bc2343d1c34f461730b369",
     "kind": "page",
     "description": "Compare ASX biotech cash balances, operating outflows and estimated months of cash. Screen for under 12 months and verify each Appendix 4C."
   },
@@ -905,7 +905,7 @@
     "title": "OCEAN SCIENCES LTD (ASX:OSS)",
     "url": "https://asxbiotech.com.au/companies/oss/",
     "markdown": "https://asxbiotech.com.au/agents/companies/oss.md",
-    "sha256": "93850f0edeba1b734a5bd9865b6031b36510772d02d268ff1b65f8047a39b76c",
+    "sha256": "b685d6c1c134d9eb1e5e87ada02093594841a40290e98b78f6db9ef5caab0729",
     "ticker": "OSS",
     "company": "OCEAN SCIENCES LTD",
     "kind": "profile",
@@ -2395,7 +2395,7 @@
     "title": "ASX biotech filing search",
     "url": "https://asxbiotech.com.au/filings/",
     "markdown": "https://asxbiotech.com.au/agents/filings.md",
-    "sha256": "ba7f1b5e608f42df38f593bc8d56264260164eee993e71527f138420fe9c1fba",
+    "sha256": "bd424e6a06c7ea5df0336d71346f330cd830cedc0d0b212826b758f531607d48",
     "kind": "page",
     "description": "Search recent announcements, including capital raises and trading halts. Up to 12 recent disclosures per company from the coverage feed."
   },
