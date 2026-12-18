@@ -11,7 +11,7 @@
     "title": "ASX biotech cash runway tracker | Quarterly cash burn",
     "url": "https://asxbiotech.com.au/cash-runway/",
     "markdown": "https://asxbiotech.com.au/agents/cash-runway.md",
-    "sha256": "33c036714ebf62e4ac64a1661725a7aca17d54bc37bc2343d1c34f461730b369",
+    "sha256": "c12bac1c50ae440a7f9f0e568b952f59927414af61c7a1ee701a7c2c2c22d7d2",
     "kind": "page",
     "description": "Compare ASX biotech cash balances, operating outflows and estimated months of cash. Screen for under 12 months and verify each Appendix 4C."
   },
@@ -905,7 +905,7 @@
     "title": "OCEAN SCIENCES LTD (ASX:OSS)",
     "url": "https://asxbiotech.com.au/companies/oss/",
     "markdown": "https://asxbiotech.com.au/agents/companies/oss.md",
-    "sha256": "b685d6c1c134d9eb1e5e87ada02093594841a40290e98b78f6db9ef5caab0729",
+    "sha256": "93850f0edeba1b734a5bd9865b6031b36510772d02d268ff1b65f8047a39b76c",
     "ticker": "OSS",
     "company": "OCEAN SCIENCES LTD",
     "kind": "profile",
@@ -2395,7 +2395,7 @@
     "title": "ASX biotech filing search",
     "url": "https://asxbiotech.com.au/filings/",
     "markdown": "https://asxbiotech.com.au/agents/filings.md",
-    "sha256": "bd424e6a06c7ea5df0336d71346f330cd830cedc0d0b212826b758f531607d48",
+    "sha256": "ba7f1b5e608f42df38f593bc8d56264260164eee993e71527f138420fe9c1fba",
     "kind": "page",
     "description": "Search recent announcements, including capital raises and trading halts. Up to 12 recent disclosures per company from the coverage feed."
   },
@@ -2427,7 +2427,7 @@
     "title": "ASX biotech share prices",
     "url": "https://asxbiotech.com.au/market-data/",
     "markdown": "https://asxbiotech.com.au/agents/market-data.md",
-    "sha256": "a40effc5850ebede0a73e61d845c5999268d4a81c4261caeb32c86a082f24dc5",
+    "sha256": "6f83250a5114a43898eb5817d536880a7138418fa20d6ecb36f45066add16c12",
     "kind": "page",
     "description": "Compare dated share prices, daily moves and market capitalisation for ASX biotech companies."
   },
@@ -2435,7 +2435,7 @@
     "title": "Biotech news",
     "url": "https://asxbiotech.com.au/news/",
     "markdown": "https://asxbiotech.com.au/agents/news.md",
-    "sha256": "3192e92d968bd30444c42c40b745fc7a90dcd73417e6eb2d87fd45ccf261f524",
+    "sha256": "d8180d622ce51af80701c82792202ddb08fb867754f24e069274b71bb59c947f",
     "kind": "page",
     "description": "Read ASX announcement analysis, sector comparisons and the latest Australian biotech filings."
   },
