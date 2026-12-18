@@ -26,9 +26,9 @@ Automated selections may miss context. Check the original wording and later upda
 
 [DXB](https://asxbiotech.com/companies/dxb/)
 
-### [First patient dosing is expected in H1 CY2027, with a blinded futility analysis anticipated in H2 CY2027, subject to recruitment and study progress.](https://announcements.asx.com.au/asxpdf/20261217/pdf/077y55y3y4b1fn.pdf)
+### [Dimerix appointed Fortrea to manage the DMX-652 Phase 2 study. It retained the first patient dosing target of H1 2027 and expected a blinded futility analysis in H2 2027, subject to recruitment and study progress.](https://announcements.asx.com.au/asxpdf/20261217/pdf/077y55y3y4b1fn.pdf)
 
-17 Dec 2026 · Automated filing match
+17 Dec 2026 · ASX filing, p. 1
 
 [NOX](https://asxbiotech.com/companies/nox/)
 
@@ -1794,6 +1794,12 @@ Automated selections may miss context. Check the original wording and later upda
 
 21 Jul 2026 · Automated filing match
 
+[DXB](https://asxbiotech.com/companies/dxb/)
+
+### [For DMX-652 in acute kidney injury after cardiac surgery, Dimerix anticipated ethics approval and site initiation in H2 2026. It separately targeted first patient dosing in H1 2027.](https://announcements.asx.com.au/asxpdf/20260717/pdf/071sr7jl3zcr5s.pdf)
+
+17 Jul 2026 · ASX filing, p. 3
+
 [EPI](https://asxbiotech.com/companies/epi/)
 
 ### [Epiminder enrolled its 50th patient in the DETECT study on 16 July 2026, ahead of the mid-Q3 CY2026 target and following the 25th enrolment on 1 June 2026.](https://announcements.asx.com.au/asxpdf/20260716/pdf/071rqrztsd57lt.pdf)
@@ -2247,12 +2253,6 @@ Automated selections may miss context. Check the original wording and later upda
 [CVB](https://asxbiotech.com/companies/cvb/)
 
 ### [Targeted FDA clearance of the BMD module for multi-detector CT has moved from mid-year to H2 CY26 while supplemental analysis is compiled.](https://announcements.asx.com.au/asxpdf/20260430/pdf/06z0yqfn23wn8s.pdf)
-
-30 Apr 2026 · Automated filing match
-
-[DXB](https://asxbiotech.com/companies/dxb/)
-
-### [The adult cohort is fully recruited with 333 patients, and the last adult patient is expected to finish dosing in March 2028.](https://announcements.asx.com.au/asxpdf/20260430/pdf/06z1h24q667kdq.pdf)
 
 30 Apr 2026 · Automated filing match
 

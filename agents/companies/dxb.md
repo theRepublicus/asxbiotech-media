@@ -228,9 +228,9 @@ Management guidance history
 Statements reflect their publication dates. Automated matches may include context beyond management guidance.
 
 17 Dec 2026
-First patient dosing is expected in H1 CY2027, with a blinded futility analysis anticipated in H2 CY2027, subject to recruitment and study progress.
+Dimerix appointed Fortrea to manage the DMX-652 Phase 2 study. It retained the first patient dosing target of H1 2027 and expected a blinded futility analysis in H2 2027, subject to recruitment and study progress.
 
-[Automated filing match](https://announcements.asx.com.au/asxpdf/20261217/pdf/077y55y3y4b1fn.pdf)
+[ASX filing, p. 1](https://announcements.asx.com.au/asxpdf/20261217/pdf/077y55y3y4b1fn.pdf)
 
 23 Oct 2026
 Dimerix reports independent NEPTUNE data from 261 patients supporting CCR2 as a target in FSGS, and filed a provisional patent; ACTION3 Phase 3 is fully recruited.
@@ -262,10 +262,10 @@ The term includes 677 days of patent term adjustment, extended from an originall
 
 [Automated filing match](https://announcements.asx.com.au/asxpdf/20260723/pdf/071zb27w4n45ys.pdf)
 
-30 Apr 2026
-The adult cohort is fully recruited with 333 patients, and the last adult patient is expected to finish dosing in March 2028.
+17 Jul 2026
+For DMX-652 in acute kidney injury after cardiac surgery, Dimerix anticipated ethics approval and site initiation in H2 2026. It separately targeted first patient dosing in H1 2027.
 
-[Automated filing match](https://announcements.asx.com.au/asxpdf/20260430/pdf/06z1h24q667kdq.pdf)
+[ASX filing, p. 3](https://announcements.asx.com.au/asxpdf/20260717/pdf/071sr7jl3zcr5s.pdf)
 
 Directors · 15 Dec 2026
 

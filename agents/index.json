@@ -9,7 +9,7 @@
     "title": "ASX biotech cash runway tracker | Quarterly cash burn",
     "url": "https://asxbiotech.com/cash-runway/",
     "markdown": "https://asxbiotech.com/agents/cash-runway.md",
-    "sha256": "edc00451a8636f7e6d6162df4889d191fcedb432faa8716e4aa09c5a3744333c"
+    "sha256": "f76d034e5b321ed9426a0a7c4dc42a1180af872d77e7e6c769b244eebaf51cc1"
   },
   {
     "title": "ASX biotech clinical calendar",
@@ -321,7 +321,7 @@
     "title": "Dimerix (ASX:DXB)",
     "url": "https://asxbiotech.com/companies/dxb/",
     "markdown": "https://asxbiotech.com/agents/companies/dxb.md",
-    "sha256": "850462c9b6139762de6bd6347b6800a6760bfc5f2746c26f0e9c277a26e61b45",
+    "sha256": "c6ad8881605e82bb9200583208e643e73ea45cd6dbaa8e1a1b8f4ea048719cec",
     "ticker": "DXB"
   },
   {
@@ -636,7 +636,7 @@
     "title": "OCEAN SCIENCES LTD (ASX:OSS)",
     "url": "https://asxbiotech.com/companies/oss/",
     "markdown": "https://asxbiotech.com/agents/companies/oss.md",
-    "sha256": "9d171d5115e745574a71e6c39290599fea8ecc49174c1eedbef0513c181029af",
+    "sha256": "2274a1960b88765d309fcbe387107158dcfd2f464eb44ec03d61f15c54a8b9e2",
     "ticker": "OSS"
   },
   {
@@ -1679,13 +1679,13 @@
     "title": "ASX biotech filing search",
     "url": "https://asxbiotech.com/filings/",
     "markdown": "https://asxbiotech.com/agents/filings.md",
-    "sha256": "7a52c1e6da455107e6c4af6ffcf96072f56564de4c7f1fc277af430b31345425"
+    "sha256": "636703dad90ee78740d30f8213aa1e05206cbec6d564f1a099027e7fde5522f2"
   },
   {
     "title": "ASX biotech management guidance",
     "url": "https://asxbiotech.com/guidance-tracker/",
     "markdown": "https://asxbiotech.com/agents/guidance-tracker.md",
-    "sha256": "f2bf5c2ba64fddfd76e4c0f0be77918ad388ddaedb879e323bf43c7b8d97aedd"
+    "sha256": "cd2e115f6ccdebf686e6df0222cea58dad06067202a91bbfa745a9e0fabfa17c"
   },
   {
     "title": "ASX biotech investor theses",
