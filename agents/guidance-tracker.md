@@ -810,6 +810,12 @@ Automated selections may miss context. Check the original wording and later upda
 
 26 Oct 2026 · Automated filing match
 
+[EIQ](https://asxbiotech.com/companies/eiq/)
+
+### [Echo IQ reported A$105.524m in net financing cash flow from the A$110m placement and A$1.298m in option exercises, less A$5.774m in issue costs. After operating, investing and exchange movements, cash rose by A$99.072m to A$107.784m at 30 September.](https://announcements.asx.com.au/asxpdf/20261026/pdf/075rh4w2nf0yd9.pdf)
+
+26 Oct 2026 · September quarter report, pp. 7, 10–11
+
 [EMV](https://asxbiotech.com/companies/emv/)
 
 ### [EMVision's pivotal validation trial passed 230 patients by early October, working towards a 300-participant primary analysis target.](https://announcements.asx.com.au/asxpdf/20261026/pdf/075rp9y45214g6.pdf)
@@ -1931,6 +1937,12 @@ Automated selections may miss context. Check the original wording and later upda
 ### [Data show improved biodistribution, with enhanced tumour uptake and retention and reduced off-target accumulation, consistently across HER2, PSMA and EGFR targets.](https://announcements.asx.com.au/asxpdf/20260702/pdf/0718t2jkcj0m6q.pdf)
 
 2 Jul 2026 · Automated filing match
+
+[EIQ](https://asxbiotech.com/companies/eiq/)
+
+### [After the June quarter closed, Echo IQ announced commitments for 75,862,069 new shares at A$1.45 each. It planned to use the proceeds for US expansion and product development. The June share count predates this placement.](https://announcements.asx.com.au/asxpdf/20260701/pdf/07170x3zbnyqwv.pdf)
+
+1 Jul 2026 · Placement announcement, p. 1
 
 [RCE](https://asxbiotech.com/companies/rce/)
 
@@ -3257,9 +3269,3 @@ Automated selections may miss context. Check the original wording and later upda
 ### [H1 FY25 sales orders reached a record $32.8m, up 55% excluding MEG, with US orders up 208%, and FY25 guidance of sales above $55m excluding MEG and EBITDA above $5m was maintained.](https://announcements.asx.com.au/asxpdf/20250115/pdf/06dk15drhpqzsj.pdf)
 
 15 Jan 2025 · Automated filing match
-
-[EIQ](https://asxbiotech.com/companies/eiq/)
-
-### [Pre-submission meeting requested with the FDA for EchoSolv HF, citing studies where the AI alone detected 86% of heart failure cases versus 46% in standard practice; clearance targeted H2 CY2025.](https://announcements.asx.com.au/asxpdf/20241224/pdf/06d0n0zzlglwp0.pdf)
-
-24 Dec 2024 · Automated filing match
