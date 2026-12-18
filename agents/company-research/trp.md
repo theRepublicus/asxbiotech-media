@@ -14,9 +14,9 @@ Check the product and indication named in the 510(k) filing against the Phase 3 
 
 Chronic wound program · US Phase 3. [Program source](https://announcements.asx.com.au/asxpdf/20261124/pdf/076zhtcm0mhs1p.pdf)
 
-Company target · March 2027
+Timing unconfirmed
 
-FDA 510(k) submission target. [24 November 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261124/pdf/076zhtcm0mhs1p.pdf)
+FDA 510(k) submission timing differs between the March 2027 summary on page 2 and April 2027 timelines on pages 4 and 9. [24 November 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261124/pdf/076zhtcm0mhs1p.pdf)
 
 ### The loss widened by A$1.12m despite higher revenue
 

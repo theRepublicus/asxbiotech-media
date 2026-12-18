@@ -308,7 +308,7 @@ Automated selections may miss context. Check the original wording and later upda
 
 [TRP](https://asxbiotech.com.au/companies/trp/)
 
-### [The November presentation indicated a March 2027 US device submission target.](https://announcements.asx.com.au/asxpdf/20261124/pdf/076zhtcm0mhs1p.pdf)
+### [The 24 November update gives conflicting FDA 510(k) submission targets. Page 2 says March 2027, while pages 4 and 9 say April 2027. The filing does not resolve the discrepancy.](https://announcements.asx.com.au/asxpdf/20261124/pdf/076zhtcm0mhs1p.pdf)
 
 24 Nov 2026 · Filing summary
 
@@ -698,7 +698,7 @@ Automated selections may miss context. Check the original wording and later upda
 
 [TRP](https://asxbiotech.com.au/companies/trp/)
 
-### [Tissue Repair previously targeted April 2027 for its US device submission.](https://announcements.asx.com.au/asxpdf/20261029/pdf/075yy2qj2djy0f.pdf)
+### [Tissue Repair targeted April 2027 for its US FDA 510(k) submission in the September quarterly report (pages 1 and 2).](https://announcements.asx.com.au/asxpdf/20261029/pdf/075yy2qj2djy0f.pdf)
 
 29 Oct 2026 · Filing summary
 

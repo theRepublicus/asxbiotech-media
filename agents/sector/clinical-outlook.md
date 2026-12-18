@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/sector/clinical-outlook/
 
 Helix data analysis · 19 December 2026
 
-46 of 118 covered issuers have a dated clinical or regulatory milestone. Together they account for 92 entries. The five issuers with the most entries account for 28% of the calendar.
+45 of 118 covered issuers have a dated clinical or regulatory milestone. Together they account for 91 entries. The five issuers with the most entries account for 29% of the calendar.
 
 ### Where the calendar is busiest
 
@@ -78,5 +78,5 @@ Helix data analysis · 19 December 2026
 
 ### What the count leaves out
 
-The other 72 issuers have no eligible entry. We exclude undated watch points and commercial targets. A stated window can change and does not establish a trial outcome.
+The other 73 issuers have no eligible entry. We exclude undated watch points and commercial targets. A stated window can change and does not establish a trial outcome.
 [See the full clinical calendar →](https://asxbiotech.com.au/clinical-calendar/)

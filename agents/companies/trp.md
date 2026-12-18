@@ -20,7 +20,7 @@ Volume
 
 $0.055 – $0.410
 
-[Filings](https://asxbiotech.com.au/companies/trp/#announcements) [Catalysts](https://asxbiotech.com.au/companies/trp/#catalysts) [Financials](https://asxbiotech.com.au/companies/trp/#financials) [Dilution](https://asxbiotech.com.au/companies/trp/#ownership) [Company](https://asxbiotech.com.au/companies/trp/#company)
+[Filings](https://asxbiotech.com.au/companies/trp/#announcements) [Watch](https://asxbiotech.com.au/companies/trp/#catalysts) [Financials](https://asxbiotech.com.au/companies/trp/#financials) [Dilution](https://asxbiotech.com.au/companies/trp/#ownership) [Company](https://asxbiotech.com.au/companies/trp/#company)
 
 ### Share price
 
@@ -68,11 +68,12 @@ Earlier announcements
 
 30 Jan 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03054949)
 
-### Upcoming catalysts
+### What to watch
 
 [Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
-March 2027 · Company target [FDA 510(k) submission target](https://announcements.asx.com.au/asxpdf/20261124/pdf/076zhtcm0mhs1p.pdf)
+Timing unconfirmed [FDA 510(k) submission timing differs between the March 2027 summary on page 2 and April 2027 timelines on pages 4 and 9](https://announcements.asx.com.au/asxpdf/20261124/pdf/076zhtcm0mhs1p.pdf)
+Watch point from 24 Nov 2026. Check later filings for changes.
 
 ### Cash position
 
@@ -154,12 +155,12 @@ Management guidance history
 Statements reflect their publication dates. Automated matches may include context beyond management guidance.
 
 24 Nov 2026
-The November presentation indicated a March 2027 US device submission target.
+The 24 November update gives conflicting FDA 510(k) submission targets. Page 2 says March 2027, while pages 4 and 9 say April 2027. The filing does not resolve the discrepancy.
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261124/pdf/076zhtcm0mhs1p.pdf)
 
 29 Oct 2026
-Tissue Repair previously targeted April 2027 for its US device submission.
+Tissue Repair targeted April 2027 for its US FDA 510(k) submission in the September quarterly report (pages 1 and 2).
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261029/pdf/075yy2qj2djy0f.pdf)
 

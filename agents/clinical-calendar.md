@@ -216,12 +216,6 @@ Q1 2027 · Company target
 
 Q1 2027 · Company target
 
-[TRP](https://asxbiotech.com.au/companies/trp/)
-
-### [FDA 510(k) submission target](https://announcements.asx.com.au/asxpdf/20261124/pdf/076zhtcm0mhs1p.pdf)
-
-March 2027 · Company target
-
 [NXN](https://asxbiotech.com.au/companies/nxn/)
 
 ### [StrepSure US FDA submission](https://announcements.asx.com.au/asxpdf/20261028/pdf/075w529ymrcst6.pdf)
