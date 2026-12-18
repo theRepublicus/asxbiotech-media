@@ -1,0 +1,32 @@
+#ma-tracker{max-width:1080px;margin:24px auto}
+#ma-tracker h1{margin:18px 0 8px}
+#ma-tracker p{color:var(--mut);max-width:84ch;line-height:1.55}
+#ma-tracker [hidden]{display:none!important}
+.deal-controls{display:grid;grid-template-columns:2fr 1.2fr 1fr 1fr;gap:14px;margin:24px 0}
+.deal-controls label{color:var(--mut);font-size:13px;min-width:0}
+.deal-controls select,.deal-controls input{display:block;width:100%;margin-top:6px;font:500 16px var(--font);border-radius:6px;color:var(--ink);background:var(--card);padding:10px 6px;border:1px solid var(--line2)}
+.deal-tally,.deal-links{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;font-weight:550;margin-bottom:12px}
+.deal-links{justify-content:flex-start;gap:18px}
+.deal-list{background:var(--card);border:1px solid var(--line);border-radius:8px;margin-bottom:32px}
+.deal-list details{border-top:1px solid var(--line)}
+.deal-row{display:grid;grid-template-columns:2fr 1.65fr 1fr 1fr;align-items:center;gap:14px;padding:16px;line-height:1.4;overflow-wrap:anywhere}
+summary.deal-row{cursor:pointer;list-style:none}
+summary.deal-row::-webkit-details-marker{display:none}
+.deal-row b:before{content:'+ ';color:var(--acc)}
+details[open] .deal-row b:before{content:'− '}
+summary.deal-row:hover,.deal-heading,.deal-list details[open]{background:var(--soft)}
+.deal-heading,.deal-row small{color:var(--mut);font-size:12px;display:block}
+.deal-heading{display:grid}
+.deal-row span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.deal-row .outcome{font-size:13px;color:var(--mut);font-weight:600}
+[data-status="completed"] .outcome{color:var(--pos)}
+.deal-detail,#deal-empty{padding:10px 16px 18px;overflow-wrap:anywhere}
+@media(max-width:740px){
+  .deal-controls{grid-template-columns:1fr 1fr;gap:10px}
+  .deal-row{grid-template-columns:1fr auto;padding:12px;gap:6px 10px}
+  .deal-heading{display:none}
+  .deal-row .buyer{grid-column:1;grid-row:2;font-size:13px}
+  .deal-row .buyer:before{content:'Buyer · ';color:var(--mut)}
+  .deal-row .terms{grid-column:2;grid-row:1}
+  .deal-row .outcome{text-align:right}
+}
