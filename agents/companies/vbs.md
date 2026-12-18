@@ -171,6 +171,8 @@ Dr Ronald Shnier Non Exec. Chair, Non Exec. Director [Source](https://asx.api.ma
 
 Mr Maurie Stang Deputy Chair, Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/VBS/about)
 
+Dr Tara Speranza CEO [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/VBS/about)
+
 Ms Linda Walters Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/VBS/about)
 [Analysis · How could FDA feedback change the VB0004 development plan? →](https://asxbiotech.com.au/company-research/vbs/)
 

@@ -10,7 +10,7 @@ A$0.029 Last price · retrieved 19 Dec 2026
 
 Market cap
 
-A$15.12m
+A$15.18m
 
 Volume
 
@@ -34,7 +34,7 @@ Biotechnology
 
 Shares on issue
 
-559.85m
+562.20m
 
 Listed
 
