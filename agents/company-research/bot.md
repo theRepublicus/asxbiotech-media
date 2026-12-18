@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/company-research/bot/
 
 ## BOT · Does Sofdra use continue after the first prescription?
 
-Botanix Pharmaceuticals · Helix data · 18 December 2026
+Botanix Pharmaceuticals · Helix data · 19 December 2026
 
 Compare new prescriptions with paid refills. Evidence on the onset and duration of sweat reduction may help explain patient experience, while refills show whether use persists.
 

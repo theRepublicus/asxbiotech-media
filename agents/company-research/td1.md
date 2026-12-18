@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/company-research/td1/
 
 ## TD1 · Will another REPlenish intake generate repeat business?
 
-TALi Digital · Helix data · 18 December 2026
+TALi Digital · Helix data · 19 December 2026
 
 Compare the size of each educator group with renewals and paid participation. A second intake may reflect new customer acquisition even if previous users have yet to return.
 

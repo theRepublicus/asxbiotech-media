@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/company-research/rht/
 
 ## RHT · How much of a large imaging contract can be booked this year?
 
-Resonance Health · Helix data · 18 December 2026
+Resonance Health · Helix data · 19 December 2026
 
 Match the trial schedule with the scans processed and the billing milestones. A multi-period contract can add substantial committed work while contributing little immediate cash.
 

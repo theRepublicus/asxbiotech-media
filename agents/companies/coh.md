@@ -290,11 +290,11 @@ Cochlear lowered FY25 underlying net profit guidance to A$390m to A$400m after s
 
 [Automated filing match](https://announcements.asx.com.au/asxpdf/20250612/pdf/06knk3vzyxygf4.pdf)
 
-Directors · 15 Dec 2026
+Directors · 18 Dec 2026
 
 Alison Deans Non-Executive Chair [Source](https://announcements.asx.com.au/asxpdf/20260825/pdf/0735918wnd3xq8.pdf)
 
-Dig Howitt Chief Executive Officer and President (also a director) [Source](https://announcements.asx.com.au/asxpdf/20261118/pdf/076qmhgtfv4ksn.pdf)
+Dig Howitt Chief Executive Officer and President (also a director); retiring 1 Jul 2027 [Source](https://announcements.asx.com.au/asxpdf/20261118/pdf/076qmhgtfv4ksn.pdf)
 
 Michael Daniell Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260825/pdf/073597n2n4npk3.pdf)
 

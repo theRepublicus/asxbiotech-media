@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/company-research/msb/
 
 ## MSB · Can Ryoncil growth narrow Mesoblast’s funding gap?
 
-Mesoblast · Helix data · 18 December 2026
+Mesoblast · Helix data · 19 December 2026
 
 Compare the change in annual revenue with the movement in net losses and operating cash. Back pain trial results concern a separate indication and should be evaluated independently of Ryoncil sales.
 

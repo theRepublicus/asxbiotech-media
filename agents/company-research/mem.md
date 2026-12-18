@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/company-research/mem/
 
 ## MEM · What would a US clearance mean for Felix adoption?
 
-MEMPHASYS LIMITED · Helix data · 18 December 2026
+MEMPHASYS LIMITED · Helix data · 19 December 2026
 
 Check the scope of any clearance and the number of fertility clinics placing repeat orders. Access to the US market would leave the economics of routine use to be demonstrated.
 

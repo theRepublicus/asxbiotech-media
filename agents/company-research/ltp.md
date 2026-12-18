@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/company-research/ltp/
 
 ## LTP · What could change the cost of the SPONTAN Phase 3 program?
 
-LTR Pharma · Helix data · 18 December 2026
+LTR Pharma · Helix data · 19 December 2026
 
 Look for the number and duration of studies proposed after FDA feedback. A change in the evidence required for the US pathway could alter funding needs before recruitment starts.
 

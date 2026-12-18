@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/companies/ado/
 
 ASX · ADO / Life sciences
 
-A$0.015 Last price · retrieved 18 Dec 2026
+A$0.015 Last price · retrieved 19 Dec 2026
 
 Market cap
 
@@ -164,7 +164,7 @@ AnteoTech reported recurring supply revenue and an extension of its separate ARE
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261029/pdf/075ygxcfsq6v10.pdf)
 
-Directors · 18 Dec 2026
+Directors · 19 Dec 2026
 
 Ms Glenda McLoughlin Chair, Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/ADO/about)
 

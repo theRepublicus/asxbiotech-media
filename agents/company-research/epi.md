@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/company-research/epi/
 
 ## EPI · How much observation remains after DETECT recruitment?
 
-Epiminder · Helix data · 18 December 2026
+Epiminder · Helix data · 19 December 2026
 
 Check the monitoring period for the last participant and how much EEG recording is usable. Reaching the enrolment target alone cannot tell readers when the final analysis will be ready.
 

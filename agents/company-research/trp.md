@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/company-research/trp/
 
 ## TRP · Which US pathway applies to the next wound care update?
 
-TISSUE REPAIR LTD · Helix data · 18 December 2026
+TISSUE REPAIR LTD · Helix data · 19 December 2026
 
 Check the product and indication named in the 510(k) filing against the Phase 3 program. Progress on a device submission does not automatically resolve the clinical study requirements.
 

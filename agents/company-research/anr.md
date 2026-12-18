@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/company-research/anr/
 
 ## ANR · What would make the obesity program ready for the next stage?
 
-ANATARA LIFESCIENCES LTD · Helix data · 18 December 2026
+ANATARA LIFESCIENCES LTD · Helix data · 19 December 2026
 
 Check whether the demonstration batch meets specification and how long the material remains stable. Manufacturing progress alone gives no evidence of weight loss in patients.
 

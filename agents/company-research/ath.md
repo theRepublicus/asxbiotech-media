@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/company-research/ath/
 
 ## ATH · When does ATH434 Phase 3 spending become committed?
 
-Alterity Therapeutics · Helix data · 18 December 2026
+Alterity Therapeutics · Helix data · 19 December 2026
 
 Distinguish study preparation from signed site commitments and first enrolment. The latter two give a clearer indication of when the cost of a larger trial may reach the cash flow statement.
 

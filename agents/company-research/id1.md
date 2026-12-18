@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/company-research/id1/
 
 ## ID1 · What makes a Windrose validation sample useful?
 
-Identifai Genetics · Helix data · 18 December 2026
+Identifai Genetics · Helix data · 19 December 2026
 
 Check the mix of affected and unaffected samples and how many produce an interpretable result. For rare inherited conditions, total sample count can conceal a small number of confirmed cases.
 

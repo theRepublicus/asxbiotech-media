@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/companies/enp/
 
 ASX · ENP / Life sciences
 
-A$0.025 Last price · retrieved 18 Dec 2026
+A$0.025 Last price · retrieved 19 Dec 2026
 
 Market cap
 
@@ -165,7 +165,7 @@ Entropy described a proposed US trial with UCSF comparing TRP-8803 with escitalo
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261210/pdf/077pdy76y15l1c.pdf)
 
-Directors · 18 Dec 2026
+Directors · 19 Dec 2026
 
 Mr Herwig Janssen Non Exec. Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/ENP/about)
 

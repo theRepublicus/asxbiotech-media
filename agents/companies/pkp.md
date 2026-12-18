@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/companies/pkp/
 
 ASX · PKP / Life sciences
 
-A$0.011 Last price · retrieved 18 Dec 2026
+A$0.011 Last price · retrieved 19 Dec 2026
 
 Market cap
 
@@ -190,7 +190,7 @@ Peak expected wage support to continue into the second quarter of FY27.
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261030/pdf/0762hlj6hgst6l.pdf)
 
-Directors · 18 Dec 2026
+Directors · 19 Dec 2026
 
 Mr Manik Pujara Non Exec. Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/PKP/about)
 

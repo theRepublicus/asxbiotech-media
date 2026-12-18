@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/companies/trp/
 
 ASX · TRP / Life sciences
 
-A$0.123 Last price · retrieved 18 Dec 2026
+A$0.123 Last price · retrieved 19 Dec 2026
 
 Market cap
 
@@ -163,7 +163,7 @@ Tissue Repair previously targeted April 2027 for its US device submission.
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261029/pdf/075yy2qj2djy0f.pdf)
 
-Directors · 18 Dec 2026
+Directors · 19 Dec 2026
 
 Mr Anthony Charara Director, Investor Relations [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/TRP/about)
 

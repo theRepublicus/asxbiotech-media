@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/company-research/snt/
 
 ## SNT · What remains after the SNT-9465 development decision?
 
-SYNTARA LIMITED · Helix data · 18 December 2026
+SYNTARA LIMITED · Helix data · 19 December 2026
 
 Compare the MESSAGE results with the scope of the discontinued work. Publication of study data can still inform the science without implying that company-funded development has restarted.
 

@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/company-research/aya/
 
 ## AYA · How much cash comes from Salix customers?
 
-Artrya · Helix data · 18 December 2026
+Artrya · Helix data · 19 December 2026
 
 Separate any R&D rebate from recurring customer receipts. The rebate may fund further sales work, while paid use of the coronary software is the better measure of commercial adoption.
 

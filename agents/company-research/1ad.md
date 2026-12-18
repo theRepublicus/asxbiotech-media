@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/company-research/1ad/
 
 ## 1AD · What would move EW-001 from manufacturing to the clinic?
 
-ADALTA LIMITED · Helix data · 18 December 2026
+ADALTA LIMITED · Helix data · 19 December 2026
 
 Look for a release decision on the manufactured material and confirmation that a site can enrol patients. A completed manufacturing analysis alone leaves both questions open.
 

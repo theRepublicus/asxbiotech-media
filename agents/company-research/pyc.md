@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/company-research/pyc/
 
 ## PYC · Which PYC program is absorbing the next round of spending?
 
-PYC Therapeutics · Helix data · 18 December 2026
+PYC Therapeutics · Helix data · 19 December 2026
 
 Separate PYC-002 filing costs from PYC-003 clinical activity. The combined research bill cannot establish how far either individual program has progressed.
 

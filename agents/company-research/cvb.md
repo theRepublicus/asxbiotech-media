@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/company-research/cvb/
 
 ## CVB · Would a new HiRise indication lift use of existing scanners?
 
-CurveBeam AI · Helix data · 18 December 2026
+CurveBeam AI · Helix data · 19 December 2026
 
 Watch for the scope of any bone mineral density clearance and the number of sites adopting the feature. More scans per installed unit and sales of new units are distinct routes to growth.
 

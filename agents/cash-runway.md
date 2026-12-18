@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/cash-runway/
 
 ## Cash runway
 
-As of 18 Dec 2026 · Historical cash scenarios. The ranked comparison uses reconciled AUD quarterly reports only.
+As of 19 Dec 2026 · Historical cash scenarios. The ranked comparison uses reconciled AUD quarterly reports only.
 
 45 of 118 in quarterly comparison
 

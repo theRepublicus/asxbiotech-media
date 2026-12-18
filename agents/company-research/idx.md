@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/company-research/idx/
 
 ## IDX · How much of the imaging cost program reaches cash flow?
 
-Integral Diagnostics · Helix data · 18 December 2026
+Integral Diagnostics · Helix data · 19 December 2026
 
 Separate the annualised savings estimate from savings achieved during the half. Implementation costs and changes in scan volumes can obscure the underlying result.
 

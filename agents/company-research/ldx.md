@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/company-research/ldx/
 
 ## LDX · Which patients could a FebriDx expansion reach?
 
-Lumos Diagnostics · Helix data · 18 December 2026
+Lumos Diagnostics · Helix data · 19 December 2026
 
 Check whether discussions with BARDA lead to a defined paediatric study. A new age group would require evidence beyond the population covered by the existing US indication.
 

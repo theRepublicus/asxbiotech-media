@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/company-research/pkp/
 
 ## PKP · Does beverage production growth release or consume cash?
 
-PEAK PROCESSING LIMITED · Helix data · 18 December 2026
+PEAK PROCESSING LIMITED · Helix data · 19 December 2026
 
 Compare sales with the amount tied up in stock and customer invoices. Larger production runs can reduce unit costs while increasing the need for working capital.
 

@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/company-research/cmp/
 
 ## CMP · Which parts of Somfit can support US sales?
 
-Compumedics · Helix data · 18 December 2026
+Compumedics · Helix data · 19 December 2026
 
 Check the exact indication and device version covered by each clearance. A new submission can expand the potential use of Somfit without changing what clinicians may order today.
 

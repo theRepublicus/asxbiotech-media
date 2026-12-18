@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/companies/rgt/
 
 ASX · RGT / Life sciences
 
-A$0.017 Last price · retrieved 18 Dec 2026
+A$0.017 Last price · retrieved 19 Dec 2026
 
 Market cap
 
@@ -171,7 +171,7 @@ Argent said it would use the findings alongside existing clinical data in discus
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261201/pdf/0779c8hq25t400.pdf)
 
-Directors · 18 Dec 2026
+Directors · 19 Dec 2026
 
 Mr Roby Zomer Executive Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/RGT/about)
 

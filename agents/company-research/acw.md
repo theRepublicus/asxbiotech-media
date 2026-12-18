@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/company-research/acw/
 
 ## ACW · What can the Xanamem extension actually show?
 
-Actinogen Medical · Helix data · 18 December 2026
+Actinogen Medical · Helix data · 19 December 2026
 
 An open-label extension can show how long participants stay on treatment and what adverse events emerge. Without a concurrent control group it cannot settle whether Xanamem changes the course of Alzheimer’s disease.
 

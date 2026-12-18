@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/company-research/bit/
 
 ## BIT · How could EMA advice change the SedRx study budget?
 
-BIOTRON LIMITED · Helix data · 18 December 2026
+BIOTRON LIMITED · Helix data · 19 December 2026
 
 Check whether the proposed endpoint, comparator and follow-up period survive regulatory feedback. A longer observation period could move both the readout and the next funding decision.
 

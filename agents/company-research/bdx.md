@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/company-research/bdx/
 
 ## BDX · What stands between BREASTESTplus 2 validation and paid tests?
 
-BCAL DIAGNOSTICS LIMITED · Helix data · 18 December 2026
+BCAL DIAGNOSTICS LIMITED · Helix data · 19 December 2026
 
 Follow accreditation, availability to clinicians and actual orders separately. A laboratory can be ready to offer a test well before it receives enough samples to cover its costs.
 

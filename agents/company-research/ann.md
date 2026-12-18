@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/company-research/ann/
 
 ## ANN · Can industrial sales translate into better earnings?
 
-Ansell · Helix data · 18 December 2026
+Ansell · Helix data · 19 December 2026
 
 Read the industrial segment’s sales growth alongside its margin. A larger contribution from lower-margin products could lift reported revenue while leaving less profit per dollar of sales.
 

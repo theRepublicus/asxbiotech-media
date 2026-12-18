@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/company-research/enp/
 
 ## ENP · What would establish a start date for the UCSF study?
 
-ENTROPY NEURODYNAMICS LIMITED · Helix data · 18 December 2026
+ENTROPY NEURODYNAMICS LIMITED · Helix data · 19 December 2026
 
 Look for confirmation of funding, study approval and first enrolment for TRP-8803. A proposed study leaves the timing of both expenditure and results uncertain.
 

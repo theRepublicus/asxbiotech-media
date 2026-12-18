@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/companies/oss/
 
 ASX · OSS / Life sciences
 
-A$0.010 Last price · retrieved 18 Dec 2026
+A$0.010 Last price · retrieved 19 Dec 2026
 
 Market cap
 
@@ -169,7 +169,7 @@ Before the name change, BPH Global expected continued strength in harvesting vol
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20260731/pdf/072984lflhs7vg.pdf)
 
-Directors · 18 Dec 2026
+Directors · 19 Dec 2026
 
 Mr Paul Stephenson Chair, Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/OSS/about)
 

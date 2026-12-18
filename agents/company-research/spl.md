@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/company-research/spl/
 
 ## SPL · What can early DEP HER2-Lu imaging establish?
 
-Starpharma Holdings · Helix data · 18 December 2026
+Starpharma Holdings · Helix data · 19 December 2026
 
 Check where the signal appears and how consistently it is observed. Imaging can inform distribution of the compound, while tumour response and durability require separate evidence.
 

@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/company-research/an1/
 
 ## AN1 · What is the haircare IP earn-out worth in cash?
 
-ANAGENICS LIMITED · Helix data · 18 December 2026
+ANAGENICS LIMITED · Helix data · 19 December 2026
 
 Separate proceeds received at settlement from payments dependent on later sales or other conditions. The trigger and the collection date determine how much of the sale can fund current commitments.
 

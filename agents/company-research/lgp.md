@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/company-research/lgp/
 
 ## LGP · Are higher production volumes turning into customer payments?
 
-LITTLE GREEN PHARMA LTD · Helix data · 18 December 2026
+LITTLE GREEN PHARMA LTD · Helix data · 19 December 2026
 
 Compare quantities sold with inventory and collections in the second half. Growing output ahead of demand can consume cash even when production costs per unit decline.
 

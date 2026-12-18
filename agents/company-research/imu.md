@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/company-research/imu/
 
 ## IMU · How much follow-up supports the Azer-cel response data?
 
-IMUGENE LIMITED · Helix data · 18 December 2026
+IMUGENE LIMITED · Helix data · 19 December 2026
 
 Compare the third cohort with earlier cohorts at the same time after treatment. A shorter observation window can make a newly reported response look more durable than the evidence allows.
 

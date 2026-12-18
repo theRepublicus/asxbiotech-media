@@ -9,7 +9,7 @@
     "title": "ASX biotech cash runway tracker | Quarterly cash burn",
     "url": "https://asxbiotech.com/cash-runway/",
     "markdown": "https://asxbiotech.com/agents/cash-runway.md",
-    "sha256": "f76d034e5b321ed9426a0a7c4dc42a1180af872d77e7e6c769b244eebaf51cc1"
+    "sha256": "e94b5fb795b1b34004cde00127ea048b2117541bac1b54de041fca9a48f6c9f1"
   },
   {
     "title": "ASX biotech clinical calendar",
@@ -27,14 +27,14 @@
     "title": "ADALTA LIMITED (ASX:1AD)",
     "url": "https://asxbiotech.com/companies/1ad/",
     "markdown": "https://asxbiotech.com/agents/companies/1ad.md",
-    "sha256": "e28069cf982dccfad1097cee5ec715c0d3db800481bd201e956a43d55d4992c7",
+    "sha256": "2f05d7135babf6968c73cacc7a2a6c6fd65a740b59c8e96f5da642a995de8fea",
     "ticker": "1AD"
   },
   {
     "title": "ALGORAE PHARMACEUTICALS LIMITED (ASX:1AI)",
     "url": "https://asxbiotech.com/companies/1ai/",
     "markdown": "https://asxbiotech.com/agents/companies/1ai.md",
-    "sha256": "65ebc1d3dbff4324fcaf3dcfce3e036d767818708a6f462125c3c2cd0eb03383",
+    "sha256": "74b9c616594dad25061f297c4f78ad420580e05676563c14cd594bc72e05d1d6",
     "ticker": "1AI"
   },
   {
@@ -55,7 +55,7 @@
     "title": "ACRUX LIMITED (ASX:ACR)",
     "url": "https://asxbiotech.com/companies/acr/",
     "markdown": "https://asxbiotech.com/agents/companies/acr.md",
-    "sha256": "4f752b9f86b61923311e9afd63e5a0babe87d7f8fc125b673a83da2ad67c3591",
+    "sha256": "bd255f7ac15fe7ef6b746ae2b14ed340553a1df3a3c3fdb51d9e5a7c9ebf4941",
     "ticker": "ACR"
   },
   {
@@ -69,7 +69,7 @@
     "title": "ANTEOTECH LTD (ASX:ADO)",
     "url": "https://asxbiotech.com/companies/ado/",
     "markdown": "https://asxbiotech.com/agents/companies/ado.md",
-    "sha256": "4aa8a6fe6090c63ec93c43d3b96445ac653f4ecaecd1f7dc2016376649bd5685",
+    "sha256": "2f131bb575cb5b040a7a8ac61d40dd2b9db1bb162e04b0660aedce245854b593",
     "ticker": "ADO"
   },
   {
@@ -83,7 +83,7 @@
     "title": "ARGENICA THERAPEUTICS LIMITED (ASX:AGN)",
     "url": "https://asxbiotech.com/companies/agn/",
     "markdown": "https://asxbiotech.com/agents/companies/agn.md",
-    "sha256": "c80fa782bd36bd1a2390ad579c8409fab23f7553deac26009d06947cedc921c7",
+    "sha256": "1c28b6c21cb5318ea325ab596ea3a6eb994ec794152b56885d18f7b17db9cc5c",
     "ticker": "AGN"
   },
   {
@@ -104,7 +104,7 @@
     "title": "ANAGENICS LIMITED (ASX:AN1)",
     "url": "https://asxbiotech.com/companies/an1/",
     "markdown": "https://asxbiotech.com/agents/companies/an1.md",
-    "sha256": "90ad2d1416f5724b9c6efde7ff9ccaf05d80985a1ffa09ad71464b60e7ac1067",
+    "sha256": "82a48db93d843e3907a7bb09012ca3253bf97faf5e7ef4b1df010eb2b4bd49c7",
     "ticker": "AN1"
   },
   {
@@ -118,7 +118,7 @@
     "title": "ANATARA LIFESCIENCES LTD (ASX:ANR)",
     "url": "https://asxbiotech.com/companies/anr/",
     "markdown": "https://asxbiotech.com/agents/companies/anr.md",
-    "sha256": "19796061a31b63b6bef5294ea4eacbd694b7f83f3783969a3b7d050ef6217a5a",
+    "sha256": "fd46b4906e109090d8d90eb63917ab3fabe48ec51e0683289ebadca40cb23835",
     "ticker": "ANR"
   },
   {
@@ -146,7 +146,7 @@
     "title": "AVECHO BIOTECHNOLOGY LIMITED (ASX:AVE)",
     "url": "https://asxbiotech.com/companies/ave/",
     "markdown": "https://asxbiotech.com/agents/companies/ave.md",
-    "sha256": "bfa0e190b4925881f25a8d9c0aa7b205c90df5f491073d992c9cd3711b6d9bca",
+    "sha256": "c70e77e64d010ccd1cc69ccb7dfd49437acf2ef28bbf28f1fefcbc364e3b370f",
     "ticker": "AVE"
   },
   {
@@ -181,14 +181,14 @@
     "title": "BCAL DIAGNOSTICS LIMITED (ASX:BDX)",
     "url": "https://asxbiotech.com/companies/bdx/",
     "markdown": "https://asxbiotech.com/agents/companies/bdx.md",
-    "sha256": "f0f4ec4c55c4bdd7b8ea6e39d8e53bba8926b6b5f0f42e2b983d8dad27857d68",
+    "sha256": "69fc972bcbb88ca7819fc67d75d91bc83d21e9f110a594095d8ea04d682c9c50",
     "ticker": "BDX"
   },
   {
     "title": "BIOTRON LIMITED (ASX:BIT)",
     "url": "https://asxbiotech.com/companies/bit/",
     "markdown": "https://asxbiotech.com/agents/companies/bit.md",
-    "sha256": "e718708bb2863e79cdd327143b69d071bf0add8b968f85c5b278fda1990db9f8",
+    "sha256": "bd1c5a3a6abb201d49398d8a97ace18a2b7d374fea662653c47b52df9aff5ddb",
     "ticker": "BIT"
   },
   {
@@ -209,7 +209,7 @@
     "title": "CANN GROUP LIMITED (ASX:CAN)",
     "url": "https://asxbiotech.com/companies/can/",
     "markdown": "https://asxbiotech.com/agents/companies/can.md",
-    "sha256": "4e18350aa40bc5ccfd244cc6deedaa9222f1c8ec4a14d5f088117c5661effcdc",
+    "sha256": "7a4d3dd41970d8fa1b053b3abfedb069a4aa0ee5ddbd89d018789b8938c56482",
     "ticker": "CAN"
   },
   {
@@ -223,14 +223,14 @@
     "title": "CHIMERIC THERAPEUTICS LIMITED (ASX:CHM)",
     "url": "https://asxbiotech.com/companies/chm/",
     "markdown": "https://asxbiotech.com/agents/companies/chm.md",
-    "sha256": "31bec8fbdf00c94f963ad2b18f5cd01f2bb8f1c1eacee808a3e234b0d6e2e2f5",
+    "sha256": "fa40fefa7d0193aa5cf70f76859d31794c679fc933f2c66a0b1e068e3ce7b728",
     "ticker": "CHM"
   },
   {
     "title": "CAMBIUM BIO LIMITED (ASX:CMB)",
     "url": "https://asxbiotech.com/companies/cmb/",
     "markdown": "https://asxbiotech.com/agents/companies/cmb.md",
-    "sha256": "572feb3c4192ec69a00f515b26977e54370bddfd90dca44e6ea78c59dcb63cda",
+    "sha256": "9c1ce39a27aa368b71b8ff0cade972da5cd303b7fc0cbd3a51692b663fce85fd",
     "ticker": "CMB"
   },
   {
@@ -244,14 +244,14 @@
     "title": "Cochlear (ASX:COH)",
     "url": "https://asxbiotech.com/companies/coh/",
     "markdown": "https://asxbiotech.com/agents/companies/coh.md",
-    "sha256": "fc9e0043b73735197ccbe9d5ab7ef613eef018f817b89a985f92669f91f05fd3",
+    "sha256": "d3d20e36805920ceae6e527886493edf64fd8c3bfafcbf1cb3a1e9d3deba5117",
     "ticker": "COH"
   },
   {
     "title": "CLEO DIAGNOSTICS LTD (ASX:COV)",
     "url": "https://asxbiotech.com/companies/cov/",
     "markdown": "https://asxbiotech.com/agents/companies/cov.md",
-    "sha256": "3f4a1ad200b0779a52da5ee5d1505208f5e08fb9979cb13b47e01e5e1f61b848",
+    "sha256": "cedd75f962a55525214e870bb9934f2ae0408c31591f0db92e8286d6dfc4d288",
     "ticker": "COV"
   },
   {
@@ -300,21 +300,21 @@
     "title": "CYNATA THERAPEUTICS LIMITED (ASX:CYP)",
     "url": "https://asxbiotech.com/companies/cyp/",
     "markdown": "https://asxbiotech.com/agents/companies/cyp.md",
-    "sha256": "3ee75bcd1febec83463f255941567838dc91d7c78c2914cd2f31ae894efd986a",
+    "sha256": "874fd9454987b461ff7e1d188ab0d44838cf344bed47d073a6fc8d7fcf264336",
     "ticker": "CYP"
   },
   {
     "title": "CERYVYN THERAPEUTICS LIMITED (ASX:CYV)",
     "url": "https://asxbiotech.com/companies/cyv/",
     "markdown": "https://asxbiotech.com/agents/companies/cyv.md",
-    "sha256": "d3cda762d6a746d844b58fcc9f1ce445c8c25abd24b78addb0555deb90be7cca",
+    "sha256": "3d560fbf57fc99a94cd512c639b9643ef2b718c19e9105d85f2aaf059051d240",
     "ticker": "CYV"
   },
   {
     "title": "DORSAVI LTD (ASX:DVL)",
     "url": "https://asxbiotech.com/companies/dvl/",
     "markdown": "https://asxbiotech.com/agents/companies/dvl.md",
-    "sha256": "71710477827a7887701f363c24a9def3073fe617486f2e7c3879a7b26e7a90ea",
+    "sha256": "3fe093435fd8da1147bd9c019039eff84fda13a211596466ca9f6d8888aa25d1",
     "ticker": "DVL"
   },
   {
@@ -335,7 +335,7 @@
     "title": "ECS BOTANICS HOLDINGS LTD (ASX:ECS)",
     "url": "https://asxbiotech.com/companies/ecs/",
     "markdown": "https://asxbiotech.com/agents/companies/ecs.md",
-    "sha256": "ccb520a029ad038eefbcc606e89934984c89b5d2257e4ac3fa43734af6ad80f2",
+    "sha256": "8f12a728530b678661e49b29efd8369b75077c58cfa1a3417702d17ebe683470",
     "ticker": "ECS"
   },
   {
@@ -356,7 +356,7 @@
     "title": "ENTROPY NEURODYNAMICS LIMITED (ASX:ENP)",
     "url": "https://asxbiotech.com/companies/enp/",
     "markdown": "https://asxbiotech.com/agents/companies/enp.md",
-    "sha256": "e5d768d7514f01a4d9ba8a2724d157c60d37428175cbc94ba2d1d7f4bd2d46fd",
+    "sha256": "8fb8c12b04d50ee97d24c3abb9d47898c4ea762c177b6db00eb84f880f555071",
     "ticker": "ENP"
   },
   {
@@ -370,7 +370,7 @@
     "title": "EPSILON HEALTHCARE LIMITED (ASX:EPN)",
     "url": "https://asxbiotech.com/companies/epn/",
     "markdown": "https://asxbiotech.com/agents/companies/epn.md",
-    "sha256": "5a9c20d747092c0ac20060f26da3793a32323cb5a79de8a263b6eeb93497b9e7",
+    "sha256": "fef8503bfa8a18b478a9ca56391c5326eab0d540836f09a47f7369541534e053",
     "ticker": "EPN"
   },
   {
@@ -398,7 +398,7 @@
     "title": "GENETIC SIGNATURES LIMITED (ASX:GSS)",
     "url": "https://asxbiotech.com/companies/gss/",
     "markdown": "https://asxbiotech.com/agents/companies/gss.md",
-    "sha256": "5d5dec7a5a6a9d9c5aab6ee4b28a26151218f418c5a11a2d3e0a18729016de54",
+    "sha256": "daf58df111436eb21f965a580cd8cdabd69d3c28a1996877403e88e340104531",
     "ticker": "GSS"
   },
   {
@@ -426,7 +426,7 @@
     "title": "IDT AUSTRALIA LIMITED (ASX:IDT)",
     "url": "https://asxbiotech.com/companies/idt/",
     "markdown": "https://asxbiotech.com/agents/companies/idt.md",
-    "sha256": "5b5967cf18a0db95df9cfb1f3c7c5eb04af08bfdfabd8cf8691c61f6787eb8b4",
+    "sha256": "26351d0706c26ac3b21603cbdbad31f532f4cf76426182c5305bb6879fa5d5aa",
     "ticker": "IDT"
   },
   {
@@ -468,28 +468,28 @@
     "title": "IMUGENE LIMITED (ASX:IMU)",
     "url": "https://asxbiotech.com/companies/imu/",
     "markdown": "https://asxbiotech.com/agents/companies/imu.md",
-    "sha256": "949a9b07559e7f5d6616e0d05d823c234a3fc3d6a5c70f3a7e5bff5a1d1d8d2c",
+    "sha256": "72738dab13a75916186c5d603ecd97e6a3e0dd51db442176a833b786bd1caa6c",
     "ticker": "IMU"
   },
   {
     "title": "INVERT GRAPHITE LIMITED (ASX:IVG)",
     "url": "https://asxbiotech.com/companies/ivg/",
     "markdown": "https://asxbiotech.com/agents/companies/ivg.md",
-    "sha256": "bcf091b892d6084fcc471e6f92e703fa650ef5fcefbce109fd8a9873f6a7ba80",
+    "sha256": "890437ddc7ef737068f3c9871ed23a802da8ac6f63063daa34e45e12508013cc",
     "ticker": "IVG"
   },
   {
     "title": "INVION LIMITED (ASX:IVX)",
     "url": "https://asxbiotech.com/companies/ivx/",
     "markdown": "https://asxbiotech.com/agents/companies/ivx.md",
-    "sha256": "23f389c60f55587a79c8bd062d30a4f5196317a4c8de960811e051459268bf8f",
+    "sha256": "f64ebc552ee668952ec7a86bcff058955d7a123631ae7c911f8a4c4e1e686053",
     "ticker": "IVX"
   },
   {
     "title": "INVEX THERAPEUTICS LTD (ASX:IXC)",
     "url": "https://asxbiotech.com/companies/ixc/",
     "markdown": "https://asxbiotech.com/agents/companies/ixc.md",
-    "sha256": "6c3710aa289893810256040736c021b096495b6ca8747585d62fb78846b84972",
+    "sha256": "1f2f2b3648c086e05b576d25e8d476edcbc5d65af8b9b03a8b87ccbed43eee04",
     "ticker": "IXC"
   },
   {
@@ -503,7 +503,7 @@
     "title": "LITTLE GREEN PHARMA LTD (ASX:LGP)",
     "url": "https://asxbiotech.com/companies/lgp/",
     "markdown": "https://asxbiotech.com/agents/companies/lgp.md",
-    "sha256": "c0e80397b8dbc2de554441d92df67d8dca9119fca7b567bcb046d198affa7a62",
+    "sha256": "19ed9a85cf09aef0e0a79d13b2c835db3ace27ce6c4bf1bfc62d6f5818c06734",
     "ticker": "LGP"
   },
   {
@@ -524,7 +524,7 @@
     "title": "MEMPHASYS LIMITED (ASX:MEM)",
     "url": "https://asxbiotech.com/companies/mem/",
     "markdown": "https://asxbiotech.com/agents/companies/mem.md",
-    "sha256": "237e55e7ca8ac321351d2ed7716be4c48f59f21dddb677fc49b284b9e46adaa6",
+    "sha256": "1395bef35d5cfa066b96c6b3ba47886037d8f4b8c792d016a9d1f6dfc076ad9b",
     "ticker": "MEM"
   },
   {
@@ -594,14 +594,14 @@
     "title": "NEXALIS THERAPEUTICS LTD (ASX:NX1)",
     "url": "https://asxbiotech.com/companies/nx1/",
     "markdown": "https://asxbiotech.com/agents/companies/nx1.md",
-    "sha256": "b1117fc6a4c5cb037cba020cf741f7f23ea7dec913a85ac35a466d74704b63b1",
+    "sha256": "26e758d9b4f1ed3c74f6013e8506f206e0177ad2a3b181cc2d247e661962aabb",
     "ticker": "NX1"
   },
   {
     "title": "NEXSEN LIMITED (ASX:NXN)",
     "url": "https://asxbiotech.com/companies/nxn/",
     "markdown": "https://asxbiotech.com/agents/companies/nxn.md",
-    "sha256": "03110feae828e5c5b11cdb41e2b8b8d8d63fa4fa927108b5ca38584475de9e10",
+    "sha256": "1a20c8113dec19411c5a657e363f010397a4bb8daaacaba101d80ebd6af96103",
     "ticker": "NXN"
   },
   {
@@ -629,28 +629,28 @@
     "title": "ONCOSIL MEDICAL LTD (ASX:OSL)",
     "url": "https://asxbiotech.com/companies/osl/",
     "markdown": "https://asxbiotech.com/agents/companies/osl.md",
-    "sha256": "99229ec1794c4a34820bef352461b42d9e7ecbfa673ca3fa9280a4b3c2faaeac",
+    "sha256": "d7cf382c5e4b5c849261e21c84b6dd17c575f13b262c09864ab8647667044f41",
     "ticker": "OSL"
   },
   {
     "title": "OCEAN SCIENCES LTD (ASX:OSS)",
     "url": "https://asxbiotech.com/companies/oss/",
     "markdown": "https://asxbiotech.com/agents/companies/oss.md",
-    "sha256": "2274a1960b88765d309fcbe387107158dcfd2f464eb44ec03d61f15c54a8b9e2",
+    "sha256": "2baa29c08074cf64a8b2940a100ad3a73ddfe6b22150b9176019a02c2cc7fb84",
     "ticker": "OSS"
   },
   {
     "title": "PATRYS LIMITED (ASX:PAB)",
     "url": "https://asxbiotech.com/companies/pab/",
     "markdown": "https://asxbiotech.com/agents/companies/pab.md",
-    "sha256": "29c31a5c857b4e9a45c4bcd3824136240ec0561c95e0d16472b2452cd9550b0a",
+    "sha256": "33cf29000ccf63536173c94b4ece3f39d02fda1de833c30ffe00d1c4b02d7204",
     "ticker": "PAB"
   },
   {
     "title": "PARADIGM BIOPHARMACEUTICALS LIMITED (ASX:PAR)",
     "url": "https://asxbiotech.com/companies/par/",
     "markdown": "https://asxbiotech.com/agents/companies/par.md",
-    "sha256": "7f574ac912cb481c1f94cca3573e38529244fa08ffabb17528bef713682a8a0a",
+    "sha256": "e6345ce7d4b04e31eda2d074c369cc995bdce0735c3e6104e9a1d5d8f8d5669f",
     "ticker": "PAR"
   },
   {
@@ -664,21 +664,21 @@
     "title": "PERCHERON THERAPEUTICS LIMITED (ASX:PER)",
     "url": "https://asxbiotech.com/companies/per/",
     "markdown": "https://asxbiotech.com/agents/companies/per.md",
-    "sha256": "0405a6bd13cf345c8d3d5f7a0e3eb791b0e5cbba0a1d179d2ce1822ffa25e27a",
+    "sha256": "5cf09db97d52364019ab20832e06a4a592864884d5224be8249927af0d435d39",
     "ticker": "PER"
   },
   {
     "title": "PROTEOMICS INTERNATIONAL LABORATORIES LTD (ASX:PIQ)",
     "url": "https://asxbiotech.com/companies/piq/",
     "markdown": "https://asxbiotech.com/agents/companies/piq.md",
-    "sha256": "ca093624beb2e2bd052314f9d9f07cff57f95c75cc37118223c820e53ef46abd",
+    "sha256": "d0746719b5ae048ffaa6e0d0848c76f3c538cb752be895bb8b97573ba78d0bea",
     "ticker": "PIQ"
   },
   {
     "title": "PEAK PROCESSING LIMITED (ASX:PKP)",
     "url": "https://asxbiotech.com/companies/pkp/",
     "markdown": "https://asxbiotech.com/agents/companies/pkp.md",
-    "sha256": "fd784a4381d15ea85977a4bd496e20f78ccbacac721ce798f7d88a55cc690380",
+    "sha256": "20d3e0865485ba88690b9f03c48d270bda7593cb3c7aaa31a3b5edcad40566d9",
     "ticker": "PKP"
   },
   {
@@ -720,7 +720,7 @@
     "title": "RADIOPHARM THERANOSTICS LIMITED (ASX:RAD)",
     "url": "https://asxbiotech.com/companies/rad/",
     "markdown": "https://asxbiotech.com/agents/companies/rad.md",
-    "sha256": "9452113928a55c31ac997aee484b7e0a1e74138e26f22eaa319b99e605315577",
+    "sha256": "e8de08495c66f035ecaed1323e6c9aa057c6773aa4d50e653548f4a38a9b40ea",
     "ticker": "RAD"
   },
   {
@@ -734,7 +734,7 @@
     "title": "ARGENT BIOPHARMA LIMITED (ASX:RGT)",
     "url": "https://asxbiotech.com/companies/rgt/",
     "markdown": "https://asxbiotech.com/agents/companies/rgt.md",
-    "sha256": "6c0a38c640e85258056d4a6e0f35d229d604321607978e4cd03f864110dd1cbf",
+    "sha256": "89aef576ac4ac1c244490ef32e395f576d8fe52a34d7036d63038272bdc853dc",
     "ticker": "RGT"
   },
   {
@@ -769,7 +769,7 @@
     "title": "SYNTARA LIMITED (ASX:SNT)",
     "url": "https://asxbiotech.com/companies/snt/",
     "markdown": "https://asxbiotech.com/agents/companies/snt.md",
-    "sha256": "03c5758cb4d80527fbc72bd34e337b2b4af20c6d1f4a315858dce313938fb4bf",
+    "sha256": "dee2d11e3d1be94ca838c611ccffb566c18fb0ef932f4552dbc2562ac235e1ef",
     "ticker": "SNT"
   },
   {
@@ -811,7 +811,7 @@
     "title": "TISSUE REPAIR LTD (ASX:TRP)",
     "url": "https://asxbiotech.com/companies/trp/",
     "markdown": "https://asxbiotech.com/agents/companies/trp.md",
-    "sha256": "a53750d057c06e69681c90bbfa014151a43185a9f90cf2164ad54bea3ecbf7e6",
+    "sha256": "5db6c4d7c634da5095e65455c31efba66c478f8a4730f9967647aa62c98e496c",
     "ticker": "TRP"
   },
   {
@@ -825,7 +825,7 @@
     "title": "VECTUS BIOSYSTEMS LIMITED (ASX:VBS)",
     "url": "https://asxbiotech.com/companies/vbs/",
     "markdown": "https://asxbiotech.com/agents/companies/vbs.md",
-    "sha256": "9dc59f60455460155b94dfa4c836c89eea6e3165e85a24c7b20aa8606cccb44d",
+    "sha256": "f2c673b83667744aedd023afda2e53f176a1c66fb68b863b03f9e66a81d8d1a2",
     "ticker": "VBS"
   },
   {
@@ -839,7 +839,7 @@
     "title": "VITA LIFE SCIENCES LIMITED (ASX:VLS)",
     "url": "https://asxbiotech.com/companies/vls/",
     "markdown": "https://asxbiotech.com/agents/companies/vls.md",
-    "sha256": "6476c253a6b8dc68ef9281b110e3e6c1e23b2a2bae411f2efa827aeac322aa7c",
+    "sha256": "e47c9950cd4b1458c2187e57289993ae249c9327a411c26bdb582d60ae6f2144",
     "ticker": "VLS"
   },
   {
@@ -853,826 +853,826 @@
     "title": "1AD · What would move EW-001 from manufacturing to the clinic?",
     "url": "https://asxbiotech.com/company-research/1ad/",
     "markdown": "https://asxbiotech.com/agents/company-research/1ad.md",
-    "sha256": "5e8c67047bd01f5f743a37e9641eb705a446cbc8fe904af3be116b6728327076",
+    "sha256": "9860c9077707fa327c349e92c5ea39ae83aa2cefec00d6413e4626efc11a5326",
     "ticker": "1AD"
   },
   {
     "title": "1AI · How useful are GapWatch shortage forecasts?",
     "url": "https://asxbiotech.com/company-research/1ai/",
     "markdown": "https://asxbiotech.com/agents/company-research/1ai.md",
-    "sha256": "425c592fd680bbf15ca188c4424775d1c021d021965a0acd58befa6ebe7a7de6",
+    "sha256": "e241d2be43ae3177e0ff05b36f09f33a47b6451bb1e22ada5c66e3d48b34be81",
     "ticker": "1AI"
   },
   {
     "title": "4DX · When does a CT:VQ agreement become recurring revenue?",
     "url": "https://asxbiotech.com/company-research/4dx/",
     "markdown": "https://asxbiotech.com/agents/company-research/4dx.md",
-    "sha256": "fb964e720d2207d50f68299edfbb3497b42a0df25ea227c512b2be793b31cac0",
+    "sha256": "9de9078c3708e8329162c46252601092a30452fa4ebd05535661d83b51a745e3",
     "ticker": "4DX"
   },
   {
     "title": "ACL · How much flexibility does the next bank facility give pathology operations?",
     "url": "https://asxbiotech.com/company-research/acl/",
     "markdown": "https://asxbiotech.com/agents/company-research/acl.md",
-    "sha256": "6a7a1c824983d18de22f13c32cc2928bc7ee040c61f3273fdbd5fbbc56fcb016",
+    "sha256": "36677621cd878eeac9450387bca7dd2ed75087da391f7f57c967f97a78384de0",
     "ticker": "ACL"
   },
   {
     "title": "ACR · What remains before the testosterone spray enters Phase 3?",
     "url": "https://asxbiotech.com/company-research/acr/",
     "markdown": "https://asxbiotech.com/agents/company-research/acr.md",
-    "sha256": "f53419e790805424e96abc4ab329bcbf0f2729bde621b405624c57da5d85bef9",
+    "sha256": "916a7451b5e5fc71cad080c1763baa2519c8385e7559c92e8a01ef564de77f4d",
     "ticker": "ACR"
   },
   {
     "title": "ACW · What can the Xanamem extension actually show?",
     "url": "https://asxbiotech.com/company-research/acw/",
     "markdown": "https://asxbiotech.com/agents/company-research/acw.md",
-    "sha256": "afc5f30001249411cd1dbeb44ebb9c3d610aa9a5c7f4da91f4281da5e914429b",
+    "sha256": "8963aae952b6493418781050050b09f2e32fc21e8592e176573179f73416acd0",
     "ticker": "ACW"
   },
   {
     "title": "ADO · How much of the grant can support operations?",
     "url": "https://asxbiotech.com/company-research/ado/",
     "markdown": "https://asxbiotech.com/agents/company-research/ado.md",
-    "sha256": "fda2b561de96b0eb1d1839baf678c6c5d5fbcc9302239da872edd9c16eb223dc",
+    "sha256": "432c5298349373713c6e98dfe0cd6b11a9f55db37b49fadeac57a2228b2fe87b",
     "ticker": "ADO"
   },
   {
     "title": "AFP · What would a US eye drop filing change?",
     "url": "https://asxbiotech.com/company-research/afp/",
     "markdown": "https://asxbiotech.com/agents/company-research/afp.md",
-    "sha256": "3ce01004e6fc0f29835ddb91bcb09ea15cc3ab2952b2948163164907e4c885f0",
+    "sha256": "c8c21afb14c710e4d5749f89f9921ab13e6a8649c8cbe8ad485d801701c7a5cc",
     "ticker": "AFP"
   },
   {
     "title": "AGN · What would resolve the US hold on Xaranetide?",
     "url": "https://asxbiotech.com/company-research/agn/",
     "markdown": "https://asxbiotech.com/agents/company-research/agn.md",
-    "sha256": "009d334996d0b456e9144db16109500794967c41729904b0c4f6da771ee581a2",
+    "sha256": "b19db2f85bfe6aaa217ce4e0bf2101269246165d0f4aa8f484c852f644a412c6",
     "ticker": "AGN"
   },
   {
     "title": "ALA · What does the first ALA-101 dose group establish?",
     "url": "https://asxbiotech.com/company-research/ala/",
     "markdown": "https://asxbiotech.com/agents/company-research/ala.md",
-    "sha256": "e850270a8319b1c720fb815dd7d3a5f457155175df6d719ffcc5544abf70ae42",
+    "sha256": "7197bf90428ee7161374a232b3f44b156b934dfb04b572b621c7036dbd3c4aeb",
     "ticker": "ALA"
   },
   {
     "title": "ALC · How much of Miya Flow is live in hospitals?",
     "url": "https://asxbiotech.com/company-research/alc/",
     "markdown": "https://asxbiotech.com/agents/company-research/alc.md",
-    "sha256": "e6c2828a4fc719923c298dd7306981fb3c3dfd0e7a95f7c041dadd80bfba9182",
+    "sha256": "e2284a4dcc64ccb638f475a8c79a9dae693b342c099d980e7c0032f660e4ad76",
     "ticker": "ALC"
   },
   {
     "title": "AN1 · What is the haircare IP earn-out worth in cash?",
     "url": "https://asxbiotech.com/company-research/an1/",
     "markdown": "https://asxbiotech.com/agents/company-research/an1.md",
-    "sha256": "0fbb3ecf31aa3641224e059d3d5ffd0be5991851f202329ea467d92c003f26b8",
+    "sha256": "4e95e8e6b956ee890cb4f5b2d658b7a8f778fc89b9da9a375eaef712ba0e8419",
     "ticker": "AN1"
   },
   {
     "title": "ANN · Can industrial sales translate into better earnings?",
     "url": "https://asxbiotech.com/company-research/ann/",
     "markdown": "https://asxbiotech.com/agents/company-research/ann.md",
-    "sha256": "1cb2435d1e3536dbaa9fda2c4fa3458286da2725f10e50d9a85ca7c98753a48e",
+    "sha256": "39ebbbe8e33177830fa15a0780f15bcb2eed9c4967ebabc22328ee7344919229",
     "ticker": "ANN"
   },
   {
     "title": "ANR · What would make the obesity program ready for the next stage?",
     "url": "https://asxbiotech.com/company-research/anr/",
     "markdown": "https://asxbiotech.com/agents/company-research/anr.md",
-    "sha256": "ceebe28062be6548a2ef2e7df9e58326a741ffa2ac0294dc75304fdb61229e75",
+    "sha256": "59c987aa122fddd102f29b8febbbca86011007f6faa114c388e4284aac4ffa5f",
     "ticker": "ANR"
   },
   {
     "title": "ARX · How does outpatient reimbursement affect Symphony demand?",
     "url": "https://asxbiotech.com/company-research/arx/",
     "markdown": "https://asxbiotech.com/agents/company-research/arx.md",
-    "sha256": "50e8a6ea19cfc0a0bed6fe1dc72f415dbd6cd95c57ee86a917cf64eb46f67f3f",
+    "sha256": "93d298054e27d0ae2107559811219bf76864a757475f76c49559e7236641beda",
     "ticker": "ARX"
   },
   {
     "title": "ATH · When does ATH434 Phase 3 spending become committed?",
     "url": "https://asxbiotech.com/company-research/ath/",
     "markdown": "https://asxbiotech.com/agents/company-research/ath.md",
-    "sha256": "fa9eb497bbc2af9b80fe4cbaac821fed6338111a034cdefdbb47fea78a16a7c2",
+    "sha256": "264d203473a4ccc0d65576df4a5f2bc448a4615f0edaf372191862a5ce2441ef",
     "ticker": "ATH"
   },
   {
     "title": "ATX · How should investors read the next Narmafotinib combination update?",
     "url": "https://asxbiotech.com/company-research/atx/",
     "markdown": "https://asxbiotech.com/agents/company-research/atx.md",
-    "sha256": "718813532811e1dbc5f074f7d5ed4aa99d47079b1408dc90780781f1d6311f58",
+    "sha256": "26b97117d0de6e2566b3829f065719505d2f9699ce10f64bdcd5969b37f09798",
     "ticker": "ATX"
   },
   {
     "title": "AVE · Are new insomnia study sites bringing in patients?",
     "url": "https://asxbiotech.com/company-research/ave/",
     "markdown": "https://asxbiotech.com/agents/company-research/ave.md",
-    "sha256": "42d900060c6af8a778536afd21036504d4703497430c451033b85b35c5033b8b",
+    "sha256": "e42e922d72b9f6efbeb6f6f0cad48a8a096b244b8e668a638d784bdbfe697de4",
     "ticker": "AVE"
   },
   {
     "title": "AVH · How repeatable is RECELL cash generation?",
     "url": "https://asxbiotech.com/company-research/avh/",
     "markdown": "https://asxbiotech.com/agents/company-research/avh.md",
-    "sha256": "f5ec944a509b4889477d2445046c8da793eeea2d2e2e3f3834e00e9db544bff5",
+    "sha256": "e7c5a10b36b07a15e0bdb75a737528c931c85df5414018efb3ec348e949bf9cd",
     "ticker": "AVH"
   },
   {
     "title": "AVR · What changes when the Medtronic standstill ends?",
     "url": "https://asxbiotech.com/company-research/avr/",
     "markdown": "https://asxbiotech.com/agents/company-research/avr.md",
-    "sha256": "6fc13e01806649705c424c8a49c68b533460bc8d1ee4803e8147d426ce497f46",
+    "sha256": "6062d4e31de5efe519dccf3480aa43a4a650a2fbc6817f377f8e16c10697f46d",
     "ticker": "AVR"
   },
   {
     "title": "AYA · How much cash comes from Salix customers?",
     "url": "https://asxbiotech.com/company-research/aya/",
     "markdown": "https://asxbiotech.com/agents/company-research/aya.md",
-    "sha256": "6001df9662497b0f6bb5dd756bb651ed9f1d89202fbccd7922878867a95aacfb",
+    "sha256": "6ae11f2c3b3376a1d8dbdf4ec36ab3ebf3ca50f7c3973838fa1c0ab2ea3bacab",
     "ticker": "AYA"
   },
   {
     "title": "BB1 · What evidence will support the BlinkLab Dx 1 submission?",
     "url": "https://asxbiotech.com/company-research/bb1/",
     "markdown": "https://asxbiotech.com/agents/company-research/bb1.md",
-    "sha256": "5eb5b0df48148608557952b3c71aa4d781d7b36811522cc5c9cbb51c58b79629",
+    "sha256": "6e9a1a6aaad1b7e4bd24343b23ea6b474eefd1c1cab3864da16913d279802ca5",
     "ticker": "BB1"
   },
   {
     "title": "BDX · What stands between BREASTESTplus 2 validation and paid tests?",
     "url": "https://asxbiotech.com/company-research/bdx/",
     "markdown": "https://asxbiotech.com/agents/company-research/bdx.md",
-    "sha256": "538fb8ad6a976870ec3ed9ab07f0a35387663b54b05fe2ed9c84b2084a06d699",
+    "sha256": "3caf0033bce427d6f01422702e15b1cd28e037850b2d20de7d28338393ec526d",
     "ticker": "BDX"
   },
   {
     "title": "BIT · How could EMA advice change the SedRx study budget?",
     "url": "https://asxbiotech.com/company-research/bit/",
     "markdown": "https://asxbiotech.com/agents/company-research/bit.md",
-    "sha256": "9620780322bd64584ced09590db6300c7f44d3e4b1fce3e01748e411218b28a6",
+    "sha256": "baa783ef3ed42766dc8bdddda29a811dcfa2991d42dfbe24a89da9364f1425d4",
     "ticker": "BIT"
   },
   {
     "title": "BLS · When can the Scottish facility contribute revenue?",
     "url": "https://asxbiotech.com/company-research/bls/",
     "markdown": "https://asxbiotech.com/agents/company-research/bls.md",
-    "sha256": "98802321e2604e715a04043876aadec906b6be284a9b64a14019ec9cb7dbfad3",
+    "sha256": "b02b182ffb7c0fa1d4d5c5f5b2b89a14c8e2dca0b447e8c58c217577a3e8c457",
     "ticker": "BLS"
   },
   {
     "title": "BOT · Does Sofdra use continue after the first prescription?",
     "url": "https://asxbiotech.com/company-research/bot/",
     "markdown": "https://asxbiotech.com/agents/company-research/bot.md",
-    "sha256": "d41e6166b3132ecb9dca481751fa44b1dfd2950ff6482fda4ea0f502a4df8cc0",
+    "sha256": "fec06f844034d056b2d6a6da2bf3253375873f72c997a5b3dcee10cf846b72ec",
     "ticker": "BOT"
   },
   {
     "title": "CAN · How quickly do Mildura shipments turn into cash?",
     "url": "https://asxbiotech.com/company-research/can/",
     "markdown": "https://asxbiotech.com/agents/company-research/can.md",
-    "sha256": "5620963a508c79976b1741d3c7932337a85af0577dc2940a0608557b0292c23c",
+    "sha256": "c7f96bbe1f12e18d52a1f73c4d09b6a063d19735fa2081ac06ca34388d9f9c6a",
     "ticker": "CAN"
   },
   {
     "title": "CGS · How much clinical trial work converts to revenue this year?",
     "url": "https://asxbiotech.com/company-research/cgs/",
     "markdown": "https://asxbiotech.com/agents/company-research/cgs.md",
-    "sha256": "b26d1c44132387ba1c812712022e6d5c62d1d0aec1575c837a5461120c955e54",
+    "sha256": "5c7a96695219a414e953225378da817e9eb8f7ef58c5d50fcfe736b7d84f912a",
     "ticker": "CGS"
   },
   {
     "title": "CHM · What can follow-up add to the CDH17 results?",
     "url": "https://asxbiotech.com/company-research/chm/",
     "markdown": "https://asxbiotech.com/agents/company-research/chm.md",
-    "sha256": "1cf888900d968f7d30cdb2242766d9e3fe193f77411bb003ba1aa59aae56d7f9",
+    "sha256": "6490c3525facb599e8961560f62501e49fccc110b7785476b54c030388ab95a5",
     "ticker": "CHM"
   },
   {
     "title": "CMB · When will CAMOMILE-2 begin generating evidence?",
     "url": "https://asxbiotech.com/company-research/cmb/",
     "markdown": "https://asxbiotech.com/agents/company-research/cmb.md",
-    "sha256": "29997b29f1f7da6ad6f520d308552e270de9ec94d9716e3c8437ec94575f8a04",
+    "sha256": "1dfff16e42605bb94d20497c47a576645429d4fdbe96fd39b43801da3ed4a1b8",
     "ticker": "CMB"
   },
   {
     "title": "CMP · Which parts of Somfit can support US sales?",
     "url": "https://asxbiotech.com/company-research/cmp/",
     "markdown": "https://asxbiotech.com/agents/company-research/cmp.md",
-    "sha256": "1f38fe1ff553f8c5f2f1f01652b673174e5bc06c94a2eb0a1bb5663a53c3e27a",
+    "sha256": "bd55a5a39b28be7c9019f2755832bcf3ed3feb866ee374ebe084f1438cdc803a",
     "ticker": "CMP"
   },
   {
     "title": "COH · Is cochlear implant growth coming from new users or upgrades?",
     "url": "https://asxbiotech.com/company-research/coh/",
     "markdown": "https://asxbiotech.com/agents/company-research/coh.md",
-    "sha256": "62f27a71b9e8c06ebe5a959cafcfe4302e6a042c728980457b27c5933d4abfae",
+    "sha256": "be5a9e7637b5cd67e9fb118f08100c2e9000cf0f08e36cbe74246cf9d7293993",
     "ticker": "COH"
   },
   {
     "title": "COV · What needs to happen before the ovarian test can launch?",
     "url": "https://asxbiotech.com/company-research/cov/",
     "markdown": "https://asxbiotech.com/agents/company-research/cov.md",
-    "sha256": "5263834ed4ef404b1d8e5af0fb38c16215cd6a7295917b1afba68d769de28b1a",
+    "sha256": "cc995ad120afc23d7af08b8b6113c53d7694ec7597310a037fa0915ff68511d7",
     "ticker": "COV"
   },
   {
     "title": "CSL · How much of CSL’s earnings change reached operating cash flow?",
     "url": "https://asxbiotech.com/company-research/csl/",
     "markdown": "https://asxbiotech.com/agents/company-research/csl.md",
-    "sha256": "7bb00fcb47d06e49ca7626adfefacaf1b9f247b3af197deebf601e63f8cfed87",
+    "sha256": "190c4f30cc3e82df0104cc65d2403bc5873d81b5b90ef0d7f8ed14092a1ddc08",
     "ticker": "CSL"
   },
   {
     "title": "CTE · Can Auburn earn enough to absorb its fixed costs?",
     "url": "https://asxbiotech.com/company-research/cte/",
     "markdown": "https://asxbiotech.com/agents/company-research/cte.md",
-    "sha256": "21df13915a8aa753bed5e0cfdb28792a062066ed0d99c68a8ab41bfa03c2663f",
+    "sha256": "c2523dc35351aa9aef4aa7ec53ba259732c4e0687e21be298ee0593ef981c90f",
     "ticker": "CTE"
   },
   {
     "title": "CU6 · Which imaging study will answer the next question?",
     "url": "https://asxbiotech.com/company-research/cu6/",
     "markdown": "https://asxbiotech.com/agents/company-research/cu6.md",
-    "sha256": "cc6d3f8884147afc1657daf376af47fc8cd61a15c97e5170e2ba6465dbc68576",
+    "sha256": "4da24dca04e46c5ba44883c0dedb798f2ca541aad50ab0bfe2316ccb8e549235",
     "ticker": "CU6"
   },
   {
     "title": "CUV · How much can SCENESSE sales fund beyond the existing business?",
     "url": "https://asxbiotech.com/company-research/cuv/",
     "markdown": "https://asxbiotech.com/agents/company-research/cuv.md",
-    "sha256": "b50088eea44f149946e1d70b9d156a12468167168058e45b5388798cc76541a9",
+    "sha256": "c5b55fe4662e481d0e6f79659373af8096a3a028a33814cce982333f8eb23cfa",
     "ticker": "CUV"
   },
   {
     "title": "CVB · Would a new HiRise indication lift use of existing scanners?",
     "url": "https://asxbiotech.com/company-research/cvb/",
     "markdown": "https://asxbiotech.com/agents/company-research/cvb.md",
-    "sha256": "278c38e5eabdbf2a0e3b0979d637c7c717132b44167e03b219989498711a3d2a",
+    "sha256": "54514ccf522b6635173fb3d80fd8c8869113ac37ea4414fca804d4d6d1375aeb",
     "ticker": "CVB"
   },
   {
     "title": "CYC · How many US Technegas sites generate repeat orders?",
     "url": "https://asxbiotech.com/company-research/cyc/",
     "markdown": "https://asxbiotech.com/agents/company-research/cyc.md",
-    "sha256": "6ce4a65abbd82e8d1d580511c4dfcc62a8e158abb04903af81173cd4d063a44e",
+    "sha256": "c3419887e2a4c0bc7abcebe036824a6553aa6b5abcdd90bcada5e23ab0c83b23",
     "ticker": "CYC"
   },
   {
     "title": "CYP · What would a Cymerus deal leave with shareholders?",
     "url": "https://asxbiotech.com/company-research/cyp/",
     "markdown": "https://asxbiotech.com/agents/company-research/cyp.md",
-    "sha256": "fbf29cc6f7c91c97370d0646322f118d36015a43c3b14bc57bced24849429cde",
+    "sha256": "0d02eec505aa8bab38f723de589496248de0853b78e2d88d423fb356f8bb0062",
     "ticker": "CYP"
   },
   {
     "title": "CYV · What evidence would justify further spending on CYV-101?",
     "url": "https://asxbiotech.com/company-research/cyv/",
     "markdown": "https://asxbiotech.com/agents/company-research/cyv.md",
-    "sha256": "c450a10ac1f9d903872f310bfb4090c12e140a825c9c8f4421546725077f3752",
+    "sha256": "876cebcc762f983466964cdc98cf537665461746dcabb5a0a09e29841b8627de",
     "ticker": "CYV"
   },
   {
     "title": "DVL · Are distributor agreements creating repeat demand?",
     "url": "https://asxbiotech.com/company-research/dvl/",
     "markdown": "https://asxbiotech.com/agents/company-research/dvl.md",
-    "sha256": "dec0ab98ce8713a91c34184e7c00bda5706535f6ca542e91f84a8c1c2fdd8bdf",
+    "sha256": "991ef925ded45898f6ad56a157cb1f7d1442a8de1bab5beb37c123ca46f5035d",
     "ticker": "DVL"
   },
   {
     "title": "DXB · Which Dimerix trial is moving towards a readout?",
     "url": "https://asxbiotech.com/company-research/dxb/",
     "markdown": "https://asxbiotech.com/agents/company-research/dxb.md",
-    "sha256": "9fbfb8af4ec313536a790f54a371c1570912ece5226d7d1713197dbd908cfc4a",
+    "sha256": "fe0cde9d6c14a7446985ea8a69f01742384c21389630cb55ca9eac4e0db141f7",
     "ticker": "DXB"
   },
   {
     "title": "EBR · What would Medicare coverage mean for WiSE CRT?",
     "url": "https://asxbiotech.com/company-research/ebr/",
     "markdown": "https://asxbiotech.com/agents/company-research/ebr.md",
-    "sha256": "0603fa32712f6bc8338a05c8862912b5e4d19fb6bb7104d3b35374af08ff06a8",
+    "sha256": "b91b5a832ac4e92463279ea9735c097d945f5f4a99ee3d5ed90ed59beef1a838",
     "ticker": "EBR"
   },
   {
     "title": "ECS · How much UK distribution revenue stays with the company?",
     "url": "https://asxbiotech.com/company-research/ecs/",
     "markdown": "https://asxbiotech.com/agents/company-research/ecs.md",
-    "sha256": "e4a6cdbe8a4bbcdd85a821b6e2246eac3e3d86b3677dfb4122bcc68a598cb662",
+    "sha256": "d17335ac68a94b8fc6716bce78756b453a1980f11df6dd4ec90de3d88db96df1",
     "ticker": "ECS"
   },
   {
     "title": "EIQ · Will EchoSolv change care after a positive scan?",
     "url": "https://asxbiotech.com/company-research/eiq/",
     "markdown": "https://asxbiotech.com/agents/company-research/eiq.md",
-    "sha256": "964ff0b7ae6e12769f7c1a0dc05a22051b226ad492fcdb975bbd93dca1e0b5dd",
+    "sha256": "c2b3e2a0cff010f65f7f75d219694f8f2b6bba1cf82aa69f1ef720850e7b17ec",
     "ticker": "EIQ"
   },
   {
     "title": "EMV · Where will the emu scanner evidence apply?",
     "url": "https://asxbiotech.com/company-research/emv/",
     "markdown": "https://asxbiotech.com/agents/company-research/emv.md",
-    "sha256": "8789a71fdb7dab24a8416ad3ef0b9c8c1612a0a8667665d9779c2a28ed8b0264",
+    "sha256": "f3aae88cc280e6a62497f0844cc6899aef2da95909a003462cc64102864007fc",
     "ticker": "EMV"
   },
   {
     "title": "ENP · What would establish a start date for the UCSF study?",
     "url": "https://asxbiotech.com/company-research/enp/",
     "markdown": "https://asxbiotech.com/agents/company-research/enp.md",
-    "sha256": "e397c1b3c8d1dd14692013794720315446aa0f09ab797d5a9254baea6bffa19d",
+    "sha256": "c4b10efad9d1f9756cfe74ce301cb600d1a2b5e7ecad0e3ae9c5b0dc523e10ac",
     "ticker": "ENP"
   },
   {
     "title": "EPI · How much observation remains after DETECT recruitment?",
     "url": "https://asxbiotech.com/company-research/epi/",
     "markdown": "https://asxbiotech.com/agents/company-research/epi.md",
-    "sha256": "985dd50955d98ee05151f4fbbaef9b25834b13ef8550209c0bb90f653ee1061a",
+    "sha256": "a11a95949c3e8b3d164048caadc1acfb3c2e2071135fde01ee76df94acc17a8f",
     "ticker": "EPI"
   },
   {
     "title": "EPN · Can new dosage forms raise factory utilisation?",
     "url": "https://asxbiotech.com/company-research/epn/",
     "markdown": "https://asxbiotech.com/agents/company-research/epn.md",
-    "sha256": "9d99de85674c82586bce8c529f9ff120a3c633fe4267cc6dffd51e349d850295",
+    "sha256": "3eac71cfe97430ec41a852f79dc9b8409cb328ae91874891389b91235869897f",
     "ticker": "EPN"
   },
   {
     "title": "EYE · How much of iTrack growth comes from outside China?",
     "url": "https://asxbiotech.com/company-research/eye/",
     "markdown": "https://asxbiotech.com/agents/company-research/eye.md",
-    "sha256": "88c01bee5357c274cbe28812bd27ed881e447d594675e07bf75e43ae426b0d7a",
+    "sha256": "8781aa7774668966b1cb3e1e6e2856358293b7b155b3b38c662568b3ea830451",
     "ticker": "EYE"
   },
   {
     "title": "FPH · How does the Karaka settlement affect cash available for investment?",
     "url": "https://asxbiotech.com/company-research/fph/",
     "markdown": "https://asxbiotech.com/agents/company-research/fph.md",
-    "sha256": "065e74feba852be90eb2c6d9e9113996a3ec053f279b21701912d7c2c0c66b54",
+    "sha256": "bdba28216b79e532ffa5438a277d568c1d9d64657f0b9b2ecb3692ab4d2546b7",
     "ticker": "FPH"
   },
   {
     "title": "FRE · How much of Nasodine spending can product receipts cover?",
     "url": "https://asxbiotech.com/company-research/fre/",
     "markdown": "https://asxbiotech.com/agents/company-research/fre.md",
-    "sha256": "4749bffc4358e0cc6df41ee12660b8f7601adc3ea7ca248b2a6eaf40d3828bfe",
+    "sha256": "06872798f50bf3e567e8d99d44523a2ae5ed898d02680556c7043e5074b72da9",
     "ticker": "FRE"
   },
   {
     "title": "GSS · What does EasyScreen need to support a standalone business?",
     "url": "https://asxbiotech.com/company-research/gss/",
     "markdown": "https://asxbiotech.com/agents/company-research/gss.md",
-    "sha256": "ac594b4dd2506a51c2f77a9e4871f0a8cea790ff9231b83ef56f80098cea660d",
+    "sha256": "8a8063d133902aae2c602530dca80468edd265cb05d68f3add1e14c20d200274",
     "ticker": "GSS"
   },
   {
     "title": "HLS · What will the pathology business retain from an Agilex sale?",
     "url": "https://asxbiotech.com/company-research/hls/",
     "markdown": "https://asxbiotech.com/agents/company-research/hls.md",
-    "sha256": "21498c8cc696736eafacdb8671744237f2031465221c7076f2f5557127a6df34",
+    "sha256": "d409b6b066dad63987d864c39625d99f6e9ad4e3aa9f760091adfe80c44a6070",
     "ticker": "HLS"
   },
   {
     "title": "HMD · Will the Lee Health integration lift use of HeraCARE?",
     "url": "https://asxbiotech.com/company-research/hmd/",
     "markdown": "https://asxbiotech.com/agents/company-research/hmd.md",
-    "sha256": "9749dbeed64cd0d87f874c773f222eb81cef7451476c757d369f1be33976c964",
+    "sha256": "176a9e4ae96ccf7042119cddeef005fe9e70b6aa9ff0f4658e4545619d027f85",
     "ticker": "HMD"
   },
   {
     "title": "ID1 · What makes a Windrose validation sample useful?",
     "url": "https://asxbiotech.com/company-research/id1/",
     "markdown": "https://asxbiotech.com/agents/company-research/id1.md",
-    "sha256": "4e07fdd98f14c3d47031784e867e30200066eabe7bd0f688b91943cc56c0f16f",
+    "sha256": "57ba77084f4d6fbf6b60630ffad6e96a4b23fcafcb29d951dd49e1b84821b4e8",
     "ticker": "ID1"
   },
   {
     "title": "IDT · Could contract manufacturing hit revenue guidance but miss earnings?",
     "url": "https://asxbiotech.com/company-research/idt/",
     "markdown": "https://asxbiotech.com/agents/company-research/idt.md",
-    "sha256": "33181edbbd958d6f4535dcffbce9b2f10265ccb8fa5c24a44232b57e35125b7e",
+    "sha256": "2507eb2a1f933a3f3c66f709e6b769c9c56232f93ba9b037e4571206ab82c82d",
     "ticker": "IDT"
   },
   {
     "title": "IDX · How much of the imaging cost program reaches cash flow?",
     "url": "https://asxbiotech.com/company-research/idx/",
     "markdown": "https://asxbiotech.com/agents/company-research/idx.md",
-    "sha256": "89173ac2cca4ae1887ede9324f8f78a146cb58bdf9d6038be5f644145426c9f9",
+    "sha256": "2a3fd921853b5a551642fed30f766595239104e06a01f8392b433e9f5a65b3b5",
     "ticker": "IDX"
   },
   {
     "title": "ILA · What would the Marburg survival data establish?",
     "url": "https://asxbiotech.com/company-research/ila/",
     "markdown": "https://asxbiotech.com/agents/company-research/ila.md",
-    "sha256": "015ef78646e56d3de26258b52851bca7c0f4931451ac7b90f6bae51fd84cc5d2",
+    "sha256": "8accdc2f7d7c3d9a0023295efe99156f72573b726ea53876b5feea52f401dfa3",
     "ticker": "ILA"
   },
   {
     "title": "IMC · What does the next FDA discussion mean for Travelan?",
     "url": "https://asxbiotech.com/company-research/imc/",
     "markdown": "https://asxbiotech.com/agents/company-research/imc.md",
-    "sha256": "ccb36958815b77df048d4e3ddeef0d06e92054eab6d419db792b184862f902f7",
+    "sha256": "91d026e8e5bd7c5f5947d905a10998361b88a758bfcc1d1cfeed184b70d998e9",
     "ticker": "IMC"
   },
   {
     "title": "IMM · Which Immutep program does the next clinical update concern?",
     "url": "https://asxbiotech.com/company-research/imm/",
     "markdown": "https://asxbiotech.com/agents/company-research/imm.md",
-    "sha256": "8b6c952c1cd724e028610588df4fa14b5bcd76a00cf5ea97fe95b8bbd35dddeb",
+    "sha256": "06e8c1d47c2a4e320001f8891a6d745b288d224b58144f99cda68dee4eaad2b2",
     "ticker": "IMM"
   },
   {
     "title": "IMR · What remains after the final VISABL-AFL submission module?",
     "url": "https://asxbiotech.com/company-research/imr/",
     "markdown": "https://asxbiotech.com/agents/company-research/imr.md",
-    "sha256": "6501262c431ff772ee296f4fab21d14fb241d96aee927aeff6bc03f33be5448a",
+    "sha256": "80c07e7f340a0b455d34423352daff6796bb02043b1e3bad32a7c7bd6a70615d",
     "ticker": "IMR"
   },
   {
     "title": "IMU · How much follow-up supports the Azer-cel response data?",
     "url": "https://asxbiotech.com/company-research/imu/",
     "markdown": "https://asxbiotech.com/agents/company-research/imu.md",
-    "sha256": "883e680802d05a53103434412a4c381192262b6f2ea5727075e7eb9d01677bf5",
+    "sha256": "cb314d630d9b8374e326f009d486e272f61199e47ff96a503c26671fb968bb60",
     "ticker": "IMU"
   },
   {
     "title": "IVG · What would turn the Curtin research into a commercial asset?",
     "url": "https://asxbiotech.com/company-research/ivg/",
     "markdown": "https://asxbiotech.com/agents/company-research/ivg.md",
-    "sha256": "2ae5e932d49e77940a329a91ca19a72ab4af51cc743f0852f96ba09007ff0018",
+    "sha256": "95037a9cf56d1dcafc8283987a0590235343fd4cbd38ab6c5c11cce3de44b26c",
     "ticker": "IVG"
   },
   {
     "title": "IVX · What can the next INV386 results say about wet AMD?",
     "url": "https://asxbiotech.com/company-research/ivx/",
     "markdown": "https://asxbiotech.com/agents/company-research/ivx.md",
-    "sha256": "c5faaf07861725621d186c58ecc7b56a1550cae8d36c84a9c9d9d39a1ebf72ad",
+    "sha256": "537a90b48acb5d12c9bc517265e2bc7eeec56b34f26e6c47d3df7f581ec4aa1b",
     "ticker": "IVX"
   },
   {
     "title": "IXC · How could a transaction change funding for REVIVE?",
     "url": "https://asxbiotech.com/company-research/ixc/",
     "markdown": "https://asxbiotech.com/agents/company-research/ixc.md",
-    "sha256": "a28905318dda3a32d2abff4338d187b326158a463d7dcf82a0b0c002838df428",
+    "sha256": "b3d913814c804c7fe61363b663a6633ce7f89e055b396a9cdd417efc1b6c249d",
     "ticker": "IXC"
   },
   {
     "title": "LDX · Which patients could a FebriDx expansion reach?",
     "url": "https://asxbiotech.com/company-research/ldx/",
     "markdown": "https://asxbiotech.com/agents/company-research/ldx.md",
-    "sha256": "7bc9362dd4386baf0301356297f17ffce530ad05105096f0801f5f9dd72ffe1f",
+    "sha256": "9831d23e0bfb694b8c6cba3f57b1128e8f0c993e98d7cfc66bac6514f3ad9ed7",
     "ticker": "LDX"
   },
   {
     "title": "LGP · Are higher production volumes turning into customer payments?",
     "url": "https://asxbiotech.com/company-research/lgp/",
     "markdown": "https://asxbiotech.com/agents/company-research/lgp.md",
-    "sha256": "b578370636e48701ac067e203f0b50fc9e3f0586dbd5842e619507c349365638",
+    "sha256": "2483686e07b9ba2083ecdf7c87c0909a0b7c5d16e345a6fa7800e0ddf2ee6d6e",
     "ticker": "LGP"
   },
   {
     "title": "LTP · What could change the cost of the SPONTAN Phase 3 program?",
     "url": "https://asxbiotech.com/company-research/ltp/",
     "markdown": "https://asxbiotech.com/agents/company-research/ltp.md",
-    "sha256": "42324a7788f0d2bf190bd39662f8aa8965549c607bee4d198e6f12f38c15a11b",
+    "sha256": "31ef212480bb96c1b9dc7a2cb32792467c8649525b15478e4d86bec772f2e031",
     "ticker": "LTP"
   },
   {
     "title": "M7T · How quickly do Flamingo customers begin paying for modules?",
     "url": "https://asxbiotech.com/company-research/m7t/",
     "markdown": "https://asxbiotech.com/agents/company-research/m7t.md",
-    "sha256": "ec08913be2bc0ec7a3970534c9ec69e01475f304514b43919e83dd049f039b2e",
+    "sha256": "09903af19e6c9f74313986a1a9e0541cae51bc816b8b8904809c0612a968f0a5",
     "ticker": "M7T"
   },
   {
     "title": "MEM · What would a US clearance mean for Felix adoption?",
     "url": "https://asxbiotech.com/company-research/mem/",
     "markdown": "https://asxbiotech.com/agents/company-research/mem.md",
-    "sha256": "0110c731a1fc7f89df702b5801b674095bf44915a16d89e131f04d671e3fccc8",
+    "sha256": "3adca2c325d53675323101fefa2f9b07f7b5234a42f87361bb72659931eebc06",
     "ticker": "MEM"
   },
   {
     "title": "MSB · Can Ryoncil growth narrow Mesoblast’s funding gap?",
     "url": "https://asxbiotech.com/company-research/msb/",
     "markdown": "https://asxbiotech.com/agents/company-research/msb.md",
-    "sha256": "f545bf591131b939d06f4fbef3bb4a2175f2d6bd2fb0ffb26da919d4fd8dbac6",
+    "sha256": "eeacf3d84a3096c0edd00b2efd9925682f8c03e13ff9042fb2b2d2ce00880661",
     "ticker": "MSB"
   },
   {
     "title": "MSX · When will StemSmart begin producing Crohn’s disease data?",
     "url": "https://asxbiotech.com/company-research/msx/",
     "markdown": "https://asxbiotech.com/agents/company-research/msx.md",
-    "sha256": "171bfabdb8fa83ec74bf7cecf0f6cbfa69576b20447f4a9caed991f1f8d74305",
+    "sha256": "add4c345a2339246592c3ba4c7ffe92eb2981c52a7073eb43b8fde870ee7e4a5",
     "ticker": "MSX"
   },
   {
     "title": "MVP · Where can a new chief executive change Penthrox economics?",
     "url": "https://asxbiotech.com/company-research/mvp/",
     "markdown": "https://asxbiotech.com/agents/company-research/mvp.md",
-    "sha256": "51619c234ae1d559bee75e2929ec83315de24d940842d3905f31662a4f9274a8",
+    "sha256": "10c593521cd1cc40d544956545e09f070de954259b600b7d1000d2e5012300eb",
     "ticker": "MVP"
   },
   {
     "title": "MYX · How could the convertible notes affect existing shareholders?",
     "url": "https://asxbiotech.com/company-research/myx/",
     "markdown": "https://asxbiotech.com/agents/company-research/myx.md",
-    "sha256": "7c6d3fc13e84607e87c200bfd5c06123d53566b7b0ed97e473f6484590c7da32",
+    "sha256": "5151a55e63027e8a6a99daaae9ffdde2ee80c2fd4a57a2a6024020eb536eb23f",
     "ticker": "MYX"
   },
   {
     "title": "NAN · How much can CORIS add to the trophon business?",
     "url": "https://asxbiotech.com/company-research/nan/",
     "markdown": "https://asxbiotech.com/agents/company-research/nan.md",
-    "sha256": "9bb982d6e17c8dd454fd04b2064fa0d5201e35fe4c2ede4a87ef15a98cabeaee",
+    "sha256": "638d464104d38844ba1b2448da8477a0eb1bc80c994d0f0eea925bf9c6f8b050",
     "ticker": "NAN"
   },
   {
     "title": "NC6 · What would demonstrate that the Nullarbor pilot can scale?",
     "url": "https://asxbiotech.com/company-research/nc6/",
     "markdown": "https://asxbiotech.com/agents/company-research/nc6.md",
-    "sha256": "e7447d452639145cefa7f2c31bf581cf811b646f94202ccc6d07cc6f45aaae9e",
+    "sha256": "862573d50ec973823efebf200bb3b75304bd1adf55520260f6abd12d9d86bd9e",
     "ticker": "NC6"
   },
   {
     "title": "NEU · How much of Neuren’s income is repeatable?",
     "url": "https://asxbiotech.com/company-research/neu/",
     "markdown": "https://asxbiotech.com/agents/company-research/neu.md",
-    "sha256": "79aed87a1e25f0e4c7605585aad44da456adebc7301b7d5c2b4eb5b17889d470",
+    "sha256": "7e5b4af03de905e5feff159b191926693745b0b43a7b311a2719261e9ec1a232",
     "ticker": "NEU"
   },
   {
     "title": "NOX · How much weight can early SOF-SKN signals carry?",
     "url": "https://asxbiotech.com/company-research/nox/",
     "markdown": "https://asxbiotech.com/agents/company-research/nox.md",
-    "sha256": "bea3987771106a3a3d27ef1962f8f4efe9c4c86d466a5ffb3f2d1186ec2eb342",
+    "sha256": "7d2bbb1fa1d4b3f57b72a6fbc8eda764ceea8203ddde62bd90d53100290f7710",
     "ticker": "NOX"
   },
   {
     "title": "NUZ · What does expanded access add to the NUZ-001 evidence?",
     "url": "https://asxbiotech.com/company-research/nuz/",
     "markdown": "https://asxbiotech.com/agents/company-research/nuz.md",
-    "sha256": "244fa435a062bf55663b37bd9c854306c1c3bf7f6c03c86e668c20cbe2d64e55",
+    "sha256": "daca48ef9d19b5fcefabc83247741aa5d2996b3cb9091ce0801ee61f41d7618d",
     "ticker": "NUZ"
   },
   {
     "title": "NX1 · What obligations remain after IRX-616a close-out?",
     "url": "https://asxbiotech.com/company-research/nx1/",
     "markdown": "https://asxbiotech.com/agents/company-research/nx1.md",
-    "sha256": "2edef889535d7ccf3494b1f93172b6f918fd19e55b4b655720befe66de037a8b",
+    "sha256": "c9110efb3d7acae814881067406e9c3d40dfb90ca49a31db83746af62a5dbb24",
     "ticker": "NX1"
   },
   {
     "title": "NXN · What would move StrepSure from preparation to US review?",
     "url": "https://asxbiotech.com/company-research/nxn/",
     "markdown": "https://asxbiotech.com/agents/company-research/nxn.md",
-    "sha256": "15688e8bd8e862222803176e5551d5bfee5f293c5d11e4785db2db0645a29bde",
+    "sha256": "493b405b53bbb7484ccb90023867417e573396ceb94a832f554260b0fc03b43d",
     "ticker": "NXN"
   },
   {
     "title": "NYR · How does a US filing affect the Xolatryp timetable?",
     "url": "https://asxbiotech.com/company-research/nyr/",
     "markdown": "https://asxbiotech.com/agents/company-research/nyr.md",
-    "sha256": "1a21d552bb08f5de1b13a52548bf0f81f3bc094eb258ffac4968ba831ba82b51",
+    "sha256": "5555aafc5a9eee829ff18d5cd66809afccab2ae81281f4eeffb9c6c1fa9cfdfb",
     "ticker": "NYR"
   },
   {
     "title": "OCC · Which US opportunities could add to Remplir sales?",
     "url": "https://asxbiotech.com/company-research/occ/",
     "markdown": "https://asxbiotech.com/agents/company-research/occ.md",
-    "sha256": "29e063387f48cd5d9a9e8dbdaa5b3ea3923905283a344bab53cb7e0051296db4",
+    "sha256": "2265f14e6df9330440c00319773e85c94a81213b6022b0e6cd8a0dd995c6d700",
     "ticker": "OCC"
   },
   {
     "title": "OIL · What can InVue reference sites establish before launch?",
     "url": "https://asxbiotech.com/company-research/oil/",
     "markdown": "https://asxbiotech.com/agents/company-research/oil.md",
-    "sha256": "33a93073b57999c29919c9e0ebc24205b01c20b276f4a335f7039275ce1e5b96",
+    "sha256": "66c73c209deb8544d5c3c1844ea0d0c45c945ff614bee47e972aeac2238ffc3d",
     "ticker": "OIL"
   },
   {
     "title": "OSL · What would a German study start mean for OncoSil spending?",
     "url": "https://asxbiotech.com/company-research/osl/",
     "markdown": "https://asxbiotech.com/agents/company-research/osl.md",
-    "sha256": "c103cd55447560d303e904703ef97c6f0f9fd01cac131a9a0269d44bbba6a499",
+    "sha256": "01b309cf5023dceccad76f5572c391c6b02ec95165171abed4885dcbe73b704d",
     "ticker": "OSL"
   },
   {
     "title": "OSS · How much of seaweed revenue comes from harvesting?",
     "url": "https://asxbiotech.com/company-research/oss/",
     "markdown": "https://asxbiotech.com/agents/company-research/oss.md",
-    "sha256": "6815acce71729fa0e028e654e2723a13aecca6c7054414b707b6584ad56c1044",
+    "sha256": "cc166b79f53ed3abd7dbbbd0ae7a84dfd06a8e9409ee044a4b7633fcbfe84579",
     "ticker": "OSS"
   },
   {
     "title": "PAB · What should readers look for in the RLS-2202 readout?",
     "url": "https://asxbiotech.com/company-research/pab/",
     "markdown": "https://asxbiotech.com/agents/company-research/pab.md",
-    "sha256": "2e88630eeaa3860abec0c3189b33d69a227e58c7446025b5d8aff1af861b79f0",
+    "sha256": "f7fb3a724ac4083d1f92bddb5e6e3661bab20d1efaa40bdd7f76ea8c76120535",
     "ticker": "PAB"
   },
   {
     "title": "PAR · What would a restructuring vote mean for existing shares?",
     "url": "https://asxbiotech.com/company-research/par/",
     "markdown": "https://asxbiotech.com/agents/company-research/par.md",
-    "sha256": "0c8a67dd8e58c6ac5ee4ec3fba7e947cc5dfba28d696814823b2d996e4e06cb4",
+    "sha256": "8c7f98b276ca31b7ab3b6dfc8085d1cd3c32aa66cdf4a770880db9bb85a280a3",
     "ticker": "PAR"
   },
   {
     "title": "PEB · When will the LOBSTER data support a Cxbladder claim?",
     "url": "https://asxbiotech.com/company-research/peb/",
     "markdown": "https://asxbiotech.com/agents/company-research/peb.md",
-    "sha256": "ecf9e310bf115b576f4d36b2b672765b62eea0d4a09d3c15e522747ae59c2b14",
+    "sha256": "a806bdc24c5573235c4858abfcb8517cde0005eb08d5483c9ed187dc94751bf4",
     "ticker": "PEB"
   },
   {
     "title": "PER · What can the Stanford study tell us about HMBD-002?",
     "url": "https://asxbiotech.com/company-research/per/",
     "markdown": "https://asxbiotech.com/agents/company-research/per.md",
-    "sha256": "e9d85f07237eb85a9ff20db9b400edd339ae19e32ef34fcea4e8440786f25543",
+    "sha256": "acfe68ae16cc2651535349a28b3946daaef0156b823e61d59655f3aaa5ab9f34",
     "ticker": "PER"
   },
   {
     "title": "PIQ · Will the PromarkerEndo launch translate into paid tests?",
     "url": "https://asxbiotech.com/company-research/piq/",
     "markdown": "https://asxbiotech.com/agents/company-research/piq.md",
-    "sha256": "15b546409e3444219f79501c3d4d390850fd733800e3cf7e7b11a3af896d880f",
+    "sha256": "a3bd7f1708a05e01538195c311327459448d54edebc707e3b5f134adcd562fb8",
     "ticker": "PIQ"
   },
   {
     "title": "PKP · Does beverage production growth release or consume cash?",
     "url": "https://asxbiotech.com/company-research/pkp/",
     "markdown": "https://asxbiotech.com/agents/company-research/pkp.md",
-    "sha256": "75b8bdca0ba85fca112d1ade35d43e13a8cdd995b8a45fc6f203f38460c4964b",
+    "sha256": "7d6d018a1bfdb00003cf26f165e3fb975ca96d128456b7ca3f63164b8122f48a",
     "ticker": "PKP"
   },
   {
     "title": "PME · How much of a Visage contract reaches annual revenue?",
     "url": "https://asxbiotech.com/company-research/pme/",
     "markdown": "https://asxbiotech.com/agents/company-research/pme.md",
-    "sha256": "6c6555dc6684d240b77566ccc2fa6350831da68108e6272b3ecc2faed4293cf7",
+    "sha256": "8fbe704c8ba24ab1a9c395b4895c50aadfa626869be76dfbb8c128fcf98e20fb",
     "ticker": "PME"
   },
   {
     "title": "PNV · Could UK registration broaden the NovoSorb business?",
     "url": "https://asxbiotech.com/company-research/pnv/",
     "markdown": "https://asxbiotech.com/agents/company-research/pnv.md",
-    "sha256": "26735d1c8f1b7b8a5e352eb574039010c113ce694a7c1596ac1343e45ebe8985",
+    "sha256": "ab32c656f319e0657a78ba5f995ff2b6f3044207fb8e6b95f170f560c13f5e85",
     "ticker": "PNV"
   },
   {
     "title": "PTX · How far can available cash support PTX-100 follow-up?",
     "url": "https://asxbiotech.com/company-research/ptx/",
     "markdown": "https://asxbiotech.com/agents/company-research/ptx.md",
-    "sha256": "6131daa73e533d638832ef945880343a20cf8fc371dc691472bb013599b6c40f",
+    "sha256": "3ec87b254459ae4b8e4745f0d3f7f570c0bb3992e518cbe3d8fe3857034e7bbd",
     "ticker": "PTX"
   },
   {
     "title": "PYC · Which PYC program is absorbing the next round of spending?",
     "url": "https://asxbiotech.com/company-research/pyc/",
     "markdown": "https://asxbiotech.com/agents/company-research/pyc.md",
-    "sha256": "6490ffec69ddef246c51714755571494e35c52d6be5dd7fc977dc6c128d93334",
+    "sha256": "d984483c1a1117060d7d0b495002bd3c5bee14a827f7e7387073e494c509cc85",
     "ticker": "PYC"
   },
   {
     "title": "RAC · Are HARNESS-1 site openings translating into enrolment?",
     "url": "https://asxbiotech.com/company-research/rac/",
     "markdown": "https://asxbiotech.com/agents/company-research/rac.md",
-    "sha256": "50898a42160b9b713fd15ecf6666c2edcbf0088c00355d646324428aed63235d",
+    "sha256": "27ef5cfb1152a6aa69746481ab39ba976cc6bae9ccfe8184f7ce62c91494d41c",
     "ticker": "RAC"
   },
   {
     "title": "RAD · Which Radiopharm milestone moves the clinical timetable?",
     "url": "https://asxbiotech.com/company-research/rad/",
     "markdown": "https://asxbiotech.com/agents/company-research/rad.md",
-    "sha256": "16c6bbd6b839e2a252f4588421bedb35e6c05fbe46a1df72da777d8984ae6b56",
+    "sha256": "b03102858ce3de02784da84659f55fd45bd68b0264b9d3467a065fd12cfbaf91",
     "ticker": "RAD"
   },
   {
     "title": "RCE · What does a monitoring committee review mean for R327G?",
     "url": "https://asxbiotech.com/company-research/rce/",
     "markdown": "https://asxbiotech.com/agents/company-research/rce.md",
-    "sha256": "88dd59250e5ce1ef5c57d11847ed6586c6ee4b3facfe7f4b13de9c30413edd58",
+    "sha256": "141010134a6a21a6518ccafd5b14a07e72165d7a74826c4334611001b2b48913",
     "ticker": "RCE"
   },
   {
     "title": "RGT · What would justify moving CimetrA beyond preclinical work?",
     "url": "https://asxbiotech.com/company-research/rgt/",
     "markdown": "https://asxbiotech.com/agents/company-research/rgt.md",
-    "sha256": "05539d1d6a0855ae11dba2c8ea6571dda197e51236f08c4a48fa241ed0c5553e",
+    "sha256": "e67f04a86af39ff840e8d78b104a74d33e05bd8c93c91237495d992615cb31e6",
     "ticker": "RGT"
   },
   {
     "title": "RHT · How much of a large imaging contract can be booked this year?",
     "url": "https://asxbiotech.com/company-research/rht/",
     "markdown": "https://asxbiotech.com/agents/company-research/rht.md",
-    "sha256": "28b6d599b87ea6337a497dd4f28e238ef03a29207806c433a806f9a998af89f0",
+    "sha256": "1d010f150c9716ff273f5e7d668143439bbc8842fab540cd0aeefa9d2e0dd04f",
     "ticker": "RHT"
   },
   {
     "title": "RMD · Can sleep device growth meet the revenue outlook?",
     "url": "https://asxbiotech.com/company-research/rmd/",
     "markdown": "https://asxbiotech.com/agents/company-research/rmd.md",
-    "sha256": "d9187905d0625f11db8a6f1e96355dde6ba681087a6aaa7f96961ac2818a3adb",
+    "sha256": "e60af34e6734da0899391420a178d7d4e26befed06c47c28d5cd94c393c0385f",
     "ticker": "RMD"
   },
   {
     "title": "SHL · How much German pathology growth is organic?",
     "url": "https://asxbiotech.com/company-research/shl/",
     "markdown": "https://asxbiotech.com/agents/company-research/shl.md",
-    "sha256": "bb33fa9a9ed33f0d2ef6e042dbeb5d93ff6f06cfd71d48874ef99e6a22425c91",
+    "sha256": "04c7d1c680bac5372238087f8a1fbee05bebbc5b52069d37aa22617922a2a7bb",
     "ticker": "SHL"
   },
   {
     "title": "SLD · How much liquidity does the Perceptive facility actually provide?",
     "url": "https://asxbiotech.com/company-research/sld/",
     "markdown": "https://asxbiotech.com/agents/company-research/sld.md",
-    "sha256": "b08f04a0d2085cec9cc96d7d1c1f031ddb92832053796cbd7941b8ceec18db70",
+    "sha256": "47645fbfa73a9c6eb184f1725d23d28d5e6924629f4554d417a5a24c02199cc6",
     "ticker": "SLD"
   },
   {
     "title": "SNT · What remains after the SNT-9465 development decision?",
     "url": "https://asxbiotech.com/company-research/snt/",
     "markdown": "https://asxbiotech.com/agents/company-research/snt.md",
-    "sha256": "742725dbcd8a6b0bddaa8d75a4b337503e9b8a5f404577a1c33cf1362a4590a5",
+    "sha256": "24c8d4a680450068653cd0ab50c206dcf4264932c1c2b485b1e776b25345af18",
     "ticker": "SNT"
   },
   {
     "title": "SOM · Can Connected Care add revenue per oral appliance?",
     "url": "https://asxbiotech.com/company-research/som/",
     "markdown": "https://asxbiotech.com/agents/company-research/som.md",
-    "sha256": "a84c9a3359715a0800a2f0faf961e9ad992d7fc7c6dc5b2e815fad9814cfed1d",
+    "sha256": "4448ad9083222b1cde1d444a8020ead13eb324ae7abd5ca4eaf6917e028bc22a",
     "ticker": "SOM"
   },
   {
     "title": "SPL · What can early DEP HER2-Lu imaging establish?",
     "url": "https://asxbiotech.com/company-research/spl/",
     "markdown": "https://asxbiotech.com/agents/company-research/spl.md",
-    "sha256": "5f182a0de8ae60af8bbe6df6686ac1aca63cd850df873840a93d2ac2fd0d11c4",
+    "sha256": "d9fb2375c56a77161ac192a851e1b5932ee8bdbfe1744e920f633e2c23cbb2b1",
     "ticker": "SPL"
   },
   {
     "title": "TD1 · Will another REPlenish intake generate repeat business?",
     "url": "https://asxbiotech.com/company-research/td1/",
     "markdown": "https://asxbiotech.com/agents/company-research/td1.md",
-    "sha256": "3374a5f3900ed317553defe9330218fd93b251825d1ca1e19d05ddcc9c950098",
+    "sha256": "8a5bc9786de79f4afc8dc13c8a7666d4da4e957696e88114c51c6f6e0eaa1721",
     "ticker": "TD1"
   },
   {
     "title": "TLX · What still has to happen for the ITM transaction to close?",
     "url": "https://asxbiotech.com/company-research/tlx/",
     "markdown": "https://asxbiotech.com/agents/company-research/tlx.md",
-    "sha256": "2637784a248f5f69afb84b784286a60b564acca2c6e7932bd1ed90e0e4830419",
+    "sha256": "8c9d7004de9fc0bd958b868a397e0899ef20bf5d8b2de29206715b2768db3eca",
     "ticker": "TLX"
   },
   {
     "title": "TRJ · How quickly can new components contribute to earnings?",
     "url": "https://asxbiotech.com/company-research/trj/",
     "markdown": "https://asxbiotech.com/agents/company-research/trj.md",
-    "sha256": "d79b47b6c2eff70484e30d9386c8ed78ea552d14d82ae9205c760ee83d0cda09",
+    "sha256": "5b4552d0b2ae8901b328ffce5b2a86416f4517f971c632cbecf32ad0044d5307",
     "ticker": "TRJ"
   },
   {
     "title": "TRP · Which US pathway applies to the next wound care update?",
     "url": "https://asxbiotech.com/company-research/trp/",
     "markdown": "https://asxbiotech.com/agents/company-research/trp.md",
-    "sha256": "fe003fa3050ec92789b28a767f842c7d78b4ae9b1c4f51615bdb12f790cc7401",
+    "sha256": "1aaf8b494e71271a66e5fab3b019692c8c325812447be6df01653fc7815c9ecb",
     "ticker": "TRP"
   },
   {
     "title": "TTX · What would TegenEOS clearance mean for distribution?",
     "url": "https://asxbiotech.com/company-research/ttx/",
     "markdown": "https://asxbiotech.com/agents/company-research/ttx.md",
-    "sha256": "100447bd8b88c736a58ee9d5cdfd78154bdb969bcfc4f49848afc521cb338832",
+    "sha256": "2b37ddba87d1dfea6411d11a846935de0a3a4248cab87beb67191e54f9e6f2e9",
     "ticker": "TTX"
   },
   {
     "title": "VBS · How could FDA feedback change the VB0004 development plan?",
     "url": "https://asxbiotech.com/company-research/vbs/",
     "markdown": "https://asxbiotech.com/agents/company-research/vbs.md",
-    "sha256": "8f647aa206328e5a4ad3a7356105e8a6abf11a287e2ef9fee6906a60d7015e83",
+    "sha256": "431e3557b4fa5388823c41998f7a2f38f18fa1ed69552900aaa6f98dde7f2de3",
     "ticker": "VBS"
   },
   {
     "title": "VFY · When can the Guardion system begin generating service income?",
     "url": "https://asxbiotech.com/company-research/vfy/",
     "markdown": "https://asxbiotech.com/agents/company-research/vfy.md",
-    "sha256": "fb5e523c0dc573f45fa0c4a6912f5bc7c21b6ea0f41d40470940fc1c054b824d",
+    "sha256": "d96ad50dfc4957edacccee9c6ef995bde8d9a2539ca18db4396aeedef4aa78cf",
     "ticker": "VFY"
   },
   {
     "title": "VLS · How does the vitamins business compare with management guidance?",
     "url": "https://asxbiotech.com/company-research/vls/",
     "markdown": "https://asxbiotech.com/agents/company-research/vls.md",
-    "sha256": "eaa6e479e6a8f5adbfad3017db99da9d605fc9a22a9c40c41ed3c9964fbcb11e",
+    "sha256": "e23bdc138a5f7aea375f67a8f487f2501b2fe3e4a55fd137c4ab9e407e35b30d",
     "ticker": "VLS"
   },
   {
     "title": "ZLD · What does the director loan cover before the next HOPE 1 decision?",
     "url": "https://asxbiotech.com/company-research/zld/",
     "markdown": "https://asxbiotech.com/agents/company-research/zld.md",
-    "sha256": "5ace88a2e9f150fa3d845a16d3689f798e1d8839e6c92f27ddf30fe24c452704",
+    "sha256": "d586cd54cf57030c992f4bd0422c1e3167969854444f177b35af1ffb5bb52408",
     "ticker": "ZLD"
   },
   {
@@ -1721,13 +1721,13 @@
     "title": "Which ASX companies have multiple clinical milestones ahead?",
     "url": "https://asxbiotech.com/sector/clinical-outlook/",
     "markdown": "https://asxbiotech.com/agents/sector/clinical-outlook.md",
-    "sha256": "d02c5fa2e0269c8eed931b6921ffbdd169c9eeb8f3901377bcf24203d02d16c2"
+    "sha256": "e11c0e95baa5044c2ea745634bb3f300a7d783712de0c0e593ad7a0cb85a647c"
   },
   {
     "title": "How quarterly operating cash outflows changed across ASX biotech",
     "url": "https://asxbiotech.com/sector/quarterly-cash-flows/",
     "markdown": "https://asxbiotech.com/agents/sector/quarterly-cash-flows.md",
-    "sha256": "536ab64364b17795dfe82438191cfdaa70f6be4ee42a0c774893a2d8355295e3"
+    "sha256": "30694d1f6beb89934dca7e5e11f1cb08aafdce9e0bbf931b849bb015954153ff"
   },
   {
     "title": "ASX biotech share inflation rankings",

@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/company-research/avr/
 
 ## AVR · What changes when the Medtronic standstill ends?
 
-Anteris Technologies · Helix data · 18 December 2026
+Anteris Technologies · Helix data · 19 December 2026
 
 Expiry may change what a counterparty is permitted to do. Evidence of a transaction would require a separate disclosure, while the DurAVR clinical evidence remains a distinct issue.
 

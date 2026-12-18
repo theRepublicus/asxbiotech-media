@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/companies/par/
 
 ASX · PAR / Life sciences
 
-A$0.245 Last price · retrieved 18 Dec 2026
+A$0.245 Last price · retrieved 19 Dec 2026
 
 Volume
 
@@ -164,7 +164,7 @@ The board proposal envisaged a February 2027 shareholder meeting, conditional on
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261218/pdf/0780mlzs530cmn.pdf)
 
-Directors · 18 Dec 2026
+Directors · 19 Dec 2026
 
 Mr Paul Rennie Chair, CEO [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/PAR/about)
 

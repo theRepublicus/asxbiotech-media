@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/company-research/ebr/
 
 ## EBR · What would Medicare coverage mean for WiSE CRT?
 
-EBR Systems · Helix data · 18 December 2026
+EBR Systems · Helix data · 19 December 2026
 
 Read the population and site restrictions in any coverage determination. FDA approval establishes a different threshold from reimbursement, and both precede routine hospital purchases.
 

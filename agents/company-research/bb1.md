@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/company-research/bb1/
 
 ## BB1 · What evidence will support the BlinkLab Dx 1 submission?
 
-BlinkLab · Helix data · 18 December 2026
+BlinkLab · Helix data · 19 December 2026
 
 Check how the pivotal study classified children against the reference assessment, including inconclusive results. A submission date alone gives no measure of diagnostic accuracy.
 

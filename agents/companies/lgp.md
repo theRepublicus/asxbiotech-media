@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/companies/lgp/
 
 ASX · LGP / Life sciences
 
-A$0.065 Last price · retrieved 18 Dec 2026
+A$0.065 Last price · retrieved 19 Dec 2026
 
 Market cap
 
@@ -151,7 +151,7 @@ Little Green Pharma expected equipment operations to start in the second half of
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261030/pdf/0762694ln536cr.pdf)
 
-Directors · 18 Dec 2026
+Directors · 19 Dec 2026
 
 Mr Brent Dennison Non Exec. Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/LGP/about)
 

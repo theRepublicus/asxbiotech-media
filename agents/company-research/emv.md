@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/company-research/emv/
 
 ## EMV · Where will the emu scanner evidence apply?
 
-EMVision Medical Devices · Helix data · 18 December 2026
+EMVision Medical Devices · Helix data · 19 December 2026
 
 Compare the patients, operators and setting in the pivotal study with those in first responder work. Accuracy measured in hospital may change when the device is used in the field.
 

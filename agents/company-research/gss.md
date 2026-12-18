@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/company-research/gss/
 
 ## GSS · What does EasyScreen need to support a standalone business?
 
-GENETIC SIGNATURES LIMITED · Helix data · 18 December 2026
+GENETIC SIGNATURES LIMITED · Helix data · 19 December 2026
 
 Compare recurring test kit revenue with the cost of supporting instruments and sales staff. The volume of tests per customer matters as much as the number of instruments placed.
 

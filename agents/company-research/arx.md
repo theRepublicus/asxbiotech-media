@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/company-research/arx/
 
 ## ARX · How does outpatient reimbursement affect Symphony demand?
 
-Aroa Biosurgery · Helix data · 18 December 2026
+Aroa Biosurgery · Helix data · 19 December 2026
 
 Compare the payment per procedure with the cost to the provider, then check how often clinicians reorder. Keep Symphony utilisation separate from sales of the Myriad range.
 

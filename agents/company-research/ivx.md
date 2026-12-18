@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/company-research/ivx/
 
 ## IVX · What can the next INV386 results say about wet AMD?
 
-INVION LIMITED · Helix data · 18 December 2026
+INVION LIMITED · Helix data · 19 December 2026
 
 Check the model and comparator behind any reported change in eye disease measures. Preclinical results can inform further development without establishing a benefit for patients.
 

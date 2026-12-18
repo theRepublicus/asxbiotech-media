@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/company-research/1ai/
 
 ## 1AI · How useful are GapWatch shortage forecasts?
 
-ALGORAE PHARMACEUTICALS LIMITED · Helix data · 18 December 2026
+ALGORAE PHARMACEUTICALS LIMITED · Helix data · 19 December 2026
 
 Compare a dated prediction with the shortage that followed. The lead time available to buyers and the frequency of false alarms tell more about the product than the number of forecasts published.
 

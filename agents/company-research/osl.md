@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/company-research/osl/
 
 ## OSL · What would a German study start mean for OncoSil spending?
 
-ONCOSIL MEDICAL LTD · Helix data · 18 December 2026
+ONCOSIL MEDICAL LTD · Helix data · 19 December 2026
 
 Compare the number of sites open with patients actually treated. Site setup costs can precede enrolment, while follow-up obligations may continue well after recruitment ends.
 

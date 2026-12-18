@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/company-research/cyp/
 
 ## CYP · What would a Cymerus deal leave with shareholders?
 
-CYNATA THERAPEUTICS LIMITED · Helix data · 18 December 2026
+CYNATA THERAPEUTICS LIMITED · Helix data · 19 December 2026
 
 Look for the upfront payment, obligations retained and rights transferred. A strategic review can lead to several outcomes, each with different implications for ongoing research costs.
 

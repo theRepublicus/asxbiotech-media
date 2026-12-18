@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/company-research/rmd/
 
 ## RMD · Can sleep device growth meet the revenue outlook?
 
-ResMed · Helix data · 18 December 2026
+ResMed · Helix data · 19 December 2026
 
 Separate new device shipments from repeat purchases of masks and accessories. A forecast based on group revenue can hide a slowdown in either source of demand.
 

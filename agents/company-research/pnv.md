@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/company-research/pnv/
 
 ## PNV · Could UK registration broaden the NovoSorb business?
 
-PolyNovo · Helix data · 18 December 2026
+PolyNovo · Helix data · 19 December 2026
 
 Track registration and first orders for MTX separately from BTM volumes. Existing BTM sales can obscure whether an additional product is attracting new customers.
 

@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/company-research/ivg/
 
 ## IVG · What would turn the Curtin research into a commercial asset?
 
-INVERT GRAPHITE LIMITED · Helix data · 18 December 2026
+INVERT GRAPHITE LIMITED · Helix data · 19 December 2026
 
 Look for ownership of the results, repeatable material specifications and customer qualification. The scheduled end of the research agreement alone does not establish demand for RapidGraphite.
 

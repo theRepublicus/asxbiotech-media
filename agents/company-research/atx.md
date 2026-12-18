@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/company-research/atx/
 
 ## ATX · How should investors read the next Narmafotinib combination update?
 
-Amplia Therapeutics · Helix data · 18 December 2026
+Amplia Therapeutics · Helix data · 19 December 2026
 
 Check which partner drug and patient group the update covers. Results with one combination cannot establish what Narmafotinib contributes in another without a suitable comparison.
 

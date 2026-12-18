@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/company-research/nx1/
 
 ## NX1 · What obligations remain after IRX-616a close-out?
 
-NEXALIS THERAPEUTICS LTD · Helix data · 18 December 2026
+NEXALIS THERAPEUTICS LTD · Helix data · 19 December 2026
 
 Check for final research invoices and any continuing commitments before estimating future spending. Costs recorded during close-out may be a poor guide to the following year.
 

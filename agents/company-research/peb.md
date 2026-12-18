@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/company-research/peb/
 
 ## PEB · When will the LOBSTER data support a Cxbladder claim?
 
-Pacific Edge · Helix data · 18 December 2026
+Pacific Edge · Helix data · 19 December 2026
 
 Database lock fixes the dataset for analysis. Check the prespecified test threshold and missed cases before judging whether results support the proposed use of Cxbladder Triage.
 

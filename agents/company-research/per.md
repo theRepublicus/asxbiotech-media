@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/company-research/per/
 
 ## PER · What can the Stanford study tell us about HMBD-002?
 
-PERCHERON THERAPEUTICS LIMITED · Helix data · 18 December 2026
+PERCHERON THERAPEUTICS LIMITED · Helix data · 19 December 2026
 
 Check how many participants receive both treatments and how side effects are attributed. Recruitment into a combination study alone cannot isolate the contribution of HMBD-002.
 

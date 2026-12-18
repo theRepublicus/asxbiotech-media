@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/company-research/som/
 
 ## SOM · Can Connected Care add revenue per oral appliance?
 
-SomnoMed · Helix data · 18 December 2026
+SomnoMed · Helix data · 19 December 2026
 
 Watch for paid enrolments, continued usage and the share of device users who take up the service. Market validation matters most if it translates into sustained use after onboarding.
 

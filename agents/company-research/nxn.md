@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/company-research/nxn/
 
 ## NXN · What would move StrepSure from preparation to US review?
 
-NEXSEN LIMITED · Helix data · 18 December 2026
+NEXSEN LIMITED · Helix data · 19 December 2026
 
 Look for a filing receipt and the exact patient population covered. The intended screening use determines which validation results matter for a regulatory decision.
 

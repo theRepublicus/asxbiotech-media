@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/company-research/can/
 
 ## CAN · How quickly do Mildura shipments turn into cash?
 
-CANN GROUP LIMITED · Helix data · 18 December 2026
+CANN GROUP LIMITED · Helix data · 19 December 2026
 
 Match invoices with subsequent customer receipts and check the movement in trade receivables. Rising invoice values alongside slow collections would tie up more working capital.
 

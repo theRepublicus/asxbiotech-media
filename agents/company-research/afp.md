@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/company-research/afp/
 
 ## AFP · What would a US eye drop filing change?
 
-AFT Pharmaceuticals · Helix data · 18 December 2026
+AFT Pharmaceuticals · Helix data · 19 December 2026
 
 Follow the antibiotic eye drop from submission through regulatory feedback. The commercial medicines portfolio provides a separate measure of how much development spending the business can support.
 

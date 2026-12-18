@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/company-research/ixc/
 
 ## IXC · How could a transaction change funding for REVIVE?
 
-INVEX THERAPEUTICS LTD · Helix data · 18 December 2026
+INVEX THERAPEUTICS LTD · Helix data · 19 December 2026
 
 Separate conditions for closing the acquisition from commitments to fund the multiple sclerosis study. Completion of one does not guarantee the resources required for the other.
 

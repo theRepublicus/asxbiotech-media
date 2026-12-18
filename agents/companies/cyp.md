@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/companies/cyp/
 
 ASX · CYP / Life sciences
 
-A$0.014 Last price · retrieved 18 Dec 2026
+A$0.014 Last price · retrieved 19 Dec 2026
 
 Market cap
 
@@ -167,7 +167,7 @@ Cynata said the board was exploring ways to realise value from Cymerus and acqui
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261027/pdf/075ts9g6hvpq55.pdf)
 
-Directors · 18 Dec 2026
+Directors · 19 Dec 2026
 
 Dr Geoffrey Brooke Non Exec. Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/CYP/about)
 

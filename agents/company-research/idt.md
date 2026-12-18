@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/company-research/idt/
 
 ## IDT · Could contract manufacturing hit revenue guidance but miss earnings?
 
-IDT AUSTRALIA LIMITED · Helix data · 18 December 2026
+IDT AUSTRALIA LIMITED · Helix data · 19 December 2026
 
 Compare the mix of development contracts and commercial batches with the EBITDA target. A shift toward lower-margin work can raise revenue without a similar increase in earnings.
 

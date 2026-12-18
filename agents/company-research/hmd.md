@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/company-research/hmd/
 
 ## HMD · Will the Lee Health integration lift use of HeraCARE?
 
-HeraMED · Helix data · 18 December 2026
+HeraMED · Helix data · 19 December 2026
 
 Look for live patient enrolments and billable monitoring after the Epic connection. A technical integration can remove a workflow barrier without generating a fee for every eligible patient.
 

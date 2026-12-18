@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/company-research/dvl/
 
 ## DVL · Are distributor agreements creating repeat demand?
 
-DORSAVI LTD · Helix data · 18 December 2026
+DORSAVI LTD · Helix data · 19 December 2026
 
 Compare opening inventory orders with replenishment from the same markets. A first shipment to a new French distributor can lift sales before there is evidence of customer demand.
 

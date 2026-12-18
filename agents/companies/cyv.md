@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/companies/cyv/
 
 ASX · CYV / Life sciences
 
-A$0.010 Last price · retrieved 18 Dec 2026
+A$0.010 Last price · retrieved 19 Dec 2026
 
 Market cap
 
@@ -151,7 +151,7 @@ Ceryvyn said progression towards human testing depended on evidence at its secon
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261202/pdf/077ccpk6zcytgs.pdf)
 
-Directors · 18 Dec 2026
+Directors · 19 Dec 2026
 
 Dr Jeremy Levin Executive Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/CYV/about)
 

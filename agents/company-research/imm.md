@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/company-research/imm/
 
 ## IMM · Which Immutep program does the next clinical update concern?
 
-Immutep · Helix data · 18 December 2026
+Immutep · Helix data · 19 December 2026
 
 Separate IMP761 development plans from efti results. A decision to advance one molecule does not change the evidence for the other, even when the updates appear in the same announcement.
 

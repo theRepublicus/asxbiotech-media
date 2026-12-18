@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/company-research/tlx/
 
 ## TLX · What still has to happen for the ITM transaction to close?
 
-Telix Pharmaceuticals · Helix data · 18 December 2026
+Telix Pharmaceuticals · Helix data · 19 December 2026
 
 Check the precise ITM-11 regulatory condition and any other outstanding approvals in the transaction documents. A development affecting the deal should be assessed separately from Illuccix sales.
 

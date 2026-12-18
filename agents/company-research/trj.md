@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/company-research/trj/
 
 ## TRJ · How quickly can new components contribute to earnings?
 
-Trajan Group Holdings · Helix data · 18 December 2026
+Trajan Group Holdings · Helix data · 19 December 2026
 
 Follow product launches through customer qualification and repeat production orders. Development revenue and recurring consumable sales can have very different margins.
 

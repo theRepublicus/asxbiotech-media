@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/company-research/cte/
 
 ## CTE · Can Auburn earn enough to absorb its fixed costs?
 
-Cryosite · Helix data · 18 December 2026
+Cryosite · Helix data · 19 December 2026
 
 Look for the first customer billings and the share of storage capacity in use. A new facility can generate revenue while occupancy is still too low to cover staffing and refrigeration.
 

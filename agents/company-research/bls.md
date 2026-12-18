@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/company-research/bls/
 
 ## BLS · When can the Scottish facility contribute revenue?
 
-BLS Pharmaceuticals · Helix data · 18 December 2026
+BLS Pharmaceuticals · Helix data · 19 December 2026
 
 Identify which licences are in place and whether customers have booked production. Compare actual batches with the Brisbane operation before attributing group sales growth to Scotland.
 

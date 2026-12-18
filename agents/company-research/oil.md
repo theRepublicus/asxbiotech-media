@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/company-research/oil/
 
 ## OIL · What can InVue reference sites establish before launch?
 
-Optiscan Imaging · Helix data · 18 December 2026
+Optiscan Imaging · Helix data · 19 December 2026
 
 Check what use is authorised and whether sites pay for the device. Experience in a reference centre may inform training needs without demonstrating broader hospital demand.
 

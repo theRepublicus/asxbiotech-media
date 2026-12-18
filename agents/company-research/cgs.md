@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/company-research/cgs/
 
 ## CGS · How much clinical trial work converts to revenue this year?
 
-Cogstate · Helix data · 18 December 2026
+Cogstate · Helix data · 19 December 2026
 
 Compare contracted work scheduled for the year with revenue actually recognised. A sponsor who delays a study can move revenue into another year without cancelling the underlying contract.
 

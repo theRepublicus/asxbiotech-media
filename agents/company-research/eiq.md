@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/company-research/eiq/
 
 ## EIQ · Will EchoSolv change care after a positive scan?
 
-Echo IQ · Helix data · 18 December 2026
+Echo IQ · Helix data · 19 December 2026
 
 Look for the share of flagged patients who receive a confirmatory assessment or a treatment referral. Detection accuracy alone cannot show whether a health system acts on the result.
 

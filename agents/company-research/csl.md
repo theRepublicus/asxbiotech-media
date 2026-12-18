@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/company-research/csl/
 
 ## CSL · How much of CSL’s earnings change reached operating cash flow?
 
-CSL Limited · Helix data · 18 December 2026
+CSL Limited · Helix data · 19 December 2026
 
 Reconcile the annual result with operating cash generation before attributing a change to demand for immunoglobulins. Separate non-cash charges and inventory movements from the economics of plasma collection.
 

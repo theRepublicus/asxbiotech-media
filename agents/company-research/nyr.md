@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/company-research/nyr/
 
 ## NYR · How does a US filing affect the Xolatryp timetable?
 
-Nyrada · Helix data · 18 December 2026
+Nyrada · Helix data · 19 December 2026
 
 Separate submission of the IND from permission to proceed and the first US participant. Each step provides different evidence about when PROTECT-MI might generate additional results.
 

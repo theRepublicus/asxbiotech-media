@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/company-research/4dx/
 
 ## 4DX · When does a CT:VQ agreement become recurring revenue?
 
-4DMedical · Helix data · 18 December 2026
+4DMedical · Helix data · 19 December 2026
 
 Separate the contract term from the number of scans that attract a fee. A minimum payment would make revenue less sensitive to how quickly clinicians adopt the software.
 

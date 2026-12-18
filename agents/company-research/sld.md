@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/company-research/sld/
 
 ## SLD · How much liquidity does the Perceptive facility actually provide?
 
-Saluda Medical · Helix data · 18 December 2026
+Saluda Medical · Helix data · 19 December 2026
 
 Check the conditions and deadline for drawing the next tranche, together with the interest cost. Undrawn borrowing capacity is conditional and should be kept separate from cash on hand.
 

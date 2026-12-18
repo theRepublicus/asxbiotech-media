@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/companies/acr/
 
 ASX · ACR / Life sciences
 
-A$0.010 Last price · retrieved 18 Dec 2026
+A$0.010 Last price · retrieved 19 Dec 2026
 
 Market cap
 
@@ -163,7 +163,7 @@ Acrux said proceeds from selling 19 pre-submission generics would support Phase 
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261215/pdf/077vtl651g2dvf.pdf)
 
-Directors · 18 Dec 2026
+Directors · 19 Dec 2026
 
 Mr Ross Dobinson Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/ACR/about)
 

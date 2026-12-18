@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/company-research/oss/
 
 ## OSS · How much of seaweed revenue comes from harvesting?
 
-OCEAN SCIENCES LTD · Helix data · 18 December 2026
+OCEAN SCIENCES LTD · Helix data · 19 December 2026
 
 Separate own harvest volumes from third-party trading and compare gross margins. Higher traded volume can lift reported sales without a similar gain in harvest productivity.
 

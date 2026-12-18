@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/company-research/ado/
 
 ## ADO · How much of the grant can support operations?
 
-ANTEOTECH LTD · Helix data · 18 December 2026
+ANTEOTECH LTD · Helix data · 19 December 2026
 
 Match the ARENA milestone to its payment conditions and any spending requirement. The grant headline can overstate cash available for the separate life sciences supply business.
 
