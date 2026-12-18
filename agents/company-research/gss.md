@@ -1,30 +1,28 @@
-# GENETIC SIGNATURES LIMITED (GSS) · Programs, milestones and financial results
+# GSS · What does EasyScreen need to support a standalone business?
 
 Canonical source: https://asxbiotech.com/company-research/gss/
 
-[News & analysis](https://asxbiotech.com/news/) / Company research
+[Companies](https://asxbiotech.com/companies/) / Company analysis
 
-## GENETIC SIGNATURES LIMITED (GSS) · Programs, milestones and financial results
+## GSS · What does EasyScreen need to support a standalone business?
 
-Helix data analysis · 18 December 2026
+GENETIC SIGNATURES LIMITED · Helix data · 18 December 2026
 
-GENETIC SIGNATURES LIMITED (GSS) reports on EasyScreen infectious disease diagnostics. One development to follow is Standalone strategy following the end of the proposed merger. Timing remains unconfirmed.
+Compare recurring test kit revenue with the cost of supporting instruments and sales staff. The volume of tests per customer matters as much as the number of instruments placed.
 
-### What the company is working on
+### Evidence to follow
 
-EasyScreen infectious disease diagnostics · Commercial diagnostics [Source](https://announcements.asx.com.au/asxpdf/20260922/pdf/074c69tx34knzq.pdf)
+EasyScreen infectious disease diagnostics · Commercial diagnostics. [Program source](https://announcements.asx.com.au/asxpdf/20260922/pdf/074c69tx34knzq.pdf)
 
-### Milestones to follow
+Timing unconfirmed
 
-Standalone strategy following the end of the proposed merger. The [18 November 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261118/pdf/076qwpgdxx6zbc.pdf) is the reference point for a future update.
+Standalone strategy following the end of the proposed merger. [18 November 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261118/pdf/076qwpgdxx6zbc.pdf)
 
-### How the annual result changed
+### The loss narrowed by A$6.10m despite lower revenue
 
-GENETIC SIGNATURES LIMITED recorded a loss of A$14,006,000 in [FY26](https://asx.api.markitdigital.com/asx-research/1.0/companies/GSS/key-statistics) , compared with a loss of A$20,104,000 in [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/GSS/key-statistics) .
+Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/GSS/key-statistics) and [FY26](https://asx.api.markitdigital.com/asx-research/1.0/companies/GSS/key-statistics) , revenue fell from A$21.36m to A$20.32m. The net result moved from a loss of A$20.10m to a loss of A$14.01m.
 
-Net earnings were A$6,098,000 higher than in the earlier period, based on rounded reported figures.
+### What moved the cash balance?
 
-Cash stood at AUD 20,931,000 on 30 September 2026. Operations used AUD 983,000 over the quarter ending on that date. [Cash figures](https://announcements.asx.com.au/asxpdf/20261008/pdf/075307199c6bkp.pdf)
-
-Operating cash flow excludes financing and investing activities. Later capital raisings or spending may have changed the balance.
+Cash stood at A$20.93m on 30 September 2026. Operations used A$983,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261008/pdf/075307199c6bkp.pdf) . Compared with [30 June 2026](https://announcements.asx.com.au/asxpdf/20260723/pdf/071zr10n2dqg3l.pdf) , cash fell by A$1.14m. That left A$152,000 less cash than operating flows alone explain. Check investing, financing and exchange movements in the cash flow statement.
 [GSS company profile →](https://asxbiotech.com/companies/gss/)

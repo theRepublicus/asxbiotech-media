@@ -176,6 +176,6 @@ Mr Peter Kopanidis Director [Source](https://asx.api.markitdigital.com/asx-resea
 Mr Douglas Rathbone Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/CAN/about)
 
 Mr Mike Ryan Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/CAN/about)
-[Read the CAN research guide →](https://asxbiotech.com/company-research/can/)
+[Analysis · How quickly do Mildura shipments turn into cash? →](https://asxbiotech.com/company-research/can/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

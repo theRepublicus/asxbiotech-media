@@ -258,6 +258,6 @@ Dr Travis Baroni Non-Executive Director [Source](https://announcements.asx.com.a
 Dr David Fuller Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260828/pdf/073czypcz4t1g2.pdf)
 
 Michael Sistenich Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260828/pdf/073czypcz4t1g2.pdf)
-[Read the RHT research guide →](https://asxbiotech.com/company-research/rht/)
+[Analysis · How much of a large imaging contract can be booked this year? →](https://asxbiotech.com/company-research/rht/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/rht/posts/)

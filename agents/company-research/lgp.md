@@ -1,30 +1,28 @@
-# LITTLE GREEN PHARMA LTD (LGP) · Programs, milestones and financial results
+# LGP · Are higher production volumes turning into customer payments?
 
 Canonical source: https://asxbiotech.com/company-research/lgp/
 
-[News & analysis](https://asxbiotech.com/news/) / Company research
+[Companies](https://asxbiotech.com/companies/) / Company analysis
 
-## LITTLE GREEN PHARMA LTD (LGP) · Programs, milestones and financial results
+## LGP · Are higher production volumes turning into customer payments?
 
-Helix data analysis · 18 December 2026
+LITTLE GREEN PHARMA LTD · Helix data · 18 December 2026
 
-LITTLE GREEN PHARMA LTD (LGP) reports on Medicinal cannabis production. One development to follow is Operations update against the second-half FY27 target. Timing remains unconfirmed.
+Compare quantities sold with inventory and collections in the second half. Growing output ahead of demand can consume cash even when production costs per unit decline.
 
-### What the company is working on
+### Evidence to follow
 
-Medicinal cannabis production · Commercial operations [Source](https://announcements.asx.com.au/asxpdf/20261030/pdf/0762694ln536cr.pdf)
+Medicinal cannabis production · Commercial operations. [Program source](https://announcements.asx.com.au/asxpdf/20261030/pdf/0762694ln536cr.pdf)
 
-### Milestones to follow
+Timing unconfirmed
 
-Operations update against the second-half FY27 target. The [30 October 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261030/pdf/0762694ln536cr.pdf) is the reference point for a future update.
+Operations update against the second-half FY27 target. [30 October 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261030/pdf/0762694ln536cr.pdf)
 
-### How the annual result changed
+### From profit to loss despite higher revenue
 
-LITTLE GREEN PHARMA LTD recorded a loss of A$1,408,000 in [FY26](https://asx.api.markitdigital.com/asx-research/1.0/companies/LGP/key-statistics) , compared with a profit of A$3,324,000 in [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/LGP/key-statistics) .
+Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/LGP/key-statistics) and [FY26](https://asx.api.markitdigital.com/asx-research/1.0/companies/LGP/key-statistics) , revenue rose from A$36.82m to A$42.43m. The net result moved from a profit of A$3.32m to a loss of A$1.41m.
 
-Net earnings were A$4,732,000 lower than in the earlier period, based on rounded reported figures.
+### Operating cash flow
 
-Cash stood at AUD 22,310,000 on 30 September 2026. Operations generated AUD 4,415,000 over the quarter ending on that date. [Cash figures](https://announcements.asx.com.au/asxpdf/20261030/pdf/0762694ln536cr.pdf)
-
-Operating cash flow excludes financing and investing activities. Later capital raisings or spending may have changed the balance.
+Cash stood at A$22.31m on 30 September 2026. Operations generated A$4.42m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261030/pdf/0762694ln536cr.pdf) . Check customer receipts and working capital movements before treating that inflow as recurring.
 [LGP company profile →](https://asxbiotech.com/companies/lgp/)

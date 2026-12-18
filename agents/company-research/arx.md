@@ -1,36 +1,28 @@
-# Aroa Biosurgery (ARX) · Programs, milestones and financial results
+# ARX · How does outpatient reimbursement affect Symphony demand?
 
 Canonical source: https://asxbiotech.com/company-research/arx/
 
-[News & analysis](https://asxbiotech.com/news/) / Company research
+[Companies](https://asxbiotech.com/companies/) / Company analysis
 
-## Aroa Biosurgery (ARX) · Programs, milestones and financial results
+## ARX · How does outpatient reimbursement affect Symphony demand?
 
-Helix data analysis · 18 December 2026
+Aroa Biosurgery · Helix data · 18 December 2026
 
-Aroa Biosurgery (ARX) reports on Myriad Matrix and Myriad Morcells. One development to follow is Symphony outpatient payment rate of US$127.14 per sq cm applies through 2027, and to non-sheet products in physician offices from 1 Jan 2027. Timing remains unconfirmed.
+Compare the payment per procedure with the cost to the provider, then check how often clinicians reorder. Keep Symphony utilisation separate from sales of the Myriad range.
 
-### What the company is working on
+### Evidence to follow
 
-Myriad Matrix and Myriad Morcells · Marketed (FDA 510(k)) [Source](https://announcements.asx.com.au/asxpdf/20261124/pdf/076z9lfkr8406q.pdf)
+Myriad Matrix and Myriad Morcells · Marketed (FDA 510(k)). [Program source](https://announcements.asx.com.au/asxpdf/20261124/pdf/076z9lfkr8406q.pdf)
 
-OviTex and OviTex PRS (sold by TELA Bio) · Marketed (FDA 510(k)) [Source](https://announcements.asx.com.au/asxpdf/20261124/pdf/076z9lfkr8406q.pdf)
+Timing unconfirmed
 
-Endoform · Marketed (FDA 510(k)) [Source](https://announcements.asx.com.au/asxpdf/20261016/pdf/075dcvyrxzqtrs.pdf)
+Symphony outpatient payment rate of US$127.14 per sq cm applies through 2027, and to non-sheet products in physician offices from 1 Jan 2027. [9 November 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261109/pdf/076df39ntcz9zf.pdf)
 
-Symphony (sheet and powder) · Marketed (FDA 510(k); powder cleared 9 Dec 2026) [Source](https://announcements.asx.com.au/asxpdf/20261209/pdf/077n0jc21d6h0r.pdf)
+### From loss to profit
 
-### Milestones to follow
+Between [FY25](https://announcements.asx.com.au/asxpdf/20250529/pdf/06k6pkwd8f6vs9.pdf) and [FY26](https://announcements.asx.com.au/asxpdf/20260526/pdf/06zyw50hcz1f29.pdf) , revenue rose from NZ$84.70m to NZ$103.85m. The net result moved from a loss of NZ$3.81m to a profit of NZ$4.68m.
 
-Symphony outpatient payment rate of US$127.14 per sq cm applies through 2027, and to non-sheet products in physician offices from 1 Jan 2027. The [9 November 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261109/pdf/076df39ntcz9zf.pdf) is the reference point for a future update.
+### Operating cash flow
 
-### How the annual result changed
-
-Aroa Biosurgery recorded a profit of NZ$4,680,000 in [FY26](https://announcements.asx.com.au/asxpdf/20260526/pdf/06zyw50hcz1f29.pdf) , compared with a loss of NZ$3,810,000 in [FY25](https://announcements.asx.com.au/asxpdf/20250529/pdf/06k6pkwd8f6vs9.pdf) .
-
-Net earnings were NZ$8,490,000 higher than in the earlier period, based on rounded reported figures.
-
-Cash stood at NZD 21,061,000 on 31 March 2026. Operations generated NZD 10,546,000 over the year ending on that date. [Cash figures](https://stockanalysis.com/quote/asx/ARX/financials/cash-flow-statement/)
-
-Operating cash flow excludes financing and investing activities. Later capital raisings or spending may have changed the balance.
+Cash stood at [NZ$21.06m](https://stockanalysis.com/quote/asx/ARX/financials/balance-sheet/) on 31 March 2026. Operations generated NZ$10.55m in the [year to that date](https://stockanalysis.com/quote/asx/ARX/financials/cash-flow-statement/) . Check customer receipts and working capital movements before treating that inflow as recurring.
 [ARX company profile →](https://asxbiotech.com/companies/arx/)

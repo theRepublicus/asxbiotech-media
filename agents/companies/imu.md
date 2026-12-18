@@ -184,6 +184,6 @@ Ms Charmaine Hilary Gittleson Non Exec. Director [Source](https://asx.api.markit
 Mr Michael John Kotsanis Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/IMU/about)
 
 Mr Darren Keamy CFO [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/IMU/about)
-[Read the IMU research guide →](https://asxbiotech.com/company-research/imu/)
+[Analysis · How much follow-up supports the Azer-cel response data? →](https://asxbiotech.com/company-research/imu/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

@@ -226,6 +226,6 @@ Deena Shiff Non-Executive Director [Source](https://announcements.asx.com.au/asx
 Alice Williams Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260818/pdf/072w8h7mqc909z.pdf)
 
 Timothy Reed Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260923/pdf/074dg4p3wcx54n.pdf)
-[Read the PME research guide →](https://asxbiotech.com/company-research/pme/)
+[Analysis · How much of a Visage contract reaches annual revenue? →](https://asxbiotech.com/company-research/pme/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/pme/posts/)

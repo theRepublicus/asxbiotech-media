@@ -1,36 +1,28 @@
-# CAMBIUM BIO LIMITED (CMB) · Programs, milestones and financial results
+# CMB · When will CAMOMILE-2 begin generating evidence?
 
 Canonical source: https://asxbiotech.com/company-research/cmb/
 
-[News & analysis](https://asxbiotech.com/news/) / Company research
+[Companies](https://asxbiotech.com/companies/) / Company analysis
 
-## CAMBIUM BIO LIMITED (CMB) · Programs, milestones and financial results
+## CMB · When will CAMOMILE-2 begin generating evidence?
 
-Helix data analysis · 18 December 2026
+CAMBIUM BIO LIMITED · Helix data · 18 December 2026
 
-CAMBIUM BIO LIMITED (CMB) reports on Elate Ocular for dry eye. One milestone to watch is CAMOMILE-2 first patient entry (Q1 2027).
+First patient entry starts the observation period for that participant. Recruitment across the remaining sites and the required follow-up will determine when the full dry eye dataset can be read.
 
-### What the company is working on
+### Evidence to follow
 
-Elate Ocular for dry eye · Phase 3 preparation [Source](https://announcements.asx.com.au/asxpdf/20261125/pdf/0771bxw9hfljm5.pdf)
+Elate Ocular for dry eye · Phase 3 preparation. [Program source](https://announcements.asx.com.au/asxpdf/20261125/pdf/0771bxw9hfljm5.pdf)
 
-### Milestones to follow
+Company target · Q1 2027
 
-Q1 2027 · CAMOMILE-2 first patient entry. Company target in the [25 November 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261125/pdf/0771bxw9hfljm5.pdf) .
+CAMOMILE-2 first patient entry. [25 November 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261125/pdf/0771bxw9hfljm5.pdf)
 
-Q1 2028 · CAMOMILE-2 topline readout. Company target in the [25 November 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261125/pdf/0771bxw9hfljm5.pdf) .
+### The loss widened by A$251,840
 
-H2 2028 · Elate Ocular US biologics application target. Company target in the [25 November 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261125/pdf/0771bxw9hfljm5.pdf) .
+Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/CMB/key-statistics) and [FY26](https://asx.api.markitdigital.com/asx-research/1.0/companies/CMB/key-statistics) , revenue fell from A$670,060 to A$641,640. The net result moved from a loss of A$3.84m to a loss of A$4.10m.
 
-These windows reflect the cited disclosures. Check for a later announcement confirming completion or revising timing.
+### Operating cash flow
 
-### How the annual result changed
-
-CAMBIUM BIO LIMITED recorded a loss of A$4,096,090 in [FY26](https://asx.api.markitdigital.com/asx-research/1.0/companies/CMB/key-statistics) , compared with a loss of A$3,844,250 in [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/CMB/key-statistics) .
-
-Net earnings were A$251,840 lower than in the earlier period, based on rounded reported figures.
-
-Cash stood at AUD 1,194,000 on 30 September 2026. Operations used AUD 735,000 over the quarter ending on that date. [Cash figures](https://announcements.asx.com.au/asxpdf/20261028/pdf/075xkc3pzjt97b.pdf)
-
-Operating cash flow excludes financing and investing activities. Later capital raisings or spending may have changed the balance.
+Cash stood at A$1.19m on 30 September 2026. Operations used A$735,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261028/pdf/075xkc3pzjt97b.pdf) . That outflow was 61.6% of closing cash. The comparison excludes subsequent funding and changes in spending.
 [CMB company profile →](https://asxbiotech.com/companies/cmb/)

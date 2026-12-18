@@ -1,30 +1,28 @@
-# ECS BOTANICS HOLDINGS LTD (ECS) · Programs, milestones and financial results
+# ECS · How much UK distribution revenue stays with the company?
 
 Canonical source: https://asxbiotech.com/company-research/ecs/
 
-[News & analysis](https://asxbiotech.com/news/) / Company research
+[Companies](https://asxbiotech.com/companies/) / Company analysis
 
-## ECS BOTANICS HOLDINGS LTD (ECS) · Programs, milestones and financial results
+## ECS · How much UK distribution revenue stays with the company?
 
-Helix data analysis · 18 December 2026
+ECS BOTANICS HOLDINGS LTD · Helix data · 18 December 2026
 
-ECS BOTANICS HOLDINGS LTD (ECS) reports on Medicinal cannabis portfolio. One development to follow is UK manufacturing and distribution under the Curaleaf agreement. Timing remains unconfirmed.
+Check which party pays for manufacturing, inventory and distribution. The same volume of medicinal cannabis can produce different cash returns under different supply terms.
 
-### What the company is working on
+### Evidence to follow
 
-Medicinal cannabis portfolio · UK distribution agreement [Source](https://announcements.asx.com.au/asxpdf/20261007/pdf/07510wrpx7836g.pdf)
+Medicinal cannabis portfolio · UK distribution agreement. [Program source](https://announcements.asx.com.au/asxpdf/20261007/pdf/07510wrpx7836g.pdf)
 
-### Milestones to follow
+Timing unconfirmed
 
-UK manufacturing and distribution under the Curaleaf agreement. The [7 October 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261007/pdf/07510wrpx7836g.pdf) is the reference point for a future update.
+UK manufacturing and distribution under the Curaleaf agreement. [7 October 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261007/pdf/07510wrpx7836g.pdf)
 
-### How the annual result changed
+### The loss narrowed by A$3.83m
 
-ECS BOTANICS HOLDINGS LTD recorded a loss of A$1,905,190 in [FY26](https://asx.api.markitdigital.com/asx-research/1.0/companies/ECS/key-statistics) , compared with a loss of A$5,733,100 in [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/ECS/key-statistics) .
+Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/ECS/key-statistics) and [FY26](https://asx.api.markitdigital.com/asx-research/1.0/companies/ECS/key-statistics) , revenue rose from A$19.48m to A$21.41m. The net result moved from a loss of A$5.73m to a loss of A$1.91m.
 
-Net earnings were A$3,827,910 higher than in the earlier period, based on rounded reported figures.
+### Operating cash flow
 
-Cash stood at AUD 1,766,000 on 30 September 2026. Operations generated AUD 243,000 over the quarter ending on that date. [Cash figures](https://announcements.asx.com.au/asxpdf/20261019/pdf/075grwrh7clwgt.pdf)
-
-Operating cash flow excludes financing and investing activities. Later capital raisings or spending may have changed the balance.
+Cash stood at A$1.77m on 30 September 2026. Operations generated A$243,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261019/pdf/075grwrh7clwgt.pdf) . Check customer receipts and working capital movements before treating that inflow as recurring.
 [ECS company profile →](https://asxbiotech.com/companies/ecs/)

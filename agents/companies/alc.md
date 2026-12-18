@@ -259,6 +259,6 @@ Daniel Sharp Non-Executive Director [Source](https://announcements.asx.com.au/as
 William Smart Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260819/pdf/072x6bmdh42kb8.pdf)
 
 Prof Andrew Way AM Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260819/pdf/072x6bmdh42kb8.pdf)
-[Read the ALC research guide →](https://asxbiotech.com/company-research/alc/)
+[Analysis · How much of Miya Flow is live in hospitals? →](https://asxbiotech.com/company-research/alc/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/alc/posts/)

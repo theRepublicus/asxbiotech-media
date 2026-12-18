@@ -182,6 +182,6 @@ Mr John Robert Melki Director [Source](https://asx.api.markitdigital.com/asx-res
 Dr Jenny Harry Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/GSS/about)
 
 Mrs Anne Lockwood Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/GSS/about)
-[Read the GSS research guide →](https://asxbiotech.com/company-research/gss/)
+[Analysis · What does EasyScreen need to support a standalone business? →](https://asxbiotech.com/company-research/gss/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

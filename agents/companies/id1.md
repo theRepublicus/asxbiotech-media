@@ -148,6 +148,6 @@ Kobi Caspi Non-Executive Director [Source](https://announcements.asx.com.au/asxp
 Ata Gokyildirim Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20261013/pdf/0758cq31kq15jw.pdf)
 
 Damian Black Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20261211/pdf/077qvw6grn4j9y.pdf)
-[Read the ID1 research guide →](https://asxbiotech.com/company-research/id1/)
+[Analysis · What makes a Windrose validation sample useful? →](https://asxbiotech.com/company-research/id1/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/id1/posts/)

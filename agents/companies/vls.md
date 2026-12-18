@@ -158,6 +158,6 @@ Mr Peter L Osborne Non Exec. Director [Source](https://asx.api.markitdigital.com
 Mr Jack Teoh Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/VLS/about)
 
 Mr Chin L Khoo CFO [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/VLS/about)
-[Read the VLS research guide →](https://asxbiotech.com/company-research/vls/)
+[Analysis · How does the vitamins business compare with management guidance? →](https://asxbiotech.com/company-research/vls/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

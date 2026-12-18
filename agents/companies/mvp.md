@@ -242,6 +242,6 @@ Christine Emmanuel-Donnelly Non-Executive Director [Source](https://announcement
 Dr Russell Basser Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20261009/pdf/07545f2hgvqvhn.pdf)
 
 Paul Townsend Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20261009/pdf/07545f2hgvqvhn.pdf)
-[Read the MVP research guide →](https://asxbiotech.com/company-research/mvp/)
+[Analysis · Where can a new chief executive change Penthrox economics? →](https://asxbiotech.com/company-research/mvp/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/mvp/posts/)

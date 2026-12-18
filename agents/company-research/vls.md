@@ -1,30 +1,28 @@
-# VITA LIFE SCIENCES LIMITED (VLS) · Programs, milestones and financial results
+# VLS · How does the vitamins business compare with management guidance?
 
 Canonical source: https://asxbiotech.com/company-research/vls/
 
-[News & analysis](https://asxbiotech.com/news/) / Company research
+[Companies](https://asxbiotech.com/companies/) / Company analysis
 
-## VITA LIFE SCIENCES LIMITED (VLS) · Programs, milestones and financial results
+## VLS · How does the vitamins business compare with management guidance?
 
-Helix data analysis · 18 December 2026
+VITA LIFE SCIENCES LIMITED · Helix data · 18 December 2026
 
-VITA LIFE SCIENCES LIMITED (VLS) reports on Vitamins and complementary medicines. One development to follow is FY2026 results versus management guidance. Timing remains unconfirmed.
+Match the period and earnings definition in the outlook to the final accounts. Changes in distributor inventory can cause shipments to diverge from retail demand.
 
-### What the company is working on
+### Evidence to follow
 
-Vitamins and complementary medicines · Commercial distribution [Source](https://announcements.asx.com.au/asxpdf/20260817/pdf/072v97qqqxkcp8.pdf)
+Vitamins and complementary medicines · Commercial distribution. [Program source](https://announcements.asx.com.au/asxpdf/20260817/pdf/072v97qqqxkcp8.pdf)
 
-### Milestones to follow
+Timing unconfirmed
 
-FY2026 results versus management guidance. The [10 December 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261210/pdf/077py9wcjrdz6n.pdf) is the reference point for a future update.
+FY2026 results versus management guidance. [10 December 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261210/pdf/077py9wcjrdz6n.pdf)
 
-### How the annual result changed
+### Net earnings rose by A$1.65m
 
-VITA LIFE SCIENCES LIMITED recorded a profit of A$10,435,000 in [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/VLS/key-statistics) , compared with a profit of A$8,784,000 in [FY24](https://asx.api.markitdigital.com/asx-research/1.0/companies/VLS/key-statistics) .
+Between [FY24](https://asx.api.markitdigital.com/asx-research/1.0/companies/VLS/key-statistics) and [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/VLS/key-statistics) , revenue rose from A$79.51m to A$93.27m. The net result moved from a profit of A$8.78m to a profit of A$10.44m.
 
-Net earnings were A$1,651,000 higher than in the earlier period, based on rounded reported figures.
+### Operating cash flow
 
-Cash stood at AUD 35,564,000 on 31 December 2025. Operations generated AUD 16,426,000 over the year ending on that date. [Cash figures](https://stockanalysis.com/quote/asx/VLS/financials/cash-flow-statement/)
-
-Operating cash flow excludes financing and investing activities. Later capital raisings or spending may have changed the balance.
+Cash stood at [A$35.56m](https://stockanalysis.com/quote/asx/VLS/financials/balance-sheet/) on 31 December 2025. Operations generated A$16.43m in the [year to that date](https://stockanalysis.com/quote/asx/VLS/financials/cash-flow-statement/) . Check customer receipts and working capital movements before treating that inflow as recurring.
 [VLS company profile →](https://asxbiotech.com/companies/vls/)

@@ -1,36 +1,28 @@
-# Actinogen Medical (ACW) · Programs, milestones and financial results
+# ACW · What can the Xanamem extension actually show?
 
 Canonical source: https://asxbiotech.com/company-research/acw/
 
-[News & analysis](https://asxbiotech.com/news/) / Company research
+[Companies](https://asxbiotech.com/companies/) / Company analysis
 
-## Actinogen Medical (ACW) · Programs, milestones and financial results
+## ACW · What can the Xanamem extension actually show?
 
-Helix data analysis · 18 December 2026
+Actinogen Medical · Helix data · 18 December 2026
 
-Actinogen Medical (ACW) reports on Xanamem (emestedastat) in Alzheimer's disease. One milestone to watch is Open-label extension data at about 100 participants with 24 weeks of treatment (Q1 CY2027).
+An open-label extension can show how long participants stay on treatment and what adverse events emerge. Without a concurrent control group it cannot settle whether Xanamem changes the course of Alzheimer’s disease.
 
-### What the company is working on
+### Evidence to follow
 
-Xanamem (emestedastat) in Alzheimer's disease · Phase 2b/3 completed (primary endpoint missed); open-label extension running [Source](https://announcements.asx.com.au/asxpdf/20261119/pdf/076s82q9dnvg97.pdf)
+Xanamem (emestedastat) in Alzheimer's disease · Phase 2b/3 completed (primary endpoint missed); open-label extension running. [Program source](https://announcements.asx.com.au/asxpdf/20261119/pdf/076s82q9dnvg97.pdf)
 
-Xanamem in depression · Phase 2a completed [Source](https://announcements.asx.com.au/asxpdf/20240812/pdf/066j2h2hy4yks3.pdf)
+Company guidance · Q1 CY2027
 
-### Milestones to follow
+Open-label extension data at about 100 participants with 24 weeks of treatment. [19 November 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261119/pdf/076s82q9dnvg97.pdf)
 
-Q1 CY2027 · Open-label extension data at about 100 participants with 24 weeks of treatment. Company guidance in the [19 November 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261119/pdf/076s82q9dnvg97.pdf) .
+### The loss widened by A$650,000
 
-Q1 CY2027 · Series of biopharma partner meetings sharing XanaMIA data. Company guidance in the [30 November 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261130/pdf/0777bf7q4r1vxz.pdf) .
+Between [FY25](https://announcements.asx.com.au/asxpdf/20250825/pdf/06n9mr8ms862nj.pdf) and [FY26](https://announcements.asx.com.au/asxpdf/20260827/pdf/073brszvq7b9gw.pdf) , revenue fell from A$690,000 to A$500,000. The net result moved from a loss of A$14.73m to a loss of A$15.38m.
 
-These windows reflect the cited disclosures. Check for a later announcement confirming completion or revising timing.
+### Operating cash flow
 
-### How the annual result changed
-
-Actinogen Medical recorded a loss of A$15,380,000 in [FY26](https://announcements.asx.com.au/asxpdf/20260827/pdf/073brszvq7b9gw.pdf) , compared with a loss of A$14,730,000 in [FY25](https://announcements.asx.com.au/asxpdf/20250825/pdf/06n9mr8ms862nj.pdf) .
-
-Net earnings were A$650,000 lower than in the earlier period, based on rounded reported figures.
-
-Cash stood at AUD 15,870,000 on 30 September 2026. Operations used AUD 6,210,000 over the quarter ending on that date. [Cash figures](https://announcements.asx.com.au/asxpdf/20261019/pdf/075h0zdl7ff222.pdf)
-
-Operating cash flow excludes financing and investing activities. Later capital raisings or spending may have changed the balance.
+Cash stood at A$15.87m on 30 September 2026. Operations used A$6.21m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261019/pdf/075h0zdl7ff222.pdf) . That outflow was 39.1% of closing cash. The comparison excludes subsequent funding and changes in spending.
 [ACW company profile →](https://asxbiotech.com/companies/acw/)

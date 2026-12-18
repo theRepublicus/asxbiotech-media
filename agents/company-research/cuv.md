@@ -1,38 +1,28 @@
-# Clinuvel (CUV) · Programs, milestones and financial results
+# CUV · How much can SCENESSE sales fund beyond the existing business?
 
 Canonical source: https://asxbiotech.com/company-research/cuv/
 
-[News & analysis](https://asxbiotech.com/news/) / Company research
+[Companies](https://asxbiotech.com/companies/) / Company analysis
 
-## Clinuvel (CUV) · Programs, milestones and financial results
+## CUV · How much can SCENESSE sales fund beyond the existing business?
 
-Helix data analysis · 18 December 2026
+Clinuvel · Helix data · 18 December 2026
 
-Clinuvel (CUV) reports on SCENESSE (afamelanotide), EPP. One milestone to watch is Further preclinical study of the VLRX-L long-acting liquid peptide formulation (Early Q1 2027).
+Compare operating cash generation with research spending. Early work on VLRX-L has a different evidence base from a marketed treatment and should be assessed on its own results.
 
-### What the company is working on
+### Evidence to follow
 
-SCENESSE (afamelanotide), EPP · Marketed [Source](https://announcements.asx.com.au/asxpdf/20260827/pdf/073bc3h7lsgnvj.pdf)
+SCENESSE (afamelanotide), EPP · Marketed. [Program source](https://announcements.asx.com.au/asxpdf/20260827/pdf/073bc3h7lsgnvj.pdf)
 
-SCENESSE + light therapy, vitiligo (CUV105/CUV107) · Phase 3 (CUV105 missed primary endpoint, 16 Dec 2026) [Source](https://www.sec.gov/Archives/edgar/data/1290877/000149315226049364/form20-f.htm)
+Company guidance · Early Q1 2027
 
-NEURACTHEL Instant (tetracosactide) · Filed [Source](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760csnlyw4m3l.pdf)
+Further preclinical study of the VLRX-L long-acting liquid peptide formulation. [12 August 2026 disclosure](https://announcements.asx.com.au/asxpdf/20260812/pdf/072nt54wvhrhn2.pdf)
 
-Long-acting injectable platform and manufacturing (VLRX-L, ZEROKIN, Singapore) · Preclinical [Source](https://announcements.asx.com.au/asxpdf/20261201/pdf/0779p9tck8ljvh.pdf)
+### Net earnings fell by A$2.25m
 
-### Milestones to follow
+Between [FY25](https://announcements.asx.com.au/asxpdf/20250828/pdf/06nh4s2v3dst5g.pdf) and [FY26](https://announcements.asx.com.au/asxpdf/20260827/pdf/073bbz6kgsrq2d.pdf) , revenue fell from A$95.02m to A$94.02m. The net result moved from a profit of A$36.17m to a profit of A$33.92m.
 
-Early Q1 2027 · Further preclinical study of the VLRX-L long-acting liquid peptide formulation. Company guidance in the [12 August 2026 disclosure](https://announcements.asx.com.au/asxpdf/20260812/pdf/072nt54wvhrhn2.pdf) .
+### Operating cash flow
 
-These windows reflect the cited disclosures. Check for a later announcement confirming completion or revising timing.
-
-### How the annual result changed
-
-Clinuvel recorded a profit of A$33,920,000 in [FY26](https://announcements.asx.com.au/asxpdf/20260827/pdf/073bbz6kgsrq2d.pdf) , compared with a profit of A$36,170,000 in [FY25](https://announcements.asx.com.au/asxpdf/20250828/pdf/06nh4s2v3dst5g.pdf) .
-
-Net earnings were A$2,250,000 lower than in the earlier period, based on rounded reported figures.
-
-Cash stood at AUD 21,391,609 on 30 June 2026. Operations generated AUD 36,909,768 over the year ending on that date. [Cash figures](https://stockanalysis.com/quote/asx/CUV/financials/cash-flow-statement/)
-
-Operating cash flow excludes financing and investing activities. Later capital raisings or spending may have changed the balance.
+Cash stood at [A$21.39m](https://stockanalysis.com/quote/asx/CUV/financials/balance-sheet/) on 30 June 2026. Operations generated A$36.91m in the [year to that date](https://stockanalysis.com/quote/asx/CUV/financials/cash-flow-statement/) . Check customer receipts and working capital movements before treating that inflow as recurring.
 [CUV company profile →](https://asxbiotech.com/companies/cuv/)

@@ -222,6 +222,6 @@ Lee Rodne Executive Chairman [Source](https://announcements.asx.com.au/asxpdf/20
 Julian Chick Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260828/pdf/073cfytv1skrt4.pdf)
 
 Maja McGuire Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260828/pdf/073cfytv1skrt4.pdf)
-[Read the LTP research guide →](https://asxbiotech.com/company-research/ltp/)
+[Analysis · What could change the cost of the SPONTAN Phase 3 program? →](https://asxbiotech.com/company-research/ltp/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/ltp/posts/)

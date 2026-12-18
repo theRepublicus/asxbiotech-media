@@ -1,34 +1,28 @@
-# NEXSEN LIMITED (NXN) · Programs, milestones and financial results
+# NXN · What would move StrepSure from preparation to US review?
 
 Canonical source: https://asxbiotech.com/company-research/nxn/
 
-[News & analysis](https://asxbiotech.com/news/) / Company research
+[Companies](https://asxbiotech.com/companies/) / Company analysis
 
-## NEXSEN LIMITED (NXN) · Programs, milestones and financial results
+## NXN · What would move StrepSure from preparation to US review?
 
-Helix data analysis · 18 December 2026
+NEXSEN LIMITED · Helix data · 18 December 2026
 
-NEXSEN LIMITED (NXN) reports on StrepSure screening test. One milestone to watch is StrepSure US FDA submission (Early 2027).
+Look for a filing receipt and the exact patient population covered. The intended screening use determines which validation results matter for a regulatory decision.
 
-### What the company is working on
+### Evidence to follow
 
-StrepSure screening test · Regulatory preparation [Source](https://announcements.asx.com.au/asxpdf/20261028/pdf/075w529ymrcst6.pdf)
+StrepSure screening test · Regulatory preparation. [Program source](https://announcements.asx.com.au/asxpdf/20261028/pdf/075w529ymrcst6.pdf)
 
-StrepSure quality management system · ISO 13485 certification reported [Source](https://announcements.asx.com.au/asxpdf/20261102/pdf/076414nkhvx8gt.pdf)
+Company target · Early 2027
 
-### Milestones to follow
+StrepSure US FDA submission. [28 October 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261028/pdf/075w529ymrcst6.pdf)
 
-Early 2027 · StrepSure US FDA submission. Company target in the [28 October 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261028/pdf/075w529ymrcst6.pdf) .
+### The loss widened by A$1.53m despite higher revenue
 
-These windows reflect the cited disclosures. Check for a later announcement confirming completion or revising timing.
+Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/NXN/key-statistics) and [FY26](https://asx.api.markitdigital.com/asx-research/1.0/companies/NXN/key-statistics) , revenue rose from A$931,610 to A$1.09m. The net result moved from a loss of A$5.02m to a loss of A$6.55m.
 
-### How the annual result changed
+### Operating cash flow
 
-NEXSEN LIMITED recorded a loss of A$6,553,230 in [FY26](https://asx.api.markitdigital.com/asx-research/1.0/companies/NXN/key-statistics) , compared with a loss of A$5,021,840 in [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/NXN/key-statistics) .
-
-Net earnings were A$1,531,390 lower than in the earlier period, based on rounded reported figures.
-
-Cash stood at AUD 4,490,329 on 30 June 2026. Operations used AUD 3,339,618 over the year ending on that date. [Cash figures](https://stockanalysis.com/quote/asx/NXN/financials/cash-flow-statement/)
-
-Operating cash flow excludes financing and investing activities. Later capital raisings or spending may have changed the balance.
+Cash stood at [A$4.49m](https://stockanalysis.com/quote/asx/NXN/financials/balance-sheet/) on 30 June 2026. Operations used A$3.34m in the [year to that date](https://stockanalysis.com/quote/asx/NXN/financials/cash-flow-statement/) . That outflow was 74.4% of closing cash. The comparison excludes subsequent funding and changes in spending.
 [NXN company profile →](https://asxbiotech.com/companies/nxn/)

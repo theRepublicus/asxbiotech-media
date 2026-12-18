@@ -224,6 +224,6 @@ Gregory Moss Non-Executive Director [Source](https://announcements.asx.com.au/as
 Susan Knight Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20261110/pdf/076f89s7kjwq1r.pdf)
 
 Stephen Denaro Director [Source](https://announcements.asx.com.au/asxpdf/20261110/pdf/076f89s7kjwq1r.pdf)
-[Read the AVR research guide →](https://asxbiotech.com/company-research/avr/)
+[Analysis · What changes when the Medtronic standstill ends? →](https://asxbiotech.com/company-research/avr/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/avr/posts/)

@@ -247,6 +247,6 @@ Ingrid Player Independent Non-Executive Director, Audit Chair [Source](https://a
 Kim Wenn Independent Non-Executive Director, Remuneration and Nomination Chair [Source](https://announcements.asx.com.au/asxpdf/20260818/pdf/072vvjcvtywvmk.pdf)
 
 Darryl Inns Independent Non-Executive Director (elected 15 Oct 2026) [Source](https://announcements.asx.com.au/asxpdf/20261027/pdf/075tdffqlqxy4d.pdf)
-[Read the CGS research guide →](https://asxbiotech.com/company-research/cgs/)
+[Analysis · How much clinical trial work converts to revenue this year? →](https://asxbiotech.com/company-research/cgs/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/cgs/posts/)

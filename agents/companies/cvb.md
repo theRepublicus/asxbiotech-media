@@ -319,6 +319,6 @@ Dr Yu Peng Executive Director and Chief Technology Officer (AI) [Source](https:/
 Patrick Fisher Independent Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260831/pdf/073h2l0hdhyktj.pdf)
 
 Dan Pryor Independent Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20261026/pdf/075s1gp8sw84fs.pdf)
-[Read the CVB research guide →](https://asxbiotech.com/company-research/cvb/)
+[Analysis · Would a new HiRise indication lift use of existing scanners? →](https://asxbiotech.com/company-research/cvb/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/cvb/posts/)

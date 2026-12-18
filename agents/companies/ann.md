@@ -280,6 +280,6 @@ Randy Stone Independent Non-Executive Director [Source](https://announcements.as
 Christina Stercken Independent Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260824/pdf/0732zs3b90w0c9.pdf)
 
 Christine Yan Independent Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260824/pdf/0732zs3b90w0c9.pdf)
-[Read the ANN research guide →](https://asxbiotech.com/company-research/ann/)
+[Analysis · Can industrial sales translate into better earnings? →](https://asxbiotech.com/company-research/ann/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/ann/posts/)

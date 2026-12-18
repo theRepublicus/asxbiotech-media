@@ -488,6 +488,6 @@ Lis Boyce Non-Executive Director [Source](https://announcements.asx.com.au/asxpd
 Marc Voigt Executive Director and Chief Executive Officer [Source](https://announcements.asx.com.au/asxpdf/20261027/pdf/075v4c4yq4lfmz.pdf)
 
 Prof Frederic Triebel Executive Director and Chief Scientific Officer [Source](https://announcements.asx.com.au/asxpdf/20261027/pdf/075v4c4yq4lfmz.pdf)
-[Read the IMM research guide →](https://asxbiotech.com/company-research/imm/)
+[Analysis · Which Immutep program does the next clinical update concern? →](https://asxbiotech.com/company-research/imm/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/imm/posts/)

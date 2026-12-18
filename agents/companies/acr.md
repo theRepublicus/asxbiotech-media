@@ -176,6 +176,6 @@ Mr Don Brumley Non Exec. Director [Source](https://asx.api.markitdigital.com/asx
 Mr Timothy Oldham Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/ACR/about)
 
 Ms Yelda Adal-Hall CFO [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/ACR/about)
-[Read the ACR research guide →](https://asxbiotech.com/company-research/acr/)
+[Analysis · What remains before the testosterone spray enters Phase 3? →](https://asxbiotech.com/company-research/acr/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

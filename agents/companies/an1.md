@@ -176,6 +176,6 @@ Mr Phillip Christopher Non Exec. Director [Source](https://asx.api.markitdigital
 Mr Joshua Gordon Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/AN1/about)
 
 Mr Constatin Scrinis Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/AN1/about)
-[Read the AN1 research guide →](https://asxbiotech.com/company-research/an1/)
+[Analysis · What is the haircare IP earn-out worth in cash? →](https://asxbiotech.com/company-research/an1/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

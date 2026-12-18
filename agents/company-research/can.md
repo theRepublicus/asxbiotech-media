@@ -1,30 +1,28 @@
-# CANN GROUP LIMITED (CAN) · Programs, milestones and financial results
+# CAN · How quickly do Mildura shipments turn into cash?
 
 Canonical source: https://asxbiotech.com/company-research/can/
 
-[News & analysis](https://asxbiotech.com/news/) / Company research
+[Companies](https://asxbiotech.com/companies/) / Company analysis
 
-## CANN GROUP LIMITED (CAN) · Programs, milestones and financial results
+## CAN · How quickly do Mildura shipments turn into cash?
 
-Helix data analysis · 18 December 2026
+CANN GROUP LIMITED · Helix data · 18 December 2026
 
-CANN GROUP LIMITED (CAN) reports on GMP medicinal cannabis from Mildura. One development to follow is Cash receipts following September invoicing. Timing remains unconfirmed.
+Match invoices with subsequent customer receipts and check the movement in trade receivables. Rising invoice values alongside slow collections would tie up more working capital.
 
-### What the company is working on
+### Evidence to follow
 
-GMP medicinal cannabis from Mildura · Commercial production [Source](https://announcements.asx.com.au/asxpdf/20261030/pdf/076134l78vg6tt.pdf)
+GMP medicinal cannabis from Mildura · Commercial production. [Program source](https://announcements.asx.com.au/asxpdf/20261030/pdf/076134l78vg6tt.pdf)
 
-### Milestones to follow
+Timing unconfirmed
 
-Cash receipts following September invoicing. The [30 October 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261030/pdf/076134l78vg6tt.pdf) is the reference point for a future update.
+Cash receipts following September invoicing. [30 October 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261030/pdf/076134l78vg6tt.pdf)
 
-### How the annual result changed
+### From loss to profit despite lower revenue
 
-CANN GROUP LIMITED recorded a profit of A$20,625,000 in [FY26](https://asx.api.markitdigital.com/asx-research/1.0/companies/CAN/key-statistics) , compared with a loss of A$22,345,000 in [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/CAN/key-statistics) .
+Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/CAN/key-statistics) and [FY26](https://asx.api.markitdigital.com/asx-research/1.0/companies/CAN/key-statistics) , revenue fell from A$13.25m to A$9.31m. The net result moved from a loss of A$22.35m to a profit of A$20.63m.
 
-Net earnings were A$42,970,000 higher than in the earlier period, based on rounded reported figures.
+### Operating cash flow
 
-Cash stood at AUD 49,000 on 30 September 2026. Operations used AUD 733,000 over the quarter ending on that date. [Cash figures](https://announcements.asx.com.au/asxpdf/20261030/pdf/076134l78vg6tt.pdf)
-
-Operating cash flow excludes financing and investing activities. Later capital raisings or spending may have changed the balance.
+Cash stood at A$49,000 on 30 September 2026. Operations used A$733,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261030/pdf/076134l78vg6tt.pdf) . That outflow was 1495.9% of closing cash. The comparison excludes subsequent funding and changes in spending.
 [CAN company profile →](https://asxbiotech.com/companies/can/)

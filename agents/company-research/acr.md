@@ -1,30 +1,28 @@
-# ACRUX LIMITED (ACR) · Programs, milestones and financial results
+# ACR · What remains before the testosterone spray enters Phase 3?
 
 Canonical source: https://asxbiotech.com/company-research/acr/
 
-[News & analysis](https://asxbiotech.com/news/) / Company research
+[Companies](https://asxbiotech.com/companies/) / Company analysis
 
-## ACRUX LIMITED (ACR) · Programs, milestones and financial results
+## ACR · What remains before the testosterone spray enters Phase 3?
 
-Helix data analysis · 18 December 2026
+ACRUX LIMITED · Helix data · 18 December 2026
 
-ACRUX LIMITED (ACR) reports on Female Testosterone MDTS. One development to follow is Female Testosterone MDTS Phase 3 development. Timing remains unconfirmed.
+Look for a final study design and a funded start date for Female Testosterone MDTS. A development plan gives less information about the cost still to come than a confirmed trial size and duration.
 
-### What the company is working on
+### Evidence to follow
 
-Female Testosterone MDTS · Phase 3 development planned [Source](https://announcements.asx.com.au/asxpdf/20261215/pdf/077vtl651g2dvf.pdf)
+Female Testosterone MDTS · Phase 3 development planned. [Program source](https://announcements.asx.com.au/asxpdf/20261215/pdf/077vtl651g2dvf.pdf)
 
-### Milestones to follow
+Timing unconfirmed
 
-Female Testosterone MDTS Phase 3 development. The [15 December 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261215/pdf/077vtl651g2dvf.pdf) is the reference point for a future update.
+Female Testosterone MDTS Phase 3 development. [15 December 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261215/pdf/077vtl651g2dvf.pdf)
 
-### How the annual result changed
+### The loss narrowed by A$5.34m
 
-ACRUX LIMITED recorded a loss of A$604,000 in [FY26](https://asx.api.markitdigital.com/asx-research/1.0/companies/ACR/key-statistics) , compared with a loss of A$5,945,000 in [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/ACR/key-statistics) .
+Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/ACR/key-statistics) and [FY26](https://asx.api.markitdigital.com/asx-research/1.0/companies/ACR/key-statistics) , revenue rose from A$4.53m to A$6.60m. The net result moved from a loss of A$5.95m to a loss of A$604,000.
 
-Net earnings were A$5,341,000 higher than in the earlier period, based on rounded reported figures.
+### Operating cash flow
 
-Cash stood at AUD 1,396,000 on 30 September 2026. Operations generated AUD 226,000 over the quarter ending on that date. [Cash figures](https://announcements.asx.com.au/asxpdf/20261019/pdf/075gy469kxc6s0.pdf)
-
-Operating cash flow excludes financing and investing activities. Later capital raisings or spending may have changed the balance.
-[ACR company profile →](https://asxbiotech.com/companies/acr/)
+Cash stood at A$1.40m on 30 September 2026. Operations generated A$226,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261019/pdf/075gy469kxc6s0.pdf) . Check customer receipts and working capital movements before treating that inflow as recurring.
+Historical cash figures. Check more recent filings before assessing current liquidity. [ACR company profile →](https://asxbiotech.com/companies/acr/)

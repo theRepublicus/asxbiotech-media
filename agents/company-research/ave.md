@@ -1,30 +1,28 @@
-# AVECHO BIOTECHNOLOGY LIMITED (AVE) · Programs, milestones and financial results
+# AVE · Are new insomnia study sites bringing in patients?
 
 Canonical source: https://asxbiotech.com/company-research/ave/
 
-[News & analysis](https://asxbiotech.com/news/) / Company research
+[Companies](https://asxbiotech.com/companies/) / Company analysis
 
-## AVECHO BIOTECHNOLOGY LIMITED (AVE) · Programs, milestones and financial results
+## AVE · Are new insomnia study sites bringing in patients?
 
-Helix data analysis · 18 December 2026
+AVECHO BIOTECHNOLOGY LIMITED · Helix data · 18 December 2026
 
-AVECHO BIOTECHNOLOGY LIMITED (AVE) reports on Insomnia treatment. One development to follow is Activation of further insomnia study sites, subject to funding. Timing remains unconfirmed.
+Compare the enrolment added each month with the number of active sites. A higher site count with flat recruitment would point to a slower path to the final study visit.
 
-### What the company is working on
+### Evidence to follow
 
-Insomnia treatment · Phase 3 recruitment [Source](https://announcements.asx.com.au/asxpdf/20261210/pdf/077pgpz1hn61q6.pdf)
+Insomnia treatment · Phase 3 recruitment. [Program source](https://announcements.asx.com.au/asxpdf/20261210/pdf/077pgpz1hn61q6.pdf)
 
-### Milestones to follow
+Timing unconfirmed
 
-Activation of further insomnia study sites, subject to funding. The [10 December 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261210/pdf/077pgpz1hn61q6.pdf) is the reference point for a future update.
+Activation of further insomnia study sites, subject to funding. [10 December 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261210/pdf/077pgpz1hn61q6.pdf)
 
-### How the annual result changed
+### The loss widened by A$1.29m despite higher revenue
 
-AVECHO BIOTECHNOLOGY LIMITED recorded a loss of A$4,416,620 in [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/AVE/key-statistics) , compared with a loss of A$3,122,050 in [FY24](https://asx.api.markitdigital.com/asx-research/1.0/companies/AVE/key-statistics) .
+Between [FY24](https://asx.api.markitdigital.com/asx-research/1.0/companies/AVE/key-statistics) and [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/AVE/key-statistics) , revenue rose from A$1.13m to A$1.24m. The net result moved from a loss of A$3.12m to a loss of A$4.42m.
 
-Net earnings were A$1,294,570 lower than in the earlier period, based on rounded reported figures.
+### Operating cash flow
 
-Cash stood at AUD 5,275,000 on 30 September 2026. Operations used AUD 1,770,000 over the quarter ending on that date. [Cash figures](https://announcements.asx.com.au/asxpdf/20261028/pdf/075wly19dj8wyq.pdf)
-
-Operating cash flow excludes financing and investing activities. Later capital raisings or spending may have changed the balance.
+Cash stood at A$5.28m on 30 September 2026. Operations used A$1.77m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261028/pdf/075wly19dj8wyq.pdf) . That outflow was 33.6% of closing cash. The comparison excludes subsequent funding and changes in spending.
 [AVE company profile →](https://asxbiotech.com/companies/ave/)

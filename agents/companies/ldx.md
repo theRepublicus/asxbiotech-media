@@ -248,6 +248,6 @@ Catherine Robson Non-Executive Director [Source](https://announcements.asx.com.a
 Bronwyn Le Grice Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260826/pdf/0737mq3cj08f87.pdf)
 
 Aizaz Syed Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20261012/pdf/0756mmt85y3g0f.pdf)
-[Read the LDX research guide →](https://asxbiotech.com/company-research/ldx/)
+[Analysis · Which patients could a FebriDx expansion reach? →](https://asxbiotech.com/company-research/ldx/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/ldx/posts/)

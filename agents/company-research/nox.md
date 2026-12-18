@@ -1,38 +1,28 @@
-# Noxopharm (NOX) · Programs, milestones and financial results
+# NOX · How much weight can early SOF-SKN signals carry?
 
 Canonical source: https://asxbiotech.com/company-research/nox/
 
-[News & analysis](https://asxbiotech.com/news/) / Company research
+[Companies](https://asxbiotech.com/companies/) / Company analysis
 
-## Noxopharm (NOX) · Programs, milestones and financial results
+## NOX · How much weight can early SOF-SKN signals carry?
 
-Helix data analysis · 18 December 2026
+Noxopharm · Helix data · 18 December 2026
 
-Noxopharm (NOX) reports on SOF-SKN (cutaneous lupus). One milestone to watch is Initial efficacy signals from the SOF-SKN extension study in cutaneous lupus (Q2 CY2027).
+Look for the number of evaluable patients, the comparator and the duration of improvement. An early change in a skin score can be hard to interpret without a control group.
 
-### What the company is working on
+### Evidence to follow
 
-SOF-SKN (cutaneous lupus) · Phase 1 complete (healthy volunteers, Jan 2026) [Source](https://announcements.asx.com.au/asxpdf/20261117/pdf/076nwzwhwmby9g.pdf)
+SOF-SKN (cutaneous lupus) · Phase 1 complete (healthy volunteers, Jan 2026). [Program source](https://announcements.asx.com.au/asxpdf/20261117/pdf/076nwzwhwmby9g.pdf)
 
-SOF-16 (systemic and inhaled, partnered tests) · Preclinical (in vivo proof of concept) [Source](https://announcements.asx.com.au/asxpdf/20261117/pdf/076nwzwhwmby9g.pdf)
+Company guidance · Q2 CY2027
 
-SOF-CAN (cancer, TLR8 amplifier) · Preclinical (lead optimisation) [Source](https://announcements.asx.com.au/asxpdf/20261117/pdf/076nwzwhwmby9g.pdf)
+Initial efficacy signals from the SOF-SKN extension study in cutaneous lupus. [9 December 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261209/pdf/077mz257h7dpx9.pdf)
 
-SOF-VAC (mRNA vaccine side effects) · Preclinical (in vivo proof of concept) [Source](https://announcements.asx.com.au/asxpdf/20261117/pdf/076nwzwhwmby9g.pdf)
+### The loss narrowed by A$420,000
 
-### Milestones to follow
+Between [FY25](https://announcements.asx.com.au/asxpdf/20250829/pdf/06njv8b5cvnnhp.pdf) and [FY26](https://announcements.asx.com.au/asxpdf/20260828/pdf/073f41nmbhggd0.pdf) , revenue was unchanged at A$0. The net result moved from a loss of A$4.88m to a loss of A$4.46m.
 
-Q2 CY2027 · Initial efficacy signals from the SOF-SKN extension study in cutaneous lupus. Company guidance in the [9 December 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261209/pdf/077mz257h7dpx9.pdf) .
+### What moved the cash balance?
 
-These windows reflect the cited disclosures. Check for a later announcement confirming completion or revising timing.
-
-### How the annual result changed
-
-Noxopharm recorded a loss of A$4,460,000 in [FY26](https://announcements.asx.com.au/asxpdf/20260828/pdf/073f41nmbhggd0.pdf) , compared with a loss of A$4,880,000 in [FY25](https://announcements.asx.com.au/asxpdf/20250829/pdf/06njv8b5cvnnhp.pdf) .
-
-Net earnings were A$420,000 higher than in the earlier period, based on rounded reported figures.
-
-Cash stood at AUD 31,000 on 30 September 2026. Operations used AUD 663,000 over the quarter ending on that date. [Cash figures](https://announcements.asx.com.au/asxpdf/20261102/pdf/0764ccv2b2nf3p.pdf)
-
-Operating cash flow excludes financing and investing activities. Later capital raisings or spending may have changed the balance.
+Cash stood at A$31,000 on 30 September 2026. Operations used A$663,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261102/pdf/0764ccv2b2nf3p.pdf) . Compared with [30 June 2026](https://announcements.asx.com.au/asxpdf/20260722/pdf/071y02zc5pmm7c.pdf) , cash fell by A$262,000. That left A$401,000 more cash than operating flows alone explain. Check investing, financing and exchange movements in the cash flow statement.
 [NOX company profile →](https://asxbiotech.com/companies/nox/)

@@ -170,6 +170,6 @@ Mr Phillip Hains Non Exec. Chair, Non Exec. Director [Source](https://asx.api.ma
 Dr Rebecca McQualter Managing Director, CEO [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/CHM/about)
 
 Prof. Miles Prince Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/CHM/about)
-[Read the CHM research guide →](https://asxbiotech.com/company-research/chm/)
+[Analysis · What can follow-up add to the CDH17 results? →](https://asxbiotech.com/company-research/chm/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

@@ -1,42 +1,28 @@
-# Miro Sciences (MSX) · Programs, milestones and financial results
+# MSX · When will StemSmart begin producing Crohn’s disease data?
 
 Canonical source: https://asxbiotech.com/company-research/msx/
 
-[News & analysis](https://asxbiotech.com/news/) / Company research
+[Companies](https://asxbiotech.com/companies/) / Company analysis
 
-## Miro Sciences (MSX) · Programs, milestones and financial results
+## MSX · When will StemSmart begin producing Crohn’s disease data?
 
-Helix data analysis · 18 December 2026
+Miro Sciences · Helix data · 18 December 2026
 
-Miro Sciences (MSX) reports on StemSmart in refractory Crohn's disease. One milestone to watch is Australian Phase 2 trial initiated in refractory Crohn's disease (By end of CY2026).
+Check for the first treated participant and the follow-up required to assess response. An Australian site opening provides a starting point for recruitment, with clinical evidence still to come.
 
-### What the company is working on
+### Evidence to follow
 
-StemSmart in refractory Crohn's disease · Phase 2 (planned) [Source](https://announcements.asx.com.au/asxpdf/20261105/pdf/0767yztzfksbry.pdf)
+StemSmart in refractory Crohn's disease · Phase 2 (planned). [Program source](https://announcements.asx.com.au/asxpdf/20261105/pdf/0767yztzfksbry.pdf)
 
-StemSmart in fistulising Crohn's disease (special access program) · Special access (completed) [Source](https://announcements.asx.com.au/asxpdf/20261105/pdf/0767yztzfksbry.pdf)
+Company guidance · By end of CY2026
 
-StemSmart in other immune diseases (graft-versus-host disease, kidney transplant) · Historical data only [Source](https://announcements.asx.com.au/asxpdf/20250827/pdf/06ndy88f3916dc.pdf)
+Australian Phase 2 trial initiated in refractory Crohn's disease. [5 November 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261105/pdf/0767yztzfksbry.pdf)
 
-### Milestones to follow
+### The loss widened by A$2.84m despite higher revenue
 
-By end of CY2026 · Australian Phase 2 trial initiated in refractory Crohn's disease. Company guidance in the [5 November 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261105/pdf/0767yztzfksbry.pdf) .
+Between [FY25](https://announcements.asx.com.au/asxpdf/20250828/pdf/06nj8ht3bn570b.pdf) and [FY26](https://asx.api.markitdigital.com/asx-research/1.0/companies/MSX/key-statistics) , revenue rose from A$170,000 to A$630,000. The net result moved from a loss of A$1.85m to a loss of A$4.69m.
 
-Q4 2026 · Australian Phase 2 ethics approval. Company guidance in the [5 November 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261105/pdf/0767yztzfksbry.pdf) .
+### Operating cash flow
 
-Q4 2026 · TGA manufacturing licence for the StemSmart Phase 2 supply. Company guidance in the [5 November 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261105/pdf/0767yztzfksbry.pdf) .
-
-Q2 2027 · US IND submission to the FDA. Company guidance in the [5 November 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261105/pdf/0767yztzfksbry.pdf) .
-
-These windows reflect the cited disclosures. Check for a later announcement confirming completion or revising timing.
-
-### How the annual result changed
-
-Miro Sciences recorded a loss of A$4,690,000 in [FY26](https://asx.api.markitdigital.com/asx-research/1.0/companies/MSX/key-statistics) , compared with a loss of A$1,850,000 in [FY25](https://announcements.asx.com.au/asxpdf/20250828/pdf/06nj8ht3bn570b.pdf) .
-
-Net earnings were A$2,840,000 lower than in the earlier period, based on rounded reported figures.
-
-Cash stood at AUD 2,629,924 on 30 June 2026. Operations used AUD 2,778,123 over the year ending on that date. [Cash figures](https://stockanalysis.com/quote/asx/MSX/financials/cash-flow-statement/)
-
-Operating cash flow excludes financing and investing activities. Later capital raisings or spending may have changed the balance.
+Cash stood at [A$2.63m](https://stockanalysis.com/quote/asx/MSX/financials/balance-sheet/) on 30 June 2026. Operations used A$2.78m in the [year to that date](https://stockanalysis.com/quote/asx/MSX/financials/cash-flow-statement/) . That outflow was 105.6% of closing cash. The comparison excludes subsequent funding and changes in spending.
 [MSX company profile →](https://asxbiotech.com/companies/msx/)

@@ -516,6 +516,6 @@ Sarah Butler Independent Non-Executive Director [Source](https://announcements.a
 Dr Amandeep Hansra Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260702/pdf/071933kfcs06vp.pdf)
 
 Jill Watts Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20261119/pdf/076snh8zpl3l8v.pdf)
-[Read the ACL research guide →](https://asxbiotech.com/company-research/acl/)
+[Analysis · How much flexibility does the next bank facility give pathology operations? →](https://asxbiotech.com/company-research/acl/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/acl/posts/)

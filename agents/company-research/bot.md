@@ -1,36 +1,28 @@
-# Botanix Pharmaceuticals (BOT) · Programs, milestones and financial results
+# BOT · Does Sofdra use continue after the first prescription?
 
 Canonical source: https://asxbiotech.com/company-research/bot/
 
-[News & analysis](https://asxbiotech.com/news/) / Company research
+[Companies](https://asxbiotech.com/companies/) / Company analysis
 
-## Botanix Pharmaceuticals (BOT) · Programs, milestones and financial results
+## BOT · Does Sofdra use continue after the first prescription?
 
-Helix data analysis · 18 December 2026
+Botanix Pharmaceuticals · Helix data · 18 December 2026
 
-Botanix Pharmaceuticals (BOT) reports on Sofdra (sofpironium) topical gel 12.45%, US. One milestone to watch is Onset and duration of sweat reduction paper published online in SKIN The Journal of Cutaneous Medicine (12 Jan 2027).
+Compare new prescriptions with paid refills. Evidence on the onset and duration of sweat reduction may help explain patient experience, while refills show whether use persists.
 
-### What the company is working on
+### Evidence to follow
 
-Sofdra (sofpironium) topical gel 12.45%, US · Marketed (US) [Source](https://announcements.asx.com.au/asxpdf/20261027/pdf/075tpcwqc84108.pdf)
+Sofdra (sofpironium) topical gel 12.45%, US · Marketed (US). [Program source](https://announcements.asx.com.au/asxpdf/20261027/pdf/075tpcwqc84108.pdf)
 
-ECCLOCK (sofpironium) gel 5%, Japan and South Korea (royalty) · Marketed (Japan, Korea) [Source](https://announcements.asx.com.au/asxpdf/20260826/pdf/0738j8rhsrj599.pdf)
+Company milestone · 12 Jan 2027
 
-Botanix Fulfilment Platform (patient services and pharmacy network) · Operating platform [Source](https://announcements.asx.com.au/asxpdf/20261027/pdf/075tpcwqc84108.pdf)
+Onset and duration of sweat reduction paper published online in SKIN The Journal of Cutaneous Medicine. [10 December 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261210/pdf/077pd4lqt54dr2.pdf)
 
-### Milestones to follow
+### The loss narrowed by A$16.63m
 
-12 Jan 2027 · Onset and duration of sweat reduction paper published online in SKIN The Journal of Cutaneous Medicine. Company milestone in the [10 December 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261210/pdf/077pd4lqt54dr2.pdf) .
+Between [FY25](https://announcements.asx.com.au/asxpdf/20250829/pdf/06nmgnc37sdxzm.pdf) and [FY26](https://announcements.asx.com.au/asxpdf/20260826/pdf/0738j8rhsrj599.pdf) , revenue rose from A$5.76m to A$33.80m. The net result moved from a loss of A$86.40m to a loss of A$69.77m.
 
-These windows reflect the cited disclosures. Check for a later announcement confirming completion or revising timing.
+### What moved the cash balance?
 
-### How the annual result changed
-
-Botanix Pharmaceuticals recorded a loss of A$69,770,000 in [FY26](https://announcements.asx.com.au/asxpdf/20260826/pdf/0738j8rhsrj599.pdf) , compared with a loss of A$86,400,000 in [FY25](https://announcements.asx.com.au/asxpdf/20250829/pdf/06nmgnc37sdxzm.pdf) .
-
-Net earnings were A$16,630,000 higher than in the earlier period, based on rounded reported figures.
-
-Cash stood at AUD 24,358,000 on 30 September 2026. Operations used AUD 9,225,000 over the quarter ending on that date. [Cash figures](https://announcements.asx.com.au/asxpdf/20261027/pdf/075tpcwqc84108.pdf)
-
-Operating cash flow excludes financing and investing activities. Later capital raisings or spending may have changed the balance.
+Cash stood at A$24.36m on 30 September 2026. Operations used A$9.23m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261027/pdf/075tpcwqc84108.pdf) . Compared with [30 June 2026](https://announcements.asx.com.au/asxpdf/20260727/pdf/0722hxxgfcvbfw.pdf) , cash fell by A$12.27m. That left A$3.05m less cash than operating flows alone explain. Check investing, financing and exchange movements in the cash flow statement.
 [BOT company profile →](https://asxbiotech.com/companies/bot/)

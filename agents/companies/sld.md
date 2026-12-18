@@ -239,6 +239,6 @@ Robert Faulkner Non-Executive Director [Source](https://announcements.asx.com.au
 Robert Palmisano Independent Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20261023/pdf/075ppv72gq8pn2.pdf)
 
 Dr Geoffrey Brooke Independent Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20261023/pdf/075ppv72gq8pn2.pdf)
-[Read the SLD research guide →](https://asxbiotech.com/company-research/sld/)
+[Analysis · How much liquidity does the Perceptive facility actually provide? →](https://asxbiotech.com/company-research/sld/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/sld/posts/)

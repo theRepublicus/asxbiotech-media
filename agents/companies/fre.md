@@ -256,6 +256,6 @@ Dr Stephen Goodall Executive Director and Chief Operating Officer; founder [Sour
 Rick Legleiter Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20261117/pdf/076nvtqy67xjvf.pdf)
 
 Al Moghaddam Non-Executive Director and US Commercial Director (consultant) [Source](https://announcements.asx.com.au/asxpdf/20261117/pdf/076nvk7pysvslw.pdf)
-[Read the FRE research guide →](https://asxbiotech.com/company-research/fre/)
+[Analysis · How much of Nasodine spending can product receipts cover? →](https://asxbiotech.com/company-research/fre/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/fre/posts/)

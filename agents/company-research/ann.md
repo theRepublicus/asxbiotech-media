@@ -1,34 +1,28 @@
-# Ansell (ANN) · Programs, milestones and financial results
+# ANN · Can industrial sales translate into better earnings?
 
 Canonical source: https://asxbiotech.com/company-research/ann/
 
-[News & analysis](https://asxbiotech.com/news/) / Company research
+[Companies](https://asxbiotech.com/companies/) / Company analysis
 
-## Ansell (ANN) · Programs, milestones and financial results
+## ANN · Can industrial sales translate into better earnings?
 
-Helix data analysis · 18 December 2026
+Ansell · Helix data · 18 December 2026
 
-Ansell (ANN) reports on Industrial segment (HyFlex, Ringers, AlphaTec). One milestone to watch is Half-year result to Dec 2026 against FY27 EPS guidance of US158c to 170c (22 Feb 2027).
+Read the industrial segment’s sales growth alongside its margin. A larger contribution from lower-margin products could lift reported revenue while leaving less profit per dollar of sales.
 
-### What the company is working on
+### Evidence to follow
 
-Industrial segment (HyFlex, Ringers, AlphaTec) · Marketed [Source](https://announcements.asx.com.au/asxpdf/20260824/pdf/0732zv8h3wn1qj.pdf)
+Industrial segment (HyFlex, Ringers, AlphaTec) · Marketed. [Program source](https://announcements.asx.com.au/asxpdf/20260824/pdf/0732zv8h3wn1qj.pdf)
 
-Healthcare segment (Exam/Single Use, Surgical, Cleanroom) · Marketed [Source](https://announcements.asx.com.au/asxpdf/20260824/pdf/0732zv8h3wn1qj.pdf)
+Company milestone · 22 Feb 2027
 
-### Milestones to follow
+Half-year result to Dec 2026 against FY27 EPS guidance of US158c to 170c. [24 August 2026 disclosure](https://announcements.asx.com.au/asxpdf/20260824/pdf/0732zs3b90w0c9.pdf)
 
-22 Feb 2027 · Half-year result to Dec 2026 against FY27 EPS guidance of US158c to 170c. Company milestone in the [24 August 2026 disclosure](https://announcements.asx.com.au/asxpdf/20260824/pdf/0732zs3b90w0c9.pdf) .
+### Net earnings rose by US$107.00m
 
-These windows reflect the cited disclosures. Check for a later announcement confirming completion or revising timing.
+Between [FY25](https://announcements.asx.com.au/asxpdf/20250825/pdf/06n7vjrcmtg1q0.pdf) and [FY26](https://announcements.asx.com.au/asxpdf/20260824/pdf/0732zs3b90w0c9.pdf) , revenue rose from US$2,003.30m to US$2,140.20m. The net result moved from a profit of US$101.60m to a profit of US$208.60m.
 
-### How the annual result changed
+### Operating cash flow
 
-Ansell recorded a profit of US$208,600,000 in [FY26](https://announcements.asx.com.au/asxpdf/20260824/pdf/0732zs3b90w0c9.pdf) , compared with a profit of US$101,600,000 in [FY25](https://announcements.asx.com.au/asxpdf/20250825/pdf/06n7vjrcmtg1q0.pdf) .
-
-Net earnings were US$107,000,000 higher than in the earlier period, based on rounded reported figures.
-
-Cash stood at USD 249,500,000 on 30 June 2026. Operations generated USD 388,600,000 over the year ending on that date. [Cash figures](https://stockanalysis.com/quote/asx/ANN/financials/cash-flow-statement/)
-
-Operating cash flow excludes financing and investing activities. Later capital raisings or spending may have changed the balance.
+Cash stood at [US$249.50m](https://stockanalysis.com/quote/asx/ANN/financials/balance-sheet/) on 30 June 2026. Operations generated US$388.60m in the [year to that date](https://stockanalysis.com/quote/asx/ANN/financials/cash-flow-statement/) . Check customer receipts and working capital movements before treating that inflow as recurring.
 [ANN company profile →](https://asxbiotech.com/companies/ann/)

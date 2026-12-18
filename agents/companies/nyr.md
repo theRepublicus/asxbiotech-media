@@ -274,6 +274,6 @@ Dr Ian Dixon Non-Executive Director [Source](https://announcements.asx.com.au/as
 Marcus Frampton Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260818/pdf/072wfq1smlvfs7.pdf)
 
 Dr Rüdiger Weseloh Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260818/pdf/072wfq1smlvfs7.pdf)
-[Read the NYR research guide →](https://asxbiotech.com/company-research/nyr/)
+[Analysis · How does a US filing affect the Xolatryp timetable? →](https://asxbiotech.com/company-research/nyr/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/nyr/posts/)

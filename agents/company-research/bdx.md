@@ -1,30 +1,28 @@
-# BCAL DIAGNOSTICS LIMITED (BDX) · Programs, milestones and financial results
+# BDX · What stands between BREASTESTplus 2 validation and paid tests?
 
 Canonical source: https://asxbiotech.com/company-research/bdx/
 
-[News & analysis](https://asxbiotech.com/news/) / Company research
+[Companies](https://asxbiotech.com/companies/) / Company analysis
 
-## BCAL DIAGNOSTICS LIMITED (BDX) · Programs, milestones and financial results
+## BDX · What stands between BREASTESTplus 2 validation and paid tests?
 
-Helix data analysis · 18 December 2026
+BCAL DIAGNOSTICS LIMITED · Helix data · 18 December 2026
 
-BCAL DIAGNOSTICS LIMITED (BDX) reports on BREASTESTplus 2. One development to follow is Confirmation of launch and accreditation. Timing remains unconfirmed.
+Follow accreditation, availability to clinicians and actual orders separately. A laboratory can be ready to offer a test well before it receives enough samples to cover its costs.
 
-### What the company is working on
+### Evidence to follow
 
-BREASTESTplus 2 · Clinical validation completed [Source](https://announcements.asx.com.au/asxpdf/20261030/pdf/076190l2gcb5mz.pdf)
+BREASTESTplus 2 · Clinical validation completed. [Program source](https://announcements.asx.com.au/asxpdf/20261030/pdf/076190l2gcb5mz.pdf)
 
-### Milestones to follow
+Timing unconfirmed
 
-Confirmation of launch and accreditation. The [30 October 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261030/pdf/076190l2gcb5mz.pdf) is the reference point for a future update.
+Confirmation of launch and accreditation. [30 October 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261030/pdf/076190l2gcb5mz.pdf)
 
-### How the annual result changed
+### The loss widened by A$130,490
 
-BCAL DIAGNOSTICS LIMITED recorded a loss of A$7,371,530 in [FY26](https://asx.api.markitdigital.com/asx-research/1.0/companies/BDX/key-statistics) , compared with a loss of A$7,241,040 in [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/BDX/key-statistics) .
+Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/BDX/key-statistics) and [FY26](https://asx.api.markitdigital.com/asx-research/1.0/companies/BDX/key-statistics) , revenue fell from A$2.83m to A$2.55m. The net result moved from a loss of A$7.24m to a loss of A$7.37m.
 
-Net earnings were A$130,490 lower than in the earlier period, based on rounded reported figures.
+### What moved the cash balance?
 
-Cash stood at AUD 580,000 on 30 September 2026. Operations used AUD 1,895,000 over the quarter ending on that date. [Cash figures](https://announcements.asx.com.au/asxpdf/20261030/pdf/076190l2gcb5mz.pdf)
-
-Operating cash flow excludes financing and investing activities. Later capital raisings or spending may have changed the balance.
+Cash stood at A$580,000 on 30 September 2026. Operations used A$1.90m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261030/pdf/076190l2gcb5mz.pdf) . Compared with [30 June 2026](https://announcements.asx.com.au/asxpdf/20260730/pdf/0726k24cmsdld4.pdf) , cash fell by A$1.04m. That left A$860,000 more cash than operating flows alone explain. Check investing, financing and exchange movements in the cash flow statement.
 [BDX company profile →](https://asxbiotech.com/companies/bdx/)

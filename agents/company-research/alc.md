@@ -1,34 +1,28 @@
-# Alcidion Group (ALC) · Programs, milestones and financial results
+# ALC · How much of Miya Flow is live in hospitals?
 
 Canonical source: https://asxbiotech.com/company-research/alc/
 
-[News & analysis](https://asxbiotech.com/news/) / Company research
+[Companies](https://asxbiotech.com/companies/) / Company analysis
 
-## Alcidion Group (ALC) · Programs, milestones and financial results
+## ALC · How much of Miya Flow is live in hospitals?
 
-Helix data analysis · 18 December 2026
+Alcidion Group · Helix data · 18 December 2026
 
-Alcidion Group (ALC) reports on Miya Precision (EPR, clinical decision support, virtual care). One development to follow is Miya Flow implementation at Northern Care Alliance replaces ExtraMed. Timing remains unconfirmed.
+Count hospitals using the system in daily care and compare that number with contracted sites. A gap can push recurring service revenue into later periods even after an agreement is signed.
 
-### What the company is working on
+### Evidence to follow
 
-Miya Precision (EPR, clinical decision support, virtual care) · Marketed [Source](https://announcements.asx.com.au/asxpdf/20260819/pdf/072x6kdhwcr1d4.pdf)
+Miya Precision (EPR, clinical decision support, virtual care) · Marketed. [Program source](https://announcements.asx.com.au/asxpdf/20260819/pdf/072x6kdhwcr1d4.pdf)
 
-Patient flow (Miya flow, ExtraMed and Kyra) · Marketed [Source](https://announcements.asx.com.au/asxpdf/20261029/pdf/075y3j08z9kzlk.pdf)
+Timing unconfirmed
 
-Miya Patient Administration (PAS) · Launched [Source](https://announcements.asx.com.au/asxpdf/20261029/pdf/075y3j08z9kzlk.pdf)
+Miya Flow implementation at Northern Care Alliance replaces ExtraMed. [30 September 2026 disclosure](https://announcements.asx.com.au/asxpdf/20260930/pdf/074q3vw93t7dbt.pdf)
 
-### Milestones to follow
+### Net earnings rose by A$640,000
 
-Miya Flow implementation at Northern Care Alliance replaces ExtraMed. The [30 September 2026 disclosure](https://announcements.asx.com.au/asxpdf/20260930/pdf/074q3vw93t7dbt.pdf) is the reference point for a future update.
+Between [FY25](https://announcements.asx.com.au/asxpdf/20250828/pdf/06ng56klr9zfw0.pdf) and [FY26](https://announcements.asx.com.au/asxpdf/20260819/pdf/072x6bmdh42kb8.pdf) , revenue rose from A$40.79m to A$51.64m. The net result moved from a profit of A$1.65m to a profit of A$2.29m.
 
-### How the annual result changed
+### Operating cash flow
 
-Alcidion Group recorded a profit of A$2,290,000 in [FY26](https://announcements.asx.com.au/asxpdf/20260819/pdf/072x6bmdh42kb8.pdf) , compared with a profit of A$1,650,000 in [FY25](https://announcements.asx.com.au/asxpdf/20250828/pdf/06ng56klr9zfw0.pdf) .
-
-Net earnings were A$640,000 higher than in the earlier period, based on rounded reported figures.
-
-Cash stood at AUD 20,642,000 on 30 June 2026. Operations generated AUD 7,734,000 over the quarter ending on that date. [Cash figures](https://announcements.asx.com.au/asxpdf/20260723/pdf/071z7fnh1b6f8t.pdf)
-
-Operating cash flow excludes financing and investing activities. Later capital raisings or spending may have changed the balance.
+Cash stood at A$20.64m on 30 June 2026. Operations generated A$7.73m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20260723/pdf/071z7fnh1b6f8t.pdf) . Check customer receipts and working capital movements before treating that inflow as recurring.
 [ALC company profile →](https://asxbiotech.com/companies/alc/)

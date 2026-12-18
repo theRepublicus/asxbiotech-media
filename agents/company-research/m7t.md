@@ -1,34 +1,28 @@
-# Mach7 Technologies (M7T) · Programs, milestones and financial results
+# M7T · How quickly do Flamingo customers begin paying for modules?
 
 Canonical source: https://asxbiotech.com/company-research/m7t/
 
-[News & analysis](https://asxbiotech.com/news/) / Company research
+[Companies](https://asxbiotech.com/companies/) / Company analysis
 
-## Mach7 Technologies (M7T) · Programs, milestones and financial results
+## M7T · How quickly do Flamingo customers begin paying for modules?
 
-Helix data analysis · 18 December 2026
+Mach7 Technologies · Helix data · 18 December 2026
 
-Mach7 Technologies (M7T) reports on Enterprise Imaging Solution: Vendor Neutral Archive (VNA) and eUnity viewer. One milestone to watch is First customers start on Flamingo modules shown at RSNA (January 2027).
+Follow the first customer installations through to acceptance and billing. Revenue timing depends on contract terms and deployment, even when the customer has already signed.
 
-### What the company is working on
+### Evidence to follow
 
-Enterprise Imaging Solution: Vendor Neutral Archive (VNA) and eUnity viewer · Marketed [Source](https://www.investing.com/news/company-news/mach7-fy26-slides-reset-complete-subscription-shift-underway-93CH-4880390)
+Enterprise Imaging Solution: Vendor Neutral Archive (VNA) and eUnity viewer · Marketed. [Program source](https://www.investing.com/news/company-news/mach7-fy26-slides-reset-complete-subscription-shift-underway-93CH-4880390)
 
-Flamingo architecture (containerised, modular next-generation platform) · Early commercial [Source](https://announcements.asx.com.au/asxpdf/20260227/pdf/06wvhmc0tzwkq0.pdf)
+Company milestone · January 2027
 
-### Milestones to follow
+First customers start on Flamingo modules shown at RSNA. [17 November 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261117/pdf/076p1bhypy86x9.pdf)
 
-January 2027 · First customers start on Flamingo modules shown at RSNA. Company milestone in the [17 November 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261117/pdf/076p1bhypy86x9.pdf) .
+### The loss widened by A$2.73m
 
-These windows reflect the cited disclosures. Check for a later announcement confirming completion or revising timing.
+Between [FY25](https://announcements.asx.com.au/asxpdf/20250827/pdf/06ndcv3y0hzw4l.pdf) and [FY26](https://announcements.asx.com.au/asxpdf/20260828/pdf/073cn273fjrd2x.pdf) , revenue fell from A$33.77m to A$27.91m. The net result moved from a loss of A$6.20m to a loss of A$8.93m.
 
-### How the annual result changed
+### Operating cash flow
 
-Mach7 Technologies recorded a loss of A$8,930,000 in [FY26](https://announcements.asx.com.au/asxpdf/20260828/pdf/073cn273fjrd2x.pdf) , compared with a loss of A$6,200,000 in [FY25](https://announcements.asx.com.au/asxpdf/20250827/pdf/06ndcv3y0hzw4l.pdf) .
-
-Net earnings were A$2,730,000 lower than in the earlier period, based on rounded reported figures.
-
-Cash stood at AUD 19,315,000 on 30 September 2026. Operations generated AUD 344,000 over the quarter ending on that date. [Cash figures](https://announcements.asx.com.au/asxpdf/20261026/pdf/075rqt2nbjc110.pdf)
-
-Operating cash flow excludes financing and investing activities. Later capital raisings or spending may have changed the balance.
+Cash stood at A$19.32m on 30 September 2026. Operations generated A$344,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261026/pdf/075rqt2nbjc110.pdf) . Check customer receipts and working capital movements before treating that inflow as recurring.
 [M7T company profile →](https://asxbiotech.com/companies/m7t/)

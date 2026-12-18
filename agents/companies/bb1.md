@@ -232,6 +232,6 @@ Dr Henk-Jan Boele Co-founder, Chief Executive Officer and Managing Director [Sou
 Dr Anton Uvarov Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260911/pdf/074038fdlq9z5y.pdf)
 
 Dr Raphael Bernier Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260908/pdf/073vffcq4pg3g6.pdf)
-[Read the BB1 research guide →](https://asxbiotech.com/company-research/bb1/)
+[Analysis · What evidence will support the BlinkLab Dx 1 submission? →](https://asxbiotech.com/company-research/bb1/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/bb1/posts/)

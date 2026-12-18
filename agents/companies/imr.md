@@ -272,6 +272,6 @@ Anita Messal Non-Executive Director [Source](https://www.asx.com.au/asx/v2/stati
 Jeffrey Leighton Non-Executive Director (non-independent, K.A.H.R. nominee) [Source](https://announcements.asx.com.au/asxpdf/20260327/pdf/06xw3nknyrfjxn.pdf)
 
 Aldo Denti Non-Executive Director [Source](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03095777)
-[Read the IMR research guide →](https://asxbiotech.com/company-research/imr/)
+[Analysis · What remains after the final VISABL-AFL submission module? →](https://asxbiotech.com/company-research/imr/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/imr/posts/)

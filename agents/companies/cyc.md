@@ -263,6 +263,6 @@ Directors · 17 Dec 2026
 Doug Cubbin Non-Executive Chair [Source](https://announcements.asx.com.au/asxpdf/20260504/pdf/06z6cg1kdm32hk.pdf)
 
 Professor Greg King Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260327/pdf/06xws3prftry22.pdf)
-[Read the CYC research guide →](https://asxbiotech.com/company-research/cyc/)
+[Analysis · How many US Technegas sites generate repeat orders? →](https://asxbiotech.com/company-research/cyc/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/cyc/posts/)

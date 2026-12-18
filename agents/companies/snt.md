@@ -184,6 +184,6 @@ Dr Simon Green Independent Director [Source](https://asx.api.markitdigital.com/a
 Miss Teresa Paredes Finance Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/SNT/about)
 
 Mr Timothy Luscombe CFO [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/SNT/about)
-[Read the SNT research guide →](https://asxbiotech.com/company-research/snt/)
+[Analysis · What remains after the SNT-9465 development decision? →](https://asxbiotech.com/company-research/snt/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

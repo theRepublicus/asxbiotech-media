@@ -172,6 +172,6 @@ Mr Paul Field Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-
 Mr Philip Wood Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/IVX/about)
 
 Mr Alan Yamashita Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/IVX/about)
-[Read the IVX research guide →](https://asxbiotech.com/company-research/ivx/)
+[Analysis · What can the next INV386 results say about wet AMD? →](https://asxbiotech.com/company-research/ivx/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

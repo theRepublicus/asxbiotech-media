@@ -1,38 +1,28 @@
-# Pacific Edge (PEB) · Programs, milestones and financial results
+# PEB · When will the LOBSTER data support a Cxbladder claim?
 
 Canonical source: https://asxbiotech.com/company-research/peb/
 
-[News & analysis](https://asxbiotech.com/news/) / Company research
+[Companies](https://asxbiotech.com/companies/) / Company analysis
 
-## Pacific Edge (PEB) · Programs, milestones and financial results
+## PEB · When will the LOBSTER data support a Cxbladder claim?
 
-Helix data analysis · 18 December 2026
+Pacific Edge · Helix data · 18 December 2026
 
-Pacific Edge (PEB) reports on Cxbladder Triage. One milestone to watch is LOBSTER validation study database lock (May 2027).
+Database lock fixes the dataset for analysis. Check the prespecified test threshold and missed cases before judging whether results support the proposed use of Cxbladder Triage.
 
-### What the company is working on
+### Evidence to follow
 
-Cxbladder Triage · Marketed (US lab-developed test); Medicare coverage effective 20 Dec 2026 [Source](https://announcements.asx.com.au/asxpdf/20261106/pdf/0769670qn8td2k.pdf)
+Cxbladder Triage · Marketed (US lab-developed test); Medicare coverage effective 20 Dec 2026. [Program source](https://announcements.asx.com.au/asxpdf/20261106/pdf/0769670qn8td2k.pdf)
 
-Cxbladder Triage Plus · Marketed (US early access, APAC commercial); Medicare covered from 20 Dec 2026 [Source](https://announcements.asx.com.au/asxpdf/20261124/pdf/076yvz31w46sn9.pdf)
+Company guidance · May 2027
 
-Cxbladder Detect and Monitor · Marketed; Monitor re-priced to US$1,026 from 1 Jan 2027; Detect is not covered by the new LCD [Source](https://announcements.asx.com.au/asxpdf/20261019/pdf/075gd8nt4g4gy0.pdf)
+LOBSTER validation study database lock. [24 November 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261124/pdf/076yvz31w46sn9.pdf)
 
-Cxbladder Surveillance Plus · In development (validation study enrolled) [Source](https://announcements.asx.com.au/asxpdf/20261124/pdf/076yvz31w46sn9.pdf)
+### The loss widened by NZ$5.84m
 
-### Milestones to follow
+Between [FY25](https://announcements.asx.com.au/asxpdf/20260625/pdf/07103jl1y3mkqd.pdf) and [FY26](https://announcements.asx.com.au/asxpdf/20260625/pdf/07103jl1y3mkqd.pdf) , revenue fell from NZ$21.85m to NZ$11.50m. The net result moved from a loss of NZ$29.94m to a loss of NZ$35.78m.
 
-May 2027 · LOBSTER validation study database lock. Company guidance in the [24 November 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261124/pdf/076yvz31w46sn9.pdf) .
+### Operating cash flow
 
-These windows reflect the cited disclosures. Check for a later announcement confirming completion or revising timing.
-
-### How the annual result changed
-
-Pacific Edge recorded a loss of NZ$35,780,000 in [FY26](https://announcements.asx.com.au/asxpdf/20260625/pdf/07103jl1y3mkqd.pdf) , compared with a loss of NZ$29,940,000 in [FY25](https://announcements.asx.com.au/asxpdf/20260625/pdf/07103jl1y3mkqd.pdf) .
-
-Net earnings were NZ$5,840,000 lower than in the earlier period, based on rounded reported figures.
-
-Cash stood at NZD 7,776,000 on 31 March 2026. Operations used NZD 31,938,000 over the year ending on that date. [Cash figures](https://stockanalysis.com/quote/nze/PEB/financials/cash-flow-statement/)
-
-Operating cash flow excludes financing and investing activities. Later capital raisings or spending may have changed the balance.
+Cash stood at [NZ$7.78m](https://stockanalysis.com/quote/nze/PEB/financials/balance-sheet/) on 31 March 2026. Operations used NZ$31.94m in the [year to that date](https://stockanalysis.com/quote/nze/PEB/financials/cash-flow-statement/) . That outflow was 410.7% of closing cash. The comparison excludes subsequent funding and changes in spending.
 [PEB company profile →](https://asxbiotech.com/companies/peb/)

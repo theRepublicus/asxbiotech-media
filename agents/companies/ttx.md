@@ -238,6 +238,6 @@ Atlanta Daniel Non-Executive Director [Source](https://announcements.asx.com.au/
 John Kelly Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260820/pdf/072z9l1c9h02lz.pdf)
 
 Maurizio Vecchione Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260820/pdf/072z9l1c9h02lz.pdf)
-[Read the TTX research guide →](https://asxbiotech.com/company-research/ttx/)
+[Analysis · What would TegenEOS clearance mean for distribution? →](https://asxbiotech.com/company-research/ttx/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/ttx/posts/)

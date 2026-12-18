@@ -1,32 +1,28 @@
-# INVERT GRAPHITE LIMITED (IVG) · Programs, milestones and financial results
+# IVG · What would turn the Curtin research into a commercial asset?
 
 Canonical source: https://asxbiotech.com/company-research/ivg/
 
-[News & analysis](https://asxbiotech.com/news/) / Company research
+[Companies](https://asxbiotech.com/companies/) / Company analysis
 
-## INVERT GRAPHITE LIMITED (IVG) · Programs, milestones and financial results
+## IVG · What would turn the Curtin research into a commercial asset?
 
-Helix data analysis · 18 December 2026
+INVERT GRAPHITE LIMITED · Helix data · 18 December 2026
 
-INVERT GRAPHITE LIMITED (IVG) reports on RapidGraphite research with Curtin University. One milestone to watch is Curtin research program scheduled end (September 2027).
+Look for ownership of the results, repeatable material specifications and customer qualification. The scheduled end of the research agreement alone does not establish demand for RapidGraphite.
 
-### What the company is working on
+### Evidence to follow
 
-RapidGraphite research with Curtin University · Non-clinical materials research [Source](https://announcements.asx.com.au/asxpdf/20261021/pdf/075l51gv5fhgnw.pdf)
+RapidGraphite research with Curtin University · Non-clinical materials research. [Program source](https://announcements.asx.com.au/asxpdf/20261021/pdf/075l51gv5fhgnw.pdf)
 
-### Milestones to follow
+Company target · September 2027
 
-September 2027 · Curtin research program scheduled end. Company target in the [21 October 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261021/pdf/075l51gv5fhgnw.pdf) .
+Curtin research program scheduled end. [21 October 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261021/pdf/075l51gv5fhgnw.pdf)
 
-These windows reflect the cited disclosures. Check for a later announcement confirming completion or revising timing.
+### The loss widened by A$357,560
 
-### How the annual result changed
+Between [FY24](https://asx.api.markitdigital.com/asx-research/1.0/companies/IVG/key-statistics) and [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/IVG/key-statistics) , revenue fell from A$43,700 to A$29,570. The net result moved from a loss of A$1.23m to a loss of A$1.59m.
 
-INVERT GRAPHITE LIMITED recorded a loss of A$1,586,230 in [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/IVG/key-statistics) , compared with a loss of A$1,228,670 in [FY24](https://asx.api.markitdigital.com/asx-research/1.0/companies/IVG/key-statistics) .
+### Operating cash flow
 
-Net earnings were A$357,560 lower than in the earlier period, based on rounded reported figures.
-
-Cash stood at AUD 3,198,000 on 30 September 2026. Operations used AUD 454,000 over the quarter ending on that date. [Cash figures](https://announcements.asx.com.au/asxpdf/20261021/pdf/075l51gv5fhgnw.pdf)
-
-Operating cash flow excludes financing and investing activities. Later capital raisings or spending may have changed the balance.
+Cash stood at A$3.20m on 30 September 2026. Operations used A$454,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261021/pdf/075l51gv5fhgnw.pdf) . That outflow was 14.2% of closing cash. The comparison excludes subsequent funding and changes in spending.
 [IVG company profile →](https://asxbiotech.com/companies/ivg/)

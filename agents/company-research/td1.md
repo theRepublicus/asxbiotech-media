@@ -1,36 +1,28 @@
-# TALi Digital (TD1) · Programs, milestones and financial results
+# TD1 · Will another REPlenish intake generate repeat business?
 
 Canonical source: https://asxbiotech.com/company-research/td1/
 
-[News & analysis](https://asxbiotech.com/news/) / Company research
+[Companies](https://asxbiotech.com/companies/) / Company analysis
 
-## TALi Digital (TD1) · Programs, milestones and financial results
+## TD1 · Will another REPlenish intake generate repeat business?
 
-Helix data analysis · 18 December 2026
+TALi Digital · Helix data · 18 December 2026
 
-TALi Digital (TD1) reports on YCDI! (You Can Do It! Education). One milestone to watch is Second REPlenish educator intake (February 2027).
+Compare the size of each educator group with renewals and paid participation. A second intake may reflect new customer acquisition even if previous users have yet to return.
 
-### What the company is working on
+### Evidence to follow
 
-YCDI! (You Can Do It! Education) · Commercial [Source](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760g853wwfs3d.pdf)
+YCDI! (You Can Do It! Education) · Commercial. [Program source](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760g853wwfs3d.pdf)
 
-Datasphere option on Technion in-memory computing IP (mMPU) · Pre-licence (option exercised 7 Oct 2026 to negotiate an exclusive licence) [Source](https://announcements.asx.com.au/asxpdf/20261007/pdf/0750y56lhh3r31.pdf)
+Company milestone · February 2027
 
-ReadyAttentionGo! (legacy TALi attention training platform) · Registered in Australia (Class I device) [Source](https://announcements.asx.com.au/asxpdf/20230224/pdf/45m05hmxltlw88.pdf)
+Second REPlenish educator intake. [30 October 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760g853wwfs3d.pdf)
 
-### Milestones to follow
+### The loss widened by A$1.55m despite higher revenue
 
-February 2027 · Second REPlenish educator intake. Company milestone in the [30 October 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760g853wwfs3d.pdf) .
+Between [FY25](https://announcements.asx.com.au/asxpdf/20260826/pdf/0737lqmxn341n4.pdf) and [FY26](https://announcements.asx.com.au/asxpdf/20260826/pdf/0737lqmxn341n4.pdf) , revenue rose from A$0 to A$270,000. The net result moved from a loss of A$660,000 to a loss of A$2.21m.
 
-These windows reflect the cited disclosures. Check for a later announcement confirming completion or revising timing.
+### What moved the cash balance?
 
-### How the annual result changed
-
-TALi Digital recorded a loss of A$2,210,000 in [FY26](https://announcements.asx.com.au/asxpdf/20260826/pdf/0737lqmxn341n4.pdf) , compared with a loss of A$660,000 in [FY25](https://announcements.asx.com.au/asxpdf/20260826/pdf/0737lqmxn341n4.pdf) .
-
-Net earnings were A$1,550,000 lower than in the earlier period, based on rounded reported figures.
-
-Cash stood at AUD 3,892,000 on 30 September 2026. Operations used AUD 314,000 over the quarter ending on that date. [Cash figures](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760g853wwfs3d.pdf)
-
-Operating cash flow excludes financing and investing activities. Later capital raisings or spending may have changed the balance.
+Cash stood at A$3.89m on 30 September 2026. Operations used A$314,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760g853wwfs3d.pdf) . Compared with [30 June 2026](https://announcements.asx.com.au/asxpdf/20260730/pdf/0727fpgfl44zbm.pdf) , cash rose by A$2.92m. That left A$3.23m more cash than operating flows alone explain. Check investing, financing and exchange movements in the cash flow statement.
 [TD1 company profile →](https://asxbiotech.com/companies/td1/)

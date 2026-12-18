@@ -273,6 +273,6 @@ Dr Catherine Mohr Independent Non-Executive Director [Source](https://announceme
 Darla Hutton Independent Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260630/pdf/0715d3hf8cjxqw.pdf)
 
 Paul Shearer Independent Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260630/pdf/0715d3hf8cjxqw.pdf)
-[Read the ARX research guide →](https://asxbiotech.com/company-research/arx/)
+[Analysis · How does outpatient reimbursement affect Symphony demand? →](https://asxbiotech.com/company-research/arx/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/arx/posts/)

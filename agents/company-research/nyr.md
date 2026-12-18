@@ -1,38 +1,28 @@
-# Nyrada (NYR) · Programs, milestones and financial results
+# NYR · How does a US filing affect the Xolatryp timetable?
 
 Canonical source: https://asxbiotech.com/company-research/nyr/
 
-[News & analysis](https://asxbiotech.com/news/) / Company research
+[Companies](https://asxbiotech.com/companies/) / Company analysis
 
-## Nyrada (NYR) · Programs, milestones and financial results
+## NYR · How does a US filing affect the Xolatryp timetable?
 
-Helix data analysis · 18 December 2026
+Nyrada · Helix data · 18 December 2026
 
-Nyrada (NYR) reports on Xolatryp, PROTECT-MI (heart attack, reperfusion injury). One milestone to watch is Xolatryp US IND submission (H1 2027).
+Separate submission of the IND from permission to proceed and the first US participant. Each step provides different evidence about when PROTECT-MI might generate additional results.
 
-### What the company is working on
+### Evidence to follow
 
-Xolatryp, PROTECT-MI (heart attack, reperfusion injury) · Phase 2 [Source](https://announcements.asx.com.au/asxpdf/20261130/pdf/0777kv39g678j5.pdf)
+Xolatryp, PROTECT-MI (heart attack, reperfusion injury) · Phase 2. [Program source](https://announcements.asx.com.au/asxpdf/20261130/pdf/0777kv39g678j5.pdf)
 
-Xolatryp with anthracycline chemotherapy (oncology) · Preclinical [Source](https://announcements.asx.com.au/asxpdf/20261019/pdf/075gw9hvywcy92.pdf)
+Company target · H1 2027
 
-Xolatryp in stroke and brain injury (neuroprotection) · Preclinical [Source](https://announcements.asx.com.au/asxpdf/20261113/pdf/076kbfvd2w1wjt.pdf)
+Xolatryp US IND submission. [13 October 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261013/pdf/0757kll019sh77.pdf)
 
-### Milestones to follow
+### The loss widened by A$1.71m
 
-H1 2027 · Xolatryp US IND submission. Company target in the [13 October 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261013/pdf/0757kll019sh77.pdf) .
+Between [FY25](https://announcements.asx.com.au/asxpdf/20250822/pdf/06n64cnm8fmyyq.pdf) and [FY26](https://announcements.asx.com.au/asxpdf/20260818/pdf/072wfq1smlvfs7.pdf) , revenue was unchanged at A$0. The net result moved from a loss of A$4.85m to a loss of A$6.56m.
 
-H2 2027 · PROTECT-MI preliminary results. Company target in the [30 November 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261130/pdf/0777kv39g678j5.pdf) .
+### Operating cash flow
 
-These windows reflect the cited disclosures. Check for a later announcement confirming completion or revising timing.
-
-### How the annual result changed
-
-Nyrada recorded a loss of A$6,560,000 in [FY26](https://announcements.asx.com.au/asxpdf/20260818/pdf/072wfq1smlvfs7.pdf) , compared with a loss of A$4,850,000 in [FY25](https://announcements.asx.com.au/asxpdf/20250822/pdf/06n64cnm8fmyyq.pdf) .
-
-Net earnings were A$1,710,000 lower than in the earlier period, based on rounded reported figures.
-
-Cash stood at AUD 13,716,000 on 30 September 2026. Operations used AUD 1,221,000 over the quarter ending on that date. [Cash figures](https://announcements.asx.com.au/asxpdf/20261019/pdf/075gw9hvywcy92.pdf)
-
-Operating cash flow excludes financing and investing activities. Later capital raisings or spending may have changed the balance.
+Cash stood at A$13.72m on 30 September 2026. Operations used A$1.22m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261019/pdf/075gw9hvywcy92.pdf) . That outflow was 8.9% of closing cash. The comparison excludes subsequent funding and changes in spending.
 [NYR company profile →](https://asxbiotech.com/companies/nyr/)

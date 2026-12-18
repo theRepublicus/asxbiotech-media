@@ -184,6 +184,6 @@ Mr Bruce Goodwin Non Exec. Director [Source](https://asx.api.markitdigital.com/a
 Ms Hester Larkin Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/RAD/about)
 
 Mr Ian Turner Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/RAD/about)
-[Read the RAD research guide →](https://asxbiotech.com/company-research/rad/)
+[Analysis · Which Radiopharm milestone moves the clinical timetable? →](https://asxbiotech.com/company-research/rad/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

@@ -242,6 +242,6 @@ Fred Bart Non-executive Chairman [Source](https://announcements.asx.com.au/asxpd
 Peter Marks Non-executive Director and Deputy Chairman [Source](https://announcements.asx.com.au/asxpdf/20261120/pdf/076tzxj1xxj065.pdf)
 
 Boris Patkin Non-executive Director [Source](https://announcements.asx.com.au/asxpdf/20261120/pdf/076tzzngc0b7vp.pdf)
-[Read the NOX research guide →](https://asxbiotech.com/company-research/nox/)
+[Analysis · How much weight can early SOF-SKN signals carry? →](https://asxbiotech.com/company-research/nox/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/nox/posts/)

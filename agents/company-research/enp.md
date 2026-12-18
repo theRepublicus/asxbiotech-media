@@ -1,30 +1,28 @@
-# ENTROPY NEURODYNAMICS LIMITED (ENP) · Programs, milestones and financial results
+# ENP · What would establish a start date for the UCSF study?
 
 Canonical source: https://asxbiotech.com/company-research/enp/
 
-[News & analysis](https://asxbiotech.com/news/) / Company research
+[Companies](https://asxbiotech.com/companies/) / Company analysis
 
-## ENTROPY NEURODYNAMICS LIMITED (ENP) · Programs, milestones and financial results
+## ENP · What would establish a start date for the UCSF study?
 
-Helix data analysis · 18 December 2026
+ENTROPY NEURODYNAMICS LIMITED · Helix data · 18 December 2026
 
-ENTROPY NEURODYNAMICS LIMITED (ENP) reports on TRP-8803 for major depressive disorder. One development to follow is Progression of the proposed UCSF Phase 2 study. Timing remains unconfirmed.
+Look for confirmation of funding, study approval and first enrolment for TRP-8803. A proposed study leaves the timing of both expenditure and results uncertain.
 
-### What the company is working on
+### Evidence to follow
 
-TRP-8803 for major depressive disorder · Phase 2 proposed [Source](https://announcements.asx.com.au/asxpdf/20261210/pdf/077pdy76y15l1c.pdf)
+TRP-8803 for major depressive disorder · Phase 2 proposed. [Program source](https://announcements.asx.com.au/asxpdf/20261210/pdf/077pdy76y15l1c.pdf)
 
-### Milestones to follow
+Timing unconfirmed
 
-Progression of the proposed UCSF Phase 2 study. The [10 December 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261210/pdf/077pdy76y15l1c.pdf) is the reference point for a future update.
+Progression of the proposed UCSF Phase 2 study. [10 December 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261210/pdf/077pdy76y15l1c.pdf)
 
-### How the annual result changed
+### The loss narrowed by A$463,350
 
-ENTROPY NEURODYNAMICS LIMITED recorded a loss of A$4,869,070 in [FY26](https://asx.api.markitdigital.com/asx-research/1.0/companies/ENP/key-statistics) , compared with a loss of A$5,332,420 in [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/ENP/key-statistics) .
+Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/ENP/key-statistics) and [FY26](https://asx.api.markitdigital.com/asx-research/1.0/companies/ENP/key-statistics) , revenue rose from A$1.59m to A$2.06m. The net result moved from a loss of A$5.33m to a loss of A$4.87m.
 
-Net earnings were A$463,350 higher than in the earlier period, based on rounded reported figures.
+### Operating cash flow
 
-Cash stood at AUD 3,626,000 on 30 September 2026. Operations used AUD 1,819,000 over the quarter ending on that date. [Cash figures](https://announcements.asx.com.au/asxpdf/20261028/pdf/075w5pd3kvncpr.pdf)
-
-Operating cash flow excludes financing and investing activities. Later capital raisings or spending may have changed the balance.
-[ENP company profile →](https://asxbiotech.com/companies/enp/)
+Cash stood at A$3.63m on 30 September 2026. Operations used A$1.82m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261028/pdf/075w5pd3kvncpr.pdf) . That outflow was 50.2% of closing cash. The comparison excludes subsequent funding and changes in spending.
+Historical cash figures. Check more recent filings before assessing current liquidity. [ENP company profile →](https://asxbiotech.com/companies/enp/)

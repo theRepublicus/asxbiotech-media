@@ -1,40 +1,28 @@
-# Orthocell (OCC) · Programs, milestones and financial results
+# OCC · Which US opportunities could add to Remplir sales?
 
 Canonical source: https://asxbiotech.com/company-research/occ/
 
-[News & analysis](https://asxbiotech.com/news/) / Company research
+[Companies](https://asxbiotech.com/companies/) / Company analysis
 
-## Orthocell (OCC) · Programs, milestones and financial results
+## OCC · Which US opportunities could add to Remplir sales?
 
-Helix data analysis · 18 December 2026
+Orthocell · Helix data · 18 December 2026
 
-Orthocell (OCC) reports on Remplir nerve wrap. One milestone to watch is SmrtWrap tendon repair US pre-submission with FDA (FY27; US regulatory study starts 1H CY27).
+Keep SmrtWrap regulatory discussions separate from nerve wrap orders. The tendon product has its own pathway, while repeat Remplir purchases can already be tracked through commercial updates.
 
-### What the company is working on
+### Evidence to follow
 
-Remplir nerve wrap · Marketed (US FDA 510(k) Apr 2025; Australia, NZ, Singapore, Canada, Hong Kong, Thailand) [Source](https://announcements.asx.com.au/asxpdf/20261022/pdf/075mk3pph8dq5x.pdf)
+Remplir nerve wrap · Marketed (US FDA 510(k) Apr 2025; Australia, NZ, Singapore, Canada, Hong Kong, Thailand). [Program source](https://announcements.asx.com.au/asxpdf/20261022/pdf/075mk3pph8dq5x.pdf)
 
-Striate+ dental membrane · Marketed [Source](https://announcements.asx.com.au/asxpdf/20260831/pdf/073hvbb3v25dgw.pdf)
+Company guidance · FY27; US regulatory study starts 1H CY27
 
-SmrtWrap and SmrtGraft (tendon repair) · US regulatory program (pre-submission) [Source](https://announcements.asx.com.au/asxpdf/20261022/pdf/075mk3pph8dq5x.pdf)
+SmrtWrap tendon repair US pre-submission with FDA. [6 November 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261106/pdf/0769l3kbr8b75z.pdf)
 
-OrthoACI cartilage cell therapy · Marketed (Australia) [Source](https://announcements.asx.com.au/asxpdf/20260831/pdf/073hvbb3v25dgw.pdf)
+### The loss widened by A$5.34m despite higher revenue
 
-### Milestones to follow
+Between [FY25](https://announcements.asx.com.au/asxpdf/20250829/pdf/06nl5f83n7sft3.pdf) and [FY26](https://announcements.asx.com.au/asxpdf/20260831/pdf/073hvbb3v25dgw.pdf) , revenue rose from A$7.55m to A$11.41m. The net result moved from a loss of A$8.57m to a loss of A$13.91m.
 
-FY27; US regulatory study starts 1H CY27 · SmrtWrap tendon repair US pre-submission with FDA. Company guidance in the [6 November 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261106/pdf/0769l3kbr8b75z.pdf) .
+### Operating cash flow
 
-1H CY27 · SmrtWrap US regulatory study starts. Company guidance in the [6 November 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261106/pdf/0769l3kbr8b75z.pdf) .
-
-These windows reflect the cited disclosures. Check for a later announcement confirming completion or revising timing.
-
-### How the annual result changed
-
-Orthocell recorded a loss of A$13,910,000 in [FY26](https://announcements.asx.com.au/asxpdf/20260831/pdf/073hvbb3v25dgw.pdf) , compared with a loss of A$8,570,000 in [FY25](https://announcements.asx.com.au/asxpdf/20250829/pdf/06nl5f83n7sft3.pdf) .
-
-Net earnings were A$5,340,000 lower than in the earlier period, based on rounded reported figures.
-
-Cash stood at AUD 5,234,000 on 30 September 2026. Operations used AUD 4,474,000 over the quarter ending on that date. [Cash figures](https://announcements.asx.com.au/asxpdf/20261022/pdf/075mjtqvjyzwlt.pdf)
-
-Operating cash flow excludes financing and investing activities. Later capital raisings or spending may have changed the balance.
+Cash stood at A$5.23m on 30 September 2026. Operations used A$4.47m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261022/pdf/075mjtqvjyzwlt.pdf) . That outflow was 85.5% of closing cash. The comparison excludes subsequent funding and changes in spending.
 [OCC company profile →](https://asxbiotech.com/companies/occ/)

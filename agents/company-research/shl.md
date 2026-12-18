@@ -1,36 +1,28 @@
-# Sonic Healthcare (SHL) · Programs, milestones and financial results
+# SHL · How much German pathology growth is organic?
 
 Canonical source: https://asxbiotech.com/company-research/shl/
 
-[News & analysis](https://asxbiotech.com/news/) / Company research
+[Companies](https://asxbiotech.com/companies/) / Company analysis
 
-## Sonic Healthcare (SHL) · Programs, milestones and financial results
+## SHL · How much German pathology growth is organic?
 
-Helix data analysis · 18 December 2026
+Sonic Healthcare · Helix data · 18 December 2026
 
-Sonic Healthcare (SHL) reports on Germany pathology (incl. LADR from Jul 2025). One development to follow is Half-year result to 31 Dec 2026. Timing remains unconfirmed.
+Compare revenue on a consistent ownership basis before attributing growth to test volumes. Including LADR for a longer period can change reported sales even with flat activity at existing labs.
 
-### What the company is working on
+### Evidence to follow
 
-Germany pathology (incl. LADR from Jul 2025) · Marketed [Source](https://announcements.asx.com.au/asxpdf/20260820/pdf/072zhg5rhzbt79.pdf)
+Germany pathology (incl. LADR from Jul 2025) · Marketed. [Program source](https://announcements.asx.com.au/asxpdf/20260820/pdf/072zhg5rhzbt79.pdf)
 
-Australia pathology · Marketed [Source](https://announcements.asx.com.au/asxpdf/20260820/pdf/072zhg5rhzbt79.pdf)
+Timing unconfirmed
 
-USA pathology · Marketed [Source](https://announcements.asx.com.au/asxpdf/20261119/pdf/076sh1qwf1p38w.pdf)
+Half-year result to 31 Dec 2026. [19 February 2026 disclosure](https://announcements.asx.com.au/asxpdf/20260219/pdf/06wh11cstf01vf.pdf)
 
-Switzerland pathology · Marketed [Source](https://announcements.asx.com.au/asxpdf/20260820/pdf/072zhg5rhzbt79.pdf)
+### Net earnings rose by A$94.70m
 
-### Milestones to follow
+Between [FY25](https://announcements.asx.com.au/asxpdf/20260924/pdf/074h4h6f94xv23.pdf) and [FY26](https://announcements.asx.com.au/asxpdf/20260924/pdf/074h4h6f94xv23.pdf) , revenue rose from A$9,645.40m to A$10,867.40m. The net result moved from a profit of A$513.60m to a profit of A$608.30m.
 
-Half-year result to 31 Dec 2026. The [19 February 2026 disclosure](https://announcements.asx.com.au/asxpdf/20260219/pdf/06wh11cstf01vf.pdf) is the reference point for a future update.
+### Operating cash flow
 
-### How the annual result changed
-
-Sonic Healthcare recorded a profit of A$608,300,000 in [FY26](https://announcements.asx.com.au/asxpdf/20260924/pdf/074h4h6f94xv23.pdf) , compared with a profit of A$513,600,000 in [FY25](https://announcements.asx.com.au/asxpdf/20260924/pdf/074h4h6f94xv23.pdf) .
-
-Net earnings were A$94,700,000 higher than in the earlier period, based on rounded reported figures.
-
-Cash stood at AUD 653,695,000 on 30 June 2026. Operations generated AUD 1,405,451,000 over the year ending on that date. [Cash figures](https://stockanalysis.com/quote/asx/SHL/financials/cash-flow-statement/)
-
-Operating cash flow excludes financing and investing activities. Later capital raisings or spending may have changed the balance.
+Cash stood at [A$653.70m](https://stockanalysis.com/quote/asx/SHL/financials/balance-sheet/) on 30 June 2026. Operations generated A$1,405.45m in the [year to that date](https://stockanalysis.com/quote/asx/SHL/financials/cash-flow-statement/) . Check customer receipts and working capital movements before treating that inflow as recurring.
 [SHL company profile →](https://asxbiotech.com/companies/shl/)

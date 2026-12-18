@@ -248,6 +248,6 @@ Dr Philip Dubois Non-Executive Director [Source](https://announcements.asx.com.a
 Patryk Kania Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260824/pdf/0733mr87yyq6xg.pdf)
 
 Carmel Monaghan Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20261130/pdf/0777j27qq4vx19.pdf)
-[Read the EMV research guide →](https://asxbiotech.com/company-research/emv/)
+[Analysis · Where will the emu scanner evidence apply? →](https://asxbiotech.com/company-research/emv/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/emv/posts/)

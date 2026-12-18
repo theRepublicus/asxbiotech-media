@@ -1,40 +1,28 @@
-# Amplia Therapeutics (ATX) · Programs, milestones and financial results
+# ATX · How should investors read the next Narmafotinib combination update?
 
 Canonical source: https://asxbiotech.com/company-research/atx/
 
-[News & analysis](https://asxbiotech.com/news/) / Company research
+[Companies](https://asxbiotech.com/companies/) / Company analysis
 
-## Amplia Therapeutics (ATX) · Programs, milestones and financial results
+## ATX · How should investors read the next Narmafotinib combination update?
 
-Helix data analysis · 18 December 2026
+Amplia Therapeutics · Helix data · 18 December 2026
 
-Amplia Therapeutics (ATX) reports on Narmafotinib + gemcitabine/Abraxane (pancreatic). One milestone to watch is First patient dosed in the Lilly olomorasib lung trial (Late 2026).
+Check which partner drug and patient group the update covers. Results with one combination cannot establish what Narmafotinib contributes in another without a suitable comparison.
 
-### What the company is working on
+### Evidence to follow
 
-Narmafotinib + gemcitabine/Abraxane (pancreatic) · Phase 2 [Source](https://announcements.asx.com.au/asxpdf/20261119/pdf/076s7kzhs0xcm7.pdf)
+Narmafotinib + gemcitabine/Abraxane (pancreatic) · Phase 2. [Program source](https://announcements.asx.com.au/asxpdf/20261119/pdf/076s7kzhs0xcm7.pdf)
 
-Narmafotinib + carboplatin/paclitaxel (PRROSE, ovarian) · Phase 2 [Source](https://announcements.asx.com.au/asxpdf/20261124/pdf/076zb2nc8fkn4g.pdf)
+Company guidance · Late 2026
 
-Narmafotinib + olomorasib (Lilly supplies drug, lung) · Phase 1 [Source](https://announcements.asx.com.au/asxpdf/20261022/pdf/075mb589gg0v85.pdf)
+First patient dosed in the Lilly olomorasib lung trial. [27 November 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261127/pdf/0774ss8jx9r2pm.pdf)
 
-Narmafotinib + modified FOLFIRINOX (AMPLICITY) · Phase 1 [Source](https://announcements.asx.com.au/asxpdf/20261022/pdf/075mb589gg0v85.pdf)
+### The loss widened by A$1.14m despite higher revenue
 
-### Milestones to follow
+Between [FY25](https://announcements.asx.com.au/asxpdf/20250530/pdf/06k8qjbkfl11z3.pdf) and [FY26](https://announcements.asx.com.au/asxpdf/20260529/pdf/0703dp17mrxm73.pdf) , revenue rose from A$280,000 to A$700,000. The net result moved from a loss of A$6.57m to a loss of A$7.71m.
 
-Late 2026 · First patient dosed in the Lilly olomorasib lung trial. Company guidance in the [27 November 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261127/pdf/0774ss8jx9r2pm.pdf) .
+### Operating cash flow
 
-Q4 2026 · Ethics submission for the Lilly olomorasib lung trial. Company guidance in the [13 October 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261013/pdf/0757lrqbs1p32f.pdf) .
-
-These windows reflect the cited disclosures. Check for a later announcement confirming completion or revising timing.
-
-### How the annual result changed
-
-Amplia Therapeutics recorded a loss of A$7,710,000 in [FY26](https://announcements.asx.com.au/asxpdf/20260529/pdf/0703dp17mrxm73.pdf) , compared with a loss of A$6,570,000 in [FY25](https://announcements.asx.com.au/asxpdf/20250530/pdf/06k8qjbkfl11z3.pdf) .
-
-Net earnings were A$1,140,000 lower than in the earlier period, based on rounded reported figures.
-
-Cash stood at AUD 20,773,000 on 30 September 2026. Operations used AUD 3,087,000 over the quarter ending on that date. [Cash figures](https://announcements.asx.com.au/asxpdf/20261028/pdf/075w6htjhyc82y.pdf)
-
-Operating cash flow excludes financing and investing activities. Later capital raisings or spending may have changed the balance.
+Cash stood at A$20.77m on 30 September 2026. Operations used A$3.09m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261028/pdf/075w6htjhyc82y.pdf) . That outflow was 14.9% of closing cash. The comparison excludes subsequent funding and changes in spending.
 [ATX company profile →](https://asxbiotech.com/companies/atx/)

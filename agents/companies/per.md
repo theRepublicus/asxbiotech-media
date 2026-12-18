@@ -173,6 +173,6 @@ Dr James Garner Non Exec. Director [Source](https://asx.api.markitdigital.com/as
 Dr Gil Price Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/PER/about)
 
 Ms Deborah Ambrosini CFO [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/PER/about)
-[Read the PER research guide →](https://asxbiotech.com/company-research/per/)
+[Analysis · What can the Stanford study tell us about HMBD-002? →](https://asxbiotech.com/company-research/per/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

@@ -169,6 +169,6 @@ Directors · 18 Dec 2026
 Mr Paul Rennie Chair, CEO [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/PAR/about)
 
 Mr Amos Meltzer Independent Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/PAR/about)
-[Read the PAR research guide →](https://asxbiotech.com/company-research/par/)
+[Analysis · What would a restructuring vote mean for existing shares? →](https://asxbiotech.com/company-research/par/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

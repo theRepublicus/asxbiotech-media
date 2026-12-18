@@ -1,30 +1,28 @@
-# EPSILON HEALTHCARE LIMITED (EPN) · Programs, milestones and financial results
+# EPN · Can new dosage forms raise factory utilisation?
 
 Canonical source: https://asxbiotech.com/company-research/epn/
 
-[News & analysis](https://asxbiotech.com/news/) / Company research
+[Companies](https://asxbiotech.com/companies/) / Company analysis
 
-## EPSILON HEALTHCARE LIMITED (EPN) · Programs, milestones and financial results
+## EPN · Can new dosage forms raise factory utilisation?
 
-Helix data analysis · 18 December 2026
+EPSILON HEALTHCARE LIMITED · Helix data · 18 December 2026
 
-EPSILON HEALTHCARE LIMITED (EPN) reports on Pharmaceutical contract manufacturing. One development to follow is Expansion of contract manufacturing dosage forms. Timing remains unconfirmed.
+Look for commercial production orders after qualification of each new dosage form. Capacity expansion raises the sales ceiling, but repeat batches determine how much of that capacity earns revenue.
 
-### What the company is working on
+### Evidence to follow
 
-Pharmaceutical contract manufacturing · Commercial services [Source](https://announcements.asx.com.au/asxpdf/20261030/pdf/07617993q0dvm8.pdf)
+Pharmaceutical contract manufacturing · Commercial services. [Program source](https://announcements.asx.com.au/asxpdf/20261030/pdf/07617993q0dvm8.pdf)
 
-### Milestones to follow
+Timing unconfirmed
 
-Expansion of contract manufacturing dosage forms. The [30 October 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261030/pdf/07617993q0dvm8.pdf) is the reference point for a future update.
+Expansion of contract manufacturing dosage forms. [30 October 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261030/pdf/07617993q0dvm8.pdf)
 
-### How the annual result changed
+### The loss narrowed by A$4.22m
 
-EPSILON HEALTHCARE LIMITED recorded a loss of A$1,278,500 in [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/EPN/key-statistics) , compared with a loss of A$5,493,740 in [FY24](https://asx.api.markitdigital.com/asx-research/1.0/companies/EPN/key-statistics) .
+Between [FY24](https://asx.api.markitdigital.com/asx-research/1.0/companies/EPN/key-statistics) and [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/EPN/key-statistics) , revenue rose from A$5.60m to A$9.39m. The net result moved from a loss of A$5.49m to a loss of A$1.28m.
 
-Net earnings were A$4,215,240 higher than in the earlier period, based on rounded reported figures.
+### Operating cash flow
 
-Cash stood at AUD 997,000 on 30 September 2026. Operations used AUD 500,000 over the quarter ending on that date. [Cash figures](https://announcements.asx.com.au/asxpdf/20261030/pdf/07617993q0dvm8.pdf)
-
-Operating cash flow excludes financing and investing activities. Later capital raisings or spending may have changed the balance.
+Cash stood at A$997,000 on 30 September 2026. Operations used A$500,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261030/pdf/07617993q0dvm8.pdf) . That outflow was 50.2% of closing cash. The comparison excludes subsequent funding and changes in spending.
 [EPN company profile →](https://asxbiotech.com/companies/epn/)

@@ -39,6 +39,6 @@ Cash-flow breakeven in Q4 2026
 
 ### Sector analysis
 
-[Company guides →](https://asxbiotech.com/company-research/)
+[Company analysis →](https://asxbiotech.com/companies/)
 
 [How quarterly operating cash outflows changed across ASX biotech Quarterly operating cash outflows increased at 15 of the 34 companies with comparable reports and fell at 19. The median change was -15.0%.](https://asxbiotech.com/sector/quarterly-cash-flows/) [Which ASX companies have multiple clinical milestones ahead? 46 of 118 covered issuers have a dated clinical or regulatory milestone. Together they account for 92 entries. The five issuers with the most entries account for 28% of the calendar.](https://asxbiotech.com/sector/clinical-outlook/)

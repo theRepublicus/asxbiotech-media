@@ -260,6 +260,6 @@ Dr Geraldine McGinty Non-Executive Director [Source](https://announcements.asx.c
 Prof Christine Jenkins AM Independent Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260923/pdf/074fm2k1kxqnf5.pdf)
 
 Brett Sandercock Independent Non-Executive Director; chairs Audit and Risk Committee [Source](https://announcements.asx.com.au/asxpdf/20261116/pdf/076mrsp831h689.pdf)
-[Read the 4DX research guide →](https://asxbiotech.com/company-research/4dx/)
+[Analysis · When does a CT:VQ agreement become recurring revenue? →](https://asxbiotech.com/company-research/4dx/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/4dx/posts/)

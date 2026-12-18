@@ -248,6 +248,6 @@ Robert Lyon Executive Director; Head of Corporate Development and General Counse
 Dr Rohit Khanna Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260827/pdf/07396w47btvy2h.pdf)
 
 Tiffiny Lewin Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260827/pdf/07396w47btvy2h.pdf)
-[Read the TRJ research guide →](https://asxbiotech.com/company-research/trj/)
+[Analysis · How quickly can new components contribute to earnings? →](https://asxbiotech.com/company-research/trj/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/trj/posts/)

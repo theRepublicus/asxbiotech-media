@@ -160,6 +160,6 @@ Mr Mark Simari Chair, Executive Chair, Non Exec. Director [Source](https://asx.a
 Dr Jane Ryan Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/IDT/about)
 
 Mr Geoffrey Sam Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/IDT/about)
-[Read the IDT research guide →](https://asxbiotech.com/company-research/idt/)
+[Analysis · Could contract manufacturing hit revenue guidance but miss earnings? →](https://asxbiotech.com/company-research/idt/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

@@ -242,6 +242,6 @@ Michele Dilizia Executive Director and Chief Scientific Officer [Source](https:/
 Dr Justin Ward Executive Director and Head of Chemistry [Source](https://announcements.asx.com.au/asxpdf/20260831/pdf/073jy4fg53xkwv.pdf)
 
 Dr Alan Dunton Non-Executive Director and Chief Medical Officer [Source](https://announcements.asx.com.au/asxpdf/20260831/pdf/073jy4fg53xkwv.pdf)
-[Read the RCE research guide →](https://asxbiotech.com/company-research/rce/)
+[Analysis · What does a monitoring committee review mean for R327G? →](https://asxbiotech.com/company-research/rce/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/rce/posts/)

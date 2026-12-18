@@ -178,6 +178,6 @@ Mr Gage Jull Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-r
 Mr Daniel Tillett Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/ENP/about)
 
 Mr Hamish George CFO [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/ENP/about)
-[Read the ENP research guide →](https://asxbiotech.com/company-research/enp/)
+[Analysis · What would establish a start date for the UCSF study? →](https://asxbiotech.com/company-research/enp/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

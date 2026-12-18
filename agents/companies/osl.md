@@ -177,6 +177,6 @@ Dr Thomas George Duthy Non Exec. Chair [Source](https://asx.api.markitdigital.co
 Mr Nigel Lange Managing Director, CEO [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/OSL/about)
 
 Ms Lel Smits Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/OSL/about)
-[Read the OSL research guide →](https://asxbiotech.com/company-research/osl/)
+[Analysis · What would a German study start mean for OncoSil spending? →](https://asxbiotech.com/company-research/osl/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

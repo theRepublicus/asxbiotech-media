@@ -199,6 +199,6 @@ Mr Barry Katzman Managing Director, CEO [Source](https://asx.api.markitdigital.c
 Mr Zakary Fleisher-Sharbanee Executive Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/PKP/about)
 
 Mr Matt Adams Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/PKP/about)
-[Read the PKP research guide →](https://asxbiotech.com/company-research/pkp/)
+[Analysis · Does beverage production growth release or consume cash? →](https://asxbiotech.com/company-research/pkp/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

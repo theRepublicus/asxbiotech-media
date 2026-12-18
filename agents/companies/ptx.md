@@ -243,6 +243,6 @@ Ms Melanie Farris Non-Executive Director [Source](https://announcements.asx.com.
 Dr Ellen Feigal Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260821/pdf/07316nmtn8bzb4.pdf)
 
 Dr Gavin Shepherd Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20261006/pdf/074znjnpb3fkrv.pdf)
-[Read the PTX research guide →](https://asxbiotech.com/company-research/ptx/)
+[Analysis · How far can available cash support PTX-100 follow-up? →](https://asxbiotech.com/company-research/ptx/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/ptx/posts/)

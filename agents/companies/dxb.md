@@ -276,6 +276,6 @@ Dr Nina Webster Chief Executive Officer and Managing Director [Source](https://a
 Dr Sonia Poli Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260827/pdf/0739hwzc49v6b3.pdf)
 
 Clinton Snow Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260827/pdf/0739hwzc49v6b3.pdf)
-[Read the DXB research guide →](https://asxbiotech.com/company-research/dxb/)
+[Analysis · Which Dimerix trial is moving towards a readout? →](https://asxbiotech.com/company-research/dxb/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/dxb/posts/)

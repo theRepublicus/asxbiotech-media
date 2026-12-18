@@ -170,6 +170,6 @@ Mr Jeremy King Non Exec. Chair [Source](https://asx.api.markitdigital.com/asx-re
 Ms Nan-Maree Schoerie Managing Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/ECS/about)
 
 Mr Michael Nitsche Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/ECS/about)
-[Read the ECS research guide →](https://asxbiotech.com/company-research/ecs/)
+[Analysis · How much UK distribution revenue stays with the company? →](https://asxbiotech.com/company-research/ecs/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

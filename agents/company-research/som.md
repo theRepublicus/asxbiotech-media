@@ -1,36 +1,28 @@
-# SomnoMed (SOM) · Programs, milestones and financial results
+# SOM · Can Connected Care add revenue per oral appliance?
 
 Canonical source: https://asxbiotech.com/company-research/som/
 
-[News & analysis](https://asxbiotech.com/news/) / Company research
+[Companies](https://asxbiotech.com/companies/) / Company analysis
 
-## SomnoMed (SOM) · Programs, milestones and financial results
+## SOM · Can Connected Care add revenue per oral appliance?
 
-Helix data analysis · 18 December 2026
+SomnoMed · Helix data · 18 December 2026
 
-SomnoMed (SOM) reports on Oral appliance therapy (SomnoDent range). One milestone to watch is Connected Care market validation complete and commercial model finalised (By March 2027).
+Watch for paid enrolments, continued usage and the share of device users who take up the service. Market validation matters most if it translates into sustained use after onboarding.
 
-### What the company is working on
+### Evidence to follow
 
-Oral appliance therapy (SomnoDent range) · Marketed [Source](https://announcements.asx.com.au/asxpdf/20261123/pdf/076y470mkr79kk.pdf)
+Oral appliance therapy (SomnoDent range) · Marketed. [Program source](https://announcements.asx.com.au/asxpdf/20261123/pdf/076y470mkr79kk.pdf)
 
-Virtus · Global commercial launch 7 Dec 2026 [Source](https://announcements.asx.com.au/asxpdf/20261207/pdf/077jk0smsltb1l.pdf)
+Company milestone · By March 2027
 
-Connected Care · Market validation [Source](https://announcements.asx.com.au/asxpdf/20261123/pdf/076y470mkr79kk.pdf)
+Connected Care market validation complete and commercial model finalised. [23 November 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261123/pdf/076y470mkr79kk.pdf)
 
-### Milestones to follow
+### The loss narrowed by A$810,000
 
-By March 2027 · Connected Care market validation complete and commercial model finalised. Company milestone in the [23 November 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261123/pdf/076y470mkr79kk.pdf) .
+Between [FY25](https://announcements.asx.com.au/asxpdf/20250828/pdf/06ngx5sm27b63l.pdf) and [FY26](https://announcements.asx.com.au/asxpdf/20260828/pdf/073cq1hb43450y.pdf) , revenue rose from A$111.49m to A$114.53m. The net result moved from a loss of A$3.46m to a loss of A$2.65m.
 
-These windows reflect the cited disclosures. Check for a later announcement confirming completion or revising timing.
+### Operating cash flow
 
-### How the annual result changed
-
-SomnoMed recorded a loss of A$2,650,000 in [FY26](https://announcements.asx.com.au/asxpdf/20260828/pdf/073cq1hb43450y.pdf) , compared with a loss of A$3,460,000 in [FY25](https://announcements.asx.com.au/asxpdf/20250828/pdf/06ngx5sm27b63l.pdf) .
-
-Net earnings were A$810,000 higher than in the earlier period, based on rounded reported figures.
-
-Cash stood at AUD 17,184,000 on 30 June 2026. Operations generated AUD 8,278,000 over the year ending on that date. [Cash figures](https://stockanalysis.com/quote/asx/SOM/financials/cash-flow-statement/)
-
-Operating cash flow excludes financing and investing activities. Later capital raisings or spending may have changed the balance.
+Cash stood at [A$17.18m](https://stockanalysis.com/quote/asx/SOM/financials/balance-sheet/) on 30 June 2026. Operations generated A$8.28m in the [year to that date](https://stockanalysis.com/quote/asx/SOM/financials/cash-flow-statement/) . Check customer receipts and working capital movements before treating that inflow as recurring.
 [SOM company profile →](https://asxbiotech.com/companies/som/)

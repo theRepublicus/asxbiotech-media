@@ -158,6 +158,6 @@ Dr Jeremy Levin Executive Chair [Source](https://asx.api.markitdigital.com/asx-r
 Ms Katherine Ellen Danielle Connell Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/CYV/about)
 
 Mr Lawrence Gozlan Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/CYV/about)
-[Read the CYV research guide →](https://asxbiotech.com/company-research/cyv/)
+[Analysis · What evidence would justify further spending on CYV-101? →](https://asxbiotech.com/company-research/cyv/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

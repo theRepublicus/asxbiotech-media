@@ -1,36 +1,28 @@
-# Vitrafy Life Sciences (VFY) · Programs, milestones and financial results
+# VFY · When can the Guardion system begin generating service income?
 
 Canonical source: https://asxbiotech.com/company-research/vfy/
 
-[News & analysis](https://asxbiotech.com/news/) / Company research
+[Companies](https://asxbiotech.com/companies/) / Company analysis
 
-## Vitrafy Life Sciences (VFY) · Programs, milestones and financial results
+## VFY · When can the Guardion system begin generating service income?
 
-Helix data analysis · 18 December 2026
+Vitrafy Life Sciences · Helix data · 18 December 2026
 
-Vitrafy Life Sciences (VFY) reports on Guardion freezer and LifeChain software: US blood (platelets, red cells, plasma). One milestone to watch is FDA Class II medical device listing for the Guardion (By end of 1H FY27).
+Separate the device listing from installed freezers and paying LifeChain users. Hardware placements and continuing software fees should be measured independently.
 
-### What the company is working on
+### Evidence to follow
 
-Guardion freezer and LifeChain software: US blood (platelets, red cells, plasma) · Pre-commercial: research-use units placed; FDA Class II device listing pending [Source](https://announcements.asx.com.au/asxpdf/20261028/pdf/075w2696vdjbq8.pdf)
+Guardion freezer and LifeChain software: US blood (platelets, red cells, plasma) · Pre-commercial: research-use units placed; FDA Class II device listing pending. [Program source](https://announcements.asx.com.au/asxpdf/20261028/pdf/075w2696vdjbq8.pdf)
 
-Cell and gene therapy (Charter Medical agreement) · Evaluation placement [Source](https://announcements.asx.com.au/asxpdf/20260902/pdf/073m6lspst3h90.pdf)
+Company guidance · By end of 1H FY27
 
-Animal reproduction (IMV Technologies and Huon aquaculture) · Commercial, early [Source](https://announcements.asx.com.au/asxpdf/20260115/pdf/06v8n46rw9htv4.pdf)
+FDA Class II medical device listing for the Guardion. [17 November 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261117/pdf/076pj4vsgzgx7p.pdf)
 
-### Milestones to follow
+### The loss narrowed by A$16.54m
 
-By end of 1H FY27 · FDA Class II medical device listing for the Guardion. Company guidance in the [17 November 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261117/pdf/076pj4vsgzgx7p.pdf) .
+Between [FY25](https://announcements.asx.com.au/asxpdf/20260804/pdf/072d7f66vqpz6z.pdf) and [FY26](https://announcements.asx.com.au/asxpdf/20260804/pdf/072d7f66vqpz6z.pdf) , revenue rose from A$70,000 to A$170,000. The net result moved from a loss of A$32.71m to a loss of A$16.17m.
 
-These windows reflect the cited disclosures. Check for a later announcement confirming completion or revising timing.
+### Operating cash flow
 
-### How the annual result changed
-
-Vitrafy Life Sciences recorded a loss of A$16,170,000 in [FY26](https://announcements.asx.com.au/asxpdf/20260804/pdf/072d7f66vqpz6z.pdf) , compared with a loss of A$32,710,000 in [FY25](https://announcements.asx.com.au/asxpdf/20260804/pdf/072d7f66vqpz6z.pdf) .
-
-Net earnings were A$16,540,000 higher than in the earlier period, based on rounded reported figures.
-
-Cash stood at AUD 23,174,000 on 30 September 2026. Operations used AUD 4,857,000 over the quarter ending on that date. [Cash figures](https://announcements.asx.com.au/asxpdf/20261028/pdf/075w2696vdjbq8.pdf)
-
-Operating cash flow excludes financing and investing activities. Later capital raisings or spending may have changed the balance.
+Cash stood at A$23.17m on 30 September 2026. Operations used A$4.86m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261028/pdf/075w2696vdjbq8.pdf) . That outflow was 21.0% of closing cash. The comparison excludes subsequent funding and changes in spending.
 [VFY company profile →](https://asxbiotech.com/companies/vfy/)

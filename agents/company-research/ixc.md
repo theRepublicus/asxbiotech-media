@@ -1,30 +1,28 @@
-# INVEX THERAPEUTICS LTD (IXC) · Programs, milestones and financial results
+# IXC · How could a transaction change funding for REVIVE?
 
 Canonical source: https://asxbiotech.com/company-research/ixc/
 
-[News & analysis](https://asxbiotech.com/news/) / Company research
+[Companies](https://asxbiotech.com/companies/) / Company analysis
 
-## INVEX THERAPEUTICS LTD (IXC) · Programs, milestones and financial results
+## IXC · How could a transaction change funding for REVIVE?
 
-Helix data analysis · 18 December 2026
+INVEX THERAPEUTICS LTD · Helix data · 18 December 2026
 
-INVEX THERAPEUTICS LTD (IXC) reports on Nalfurafine for multiple sclerosis. One development to follow is Progress of the proposed acquisition and REVIVE study. Timing remains unconfirmed.
+Separate conditions for closing the acquisition from commitments to fund the multiple sclerosis study. Completion of one does not guarantee the resources required for the other.
 
-### What the company is working on
+### Evidence to follow
 
-Nalfurafine for multiple sclerosis · REVIVE Phase 2a proposed [Source](https://announcements.asx.com.au/asxpdf/20261026/pdf/075s0fkyzv9wn3.pdf)
+Nalfurafine for multiple sclerosis · REVIVE Phase 2a proposed. [Program source](https://announcements.asx.com.au/asxpdf/20261026/pdf/075s0fkyzv9wn3.pdf)
 
-### Milestones to follow
+Timing unconfirmed
 
-Progress of the proposed acquisition and REVIVE study. The [26 October 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261026/pdf/075s0fkyzv9wn3.pdf) is the reference point for a future update.
+Progress of the proposed acquisition and REVIVE study. [26 October 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261026/pdf/075s0fkyzv9wn3.pdf)
 
-### How the annual result changed
+### The loss widened by A$875,480
 
-INVEX THERAPEUTICS LTD recorded a loss of A$1,352,350 in [FY26](https://asx.api.markitdigital.com/asx-research/1.0/companies/IXC/key-statistics) , compared with a loss of A$476,870 in [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/IXC/key-statistics) .
+Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/IXC/key-statistics) and [FY26](https://asx.api.markitdigital.com/asx-research/1.0/companies/IXC/key-statistics) , revenue fell from A$461,520 to A$175,160. The net result moved from a loss of A$476,870 to a loss of A$1.35m.
 
-Net earnings were A$875,480 lower than in the earlier period, based on rounded reported figures.
+### Operating cash flow
 
-Cash stood at AUD 3,591,000 on 30 September 2026. Operations used AUD 425,000 over the quarter ending on that date. [Cash figures](https://announcements.asx.com.au/asxpdf/20261030/pdf/0761bwyylj2b1s.pdf)
-
-Operating cash flow excludes financing and investing activities. Later capital raisings or spending may have changed the balance.
+Cash stood at A$3.59m on 30 September 2026. Operations used A$425,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261030/pdf/0761bwyylj2b1s.pdf) . That outflow was 11.8% of closing cash. The comparison excludes subsequent funding and changes in spending.
 [IXC company profile →](https://asxbiotech.com/companies/ixc/)

@@ -259,6 +259,6 @@ Andrew Lane Independent Non-Executive Director [Source](https://announcements.as
 Dr Ted Witek Independent Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260521/pdf/06zt3513wdtfgj.pdf)
 
 Allison Yorston Independent Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260521/pdf/06zt3513wdtfgj.pdf)
-[Read the AFP research guide →](https://asxbiotech.com/company-research/afp/)
+[Analysis · What would a US eye drop filing change? →](https://asxbiotech.com/company-research/afp/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/afp/posts/)

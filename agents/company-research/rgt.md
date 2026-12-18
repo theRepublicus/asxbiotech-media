@@ -1,30 +1,28 @@
-# ARGENT BIOPHARMA LIMITED (RGT) · Programs, milestones and financial results
+# RGT · What would justify moving CimetrA beyond preclinical work?
 
 Canonical source: https://asxbiotech.com/company-research/rgt/
 
-[News & analysis](https://asxbiotech.com/news/) / Company research
+[Companies](https://asxbiotech.com/companies/) / Company analysis
 
-## ARGENT BIOPHARMA LIMITED (RGT) · Programs, milestones and financial results
+## RGT · What would justify moving CimetrA beyond preclinical work?
 
-Helix data analysis · 18 December 2026
+ARGENT BIOPHARMA LIMITED · Helix data · 18 December 2026
 
-ARGENT BIOPHARMA LIMITED (RGT) reports on CimetrA. One development to follow is Decision on further clinical development of CimetrA. Timing remains unconfirmed.
+Look for a defined indication, supporting data and a budget for the proposed study. A decision to explore clinical development still leaves the cost and timing of patient recruitment open.
 
-### What the company is working on
+### Evidence to follow
 
-CimetrA · Preclinical research update [Source](https://announcements.asx.com.au/asxpdf/20261201/pdf/0779c8hq25t400.pdf)
+CimetrA · Preclinical research update. [Program source](https://announcements.asx.com.au/asxpdf/20261201/pdf/0779c8hq25t400.pdf)
 
-### Milestones to follow
+Timing unconfirmed
 
-Decision on further clinical development of CimetrA. The [1 December 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261201/pdf/0779c8hq25t400.pdf) is the reference point for a future update.
+Decision on further clinical development of CimetrA. [1 December 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261201/pdf/0779c8hq25t400.pdf)
 
-### How the annual result changed
+### The loss narrowed by A$10.13m despite lower revenue
 
-ARGENT BIOPHARMA LIMITED recorded a loss of A$7,710,160 in [FY26](https://asx.api.markitdigital.com/asx-research/1.0/companies/RGT/key-statistics) , compared with a loss of A$17,844,300 in [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/RGT/key-statistics) .
+Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/RGT/key-statistics) and [FY26](https://asx.api.markitdigital.com/asx-research/1.0/companies/RGT/key-statistics) , revenue fell from A$180,570 to A$161,190. The net result moved from a loss of A$17.84m to a loss of A$7.71m.
 
-Net earnings were A$10,134,140 higher than in the earlier period, based on rounded reported figures.
+### What moved the cash balance?
 
-Cash stood at AUD 11,000 on 30 September 2026. Operations used AUD 734,000 over the quarter ending on that date. [Cash figures](https://announcements.asx.com.au/asxpdf/20261023/pdf/075nsslggxbytq.pdf)
-
-Operating cash flow excludes financing and investing activities. Later capital raisings or spending may have changed the balance.
+Cash stood at A$11,000 on 30 September 2026. Operations used A$734,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261023/pdf/075nsslggxbytq.pdf) . Compared with [30 June 2026](https://announcements.asx.com.au/asxpdf/20260728/pdf/0723lc2n10gdkc.pdf) , cash fell by A$130,000. That left A$604,000 more cash than operating flows alone explain. Check investing, financing and exchange movements in the cash flow statement.
 [RGT company profile →](https://asxbiotech.com/companies/rgt/)

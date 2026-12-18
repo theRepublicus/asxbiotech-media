@@ -1,38 +1,28 @@
-# Identifai Genetics (ID1) · Programs, milestones and financial results
+# ID1 · What makes a Windrose validation sample useful?
 
 Canonical source: https://asxbiotech.com/company-research/id1/
 
-[News & analysis](https://asxbiotech.com/news/) / Company research
+[Companies](https://asxbiotech.com/companies/) / Company analysis
 
-## Identifai Genetics (ID1) · Programs, milestones and financial results
+## ID1 · What makes a Windrose validation sample useful?
 
-Helix data analysis · 18 December 2026
+Identifai Genetics · Helix data · 18 December 2026
 
-Identifai Genetics (ID1) reports on Windrose Single Gene (fetal screen for inherited recessive conditions). One milestone to watch is Sample collection for the US clinical validation study (Q3 to Q4 2027).
+Check the mix of affected and unaffected samples and how many produce an interpretable result. For rare inherited conditions, total sample count can conceal a small number of confirmed cases.
 
-### What the company is working on
+### Evidence to follow
 
-Windrose Single Gene (fetal screen for inherited recessive conditions) · Validation (pre-launch): CLIA registration under way, US validation study about to start [Source](https://announcements.asx.com.au/asxpdf/20261009/pdf/0754kdq8v160wg.pdf)
+Windrose Single Gene (fetal screen for inherited recessive conditions) · Validation (pre-launch): CLIA registration under way, US validation study about to start. [Program source](https://announcements.asx.com.au/asxpdf/20261009/pdf/0754kdq8v160wg.pdf)
 
-Windrose Basic and Expanded Carrier Screening (standard NIPT plus 280-gene carrier panel) · Validation (pre-launch): market entry is sequenced after the Single Gene test [Source](https://announcements.asx.com.au/asxpdf/20261014/pdf/0759qj564b39wc.pdf)
+Company guidance · Q3 to Q4 2027
 
-Windrose+ (second-generation platform) · Development [Source](https://announcements.asx.com.au/asxpdf/20261009/pdf/0754kdq8v160wg.pdf)
+Sample collection for the US clinical validation study. [9 October 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261009/pdf/0754kdq8v160wg.pdf)
 
-### Milestones to follow
+### The loss narrowed by US$230,000
 
-Q3 to Q4 2027 · Sample collection for the US clinical validation study. Company guidance in the [9 October 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261009/pdf/0754kdq8v160wg.pdf) .
+Between [FY24](https://announcements.asx.com.au/asxpdf/20261009/pdf/0754kvtnl0l8d1.pdf) and [FY25](https://announcements.asx.com.au/asxpdf/20261009/pdf/0754kvtnl0l8d1.pdf) , revenue was unchanged at US$0. The net result moved from a loss of US$1.95m to a loss of US$1.72m.
 
-Q3 to Q4 2027 · US clinical validation study (about 600 samples): sample collection complete, interim…. Company guidance in the [9 October 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261009/pdf/0754kdq8v160wg.pdf) .
+### Operating cash flow
 
-These windows reflect the cited disclosures. Check for a later announcement confirming completion or revising timing.
-
-### How the annual result changed
-
-Identifai Genetics recorded a loss of US$1,720,000 in [FY25](https://announcements.asx.com.au/asxpdf/20261009/pdf/0754kvtnl0l8d1.pdf) , compared with a loss of US$1,950,000 in [FY24](https://announcements.asx.com.au/asxpdf/20261009/pdf/0754kvtnl0l8d1.pdf) .
-
-Net earnings were US$230,000 higher than in the earlier period, based on rounded reported figures.
-
-Cash stood at USD 669,000 on 31 December 2025. Operations used USD 2,209,000 over the year ending on that date. [Cash figures](https://stockanalysis.com/quote/asx/ID1/financials/cash-flow-statement/)
-
-Operating cash flow excludes financing and investing activities. Later capital raisings or spending may have changed the balance.
+Cash stood at [US$669,000](https://stockanalysis.com/quote/asx/ID1/financials/balance-sheet/) on 31 December 2025. Operations used US$2.21m in the [year to that date](https://stockanalysis.com/quote/asx/ID1/financials/cash-flow-statement/) . That outflow was 330.2% of closing cash. The comparison excludes subsequent funding and changes in spending.
 [ID1 company profile →](https://asxbiotech.com/companies/id1/)

@@ -184,6 +184,6 @@ Mr Mark McConnell Non Exec. Director [Source](https://asx.api.markitdigital.com/
 Mr Jonathan Alfred Grey Trollip Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/BDX/about)
 
 Mr Guy Adrian Robertson CFO [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/BDX/about)
-[Read the BDX research guide →](https://asxbiotech.com/company-research/bdx/)
+[Analysis · What stands between BREASTESTplus 2 validation and paid tests? →](https://asxbiotech.com/company-research/bdx/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

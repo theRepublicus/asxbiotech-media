@@ -248,6 +248,6 @@ Rob Bazzani Non-Executive Chair [Source](https://www.mach7t.com/about-us/board-o
 Dr Eliot Siegel Non-Executive Director [Source](https://www.mach7t.com/about-us/board-of-directors)
 
 Rebecca Fitzgibbon Independent Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760txf9jxlsjw.pdf)
-[Read the M7T research guide →](https://asxbiotech.com/company-research/m7t/)
+[Analysis · How quickly do Flamingo customers begin paying for modules? →](https://asxbiotech.com/company-research/m7t/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/m7t/posts/)

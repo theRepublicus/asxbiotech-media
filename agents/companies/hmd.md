@@ -211,6 +211,6 @@ Anoushka Gungadin Chief Executive Officer and Managing Director [Source](https:/
 David Hinton Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260227/pdf/06wvr3glj69lbf.pdf)
 
 Dr Sharon Richardson Howell Non-Executive Director and Chair of the Advisory Board [Source](https://announcements.asx.com.au/asxpdf/20260227/pdf/06wvr3glj69lbf.pdf)
-[Read the HMD research guide →](https://asxbiotech.com/company-research/hmd/)
+[Analysis · Will the Lee Health integration lift use of HeraCARE? →](https://asxbiotech.com/company-research/hmd/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/hmd/posts/)

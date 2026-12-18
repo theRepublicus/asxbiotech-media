@@ -262,6 +262,6 @@ Dr Lisa McIntyre Non-executive director [Source](https://announcements.asx.com.a
 Graham McLean Non-executive director [Source](https://announcements.asx.com.au/asxpdf/20260526/pdf/06zymdlgjkwk32.pdf)
 
 Dr Cather Simpson Non-executive director [Source](https://announcements.asx.com.au/asxpdf/20260526/pdf/06zymdlgjkwk32.pdf)
-[Read the FPH research guide →](https://asxbiotech.com/company-research/fph/)
+[Analysis · How does the Karaka settlement affect cash available for investment? →](https://asxbiotech.com/company-research/fph/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/fph/posts/)

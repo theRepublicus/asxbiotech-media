@@ -1,30 +1,28 @@
-# OCEAN SCIENCES LTD (OSS) · Programs, milestones and financial results
+# OSS · How much of seaweed revenue comes from harvesting?
 
 Canonical source: https://asxbiotech.com/company-research/oss/
 
-[News & analysis](https://asxbiotech.com/news/) / Company research
+[Companies](https://asxbiotech.com/companies/) / Company analysis
 
-## OCEAN SCIENCES LTD (OSS) · Programs, milestones and financial results
+## OSS · How much of seaweed revenue comes from harvesting?
 
-Helix data analysis · 18 December 2026
+OCEAN SCIENCES LTD · Helix data · 18 December 2026
 
-OCEAN SCIENCES LTD (OSS) reports on Seaweed harvesting and trading. One development to follow is Harvest volumes and trading activity. Timing remains unconfirmed.
+Separate own harvest volumes from third-party trading and compare gross margins. Higher traded volume can lift reported sales without a similar gain in harvest productivity.
 
-### What the company is working on
+### Evidence to follow
 
-Seaweed harvesting and trading · Commercial operations under former name BPH Global [Source](https://announcements.asx.com.au/asxpdf/20260731/pdf/072984lflhs7vg.pdf)
+Seaweed harvesting and trading · Commercial operations under former name BPH Global. [Program source](https://announcements.asx.com.au/asxpdf/20260731/pdf/072984lflhs7vg.pdf)
 
-### Milestones to follow
+Timing unconfirmed
 
-Harvest volumes and trading activity. The [31 July 2026 disclosure](https://announcements.asx.com.au/asxpdf/20260731/pdf/072984lflhs7vg.pdf) is the reference point for a future update.
+Harvest volumes and trading activity. [31 July 2026 disclosure](https://announcements.asx.com.au/asxpdf/20260731/pdf/072984lflhs7vg.pdf)
 
-### How the annual result changed
+### The loss widened by A$251,200 despite higher revenue
 
-OCEAN SCIENCES LTD recorded a loss of A$1,737,750 in [FY26](https://asx.api.markitdigital.com/asx-research/1.0/companies/OSS/key-statistics) , compared with a loss of A$1,486,550 in [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/OSS/key-statistics) .
+Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/OSS/key-statistics) and [FY26](https://asx.api.markitdigital.com/asx-research/1.0/companies/OSS/key-statistics) , revenue rose from A$235,990 to A$3.44m. The net result moved from a loss of A$1.49m to a loss of A$1.74m.
 
-Net earnings were A$251,200 lower than in the earlier period, based on rounded reported figures.
+### Operating cash flow
 
-Cash stood at AUD 72,000 on 30 September 2026. Operations used AUD 177,000 over the quarter ending on that date. [Cash figures](https://announcements.asx.com.au/asxpdf/20261030/pdf/076236lmvgmcf0.pdf)
-
-Operating cash flow excludes financing and investing activities. Later capital raisings or spending may have changed the balance.
+Cash stood at A$72,000 on 30 September 2026. Operations used A$177,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261030/pdf/076236lmvgmcf0.pdf) . That outflow was 245.8% of closing cash. The comparison excludes subsequent funding and changes in spending.
 [OSS company profile →](https://asxbiotech.com/companies/oss/)

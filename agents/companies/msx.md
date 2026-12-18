@@ -207,6 +207,6 @@ Dr Anton Uvarov Non-Executive Director (founding director) [Source](https://anno
 Paul Fry Non-Executive Director and Commercial Officer [Source](https://announcements.asx.com.au/asxpdf/20250828/pdf/06nj8ht3bn570b.pdf)
 
 Clarke Barlow Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20250828/pdf/06nj8ht3bn570b.pdf)
-[Read the MSX research guide →](https://asxbiotech.com/company-research/msx/)
+[Analysis · When will StemSmart begin producing Crohn’s disease data? →](https://asxbiotech.com/company-research/msx/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/msx/posts/)

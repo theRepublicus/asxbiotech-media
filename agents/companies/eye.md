@@ -250,6 +250,6 @@ Dan Webb Independent Non-Executive Director [Source](https://announcements.asx.c
 Dr Thomas (Tom) Duthy Independent Non-Executive Director (from 29 Oct 2026) [Source](https://announcements.asx.com.au/asxpdf/20261120/pdf/076vbnq50gn9h9.pdf)
 
 Mike Southard Former Executive Director (resigned 23 Oct 2026) [Source](https://announcements.asx.com.au/asxpdf/20261023/pdf/075pmjl7db0f56.pdf)
-[Read the EYE research guide →](https://asxbiotech.com/company-research/eye/)
+[Analysis · How much of iTrack growth comes from outside China? →](https://asxbiotech.com/company-research/eye/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/eye/posts/)

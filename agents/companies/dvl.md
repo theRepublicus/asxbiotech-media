@@ -180,6 +180,6 @@ Mr Mathew Regan CEO [Source](https://asx.api.markitdigital.com/asx-research/1.0/
 Mr Vineet Agarwal Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/DVL/about)
 
 Mr Leigh Travers Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/DVL/about)
-[Read the DVL research guide →](https://asxbiotech.com/company-research/dvl/)
+[Analysis · Are distributor agreements creating repeat demand? →](https://asxbiotech.com/company-research/dvl/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

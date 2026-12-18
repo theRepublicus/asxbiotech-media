@@ -236,6 +236,6 @@ Dr David Burton Executive Chairman and CEO (founder) [Source](https://announceme
 David Lawson Executive Director and Finance Director [Source](https://announcements.asx.com.au/asxpdf/20260930/pdf/074qft5pz8g9px.pdf)
 
 Rod North Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260930/pdf/074qft5pz8g9px.pdf)
-[Read the CMP research guide →](https://asxbiotech.com/company-research/cmp/)
+[Analysis · Which parts of Somfit can support US sales? →](https://asxbiotech.com/company-research/cmp/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/cmp/posts/)

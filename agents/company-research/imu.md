@@ -1,30 +1,28 @@
-# IMUGENE LIMITED (IMU) · Programs, milestones and financial results
+# IMU · How much follow-up supports the Azer-cel response data?
 
 Canonical source: https://asxbiotech.com/company-research/imu/
 
-[News & analysis](https://asxbiotech.com/news/) / Company research
+[Companies](https://asxbiotech.com/companies/) / Company analysis
 
-## IMUGENE LIMITED (IMU) · Programs, milestones and financial results
+## IMU · How much follow-up supports the Azer-cel response data?
 
-Helix data analysis · 18 December 2026
+IMUGENE LIMITED · Helix data · 18 December 2026
 
-IMUGENE LIMITED (IMU) reports on Azer-cel. One development to follow is Additional cohort three data. Timing remains unconfirmed.
+Compare the third cohort with earlier cohorts at the same time after treatment. A shorter observation window can make a newly reported response look more durable than the evidence allows.
 
-### What the company is working on
+### Evidence to follow
 
-Azer-cel · Phase 1b data presented [Source](https://announcements.asx.com.au/asxpdf/20261214/pdf/077tbmb2g8jnnx.pdf)
+Azer-cel · Phase 1b data presented. [Program source](https://announcements.asx.com.au/asxpdf/20261214/pdf/077tbmb2g8jnnx.pdf)
 
-### Milestones to follow
+Timing unconfirmed
 
-Additional cohort three data. The [30 October 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760wfx539bc2r.pdf) is the reference point for a future update.
+Additional cohort three data. [30 October 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760wfx539bc2r.pdf)
 
-### How the annual result changed
+### The loss widened by A$58.07m
 
-IMUGENE LIMITED recorded a loss of A$105,336,820 in [FY26](https://asx.api.markitdigital.com/asx-research/1.0/companies/IMU/key-statistics) , compared with a loss of A$47,261,850 in [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/IMU/key-statistics) .
+Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/IMU/key-statistics) and [FY26](https://asx.api.markitdigital.com/asx-research/1.0/companies/IMU/key-statistics) , revenue was unchanged at A$0. The net result moved from a loss of A$47.26m to a loss of A$105.34m.
 
-Net earnings were A$58,074,970 lower than in the earlier period, based on rounded reported figures.
+### What moved the cash balance?
 
-Cash stood at AUD 5,245,000 on 30 September 2026. Operations used AUD 7,495,000 over the quarter ending on that date. [Cash figures](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760wfx539bc2r.pdf)
-
-Operating cash flow excludes financing and investing activities. Later capital raisings or spending may have changed the balance.
+Cash stood at A$5.25m on 30 September 2026. Operations used A$7.50m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760wfx539bc2r.pdf) . Compared with [30 June 2026](https://announcements.asx.com.au/asxpdf/20260731/pdf/07289d85zs6jcs.pdf) , cash rose by A$2.74m. That left A$10.23m more cash than operating flows alone explain. Check investing, financing and exchange movements in the cash flow statement.
 [IMU company profile →](https://asxbiotech.com/companies/imu/)

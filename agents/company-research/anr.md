@@ -1,30 +1,28 @@
-# ANATARA LIFESCIENCES LTD (ANR) · Programs, milestones and financial results
+# ANR · What would make the obesity program ready for the next stage?
 
 Canonical source: https://asxbiotech.com/company-research/anr/
 
-[News & analysis](https://asxbiotech.com/news/) / Company research
+[Companies](https://asxbiotech.com/companies/) / Company analysis
 
-## ANATARA LIFESCIENCES LTD (ANR) · Programs, milestones and financial results
+## ANR · What would make the obesity program ready for the next stage?
 
-Helix data analysis · 18 December 2026
+ANATARA LIFESCIENCES LTD · Helix data · 18 December 2026
 
-ANATARA LIFESCIENCES LTD (ANR) reports on Anti-obesity program. One development to follow is Demonstration batch and stability testing. Timing remains unconfirmed.
+Check whether the demonstration batch meets specification and how long the material remains stable. Manufacturing progress alone gives no evidence of weight loss in patients.
 
-### What the company is working on
+### Evidence to follow
 
-Anti-obesity program · Demonstration batch [Source](https://announcements.asx.com.au/asxpdf/20261013/pdf/07582jfp0yndtg.pdf)
+Anti-obesity program · Demonstration batch. [Program source](https://announcements.asx.com.au/asxpdf/20261013/pdf/07582jfp0yndtg.pdf)
 
-### Milestones to follow
+Timing unconfirmed
 
-Demonstration batch and stability testing. The [13 October 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261013/pdf/07582jfp0yndtg.pdf) is the reference point for a future update.
+Demonstration batch and stability testing. [13 October 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261013/pdf/07582jfp0yndtg.pdf)
 
-### How the annual result changed
+### The loss narrowed by A$1.02m
 
-ANATARA LIFESCIENCES LTD recorded a loss of A$933,230 in [FY26](https://asx.api.markitdigital.com/asx-research/1.0/companies/ANR/key-statistics) , compared with a loss of A$1,954,700 in [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/ANR/key-statistics) .
+Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/ANR/key-statistics) and [FY26](https://asx.api.markitdigital.com/asx-research/1.0/companies/ANR/key-statistics) , revenue was unchanged at A$0. The net result moved from a loss of A$1.95m to a loss of A$933,230.
 
-Net earnings were A$1,021,470 higher than in the earlier period, based on rounded reported figures.
+### Operating cash flow
 
-Cash stood at AUD 551,000 on 30 September 2026. Operations generated AUD 80,000 over the quarter ending on that date. [Cash figures](https://announcements.asx.com.au/asxpdf/20261013/pdf/07582jfp0yndtg.pdf)
-
-Operating cash flow excludes financing and investing activities. Later capital raisings or spending may have changed the balance.
-[ANR company profile →](https://asxbiotech.com/companies/anr/)
+Cash stood at A$551,000 on 30 September 2026. Operations generated A$80,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261013/pdf/07582jfp0yndtg.pdf) . Check customer receipts and working capital movements before treating that inflow as recurring.
+Historical cash figures. Check more recent filings before assessing current liquidity. [ANR company profile →](https://asxbiotech.com/companies/anr/)

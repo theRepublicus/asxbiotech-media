@@ -1,34 +1,28 @@
-# Healius (HLS) · Programs, milestones and financial results
+# HLS · What will the pathology business retain from an Agilex sale?
 
 Canonical source: https://asxbiotech.com/company-research/hls/
 
-[News & analysis](https://asxbiotech.com/news/) / Company research
+[Companies](https://asxbiotech.com/companies/) / Company analysis
 
-## Healius (HLS) · Programs, milestones and financial results
+## HLS · What will the pathology business retain from an Agilex sale?
 
-Helix data analysis · 18 December 2026
+Healius · Helix data · 18 December 2026
 
-Healius (HLS) reports on Healius Pathology (community, hospital, genomics, veterinary and B2B testing). One milestone to watch is Completion of the Agilex Biolabs sale to Novotech once FIRB approves (H2 FY27).
+Start with proceeds actually received and deduct any debt repayment and transaction costs. Future earnings comparisons also need to exclude the contribution of the business sold.
 
-### What the company is working on
+### Evidence to follow
 
-Healius Pathology (community, hospital, genomics, veterinary and B2B testing) · Marketed [Source](https://announcements.asx.com.au/asxpdf/20260819/pdf/072xsmcx3ph4qv.pdf)
+Healius Pathology (community, hospital, genomics, veterinary and B2B testing) · Marketed. [Program source](https://announcements.asx.com.au/asxpdf/20260819/pdf/072xsmcx3ph4qv.pdf)
 
-Agilex Biolabs (bioanalytical laboratory for clinical trials) · Marketed (sale agreed) [Source](https://announcements.asx.com.au/asxpdf/20261120/pdf/076v2q000f2kt2.pdf)
+Company guidance · H2 FY27
 
-### Milestones to follow
+Completion of the Agilex Biolabs sale to Novotech once FIRB approves. [20 November 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261120/pdf/076v2q000f2kt2.pdf)
 
-H2 FY27 · Completion of the Agilex Biolabs sale to Novotech once FIRB approves. Company guidance in the [20 November 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261120/pdf/076v2q000f2kt2.pdf) .
+### The loss widened by A$264.40m despite higher revenue
 
-These windows reflect the cited disclosures. Check for a later announcement confirming completion or revising timing.
+Between [FY25](https://announcements.asx.com.au/asxpdf/20260819/pdf/072xpmk9rkjq2s.pdf) and [FY26](https://announcements.asx.com.au/asxpdf/20260819/pdf/072xpmk9rkjq2s.pdf) , revenue rose from A$1,344.20m to A$1,373.20m. The net result moved from a loss of A$151.20m to a loss of A$415.60m.
 
-### How the annual result changed
+### Operating cash flow
 
-Healius recorded a loss of A$415,600,000 in [FY26](https://announcements.asx.com.au/asxpdf/20260819/pdf/072xpmk9rkjq2s.pdf) , compared with a loss of A$151,200,000 in [FY25](https://announcements.asx.com.au/asxpdf/20260819/pdf/072xpmk9rkjq2s.pdf) .
-
-Net earnings were A$264,400,000 lower than in the earlier period, based on rounded reported figures.
-
-Cash stood at AUD 67,200,000 on 30 June 2026. Operations generated AUD 211,100,000 over the year ending on that date. [Cash figures](https://stockanalysis.com/quote/asx/HLS/financials/cash-flow-statement/)
-
-Operating cash flow excludes financing and investing activities. Later capital raisings or spending may have changed the balance.
+Cash stood at [A$67.20m](https://stockanalysis.com/quote/asx/HLS/financials/balance-sheet/) on 30 June 2026. Operations generated A$211.10m in the [year to that date](https://stockanalysis.com/quote/asx/HLS/financials/cash-flow-statement/) . Check customer receipts and working capital movements before treating that inflow as recurring.
 [HLS company profile →](https://asxbiotech.com/companies/hls/)

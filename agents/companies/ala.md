@@ -242,6 +242,6 @@ David Williams Non-Executive Chair [Source](https://announcements.asx.com.au/asx
 Mark Diamond Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20261116/pdf/076n9vcrhcg7sf.pdf)
 
 Dr Michael Thurn Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260820/pdf/072zv03q8lwnf8.pdf)
-[Read the ALA research guide →](https://asxbiotech.com/company-research/ala/)
+[Analysis · What does the first ALA-101 dose group establish? →](https://asxbiotech.com/company-research/ala/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/ala/posts/)

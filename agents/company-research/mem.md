@@ -1,34 +1,28 @@
-# MEMPHASYS LIMITED (MEM) · Programs, milestones and financial results
+# MEM · What would a US clearance mean for Felix adoption?
 
 Canonical source: https://asxbiotech.com/company-research/mem/
 
-[News & analysis](https://asxbiotech.com/news/) / Company research
+[Companies](https://asxbiotech.com/companies/) / Company analysis
 
-## MEMPHASYS LIMITED (MEM) · Programs, milestones and financial results
+## MEM · What would a US clearance mean for Felix adoption?
 
-Helix data analysis · 18 December 2026
+MEMPHASYS LIMITED · Helix data · 18 December 2026
 
-MEMPHASYS LIMITED (MEM) reports on Felix assisted reproduction device. One milestone to watch is Felix US 510(k) clearance target (2027).
+Check the scope of any clearance and the number of fertility clinics placing repeat orders. Access to the US market would leave the economics of routine use to be demonstrated.
 
-### What the company is working on
+### Evidence to follow
 
-Felix assisted reproduction device · Commercial and regulatory expansion [Source](https://announcements.asx.com.au/asxpdf/20261209/pdf/077n25gpfmtn5g.pdf)
+Felix assisted reproduction device · Commercial and regulatory expansion. [Program source](https://announcements.asx.com.au/asxpdf/20261209/pdf/077n25gpfmtn5g.pdf)
 
-Felix in Mexico · Distribution agreement signed [Source](https://announcements.asx.com.au/asxpdf/20261215/pdf/077vnvr6by332k.pdf)
+Company target · 2027
 
-### Milestones to follow
+Felix US 510(k) clearance target. [9 December 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261209/pdf/077n25gpfmtn5g.pdf)
 
-2027 · Felix US 510(k) clearance target. Company target in the [9 December 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261209/pdf/077n25gpfmtn5g.pdf) .
+### The loss narrowed by A$935,650
 
-These windows reflect the cited disclosures. Check for a later announcement confirming completion or revising timing.
+Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/MEM/key-statistics) and [FY26](https://asx.api.markitdigital.com/asx-research/1.0/companies/MEM/key-statistics) , revenue rose from A$3,700 to A$273,790. The net result moved from a loss of A$5.04m to a loss of A$4.10m.
 
-### How the annual result changed
+### What moved the cash balance?
 
-MEMPHASYS LIMITED recorded a loss of A$4,103,430 in [FY26](https://asx.api.markitdigital.com/asx-research/1.0/companies/MEM/key-statistics) , compared with a loss of A$5,039,080 in [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/MEM/key-statistics) .
-
-Net earnings were A$935,650 higher than in the earlier period, based on rounded reported figures.
-
-Cash stood at AUD 3,458,000 on 30 September 2026. Operations used AUD 1,159,000 over the quarter ending on that date. [Cash figures](https://announcements.asx.com.au/asxpdf/20261013/pdf/0757scxnh319yp.pdf)
-
-Operating cash flow excludes financing and investing activities. Later capital raisings or spending may have changed the balance.
+Cash stood at A$3.46m on 30 September 2026. Operations used A$1.16m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261013/pdf/0757scxnh319yp.pdf) . Compared with [30 June 2026](https://announcements.asx.com.au/asxpdf/20260716/pdf/071rpv0wb2fqqv.pdf) , cash rose by A$2.28m. That left A$3.44m more cash than operating flows alone explain. Check investing, financing and exchange movements in the cash flow statement.
 [MEM company profile →](https://asxbiotech.com/companies/mem/)

@@ -274,6 +274,6 @@ Jason Carroll Non-Executive Chairman [Source](https://announcements.asx.com.au/a
 Dr David Foster Co-founder, CEO and Managing Director [Source](https://announcements.asx.com.au/asxpdf/20260826/pdf/07387smmbmjgh7.pdf)
 
 Christopher Ntoumenopoulos Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20261208/pdf/077ltlkxqq19ds.pdf)
-[Read the ILA research guide →](https://asxbiotech.com/company-research/ila/)
+[Analysis · What would the Marburg survival data establish? →](https://asxbiotech.com/company-research/ila/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/ila/posts/)

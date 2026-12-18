@@ -184,6 +184,6 @@ Mr Denese C Marks Non Exec. Director [Source](https://asx.api.markitdigital.com/
 Dr Yu-Hung Sebastian Tseng Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/CMB/about)
 
 Mr Terence Walts Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/CMB/about)
-[Read the CMB research guide →](https://asxbiotech.com/company-research/cmb/)
+[Analysis · When will CAMOMILE-2 begin generating evidence? →](https://asxbiotech.com/company-research/cmb/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

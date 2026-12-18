@@ -1,38 +1,28 @@
-# Nanollose (NC6) · Programs, milestones and financial results
+# NC6 · What would demonstrate that the Nullarbor pilot can scale?
 
 Canonical source: https://asxbiotech.com/company-research/nc6/
 
-[News & analysis](https://asxbiotech.com/news/) / Company research
+[Companies](https://asxbiotech.com/companies/) / Company analysis
 
-## Nanollose (NC6) · Programs, milestones and financial results
+## NC6 · What would demonstrate that the Nullarbor pilot can scale?
 
-Helix data analysis · 18 December 2026
+Nanollose · Helix data · 18 December 2026
 
-Nanollose (NC6) reports on Nullarbor fibre: microbial cellulose pulp for lyocell. One milestone to watch is Final Stage 1 pilot equipment deliveries (By about Dec 2026).
+Check output quality, yield and operating time after equipment installation. Delivery of the equipment alone cannot establish the cost of producing fibre at commercial volumes.
 
-### What the company is working on
+### Evidence to follow
 
-Nullarbor fibre: microbial cellulose pulp for lyocell · Pilot scale; Stage 1 equipment ordered and paid, Stage 2 not funded [Source](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760pvh8ckx0n7.pdf)
+Nullarbor fibre: microbial cellulose pulp for lyocell · Pilot scale; Stage 1 equipment ordered and paid, Stage 2 not funded. [Program source](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760pvh8ckx0n7.pdf)
 
-Nufolium nonwoven fibre (wipes) · Pilot; not a current focus [Source](https://announcements.asx.com.au/asxpdf/20260831/pdf/073jcw8qjg6jpg.pdf)
+Company milestone · By about Dec 2026
 
-Biollose / MicroGel horticultural medium · Pilot; not a current focus [Source](https://announcements.asx.com.au/asxpdf/20260831/pdf/073jcw8qjg6jpg.pdf)
+Final Stage 1 pilot equipment deliveries. [26 October 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261026/pdf/075rrhhch6bhpr.pdf)
 
-Animal-free, plastic-free leather-like material · Early; not a current focus [Source](https://announcements.asx.com.au/asxpdf/20260831/pdf/073jcw8qjg6jpg.pdf)
+### The loss widened by A$960,000
 
-### Milestones to follow
+Between [FY25](https://announcements.asx.com.au/asxpdf/20250829/pdf/06nlcnjkv7xyr7.pdf) and [FY26](https://announcements.asx.com.au/asxpdf/20260831/pdf/073jcw8qjg6jpg.pdf) , revenue was unchanged at A$0. The net result moved from a loss of A$1.43m to a loss of A$2.39m.
 
-By about Dec 2026 · Final Stage 1 pilot equipment deliveries. Company milestone in the [26 October 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261026/pdf/075rrhhch6bhpr.pdf) .
+### What moved the cash balance?
 
-These windows reflect the cited disclosures. Check for a later announcement confirming completion or revising timing.
-
-### How the annual result changed
-
-Nanollose recorded a loss of A$2,390,000 in [FY26](https://announcements.asx.com.au/asxpdf/20260831/pdf/073jcw8qjg6jpg.pdf) , compared with a loss of A$1,430,000 in [FY25](https://announcements.asx.com.au/asxpdf/20250829/pdf/06nlcnjkv7xyr7.pdf) .
-
-Net earnings were A$960,000 lower than in the earlier period, based on rounded reported figures.
-
-Cash stood at AUD 758,000 on 30 September 2026. Operations used AUD 538,000 over the quarter ending on that date. [Cash figures](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760pvh8ckx0n7.pdf)
-
-Operating cash flow excludes financing and investing activities. Later capital raisings or spending may have changed the balance.
+Cash stood at A$758,000 on 30 September 2026. Operations used A$538,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760pvh8ckx0n7.pdf) . Compared with [30 June 2026](https://announcements.asx.com.au/asxpdf/20260731/pdf/07283w2b988hxr.pdf) , cash fell by A$592,000. That left A$54,000 less cash than operating flows alone explain. Check investing, financing and exchange movements in the cash flow statement.
 [NC6 company profile →](https://asxbiotech.com/companies/nc6/)

@@ -311,6 +311,6 @@ Caroline Clarke Non-Executive Director [Source](https://announcements.asx.com.au
 Richard Freudenstein Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260903/pdf/073nxbyl3g2w9b.pdf)
 
 Prof Ian Meredith Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260918/pdf/074750d6x55740.pdf)
-[Read the COH research guide →](https://asxbiotech.com/company-research/coh/)
+[Analysis · Is cochlear implant growth coming from new users or upgrades? →](https://asxbiotech.com/company-research/coh/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/coh/posts/)

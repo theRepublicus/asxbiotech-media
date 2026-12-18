@@ -250,6 +250,6 @@ Karen Borg Non-Executive Director [Source](https://announcements.asx.com.au/asxp
 Ron Song Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260825/pdf/0735bsk9nqvgbr.pdf)
 
 Russell Low Non-Executive Director (Clermont nominee) [Source](https://announcements.asx.com.au/asxpdf/20261105/pdf/0768dyrkwf65fr.pdf)
-[Read the OIL research guide →](https://asxbiotech.com/company-research/oil/)
+[Analysis · What can InVue reference sites establish before launch? →](https://asxbiotech.com/company-research/oil/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/oil/posts/)

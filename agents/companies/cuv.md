@@ -290,6 +290,6 @@ Mr Matthew Pringle Non-Executive Director [Source](https://announcements.asx.com
 Mr Guy van Dievoet Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260827/pdf/073bbz6kgsrq2d.pdf)
 
 Dr Pearl Grimes Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260827/pdf/073bbz6kgsrq2d.pdf)
-[Read the CUV research guide →](https://asxbiotech.com/company-research/cuv/)
+[Analysis · How much can SCENESSE sales fund beyond the existing business? →](https://asxbiotech.com/company-research/cuv/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/cuv/posts/)

@@ -1,34 +1,28 @@
-# RADIOPHARM THERANOSTICS LIMITED (RAD) · Programs, milestones and financial results
+# RAD · Which Radiopharm milestone moves the clinical timetable?
 
 Canonical source: https://asxbiotech.com/company-research/rad/
 
-[News & analysis](https://asxbiotech.com/news/) / Company research
+[Companies](https://asxbiotech.com/companies/) / Company analysis
 
-## RADIOPHARM THERANOSTICS LIMITED (RAD) · Programs, milestones and financial results
+## RAD · Which Radiopharm milestone moves the clinical timetable?
 
-Helix data analysis · 18 December 2026
+RADIOPHARM THERANOSTICS LIMITED · Helix data · 18 December 2026
 
-RADIOPHARM THERANOSTICS LIMITED (RAD) reports on 177Lu-RAD202 HEAT study. One milestone to watch is RAD101 Phase 3 dosing target (H1 2027).
+Distinguish RAD101 dosing from the RAD202 HEAT study. The programs are at different stages, so progress in one does not shorten the observation period for the other.
 
-### What the company is working on
+### Evidence to follow
 
-177Lu-RAD202 HEAT study · Phase 1 [Source](https://announcements.asx.com.au/asxpdf/20261216/pdf/077xln8xlf0qpg.pdf)
+177Lu-RAD202 HEAT study · Phase 1. [Program source](https://announcements.asx.com.au/asxpdf/20261216/pdf/077xln8xlf0qpg.pdf)
 
-RAD101 brain metastasis imaging · Pivotal Phase 3 planned [Source](https://announcements.asx.com.au/asxpdf/20261104/pdf/0766j0y9gh6xgh.pdf)
+Company target · H1 2027
 
-### Milestones to follow
+RAD101 Phase 3 dosing target. [4 November 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261104/pdf/0766j0y9gh6xgh.pdf)
 
-H1 2027 · RAD101 Phase 3 dosing target. Company target in the [4 November 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261104/pdf/0766j0y9gh6xgh.pdf) .
+### The loss widened by A$18.45m
 
-These windows reflect the cited disclosures. Check for a later announcement confirming completion or revising timing.
+Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/RAD/key-statistics) and [FY26](https://asx.api.markitdigital.com/asx-research/1.0/companies/RAD/key-statistics) , revenue fell from A$3.63m to A$2.77m. The net result moved from a loss of A$36.70m to a loss of A$55.15m.
 
-### How the annual result changed
+### Operating cash flow
 
-RADIOPHARM THERANOSTICS LIMITED recorded a loss of A$55,149,150 in [FY26](https://asx.api.markitdigital.com/asx-research/1.0/companies/RAD/key-statistics) , compared with a loss of A$36,703,090 in [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/RAD/key-statistics) .
-
-Net earnings were A$18,446,060 lower than in the earlier period, based on rounded reported figures.
-
-Cash stood at AUD 7,462,000 on 30 September 2026. Operations used AUD 10,687,000 over the quarter ending on that date. [Cash figures](https://announcements.asx.com.au/asxpdf/20261030/pdf/07620p3xf4sxd2.pdf)
-
-Operating cash flow excludes financing and investing activities. Later capital raisings or spending may have changed the balance.
+Cash stood at A$7.46m on 30 September 2026. Operations used A$10.69m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261030/pdf/07620p3xf4sxd2.pdf) . That outflow was 143.2% of closing cash. The comparison excludes subsequent funding and changes in spending.
 [RAD company profile →](https://asxbiotech.com/companies/rad/)

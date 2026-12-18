@@ -174,6 +174,6 @@ Mr Patryk Kania Non Exec. Director [Source](https://asx.api.markitdigital.com/as
 Mr Alistair McKeough Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/TRP/about)
 
 Mr Dion Peter Cohen CFO [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/TRP/about)
-[Read the TRP research guide →](https://asxbiotech.com/company-research/trp/)
+[Analysis · Which US pathway applies to the next wound care update? →](https://asxbiotech.com/company-research/trp/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

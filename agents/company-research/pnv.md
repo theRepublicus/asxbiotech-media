@@ -1,36 +1,28 @@
-# PolyNovo (PNV) · Programs, milestones and financial results
+# PNV · Could UK registration broaden the NovoSorb business?
 
 Canonical source: https://asxbiotech.com/company-research/pnv/
 
-[News & analysis](https://asxbiotech.com/news/) / Company research
+[Companies](https://asxbiotech.com/companies/) / Company analysis
 
-## PolyNovo (PNV) · Programs, milestones and financial results
+## PNV · Could UK registration broaden the NovoSorb business?
 
-Helix data analysis · 18 December 2026
+PolyNovo · Helix data · 18 December 2026
 
-PolyNovo (PNV) reports on NovoSorb BTM (Biodegradable Temporising Matrix). One development to follow is NovoSorb MTX UK registration. Timing remains unconfirmed.
+Track registration and first orders for MTX separately from BTM volumes. Existing BTM sales can obscure whether an additional product is attracting new customers.
 
-### What the company is working on
+### Evidence to follow
 
-NovoSorb BTM (Biodegradable Temporising Matrix) · Marketed (US 510(k) since Dec 2015); PMA for full-thickness burns filed 23 Nov 2026 [Source](https://announcements.asx.com.au/asxpdf/20261123/pdf/076xsw7mdm1n8n.pdf)
+NovoSorb BTM (Biodegradable Temporising Matrix) · Marketed (US 510(k) since Dec 2015); PMA for full-thickness burns filed 23 Nov 2026. [Program source](https://announcements.asx.com.au/asxpdf/20261123/pdf/076xsw7mdm1n8n.pdf)
 
-NovoSorb MTX · Marketed [Source](https://announcements.asx.com.au/asxpdf/20260723/pdf/071z88872p8bg2.pdf)
+Timing unconfirmed
 
-BARDA pivotal trial funding · Contract revenue [Source](https://announcements.asx.com.au/asxpdf/20260723/pdf/071z88872p8bg2.pdf)
+NovoSorb MTX UK registration. [15 September 2026 disclosure](https://announcements.asx.com.au/asxpdf/20260915/pdf/07439xl2n8483j.pdf)
 
-NovoSorb SynPath · US cleared and coded (A2006); US outpatient launch guided for calendar 2026, not announced by 7 Dec 2026 [Source](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760fty38knjw4.pdf)
+### Net earnings fell by A$5.87m despite higher revenue
 
-### Milestones to follow
+Between [FY25](https://announcements.asx.com.au/asxpdf/20250825/pdf/06n91qdgw564sn.pdf) and [FY26](https://announcements.asx.com.au/asxpdf/20260826/pdf/0736v2xd5gp9j4.pdf) , revenue rose from A$127.24m to A$143.71m. The net result moved from a profit of A$13.21m to a profit of A$7.34m.
 
-NovoSorb MTX UK registration. The [15 September 2026 disclosure](https://announcements.asx.com.au/asxpdf/20260915/pdf/07439xl2n8483j.pdf) is the reference point for a future update.
+### Operating cash flow
 
-### How the annual result changed
-
-PolyNovo recorded a profit of A$7,340,000 in [FY26](https://announcements.asx.com.au/asxpdf/20260826/pdf/0736v2xd5gp9j4.pdf) , compared with a profit of A$13,210,000 in [FY25](https://announcements.asx.com.au/asxpdf/20250825/pdf/06n91qdgw564sn.pdf) .
-
-Net earnings were A$5,870,000 lower than in the earlier period, based on rounded reported figures.
-
-Cash stood at AUD 35,424,000 on 30 June 2026. Operations generated AUD 23,109,000 over the year ending on that date. [Cash figures](https://stockanalysis.com/quote/asx/PNV/financials/cash-flow-statement/)
-
-Operating cash flow excludes financing and investing activities. Later capital raisings or spending may have changed the balance.
+Cash stood at [A$35.42m](https://stockanalysis.com/quote/asx/PNV/financials/balance-sheet/) on 30 June 2026. Operations generated A$23.11m in the [year to that date](https://stockanalysis.com/quote/asx/PNV/financials/cash-flow-statement/) . Check customer receipts and working capital movements before treating that inflow as recurring.
 [PNV company profile →](https://asxbiotech.com/companies/pnv/)

@@ -167,6 +167,6 @@ Ms Leanne Kite Non Exec. Director [Source](https://asx.api.markitdigital.com/asx
 Mr Brian Leedman Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/PAB/about)
 
 Dr Anton Uvarov Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/PAB/about)
-[Read the PAB research guide →](https://asxbiotech.com/company-research/pab/)
+[Analysis · What should readers look for in the RLS-2202 readout? →](https://asxbiotech.com/company-research/pab/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

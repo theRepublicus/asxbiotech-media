@@ -1,32 +1,28 @@
-# PROTEOMICS INTERNATIONAL LABORATORIES LTD (PIQ) · Programs, milestones and financial results
+# PIQ · Will the PromarkerEndo launch translate into paid tests?
 
 Canonical source: https://asxbiotech.com/company-research/piq/
 
-[News & analysis](https://asxbiotech.com/news/) / Company research
+[Companies](https://asxbiotech.com/companies/) / Company analysis
 
-## PROTEOMICS INTERNATIONAL LABORATORIES LTD (PIQ) · Programs, milestones and financial results
+## PIQ · Will the PromarkerEndo launch translate into paid tests?
 
-Helix data analysis · 18 December 2026
+PROTEOMICS INTERNATIONAL LABORATORIES LTD · Helix data · 18 December 2026
 
-PROTEOMICS INTERNATIONAL LABORATORIES LTD (PIQ) reports on PromarkerEndo. One milestone to watch is PromarkerEndo launch target (Q1 2027).
+Look for ordering clinicians, samples processed and the amount collected per test. A launch date establishes availability, while repeat ordering measures adoption.
 
-### What the company is working on
+### Evidence to follow
 
-PromarkerEndo · Launch preparation [Source](https://announcements.asx.com.au/asxpdf/20261102/pdf/0763znlcnynd0n.pdf)
+PromarkerEndo · Launch preparation. [Program source](https://announcements.asx.com.au/asxpdf/20261102/pdf/0763znlcnynd0n.pdf)
 
-### Milestones to follow
+Company target · Q1 2027
 
-Q1 2027 · PromarkerEndo launch target. Company target in the [2 November 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261102/pdf/0763znlcnynd0n.pdf) .
+PromarkerEndo launch target. [2 November 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261102/pdf/0763znlcnynd0n.pdf)
 
-These windows reflect the cited disclosures. Check for a later announcement confirming completion or revising timing.
+### The loss widened by A$444,890 despite higher revenue
 
-### How the annual result changed
+Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/PIQ/key-statistics) and [FY26](https://asx.api.markitdigital.com/asx-research/1.0/companies/PIQ/key-statistics) , revenue rose from A$3.31m to A$3.37m. The net result moved from a loss of A$8.11m to a loss of A$8.56m.
 
-PROTEOMICS INTERNATIONAL LABORATORIES LTD recorded a loss of A$8,559,690 in [FY26](https://asx.api.markitdigital.com/asx-research/1.0/companies/PIQ/key-statistics) , compared with a loss of A$8,114,800 in [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/PIQ/key-statistics) .
+### Operating cash flow
 
-Net earnings were A$444,890 lower than in the earlier period, based on rounded reported figures.
-
-Cash stood at AUD 1,831,000 on 30 September 2026. Operations used AUD 1,605,000 over the quarter ending on that date. [Cash figures](https://announcements.asx.com.au/asxpdf/20261030/pdf/07625c3cw5tlz3.pdf)
-
-Operating cash flow excludes financing and investing activities. Later capital raisings or spending may have changed the balance.
+Cash stood at A$1.83m on 30 September 2026. Operations used A$1.61m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261030/pdf/07625c3cw5tlz3.pdf) . That outflow was 87.7% of closing cash. The comparison excludes subsequent funding and changes in spending.
 [PIQ company profile →](https://asxbiotech.com/companies/piq/)

@@ -178,6 +178,6 @@ Mr Roby Zomer Executive Chair [Source](https://asx.api.markitdigital.com/asx-res
 Mr Andrew Chapman Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/RGT/about)
 
 Mr Daniel Robinson Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/RGT/about)
-[Read the RGT research guide →](https://asxbiotech.com/company-research/rgt/)
+[Analysis · What would justify moving CimetrA beyond preclinical work? →](https://asxbiotech.com/company-research/rgt/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

@@ -306,6 +306,6 @@ Sarah Park Independent Director [Source](https://announcements.asx.com.au/asxpdf
 Anna Stove Independent Director [Source](https://announcements.asx.com.au/asxpdf/20260625/pdf/07103jl1y3mkqd.pdf)
 
 Tony Barclay Independent Director; Chair of Audit and Risk Committee [Source](https://announcements.asx.com.au/asxpdf/20260625/pdf/07103jl1y3mkqd.pdf)
-[Read the PEB research guide →](https://asxbiotech.com/company-research/peb/)
+[Analysis · When will the LOBSTER data support a Cxbladder claim? →](https://asxbiotech.com/company-research/peb/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/peb/posts/)

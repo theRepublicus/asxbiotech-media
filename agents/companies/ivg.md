@@ -175,6 +175,6 @@ Mr Andrew Boyd Executive Director [Source](https://asx.api.markitdigital.com/asx
 Mr Dominic Allen Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/IVG/about)
 
 Mr Anastasios Arima Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/IVG/about)
-[Read the IVG research guide →](https://asxbiotech.com/company-research/ivg/)
+[Analysis · What would turn the Curtin research into a commercial asset? →](https://asxbiotech.com/company-research/ivg/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

@@ -256,6 +256,6 @@ Dianne Angus Non-Executive Director [Source](https://announcements.asx.com.au/as
 Dr Jenny Harry Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260424/pdf/06ytxvp6hrglcg.pdf)
 
 Joe Basile Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260424/pdf/06ytxvp6hrglcg.pdf)
-[Read the NEU research guide →](https://asxbiotech.com/company-research/neu/)
+[Analysis · How much of Neuren’s income is repeatable? →](https://asxbiotech.com/company-research/neu/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/neu/posts/)

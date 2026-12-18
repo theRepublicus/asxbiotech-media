@@ -1,36 +1,28 @@
-# Prescient Therapeutics (PTX) · Programs, milestones and financial results
+# PTX · How far can available cash support PTX-100 follow-up?
 
 Canonical source: https://asxbiotech.com/company-research/ptx/
 
-[News & analysis](https://asxbiotech.com/news/) / Company research
+[Companies](https://asxbiotech.com/companies/) / Company analysis
 
-## Prescient Therapeutics (PTX) · Programs, milestones and financial results
+## PTX · How far can available cash support PTX-100 follow-up?
 
-Helix data analysis · 18 December 2026
+Prescient Therapeutics · Helix data · 18 December 2026
 
-Prescient Therapeutics (PTX) reports on PTX-100 (relapsed or refractory CTCL, Phase 2a). One development to follow is March 2027 quarter Appendix 4C. Timing remains unconfirmed.
+Compare the next Appendix 4C research payments with the number of patients still under observation. A lower enrolment rate can reduce near-term spending while extending the trial timetable.
 
-### What the company is working on
+### Evidence to follow
 
-PTX-100 (relapsed or refractory CTCL, Phase 2a) · Phase 2a [Source](https://announcements.asx.com.au/asxpdf/20261125/pdf/07710xpxr852qy.pdf)
+PTX-100 (relapsed or refractory CTCL, Phase 2a) · Phase 2a. [Program source](https://announcements.asx.com.au/asxpdf/20261125/pdf/07710xpxr852qy.pdf)
 
-PTX-100 (peripheral T-cell lymphoma) · Phase 1b data only [Source](https://announcements.asx.com.au/asxpdf/20261013/pdf/0757wycx471znb.pdf)
+Timing unconfirmed
 
-OmniCAR (universal CAR-T platform) · Preclinical [Source](https://announcements.asx.com.au/asxpdf/20260821/pdf/07316nmtn8bzb4.pdf)
+March 2027 quarter Appendix 4C. [13 October 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261013/pdf/0757wycx471znb.pdf)
 
-CellPryme-A and CellPryme-M (cell therapy enhancers) · Preclinical [Source](https://announcements.asx.com.au/asxpdf/20260821/pdf/07316nmtn8bzb4.pdf)
+### The loss narrowed by A$320,000 despite lower revenue
 
-### Milestones to follow
+Between [FY25](https://announcements.asx.com.au/asxpdf/20250820/pdf/06n38d4tccxhy8.pdf) and [FY26](https://announcements.asx.com.au/asxpdf/20260821/pdf/07316nmtn8bzb4.pdf) , revenue fell from A$230,000 to A$140,000. The net result moved from a loss of A$7.32m to a loss of A$7.00m.
 
-March 2027 quarter Appendix 4C. The [13 October 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261013/pdf/0757wycx471znb.pdf) is the reference point for a future update.
+### Operating cash flow
 
-### How the annual result changed
-
-Prescient Therapeutics recorded a loss of A$7,000,000 in [FY26](https://announcements.asx.com.au/asxpdf/20260821/pdf/07316nmtn8bzb4.pdf) , compared with a loss of A$7,320,000 in [FY25](https://announcements.asx.com.au/asxpdf/20250820/pdf/06n38d4tccxhy8.pdf) .
-
-Net earnings were A$320,000 higher than in the earlier period, based on rounded reported figures.
-
-Cash stood at AUD 5,786,000 on 30 September 2026. Operations used AUD 3,215,000 over the quarter ending on that date. [Cash figures](https://announcements.asx.com.au/asxpdf/20261013/pdf/0757wycx471znb.pdf)
-
-Operating cash flow excludes financing and investing activities. Later capital raisings or spending may have changed the balance.
+Cash stood at A$5.79m on 30 September 2026. Operations used A$3.22m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261013/pdf/0757wycx471znb.pdf) . That outflow was 55.6% of closing cash. The comparison excludes subsequent funding and changes in spending.
 [PTX company profile →](https://asxbiotech.com/companies/ptx/)

@@ -343,6 +343,6 @@ Professor Bruce Robinson AC Independent Non-Executive Director [Source](https://
 Steven Rubic Independent Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260923/pdf/074dbsypwkvfjb.pdf)
 
 Charlie Taylor Independent Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260923/pdf/074dbsypwkvfjb.pdf)
-[Read the HLS research guide →](https://asxbiotech.com/company-research/hls/)
+[Analysis · What will the pathology business retain from an Agilex sale? →](https://asxbiotech.com/company-research/hls/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/hls/posts/)

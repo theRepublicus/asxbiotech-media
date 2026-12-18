@@ -338,6 +338,6 @@ Trevor Moody Non-Executive Director [Source](https://announcements.asx.com.au/as
 Dr Christopher Nave Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260331/pdf/06xzsykx2k97jf.pdf)
 
 Dr David Steinhaus Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260331/pdf/06xzsykx2k97jf.pdf)
-[Read the EBR research guide →](https://asxbiotech.com/company-research/ebr/)
+[Analysis · What would Medicare coverage mean for WiSE CRT? →](https://asxbiotech.com/company-research/ebr/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/ebr/posts/)

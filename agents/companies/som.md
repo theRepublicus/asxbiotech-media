@@ -250,6 +250,6 @@ Karen Borg CEO and Executive Director [Source](https://announcements.asx.com.au/
 Ben Gisz Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260828/pdf/073cq1hb43450y.pdf)
 
 Michael Gordon Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260828/pdf/073cq1hb43450y.pdf)
-[Read the SOM research guide →](https://asxbiotech.com/company-research/som/)
+[Analysis · Can Connected Care add revenue per oral appliance? →](https://asxbiotech.com/company-research/som/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/som/posts/)

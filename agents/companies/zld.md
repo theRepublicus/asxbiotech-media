@@ -229,6 +229,6 @@ Osagie Imasogie Non-Executive Chair [Source](https://announcements.asx.com.au/as
 Tim Slate Non-Executive Director and Company Secretary [Source](https://announcements.asx.com.au/asxpdf/20250926/pdf/06pqjty14n1jyg.pdf)
 
 Dr Donna Gentile O'Donnell Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20250926/pdf/06pqjty14n1jyg.pdf)
-[Read the ZLD research guide →](https://asxbiotech.com/company-research/zld/)
+[Analysis · What does the director loan cover before the next HOPE 1 decision? →](https://asxbiotech.com/company-research/zld/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/zld/posts/)

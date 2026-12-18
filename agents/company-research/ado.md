@@ -1,32 +1,28 @@
-# ANTEOTECH LTD (ADO) · Programs, milestones and financial results
+# ADO · How much of the grant can support operations?
 
 Canonical source: https://asxbiotech.com/company-research/ado/
 
-[News & analysis](https://asxbiotech.com/news/) / Company research
+[Companies](https://asxbiotech.com/companies/) / Company analysis
 
-## ANTEOTECH LTD (ADO) · Programs, milestones and financial results
+## ADO · How much of the grant can support operations?
 
-Helix data analysis · 18 December 2026
+ANTEOTECH LTD · Helix data · 18 December 2026
 
-ANTEOTECH LTD (ADO) reports on Life sciences supply agreement. One milestone to watch is ARENA grant milestone deadline (13 May 2027).
+Match the ARENA milestone to its payment conditions and any spending requirement. The grant headline can overstate cash available for the separate life sciences supply business.
 
-### What the company is working on
+### Evidence to follow
 
-Life sciences supply agreement · Commercial supply [Source](https://announcements.asx.com.au/asxpdf/20261029/pdf/075ygxcfsq6v10.pdf)
+Life sciences supply agreement · Commercial supply. [Program source](https://announcements.asx.com.au/asxpdf/20261029/pdf/075ygxcfsq6v10.pdf)
 
-### Milestones to follow
+Company target · 13 May 2027
 
-13 May 2027 · ARENA grant milestone deadline. Company target in the [29 October 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261029/pdf/075ygxcfsq6v10.pdf) .
+ARENA grant milestone deadline. [29 October 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261029/pdf/075ygxcfsq6v10.pdf)
 
-These windows reflect the cited disclosures. Check for a later announcement confirming completion or revising timing.
+### The loss narrowed by A$1.38m despite lower revenue
 
-### How the annual result changed
+Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/ADO/key-statistics) and [FY26](https://asx.api.markitdigital.com/asx-research/1.0/companies/ADO/key-statistics) , revenue fell from A$1.03m to A$530,790. The net result moved from a loss of A$6.76m to a loss of A$5.38m.
 
-ANTEOTECH LTD recorded a loss of A$5,375,650 in [FY26](https://asx.api.markitdigital.com/asx-research/1.0/companies/ADO/key-statistics) , compared with a loss of A$6,759,140 in [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/ADO/key-statistics) .
+### Operating cash flow
 
-Net earnings were A$1,383,490 higher than in the earlier period, based on rounded reported figures.
-
-Cash stood at AUD 10,997,000 on 30 September 2026. Operations used AUD 28,000 over the quarter ending on that date. [Cash figures](https://announcements.asx.com.au/asxpdf/20261029/pdf/075ygxcfsq6v10.pdf)
-
-Operating cash flow excludes financing and investing activities. Later capital raisings or spending may have changed the balance.
-[ADO company profile →](https://asxbiotech.com/companies/ado/)
+Cash stood at A$11.00m on 30 September 2026. Operations used A$28,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261029/pdf/075ygxcfsq6v10.pdf) . That outflow was 0.3% of closing cash. The comparison excludes subsequent funding and changes in spending.
+Historical cash figures. Check more recent filings before assessing current liquidity. [ADO company profile →](https://asxbiotech.com/companies/ado/)

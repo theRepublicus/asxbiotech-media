@@ -1,30 +1,28 @@
-# CHIMERIC THERAPEUTICS LIMITED (CHM) · Programs, milestones and financial results
+# CHM · What can follow-up add to the CDH17 results?
 
 Canonical source: https://asxbiotech.com/company-research/chm/
 
-[News & analysis](https://asxbiotech.com/news/) / Company research
+[Companies](https://asxbiotech.com/companies/) / Company analysis
 
-## CHIMERIC THERAPEUTICS LIMITED (CHM) · Programs, milestones and financial results
+## CHM · What can follow-up add to the CDH17 results?
 
-Helix data analysis · 18 December 2026
+CHIMERIC THERAPEUTICS LIMITED · Helix data · 18 December 2026
 
-CHIMERIC THERAPEUTICS LIMITED (CHM) reports on CHM CDH17. One development to follow is Follow-up for remaining participants after the safety review. Timing remains unconfirmed.
+Check the number of participants still under observation and time since treatment. A response rate calculated from a smaller group can obscure what happened to the original cohort.
 
-### What the company is working on
+### Evidence to follow
 
-CHM CDH17 · Phase 1/2 enrolment and dosing stopped [Source](https://announcements.asx.com.au/asxpdf/20261029/pdf/075zjdwmbptf4p.pdf)
+CHM CDH17 · Phase 1/2 enrolment and dosing stopped. [Program source](https://announcements.asx.com.au/asxpdf/20261029/pdf/075zjdwmbptf4p.pdf)
 
-### Milestones to follow
+Timing unconfirmed
 
-Follow-up for remaining participants after the safety review. The [29 October 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261029/pdf/075zjdwmbptf4p.pdf) is the reference point for a future update.
+Follow-up for remaining participants after the safety review. [29 October 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261029/pdf/075zjdwmbptf4p.pdf)
 
-### How the annual result changed
+### The loss widened by A$8.38m
 
-CHIMERIC THERAPEUTICS LIMITED recorded a loss of A$18,809,510 in [FY26](https://asx.api.markitdigital.com/asx-research/1.0/companies/CHM/key-statistics) , compared with a loss of A$10,430,420 in [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/CHM/key-statistics) .
+Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/CHM/key-statistics) and [FY26](https://asx.api.markitdigital.com/asx-research/1.0/companies/CHM/key-statistics) , revenue fell from A$3.97m to A$0. The net result moved from a loss of A$10.43m to a loss of A$18.81m.
 
-Net earnings were A$8,379,090 lower than in the earlier period, based on rounded reported figures.
+### What moved the cash balance?
 
-Cash stood at AUD 1,347,000 on 30 September 2026. Operations used AUD 1,683,000 over the quarter ending on that date. [Cash figures](https://announcements.asx.com.au/asxpdf/20261029/pdf/075zjdwmbptf4p.pdf)
-
-Operating cash flow excludes financing and investing activities. Later capital raisings or spending may have changed the balance.
+Cash stood at A$1.35m on 30 September 2026. Operations used A$1.68m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261029/pdf/075zjdwmbptf4p.pdf) . Compared with [30 June 2026](https://announcements.asx.com.au/asxpdf/20260731/pdf/072974n6yvtcf1.pdf) , cash rose by A$547,000. That left A$2.23m more cash than operating flows alone explain. Check investing, financing and exchange movements in the cash flow statement.
 [CHM company profile →](https://asxbiotech.com/companies/chm/)

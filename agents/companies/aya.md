@@ -266,6 +266,6 @@ Dr Jacque Sokolov Non-Executive Director; Chairman of Artrya USA [Source](https:
 Dr Jeff Le Benger Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260819/pdf/072xx98g3ndqfg.pdf)
 
 Helen Kurincic Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260820/pdf/072ytvg1tbvzws.pdf)
-[Read the AYA research guide →](https://asxbiotech.com/company-research/aya/)
+[Analysis · How much cash comes from Salix customers? →](https://asxbiotech.com/company-research/aya/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/aya/posts/)

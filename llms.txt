@@ -13,7 +13,6 @@ Cite the canonical web page and check the linked filings. Preserve reporting dat
 - [ASX biotech cash runway tracker | Quarterly cash burn](https://asxbiotech.com/agents/cash-runway.md)
 - [ASX biotech clinical calendar](https://asxbiotech.com/agents/clinical-calendar.md)
 - [ASX biotech companies](https://asxbiotech.com/agents/companies.md)
-- [Company research](https://asxbiotech.com/agents/company-research.md)
 - [ASX biotech filing search](https://asxbiotech.com/agents/filings.md)
 - [ASX biotech management guidance](https://asxbiotech.com/agents/guidance-tracker.md)
 - [ASX biotech investor theses](https://asxbiotech.com/agents/investor-theses.md)

@@ -254,6 +254,6 @@ Marcus Hughes Non-Executive Director [Source](https://announcements.asx.com.au/a
 Dr Katie MacFarlane Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260825/pdf/07364449qmqfb2.pdf)
 
 Dr Ross Murdoch Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20261130/pdf/0777rrtjz5q678.pdf)
-[Read the NUZ research guide →](https://asxbiotech.com/company-research/nuz/)
+[Analysis · What does expanded access add to the NUZ-001 evidence? →](https://asxbiotech.com/company-research/nuz/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/nuz/posts/)

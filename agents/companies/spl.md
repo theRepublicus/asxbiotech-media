@@ -278,6 +278,6 @@ Rob Thomas AO Non-Executive Director (Chair from June 2014 to the 6 Nov 2026 AGM
 Lynda Cheng Non-Executive Director; Chair of Remuneration and Nomination [Source](https://announcements.asx.com.au/asxpdf/20260826/pdf/0737ntwn1x01cl.pdf)
 
 Dr Jeff Davies Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20261022/pdf/075mv851xvnbjm.pdf)
-[Read the SPL research guide →](https://asxbiotech.com/company-research/spl/)
+[Analysis · What can early DEP HER2-Lu imaging establish? →](https://asxbiotech.com/company-research/spl/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/spl/posts/)

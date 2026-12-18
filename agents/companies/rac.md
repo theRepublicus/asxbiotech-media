@@ -320,6 +320,6 @@ Dr Daniel Tillett Executive Chair [Source](https://announcements.asx.com.au/asxp
 Christopher Ntoumenopoulos Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20261216/pdf/077wt17xfw9k90.pdf)
 
 Dr David Fox Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20261216/pdf/077wt17xfw9k90.pdf)
-[Read the RAC research guide →](https://asxbiotech.com/company-research/rac/) [Racura opens three more Australian sites for its HARNESS-1 lung cancer trial →](https://asxbiotech.com/news/rac-03180357/)
+[Analysis · Are HARNESS-1 site openings translating into enrolment? →](https://asxbiotech.com/company-research/rac/) [Racura opens three more Australian sites for its HARNESS-1 lung cancer trial →](https://asxbiotech.com/news/rac-03180357/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/rac/posts/)

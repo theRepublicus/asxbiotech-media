@@ -176,6 +176,6 @@ Dr Kilian Kelly Non Exec. Director [Source](https://asx.api.markitdigital.com/as
 Mr Geoffrey Pocock Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/CYP/about)
 
 Ms Janine Rolfe Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/CYP/about)
-[Read the CYP research guide →](https://asxbiotech.com/company-research/cyp/)
+[Analysis · What would a Cymerus deal leave with shareholders? →](https://asxbiotech.com/company-research/cyp/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

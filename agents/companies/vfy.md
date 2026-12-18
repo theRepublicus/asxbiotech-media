@@ -238,6 +238,6 @@ Dr Jeannette Joughin Independent Non-Executive Director [Source](https://announc
 Vaughan Webber Independent Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260804/pdf/072d7f66vqpz6z.pdf)
 
 Kate Munnings Non-Executive Director (CEO until 1 Sep 2025) [Source](https://announcements.asx.com.au/asxpdf/20260804/pdf/072d7f66vqpz6z.pdf)
-[Read the VFY research guide →](https://asxbiotech.com/company-research/vfy/)
+[Analysis · When can the Guardion system begin generating service income? →](https://asxbiotech.com/company-research/vfy/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/vfy/posts/)

@@ -1,38 +1,28 @@
-# Echo IQ (EIQ) · Programs, milestones and financial results
+# EIQ · Will EchoSolv change care after a positive scan?
 
 Canonical source: https://asxbiotech.com/company-research/eiq/
 
-[News & analysis](https://asxbiotech.com/news/) / Company research
+[Companies](https://asxbiotech.com/companies/) / Company analysis
 
-## Echo IQ (EIQ) · Programs, milestones and financial results
+## EIQ · Will EchoSolv change care after a positive scan?
 
-Helix data analysis · 18 December 2026
+Echo IQ · Helix data · 18 December 2026
 
-Echo IQ (EIQ) reports on EchoSolv AS (aortic stenosis detection). One milestone to watch is US health outcomes study commences (2027).
+Look for the share of flagged patients who receive a confirmatory assessment or a treatment referral. Detection accuracy alone cannot show whether a health system acts on the result.
 
-### What the company is working on
+### Evidence to follow
 
-EchoSolv AS (aortic stenosis detection) · Marketed (FDA 510(k) cleared 4 Oct 2024, early sales) [Source](https://announcements.asx.com.au/asxpdf/20261026/pdf/075rh4w2nf0yd9.pdf)
+EchoSolv AS (aortic stenosis detection) · Marketed (FDA 510(k) cleared 4 Oct 2024, early sales). [Program source](https://announcements.asx.com.au/asxpdf/20261026/pdf/075rh4w2nf0yd9.pdf)
 
-EchoSolv HF (heart failure detection) · Refused by FDA: not substantially equivalent (8 Sep 2026); appeal upheld that decision (19 Nov 2026) [Source](https://announcements.asx.com.au/asxpdf/20261119/pdf/076t59sgfhknm0.pdf)
+Company guidance · 2027
 
-Pro Medicus reseller and investment framework · Agreed, not completed (note and option agreements signed 17 Aug 2026; reseller agreement pending) [Source](https://announcements.asx.com.au/asxpdf/20261026/pdf/075rh4w2nf0yd9.pdf)
+US health outcomes study commences. [17 November 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261117/pdf/076pm3hfd64dgd.pdf)
 
-Next products and data (cardio-oncology risk, Advara dataset) · Research [Source](https://announcements.asx.com.au/asxpdf/20260702/pdf/0718pfhhpkjf5x.pdf)
+### The loss widened by A$5.31m
 
-### Milestones to follow
+Between [FY25](https://announcements.asx.com.au/asxpdf/20250925/pdf/06ppktqtnjn7n0.pdf) and [FY26](https://announcements.asx.com.au/asxpdf/20260828/pdf/073dq389ky31nj.pdf) , revenue fell from A$100,000 to A$90,000. The net result moved from a loss of A$13.26m to a loss of A$18.57m.
 
-2027 · US health outcomes study commences. Company guidance in the [17 November 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261117/pdf/076pm3hfd64dgd.pdf) .
+### What moved the cash balance?
 
-These windows reflect the cited disclosures. Check for a later announcement confirming completion or revising timing.
-
-### How the annual result changed
-
-Echo IQ recorded a loss of A$18,570,000 in [FY26](https://announcements.asx.com.au/asxpdf/20260828/pdf/073dq389ky31nj.pdf) , compared with a loss of A$13,260,000 in [FY25](https://announcements.asx.com.au/asxpdf/20250925/pdf/06ppktqtnjn7n0.pdf) .
-
-Net earnings were A$5,310,000 lower than in the earlier period, based on rounded reported figures.
-
-Cash stood at AUD 107,784,000 on 30 September 2026. Operations used AUD 5,876,000 over the quarter ending on that date. [Cash figures](https://announcements.asx.com.au/asxpdf/20261026/pdf/075rh4w2nf0yd9.pdf)
-
-Operating cash flow excludes financing and investing activities. Later capital raisings or spending may have changed the balance.
+Cash stood at A$107.78m on 30 September 2026. Operations used A$5.88m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261026/pdf/075rh4w2nf0yd9.pdf) . Compared with [30 June 2026](https://announcements.asx.com.au/asxpdf/20260727/pdf/0722n2d14bmv01.pdf) , cash rose by A$99.07m. That left A$104.95m more cash than operating flows alone explain. Check investing, financing and exchange movements in the cash flow statement.
 [EIQ company profile →](https://asxbiotech.com/companies/eiq/)

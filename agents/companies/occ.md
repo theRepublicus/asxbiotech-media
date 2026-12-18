@@ -248,6 +248,6 @@ Professor Fiona Wood AM Independent Non-Executive Director [Source](https://anno
 Dr Ravi Thadhani Lead Independent Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260831/pdf/073hvbb3v25dgw.pdf)
 
 Michael McNulty Independent Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20261113/pdf/076kb2njvvk2tv.pdf)
-[Read the OCC research guide →](https://asxbiotech.com/company-research/occ/)
+[Analysis · Which US opportunities could add to Remplir sales? →](https://asxbiotech.com/company-research/occ/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/occ/posts/)

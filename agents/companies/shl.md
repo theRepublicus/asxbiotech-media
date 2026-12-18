@@ -273,6 +273,6 @@ Neville Mitchell Non-Executive Director; Chair of Audit Committee [Source](https
 Nicola Wakefield Evans Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260924/pdf/074h4h6f94xv23.pdf)
 
 Kate Spargo Non-Executive Director; Chair of Remuneration and Nomination Committee [Source](https://announcements.asx.com.au/asxpdf/20260924/pdf/074h4h6f94xv23.pdf)
-[Read the SHL research guide →](https://asxbiotech.com/company-research/shl/)
+[Analysis · How much German pathology growth is organic? →](https://asxbiotech.com/company-research/shl/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/shl/posts/)

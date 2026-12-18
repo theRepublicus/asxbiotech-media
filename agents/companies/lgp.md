@@ -162,6 +162,6 @@ Mr Thomas Huppert Non Exec. Director [Source](https://asx.api.markitdigital.com/
 Mr Michael David Lynch-Bell Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/LGP/about)
 
 Mr Seth Yakatan Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/LGP/about)
-[Read the LGP research guide →](https://asxbiotech.com/company-research/lgp/)
+[Analysis · Are higher production volumes turning into customer payments? →](https://asxbiotech.com/company-research/lgp/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

@@ -166,6 +166,6 @@ Mr Peter Giannopoulos CEO, Executive Director [Source](https://asx.api.markitdig
 Ms Zoe Hutchings Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/EPN/about)
 
 Mr Daniel Kaplon CFO [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/EPN/about)
-[Read the EPN research guide →](https://asxbiotech.com/company-research/epn/)
+[Analysis · Can new dosage forms raise factory utilisation? →](https://asxbiotech.com/company-research/epn/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

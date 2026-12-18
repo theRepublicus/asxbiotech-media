@@ -227,6 +227,6 @@ Jason Hine Executive Director and Chief Operating Officer [Source](https://annou
 Edward (Ed) Myer Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260914/pdf/0741ntd60lrbj8.pdf)
 
 Angus Walker Alternate Director to Edward Myer [Source](https://announcements.asx.com.au/asxpdf/20260915/pdf/07434v6d4xqvnl.pdf)
-[Read the BLS research guide →](https://asxbiotech.com/company-research/bls/)
+[Analysis · When can the Scottish facility contribute revenue? →](https://asxbiotech.com/company-research/bls/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/bls/posts/)

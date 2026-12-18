@@ -1,36 +1,28 @@
-# Medical Developments International (MVP) · Programs, milestones and financial results
+# MVP · Where can a new chief executive change Penthrox economics?
 
 Canonical source: https://asxbiotech.com/company-research/mvp/
 
-[News & analysis](https://asxbiotech.com/news/) / Company research
+[Companies](https://asxbiotech.com/companies/) / Company analysis
 
-## Medical Developments International (MVP) · Programs, milestones and financial results
+## MVP · Where can a new chief executive change Penthrox economics?
 
-Helix data analysis · 18 December 2026
+Medical Developments International · Helix data · 18 December 2026
 
-Medical Developments International (MVP) reports on Penthrox (methoxyflurane) in Australia. One development to follow is Permanent CEO appointment. Timing remains unconfirmed.
+Compare the volume sold through distributors with the cash retained after production and selling costs. A management appointment alone leaves the commercial trajectory unchanged.
 
-### What the company is working on
+### Evidence to follow
 
-Penthrox (methoxyflurane) in Australia · Approved [Source](https://announcements.asx.com.au/asxpdf/20260820/pdf/072z87d447nxgk.pdf)
+Penthrox (methoxyflurane) in Australia · Approved. [Program source](https://announcements.asx.com.au/asxpdf/20260820/pdf/072z87d447nxgk.pdf)
 
-Penthrox in Europe and rest of world (partners) · Approved [Source](https://announcements.asx.com.au/asxpdf/20261015/pdf/075c18hbq35tns.pdf)
+Timing unconfirmed
 
-Pain Management segment total · Approved [Source](https://announcements.asx.com.au/asxpdf/20261009/pdf/07545f2hgvqvhn.pdf)
+Permanent CEO appointment. [15 October 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261015/pdf/075c0sg2xgqhn4.pdf)
 
-Respiratory devices · Commercial [Source](https://announcements.asx.com.au/asxpdf/20261009/pdf/07545f2hgvqvhn.pdf)
+### Net earnings rose by A$540,000
 
-### Milestones to follow
+Between [FY25](https://announcements.asx.com.au/asxpdf/20250821/pdf/06n4bv2fhnmq47.pdf) and [FY26](https://announcements.asx.com.au/asxpdf/20260820/pdf/072z7yqt0gjcly.pdf) , revenue rose from A$39.06m to A$42.57m. The net result moved from a profit of A$90,000 to a profit of A$630,000.
 
-Permanent CEO appointment. The [15 October 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261015/pdf/075c0sg2xgqhn4.pdf) is the reference point for a future update.
+### Operating cash flow
 
-### How the annual result changed
-
-Medical Developments International recorded a profit of A$630,000 in [FY26](https://announcements.asx.com.au/asxpdf/20260820/pdf/072z7yqt0gjcly.pdf) , compared with a profit of A$90,000 in [FY25](https://announcements.asx.com.au/asxpdf/20250821/pdf/06n4bv2fhnmq47.pdf) .
-
-Net earnings were A$540,000 higher than in the earlier period, based on rounded reported figures.
-
-Cash stood at AUD 20,599,000 on 30 September 2026. Operations used AUD 329,000 over the quarter ending on that date. [Cash figures](https://announcements.asx.com.au/asxpdf/20261015/pdf/075c18hbq35tns.pdf)
-
-Operating cash flow excludes financing and investing activities. Later capital raisings or spending may have changed the balance.
+Cash stood at A$20.60m on 30 September 2026. Operations used A$329,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261015/pdf/075c18hbq35tns.pdf) . That outflow was 1.6% of closing cash. The comparison excludes subsequent funding and changes in spending.
 [MVP company profile →](https://asxbiotech.com/companies/mvp/)

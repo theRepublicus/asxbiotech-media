@@ -1,30 +1,28 @@
-# NEXALIS THERAPEUTICS LTD (NX1) · Programs, milestones and financial results
+# NX1 · What obligations remain after IRX-616a close-out?
 
 Canonical source: https://asxbiotech.com/company-research/nx1/
 
-[News & analysis](https://asxbiotech.com/news/) / Company research
+[Companies](https://asxbiotech.com/companies/) / Company analysis
 
-## NEXALIS THERAPEUTICS LTD (NX1) · Programs, milestones and financial results
+## NX1 · What obligations remain after IRX-616a close-out?
 
-Helix data analysis · 18 December 2026
+NEXALIS THERAPEUTICS LTD · Helix data · 18 December 2026
 
-NEXALIS THERAPEUTICS LTD (NX1) reports on IRX-616a for panic disorder. One development to follow is IRX-616a close-out. Timing remains unconfirmed.
+Check for final research invoices and any continuing commitments before estimating future spending. Costs recorded during close-out may be a poor guide to the following year.
 
-### What the company is working on
+### Evidence to follow
 
-IRX-616a for panic disorder · Close-out [Source](https://announcements.asx.com.au/asxpdf/20261214/pdf/077syn8kpq930m.pdf)
+IRX-616a for panic disorder · Close-out. [Program source](https://announcements.asx.com.au/asxpdf/20261214/pdf/077syn8kpq930m.pdf)
 
-### Milestones to follow
+Timing unconfirmed
 
-IRX-616a close-out. The [14 December 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261214/pdf/077syn8kpq930m.pdf) is the reference point for a future update.
+IRX-616a close-out. [14 December 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261214/pdf/077syn8kpq930m.pdf)
 
-### How the annual result changed
+### The loss widened by A$409,410 despite higher revenue
 
-NEXALIS THERAPEUTICS LTD recorded a loss of A$1,618,780 in [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/NX1/key-statistics) , compared with a loss of A$1,209,370 in [FY24](https://asx.api.markitdigital.com/asx-research/1.0/companies/NX1/key-statistics) .
+Between [FY24](https://asx.api.markitdigital.com/asx-research/1.0/companies/NX1/key-statistics) and [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/NX1/key-statistics) , revenue rose from A$405,460 to A$992,170. The net result moved from a loss of A$1.21m to a loss of A$1.62m.
 
-Net earnings were A$409,410 lower than in the earlier period, based on rounded reported figures.
+### Operating cash flow
 
-Cash stood at AUD 371,000 on 30 September 2026. Operations used AUD 419,000 over the quarter ending on that date. [Cash figures](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760lzwsg44fyd.pdf)
-
-Operating cash flow excludes financing and investing activities. Later capital raisings or spending may have changed the balance.
+Cash stood at A$371,000 on 30 September 2026. Operations used A$419,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760lzwsg44fyd.pdf) . That outflow was 112.9% of closing cash. The comparison excludes subsequent funding and changes in spending.
 [NX1 company profile →](https://asxbiotech.com/companies/nx1/)

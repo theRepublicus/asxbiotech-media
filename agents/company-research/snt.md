@@ -1,36 +1,28 @@
-# SYNTARA LIMITED (SNT) · Programs, milestones and financial results
+# SNT · What remains after the SNT-9465 development decision?
 
 Canonical source: https://asxbiotech.com/company-research/snt/
 
-[News & analysis](https://asxbiotech.com/news/) / Company research
+[Companies](https://asxbiotech.com/companies/) / Company analysis
 
-## SYNTARA LIMITED (SNT) · Programs, milestones and financial results
+## SNT · What remains after the SNT-9465 development decision?
 
-Helix data analysis · 18 December 2026
+SYNTARA LIMITED · Helix data · 18 December 2026
 
-SYNTARA LIMITED (SNT) reports on SNT-9465 for skin scarring. One milestone to watch is MESSAGE preliminary results (H1 2027).
+Compare the MESSAGE results with the scope of the discontinued work. Publication of study data can still inform the science without implying that company-funded development has restarted.
 
-### What the company is working on
+### Evidence to follow
 
-SNT-9465 for skin scarring · Development discontinued [Source](https://announcements.asx.com.au/asxpdf/20261216/pdf/077x3k8s3tsv4v.pdf)
+SNT-9465 for skin scarring · Development discontinued. [Program source](https://announcements.asx.com.au/asxpdf/20261216/pdf/077x3k8s3tsv4v.pdf)
 
-Amsulostat for myelofibrosis · Phase 1/2a analyses [Source](https://announcements.asx.com.au/asxpdf/20261211/pdf/077rhs898cchqz.pdf)
+Company target · H1 2027
 
-Amsulostat in the MESSAGE study · Dose escalation [Source](https://announcements.asx.com.au/asxpdf/20261030/pdf/0761jc4fjg32wz.pdf)
+MESSAGE preliminary results. [30 October 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261030/pdf/0761jc4fjg32wz.pdf)
 
-### Milestones to follow
+### The loss widened by A$1.08m
 
-H1 2027 · MESSAGE preliminary results. Company target in the [30 October 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261030/pdf/0761jc4fjg32wz.pdf) .
+Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/SNT/key-statistics) and [FY26](https://asx.api.markitdigital.com/asx-research/1.0/companies/SNT/key-statistics) , revenue fell from A$7.63m to A$7.03m. The net result moved from a loss of A$7.92m to a loss of A$9.00m.
 
-These windows reflect the cited disclosures. Check for a later announcement confirming completion or revising timing.
+### Operating cash flow
 
-### How the annual result changed
-
-SYNTARA LIMITED recorded a loss of A$8,995,000 in [FY26](https://asx.api.markitdigital.com/asx-research/1.0/companies/SNT/key-statistics) , compared with a loss of A$7,919,000 in [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/SNT/key-statistics) .
-
-Net earnings were A$1,076,000 lower than in the earlier period, based on rounded reported figures.
-
-Cash stood at AUD 14,060,000 on 30 September 2026. Operations generated AUD 649,000 over the quarter ending on that date. [Cash figures](https://announcements.asx.com.au/asxpdf/20261030/pdf/0761jc4fjg32wz.pdf)
-
-Operating cash flow excludes financing and investing activities. Later capital raisings or spending may have changed the balance.
+Cash stood at A$14.06m on 30 September 2026. Operations generated A$649,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261030/pdf/0761jc4fjg32wz.pdf) . Check customer receipts and working capital movements before treating that inflow as recurring.
 [SNT company profile →](https://asxbiotech.com/companies/snt/)

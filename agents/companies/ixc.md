@@ -172,6 +172,6 @@ Mr David Wheeler Director [Source](https://asx.api.markitdigital.com/asx-researc
 Mr Warren Harding Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/IXC/about)
 
 Mr Simon Owen Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/IXC/about)
-[Read the IXC research guide →](https://asxbiotech.com/company-research/ixc/)
+[Analysis · How could a transaction change funding for REVIVE? →](https://asxbiotech.com/company-research/ixc/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

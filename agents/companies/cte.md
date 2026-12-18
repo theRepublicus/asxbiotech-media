@@ -195,6 +195,6 @@ Mark Kerr Non-Executive Chairman [Source](https://announcements.asx.com.au/asxpd
 Andrew Kerr Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260818/pdf/072wmkgb771rxl.pdf)
 
 Scott Thomas Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260818/pdf/072wmkgb771rxl.pdf)
-[Read the CTE research guide →](https://asxbiotech.com/company-research/cte/)
+[Analysis · Can Auburn earn enough to absorb its fixed costs? →](https://asxbiotech.com/company-research/cte/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/cte/posts/)

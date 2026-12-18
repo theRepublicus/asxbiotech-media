@@ -173,6 +173,6 @@ Ms Merrill Gray Managing Director [Source](https://asx.api.markitdigital.com/asx
 Dr Geoffrey Cumming Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/ADO/about)
 
 Mr Luke Oxenham CFO [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/ADO/about)
-[Read the ADO research guide →](https://asxbiotech.com/company-research/ado/)
+[Analysis · How much of the grant can support operations? →](https://asxbiotech.com/company-research/ado/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

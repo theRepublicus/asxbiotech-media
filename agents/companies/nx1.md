@@ -174,6 +174,6 @@ Mr Niv Dagan Non Exec. Chair [Source](https://asx.api.markitdigital.com/asx-rese
 Mr Darryl Davies CEO, Executive Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/NX1/about)
 
 Mr James Barrie Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/NX1/about)
-[Read the NX1 research guide →](https://asxbiotech.com/company-research/nx1/)
+[Analysis · What obligations remain after IRX-616a close-out? →](https://asxbiotech.com/company-research/nx1/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

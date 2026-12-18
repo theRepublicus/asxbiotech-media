@@ -182,6 +182,6 @@ Dr Ross Murdoch Non Exec. Director [Source](https://asx.api.markitdigital.com/as
 Dr Roksan Libinaki Chief Op. Officer [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/AVE/about)
 
 Mr Subaraj Subramaniam CFO [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/AVE/about)
-[Read the AVE research guide →](https://asxbiotech.com/company-research/ave/)
+[Analysis · Are new insomnia study sites bringing in patients? →](https://asxbiotech.com/company-research/ave/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

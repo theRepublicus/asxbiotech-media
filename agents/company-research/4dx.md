@@ -1,38 +1,28 @@
-# 4DMedical (4DX) · Programs, milestones and financial results
+# 4DX · When does a CT:VQ agreement become recurring revenue?
 
 Canonical source: https://asxbiotech.com/company-research/4dx/
 
-[News & analysis](https://asxbiotech.com/news/) / Company research
+[Companies](https://asxbiotech.com/companies/) / Company analysis
 
-## 4DMedical (4DX) · Programs, milestones and financial results
+## 4DX · When does a CT:VQ agreement become recurring revenue?
 
-Helix data analysis · 18 December 2026
+4DMedical · Helix data · 18 December 2026
 
-4DMedical (4DX) reports on CT:VQ (non-contrast CT ventilation-perfusion imaging). One milestone to watch is Stanford Medicine software agreement term ends (12-month renewal through July 2027) (July 2027).
+Separate the contract term from the number of scans that attract a fee. A minimum payment would make revenue less sensitive to how quickly clinicians adopt the software.
 
-### What the company is working on
+### Evidence to follow
 
-CT:VQ (non-contrast CT ventilation-perfusion imaging) · Marketed (FDA cleared 1 Sep 2025; EU, UK, Canada, NZ, Australia authorised) [Source](https://announcements.asx.com.au/asxpdf/20261028/pdf/075wjmryq5ykxd.pdf)
+CT:VQ (non-contrast CT ventilation-perfusion imaging) · Marketed (FDA cleared 1 Sep 2025; EU, UK, Canada, NZ, Australia authorised). [Program source](https://announcements.asx.com.au/asxpdf/20261028/pdf/075wjmryq5ykxd.pdf)
 
-Platform software (XV LVAS, LDAi, IQ-UIP, LDAf) · Marketed [Source](https://announcements.asx.com.au/asxpdf/20261028/pdf/075wjmryq5ykxd.pdf)
+Company milestone · July 2027
 
-contextflow (Europe lung cancer screening AI) · Marketed (CE marked) [Source](https://announcements.asx.com.au/asxpdf/20261028/pdf/075wjmryq5ykxd.pdf)
+Stanford Medicine software agreement term ends (12-month renewal through July 2027). [28 October 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261028/pdf/075wjmryq5ykxd.pdf)
 
-### Milestones to follow
+### The loss widened by A$174.37m despite higher revenue
 
-July 2027 · Stanford Medicine software agreement term ends (12-month renewal through July 2027). Company milestone in the [28 October 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261028/pdf/075wjmryq5ykxd.pdf) .
+Between [FY25](https://announcements.asx.com.au/asxpdf/20250829/pdf/06nkpp7r481htd.pdf) and [FY26](https://announcements.asx.com.au/asxpdf/20260828/pdf/073dcf9bctj8xq.pdf) , revenue rose from A$5.85m to A$7.06m. The net result moved from a loss of A$30.07m to a loss of A$204.44m.
 
-CY2027 · CLEAR study readout. Company target in the [28 October 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261028/pdf/075wjmryq5ykxd.pdf) .
+### What moved the cash balance?
 
-These windows reflect the cited disclosures. Check for a later announcement confirming completion or revising timing.
-
-### How the annual result changed
-
-4DMedical recorded a loss of A$204,440,000 in [FY26](https://announcements.asx.com.au/asxpdf/20260828/pdf/073dcf9bctj8xq.pdf) , compared with a loss of A$30,070,000 in [FY25](https://announcements.asx.com.au/asxpdf/20250829/pdf/06nkpp7r481htd.pdf) .
-
-Net earnings were A$174,370,000 lower than in the earlier period, based on rounded reported figures.
-
-Cash stood at AUD 242,763,000 on 30 September 2026. Operations used AUD 15,174,000 over the quarter ending on that date. [Cash figures](https://announcements.asx.com.au/asxpdf/20261028/pdf/075wjmryq5ykxd.pdf)
-
-Operating cash flow excludes financing and investing activities. Later capital raisings or spending may have changed the balance.
+Cash stood at A$242.76m on 30 September 2026. Operations used A$15.17m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261028/pdf/075wjmryq5ykxd.pdf) . Compared with [30 June 2026](https://announcements.asx.com.au/asxpdf/20260731/pdf/0728mtlwfrq57v.pdf) , cash fell by A$35.19m. That left A$20.02m less cash than operating flows alone explain. Check investing, financing and exchange movements in the cash flow statement.
 [4DX company profile →](https://asxbiotech.com/companies/4dx/)

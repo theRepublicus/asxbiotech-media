@@ -161,6 +161,6 @@ Prof. Shekhar Kumta Non Exec. Director [Source](https://asx.api.markitdigital.co
 Ms Martina Mariano Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/NXN/about)
 
 Mr Grant Pestell Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/NXN/about)
-[Read the NXN research guide →](https://asxbiotech.com/company-research/nxn/)
+[Analysis · What would move StrepSure from preparation to US review? →](https://asxbiotech.com/company-research/nxn/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

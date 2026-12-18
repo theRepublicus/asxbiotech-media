@@ -182,6 +182,6 @@ Mr Michael James Medway Non Exec. Director [Source](https://asx.api.markitdigita
 Dr Michael Joseph Thurn Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/BIT/about)
 
 Mr Graeme David Wald Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/BIT/about)
-[Read the BIT research guide →](https://asxbiotech.com/company-research/bit/)
+[Analysis · How could EMA advice change the SedRx study budget? →](https://asxbiotech.com/company-research/bit/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

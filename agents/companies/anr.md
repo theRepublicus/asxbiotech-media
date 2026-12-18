@@ -164,6 +164,6 @@ Mr John Michailidis Executive Director [Source](https://asx.api.markitdigital.co
 Mr Jonathan William Lindh Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/ANR/about)
 
 Mr Dirk van Dissel Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/ANR/about)
-[Read the ANR research guide →](https://asxbiotech.com/company-research/anr/)
+[Analysis · What would make the obesity program ready for the next stage? →](https://asxbiotech.com/company-research/anr/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

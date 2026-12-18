@@ -178,6 +178,6 @@ Mr David Hainsworth Executive Chair [Source](https://asx.api.markitdigital.com/a
 Mr David Gulland Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/1AI/about)
 
 Mr Troy Valentine Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/1AI/about)
-[Read the 1AI research guide →](https://asxbiotech.com/company-research/1ai/)
+[Analysis · How useful are GapWatch shortage forecasts? →](https://asxbiotech.com/company-research/1ai/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

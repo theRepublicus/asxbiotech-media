@@ -310,6 +310,6 @@ Andrew Lumsden Independent Non-Executive Director [Source](https://announcements
 Dean Phizacklea Independent Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20261126/pdf/0773ysxwh3cr6w.pdf)
 
 Andrew Price Independent Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20261126/pdf/0773z4ys332fxt.pdf)
-[Read the PNV research guide →](https://asxbiotech.com/company-research/pnv/)
+[Analysis · Could UK registration broaden the NovoSorb business? →](https://asxbiotech.com/company-research/pnv/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/pnv/posts/)

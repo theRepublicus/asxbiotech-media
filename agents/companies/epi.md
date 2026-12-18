@@ -236,6 +236,6 @@ Patricia O'Rourke Independent Non-Executive Director [Source](https://announceme
 Donal O'Dwyer Independent Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20261002/pdf/074vx5dfp90jnr.pdf)
 
 Jeffrey Sells Independent Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260820/pdf/072zwjkbffmwh2.pdf)
-[Read the EPI research guide →](https://asxbiotech.com/company-research/epi/)
+[Analysis · How much observation remains after DETECT recruitment? →](https://asxbiotech.com/company-research/epi/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/epi/posts/)

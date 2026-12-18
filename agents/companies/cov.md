@@ -173,6 +173,6 @@ Dr Andrew Stephens Executive Director [Source](https://asx.api.markitdigital.com
 Prof. Tom Jobling Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/COV/about)
 
 Ms Lucinda Nolan Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/COV/about)
-[Read the COV research guide →](https://asxbiotech.com/company-research/cov/)
+[Analysis · What needs to happen before the ovarian test can launch? →](https://asxbiotech.com/company-research/cov/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

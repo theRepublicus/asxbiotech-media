@@ -1,32 +1,28 @@
-# PATRYS LIMITED (PAB) · Programs, milestones and financial results
+# PAB · What should readers look for in the RLS-2202 readout?
 
 Canonical source: https://asxbiotech.com/company-research/pab/
 
-[News & analysis](https://asxbiotech.com/news/) / Company research
+[Companies](https://asxbiotech.com/companies/) / Company analysis
 
-## PATRYS LIMITED (PAB) · Programs, milestones and financial results
+## PAB · What should readers look for in the RLS-2202 readout?
 
-Helix data analysis · 18 December 2026
+PATRYS LIMITED · Helix data · 18 December 2026
 
-PATRYS LIMITED (PAB) reports on RLS-2202. One milestone to watch is RLS-2202 Phase 1a topline results (Q1 2027).
+Check safety and exposure across the reported groups before interpreting any early activity signal. A small Phase 1a study has limited power to establish clinical benefit.
 
-### What the company is working on
+### Evidence to follow
 
-RLS-2202 · Phase 1a dosing completed [Source](https://announcements.asx.com.au/asxpdf/20261217/pdf/077ydk9btnnyx5.pdf)
+RLS-2202 · Phase 1a dosing completed. [Program source](https://announcements.asx.com.au/asxpdf/20261217/pdf/077ydk9btnnyx5.pdf)
 
-### Milestones to follow
+Company target · Q1 2027
 
-Q1 2027 · RLS-2202 Phase 1a topline results. Company target in the [17 December 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261217/pdf/077ydk9btnnyx5.pdf) .
+RLS-2202 Phase 1a topline results. [17 December 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261217/pdf/077ydk9btnnyx5.pdf)
 
-These windows reflect the cited disclosures. Check for a later announcement confirming completion or revising timing.
+### The loss widened by A$402,140
 
-### How the annual result changed
+Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/PAB/key-statistics) and [FY26](https://asx.api.markitdigital.com/asx-research/1.0/companies/PAB/key-statistics) , revenue fell from A$828,540 to A$8,990. The net result moved from a loss of A$3.01m to a loss of A$3.42m.
 
-PATRYS LIMITED recorded a loss of A$3,415,440 in [FY26](https://asx.api.markitdigital.com/asx-research/1.0/companies/PAB/key-statistics) , compared with a loss of A$3,013,300 in [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/PAB/key-statistics) .
+### What moved the cash balance?
 
-Net earnings were A$402,140 lower than in the earlier period, based on rounded reported figures.
-
-Cash stood at AUD 2,233,000 on 30 September 2026. Operations used AUD 1,252,000 over the quarter ending on that date. [Cash figures](https://announcements.asx.com.au/asxpdf/20261029/pdf/075xypmjckm9f1.pdf)
-
-Operating cash flow excludes financing and investing activities. Later capital raisings or spending may have changed the balance.
+Cash stood at A$2.23m on 30 September 2026. Operations used A$1.25m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261029/pdf/075xypmjckm9f1.pdf) . Compared with [30 June 2026](https://announcements.asx.com.au/asxpdf/20260722/pdf/071y9mkclv2cx9.pdf) , cash fell by A$1.13m. That left A$125,000 more cash than operating flows alone explain. Check investing, financing and exchange movements in the cash flow statement.
 [PAB company profile →](https://asxbiotech.com/companies/pab/)

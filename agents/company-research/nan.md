@@ -1,34 +1,28 @@
-# Nanosonics (NAN) · Programs, milestones and financial results
+# NAN · How much can CORIS add to the trophon business?
 
 Canonical source: https://asxbiotech.com/company-research/nan/
 
-[News & analysis](https://asxbiotech.com/news/) / Company research
+[Companies](https://asxbiotech.com/companies/) / Company analysis
 
-## Nanosonics (NAN) · Programs, milestones and financial results
+## NAN · How much can CORIS add to the trophon business?
 
-Helix data analysis · 18 December 2026
+Nanosonics · Helix data · 18 December 2026
 
-Nanosonics (NAN) reports on trophon (trophon3, trophon2 Plus, Nanosonics Connect). One milestone to watch is CORIS US launch (second 510(k) cleared 10 Nov 2026) (Second half of FY27).
+Track initial CORIS placements separately from repeat consumable orders. The existing trophon base can mask the pace at which a new product builds a recurring revenue stream.
 
-### What the company is working on
+### Evidence to follow
 
-trophon (trophon3, trophon2 Plus, Nanosonics Connect) · Marketed [Source](https://announcements.asx.com.au/asxpdf/20260825/pdf/07352xhsphq04j.pdf)
+trophon (trophon3, trophon2 Plus, Nanosonics Connect) · Marketed. [Program source](https://announcements.asx.com.au/asxpdf/20260825/pdf/07352xhsphq04j.pdf)
 
-CORIS System · Approved, launching [Source](https://announcements.asx.com.au/asxpdf/20260825/pdf/0735384ttyf10d.pdf)
+Company milestone · Second half of FY27
 
-### Milestones to follow
+CORIS US launch (second 510(k) cleared 10 Nov 2026). [25 August 2026 disclosure](https://announcements.asx.com.au/asxpdf/20260825/pdf/0735384ttyf10d.pdf)
 
-Second half of FY27 · CORIS US launch (second 510(k) cleared 10 Nov 2026). Company milestone in the [25 August 2026 disclosure](https://announcements.asx.com.au/asxpdf/20260825/pdf/0735384ttyf10d.pdf) .
+### Net earnings fell by A$2.84m despite higher revenue
 
-These windows reflect the cited disclosures. Check for a later announcement confirming completion or revising timing.
+Between [FY25](https://announcements.asx.com.au/asxpdf/20260825/pdf/07352fnd9n2p7s.pdf) and [FY26](https://announcements.asx.com.au/asxpdf/20260825/pdf/07352fnd9n2p7s.pdf) , revenue rose from A$198.63m to A$203.89m. The net result moved from a profit of A$20.68m to a profit of A$17.84m.
 
-### How the annual result changed
+### Operating cash flow
 
-Nanosonics recorded a profit of A$17,840,000 in [FY26](https://announcements.asx.com.au/asxpdf/20260825/pdf/07352fnd9n2p7s.pdf) , compared with a profit of A$20,680,000 in [FY25](https://announcements.asx.com.au/asxpdf/20260825/pdf/07352fnd9n2p7s.pdf) .
-
-Net earnings were A$2,840,000 lower than in the earlier period, based on rounded reported figures.
-
-Cash stood at AUD 155,222,000 on 30 June 2026. Operations generated AUD 22,550,000 over the year ending on that date. [Cash figures](https://stockanalysis.com/quote/asx/NAN/financials/cash-flow-statement/)
-
-Operating cash flow excludes financing and investing activities. Later capital raisings or spending may have changed the balance.
+Cash stood at [A$155.22m](https://stockanalysis.com/quote/asx/NAN/financials/balance-sheet/) on 30 June 2026. Operations generated A$22.55m in the [year to that date](https://stockanalysis.com/quote/asx/NAN/financials/cash-flow-statement/) . Check customer receipts and working capital movements before treating that inflow as recurring.
 [NAN company profile →](https://asxbiotech.com/companies/nan/)

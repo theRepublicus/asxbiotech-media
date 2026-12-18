@@ -234,6 +234,6 @@ Laura McBain Non-Executive Director [Source](https://announcements.asx.com.au/as
 Dr Kevin Shaw Non-Executive Director (ex Capitol Health director) [Source](https://announcements.asx.com.au/asxpdf/20260825/pdf/0735l08x9hs91r.pdf)
 
 Dr Manish Mittal Non-Executive Radiologist Director [Source](https://announcements.asx.com.au/asxpdf/20260825/pdf/0735l08x9hs91r.pdf)
-[Read the IDX research guide →](https://asxbiotech.com/company-research/idx/)
+[Analysis · How much of the imaging cost program reaches cash flow? →](https://asxbiotech.com/company-research/idx/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/idx/posts/)

@@ -1,32 +1,28 @@
-# TISSUE REPAIR LTD (TRP) · Programs, milestones and financial results
+# TRP · Which US pathway applies to the next wound care update?
 
 Canonical source: https://asxbiotech.com/company-research/trp/
 
-[News & analysis](https://asxbiotech.com/news/) / Company research
+[Companies](https://asxbiotech.com/companies/) / Company analysis
 
-## TISSUE REPAIR LTD (TRP) · Programs, milestones and financial results
+## TRP · Which US pathway applies to the next wound care update?
 
-Helix data analysis · 18 December 2026
+TISSUE REPAIR LTD · Helix data · 18 December 2026
 
-TISSUE REPAIR LTD (TRP) reports on Chronic wound program. One milestone to watch is FDA 510(k) submission target (March 2027).
+Check the product and indication named in the 510(k) filing against the Phase 3 program. Progress on a device submission does not automatically resolve the clinical study requirements.
 
-### What the company is working on
+### Evidence to follow
 
-Chronic wound program · US Phase 3 [Source](https://announcements.asx.com.au/asxpdf/20261124/pdf/076zhtcm0mhs1p.pdf)
+Chronic wound program · US Phase 3. [Program source](https://announcements.asx.com.au/asxpdf/20261124/pdf/076zhtcm0mhs1p.pdf)
 
-### Milestones to follow
+Company target · March 2027
 
-March 2027 · FDA 510(k) submission target. Company target in the [24 November 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261124/pdf/076zhtcm0mhs1p.pdf) .
+FDA 510(k) submission target. [24 November 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261124/pdf/076zhtcm0mhs1p.pdf)
 
-These windows reflect the cited disclosures. Check for a later announcement confirming completion or revising timing.
+### The loss widened by A$1.12m despite higher revenue
 
-### How the annual result changed
+Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/TRP/key-statistics) and [FY26](https://asx.api.markitdigital.com/asx-research/1.0/companies/TRP/key-statistics) , revenue rose from A$3.02m to A$3.21m. The net result moved from a loss of A$4.24m to a loss of A$5.36m.
 
-TISSUE REPAIR LTD recorded a loss of A$5,362,030 in [FY26](https://asx.api.markitdigital.com/asx-research/1.0/companies/TRP/key-statistics) , compared with a loss of A$4,238,500 in [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/TRP/key-statistics) .
+### Operating cash flow
 
-Net earnings were A$1,123,530 lower than in the earlier period, based on rounded reported figures.
-
-Cash stood at AUD 4,740,000 on 30 September 2026. Operations used AUD 19,000 over the quarter ending on that date. [Cash figures](https://announcements.asx.com.au/asxpdf/20261029/pdf/075yy2qj2djy0f.pdf)
-
-Operating cash flow excludes financing and investing activities. Later capital raisings or spending may have changed the balance.
-[TRP company profile →](https://asxbiotech.com/companies/trp/)
+Cash stood at A$4.74m on 30 September 2026. Operations used A$19,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261029/pdf/075yy2qj2djy0f.pdf) . That outflow was 0.4% of closing cash. The comparison excludes subsequent funding and changes in spending.
+Historical cash figures. Check more recent filings before assessing current liquidity. [TRP company profile →](https://asxbiotech.com/companies/trp/)

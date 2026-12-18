@@ -518,6 +518,6 @@ Lawrence Gozlan Non-Executive Director [Source](https://announcements.asx.com.au
 Peter Marks Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20261127/pdf/0775g7jxbff2l0.pdf)
 
 Ann Cunningham Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20261127/pdf/0775g7jxbff2l0.pdf)
-[Read the ATH research guide →](https://asxbiotech.com/company-research/ath/)
+[Analysis · When does ATH434 Phase 3 spending become committed? →](https://asxbiotech.com/company-research/ath/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/ath/posts/)

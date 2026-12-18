@@ -184,6 +184,6 @@ Dr Tim Oldham Managing Director [Source](https://asx.api.markitdigital.com/asx-r
 Mrs Michelle Burke Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/1AD/about)
 
 Mr Fadi Diab Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/1AD/about)
-[Read the 1AD research guide →](https://asxbiotech.com/company-research/1ad/)
+[Analysis · What would move EW-001 from manufacturing to the clinic? →](https://asxbiotech.com/company-research/1ad/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

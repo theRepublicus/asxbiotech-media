@@ -1,36 +1,28 @@
-# Integral Diagnostics (IDX) · Programs, milestones and financial results
+# IDX · How much of the imaging cost program reaches cash flow?
 
 Canonical source: https://asxbiotech.com/company-research/idx/
 
-[News & analysis](https://asxbiotech.com/news/) / Company research
+[Companies](https://asxbiotech.com/companies/) / Company analysis
 
-## Integral Diagnostics (IDX) · Programs, milestones and financial results
+## IDX · How much of the imaging cost program reaches cash flow?
 
-Helix data analysis · 18 December 2026
+Integral Diagnostics · Helix data · 18 December 2026
 
-Integral Diagnostics (IDX) reports on Australian imaging clinics and hospital contracts. One milestone to watch is 1H FY27 result, with cost initiatives quantified (February 2027 company timetable).
+Separate the annualised savings estimate from savings achieved during the half. Implementation costs and changes in scan volumes can obscure the underlying result.
 
-### What the company is working on
+### Evidence to follow
 
-Australian imaging clinics and hospital contracts · Marketed [Source](https://announcements.asx.com.au/asxpdf/20260825/pdf/0735l08x9hs91r.pdf)
+Australian imaging clinics and hospital contracts · Marketed. [Program source](https://announcements.asx.com.au/asxpdf/20260825/pdf/0735l08x9hs91r.pdf)
 
-New Zealand imaging · Marketed [Source](https://announcements.asx.com.au/asxpdf/20260825/pdf/0735lc0gd99npr.pdf)
+Company milestone · February 2027 company timetable
 
-Teleradiology · Marketed [Source](https://announcements.asx.com.au/asxpdf/20261029/pdf/075yl8p42r9m41.pdf)
+1H FY27 result, with cost initiatives quantified. [29 October 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261029/pdf/075yl8p42r9m41.pdf)
 
-### Milestones to follow
+### Net earnings rose by A$17.20m
 
-February 2027 company timetable · 1H FY27 result, with cost initiatives quantified. Company milestone in the [29 October 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261029/pdf/075yl8p42r9m41.pdf) .
+Between [FY25](https://announcements.asx.com.au/asxpdf/20250826/pdf/06nbprm5q6mxf5.pdf) and [FY26](https://announcements.asx.com.au/asxpdf/20260825/pdf/0735l4kdnbqsqj.pdf) , revenue rose from A$628.00m to A$788.70m. The net result moved from a profit of A$4.80m to a profit of A$22.00m.
 
-These windows reflect the cited disclosures. Check for a later announcement confirming completion or revising timing.
+### Operating cash flow
 
-### How the annual result changed
-
-Integral Diagnostics recorded a profit of A$22,000,000 in [FY26](https://announcements.asx.com.au/asxpdf/20260825/pdf/0735l4kdnbqsqj.pdf) , compared with a profit of A$4,800,000 in [FY25](https://announcements.asx.com.au/asxpdf/20250826/pdf/06nbprm5q6mxf5.pdf) .
-
-Net earnings were A$17,200,000 higher than in the earlier period, based on rounded reported figures.
-
-Cash stood at AUD 51,286,000 on 30 June 2026. Operations generated AUD 95,240,000 over the year ending on that date. [Cash figures](https://stockanalysis.com/quote/asx/IDX/financials/cash-flow-statement/)
-
-Operating cash flow excludes financing and investing activities. Later capital raisings or spending may have changed the balance.
+Cash stood at [A$51.29m](https://stockanalysis.com/quote/asx/IDX/financials/balance-sheet/) on 30 June 2026. Operations generated A$95.24m in the [year to that date](https://stockanalysis.com/quote/asx/IDX/financials/cash-flow-statement/) . Check customer receipts and working capital movements before treating that inflow as recurring.
 [IDX company profile →](https://asxbiotech.com/companies/idx/)

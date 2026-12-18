@@ -1,38 +1,28 @@
-# Mayne Pharma (MYX) · Programs, milestones and financial results
+# MYX · How could the convertible notes affect existing shareholders?
 
 Canonical source: https://asxbiotech.com/company-research/myx/
 
-[News & analysis](https://asxbiotech.com/news/) / Company research
+[Companies](https://asxbiotech.com/companies/) / Company analysis
 
-## Mayne Pharma (MYX) · Programs, milestones and financial results
+## MYX · How could the convertible notes affect existing shareholders?
 
-Helix data analysis · 18 December 2026
+Mayne Pharma · Helix data · 18 December 2026
 
-Mayne Pharma (MYX) reports on NEXTSTELLIS. One milestone to watch is Rubric Capital's convertible notes mature: convert into 7,685,488 shares at A$5.356 or are redeemed (31 December 2026).
+Compare the cash required at maturity with the shares that would be issued under the conversion terms. The two outcomes have different implications for liquidity and ownership.
 
-### What the company is working on
+### Evidence to follow
 
-NEXTSTELLIS · Marketed [Source](https://announcements.asx.com.au/asxpdf/20260827/pdf/0739clm7672t5m.pdf)
+NEXTSTELLIS · Marketed. [Program source](https://announcements.asx.com.au/asxpdf/20260827/pdf/0739clm7672t5m.pdf)
 
-BIJUVA / IMVEXXY · Marketed [Source](https://announcements.asx.com.au/asxpdf/20260827/pdf/0739clm7672t5m.pdf)
+Company milestone · 31 December 2026
 
-ANNOVERA · Marketed [Source](https://announcements.asx.com.au/asxpdf/20260827/pdf/0739clm7672t5m.pdf)
+Rubric Capital's convertible notes mature: convert into 7,685,488 shares at A$5.356 or are redeemed. [17 November 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261117/pdf/076p3c2f8vv7cz.pdf)
 
-Women's Health segment (all four brands combined) · Marketed [Source](https://announcements.asx.com.au/asxpdf/20260827/pdf/0739clm7672t5m.pdf)
+### From loss to profit despite lower revenue
 
-### Milestones to follow
+Between [FY25](https://announcements.asx.com.au/asxpdf/20260827/pdf/0739clm7672t5m.pdf) and [FY26](https://announcements.asx.com.au/asxpdf/20260827/pdf/0739clm7672t5m.pdf) , revenue fell from A$408.10m to A$383.68m. The net result moved from a loss of A$93.84m to a profit of A$24.47m.
 
-31 December 2026 · Rubric Capital's convertible notes mature: convert into 7,685,488 shares at A$5.356 or are redeemed. Company milestone in the [17 November 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261117/pdf/076p3c2f8vv7cz.pdf) .
+### Operating cash flow
 
-These windows reflect the cited disclosures. Check for a later announcement confirming completion or revising timing.
-
-### How the annual result changed
-
-Mayne Pharma recorded a profit of A$24,470,000 in [FY26](https://announcements.asx.com.au/asxpdf/20260827/pdf/0739clm7672t5m.pdf) , compared with a loss of A$93,840,000 in [FY25](https://announcements.asx.com.au/asxpdf/20260827/pdf/0739clm7672t5m.pdf) .
-
-Net earnings were A$118,310,000 higher than in the earlier period, based on rounded reported figures.
-
-Cash stood at AUD 80,003,000 on 30 June 2026. Operations generated AUD 13,868,000 over the year ending on that date. [Cash figures](https://stockanalysis.com/quote/asx/MYX/financials/cash-flow-statement/)
-
-Operating cash flow excludes financing and investing activities. Later capital raisings or spending may have changed the balance.
+Cash stood at [A$80.00m](https://stockanalysis.com/quote/asx/MYX/financials/balance-sheet/) on 30 June 2026. Operations generated A$13.87m in the [year to that date](https://stockanalysis.com/quote/asx/MYX/financials/cash-flow-statement/) . Check customer receipts and working capital movements before treating that inflow as recurring.
 [MYX company profile →](https://asxbiotech.com/companies/myx/)

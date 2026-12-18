@@ -174,6 +174,6 @@ Directors · 18 Dec 2026
 Dr Liz Dallimore Managing Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/AGN/about)
 
 Ms Emma Waldon CFO [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/AGN/about)
-[Read the AGN research guide →](https://asxbiotech.com/company-research/agn/)
+[Analysis · What would resolve the US hold on Xaranetide? →](https://asxbiotech.com/company-research/agn/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

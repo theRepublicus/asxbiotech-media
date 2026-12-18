@@ -1,34 +1,28 @@
-# HeraMED (HMD) · Programs, milestones and financial results
+# HMD · Will the Lee Health integration lift use of HeraCARE?
 
 Canonical source: https://asxbiotech.com/company-research/hmd/
 
-[News & analysis](https://asxbiotech.com/news/) / Company research
+[Companies](https://asxbiotech.com/companies/) / Company analysis
 
-## HeraMED (HMD) · Programs, milestones and financial results
+## HMD · Will the Lee Health integration lift use of HeraCARE?
 
-Helix data analysis · 18 December 2026
+HeraMED · Helix data · 18 December 2026
 
-HeraMED (HMD) reports on HeraCARE (maternity care platform). One milestone to watch is Epic EMR integration with Lee Health completes (Completion targeted for March 2027).
+Look for live patient enrolments and billable monitoring after the Epic connection. A technical integration can remove a workflow barrier without generating a fee for every eligible patient.
 
-### What the company is working on
+### Evidence to follow
 
-HeraCARE (maternity care platform) · Commercial rollout (first paid US cohort) [Source](https://announcements.asx.com.au/asxpdf/20261214/pdf/077t8r1srgnwvw.pdf)
+HeraCARE (maternity care platform) · Commercial rollout (first paid US cohort). [Program source](https://announcements.asx.com.au/asxpdf/20261214/pdf/077t8r1srgnwvw.pdf)
 
-HeraBEAT (home fetal heart rate monitor) · Marketed device [Source](https://announcements.asx.com.au/asxpdf/20260227/pdf/06wvr3glj69lbf.pdf)
+Company milestone · Completion targeted for March 2027
 
-### Milestones to follow
+Epic EMR integration with Lee Health completes. [30 October 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261030/pdf/07612d4r6rnfxm.pdf)
 
-Completion targeted for March 2027 · Epic EMR integration with Lee Health completes. Company milestone in the [30 October 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261030/pdf/07612d4r6rnfxm.pdf) .
+### The loss narrowed by A$1.36m despite lower revenue
 
-These windows reflect the cited disclosures. Check for a later announcement confirming completion or revising timing.
+Between [FY24](https://announcements.asx.com.au/asxpdf/20250228/pdf/06g45zt4qm84nj.pdf) and [FY25](https://announcements.asx.com.au/asxpdf/20260227/pdf/06wvr3glj69lbf.pdf) , revenue fell from A$360,000 to A$290,000. The net result moved from a loss of A$5.49m to a loss of A$4.13m.
 
-### How the annual result changed
+### Operating cash flow
 
-HeraMED recorded a loss of A$4,130,000 in [FY25](https://announcements.asx.com.au/asxpdf/20260227/pdf/06wvr3glj69lbf.pdf) , compared with a loss of A$5,490,000 in [FY24](https://announcements.asx.com.au/asxpdf/20250228/pdf/06g45zt4qm84nj.pdf) .
-
-Net earnings were A$1,360,000 higher than in the earlier period, based on rounded reported figures.
-
-Cash stood at AUD 2,130,000 on 30 September 2026. Operations used AUD 791,000 over the quarter ending on that date. [Cash figures](https://announcements.asx.com.au/asxpdf/20261030/pdf/07612d4r6rnfxm.pdf)
-
-Operating cash flow excludes financing and investing activities. Later capital raisings or spending may have changed the balance.
+Cash stood at A$2.13m on 30 September 2026. Operations used A$791,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261030/pdf/07612d4r6rnfxm.pdf) . That outflow was 37.1% of closing cash. The comparison excludes subsequent funding and changes in spending.
 [HMD company profile →](https://asxbiotech.com/companies/hmd/)

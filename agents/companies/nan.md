@@ -387,6 +387,6 @@ Gerard Dalbosco Independent Non-Executive Director [Source](https://announcement
 Sarah Butler Independent Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260911/pdf/073ztlfz10sc6d.pdf)
 
 Julien Sauvagnargues Independent Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20261201/pdf/0779dxf111hgy5.pdf)
-[Read the NAN research guide →](https://asxbiotech.com/company-research/nan/)
+[Analysis · How much can CORIS add to the trophon business? →](https://asxbiotech.com/company-research/nan/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/nan/posts/)

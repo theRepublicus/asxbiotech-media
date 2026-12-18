@@ -344,6 +344,6 @@ David Petrie Independent Non-Executive Director [Source](https://announcements.a
 Meghan Rivera Independent Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260827/pdf/0739clm7672t5m.pdf)
 
 Jacob Ma-Weaver Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260827/pdf/0739clm7672t5m.pdf)
-[Read the MYX research guide →](https://asxbiotech.com/company-research/myx/)
+[Analysis · How could the convertible notes affect existing shareholders? →](https://asxbiotech.com/company-research/myx/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/myx/posts/)

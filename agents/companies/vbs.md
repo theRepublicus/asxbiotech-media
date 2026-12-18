@@ -172,6 +172,6 @@ Dr Ronald Shnier Non Exec. Chair, Non Exec. Director [Source](https://asx.api.ma
 Mr Maurie Stang Deputy Chair, Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/VBS/about)
 
 Ms Linda Walters Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/VBS/about)
-[Read the VBS research guide →](https://asxbiotech.com/company-research/vbs/)
+[Analysis · How could FDA feedback change the VB0004 development plan? →](https://asxbiotech.com/company-research/vbs/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

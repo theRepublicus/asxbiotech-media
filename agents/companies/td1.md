@@ -226,6 +226,6 @@ George Rolleston Non-Executive Director [Source](https://announcements.asx.com.a
 Mark Simari Former Executive Chair (resigned 24 Mar 2026) [Source](https://announcements.asx.com.au/asxpdf/20260826/pdf/0737lqmxn341n4.pdf)
 
 Stephen Munday Former Non-Executive Director (resigned 16 Jun 2026) [Source](https://announcements.asx.com.au/asxpdf/20260826/pdf/0737lqmxn341n4.pdf)
-[Read the TD1 research guide →](https://asxbiotech.com/company-research/td1/)
+[Analysis · Will another REPlenish intake generate repeat business? →](https://asxbiotech.com/company-research/td1/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/td1/posts/)

@@ -1,38 +1,28 @@
-# Firebrick Pharma (FRE) · Programs, milestones and financial results
+# FRE · How much of Nasodine spending can product receipts cover?
 
 Canonical source: https://asxbiotech.com/company-research/fre/
 
-[News & analysis](https://asxbiotech.com/news/) / Company research
+[Companies](https://asxbiotech.com/companies/) / Company analysis
 
-## Firebrick Pharma (FRE) · Programs, milestones and financial results
+## FRE · How much of Nasodine spending can product receipts cover?
 
-Helix data analysis · 18 December 2026
+Firebrick Pharma · Helix data · 18 December 2026
 
-Firebrick Pharma (FRE) reports on Nasodine Nasal Spray (0.5% povidone-iodine). One milestone to watch is R&D tax incentive refund of A$259,078 due (Dec 2026 quarter).
+Compare collections from customers with payments to suppliers and staff before including the R&D refund. A refund can extend available funding even when repeat orders remain limited.
 
-### What the company is working on
+### Evidence to follow
 
-Nasodine Nasal Spray (0.5% povidone-iodine) · Commercial (early) [Source](https://announcements.asx.com.au/asxpdf/20261016/pdf/075d74n0qz65rm.pdf)
+Nasodine Nasal Spray (0.5% povidone-iodine) · Commercial (early). [Program source](https://announcements.asx.com.au/asxpdf/20261016/pdf/075d74n0qz65rm.pdf)
 
-Nasodine Throat Spray · Commercial (early) [Source](https://announcements.asx.com.au/asxpdf/20260121/pdf/06vfrr8vmdd9rz.pdf)
+Company milestone · Dec 2026 quarter
 
-Nasodine Sinus Rinse · Commercial (launch) [Source](https://announcements.asx.com.au/asxpdf/20261021/pdf/075kw9wncprqws.pdf)
+R&D tax incentive refund of A$259,078 due. [31 August 2026 disclosure](https://announcements.asx.com.au/asxpdf/20260831/pdf/073jjfk6k2hfhg.pdf)
 
-Nasodine for the common cold (therapeutic claim) · Phase 3 (no further trial planned) [Source](https://announcements.asx.com.au/asxpdf/20230913/pdf/05ttqq62864zkl.pdf)
+### The loss widened by A$430,000
 
-### Milestones to follow
+Between [FY25](https://announcements.asx.com.au/asxpdf/20250829/pdf/06nlmflx6k5j5w.pdf) and [FY26](https://announcements.asx.com.au/asxpdf/20260831/pdf/073jjfk6k2hfhg.pdf) , revenue fell from A$290,000 to A$110,000. The net result moved from a loss of A$2.63m to a loss of A$3.06m.
 
-Dec 2026 quarter · R&D tax incentive refund of A$259,078 due. Company milestone in the [31 August 2026 disclosure](https://announcements.asx.com.au/asxpdf/20260831/pdf/073jjfk6k2hfhg.pdf) .
+### What moved the cash balance?
 
-These windows reflect the cited disclosures. Check for a later announcement confirming completion or revising timing.
-
-### How the annual result changed
-
-Firebrick Pharma recorded a loss of A$3,060,000 in [FY26](https://announcements.asx.com.au/asxpdf/20260831/pdf/073jjfk6k2hfhg.pdf) , compared with a loss of A$2,630,000 in [FY25](https://announcements.asx.com.au/asxpdf/20250829/pdf/06nlmflx6k5j5w.pdf) .
-
-Net earnings were A$430,000 lower than in the earlier period, based on rounded reported figures.
-
-Cash stood at AUD 875,000 on 30 September 2026. Operations used AUD 398,000 over the quarter ending on that date. [Cash figures](https://announcements.asx.com.au/asxpdf/20261023/pdf/075p0450brclhj.pdf)
-
-Operating cash flow excludes financing and investing activities. Later capital raisings or spending may have changed the balance.
+Cash stood at A$875,000 on 30 September 2026. Operations used A$398,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261023/pdf/075p0450brclhj.pdf) . Compared with [30 June 2026](https://announcements.asx.com.au/asxpdf/20260727/pdf/0722l771z698ft.pdf) , cash fell by A$447,000. That left A$49,000 less cash than operating flows alone explain. Check investing, financing and exchange movements in the cash flow statement.
 [FRE company profile →](https://asxbiotech.com/companies/fre/)

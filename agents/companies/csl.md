@@ -276,6 +276,6 @@ Costa Saroukos Non-Executive Director [Source](https://announcements.asx.com.au/
 Elaine Sorg Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260818/pdf/072vppn8s55bwq.pdf)
 
 Alison Watkins AM Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260818/pdf/072vppn8s55bwq.pdf)
-[Read the CSL research guide →](https://asxbiotech.com/company-research/csl/)
+[Analysis · How much of CSL’s earnings change reached operating cash flow? →](https://asxbiotech.com/company-research/csl/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/csl/posts/)

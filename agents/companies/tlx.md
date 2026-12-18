@@ -350,6 +350,6 @@ Jann Skinner Independent Non-Executive Director [Source](https://announcements.a
 William Jellison Independent Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260409/pdf/06y9430bvmlpy2.pdf)
 
 Dr Maria Rivas Independent Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260409/pdf/06y9430bvmlpy2.pdf)
-[Read the TLX research guide →](https://asxbiotech.com/company-research/tlx/)
+[Analysis · What still has to happen for the ITM transaction to close? →](https://asxbiotech.com/company-research/tlx/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/tlx/posts/)

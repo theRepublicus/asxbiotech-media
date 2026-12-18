@@ -243,6 +243,6 @@ Stephen Picton Non-Executive Director [Source](https://announcements.asx.com.au/
 Kenneth Nelson Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260828/pdf/073dq389ky31nj.pdf)
 
 Scott Wilkin Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260901/pdf/073k9n4dtptk51.pdf)
-[Read the EIQ research guide →](https://asxbiotech.com/company-research/eiq/)
+[Analysis · Will EchoSolv change care after a positive scan? →](https://asxbiotech.com/company-research/eiq/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/eiq/posts/)

@@ -301,6 +301,6 @@ Dr Robert Peach Non-Executive Director [Source](https://announcements.asx.com.au
 Dr Warwick Tong Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260529/pdf/0703dp17mrxm73.pdf)
 
 Brett Carter Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20261125/pdf/07721b0c06bdp0.pdf)
-[Read the ATX research guide →](https://asxbiotech.com/company-research/atx/)
+[Analysis · How should investors read the next Narmafotinib combination update? →](https://asxbiotech.com/company-research/atx/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/atx/posts/)

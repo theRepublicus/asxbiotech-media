@@ -263,6 +263,6 @@ Daniel Pollock Independent Non-Executive Director [Source](https://announcements
 Prof. Ravi Savarirayan Independent Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260924/pdf/074h0bvrmx4bs7.pdf)
 
 Dr Jeannette Joughin Independent Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260924/pdf/074h0bvrmx4bs7.pdf)
-[Read the IMC research guide →](https://asxbiotech.com/company-research/imc/)
+[Analysis · What does the next FDA discussion mean for Travelan? →](https://asxbiotech.com/company-research/imc/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/imc/posts/)

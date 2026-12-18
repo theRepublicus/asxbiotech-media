@@ -264,6 +264,6 @@ Dr Wayne Best Executive Chairman [Source](https://announcements.asx.com.au/asxpd
 Winton Willesee Non-Executive Director and Joint Company Secretary [Source](https://announcements.asx.com.au/asxpdf/20260831/pdf/073jcw8qjg6jpg.pdf)
 
 Andrew Moullin Managing Director and Chief Executive Officer [Source](https://announcements.asx.com.au/asxpdf/20260831/pdf/073jcw8qjg6jpg.pdf)
-[Read the NC6 research guide →](https://asxbiotech.com/company-research/nc6/)
+[Analysis · What would demonstrate that the Nullarbor pilot can scale? →](https://asxbiotech.com/company-research/nc6/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/nc6/posts/)

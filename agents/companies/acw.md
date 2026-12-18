@@ -240,6 +240,6 @@ Dr George Morstyn Non-Executive Director [Source](https://announcements.asx.com.
 Mr Malcolm McComas Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260827/pdf/073brszvq7b9gw.pdf)
 
 Dr Nicki Vasquez Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260827/pdf/073brszvq7b9gw.pdf)
-[Read the ACW research guide →](https://asxbiotech.com/company-research/acw/)
+[Analysis · What can the Xanamem extension actually show? →](https://asxbiotech.com/company-research/acw/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/acw/posts/)

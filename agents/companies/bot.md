@@ -256,6 +256,6 @@ Dr Patricia Walker Non-Executive Director [Source](https://announcements.asx.com
 Mr Andrew Bickley Interim Non-Executive Director and Company Secretary [Source](https://announcements.asx.com.au/asxpdf/20261130/pdf/0778ybw4ft0c7l.pdf)
 
 Mr Graeme Morissey Chief Financial Officer (Australia) and Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260826/pdf/0738j8rhsrj599.pdf)
-[Read the BOT research guide →](https://asxbiotech.com/company-research/bot/)
+[Analysis · Does Sofdra use continue after the first prescription? →](https://asxbiotech.com/company-research/bot/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/bot/posts/)

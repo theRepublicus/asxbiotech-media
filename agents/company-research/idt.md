@@ -1,30 +1,28 @@
-# IDT AUSTRALIA LIMITED (IDT) · Programs, milestones and financial results
+# IDT · Could contract manufacturing hit revenue guidance but miss earnings?
 
 Canonical source: https://asxbiotech.com/company-research/idt/
 
-[News & analysis](https://asxbiotech.com/news/) / Company research
+[Companies](https://asxbiotech.com/companies/) / Company analysis
 
-## IDT AUSTRALIA LIMITED (IDT) · Programs, milestones and financial results
+## IDT · Could contract manufacturing hit revenue guidance but miss earnings?
 
-Helix data analysis · 18 December 2026
+IDT AUSTRALIA LIMITED · Helix data · 18 December 2026
 
-IDT AUSTRALIA LIMITED (IDT) reports on Contract development and manufacturing. One development to follow is FY27 revenue and EBITDA versus guidance. Timing remains unconfirmed.
+Compare the mix of development contracts and commercial batches with the EBITDA target. A shift toward lower-margin work can raise revenue without a similar increase in earnings.
 
-### What the company is working on
+### Evidence to follow
 
-Contract development and manufacturing · Commercial services [Source](https://announcements.asx.com.au/asxpdf/20261118/pdf/076qsnrvznjq0z.pdf)
+Contract development and manufacturing · Commercial services. [Program source](https://announcements.asx.com.au/asxpdf/20261118/pdf/076qsnrvznjq0z.pdf)
 
-### Milestones to follow
+Timing unconfirmed
 
-FY27 revenue and EBITDA versus guidance. The [18 November 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261118/pdf/076qsnrvznjq0z.pdf) is the reference point for a future update.
+FY27 revenue and EBITDA versus guidance. [18 November 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261118/pdf/076qsnrvznjq0z.pdf)
 
-### How the annual result changed
+### The loss narrowed by A$5.35m
 
-IDT AUSTRALIA LIMITED recorded a loss of A$2,717,000 in [FY26](https://asx.api.markitdigital.com/asx-research/1.0/companies/IDT/key-statistics) , compared with a loss of A$8,063,000 in [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/IDT/key-statistics) .
+Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/IDT/key-statistics) and [FY26](https://asx.api.markitdigital.com/asx-research/1.0/companies/IDT/key-statistics) , revenue rose from A$19.86m to A$20.53m. The net result moved from a loss of A$8.06m to a loss of A$2.72m.
 
-Net earnings were A$5,346,000 higher than in the earlier period, based on rounded reported figures.
+### Operating cash flow
 
-Cash stood at AUD 2,515,000 on 30 June 2026. Operations generated AUD 1,071,000 over the year ending on that date. [Cash figures](https://stockanalysis.com/quote/asx/IDT/financials/cash-flow-statement/)
-
-Operating cash flow excludes financing and investing activities. Later capital raisings or spending may have changed the balance.
+Cash stood at [A$2.52m](https://stockanalysis.com/quote/asx/IDT/financials/balance-sheet/) on 30 June 2026. Operations generated A$1.07m in the [year to that date](https://stockanalysis.com/quote/asx/IDT/financials/cash-flow-statement/) . Check customer receipts and working capital movements before treating that inflow as recurring.
 [IDT company profile →](https://asxbiotech.com/companies/idt/)

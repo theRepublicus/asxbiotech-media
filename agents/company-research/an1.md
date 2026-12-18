@@ -1,30 +1,28 @@
-# ANAGENICS LIMITED (AN1) · Programs, milestones and financial results
+# AN1 · What is the haircare IP earn-out worth in cash?
 
 Canonical source: https://asxbiotech.com/company-research/an1/
 
-[News & analysis](https://asxbiotech.com/news/) / Company research
+[Companies](https://asxbiotech.com/companies/) / Company analysis
 
-## ANAGENICS LIMITED (AN1) · Programs, milestones and financial results
+## AN1 · What is the haircare IP earn-out worth in cash?
 
-Helix data analysis · 18 December 2026
+ANAGENICS LIMITED · Helix data · 18 December 2026
 
-ANAGENICS LIMITED (AN1) reports on Haircare technology. One development to follow is Earn-out under the haircare IP sale. Timing remains unconfirmed.
+Separate proceeds received at settlement from payments dependent on later sales or other conditions. The trigger and the collection date determine how much of the sale can fund current commitments.
 
-### What the company is working on
+### Evidence to follow
 
-Haircare technology · IP sale and earn-out [Source](https://announcements.asx.com.au/asxpdf/20261105/pdf/07686z8kbtrlym.pdf)
+Haircare technology · IP sale and earn-out. [Program source](https://announcements.asx.com.au/asxpdf/20261105/pdf/07686z8kbtrlym.pdf)
 
-### Milestones to follow
+Timing unconfirmed
 
-Earn-out under the haircare IP sale. The [5 November 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261105/pdf/07686z8kbtrlym.pdf) is the reference point for a future update.
+Earn-out under the haircare IP sale. [5 November 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261105/pdf/07686z8kbtrlym.pdf)
 
-### How the annual result changed
+### From loss to profit
 
-ANAGENICS LIMITED recorded a profit of A$308,470 in [FY26](https://asx.api.markitdigital.com/asx-research/1.0/companies/AN1/key-statistics) , compared with a loss of A$1,235,680 in [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/AN1/key-statistics) .
+Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/AN1/key-statistics) and [FY26](https://asx.api.markitdigital.com/asx-research/1.0/companies/AN1/key-statistics) , revenue rose from A$5.12m to A$5.16m. The net result moved from a loss of A$1.24m to a profit of A$308,470.
 
-Net earnings were A$1,544,150 higher than in the earlier period, based on rounded reported figures.
+### What moved the cash balance?
 
-Cash stood at AUD 532,000 on 30 September 2026. Operations used AUD 10,000 over the quarter ending on that date. [Cash figures](https://announcements.asx.com.au/asxpdf/20261022/pdf/075n8w6dy315f8.pdf)
-
-Operating cash flow excludes financing and investing activities. Later capital raisings or spending may have changed the balance.
+Cash stood at A$532,000 on 30 September 2026. Operations used A$10,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261022/pdf/075n8w6dy315f8.pdf) . Compared with [30 June 2026](https://announcements.asx.com.au/asxpdf/20260730/pdf/0726z85859khpc.pdf) , cash fell by A$32,000. That left A$22,000 less cash than operating flows alone explain. Check investing, financing and exchange movements in the cash flow statement.
 [AN1 company profile →](https://asxbiotech.com/companies/an1/)

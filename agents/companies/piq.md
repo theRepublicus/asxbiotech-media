@@ -177,6 +177,6 @@ Mr Aaron Brinkworth Non Exec. Director [Source](https://asx.api.markitdigital.co
 Mr Paul Edward House Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/PIQ/about)
 
 Ms Vicki Robinson Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/PIQ/about)
-[Read the PIQ research guide →](https://asxbiotech.com/company-research/piq/)
+[Analysis · Will the PromarkerEndo launch translate into paid tests? →](https://asxbiotech.com/company-research/piq/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

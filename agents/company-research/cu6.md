@@ -1,42 +1,28 @@
-# Clarity Pharmaceuticals (CU6) · Programs, milestones and financial results
+# CU6 · Which imaging study will answer the next question?
 
 Canonical source: https://asxbiotech.com/company-research/cu6/
 
-[News & analysis](https://asxbiotech.com/news/) / Company research
+[Companies](https://asxbiotech.com/companies/) / Company analysis
 
-## Clarity Pharmaceuticals (CU6) · Programs, milestones and financial results
+## CU6 · Which imaging study will answer the next question?
 
-Helix data analysis · 18 December 2026
+Clarity Pharmaceuticals · Helix data · 18 December 2026
 
-Clarity Pharmaceuticals (CU6) reports on 64Cu-SAR-bisPSMA (AMPLIFY trial). One milestone to watch is Last CLARIFY participants complete follow-up (Coming weeks from 25 Nov 2026).
+Track CLARIFY follow-up separately from AMPLIFY recruitment. A final visit closes a data collection window for one study and says little about how quickly the other is progressing.
 
-### What the company is working on
+### Evidence to follow
 
-64Cu-SAR-bisPSMA (AMPLIFY trial) · Phase 3 [Source](https://announcements.asx.com.au/asxpdf/20261119/pdf/076s8cdbb8db0l.pdf)
+64Cu-SAR-bisPSMA (AMPLIFY trial) · Phase 3. [Program source](https://announcements.asx.com.au/asxpdf/20261119/pdf/076s8cdbb8db0l.pdf)
 
-64Cu-SAR-bisPSMA (CLARIFY trial) · Phase 3 [Source](https://announcements.asx.com.au/asxpdf/20261030/pdf/0761tsnzbk6sgg.pdf)
+Scheduled · Coming weeks from 25 Nov 2026
 
-67Cu-SAR-bisPSMA (SECuRE trial) · Phase 2 [Source](https://announcements.asx.com.au/asxpdf/20261202/pdf/077cj88jlrklk0.pdf)
+Last CLARIFY participants complete follow-up. [25 November 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261125/pdf/0771408z01jdpf.pdf)
 
-64Cu-SAR-Bombesin · Phase 2 [Source](https://announcements.asx.com.au/asxpdf/20250613/pdf/06kq2t8kzz5g73.pdf)
+### The loss widened by A$42.94m despite higher revenue
 
-### Milestones to follow
+Between [FY25](https://announcements.asx.com.au/asxpdf/20250828/pdf/06nht4by8r6fh6.pdf) and [FY26](https://announcements.asx.com.au/asxpdf/20260827/pdf/073bcngdky59k8.pdf) , revenue rose from A$4.76m to A$8.00m. The net result moved from a loss of A$64.30m to a loss of A$107.24m.
 
-Coming weeks from 25 Nov 2026 · Last CLARIFY participants complete follow-up. Scheduled in the [25 November 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261125/pdf/0771408z01jdpf.pdf) .
+### Operating cash flow
 
-First half of CY2027 · CLARIFY Phase 3 topline results (staging before surgery, against pathology). Company guidance in the [27 October 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261027/pdf/075tm0qd756xz4.pdf) .
-
-2027 · Telix BiPASS Phase 3 readout (PSMA PET before biopsy). Company guidance in the [1 December 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261201/pdf/0779s045gb8y62.pdf) .
-
-These windows reflect the cited disclosures. Check for a later announcement confirming completion or revising timing.
-
-### How the annual result changed
-
-Clarity Pharmaceuticals recorded a loss of A$107,240,000 in [FY26](https://announcements.asx.com.au/asxpdf/20260827/pdf/073bcngdky59k8.pdf) , compared with a loss of A$64,300,000 in [FY25](https://announcements.asx.com.au/asxpdf/20250828/pdf/06nht4by8r6fh6.pdf) .
-
-Net earnings were A$42,940,000 lower than in the earlier period, based on rounded reported figures.
-
-Cash stood at AUD 152,898,000 on 30 September 2026. Operations used AUD 23,146,000 over the quarter ending on that date. [Cash figures](https://announcements.asx.com.au/asxpdf/20261030/pdf/0761tsnzbk6sgg.pdf)
-
-Operating cash flow excludes financing and investing activities. Later capital raisings or spending may have changed the balance.
+Cash stood at A$152.90m on 30 September 2026. Operations used A$23.15m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261030/pdf/0761tsnzbk6sgg.pdf) . That outflow was 15.1% of closing cash. The comparison excludes subsequent funding and changes in spending.
 [CU6 company profile →](https://asxbiotech.com/companies/cu6/)

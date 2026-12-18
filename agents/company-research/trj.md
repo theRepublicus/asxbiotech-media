@@ -1,36 +1,28 @@
-# Trajan Group Holdings (TRJ) · Programs, milestones and financial results
+# TRJ · How quickly can new components contribute to earnings?
 
 Canonical source: https://asxbiotech.com/company-research/trj/
 
-[News & analysis](https://asxbiotech.com/news/) / Company research
+[Companies](https://asxbiotech.com/companies/) / Company analysis
 
-## Trajan Group Holdings (TRJ) · Programs, milestones and financial results
+## TRJ · How quickly can new components contribute to earnings?
 
-Helix data analysis · 18 December 2026
+Trajan Group Holdings · Helix data · 18 December 2026
 
-Trajan Group Holdings (TRJ) reports on Components and Consumables. One milestone to watch is Several new products scheduled for launch in FY27 (During FY27).
+Follow product launches through customer qualification and repeat production orders. Development revenue and recurring consumable sales can have very different margins.
 
-### What the company is working on
+### Evidence to follow
 
-Components and Consumables · Marketed [Source](https://announcements.asx.com.au/asxpdf/20260827/pdf/07396w47btvy2h.pdf)
+Components and Consumables · Marketed. [Program source](https://announcements.asx.com.au/asxpdf/20260827/pdf/07396w47btvy2h.pdf)
 
-Capital Equipment · Marketed [Source](https://announcements.asx.com.au/asxpdf/20260827/pdf/07396w47btvy2h.pdf)
+Company milestone · During FY27
 
-Disruptive Technologies · Marketed [Source](https://announcements.asx.com.au/asxpdf/20260827/pdf/07396w47btvy2h.pdf)
+Several new products scheduled for launch in FY27. [28 October 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261028/pdf/075wmvkwhbth30.pdf)
 
-### Milestones to follow
+### The loss narrowed by A$3.84m despite lower revenue
 
-During FY27 · Several new products scheduled for launch in FY27. Company milestone in the [28 October 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261028/pdf/075wmvkwhbth30.pdf) .
+Between [FY25](https://announcements.asx.com.au/asxpdf/20250828/pdf/06ng8dfldklhpb.pdf) and [FY26](https://announcements.asx.com.au/asxpdf/20260827/pdf/07396w47btvy2h.pdf) , revenue fell from A$166.46m to A$161.38m. The net result moved from a loss of A$4.46m to a loss of A$620,000.
 
-These windows reflect the cited disclosures. Check for a later announcement confirming completion or revising timing.
+### Operating cash flow
 
-### How the annual result changed
-
-Trajan Group Holdings recorded a loss of A$620,000 in [FY26](https://announcements.asx.com.au/asxpdf/20260827/pdf/07396w47btvy2h.pdf) , compared with a loss of A$4,460,000 in [FY25](https://announcements.asx.com.au/asxpdf/20250828/pdf/06ng8dfldklhpb.pdf) .
-
-Net earnings were A$3,840,000 higher than in the earlier period, based on rounded reported figures.
-
-Cash stood at AUD 12,623,000 on 30 June 2026. Operations generated AUD 242,000 over the year ending on that date. [Cash figures](https://stockanalysis.com/quote/asx/TRJ/financials/cash-flow-statement/)
-
-Operating cash flow excludes financing and investing activities. Later capital raisings or spending may have changed the balance.
+Cash stood at [A$12.62m](https://stockanalysis.com/quote/asx/TRJ/financials/balance-sheet/) on 30 June 2026. Operations generated A$242,000 in the [year to that date](https://stockanalysis.com/quote/asx/TRJ/financials/cash-flow-statement/) . Check customer receipts and working capital movements before treating that inflow as recurring.
 [TRJ company profile →](https://asxbiotech.com/companies/trj/)

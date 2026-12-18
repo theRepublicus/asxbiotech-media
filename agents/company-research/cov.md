@@ -1,32 +1,28 @@
-# CLEO DIAGNOSTICS LTD (COV) · Programs, milestones and financial results
+# COV · What needs to happen before the ovarian test can launch?
 
 Canonical source: https://asxbiotech.com/company-research/cov/
 
-[News & analysis](https://asxbiotech.com/news/) / Company research
+[Companies](https://asxbiotech.com/companies/) / Company analysis
 
-## CLEO DIAGNOSTICS LTD (COV) · Programs, milestones and financial results
+## COV · What needs to happen before the ovarian test can launch?
 
-Helix data analysis · 18 December 2026
+CLEO DIAGNOSTICS LTD · Helix data · 18 December 2026
 
-CLEO DIAGNOSTICS LTD (COV) reports on Ovarian disease diagnostic test. One milestone to watch is Ovarian test submission and launch targets (2027).
+Read the validation results against the intended patient population and then check the submission status. Performance in a selected group may differ from performance in routine referrals.
 
-### What the company is working on
+### Evidence to follow
 
-Ovarian disease diagnostic test · Clinical validation preparation [Source](https://announcements.asx.com.au/asxpdf/20261112/pdf/076j16k8172r1q.pdf)
+Ovarian disease diagnostic test · Clinical validation preparation. [Program source](https://announcements.asx.com.au/asxpdf/20261112/pdf/076j16k8172r1q.pdf)
 
-### Milestones to follow
+Company target · 2027
 
-2027 · Ovarian test submission and launch targets. Company target in the [12 November 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261112/pdf/076j16k8172r1q.pdf) .
+Ovarian test submission and launch targets. [12 November 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261112/pdf/076j16k8172r1q.pdf)
 
-These windows reflect the cited disclosures. Check for a later announcement confirming completion or revising timing.
+### The loss widened by A$1.94m despite higher revenue
 
-### How the annual result changed
+Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/COV/key-statistics) and [FY26](https://asx.api.markitdigital.com/asx-research/1.0/companies/COV/key-statistics) , revenue rose from A$1.18m to A$1.95m. The net result moved from a loss of A$4.00m to a loss of A$5.94m.
 
-CLEO DIAGNOSTICS LTD recorded a loss of A$5,936,480 in [FY26](https://asx.api.markitdigital.com/asx-research/1.0/companies/COV/key-statistics) , compared with a loss of A$3,999,130 in [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/COV/key-statistics) .
+### What moved the cash balance?
 
-Net earnings were A$1,937,350 lower than in the earlier period, based on rounded reported figures.
-
-Cash stood at AUD 4,367,000 on 30 September 2026. Operations used AUD 3,327,000 over the quarter ending on that date. [Cash figures](https://announcements.asx.com.au/asxpdf/20261030/pdf/0761xqrrdsnwhn.pdf)
-
-Operating cash flow excludes financing and investing activities. Later capital raisings or spending may have changed the balance.
+Cash stood at A$4.37m on 30 September 2026. Operations used A$3.33m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261030/pdf/0761xqrrdsnwhn.pdf) . Compared with [30 June 2026](https://announcements.asx.com.au/asxpdf/20260729/pdf/0725bk3h1v57mw.pdf) , cash fell by A$1.86m. That left A$1.47m more cash than operating flows alone explain. Check investing, financing and exchange movements in the cash flow statement.
 [COV company profile →](https://asxbiotech.com/companies/cov/)

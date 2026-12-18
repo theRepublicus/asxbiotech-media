@@ -1,40 +1,28 @@
-# Imricor Medical Systems (IMR) · Programs, milestones and financial results
+# IMR · What remains after the final VISABL-AFL submission module?
 
 Canonical source: https://asxbiotech.com/company-research/imr/
 
-[News & analysis](https://asxbiotech.com/news/) / Company research
+[Companies](https://asxbiotech.com/companies/) / Company analysis
 
-## Imricor Medical Systems (IMR) · Programs, milestones and financial results
+## IMR · What remains after the final VISABL-AFL submission module?
 
-Helix data analysis · 18 December 2026
+Imricor Medical Systems · Helix data · 18 December 2026
 
-Imricor Medical Systems (IMR) reports on NorthStar mapping system and the iMR lab (Imricor Cardiovascular). One milestone to watch is VISABL-AFL final PMA module submission (Q1 2027).
+Track whether the regulator accepts the filing for review and requests further evidence. A complete submission and a decision allowing commercial use occur at different stages.
 
-### What the company is working on
+### Evidence to follow
 
-NorthStar mapping system and the iMR lab (Imricor Cardiovascular) · Marketed (FDA 510(k) cleared Jan 2026, paediatric label Jul 2026; CE marked) [Source](https://announcements.asx.com.au/asxpdf/20261113/pdf/076kd1g38xsqmf.pdf)
+NorthStar mapping system and the iMR lab (Imricor Cardiovascular) · Marketed (FDA 510(k) cleared Jan 2026, paediatric label Jul 2026; CE marked). [Program source](https://announcements.asx.com.au/asxpdf/20261113/pdf/076kd1g38xsqmf.pdf)
 
-Vision-MR ablation catheter 2.0 and RF-5000 generator (US PMA) · Pivotal (PMA modules 1 and 2 closed, 3 submitted, 4 awaits VISABL-AFL data) [Source](https://announcements.asx.com.au/asxpdf/20261113/pdf/076kd1g38xsqmf.pdf)
+Company target · Q1 2027
 
-Advantage-MR EP recorder and stimulator, Vision-MR diagnostic catheters and NavTrac introducers · Mixed: marketed in EU; US 510(k) under review [Source](https://announcements.asx.com.au/asxpdf/20261113/pdf/076kd1g38xsqmf.pdf)
+VISABL-AFL final PMA module submission. [15 December 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261215/pdf/077vgs0fbrp55b.pdf)
 
-VISABL-VT (ischaemic ventricular tachycardia ablation, Europe) · Clinical (Europe) [Source](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03020551)
+### The loss narrowed by US$4.37m despite lower revenue
 
-### Milestones to follow
+Between [2024](https://announcements.asx.com.au/asxpdf/20250227/pdf/06g0cmz7329vsk.pdf) and [2025](https://announcements.asx.com.au/asxpdf/20260225/pdf/06wptpfl4zj12c.pdf) , revenue fell from US$960,000 to US$290,000. The net result moved from a loss of US$29.69m to a loss of US$25.32m.
 
-Q1 2027 · VISABL-AFL final PMA module submission. Company target in the [15 December 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261215/pdf/077vgs0fbrp55b.pdf) .
+### Operating cash flow
 
-Q1 2027 · Amsterdam UMC starts routine procedures in its new iMR lab. Company milestone in the [14 December 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261214/pdf/077szrjfcvxj8x.pdf) .
-
-These windows reflect the cited disclosures. Check for a later announcement confirming completion or revising timing.
-
-### How the annual result changed
-
-Imricor Medical Systems recorded a loss of US$25,320,000 in [2025](https://announcements.asx.com.au/asxpdf/20260225/pdf/06wptpfl4zj12c.pdf) , compared with a loss of US$29,690,000 in [2024](https://announcements.asx.com.au/asxpdf/20250227/pdf/06g0cmz7329vsk.pdf) .
-
-Net earnings were US$4,370,000 higher than in the earlier period, based on rounded reported figures.
-
-Cash stood at USD 19,502,348 on 31 December 2025. Operations used USD 19,081,157 over the year ending on that date. [Cash figures](https://stockanalysis.com/quote/asx/IMR/financials/cash-flow-statement/)
-
-Operating cash flow excludes financing and investing activities. Later capital raisings or spending may have changed the balance.
+Cash stood at [US$19.50m](https://stockanalysis.com/quote/asx/IMR/financials/balance-sheet/) on 31 December 2025. Operations used US$19.08m in the [year to that date](https://stockanalysis.com/quote/asx/IMR/financials/cash-flow-statement/) . That outflow was 97.8% of closing cash. The comparison excludes subsequent funding and changes in spending.
 [IMR company profile →](https://asxbiotech.com/companies/imr/)

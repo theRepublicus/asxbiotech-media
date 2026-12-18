@@ -225,6 +225,6 @@ John Hernandez Independent non-executive director [Source](https://announcements
 Nicole Mowad-Nassar Independent non-executive director [Source](https://announcements.asx.com.au/asxpdf/20261002/pdf/074vcfy8fdbnyb.pdf)
 
 Desney Tan Independent non-executive director [Source](https://announcements.asx.com.au/asxpdf/20261002/pdf/074vcfy8fdbnyb.pdf)
-[Read the RMD research guide →](https://asxbiotech.com/company-research/rmd/)
+[Analysis · Can sleep device growth meet the revenue outlook? →](https://asxbiotech.com/company-research/rmd/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/rmd/posts/)

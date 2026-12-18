@@ -1,30 +1,28 @@
-# DORSAVI LTD (DVL) · Programs, milestones and financial results
+# DVL · Are distributor agreements creating repeat demand?
 
 Canonical source: https://asxbiotech.com/company-research/dvl/
 
-[News & analysis](https://asxbiotech.com/news/) / Company research
+[Companies](https://asxbiotech.com/companies/) / Company analysis
 
-## DORSAVI LTD (DVL) · Programs, milestones and financial results
+## DVL · Are distributor agreements creating repeat demand?
 
-Helix data analysis · 18 December 2026
+DORSAVI LTD · Helix data · 18 December 2026
 
-DORSAVI LTD (DVL) reports on French distribution through LuxingSport. One development to follow is Further international distributor agreements. Timing remains unconfirmed.
+Compare opening inventory orders with replenishment from the same markets. A first shipment to a new French distributor can lift sales before there is evidence of customer demand.
 
-### What the company is working on
+### Evidence to follow
 
-French distribution through LuxingSport · Commercial expansion [Source](https://announcements.asx.com.au/asxpdf/20261119/pdf/076sbh01886hlq.pdf)
+French distribution through LuxingSport · Commercial expansion. [Program source](https://announcements.asx.com.au/asxpdf/20261119/pdf/076sbh01886hlq.pdf)
 
-### Milestones to follow
+Timing unconfirmed
 
-Further international distributor agreements. The [19 November 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261119/pdf/076sbh01886hlq.pdf) is the reference point for a future update.
+Further international distributor agreements. [19 November 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261119/pdf/076sbh01886hlq.pdf)
 
-### How the annual result changed
+### The loss widened by A$7.01m despite higher revenue
 
-DORSAVI LTD recorded a loss of A$8,524,470 in [FY26](https://asx.api.markitdigital.com/asx-research/1.0/companies/DVL/key-statistics) , compared with a loss of A$1,517,750 in [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/DVL/key-statistics) .
+Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/DVL/key-statistics) and [FY26](https://asx.api.markitdigital.com/asx-research/1.0/companies/DVL/key-statistics) , revenue rose from A$1.51m to A$1.59m. The net result moved from a loss of A$1.52m to a loss of A$8.52m.
 
-Net earnings were A$7,006,720 lower than in the earlier period, based on rounded reported figures.
+### Operating cash flow
 
-Cash stood at AUD 1,123,000 on 30 September 2026. Operations used AUD 996,000 over the quarter ending on that date. [Cash figures](https://announcements.asx.com.au/asxpdf/20261023/pdf/075pbx5k4j8btl.pdf)
-
-Operating cash flow excludes financing and investing activities. Later capital raisings or spending may have changed the balance.
+Cash stood at A$1.12m on 30 September 2026. Operations used A$996,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261023/pdf/075pbx5k4j8btl.pdf) . That outflow was 88.7% of closing cash. The comparison excludes subsequent funding and changes in spending.
 [DVL company profile →](https://asxbiotech.com/companies/dvl/)

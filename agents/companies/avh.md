@@ -260,6 +260,6 @@ Dr Michael Tarnoff Non-Executive Director [Source](https://announcements.asx.com
 Joe Woody Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260611/pdf/070jddhrl5qwmm.pdf)
 
 Mark J. Foley Independent Non-Executive Director (from 1 Jan 2027) [Source](https://announcements.asx.com.au/asxpdf/20261215/pdf/077v8dwgl4x1wm.pdf)
-[Read the AVH research guide →](https://asxbiotech.com/company-research/avh/)
+[Analysis · How repeatable is RECELL cash generation? →](https://asxbiotech.com/company-research/avh/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/avh/posts/)

@@ -332,6 +332,6 @@ Dr Christopher Roberts AO Independent Non-Executive Director [Source](https://an
 Dr Thomas Ramdahl Independent Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260930/pdf/074r4rs6j4f8rf.pdf)
 
 Allison Rossiter Independent Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260930/pdf/074r4rs6j4f8rf.pdf)
-[Read the CU6 research guide →](https://asxbiotech.com/company-research/cu6/)
+[Analysis · Which imaging study will answer the next question? →](https://asxbiotech.com/company-research/cu6/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/cu6/posts/)

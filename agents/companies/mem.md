@@ -179,6 +179,6 @@ Mr David Tasker Non Exec. Chair [Source](https://asx.api.markitdigital.com/asx-r
 Mr Marjan Mikel Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/MEM/about)
 
 Mr Mathew Watkins Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/MEM/about)
-[Read the MEM research guide →](https://asxbiotech.com/company-research/mem/)
+[Analysis · What would a US clearance mean for Felix adoption? →](https://asxbiotech.com/company-research/mem/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

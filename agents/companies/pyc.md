@@ -288,6 +288,6 @@ Peter Coleman Independent Non-Executive Chair [Source](https://announcements.asx
 Dr Rohan Hockings Managing Director and Chief Executive Officer [Source](https://announcements.asx.com.au/asxpdf/20261211/pdf/077r4p7yzsmpym.pdf)
 
 Prof Ian Constable AO Independent Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260828/pdf/073flph6hqvjgw.pdf)
-[Read the PYC research guide →](https://asxbiotech.com/company-research/pyc/)
+[Analysis · Which PYC program is absorbing the next round of spending? →](https://asxbiotech.com/company-research/pyc/)
 
 [All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/pyc/posts/)
