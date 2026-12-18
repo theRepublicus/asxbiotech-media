@@ -362,3 +362,14 @@ footer {margin-top:32px;border-top:1px solid var(--line)}
 .horizons button{border:none;background:transparent;color:var(--ink2);font:600 14px var(--font);padding:10px 20px;border-radius:5px;cursor:pointer}
 .horizons button[aria-pressed=true]{background:var(--acc);color:white}
 .horizons button:disabled{opacity:.45}
+
+.guidance-study{border-collapse:collapse;width:100%;font:400 15px/1.45 var(--font)}
+.guidance-study caption{text-align:left;margin-bottom:10px;color:var(--mut)}
+.guidance-study :is(th,td){text-align:left;vertical-align:top;padding:12px 6px;border-bottom:1px solid var(--line)}
+.guidance-study tbody th{font-weight:500}
+@media(max-width:600px){
+  .guidance-study{font-size:13px}
+  .guidance-study tr{display:grid;grid-template-columns:1fr 1.2fr 1fr}
+  .guidance-study tr>:first-child{grid-column:1/-1;background:var(--soft);font-weight:650}
+  .guidance-study thead tr>:first-child{display:none}
+}

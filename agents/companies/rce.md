@@ -14,7 +14,7 @@ A$99.40m
 
 Volume
 
-59,884
+9,773
 
 Day range
 
