@@ -1,8 +1,8 @@
 # IDX · How much of the imaging cost program reaches cash flow?
 
-Canonical source: https://asxbiotech.com/company-research/idx/
+Canonical source: https://asxbiotech.com.au/company-research/idx/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## IDX · How much of the imaging cost program reaches cash flow?
 
@@ -25,4 +25,4 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250826/pdf/06nbprm5q6mx
 ### Operating cash flow
 
 Cash stood at [A$51.29m](https://stockanalysis.com/quote/asx/IDX/financials/balance-sheet/) on 30 June 2026. Operations generated A$95.24m in the [year to that date](https://stockanalysis.com/quote/asx/IDX/financials/cash-flow-statement/) . Check customer receipts and working capital movements before treating that inflow as recurring.
-[IDX company profile →](https://asxbiotech.com/companies/idx/)
+[IDX company profile →](https://asxbiotech.com.au/companies/idx/)

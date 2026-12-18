@@ -1,6 +1,6 @@
 # Nyrada (ASX:NYR)
 
-Canonical source: https://asxbiotech.com/companies/nyr/
+Canonical source: https://asxbiotech.com.au/companies/nyr/
 
 ## Nyrada
 
@@ -24,7 +24,7 @@ $0.485 – $0.510
 
 $0.390 – $1.44
 
-[Filings](https://asxbiotech.com/companies/nyr/#announcements) [Catalysts](https://asxbiotech.com/companies/nyr/#catalysts) [Financials](https://asxbiotech.com/companies/nyr/#financials) [Dilution](https://asxbiotech.com/companies/nyr/#ownership) [Company](https://asxbiotech.com/companies/nyr/#company)
+[Filings](https://asxbiotech.com.au/companies/nyr/#announcements) [Catalysts](https://asxbiotech.com.au/companies/nyr/#catalysts) [Financials](https://asxbiotech.com.au/companies/nyr/#financials) [Dilution](https://asxbiotech.com.au/companies/nyr/#ownership) [Company](https://asxbiotech.com.au/companies/nyr/#company)
 
 ### Share price
 
@@ -80,7 +80,7 @@ Earlier announcements
 
 ### Upcoming catalysts
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 H1 2027 · Company target [Xolatryp US IND submission](https://announcements.asx.com.au/asxpdf/20261013/pdf/0757kll019sh77.pdf)
 
@@ -100,7 +100,7 @@ A$1.221m
 
 [Mar 2026](https://announcements.asx.com.au/asxpdf/20260415/pdf/06yhgrkwl2x6nc.pdf) $6.735m
 
-Item 8.5 reported 11.23 quarters of funding. [Compare cash runway →](https://asxbiotech.com/cash-runway/)
+Item 8.5 reported 11.23 quarters of funding. [Compare cash runway →](https://asxbiotech.com.au/cash-runway/)
 
 ### Cash runway calculator
 
@@ -112,7 +112,7 @@ Cash ÷ net quarterly operating outflow × 3. Excludes financing and other flows
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/NYR/financials/balance-sheet/?p=quarterly)
 
 Share count change +17.15%
@@ -274,6 +274,6 @@ Dr Ian Dixon Non-Executive Director [Source](https://announcements.asx.com.au/as
 Marcus Frampton Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260818/pdf/072wfq1smlvfs7.pdf)
 
 Dr Rüdiger Weseloh Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260818/pdf/072wfq1smlvfs7.pdf)
-[Analysis · How does a US filing affect the Xolatryp timetable? →](https://asxbiotech.com/company-research/nyr/)
+[Analysis · How does a US filing affect the Xolatryp timetable? →](https://asxbiotech.com.au/company-research/nyr/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/nyr/posts/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/nyr/posts/)

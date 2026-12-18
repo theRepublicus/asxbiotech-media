@@ -1,6 +1,6 @@
 # ONCOSIL MEDICAL LTD (ASX:OSL)
 
-Canonical source: https://asxbiotech.com/companies/osl/
+Canonical source: https://asxbiotech.com.au/companies/osl/
 
 ## ONCOSIL MEDICAL LTD
 
@@ -20,7 +20,7 @@ Volume
 
 $0.370 – $1.64
 
-[Filings](https://asxbiotech.com/companies/osl/#announcements) [Catalysts](https://asxbiotech.com/companies/osl/#catalysts) [Financials](https://asxbiotech.com/companies/osl/#financials) [Dilution](https://asxbiotech.com/companies/osl/#ownership) [Company](https://asxbiotech.com/companies/osl/#company)
+[Filings](https://asxbiotech.com.au/companies/osl/#announcements) [Catalysts](https://asxbiotech.com.au/companies/osl/#catalysts) [Financials](https://asxbiotech.com.au/companies/osl/#financials) [Dilution](https://asxbiotech.com.au/companies/osl/#ownership) [Company](https://asxbiotech.com.au/companies/osl/#company)
 
 ### Share price
 
@@ -76,7 +76,7 @@ Earlier announcements
 
 ### Upcoming catalysts
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 H1 2027 · Company target [German Phase 3 study start](https://announcements.asx.com.au/asxpdf/20261210/pdf/077pfl0z0xdj32.pdf)
 
@@ -96,7 +96,7 @@ A$3.075m
 
 [Mar 2026](https://announcements.asx.com.au/asxpdf/20260428/pdf/06yxrx17pq9n4w.pdf) $9.293m
 
-Item 8.5 reported 2.84 quarters of funding. [Compare cash runway →](https://asxbiotech.com/cash-runway/)
+Item 8.5 reported 2.84 quarters of funding. [Compare cash runway →](https://asxbiotech.com.au/cash-runway/)
 
 ### Cash runway calculator
 
@@ -108,7 +108,7 @@ Cash ÷ net quarterly operating outflow × 3. Excludes financing and other flows
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/OSL/financials/balance-sheet/?p=quarterly)
 
 Share count change +117.21%
@@ -177,6 +177,6 @@ Dr Thomas George Duthy Non Exec. Chair [Source](https://asx.api.markitdigital.co
 Mr Nigel Lange Managing Director, CEO [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/OSL/about)
 
 Ms Lel Smits Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/OSL/about)
-[Analysis · What would a German study start mean for OncoSil spending? →](https://asxbiotech.com/company-research/osl/)
+[Analysis · What would a German study start mean for OncoSil spending? →](https://asxbiotech.com.au/company-research/osl/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

@@ -1,8 +1,8 @@
 # OCC · Which US opportunities could add to Remplir sales?
 
-Canonical source: https://asxbiotech.com/company-research/occ/
+Canonical source: https://asxbiotech.com.au/company-research/occ/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## OCC · Which US opportunities could add to Remplir sales?
 
@@ -25,4 +25,4 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250829/pdf/06nl5f83n7sf
 ### Operating cash flow
 
 Cash stood at A$5.23m on 30 September 2026. Operations used A$4.47m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261022/pdf/075mjtqvjyzwlt.pdf) . That outflow was 85.5% of closing cash. The comparison excludes subsequent funding and changes in spending.
-[OCC company profile →](https://asxbiotech.com/companies/occ/)
+[OCC company profile →](https://asxbiotech.com.au/companies/occ/)

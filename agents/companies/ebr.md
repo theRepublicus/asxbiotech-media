@@ -1,6 +1,6 @@
 # EBR Systems (ASX:EBR)
 
-Canonical source: https://asxbiotech.com/companies/ebr/
+Canonical source: https://asxbiotech.com.au/companies/ebr/
 
 ## EBR Systems
 
@@ -24,7 +24,7 @@ $0.160 – $0.175
 
 $0.105 – $1.14
 
-[Filings](https://asxbiotech.com/companies/ebr/#announcements) [Catalysts](https://asxbiotech.com/companies/ebr/#catalysts) [Financials](https://asxbiotech.com/companies/ebr/#financials) [Dilution](https://asxbiotech.com/companies/ebr/#ownership) [Company](https://asxbiotech.com/companies/ebr/#company)
+[Filings](https://asxbiotech.com.au/companies/ebr/#announcements) [Catalysts](https://asxbiotech.com.au/companies/ebr/#catalysts) [Financials](https://asxbiotech.com.au/companies/ebr/#financials) [Dilution](https://asxbiotech.com.au/companies/ebr/#ownership) [Company](https://asxbiotech.com.au/companies/ebr/#company)
 
 ### Share price
 
@@ -80,7 +80,7 @@ Earlier announcements
 
 ### Upcoming catalysts
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 By 16 February 2027 · Company target [CMS national coverage decision on the WiSE system](https://announcements.asx.com.au/asxpdf/20261120/pdf/076v1395v8w590.pdf)
 
@@ -106,7 +106,7 @@ Cash ÷ net operating outflow × 12 months. Assumes constant spending from perio
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Sep 2026 · [Share count source](https://stockanalysis.com/quote/asx/EBR/financials/balance-sheet/?p=quarterly)
 
 Share count change +87.93%
@@ -338,6 +338,6 @@ Trevor Moody Non-Executive Director [Source](https://announcements.asx.com.au/as
 Dr Christopher Nave Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260331/pdf/06xzsykx2k97jf.pdf)
 
 Dr David Steinhaus Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260331/pdf/06xzsykx2k97jf.pdf)
-[Analysis · What would Medicare coverage mean for WiSE CRT? →](https://asxbiotech.com/company-research/ebr/)
+[Analysis · What would Medicare coverage mean for WiSE CRT? →](https://asxbiotech.com.au/company-research/ebr/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/ebr/posts/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/ebr/posts/)

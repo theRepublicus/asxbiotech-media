@@ -1,8 +1,8 @@
 # PEB · When will the LOBSTER data support a Cxbladder claim?
 
-Canonical source: https://asxbiotech.com/company-research/peb/
+Canonical source: https://asxbiotech.com.au/company-research/peb/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## PEB · When will the LOBSTER data support a Cxbladder claim?
 
@@ -25,4 +25,4 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20260625/pdf/07103jl1y3mk
 ### Operating cash flow
 
 Cash stood at [NZ$7.78m](https://stockanalysis.com/quote/nze/PEB/financials/balance-sheet/) on 31 March 2026. Operations used NZ$31.94m in the [year to that date](https://stockanalysis.com/quote/nze/PEB/financials/cash-flow-statement/) . That outflow was 410.7% of closing cash. The comparison excludes subsequent funding and changes in spending.
-[PEB company profile →](https://asxbiotech.com/companies/peb/)
+[PEB company profile →](https://asxbiotech.com.au/companies/peb/)

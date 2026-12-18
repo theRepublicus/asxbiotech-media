@@ -1,6 +1,6 @@
 # INVERT GRAPHITE LIMITED (ASX:IVG)
 
-Canonical source: https://asxbiotech.com/companies/ivg/
+Canonical source: https://asxbiotech.com.au/companies/ivg/
 
 ## INVERT GRAPHITE LIMITED
 
@@ -20,7 +20,7 @@ Volume
 
 $0.019 – $0.055
 
-[Filings](https://asxbiotech.com/companies/ivg/#announcements) [Catalysts](https://asxbiotech.com/companies/ivg/#catalysts) [Financials](https://asxbiotech.com/companies/ivg/#financials) [Dilution](https://asxbiotech.com/companies/ivg/#ownership) [Company](https://asxbiotech.com/companies/ivg/#company)
+[Filings](https://asxbiotech.com.au/companies/ivg/#announcements) [Catalysts](https://asxbiotech.com.au/companies/ivg/#catalysts) [Financials](https://asxbiotech.com.au/companies/ivg/#financials) [Dilution](https://asxbiotech.com.au/companies/ivg/#ownership) [Company](https://asxbiotech.com.au/companies/ivg/#company)
 
 ### Share price
 
@@ -76,7 +76,7 @@ Earlier announcements
 
 ### Upcoming catalysts
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 September 2027 · Company target [Curtin research program scheduled end](https://announcements.asx.com.au/asxpdf/20261021/pdf/075l51gv5fhgnw.pdf)
 
@@ -102,7 +102,7 @@ Cash ÷ net operating outflow × 3 months. Assumes constant spending from period
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/IVG/financials/balance-sheet/?p=quarterly)
 
 Share count change +0.00%
@@ -175,6 +175,6 @@ Mr Andrew Boyd Executive Director [Source](https://asx.api.markitdigital.com/asx
 Mr Dominic Allen Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/IVG/about)
 
 Mr Anastasios Arima Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/IVG/about)
-[Analysis · What would turn the Curtin research into a commercial asset? →](https://asxbiotech.com/company-research/ivg/)
+[Analysis · What would turn the Curtin research into a commercial asset? →](https://asxbiotech.com.au/company-research/ivg/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

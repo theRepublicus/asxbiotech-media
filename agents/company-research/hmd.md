@@ -1,8 +1,8 @@
 # HMD · Will the Lee Health integration lift use of HeraCARE?
 
-Canonical source: https://asxbiotech.com/company-research/hmd/
+Canonical source: https://asxbiotech.com.au/company-research/hmd/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## HMD · Will the Lee Health integration lift use of HeraCARE?
 
@@ -25,4 +25,4 @@ Between [FY24](https://announcements.asx.com.au/asxpdf/20250228/pdf/06g45zt4qm84
 ### Operating cash flow
 
 Cash stood at A$2.13m on 30 September 2026. Operations used A$791,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261030/pdf/07612d4r6rnfxm.pdf) . That outflow was 37.1% of closing cash. The comparison excludes subsequent funding and changes in spending.
-[HMD company profile →](https://asxbiotech.com/companies/hmd/)
+[HMD company profile →](https://asxbiotech.com.au/companies/hmd/)

@@ -1,6 +1,6 @@
 # Neuren Pharmaceuticals (ASX:NEU)
 
-Canonical source: https://asxbiotech.com/companies/neu/
+Canonical source: https://asxbiotech.com.au/companies/neu/
 
 ## Neuren Pharmaceuticals
 
@@ -24,7 +24,7 @@ $22.12 – $22.62
 
 $11.00 – $24.55
 
-[Filings](https://asxbiotech.com/companies/neu/#announcements) [Catalysts](https://asxbiotech.com/companies/neu/#catalysts) [Financials](https://asxbiotech.com/companies/neu/#financials) [Dilution](https://asxbiotech.com/companies/neu/#ownership) [Company](https://asxbiotech.com/companies/neu/#company)
+[Filings](https://asxbiotech.com.au/companies/neu/#announcements) [Catalysts](https://asxbiotech.com.au/companies/neu/#catalysts) [Financials](https://asxbiotech.com.au/companies/neu/#financials) [Dilution](https://asxbiotech.com.au/companies/neu/#ownership) [Company](https://asxbiotech.com.au/companies/neu/#company)
 
 ### Share price
 
@@ -80,7 +80,7 @@ Earlier announcements
 
 ### Upcoming catalysts
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 H1 2027 · Company target [NNZ-2591 IND submission for HIE](https://announcements.asx.com.au/asxpdf/20261102/pdf/0764bcy8pfdtwm.pdf)
 
@@ -104,7 +104,7 @@ Operating cash flow was nonnegative over this period, so it cannot support a fin
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/NEU/financials/balance-sheet/?p=quarterly)
 
 Share count change +1.84%
@@ -256,6 +256,6 @@ Dianne Angus Non-Executive Director [Source](https://announcements.asx.com.au/as
 Dr Jenny Harry Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260424/pdf/06ytxvp6hrglcg.pdf)
 
 Joe Basile Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260424/pdf/06ytxvp6hrglcg.pdf)
-[Analysis · How much of Neuren’s income is repeatable? →](https://asxbiotech.com/company-research/neu/)
+[Analysis · How much of Neuren’s income is repeatable? →](https://asxbiotech.com.au/company-research/neu/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/neu/posts/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/neu/posts/)

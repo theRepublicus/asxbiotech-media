@@ -1,6 +1,6 @@
 # Aroa Biosurgery (ASX:ARX)
 
-Canonical source: https://asxbiotech.com/companies/arx/
+Canonical source: https://asxbiotech.com.au/companies/arx/
 
 ## Aroa Biosurgery
 
@@ -24,7 +24,7 @@ $0.500 – $0.510
 
 $0.445 – $0.775
 
-[Filings](https://asxbiotech.com/companies/arx/#announcements) [Watch](https://asxbiotech.com/companies/arx/#catalysts) [Financials](https://asxbiotech.com/companies/arx/#financials) [Dilution](https://asxbiotech.com/companies/arx/#ownership) [Company](https://asxbiotech.com/companies/arx/#company)
+[Filings](https://asxbiotech.com.au/companies/arx/#announcements) [Watch](https://asxbiotech.com.au/companies/arx/#catalysts) [Financials](https://asxbiotech.com.au/companies/arx/#financials) [Dilution](https://asxbiotech.com.au/companies/arx/#ownership) [Company](https://asxbiotech.com.au/companies/arx/#company)
 
 ### Share price
 
@@ -80,7 +80,7 @@ Earlier announcements
 
 ### What to watch
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 Timing unconfirmed [Symphony outpatient payment rate of US$127.14 per sq cm applies through 2027, and to non-sheet products in physician offices from 1 Jan 2027](https://announcements.asx.com.au/asxpdf/20261109/pdf/076df39ntcz9zf.pdf)
 Watch point from 9 Nov 2026. Check later filings for changes.
@@ -105,7 +105,7 @@ Operating cash flow was nonnegative over this period, so it cannot support a fin
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Sep 2026 · [Share count source](https://stockanalysis.com/quote/asx/ARX/financials/balance-sheet/?p=quarterly)
 
 Share count change +0.25%
@@ -273,6 +273,6 @@ Dr Catherine Mohr Independent Non-Executive Director [Source](https://announceme
 Darla Hutton Independent Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260630/pdf/0715d3hf8cjxqw.pdf)
 
 Paul Shearer Independent Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260630/pdf/0715d3hf8cjxqw.pdf)
-[Analysis · How does outpatient reimbursement affect Symphony demand? →](https://asxbiotech.com/company-research/arx/)
+[Analysis · How does outpatient reimbursement affect Symphony demand? →](https://asxbiotech.com.au/company-research/arx/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/arx/posts/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/arx/posts/)

@@ -1,8 +1,8 @@
 # RGT · What would justify moving CimetrA beyond preclinical work?
 
-Canonical source: https://asxbiotech.com/company-research/rgt/
+Canonical source: https://asxbiotech.com.au/company-research/rgt/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## RGT · What would justify moving CimetrA beyond preclinical work?
 
@@ -25,4 +25,4 @@ Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/RGT/
 ### What moved the cash balance?
 
 Cash stood at A$11,000 on 30 September 2026. Operations used A$734,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261023/pdf/075nsslggxbytq.pdf) . Compared with [30 June 2026](https://announcements.asx.com.au/asxpdf/20260728/pdf/0723lc2n10gdkc.pdf) , cash fell by A$130,000. That left A$604,000 more cash than operating flows alone explain. Check investing, financing and exchange movements in the cash flow statement.
-[RGT company profile →](https://asxbiotech.com/companies/rgt/)
+[RGT company profile →](https://asxbiotech.com.au/companies/rgt/)

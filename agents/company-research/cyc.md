@@ -1,8 +1,8 @@
 # CYC · How many US Technegas sites generate repeat orders?
 
-Canonical source: https://asxbiotech.com/company-research/cyc/
+Canonical source: https://asxbiotech.com.au/company-research/cyc/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## CYC · How many US Technegas sites generate repeat orders?
 
@@ -25,4 +25,4 @@ Between [FY24](https://announcements.asx.com.au/asxpdf/20260327/pdf/06xws3prftry
 ### Operating cash flow
 
 Cash stood at [A$6.63m](https://stockanalysis.com/quote/asx/CYC/financials/balance-sheet/) on 31 December 2025. Operations used A$17.33m in the [year to that date](https://stockanalysis.com/quote/asx/CYC/financials/cash-flow-statement/) . That outflow was 261.5% of closing cash. The comparison excludes subsequent funding and changes in spending.
-[CYC company profile →](https://asxbiotech.com/companies/cyc/)
+[CYC company profile →](https://asxbiotech.com.au/companies/cyc/)

@@ -1,8 +1,8 @@
 # NUZ · What does expanded access add to the NUZ-001 evidence?
 
-Canonical source: https://asxbiotech.com/company-research/nuz/
+Canonical source: https://asxbiotech.com.au/company-research/nuz/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## NUZ · What does expanded access add to the NUZ-001 evidence?
 
@@ -25,4 +25,4 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250826/pdf/06nbsr5kvmcy
 ### Operating cash flow
 
 Cash stood at A$11.43m on 30 September 2026. Operations used A$7.90m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261028/pdf/075wkwkcr6tdlb.pdf) . That outflow was 69.1% of closing cash. The comparison excludes subsequent funding and changes in spending.
-[NUZ company profile →](https://asxbiotech.com/companies/nuz/)
+[NUZ company profile →](https://asxbiotech.com.au/companies/nuz/)

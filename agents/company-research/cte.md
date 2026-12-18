@@ -1,8 +1,8 @@
 # CTE · Can Auburn earn enough to absorb its fixed costs?
 
-Canonical source: https://asxbiotech.com/company-research/cte/
+Canonical source: https://asxbiotech.com.au/company-research/cte/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## CTE · Can Auburn earn enough to absorb its fixed costs?
 
@@ -25,4 +25,4 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20260818/pdf/072wmkgb771r
 ### Operating cash flow
 
 Cash stood at [A$2.24m](https://stockanalysis.com/quote/asx/CTE/financials/balance-sheet/) on 30 June 2026. Operations generated A$2.82m in the [year to that date](https://stockanalysis.com/quote/asx/CTE/financials/cash-flow-statement/) . Check customer receipts and working capital movements before treating that inflow as recurring.
-[CTE company profile →](https://asxbiotech.com/companies/cte/)
+[CTE company profile →](https://asxbiotech.com.au/companies/cte/)

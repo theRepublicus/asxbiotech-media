@@ -1,8 +1,8 @@
 # CU6 · Which imaging study will answer the next question?
 
-Canonical source: https://asxbiotech.com/company-research/cu6/
+Canonical source: https://asxbiotech.com.au/company-research/cu6/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## CU6 · Which imaging study will answer the next question?
 
@@ -25,4 +25,4 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250828/pdf/06nht4by8r6f
 ### Operating cash flow
 
 Cash stood at A$152.90m on 30 September 2026. Operations used A$23.15m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261030/pdf/0761tsnzbk6sgg.pdf) . That outflow was 15.1% of closing cash. The comparison excludes subsequent funding and changes in spending.
-[CU6 company profile →](https://asxbiotech.com/companies/cu6/)
+[CU6 company profile →](https://asxbiotech.com.au/companies/cu6/)

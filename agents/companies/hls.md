@@ -1,6 +1,6 @@
 # Healius (ASX:HLS)
 
-Canonical source: https://asxbiotech.com/companies/hls/
+Canonical source: https://asxbiotech.com.au/companies/hls/
 
 ## Healius
 
@@ -24,7 +24,7 @@ $0.625 – $0.657
 
 $0.300 – $1.05
 
-[Filings](https://asxbiotech.com/companies/hls/#announcements) [Catalysts](https://asxbiotech.com/companies/hls/#catalysts) [Financials](https://asxbiotech.com/companies/hls/#financials) [Dilution](https://asxbiotech.com/companies/hls/#ownership) [Company](https://asxbiotech.com/companies/hls/#company)
+[Filings](https://asxbiotech.com.au/companies/hls/#announcements) [Catalysts](https://asxbiotech.com.au/companies/hls/#catalysts) [Financials](https://asxbiotech.com.au/companies/hls/#financials) [Dilution](https://asxbiotech.com.au/companies/hls/#ownership) [Company](https://asxbiotech.com.au/companies/hls/#company)
 
 ### Share price
 
@@ -80,7 +80,7 @@ Earlier announcements
 
 ### Upcoming catalysts
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 H2 FY27 · Company guidance [Completion of the Agilex Biolabs sale to Novotech once FIRB approves](https://announcements.asx.com.au/asxpdf/20261120/pdf/076v2q000f2kt2.pdf)
 
@@ -104,7 +104,7 @@ Operating cash flow was nonnegative over this period, so it cannot support a fin
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/HLS/financials/balance-sheet/?p=quarterly)
 
 Share count change +0.00%
@@ -343,6 +343,6 @@ Professor Bruce Robinson AC Independent Non-Executive Director [Source](https://
 Steven Rubic Independent Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260923/pdf/074dbsypwkvfjb.pdf)
 
 Charlie Taylor Independent Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260923/pdf/074dbsypwkvfjb.pdf)
-[Analysis · What will the pathology business retain from an Agilex sale? →](https://asxbiotech.com/company-research/hls/)
+[Analysis · What will the pathology business retain from an Agilex sale? →](https://asxbiotech.com.au/company-research/hls/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/hls/posts/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/hls/posts/)

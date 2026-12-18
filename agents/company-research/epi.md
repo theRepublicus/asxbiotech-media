@@ -1,8 +1,8 @@
 # EPI · How much observation remains after DETECT recruitment?
 
-Canonical source: https://asxbiotech.com/company-research/epi/
+Canonical source: https://asxbiotech.com.au/company-research/epi/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## EPI · How much observation remains after DETECT recruitment?
 
@@ -25,4 +25,4 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20260826/pdf/07377xbw7gdx
 ### Operating cash flow
 
 Cash stood at A$65.14m on 30 September 2026. Operations used A$10.48m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261028/pdf/075wd5rq530c8b.pdf) . That outflow was 16.1% of closing cash. The comparison excludes subsequent funding and changes in spending.
-[EPI company profile →](https://asxbiotech.com/companies/epi/)
+[EPI company profile →](https://asxbiotech.com.au/companies/epi/)

@@ -1,8 +1,8 @@
 # ID1 · What makes a Windrose validation sample useful?
 
-Canonical source: https://asxbiotech.com/company-research/id1/
+Canonical source: https://asxbiotech.com.au/company-research/id1/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## ID1 · What makes a Windrose validation sample useful?
 
@@ -25,4 +25,4 @@ Between [FY24](https://announcements.asx.com.au/asxpdf/20261009/pdf/0754kvtnl0l8
 ### Operating cash flow
 
 Cash stood at [US$669,000](https://stockanalysis.com/quote/asx/ID1/financials/balance-sheet/) on 31 December 2025. Operations used US$2.21m in the [year to that date](https://stockanalysis.com/quote/asx/ID1/financials/cash-flow-statement/) . That outflow was 330.2% of closing cash. The comparison excludes subsequent funding and changes in spending.
-[ID1 company profile →](https://asxbiotech.com/companies/id1/)
+[ID1 company profile →](https://asxbiotech.com.au/companies/id1/)

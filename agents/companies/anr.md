@@ -1,6 +1,6 @@
 # ANATARA LIFESCIENCES LTD (ASX:ANR)
 
-Canonical source: https://asxbiotech.com/companies/anr/
+Canonical source: https://asxbiotech.com.au/companies/anr/
 
 ## ANATARA LIFESCIENCES LTD
 
@@ -20,7 +20,7 @@ Volume
 
 $0.0070 – $0.014
 
-[Filings](https://asxbiotech.com/companies/anr/#announcements) [Watch](https://asxbiotech.com/companies/anr/#catalysts) [Financials](https://asxbiotech.com/companies/anr/#financials) [Dilution](https://asxbiotech.com/companies/anr/#ownership) [Company](https://asxbiotech.com/companies/anr/#company)
+[Filings](https://asxbiotech.com.au/companies/anr/#announcements) [Watch](https://asxbiotech.com.au/companies/anr/#catalysts) [Financials](https://asxbiotech.com.au/companies/anr/#financials) [Dilution](https://asxbiotech.com.au/companies/anr/#ownership) [Company](https://asxbiotech.com.au/companies/anr/#company)
 
 ### Share price
 
@@ -68,7 +68,7 @@ Earlier announcements
 
 ### What to watch
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 Timing unconfirmed [Demonstration batch and stability testing](https://announcements.asx.com.au/asxpdf/20261013/pdf/07582jfp0yndtg.pdf)
 Watch point from 13 Oct 2026. Check later filings for changes.
@@ -93,7 +93,7 @@ Operating cash flow was nonnegative over this period, so it cannot support a fin
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/ANR/financials/balance-sheet/?p=quarterly)
 
 Share count change +48.07%
@@ -164,6 +164,6 @@ Mr John Michailidis Executive Director [Source](https://asx.api.markitdigital.co
 Mr Jonathan William Lindh Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/ANR/about)
 
 Mr Dirk van Dissel Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/ANR/about)
-[Analysis · What would make the obesity program ready for the next stage? →](https://asxbiotech.com/company-research/anr/)
+[Analysis · What would make the obesity program ready for the next stage? →](https://asxbiotech.com.au/company-research/anr/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

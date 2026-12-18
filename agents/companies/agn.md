@@ -1,6 +1,6 @@
 # ARGENICA THERAPEUTICS LIMITED (ASX:AGN)
 
-Canonical source: https://asxbiotech.com/companies/agn/
+Canonical source: https://asxbiotech.com.au/companies/agn/
 
 ## ARGENICA THERAPEUTICS LIMITED
 
@@ -20,7 +20,7 @@ Volume
 
 $0.070 – $0.345
 
-[Filings](https://asxbiotech.com/companies/agn/#announcements) [Watch](https://asxbiotech.com/companies/agn/#catalysts) [Financials](https://asxbiotech.com/companies/agn/#financials) [Dilution](https://asxbiotech.com/companies/agn/#ownership) [Company](https://asxbiotech.com/companies/agn/#company)
+[Filings](https://asxbiotech.com.au/companies/agn/#announcements) [Watch](https://asxbiotech.com.au/companies/agn/#catalysts) [Financials](https://asxbiotech.com.au/companies/agn/#financials) [Dilution](https://asxbiotech.com.au/companies/agn/#ownership) [Company](https://asxbiotech.com.au/companies/agn/#company)
 
 ### Share price
 
@@ -76,7 +76,7 @@ Earlier announcements
 
 ### What to watch
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 Timing unconfirmed [Request for an FDA Type A meeting](https://announcements.asx.com.au/asxpdf/20261119/pdf/076tb2sn23mtrg.pdf)
 Watch point from 19 Nov 2026. Check later filings for changes.
@@ -95,7 +95,7 @@ A$0.970m
 
 [Jun 2026](https://announcements.asx.com.au/asxpdf/20260724/pdf/0720gqlkzjg0t0.pdf) $6.355m
 
-Item 8.5 reported 5.5 quarters of funding. [Compare cash runway →](https://asxbiotech.com/cash-runway/)
+Item 8.5 reported 5.5 quarters of funding. [Compare cash runway →](https://asxbiotech.com.au/cash-runway/)
 
 ### Cash runway calculator
 
@@ -107,7 +107,7 @@ Cash ÷ net quarterly operating outflow × 3. Excludes financing and other flows
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/AGN/financials/balance-sheet/?p=quarterly)
 
 Share count change +0.01%
@@ -174,6 +174,6 @@ Directors · 19 Dec 2026
 Dr Liz Dallimore Managing Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/AGN/about)
 
 Ms Emma Waldon CFO [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/AGN/about)
-[Analysis · What would resolve the US hold on Xaranetide? →](https://asxbiotech.com/company-research/agn/)
+[Analysis · What would resolve the US hold on Xaranetide? →](https://asxbiotech.com.au/company-research/agn/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

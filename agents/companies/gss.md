@@ -1,6 +1,6 @@
 # GENETIC SIGNATURES LIMITED (ASX:GSS)
 
-Canonical source: https://asxbiotech.com/companies/gss/
+Canonical source: https://asxbiotech.com.au/companies/gss/
 
 ## GENETIC SIGNATURES LIMITED
 
@@ -20,7 +20,7 @@ Volume
 
 $0.051 – $0.250
 
-[Filings](https://asxbiotech.com/companies/gss/#announcements) [Watch](https://asxbiotech.com/companies/gss/#catalysts) [Financials](https://asxbiotech.com/companies/gss/#financials) [Dilution](https://asxbiotech.com/companies/gss/#ownership) [Company](https://asxbiotech.com/companies/gss/#company)
+[Filings](https://asxbiotech.com.au/companies/gss/#announcements) [Watch](https://asxbiotech.com.au/companies/gss/#catalysts) [Financials](https://asxbiotech.com.au/companies/gss/#financials) [Dilution](https://asxbiotech.com.au/companies/gss/#ownership) [Company](https://asxbiotech.com.au/companies/gss/#company)
 
 ### Share price
 
@@ -76,7 +76,7 @@ Earlier announcements
 
 ### What to watch
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 Timing unconfirmed [Standalone strategy following the end of the proposed merger](https://announcements.asx.com.au/asxpdf/20261118/pdf/076qwpgdxx6zbc.pdf)
 Watch point from 18 Nov 2026. Check later filings for changes.
@@ -97,7 +97,7 @@ A$0.983m
 
 [Mar 2026](https://announcements.asx.com.au/asxpdf/20260429/pdf/06yz2thj1k6yq4.pdf) $25.695m
 
-Item 8.5 reported 21.3 quarters of funding. [Compare cash runway →](https://asxbiotech.com/cash-runway/)
+Item 8.5 reported 21.3 quarters of funding. [Compare cash runway →](https://asxbiotech.com.au/cash-runway/)
 
 ### Cash runway calculator
 
@@ -109,7 +109,7 @@ Cash ÷ net quarterly operating outflow × 3. Excludes financing and other flows
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/GSS/financials/balance-sheet/?p=quarterly)
 
 Share count change +0.00%
@@ -182,6 +182,6 @@ Mr John Robert Melki Director [Source](https://asx.api.markitdigital.com/asx-res
 Dr Jenny Harry Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/GSS/about)
 
 Mrs Anne Lockwood Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/GSS/about)
-[Analysis · What does EasyScreen need to support a standalone business? →](https://asxbiotech.com/company-research/gss/)
+[Analysis · What does EasyScreen need to support a standalone business? →](https://asxbiotech.com.au/company-research/gss/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

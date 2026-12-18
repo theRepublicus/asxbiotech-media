@@ -1,8 +1,8 @@
 # TRJ · How quickly can new components contribute to earnings?
 
-Canonical source: https://asxbiotech.com/company-research/trj/
+Canonical source: https://asxbiotech.com.au/company-research/trj/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## TRJ · How quickly can new components contribute to earnings?
 
@@ -25,4 +25,4 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250828/pdf/06ng8dfldklh
 ### Operating cash flow
 
 Cash stood at [A$12.62m](https://stockanalysis.com/quote/asx/TRJ/financials/balance-sheet/) on 30 June 2026. Operations generated A$242,000 in the [year to that date](https://stockanalysis.com/quote/asx/TRJ/financials/cash-flow-statement/) . Check customer receipts and working capital movements before treating that inflow as recurring.
-[TRJ company profile →](https://asxbiotech.com/companies/trj/)
+[TRJ company profile →](https://asxbiotech.com.au/companies/trj/)

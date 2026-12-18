@@ -1,6 +1,6 @@
 # CANN GROUP LIMITED (ASX:CAN)
 
-Canonical source: https://asxbiotech.com/companies/can/
+Canonical source: https://asxbiotech.com.au/companies/can/
 
 ## CANN GROUP LIMITED
 
@@ -20,7 +20,7 @@ Volume
 
 $0.0020 – $0.011
 
-[Filings](https://asxbiotech.com/companies/can/#announcements) [Watch](https://asxbiotech.com/companies/can/#catalysts) [Financials](https://asxbiotech.com/companies/can/#financials) [Dilution](https://asxbiotech.com/companies/can/#ownership) [Company](https://asxbiotech.com/companies/can/#company)
+[Filings](https://asxbiotech.com.au/companies/can/#announcements) [Watch](https://asxbiotech.com.au/companies/can/#catalysts) [Financials](https://asxbiotech.com.au/companies/can/#financials) [Dilution](https://asxbiotech.com.au/companies/can/#ownership) [Company](https://asxbiotech.com.au/companies/can/#company)
 
 ### Share price
 
@@ -76,7 +76,7 @@ Earlier announcements
 
 ### What to watch
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 Timing unconfirmed [Cash receipts following September invoicing](https://announcements.asx.com.au/asxpdf/20261030/pdf/076134l78vg6tt.pdf)
 Watch point from 30 Oct 2026. Check later filings for changes.
@@ -95,7 +95,7 @@ A$0.733m
 
 [Mar 2026](https://announcements.asx.com.au/asxpdf/20260429/pdf/06yzjfsklgzh4z.pdf) $0.330m
 
-Item 8.5 reported 0.9 quarters of funding. [Compare cash runway →](https://asxbiotech.com/cash-runway/)
+Item 8.5 reported 0.9 quarters of funding. [Compare cash runway →](https://asxbiotech.com.au/cash-runway/)
 
 ### Cash runway calculator
 
@@ -107,7 +107,7 @@ Cash ÷ net quarterly operating outflow × 3. Excludes financing and other flows
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/CAN/financials/balance-sheet/?p=quarterly)
 
 Share count change +161.03%
@@ -176,6 +176,6 @@ Mr Peter Kopanidis Director [Source](https://asx.api.markitdigital.com/asx-resea
 Mr Douglas Rathbone Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/CAN/about)
 
 Mr Mike Ryan Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/CAN/about)
-[Analysis · How quickly do Mildura shipments turn into cash? →](https://asxbiotech.com/company-research/can/)
+[Analysis · How quickly do Mildura shipments turn into cash? →](https://asxbiotech.com.au/company-research/can/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

@@ -1,8 +1,8 @@
 # 1AI · How useful are GapWatch shortage forecasts?
 
-Canonical source: https://asxbiotech.com/company-research/1ai/
+Canonical source: https://asxbiotech.com.au/company-research/1ai/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## 1AI · How useful are GapWatch shortage forecasts?
 
@@ -25,4 +25,4 @@ Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/1AI/
 ### Operating cash flow
 
 Cash stood at A$3.15m on 30 September 2026. Operations used A$787,456 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760kqt0bvyh30.pdf) . That outflow was 25.0% of closing cash. The comparison excludes subsequent funding and changes in spending.
-[1AI company profile →](https://asxbiotech.com/companies/1ai/)
+[1AI company profile →](https://asxbiotech.com.au/companies/1ai/)

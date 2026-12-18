@@ -1,8 +1,8 @@
 # ALC · How much of Miya Flow is live in hospitals?
 
-Canonical source: https://asxbiotech.com/company-research/alc/
+Canonical source: https://asxbiotech.com.au/company-research/alc/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## ALC · How much of Miya Flow is live in hospitals?
 
@@ -25,4 +25,4 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250828/pdf/06ng56klr9zf
 ### Operating cash flow
 
 Cash stood at A$20.64m on 30 June 2026. Operations generated A$7.73m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20260723/pdf/071z7fnh1b6f8t.pdf) . Check customer receipts and working capital movements before treating that inflow as recurring.
-[ALC company profile →](https://asxbiotech.com/companies/alc/)
+[ALC company profile →](https://asxbiotech.com.au/companies/alc/)

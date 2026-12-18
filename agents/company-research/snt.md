@@ -1,8 +1,8 @@
 # SNT · What remains after the SNT-9465 development decision?
 
-Canonical source: https://asxbiotech.com/company-research/snt/
+Canonical source: https://asxbiotech.com.au/company-research/snt/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## SNT · What remains after the SNT-9465 development decision?
 
@@ -25,4 +25,4 @@ Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/SNT/
 ### Operating cash flow
 
 Cash stood at A$14.06m on 30 September 2026. Operations generated A$649,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261030/pdf/0761jc4fjg32wz.pdf) . Check customer receipts and working capital movements before treating that inflow as recurring.
-[SNT company profile →](https://asxbiotech.com/companies/snt/)
+[SNT company profile →](https://asxbiotech.com.au/companies/snt/)

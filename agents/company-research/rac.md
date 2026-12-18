@@ -1,8 +1,8 @@
 # RAC · Are HARNESS-1 site openings translating into enrolment?
 
-Canonical source: https://asxbiotech.com/company-research/rac/
+Canonical source: https://asxbiotech.com.au/company-research/rac/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## RAC · Are HARNESS-1 site openings translating into enrolment?
 
@@ -25,4 +25,4 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250826/pdf/06ncjlbxppyw
 ### Operating cash flow
 
 Cash stood at A$30.74m on 30 September 2026. Operations used A$3.54m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261022/pdf/075mst8lft9pgf.pdf) . That outflow was 11.5% of closing cash. The comparison excludes subsequent funding and changes in spending.
-[RAC company profile →](https://asxbiotech.com/companies/rac/) [Racura opens three more Australian sites for its HARNESS-1 lung cancer trial →](https://asxbiotech.com/news/rac-03180357/)
+[RAC company profile →](https://asxbiotech.com.au/companies/rac/) [Racura opens three more Australian sites for its HARNESS-1 lung cancer trial →](https://asxbiotech.com.au/news/rac-03180357/)

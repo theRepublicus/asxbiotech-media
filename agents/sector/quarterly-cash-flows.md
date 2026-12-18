@@ -1,8 +1,8 @@
 # How quarterly operating cash outflows changed across ASX biotech
 
-Canonical source: https://asxbiotech.com/sector/quarterly-cash-flows/
+Canonical source: https://asxbiotech.com.au/sector/quarterly-cash-flows/
 
-[News & analysis](https://asxbiotech.com/news/) / Sector analysis
+[News & analysis](https://asxbiotech.com.au/news/) / Sector analysis
 
 ## How quarterly operating cash outflows changed across ASX biotech
 

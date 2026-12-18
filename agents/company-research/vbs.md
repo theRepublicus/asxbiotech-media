@@ -1,8 +1,8 @@
 # VBS · How could FDA feedback change the VB0004 development plan?
 
-Canonical source: https://asxbiotech.com/company-research/vbs/
+Canonical source: https://asxbiotech.com.au/company-research/vbs/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## VBS · How could FDA feedback change the VB0004 development plan?
 
@@ -25,4 +25,4 @@ Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/VBS/
 ### Operating cash flow
 
 Cash stood at A$410,000 on 30 September 2026. Operations used A$309,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261029/pdf/075zh5nkf724m8.pdf) . That outflow was 75.4% of closing cash. The comparison excludes subsequent funding and changes in spending.
-[VBS company profile →](https://asxbiotech.com/companies/vbs/)
+[VBS company profile →](https://asxbiotech.com.au/companies/vbs/)

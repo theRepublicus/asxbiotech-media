@@ -1,6 +1,6 @@
 # Alterity Therapeutics (ASX:ATH)
 
-Canonical source: https://asxbiotech.com/companies/ath/
+Canonical source: https://asxbiotech.com.au/companies/ath/
 
 ## Alterity Therapeutics
 
@@ -24,7 +24,7 @@ $0.180 – $0.190
 
 $0.165 – $0.785
 
-[Filings](https://asxbiotech.com/companies/ath/#announcements) [Catalysts](https://asxbiotech.com/companies/ath/#catalysts) [Financials](https://asxbiotech.com/companies/ath/#financials) [Dilution](https://asxbiotech.com/companies/ath/#ownership) [Company](https://asxbiotech.com/companies/ath/#company)
+[Filings](https://asxbiotech.com.au/companies/ath/#announcements) [Catalysts](https://asxbiotech.com.au/companies/ath/#catalysts) [Financials](https://asxbiotech.com.au/companies/ath/#financials) [Dilution](https://asxbiotech.com.au/companies/ath/#ownership) [Company](https://asxbiotech.com.au/companies/ath/#company)
 
 ### Share price
 
@@ -80,7 +80,7 @@ Earlier announcements
 
 ### Upcoming catalysts
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 By year-end 2026 · Company guidance [Phase 3 trial start-up activities under way](https://announcements.asx.com.au/asxpdf/20261030/pdf/07618qz0t18b2g.pdf)
 
@@ -100,7 +100,7 @@ A$1.339m
 
 [Mar 2026](https://announcements.asx.com.au/asxpdf/20260430/pdf/06z1wn76sm1gp1.pdf) $44.528m
 
-Item 8.5 reported 30.8 quarters of funding. [Compare cash runway →](https://asxbiotech.com/cash-runway/)
+Item 8.5 reported 30.8 quarters of funding. [Compare cash runway →](https://asxbiotech.com.au/cash-runway/)
 
 ### Cash runway calculator
 
@@ -112,7 +112,7 @@ Cash ÷ net quarterly operating outflow × 3. Excludes financing and other flows
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/ATH/financials/balance-sheet/?p=quarterly)
 
 Share count change +19.15%
@@ -518,6 +518,6 @@ Lawrence Gozlan Non-Executive Director [Source](https://announcements.asx.com.au
 Peter Marks Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20261127/pdf/0775g7jxbff2l0.pdf)
 
 Ann Cunningham Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20261127/pdf/0775g7jxbff2l0.pdf)
-[Analysis · When does ATH434 Phase 3 spending become committed? →](https://asxbiotech.com/company-research/ath/)
+[Analysis · When does ATH434 Phase 3 spending become committed? →](https://asxbiotech.com.au/company-research/ath/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/ath/posts/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/ath/posts/)

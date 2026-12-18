@@ -1,6 +1,6 @@
 # Prescient Therapeutics (ASX:PTX)
 
-Canonical source: https://asxbiotech.com/companies/ptx/
+Canonical source: https://asxbiotech.com.au/companies/ptx/
 
 ## Prescient Therapeutics
 
@@ -24,7 +24,7 @@ $0.011 – $0.014
 
 $0.010 – $0.096
 
-[Filings](https://asxbiotech.com/companies/ptx/#announcements) [Watch](https://asxbiotech.com/companies/ptx/#catalysts) [Financials](https://asxbiotech.com/companies/ptx/#financials) [Dilution](https://asxbiotech.com/companies/ptx/#ownership) [Company](https://asxbiotech.com/companies/ptx/#company)
+[Filings](https://asxbiotech.com.au/companies/ptx/#announcements) [Watch](https://asxbiotech.com.au/companies/ptx/#catalysts) [Financials](https://asxbiotech.com.au/companies/ptx/#financials) [Dilution](https://asxbiotech.com.au/companies/ptx/#ownership) [Company](https://asxbiotech.com.au/companies/ptx/#company)
 
 ### Share price
 
@@ -80,7 +80,7 @@ Earlier announcements
 
 ### What to watch
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 Timing unconfirmed [March 2027 quarter Appendix 4C](https://announcements.asx.com.au/asxpdf/20261013/pdf/0757wycx471znb.pdf)
 Watch point from 13 Oct 2026. Check later filings for changes.
@@ -107,7 +107,7 @@ Cash ÷ net operating outflow × 3 months. Assumes constant spending from period
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/PTX/financials/balance-sheet/?p=quarterly)
 
 Share count change +30.57%
@@ -243,6 +243,6 @@ Ms Melanie Farris Non-Executive Director [Source](https://announcements.asx.com.
 Dr Ellen Feigal Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260821/pdf/07316nmtn8bzb4.pdf)
 
 Dr Gavin Shepherd Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20261006/pdf/074znjnpb3fkrv.pdf)
-[Analysis · How far can available cash support PTX-100 follow-up? →](https://asxbiotech.com/company-research/ptx/)
+[Analysis · How far can available cash support PTX-100 follow-up? →](https://asxbiotech.com.au/company-research/ptx/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/ptx/posts/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/ptx/posts/)

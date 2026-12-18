@@ -1,6 +1,6 @@
 # Botanix Pharmaceuticals (ASX:BOT)
 
-Canonical source: https://asxbiotech.com/companies/bot/
+Canonical source: https://asxbiotech.com.au/companies/bot/
 
 ## Botanix Pharmaceuticals
 
@@ -24,7 +24,7 @@ $0.0090 – $0.010
 
 $0.0080 – $0.150
 
-[Filings](https://asxbiotech.com/companies/bot/#announcements) [Catalysts](https://asxbiotech.com/companies/bot/#catalysts) [Financials](https://asxbiotech.com/companies/bot/#financials) [Dilution](https://asxbiotech.com/companies/bot/#ownership) [Company](https://asxbiotech.com/companies/bot/#company)
+[Filings](https://asxbiotech.com.au/companies/bot/#announcements) [Catalysts](https://asxbiotech.com.au/companies/bot/#catalysts) [Financials](https://asxbiotech.com.au/companies/bot/#financials) [Dilution](https://asxbiotech.com.au/companies/bot/#ownership) [Company](https://asxbiotech.com.au/companies/bot/#company)
 
 ### Share price
 
@@ -80,7 +80,7 @@ Earlier announcements
 
 ### Upcoming catalysts
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 12 Jan 2027 · Company milestone [Onset and duration of sweat reduction paper published online in SKIN The Journal of Cutaneous Medicine](https://announcements.asx.com.au/asxpdf/20261210/pdf/077pd4lqt54dr2.pdf)
 
@@ -100,7 +100,7 @@ A$9.225m
 
 [Mar 2026](https://announcements.asx.com.au/asxpdf/20260429/pdf/06yz9ly4n8rw4n.pdf) $22.100m
 
-Item 8.5 reported 4.19 quarters of funding. [Compare cash runway →](https://asxbiotech.com/cash-runway/)
+Item 8.5 reported 4.19 quarters of funding. [Compare cash runway →](https://asxbiotech.com.au/cash-runway/)
 
 ### Cash runway calculator
 
@@ -112,7 +112,7 @@ Cash ÷ net quarterly operating outflow × 3. Excludes financing and other flows
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/BOT/financials/balance-sheet/?p=quarterly)
 
 Share count change +39.43%
@@ -256,6 +256,6 @@ Dr Patricia Walker Non-Executive Director [Source](https://announcements.asx.com
 Mr Andrew Bickley Interim Non-Executive Director and Company Secretary [Source](https://announcements.asx.com.au/asxpdf/20261130/pdf/0778ybw4ft0c7l.pdf)
 
 Mr Graeme Morissey Chief Financial Officer (Australia) and Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260826/pdf/0738j8rhsrj599.pdf)
-[Analysis · Does Sofdra use continue after the first prescription? →](https://asxbiotech.com/company-research/bot/)
+[Analysis · Does Sofdra use continue after the first prescription? →](https://asxbiotech.com.au/company-research/bot/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/bot/posts/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/bot/posts/)

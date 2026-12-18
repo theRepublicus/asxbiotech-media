@@ -1,8 +1,8 @@
 # OSS · How much of seaweed revenue comes from harvesting?
 
-Canonical source: https://asxbiotech.com/company-research/oss/
+Canonical source: https://asxbiotech.com.au/company-research/oss/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## OSS · How much of seaweed revenue comes from harvesting?
 
@@ -25,4 +25,4 @@ Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/OSS/
 ### Operating cash flow
 
 Cash stood at A$72,000 on 30 September 2026. Operations used A$177,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261030/pdf/076236lmvgmcf0.pdf) . That outflow was 245.8% of closing cash. The comparison excludes subsequent funding and changes in spending.
-[OSS company profile →](https://asxbiotech.com/companies/oss/)
+[OSS company profile →](https://asxbiotech.com.au/companies/oss/)

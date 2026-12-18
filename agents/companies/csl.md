@@ -1,6 +1,6 @@
 # CSL Limited (ASX:CSL)
 
-Canonical source: https://asxbiotech.com/companies/csl/
+Canonical source: https://asxbiotech.com.au/companies/csl/
 
 ## CSL Limited
 
@@ -24,7 +24,7 @@ $193.78 – $198.29
 
 $90.00 – $210.65
 
-[Filings](https://asxbiotech.com/companies/csl/#announcements) [Catalysts](https://asxbiotech.com/companies/csl/#catalysts) [Financials](https://asxbiotech.com/companies/csl/#financials) [Dilution](https://asxbiotech.com/companies/csl/#ownership) [Company](https://asxbiotech.com/companies/csl/#company)
+[Filings](https://asxbiotech.com.au/companies/csl/#announcements) [Catalysts](https://asxbiotech.com.au/companies/csl/#catalysts) [Financials](https://asxbiotech.com.au/companies/csl/#financials) [Dilution](https://asxbiotech.com.au/companies/csl/#ownership) [Company](https://asxbiotech.com.au/companies/csl/#company)
 
 ### Share price
 
@@ -80,7 +80,7 @@ Earlier announcements
 
 ### Upcoming catalysts
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 Mid-2027 · Company target [Clinical activities using Broadmeadows plasma manufacturing material](https://announcements.asx.com.au/asxpdf/20260729/pdf/07257sm52ttd3q.pdf)
 
@@ -104,7 +104,7 @@ Operating cash flow was nonnegative over this period, so it cannot support a fin
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/CSL/financials/balance-sheet/?p=quarterly)
 
 Share count change -1.09%
@@ -276,6 +276,6 @@ Costa Saroukos Non-Executive Director [Source](https://announcements.asx.com.au/
 Elaine Sorg Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260818/pdf/072vppn8s55bwq.pdf)
 
 Alison Watkins AM Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260818/pdf/072vppn8s55bwq.pdf)
-[Analysis · How much of CSL’s earnings change reached operating cash flow? →](https://asxbiotech.com/company-research/csl/)
+[Analysis · How much of CSL’s earnings change reached operating cash flow? →](https://asxbiotech.com.au/company-research/csl/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/csl/posts/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/csl/posts/)

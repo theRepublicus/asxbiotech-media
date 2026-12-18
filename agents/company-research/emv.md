@@ -1,8 +1,8 @@
 # EMV · Where will the emu scanner evidence apply?
 
-Canonical source: https://asxbiotech.com/company-research/emv/
+Canonical source: https://asxbiotech.com.au/company-research/emv/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## EMV · Where will the emu scanner evidence apply?
 
@@ -25,4 +25,4 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250828/pdf/06nh6d4xwkbl
 ### Operating cash flow
 
 Cash stood at A$18.09m on 30 September 2026. Operations generated A$1.01m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261026/pdf/075rp9y45214g6.pdf) . Check customer receipts and working capital movements before treating that inflow as recurring.
-Historical cash figures. Check more recent filings before assessing current liquidity. [EMV company profile →](https://asxbiotech.com/companies/emv/)
+Historical cash figures. Check more recent filings before assessing current liquidity. [EMV company profile →](https://asxbiotech.com.au/companies/emv/)

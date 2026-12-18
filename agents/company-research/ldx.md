@@ -1,8 +1,8 @@
 # LDX · Which patients could a FebriDx expansion reach?
 
-Canonical source: https://asxbiotech.com/company-research/ldx/
+Canonical source: https://asxbiotech.com.au/company-research/ldx/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## LDX · Which patients could a FebriDx expansion reach?
 
@@ -25,4 +25,4 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250828/pdf/06ngs21qvhlk
 ### Operating cash flow
 
 Cash stood at US$11.79m on 30 September 2026. Operations used US$4.70m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261027/pdf/075ttj4zx1r83r.pdf) . That outflow was 39.9% of closing cash. The comparison excludes subsequent funding and changes in spending.
-[LDX company profile →](https://asxbiotech.com/companies/ldx/)
+[LDX company profile →](https://asxbiotech.com.au/companies/ldx/)

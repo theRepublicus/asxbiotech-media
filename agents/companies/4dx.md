@@ -1,6 +1,6 @@
 # 4DMedical (ASX:4DX)
 
-Canonical source: https://asxbiotech.com/companies/4dx/
+Canonical source: https://asxbiotech.com.au/companies/4dx/
 
 ## 4DMedical
 
@@ -24,7 +24,7 @@ $2.07 – $2.20
 
 $2.02 – $7.55
 
-[Filings](https://asxbiotech.com/companies/4dx/#announcements) [Catalysts](https://asxbiotech.com/companies/4dx/#catalysts) [Financials](https://asxbiotech.com/companies/4dx/#financials) [Dilution](https://asxbiotech.com/companies/4dx/#ownership) [Company](https://asxbiotech.com/companies/4dx/#company)
+[Filings](https://asxbiotech.com.au/companies/4dx/#announcements) [Catalysts](https://asxbiotech.com.au/companies/4dx/#catalysts) [Financials](https://asxbiotech.com.au/companies/4dx/#financials) [Dilution](https://asxbiotech.com.au/companies/4dx/#ownership) [Company](https://asxbiotech.com.au/companies/4dx/#company)
 
 ### Share price
 
@@ -80,7 +80,7 @@ Earlier announcements
 
 ### Upcoming catalysts
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 July 2027 · Company milestone [Stanford Medicine software agreement term ends (12-month renewal through July 2027)](https://announcements.asx.com.au/asxpdf/20261028/pdf/075wjmryq5ykxd.pdf)
 
@@ -102,7 +102,7 @@ A$15.174m
 
 [Mar 2026](https://announcements.asx.com.au/asxpdf/20260430/pdf/06z1lrzt0ky1z0.pdf) $203.010m
 
-Item 8.5 reported 16.0 quarters of funding. [Compare cash runway →](https://asxbiotech.com/cash-runway/)
+Item 8.5 reported 16.0 quarters of funding. [Compare cash runway →](https://asxbiotech.com.au/cash-runway/)
 
 ### Cash runway calculator
 
@@ -114,7 +114,7 @@ Cash ÷ net quarterly operating outflow × 3. Excludes financing and other flows
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/4DX/financials/balance-sheet/?p=quarterly)
 
 Share count change +28.36%
@@ -260,6 +260,6 @@ Dr Geraldine McGinty Non-Executive Director [Source](https://announcements.asx.c
 Prof Christine Jenkins AM Independent Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260923/pdf/074fm2k1kxqnf5.pdf)
 
 Brett Sandercock Independent Non-Executive Director; chairs Audit and Risk Committee [Source](https://announcements.asx.com.au/asxpdf/20261116/pdf/076mrsp831h689.pdf)
-[Analysis · When does a CT:VQ agreement become recurring revenue? →](https://asxbiotech.com/company-research/4dx/)
+[Analysis · When does a CT:VQ agreement become recurring revenue? →](https://asxbiotech.com.au/company-research/4dx/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/4dx/posts/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/4dx/posts/)

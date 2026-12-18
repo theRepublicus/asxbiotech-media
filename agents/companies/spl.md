@@ -1,6 +1,6 @@
 # Starpharma Holdings (ASX:SPL)
 
-Canonical source: https://asxbiotech.com/companies/spl/
+Canonical source: https://asxbiotech.com.au/companies/spl/
 
 ## Starpharma Holdings
 
@@ -24,7 +24,7 @@ $0.460 – $0.510
 
 $0.320 – $0.875
 
-[Filings](https://asxbiotech.com/companies/spl/#announcements) [Catalysts](https://asxbiotech.com/companies/spl/#catalysts) [Financials](https://asxbiotech.com/companies/spl/#financials) [Dilution](https://asxbiotech.com/companies/spl/#ownership) [Company](https://asxbiotech.com/companies/spl/#company)
+[Filings](https://asxbiotech.com.au/companies/spl/#announcements) [Catalysts](https://asxbiotech.com.au/companies/spl/#catalysts) [Financials](https://asxbiotech.com.au/companies/spl/#financials) [Dilution](https://asxbiotech.com.au/companies/spl/#ownership) [Company](https://asxbiotech.com.au/companies/spl/#company)
 
 ### Share price
 
@@ -80,7 +80,7 @@ Earlier announcements
 
 ### Upcoming catalysts
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 H1 2027 · Company target [DEP HER2-Lu initial imaging data](https://announcements.asx.com.au/asxpdf/20261217/pdf/077yh2bw67s820.pdf)
 
@@ -102,7 +102,7 @@ A$5.904m
 
 [Mar 2026](https://announcements.asx.com.au/asxpdf/20260429/pdf/06yzqx45by1cjy.pdf) $14.062m
 
-Item 8.5 reported 5.9 quarters of funding. [Compare cash runway →](https://asxbiotech.com/cash-runway/)
+Item 8.5 reported 5.9 quarters of funding. [Compare cash runway →](https://asxbiotech.com.au/cash-runway/)
 
 ### Cash runway calculator
 
@@ -114,7 +114,7 @@ Cash ÷ net quarterly operating outflow × 3. Excludes financing and other flows
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/SPL/financials/balance-sheet/?p=quarterly)
 
 Share count change +0.65%
@@ -278,6 +278,6 @@ Rob Thomas AO Non-Executive Director (Chair from June 2014 to the 6 Nov 2026 AGM
 Lynda Cheng Non-Executive Director; Chair of Remuneration and Nomination [Source](https://announcements.asx.com.au/asxpdf/20260826/pdf/0737ntwn1x01cl.pdf)
 
 Dr Jeff Davies Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20261022/pdf/075mv851xvnbjm.pdf)
-[Analysis · What can early DEP HER2-Lu imaging establish? →](https://asxbiotech.com/company-research/spl/)
+[Analysis · What can early DEP HER2-Lu imaging establish? →](https://asxbiotech.com.au/company-research/spl/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/spl/posts/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/spl/posts/)

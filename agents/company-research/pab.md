@@ -1,8 +1,8 @@
 # PAB · What should readers look for in the RLS-2202 readout?
 
-Canonical source: https://asxbiotech.com/company-research/pab/
+Canonical source: https://asxbiotech.com.au/company-research/pab/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## PAB · What should readers look for in the RLS-2202 readout?
 
@@ -25,4 +25,4 @@ Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/PAB/
 ### What moved the cash balance?
 
 Cash stood at A$2.23m on 30 September 2026. Operations used A$1.25m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261029/pdf/075xypmjckm9f1.pdf) . Compared with [30 June 2026](https://announcements.asx.com.au/asxpdf/20260722/pdf/071y9mkclv2cx9.pdf) , cash fell by A$1.13m. That left A$125,000 more cash than operating flows alone explain. Check investing, financing and exchange movements in the cash flow statement.
-[PAB company profile →](https://asxbiotech.com/companies/pab/)
+[PAB company profile →](https://asxbiotech.com.au/companies/pab/)

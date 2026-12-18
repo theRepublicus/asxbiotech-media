@@ -1,6 +1,6 @@
 # AVECHO BIOTECHNOLOGY LIMITED (ASX:AVE)
 
-Canonical source: https://asxbiotech.com/companies/ave/
+Canonical source: https://asxbiotech.com.au/companies/ave/
 
 ## AVECHO BIOTECHNOLOGY LIMITED
 
@@ -20,7 +20,7 @@ Volume
 
 $0.0070 – $0.027
 
-[Filings](https://asxbiotech.com/companies/ave/#announcements) [Watch](https://asxbiotech.com/companies/ave/#catalysts) [Financials](https://asxbiotech.com/companies/ave/#financials) [Dilution](https://asxbiotech.com/companies/ave/#ownership) [Company](https://asxbiotech.com/companies/ave/#company)
+[Filings](https://asxbiotech.com.au/companies/ave/#announcements) [Watch](https://asxbiotech.com.au/companies/ave/#catalysts) [Financials](https://asxbiotech.com.au/companies/ave/#financials) [Dilution](https://asxbiotech.com.au/companies/ave/#ownership) [Company](https://asxbiotech.com.au/companies/ave/#company)
 
 ### Share price
 
@@ -76,7 +76,7 @@ Earlier announcements
 
 ### What to watch
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 Timing unconfirmed [Activation of further insomnia study sites, subject to funding](https://announcements.asx.com.au/asxpdf/20261210/pdf/077pgpz1hn61q6.pdf)
 Watch point from 10 Dec 2026. Check later filings for changes.
@@ -95,7 +95,7 @@ A$1.770m
 
 [Mar 2026](https://announcements.asx.com.au/asxpdf/20260429/pdf/06yz6xx7hc5c6y.pdf) $4.340m
 
-Item 8.5 reported 2.98 quarters of funding. [Compare cash runway →](https://asxbiotech.com/cash-runway/)
+Item 8.5 reported 2.98 quarters of funding. [Compare cash runway →](https://asxbiotech.com.au/cash-runway/)
 
 ### Cash runway calculator
 
@@ -107,7 +107,7 @@ Cash ÷ net quarterly operating outflow × 3. Excludes financing and other flows
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/AVE/financials/balance-sheet/?p=quarterly)
 
 Share count change +21.75%
@@ -182,6 +182,6 @@ Dr Ross Murdoch Non Exec. Director [Source](https://asx.api.markitdigital.com/as
 Dr Roksan Libinaki Chief Op. Officer [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/AVE/about)
 
 Mr Subaraj Subramaniam CFO [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/AVE/about)
-[Analysis · Are new insomnia study sites bringing in patients? →](https://asxbiotech.com/company-research/ave/)
+[Analysis · Are new insomnia study sites bringing in patients? →](https://asxbiotech.com.au/company-research/ave/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

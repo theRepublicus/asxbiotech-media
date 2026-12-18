@@ -1,8 +1,8 @@
 # Historical mergers and acquisitions
 
-Canonical source: https://asxbiotech.com/ma-tracker/
+Canonical source: https://asxbiotech.com.au/ma-tracker/
 
-[← Research](https://asxbiotech.com/tools/)
+[← Research](https://asxbiotech.com.au/tools/)
 
 ## Historical M&A tracker
 

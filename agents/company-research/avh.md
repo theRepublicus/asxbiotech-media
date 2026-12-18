@@ -1,8 +1,8 @@
 # AVH · How repeatable is RECELL cash generation?
 
-Canonical source: https://asxbiotech.com/company-research/avh/
+Canonical source: https://asxbiotech.com.au/company-research/avh/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## AVH · How repeatable is RECELL cash generation?
 
@@ -25,4 +25,4 @@ Between [FY24](https://announcements.asx.com.au/asxpdf/20260213/pdf/06w8jf5yqmyc
 ### Operating cash flow
 
 Cash stood at [US$10.24m](https://stockanalysis.com/stocks/rcel/financials/balance-sheet/) on 31 December 2025. Operations used US$31.20m in the [year to that date](https://stockanalysis.com/stocks/rcel/financials/cash-flow-statement/) . That outflow was 304.5% of closing cash. The comparison excludes subsequent funding and changes in spending.
-[AVH company profile →](https://asxbiotech.com/companies/avh/)
+[AVH company profile →](https://asxbiotech.com.au/companies/avh/)

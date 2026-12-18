@@ -1,8 +1,8 @@
 # TTX · What would TegenEOS clearance mean for distribution?
 
-Canonical source: https://asxbiotech.com/company-research/ttx/
+Canonical source: https://asxbiotech.com.au/company-research/ttx/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## TTX · What would TegenEOS clearance mean for distribution?
 
@@ -25,4 +25,4 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20260820/pdf/072z9l1c9h02
 ### Operating cash flow
 
 Cash stood at A$26.35m on 30 September 2026. Operations used A$4.10m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760dxng1x276f.pdf) . That outflow was 15.6% of closing cash. The comparison excludes subsequent funding and changes in spending.
-[TTX company profile →](https://asxbiotech.com/companies/ttx/)
+[TTX company profile →](https://asxbiotech.com.au/companies/ttx/)

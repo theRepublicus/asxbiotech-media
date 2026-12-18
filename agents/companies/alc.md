@@ -1,6 +1,6 @@
 # Alcidion Group (ASX:ALC)
 
-Canonical source: https://asxbiotech.com/companies/alc/
+Canonical source: https://asxbiotech.com.au/companies/alc/
 
 ## Alcidion Group
 
@@ -24,7 +24,7 @@ $1.13 – $1.18
 
 $0.830 – $1.45
 
-[Filings](https://asxbiotech.com/companies/alc/#announcements) [Watch](https://asxbiotech.com/companies/alc/#catalysts) [Financials](https://asxbiotech.com/companies/alc/#financials) [Dilution](https://asxbiotech.com/companies/alc/#ownership) [Company](https://asxbiotech.com/companies/alc/#company)
+[Filings](https://asxbiotech.com.au/companies/alc/#announcements) [Watch](https://asxbiotech.com.au/companies/alc/#catalysts) [Financials](https://asxbiotech.com.au/companies/alc/#financials) [Dilution](https://asxbiotech.com.au/companies/alc/#ownership) [Company](https://asxbiotech.com.au/companies/alc/#company)
 
 ### Share price
 
@@ -80,7 +80,7 @@ Earlier announcements
 
 ### What to watch
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 Timing unconfirmed [Miya Flow implementation at Northern Care Alliance replaces ExtraMed](https://announcements.asx.com.au/asxpdf/20260930/pdf/074q3vw93t7dbt.pdf)
 Watch point from 30 Sep 2026. Check later filings for changes.
@@ -107,7 +107,7 @@ Operating cash flow was nonnegative over this period, so it cannot support a fin
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/ALC/financials/balance-sheet/?p=quarterly)
 
 Share count change +0.05%
@@ -259,6 +259,6 @@ Daniel Sharp Non-Executive Director [Source](https://announcements.asx.com.au/as
 William Smart Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260819/pdf/072x6bmdh42kb8.pdf)
 
 Prof Andrew Way AM Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260819/pdf/072x6bmdh42kb8.pdf)
-[Analysis · How much of Miya Flow is live in hospitals? →](https://asxbiotech.com/company-research/alc/)
+[Analysis · How much of Miya Flow is live in hospitals? →](https://asxbiotech.com.au/company-research/alc/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/alc/posts/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/alc/posts/)

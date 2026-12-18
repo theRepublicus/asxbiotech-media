@@ -1,6 +1,6 @@
 # BIOTRON LIMITED (ASX:BIT)
 
-Canonical source: https://asxbiotech.com/companies/bit/
+Canonical source: https://asxbiotech.com.au/companies/bit/
 
 ## BIOTRON LIMITED
 
@@ -20,7 +20,7 @@ Volume
 
 $0.0010 – $0.0040
 
-[Filings](https://asxbiotech.com/companies/bit/#announcements) [Watch](https://asxbiotech.com/companies/bit/#catalysts) [Financials](https://asxbiotech.com/companies/bit/#financials) [Dilution](https://asxbiotech.com/companies/bit/#ownership) [Company](https://asxbiotech.com/companies/bit/#company)
+[Filings](https://asxbiotech.com.au/companies/bit/#announcements) [Watch](https://asxbiotech.com.au/companies/bit/#catalysts) [Financials](https://asxbiotech.com.au/companies/bit/#financials) [Dilution](https://asxbiotech.com.au/companies/bit/#ownership) [Company](https://asxbiotech.com.au/companies/bit/#company)
 
 ### Share price
 
@@ -76,7 +76,7 @@ Earlier announcements
 
 ### What to watch
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 Timing unconfirmed [EMA advice on the pivotal study pathway](https://announcements.asx.com.au/asxpdf/20261028/pdf/075wrxljswpl8s.pdf)
 Watch point from 28 Oct 2026. Check later filings for changes.
@@ -97,7 +97,7 @@ A$0.494m
 
 [Mar 2026](https://announcements.asx.com.au/asxpdf/20260429/pdf/06yzq6d45ys243.pdf) $1.776m
 
-Item 8.5 reported 2.15 quarters of funding. [Compare cash runway →](https://asxbiotech.com/cash-runway/)
+Item 8.5 reported 2.15 quarters of funding. [Compare cash runway →](https://asxbiotech.com.au/cash-runway/)
 
 ### Cash runway calculator
 
@@ -109,7 +109,7 @@ Cash ÷ net quarterly operating outflow × 3. Excludes financing and other flows
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/BIT/financials/balance-sheet/?p=quarterly)
 
 Share count change +103.57%
@@ -182,6 +182,6 @@ Mr Michael James Medway Non Exec. Director [Source](https://asx.api.markitdigita
 Dr Michael Joseph Thurn Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/BIT/about)
 
 Mr Graeme David Wald Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/BIT/about)
-[Analysis · How could EMA advice change the SedRx study budget? →](https://asxbiotech.com/company-research/bit/)
+[Analysis · How could EMA advice change the SedRx study budget? →](https://asxbiotech.com.au/company-research/bit/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

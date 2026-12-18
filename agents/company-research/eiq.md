@@ -1,8 +1,8 @@
 # EIQ · Will EchoSolv change care after a positive scan?
 
-Canonical source: https://asxbiotech.com/company-research/eiq/
+Canonical source: https://asxbiotech.com.au/company-research/eiq/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## EIQ · Will EchoSolv change care after a positive scan?
 
@@ -25,4 +25,4 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250925/pdf/06ppktqtnjn7
 ### What moved the cash balance?
 
 Cash stood at A$107.78m on 30 September 2026. Operations used A$5.88m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261026/pdf/075rh4w2nf0yd9.pdf) . Compared with [30 June 2026](https://announcements.asx.com.au/asxpdf/20260727/pdf/0722n2d14bmv01.pdf) , cash rose by A$99.07m. That left A$104.95m more cash than operating flows alone explain. Check investing, financing and exchange movements in the cash flow statement.
-[EIQ company profile →](https://asxbiotech.com/companies/eiq/)
+[EIQ company profile →](https://asxbiotech.com.au/companies/eiq/)

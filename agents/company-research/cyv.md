@@ -1,8 +1,8 @@
 # CYV · What evidence would justify further spending on CYV-101?
 
-Canonical source: https://asxbiotech.com/company-research/cyv/
+Canonical source: https://asxbiotech.com.au/company-research/cyv/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## CYV · What evidence would justify further spending on CYV-101?
 
@@ -25,4 +25,4 @@ Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/CYV/
 ### What moved the cash balance?
 
 Cash stood at A$27.46m on 30 September 2026. Operations used A$2.36m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261029/pdf/075ygzh61hdwvx.pdf) . Compared with [30 June 2026](https://announcements.asx.com.au/asxpdf/20260727/pdf/0722qcvf9c0bcj.pdf) , cash fell by A$2.56m. That left A$194,000 less cash than operating flows alone explain. Check investing, financing and exchange movements in the cash flow statement.
-[CYV company profile →](https://asxbiotech.com/companies/cyv/)
+[CYV company profile →](https://asxbiotech.com.au/companies/cyv/)

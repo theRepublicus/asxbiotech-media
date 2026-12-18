@@ -1,8 +1,8 @@
 # SLD · How much liquidity does the Perceptive facility actually provide?
 
-Canonical source: https://asxbiotech.com/company-research/sld/
+Canonical source: https://asxbiotech.com.au/company-research/sld/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## SLD · How much liquidity does the Perceptive facility actually provide?
 
@@ -25,4 +25,4 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20251203/pdf/06swvjq8gbdt
 ### Operating cash flow
 
 Cash stood at US$73.61m on 30 September 2026. Operations used US$42.67m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261029/pdf/075ydqpdgmd860.pdf) . That outflow was 58.0% of closing cash. The comparison excludes subsequent funding and changes in spending.
-[SLD company profile →](https://asxbiotech.com/companies/sld/)
+[SLD company profile →](https://asxbiotech.com.au/companies/sld/)

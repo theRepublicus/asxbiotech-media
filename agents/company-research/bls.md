@@ -1,8 +1,8 @@
 # BLS · When can the Scottish facility contribute revenue?
 
-Canonical source: https://asxbiotech.com/company-research/bls/
+Canonical source: https://asxbiotech.com.au/company-research/bls/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## BLS · When can the Scottish facility contribute revenue?
 
@@ -25,4 +25,4 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20260831/pdf/073htftwn12l
 ### Operating cash flow
 
 Cash stood at A$12.71m on 30 September 2026. Operations generated A$1.96m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261015/pdf/075c2br776pldl.pdf) . Check customer receipts and working capital movements before treating that inflow as recurring.
-[BLS company profile →](https://asxbiotech.com/companies/bls/)
+[BLS company profile →](https://asxbiotech.com.au/companies/bls/)

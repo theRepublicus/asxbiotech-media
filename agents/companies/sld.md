@@ -1,6 +1,6 @@
 # Saluda Medical (ASX:SLD)
 
-Canonical source: https://asxbiotech.com/companies/sld/
+Canonical source: https://asxbiotech.com.au/companies/sld/
 
 ## Saluda Medical
 
@@ -24,7 +24,7 @@ $0.185 – $0.197
 
 $0.165 – $1.46
 
-[Filings](https://asxbiotech.com/companies/sld/#announcements) [Catalysts](https://asxbiotech.com/companies/sld/#catalysts) [Financials](https://asxbiotech.com/companies/sld/#financials) [Dilution](https://asxbiotech.com/companies/sld/#ownership) [Company](https://asxbiotech.com/companies/sld/#company)
+[Filings](https://asxbiotech.com.au/companies/sld/#announcements) [Catalysts](https://asxbiotech.com.au/companies/sld/#catalysts) [Financials](https://asxbiotech.com.au/companies/sld/#financials) [Dilution](https://asxbiotech.com.au/companies/sld/#ownership) [Company](https://asxbiotech.com.au/companies/sld/#company)
 
 ### Share price
 
@@ -80,7 +80,7 @@ Earlier announcements
 
 ### Upcoming catalysts
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 By 31 December 2026 · Company milestone [Last day to draw the third US$25m Perceptive loan tranche (subject to conditions)](https://announcements.asx.com.au/asxpdf/20260701/pdf/07173zqqs01jc0.pdf)
 
@@ -106,7 +106,7 @@ Cash ÷ net operating outflow × 3 months. Assumes constant spending from period
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/SLD/financials/balance-sheet/?p=quarterly)
 
 Share count change +0.00%
@@ -239,6 +239,6 @@ Robert Faulkner Non-Executive Director [Source](https://announcements.asx.com.au
 Robert Palmisano Independent Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20261023/pdf/075ppv72gq8pn2.pdf)
 
 Dr Geoffrey Brooke Independent Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20261023/pdf/075ppv72gq8pn2.pdf)
-[Analysis · How much liquidity does the Perceptive facility actually provide? →](https://asxbiotech.com/company-research/sld/)
+[Analysis · How much liquidity does the Perceptive facility actually provide? →](https://asxbiotech.com.au/company-research/sld/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/sld/posts/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/sld/posts/)

@@ -1,6 +1,6 @@
 # Mesoblast (ASX:MSB)
 
-Canonical source: https://asxbiotech.com/companies/msb/
+Canonical source: https://asxbiotech.com.au/companies/msb/
 
 ## Mesoblast
 
@@ -24,7 +24,7 @@ $1.69 – $1.76
 
 $1.60 – $3.31
 
-[Filings](https://asxbiotech.com/companies/msb/#announcements) [Catalysts](https://asxbiotech.com/companies/msb/#catalysts) [Financials](https://asxbiotech.com/companies/msb/#financials) [Dilution](https://asxbiotech.com/companies/msb/#ownership) [Company](https://asxbiotech.com/companies/msb/#company)
+[Filings](https://asxbiotech.com.au/companies/msb/#announcements) [Catalysts](https://asxbiotech.com.au/companies/msb/#catalysts) [Financials](https://asxbiotech.com.au/companies/msb/#financials) [Dilution](https://asxbiotech.com.au/companies/msb/#ownership) [Company](https://asxbiotech.com.au/companies/msb/#company)
 
 ### Share price
 
@@ -80,7 +80,7 @@ Earlier announcements
 
 ### Upcoming catalysts
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 Mid-2027 · Company target [Rexlemestrocel-L back pain trial topline results](https://announcements.asx.com.au/asxpdf/20260827/pdf/07396nlwrrhwk1.pdf)
 
@@ -106,7 +106,7 @@ Cash ÷ net operating outflow × 3 months. Assumes constant spending from period
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/MSB/financials/balance-sheet/?p=quarterly)
 
 Share count change +1.31%
@@ -314,6 +314,6 @@ Jane Bell AM Non-Executive Director [Source](https://announcements.asx.com.au/as
 Lyn Cobley AM Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20261201/pdf/077bqgmqx9x7df.pdf)
 
 Jon Voigtman Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20261012/pdf/0756yxgjgmxx0r.pdf)
-[Analysis · Can Ryoncil growth narrow Mesoblast’s funding gap? →](https://asxbiotech.com/company-research/msb/)
+[Analysis · Can Ryoncil growth narrow Mesoblast’s funding gap? →](https://asxbiotech.com.au/company-research/msb/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/msb/posts/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/msb/posts/)

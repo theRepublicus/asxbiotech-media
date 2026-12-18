@@ -1,8 +1,8 @@
 # AFP · What would a US eye drop filing change?
 
-Canonical source: https://asxbiotech.com/company-research/afp/
+Canonical source: https://asxbiotech.com.au/company-research/afp/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## AFP · What would a US eye drop filing change?
 
@@ -25,4 +25,4 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20260521/pdf/06zt3513wdtf
 ### Operating cash flow
 
 Cash stood at [NZ$10.24m](https://stockanalysis.com/quote/nze/AFT/financials/balance-sheet/) on 31 March 2026. Operations used NZ$9.54m in the [year to that date](https://stockanalysis.com/quote/nze/AFT/financials/cash-flow-statement/) . That outflow was 93.2% of closing cash. The comparison excludes subsequent funding and changes in spending.
-[AFP company profile →](https://asxbiotech.com/companies/afp/)
+[AFP company profile →](https://asxbiotech.com.au/companies/afp/)

@@ -1,6 +1,6 @@
 # PATRYS LIMITED (ASX:PAB)
 
-Canonical source: https://asxbiotech.com/companies/pab/
+Canonical source: https://asxbiotech.com.au/companies/pab/
 
 ## PATRYS LIMITED
 
@@ -20,7 +20,7 @@ Volume
 
 $0.018 – $0.052
 
-[Filings](https://asxbiotech.com/companies/pab/#announcements) [Catalysts](https://asxbiotech.com/companies/pab/#catalysts) [Financials](https://asxbiotech.com/companies/pab/#financials) [Dilution](https://asxbiotech.com/companies/pab/#ownership) [Company](https://asxbiotech.com/companies/pab/#company)
+[Filings](https://asxbiotech.com.au/companies/pab/#announcements) [Catalysts](https://asxbiotech.com.au/companies/pab/#catalysts) [Financials](https://asxbiotech.com.au/companies/pab/#financials) [Dilution](https://asxbiotech.com.au/companies/pab/#ownership) [Company](https://asxbiotech.com.au/companies/pab/#company)
 
 ### Share price
 
@@ -76,7 +76,7 @@ Earlier announcements
 
 ### Upcoming catalysts
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 Q1 2027 · Company target [RLS-2202 Phase 1a topline results](https://announcements.asx.com.au/asxpdf/20261217/pdf/077ydk9btnnyx5.pdf)
 
@@ -96,7 +96,7 @@ A$1.252m
 
 [Mar 2026](https://announcements.asx.com.au/asxpdf/20260515/pdf/06zn1cnyxwjs2z.pdf) $1.196m
 
-Item 8.5 reported 1.78 quarters of funding. [Compare cash runway →](https://asxbiotech.com/cash-runway/)
+Item 8.5 reported 1.78 quarters of funding. [Compare cash runway →](https://asxbiotech.com.au/cash-runway/)
 
 ### Cash runway calculator
 
@@ -108,7 +108,7 @@ Cash ÷ net quarterly operating outflow × 3. Excludes financing and other flows
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/PAB/financials/balance-sheet/?p=quarterly)
 
 Share count change +95.68%
@@ -167,6 +167,6 @@ Ms Leanne Kite Non Exec. Director [Source](https://asx.api.markitdigital.com/asx
 Mr Brian Leedman Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/PAB/about)
 
 Dr Anton Uvarov Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/PAB/about)
-[Analysis · What should readers look for in the RLS-2202 readout? →](https://asxbiotech.com/company-research/pab/)
+[Analysis · What should readers look for in the RLS-2202 readout? →](https://asxbiotech.com.au/company-research/pab/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

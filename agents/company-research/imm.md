@@ -1,8 +1,8 @@
 # IMM · Which Immutep program does the next clinical update concern?
 
-Canonical source: https://asxbiotech.com/company-research/imm/
+Canonical source: https://asxbiotech.com.au/company-research/imm/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## IMM · Which Immutep program does the next clinical update concern?
 
@@ -25,4 +25,4 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250829/pdf/06nkmgnt0r26
 ### Operating cash flow
 
 Cash stood at A$48.41m on 30 September 2026. Operations used A$19.13m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261029/pdf/075xwdtf11m6km.pdf) . That outflow was 39.5% of closing cash. The comparison excludes subsequent funding and changes in spending.
-Historical cash figures. Check more recent filings before assessing current liquidity. [IMM company profile →](https://asxbiotech.com/companies/imm/)
+Historical cash figures. Check more recent filings before assessing current liquidity. [IMM company profile →](https://asxbiotech.com.au/companies/imm/)

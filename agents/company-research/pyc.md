@@ -1,8 +1,8 @@
 # PYC · Which PYC program is absorbing the next round of spending?
 
-Canonical source: https://asxbiotech.com/company-research/pyc/
+Canonical source: https://asxbiotech.com.au/company-research/pyc/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## PYC · Which PYC program is absorbing the next round of spending?
 
@@ -25,4 +25,4 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250828/pdf/06nj84k1s43z
 ### Operating cash flow
 
 Cash stood at A$16.82m on 30 September 2026. Operations used A$14.86m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261029/pdf/075y6h4mgwcjfm.pdf) . That outflow was 88.3% of closing cash. The comparison excludes subsequent funding and changes in spending.
-[PYC company profile →](https://asxbiotech.com/companies/pyc/)
+[PYC company profile →](https://asxbiotech.com.au/companies/pyc/)

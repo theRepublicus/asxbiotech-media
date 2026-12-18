@@ -1,8 +1,8 @@
 # LGP · Are higher production volumes turning into customer payments?
 
-Canonical source: https://asxbiotech.com/company-research/lgp/
+Canonical source: https://asxbiotech.com.au/company-research/lgp/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## LGP · Are higher production volumes turning into customer payments?
 
@@ -25,4 +25,4 @@ Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/LGP/
 ### Operating cash flow
 
 Cash stood at A$22.31m on 30 September 2026. Operations generated A$4.42m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261030/pdf/0762694ln536cr.pdf) . Check customer receipts and working capital movements before treating that inflow as recurring.
-[LGP company profile →](https://asxbiotech.com/companies/lgp/)
+[LGP company profile →](https://asxbiotech.com.au/companies/lgp/)

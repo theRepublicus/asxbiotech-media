@@ -1,7 +1,7 @@
 (() => {
   'use strict';
   const id = document.currentScript.dataset.stream;
-  if (location.origin !== 'https://asxbiotech.com' || !/^G-[A-Z0-9]{6,20}$/.test(id)) return;
+  if (location.origin !== 'https://asxbiotech.com.au' || !/^G-[A-Z0-9]{6,20}$/.test(id)) return;
   const key = 'asxb:analytics:v1';
   const read = () => { try { return localStorage.getItem(key); } catch { return null; } };
   const settings = document.createElement('button');
@@ -38,7 +38,7 @@
       window['ga-disable-'+id] = true;
     }
     for (const name of ['_ga','_ga_'+id.slice(2)]) {
-      for (const domain of ['', '; domain=asxbiotech.com']) document.cookie=name+'=; Max-Age=0; path=/'+domain;
+      for (const domain of ['', '; domain=asxbiotech.com.au']) document.cookie=name+'=; Max-Age=0; path=/'+domain;
     }
     if (active) location.reload();
   }

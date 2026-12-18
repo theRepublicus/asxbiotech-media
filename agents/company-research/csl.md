@@ -1,8 +1,8 @@
 # CSL · How much of CSL’s earnings change reached operating cash flow?
 
-Canonical source: https://asxbiotech.com/company-research/csl/
+Canonical source: https://asxbiotech.com.au/company-research/csl/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## CSL · How much of CSL’s earnings change reached operating cash flow?
 
@@ -25,4 +25,4 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20260818/pdf/072vppn8s55b
 ### Operating cash flow
 
 Cash stood at [US$1,513.00m](https://stockanalysis.com/quote/asx/CSL/financials/balance-sheet/) on 30 June 2026. Operations generated US$3,512.00m in the [year to that date](https://stockanalysis.com/quote/asx/CSL/financials/cash-flow-statement/) . Check customer receipts and working capital movements before treating that inflow as recurring.
-[CSL company profile →](https://asxbiotech.com/companies/csl/)
+[CSL company profile →](https://asxbiotech.com.au/companies/csl/)

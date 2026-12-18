@@ -1,6 +1,6 @@
 # Nova Eye Medical (ASX:EYE)
 
-Canonical source: https://asxbiotech.com/companies/eye/
+Canonical source: https://asxbiotech.com.au/companies/eye/
 
 ## Nova Eye Medical
 
@@ -24,7 +24,7 @@ $0.150 – $0.155
 
 $0.100 – $0.205
 
-[Filings](https://asxbiotech.com/companies/eye/#announcements) [Catalysts](https://asxbiotech.com/companies/eye/#catalysts) [Financials](https://asxbiotech.com/companies/eye/#financials) [Dilution](https://asxbiotech.com/companies/eye/#ownership) [Company](https://asxbiotech.com/companies/eye/#company)
+[Filings](https://asxbiotech.com.au/companies/eye/#announcements) [Catalysts](https://asxbiotech.com.au/companies/eye/#catalysts) [Financials](https://asxbiotech.com.au/companies/eye/#financials) [Dilution](https://asxbiotech.com.au/companies/eye/#ownership) [Company](https://asxbiotech.com.au/companies/eye/#company)
 
 ### Share price
 
@@ -80,7 +80,7 @@ Earlier announcements
 
 ### Upcoming catalysts
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 FY27 · Company milestone [Sales excluding China of US$26m to US$31m, positive EBITDA](https://announcements.asx.com.au/asxpdf/20261027/pdf/075v36727q0ktw.pdf)
 
@@ -104,7 +104,7 @@ Operating cash flow was nonnegative over this period, so it cannot support a fin
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/EYE/financials/balance-sheet/?p=quarterly)
 
 Share count change +0.25%
@@ -250,6 +250,6 @@ Dan Webb Independent Non-Executive Director [Source](https://announcements.asx.c
 Dr Thomas (Tom) Duthy Independent Non-Executive Director (from 29 Oct 2026) [Source](https://announcements.asx.com.au/asxpdf/20261120/pdf/076vbnq50gn9h9.pdf)
 
 Mike Southard Former Executive Director (resigned 23 Oct 2026) [Source](https://announcements.asx.com.au/asxpdf/20261023/pdf/075pmjl7db0f56.pdf)
-[Analysis · How much of iTrack growth comes from outside China? →](https://asxbiotech.com/company-research/eye/)
+[Analysis · How much of iTrack growth comes from outside China? →](https://asxbiotech.com.au/company-research/eye/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/eye/posts/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/eye/posts/)

@@ -1,12 +1,12 @@
 # ASX biotech investor theses
 
-Canonical source: https://asxbiotech.com/investor-theses/
+Canonical source: https://asxbiotech.com.au/investor-theses/
 
 ## Investor theses
 
 Assessments reflect the review date and may have changed.
 
-[MYX](https://asxbiotech.com/companies/myx/)
+[MYX](https://asxbiotech.com.au/companies/myx/)
 
 ### [Funicular Funds LP (Cable Car Capital; director Jacob Ma-Weaver)](https://announcements.asx.com.au/asxpdf/20261117/pdf/076p3c2f8vv7cz.pdf)
 
@@ -23,7 +23,7 @@ Shareholders approve the scheme at the scheme meeting · pending [Source](https:
 
 Sale of the Salisbury plant and international arm to Evaris completes (ACCC) · pending [Source](https://www.minterellison.com/articles/minterellison-advises-mayne-pharma-on-sale-of-australian-operations)
 
-[MYX](https://asxbiotech.com/companies/myx/)
+[MYX](https://asxbiotech.com.au/companies/myx/)
 
 ### [Trium Capital LLP](https://announcements.asx.com.au/asxpdf/20261117/pdf/076p3c2f8vv7cz.pdf)
 
@@ -40,7 +40,7 @@ Shareholders approve the scheme at the scheme meeting · pending [Source](https:
 
 Sale of the Salisbury plant and international arm to Evaris completes (ACCC) · pending [Source](https://www.minterellison.com/articles/minterellison-advises-mayne-pharma-on-sale-of-australian-operations)
 
-[MYX](https://asxbiotech.com/companies/myx/)
+[MYX](https://asxbiotech.com.au/companies/myx/)
 
 ### [Harvest Lane Asset Management (CIO Luke Cummings)](https://www.buysidedigest.com/tickers/myx-ax/)
 
@@ -57,7 +57,7 @@ Mayne wins damages from Cosette for the failed deal · pending [Source](https://
 
 A value-realising exit for shareholders · met [Source](https://announcements.asx.com.au/asxpdf/20261117/pdf/076p3c2f8vv7cz.pdf)
 
-[MSB](https://asxbiotech.com/companies/msb/)
+[MSB](https://asxbiotech.com.au/companies/msb/)
 
 ### [Dr Gregory George (G to the Fourth Investments; director)](https://www.globenewswire.com/news-release/2025/02/23/3030836/0/en/Dr-Gregory-George-MD-PhD-Joins-Mesoblast-Board.html)
 
@@ -74,7 +74,7 @@ Adult SR-aGVHD label expansion · pending [Source](https://announcements.asx.com
 
 Revascor heart failure BLA filed · pending [Source](https://www.aspecthuntley.com.au/asxdata/20261201/pdf/03169618.pdf)
 
-[CU6](https://asxbiotech.com/companies/cu6/)
+[CU6](https://asxbiotech.com.au/companies/cu6/)
 
 ### [Frazis Capital Partners (Michael Frazis)](https://michaels-newsletter-e43fb3.beehiiv.com/p/april-2025-investment-update)
 
@@ -91,7 +91,7 @@ FDA regulatory endorsement of the copper PSMA scan · met [Source](https://www.c
 
 CLARIFY and AMPLIFY Phase 3 toplines · pending [Source](https://www.morningstar.com/news/pr-newswire/20261027cn81889/registrational-phase-iii-clarify-trial-target-number-of-participants-achieved)
 
-[TLX](https://asxbiotech.com/companies/tlx/)
+[TLX](https://asxbiotech.com.au/companies/tlx/)
 
 ### [Monash Investors (Small Companies Fund)](https://www.fool.com.au/2025/02/13/up-135-in-a-year-why-this-asx-200-healthcare-stock-is-on-track-to-become-a-truly-great-australian-success)
 
@@ -108,7 +108,7 @@ FDA approval of Zircaix kidney cancer scan · missed [Source](https://www.sec.go
 
 New product approvals beyond Illuccix · met [Source](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/218592Orig1s000ltr.pdf)
 
-[CSL](https://asxbiotech.com/companies/csl/)
+[CSL](https://asxbiotech.com.au/companies/csl/)
 
 ### [Allan Gray Australia (portfolio manager Suhas Nayak)](https://www.fool.com.au/2025/09/24/this-fund-manager-is-the-latest-expert-to-buy-csl-shares/)
 
@@ -123,7 +123,7 @@ Seqirus flu vaccine demerger proceeds · missed [Source](https://www.fiercepharm
 
 Earnings return to growth · pending [Source](https://www.fool.com.au/2026/08/18/csl-shares-surge-18-as-reset-year-points-to-a-return-to-growth/)
 
-[CSL](https://asxbiotech.com/companies/csl/)
+[CSL](https://asxbiotech.com.au/companies/csl/)
 
 ### [Airlie Funds Management (Joe Wright, Australian Share Fund)](https://www.fool.com.au/2025/09/24/this-fund-manager-is-the-latest-expert-to-buy-csl-shares/)
 
@@ -138,7 +138,7 @@ Restructuring delivers savings without further guidance cuts · missed [Source](
 
 Earnings return to growth · pending [Source](https://www.fool.com.au/2026/08/18/csl-shares-surge-18-as-reset-year-points-to-a-return-to-growth/)
 
-[CSL](https://asxbiotech.com/companies/csl/)
+[CSL](https://asxbiotech.com.au/companies/csl/)
 
 ### [Ausbil Investment Management (co-portfolio manager Mans Carlsson)](https://www.fool.com.au/2026/05/10/3-compelling-reasons-to-buy-csl-shares-today/)
 
@@ -155,7 +155,7 @@ Share price recovery · met [Source](https://www.fool.com.au/2026/06/03/why-did-
 
 Immunoglobulin franchise holds against argenx · pending [Source](https://www.tradingview.com/news/marketindex:602fd73dc094b:0-why-did-csl-shares-fall-what-the-big-brokers-and-history-say-about-buying-now/)
 
-[CSL](https://asxbiotech.com/companies/csl/)
+[CSL](https://asxbiotech.com.au/companies/csl/)
 
 ### [Merlon Capital Partners (Neil Margolis, Australian equity fund)](https://www.sharecafe.com.au/2026/09/28/blue-chip-csl-back-in-favour-with-fund-managers/)
 

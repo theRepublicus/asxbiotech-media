@@ -1,6 +1,6 @@
 # Recce Pharmaceuticals (ASX:RCE)
 
-Canonical source: https://asxbiotech.com/companies/rce/
+Canonical source: https://asxbiotech.com.au/companies/rce/
 
 ## Recce Pharmaceuticals
 
@@ -24,7 +24,7 @@ $0.325 – $0.340
 
 $0.265 – $0.730
 
-[Filings](https://asxbiotech.com/companies/rce/#announcements) [Catalysts](https://asxbiotech.com/companies/rce/#catalysts) [Financials](https://asxbiotech.com/companies/rce/#financials) [Dilution](https://asxbiotech.com/companies/rce/#ownership) [Company](https://asxbiotech.com/companies/rce/#company)
+[Filings](https://asxbiotech.com.au/companies/rce/#announcements) [Catalysts](https://asxbiotech.com.au/companies/rce/#catalysts) [Financials](https://asxbiotech.com.au/companies/rce/#financials) [Dilution](https://asxbiotech.com.au/companies/rce/#ownership) [Company](https://asxbiotech.com.au/companies/rce/#company)
 
 ### Share price
 
@@ -80,7 +80,7 @@ Earlier announcements
 
 ### Upcoming catalysts
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 Later in December 2026 · Company guidance [Independent DMC unblinds 75 patients and gives its recommendation](https://announcements.asx.com.au/asxpdf/20261203/pdf/077f5xn0lxvzsv.pdf)
 
@@ -106,7 +106,7 @@ Cash ÷ net operating outflow × 3 months. Assumes constant spending from period
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/RCE/financials/balance-sheet/?p=quarterly)
 
 Share count change +0.28%
@@ -242,6 +242,6 @@ Michele Dilizia Executive Director and Chief Scientific Officer [Source](https:/
 Dr Justin Ward Executive Director and Head of Chemistry [Source](https://announcements.asx.com.au/asxpdf/20260831/pdf/073jy4fg53xkwv.pdf)
 
 Dr Alan Dunton Non-Executive Director and Chief Medical Officer [Source](https://announcements.asx.com.au/asxpdf/20260831/pdf/073jy4fg53xkwv.pdf)
-[Analysis · What does a monitoring committee review mean for R327G? →](https://asxbiotech.com/company-research/rce/)
+[Analysis · What does a monitoring committee review mean for R327G? →](https://asxbiotech.com.au/company-research/rce/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/rce/posts/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/rce/posts/)

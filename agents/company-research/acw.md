@@ -1,8 +1,8 @@
 # ACW · What can the Xanamem extension actually show?
 
-Canonical source: https://asxbiotech.com/company-research/acw/
+Canonical source: https://asxbiotech.com.au/company-research/acw/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## ACW · What can the Xanamem extension actually show?
 
@@ -25,4 +25,4 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250825/pdf/06n9mr8ms862
 ### Operating cash flow
 
 Cash stood at A$15.87m on 30 September 2026. Operations used A$6.21m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261019/pdf/075h0zdl7ff222.pdf) . That outflow was 39.1% of closing cash. The comparison excludes subsequent funding and changes in spending.
-[ACW company profile →](https://asxbiotech.com/companies/acw/)
+[ACW company profile →](https://asxbiotech.com.au/companies/acw/)

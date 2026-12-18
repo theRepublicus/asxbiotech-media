@@ -1,8 +1,8 @@
 # ACR · What remains before the testosterone spray enters Phase 3?
 
-Canonical source: https://asxbiotech.com/company-research/acr/
+Canonical source: https://asxbiotech.com.au/company-research/acr/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## ACR · What remains before the testosterone spray enters Phase 3?
 
@@ -25,4 +25,4 @@ Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/ACR/
 ### Operating cash flow
 
 Cash stood at A$1.40m on 30 September 2026. Operations generated A$226,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261019/pdf/075gy469kxc6s0.pdf) . Check customer receipts and working capital movements before treating that inflow as recurring.
-Historical cash figures. Check more recent filings before assessing current liquidity. [ACR company profile →](https://asxbiotech.com/companies/acr/)
+Historical cash figures. Check more recent filings before assessing current liquidity. [ACR company profile →](https://asxbiotech.com.au/companies/acr/)

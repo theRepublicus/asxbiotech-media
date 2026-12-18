@@ -1,6 +1,6 @@
 # NEXSEN LIMITED (ASX:NXN)
 
-Canonical source: https://asxbiotech.com/companies/nxn/
+Canonical source: https://asxbiotech.com.au/companies/nxn/
 
 ## NEXSEN LIMITED
 
@@ -20,7 +20,7 @@ Volume
 
 $0.099 – $0.345
 
-[Filings](https://asxbiotech.com/companies/nxn/#announcements) [Catalysts](https://asxbiotech.com/companies/nxn/#catalysts) [Financials](https://asxbiotech.com/companies/nxn/#financials) [Dilution](https://asxbiotech.com/companies/nxn/#ownership) [Company](https://asxbiotech.com/companies/nxn/#company)
+[Filings](https://asxbiotech.com.au/companies/nxn/#announcements) [Catalysts](https://asxbiotech.com.au/companies/nxn/#catalysts) [Financials](https://asxbiotech.com.au/companies/nxn/#financials) [Dilution](https://asxbiotech.com.au/companies/nxn/#ownership) [Company](https://asxbiotech.com.au/companies/nxn/#company)
 
 ### Share price
 
@@ -76,7 +76,7 @@ Earlier announcements
 
 ### Upcoming catalysts
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 Early 2027 · Company target [StrepSure US FDA submission](https://announcements.asx.com.au/asxpdf/20261028/pdf/075w529ymrcst6.pdf)
 
@@ -102,7 +102,7 @@ Cash ÷ net operating outflow × 12 months. Assumes constant spending from perio
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/NXN/financials/balance-sheet/?p=quarterly)
 
 Share count change +0.00%
@@ -161,6 +161,6 @@ Prof. Shekhar Kumta Non Exec. Director [Source](https://asx.api.markitdigital.co
 Ms Martina Mariano Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/NXN/about)
 
 Mr Grant Pestell Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/NXN/about)
-[Analysis · What would move StrepSure from preparation to US review? →](https://asxbiotech.com/company-research/nxn/)
+[Analysis · What would move StrepSure from preparation to US review? →](https://asxbiotech.com.au/company-research/nxn/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

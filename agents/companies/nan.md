@@ -1,6 +1,6 @@
 # Nanosonics (ASX:NAN)
 
-Canonical source: https://asxbiotech.com/companies/nan/
+Canonical source: https://asxbiotech.com.au/companies/nan/
 
 ## Nanosonics
 
@@ -24,7 +24,7 @@ $3.07 – $3.13
 
 $2.64 – $4.23
 
-[Filings](https://asxbiotech.com/companies/nan/#announcements) [Catalysts](https://asxbiotech.com/companies/nan/#catalysts) [Financials](https://asxbiotech.com/companies/nan/#financials) [Dilution](https://asxbiotech.com/companies/nan/#ownership) [Company](https://asxbiotech.com/companies/nan/#company)
+[Filings](https://asxbiotech.com.au/companies/nan/#announcements) [Catalysts](https://asxbiotech.com.au/companies/nan/#catalysts) [Financials](https://asxbiotech.com.au/companies/nan/#financials) [Dilution](https://asxbiotech.com.au/companies/nan/#ownership) [Company](https://asxbiotech.com.au/companies/nan/#company)
 
 ### Share price
 
@@ -78,7 +78,7 @@ Earlier announcements
 
 ### Upcoming catalysts
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 Second half of FY27 · Company milestone [CORIS US launch (second 510(k) cleared 10 Nov 2026)](https://announcements.asx.com.au/asxpdf/20260825/pdf/0735384ttyf10d.pdf)
 
@@ -102,7 +102,7 @@ Operating cash flow was nonnegative over this period, so it cannot support a fin
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/NAN/financials/balance-sheet/?p=quarterly)
 
 Share count change -1.56%
@@ -387,6 +387,6 @@ Gerard Dalbosco Independent Non-Executive Director [Source](https://announcement
 Sarah Butler Independent Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260911/pdf/073ztlfz10sc6d.pdf)
 
 Julien Sauvagnargues Independent Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20261201/pdf/0779dxf111hgy5.pdf)
-[Analysis · How much can CORIS add to the trophon business? →](https://asxbiotech.com/company-research/nan/)
+[Analysis · How much can CORIS add to the trophon business? →](https://asxbiotech.com.au/company-research/nan/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/nan/posts/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/nan/posts/)

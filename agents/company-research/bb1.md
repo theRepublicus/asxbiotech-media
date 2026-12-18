@@ -1,8 +1,8 @@
 # BB1 · What evidence will support the BlinkLab Dx 1 submission?
 
-Canonical source: https://asxbiotech.com/company-research/bb1/
+Canonical source: https://asxbiotech.com.au/company-research/bb1/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## BB1 · What evidence will support the BlinkLab Dx 1 submission?
 
@@ -25,4 +25,4 @@ Between [FY25](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?d
 ### Operating cash flow
 
 Cash stood at A$16.21m on 30 September 2026. Operations used A$1.80m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261029/pdf/075ycfz7bb7wdw.pdf) . That outflow was 11.1% of closing cash. The comparison excludes subsequent funding and changes in spending.
-[BB1 company profile →](https://asxbiotech.com/companies/bb1/)
+[BB1 company profile →](https://asxbiotech.com.au/companies/bb1/)

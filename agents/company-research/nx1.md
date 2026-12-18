@@ -1,8 +1,8 @@
 # NX1 · What obligations remain after IRX-616a close-out?
 
-Canonical source: https://asxbiotech.com/company-research/nx1/
+Canonical source: https://asxbiotech.com.au/company-research/nx1/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## NX1 · What obligations remain after IRX-616a close-out?
 
@@ -25,4 +25,4 @@ Between [FY24](https://asx.api.markitdigital.com/asx-research/1.0/companies/NX1/
 ### Operating cash flow
 
 Cash stood at A$371,000 on 30 September 2026. Operations used A$419,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760lzwsg44fyd.pdf) . That outflow was 112.9% of closing cash. The comparison excludes subsequent funding and changes in spending.
-[NX1 company profile →](https://asxbiotech.com/companies/nx1/)
+[NX1 company profile →](https://asxbiotech.com.au/companies/nx1/)

@@ -1,6 +1,6 @@
 # IMUGENE LIMITED (ASX:IMU)
 
-Canonical source: https://asxbiotech.com/companies/imu/
+Canonical source: https://asxbiotech.com.au/companies/imu/
 
 ## IMUGENE LIMITED
 
@@ -20,7 +20,7 @@ Volume
 
 $0.025 – $0.410
 
-[Filings](https://asxbiotech.com/companies/imu/#announcements) [Watch](https://asxbiotech.com/companies/imu/#catalysts) [Financials](https://asxbiotech.com/companies/imu/#financials) [Dilution](https://asxbiotech.com/companies/imu/#ownership) [Company](https://asxbiotech.com/companies/imu/#company)
+[Filings](https://asxbiotech.com.au/companies/imu/#announcements) [Watch](https://asxbiotech.com.au/companies/imu/#catalysts) [Financials](https://asxbiotech.com.au/companies/imu/#financials) [Dilution](https://asxbiotech.com.au/companies/imu/#ownership) [Company](https://asxbiotech.com.au/companies/imu/#company)
 
 ### Share price
 
@@ -76,7 +76,7 @@ Earlier announcements
 
 ### What to watch
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 Timing unconfirmed [Additional cohort three data](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760wfx539bc2r.pdf)
 Watch point from 30 Oct 2026. Check later filings for changes.
@@ -97,7 +97,7 @@ A$7.495m
 
 [Mar 2026](https://announcements.asx.com.au/asxpdf/20260430/pdf/06z24j1qtjxj31.pdf) $5.963m
 
-Item 8.5 reported 0.7 quarters of funding. [Compare cash runway →](https://asxbiotech.com/cash-runway/)
+Item 8.5 reported 0.7 quarters of funding. [Compare cash runway →](https://asxbiotech.com.au/cash-runway/)
 
 ### Cash runway calculator
 
@@ -109,7 +109,7 @@ Cash ÷ net quarterly operating outflow × 3. Excludes financing and other flows
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/IMU/financials/balance-sheet/?p=quarterly)
 
 Share count change +89.34%
@@ -184,6 +184,6 @@ Ms Charmaine Hilary Gittleson Non Exec. Director [Source](https://asx.api.markit
 Mr Michael John Kotsanis Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/IMU/about)
 
 Mr Darren Keamy CFO [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/IMU/about)
-[Analysis · How much follow-up supports the Azer-cel response data? →](https://asxbiotech.com/company-research/imu/)
+[Analysis · How much follow-up supports the Azer-cel response data? →](https://asxbiotech.com.au/company-research/imu/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

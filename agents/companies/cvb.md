@@ -1,6 +1,6 @@
 # CurveBeam AI (ASX:CVB)
 
-Canonical source: https://asxbiotech.com/companies/cvb/
+Canonical source: https://asxbiotech.com.au/companies/cvb/
 
 ## CurveBeam AI
 
@@ -24,7 +24,7 @@ $0.015 – $0.015
 
 $0.013 – $0.098
 
-[Filings](https://asxbiotech.com/companies/cvb/#announcements) [Watch](https://asxbiotech.com/companies/cvb/#catalysts) [Financials](https://asxbiotech.com/companies/cvb/#financials) [Dilution](https://asxbiotech.com/companies/cvb/#ownership) [Company](https://asxbiotech.com/companies/cvb/#company)
+[Filings](https://asxbiotech.com.au/companies/cvb/#announcements) [Watch](https://asxbiotech.com.au/companies/cvb/#catalysts) [Financials](https://asxbiotech.com.au/companies/cvb/#financials) [Dilution](https://asxbiotech.com.au/companies/cvb/#ownership) [Company](https://asxbiotech.com.au/companies/cvb/#company)
 
 ### Share price
 
@@ -80,7 +80,7 @@ Earlier announcements
 
 ### What to watch
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 Timing unconfirmed [HiRise bone mineral density clearance](https://announcements.asx.com.au/asxpdf/20260915/pdf/07433lqzr0p5l2.pdf)
 Watch point from 15 Sep 2026. Check later filings for changes.
@@ -101,7 +101,7 @@ A$1.355m
 
 [Mar 2026](https://announcements.asx.com.au/asxpdf/20260430/pdf/06z0yqfn23wn8s.pdf) $4.311m
 
-Item 8.5 reported 4.3 quarters of funding. [Compare cash runway →](https://asxbiotech.com/cash-runway/)
+Item 8.5 reported 4.3 quarters of funding. [Compare cash runway →](https://asxbiotech.com.au/cash-runway/)
 
 ### Cash runway calculator
 
@@ -113,7 +113,7 @@ Cash ÷ net quarterly operating outflow × 3. Excludes financing and other flows
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/CVB/financials/balance-sheet/?p=quarterly)
 
 Share count change +23.16%
@@ -319,6 +319,6 @@ Dr Yu Peng Executive Director and Chief Technology Officer (AI) [Source](https:/
 Patrick Fisher Independent Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260831/pdf/073h2l0hdhyktj.pdf)
 
 Dan Pryor Independent Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20261026/pdf/075s1gp8sw84fs.pdf)
-[Analysis · Would a new HiRise indication lift use of existing scanners? →](https://asxbiotech.com/company-research/cvb/)
+[Analysis · Would a new HiRise indication lift use of existing scanners? →](https://asxbiotech.com.au/company-research/cvb/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/cvb/posts/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/cvb/posts/)

@@ -1,8 +1,8 @@
 # AVR · What changes when the Medtronic standstill ends?
 
-Canonical source: https://asxbiotech.com/company-research/avr/
+Canonical source: https://asxbiotech.com.au/company-research/avr/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## AVR · What changes when the Medtronic standstill ends?
 
@@ -25,4 +25,4 @@ Between [FY24](https://announcements.asx.com.au/asxpdf/20250313/pdf/06gkh8k27vs5
 ### Operating cash flow
 
 Cash stood at [US$12.08m](https://stockanalysis.com/quote/asx/AVR/financials/balance-sheet/) on 31 December 2025. Operations used US$77.80m in the [year to that date](https://stockanalysis.com/quote/asx/AVR/financials/cash-flow-statement/) . That outflow was 644.3% of closing cash. The comparison excludes subsequent funding and changes in spending.
-[AVR company profile →](https://asxbiotech.com/companies/avr/)
+[AVR company profile →](https://asxbiotech.com.au/companies/avr/)

@@ -1,6 +1,6 @@
 # CAMBIUM BIO LIMITED (ASX:CMB)
 
-Canonical source: https://asxbiotech.com/companies/cmb/
+Canonical source: https://asxbiotech.com.au/companies/cmb/
 
 ## CAMBIUM BIO LIMITED
 
@@ -20,7 +20,7 @@ Volume
 
 $0.300 – $0.600
 
-[Filings](https://asxbiotech.com/companies/cmb/#announcements) [Catalysts](https://asxbiotech.com/companies/cmb/#catalysts) [Financials](https://asxbiotech.com/companies/cmb/#financials) [Dilution](https://asxbiotech.com/companies/cmb/#ownership) [Company](https://asxbiotech.com/companies/cmb/#company)
+[Filings](https://asxbiotech.com.au/companies/cmb/#announcements) [Catalysts](https://asxbiotech.com.au/companies/cmb/#catalysts) [Financials](https://asxbiotech.com.au/companies/cmb/#financials) [Dilution](https://asxbiotech.com.au/companies/cmb/#ownership) [Company](https://asxbiotech.com.au/companies/cmb/#company)
 
 ### Share price
 
@@ -76,7 +76,7 @@ Earlier announcements
 
 ### Upcoming catalysts
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 Q1 2027 · Company target [CAMOMILE-2 first patient entry](https://announcements.asx.com.au/asxpdf/20261125/pdf/0771bxw9hfljm5.pdf)
 
@@ -96,7 +96,7 @@ A$0.735m
 
 [Sep 2026](https://announcements.asx.com.au/asxpdf/20261028/pdf/075xkc3pzjt97b.pdf) $1.194m
 
-Item 8.5 reported 6.73 quarters of funding. [Compare cash runway →](https://asxbiotech.com/cash-runway/)
+Item 8.5 reported 6.73 quarters of funding. [Compare cash runway →](https://asxbiotech.com.au/cash-runway/)
 
 ### Cash runway calculator
 
@@ -108,7 +108,7 @@ Cash ÷ net quarterly operating outflow × 3. Excludes financing and other flows
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/CMB/financials/balance-sheet/?p=quarterly)
 
 Share count change +49.50%
@@ -184,6 +184,6 @@ Mr Denese C Marks Non Exec. Director [Source](https://asx.api.markitdigital.com/
 Dr Yu-Hung Sebastian Tseng Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/CMB/about)
 
 Mr Terence Walts Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/CMB/about)
-[Analysis · When will CAMOMILE-2 begin generating evidence? →](https://asxbiotech.com/company-research/cmb/)
+[Analysis · When will CAMOMILE-2 begin generating evidence? →](https://asxbiotech.com.au/company-research/cmb/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

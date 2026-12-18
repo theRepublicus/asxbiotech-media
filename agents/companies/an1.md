@@ -1,6 +1,6 @@
 # ANAGENICS LIMITED (ASX:AN1)
 
-Canonical source: https://asxbiotech.com/companies/an1/
+Canonical source: https://asxbiotech.com.au/companies/an1/
 
 ## ANAGENICS LIMITED
 
@@ -20,7 +20,7 @@ Volume
 
 $0.0040 – $0.010
 
-[Filings](https://asxbiotech.com/companies/an1/#announcements) [Watch](https://asxbiotech.com/companies/an1/#catalysts) [Financials](https://asxbiotech.com/companies/an1/#financials) [Dilution](https://asxbiotech.com/companies/an1/#ownership) [Company](https://asxbiotech.com/companies/an1/#company)
+[Filings](https://asxbiotech.com.au/companies/an1/#announcements) [Watch](https://asxbiotech.com.au/companies/an1/#catalysts) [Financials](https://asxbiotech.com.au/companies/an1/#financials) [Dilution](https://asxbiotech.com.au/companies/an1/#ownership) [Company](https://asxbiotech.com.au/companies/an1/#company)
 
 ### Share price
 
@@ -72,7 +72,7 @@ Earlier announcements
 
 ### What to watch
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 Timing unconfirmed [Earn-out under the haircare IP sale](https://announcements.asx.com.au/asxpdf/20261105/pdf/07686z8kbtrlym.pdf)
 Watch point from 5 Nov 2026. Check later filings for changes.
@@ -93,7 +93,7 @@ A$0.010m
 
 [Mar 2026](https://announcements.asx.com.au/asxpdf/20260427/pdf/06ywq55w452vm9.pdf) $0.866m
 
-Item 8.5 reported 53.2 quarters of funding. [Compare cash runway →](https://asxbiotech.com/cash-runway/)
+Item 8.5 reported 53.2 quarters of funding. [Compare cash runway →](https://asxbiotech.com.au/cash-runway/)
 
 ### Cash runway calculator
 
@@ -105,7 +105,7 @@ Cash ÷ net quarterly operating outflow × 3. Excludes financing and other flows
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/AN1/financials/balance-sheet/?p=quarterly)
 
 Share count change +98.55%
@@ -176,6 +176,6 @@ Mr Phillip Christopher Non Exec. Director [Source](https://asx.api.markitdigital
 Mr Joshua Gordon Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/AN1/about)
 
 Mr Constatin Scrinis Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/AN1/about)
-[Analysis · What is the haircare IP earn-out worth in cash? →](https://asxbiotech.com/company-research/an1/)
+[Analysis · What is the haircare IP earn-out worth in cash? →](https://asxbiotech.com.au/company-research/an1/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

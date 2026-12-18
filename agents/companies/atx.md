@@ -1,6 +1,6 @@
 # Amplia Therapeutics (ASX:ATX)
 
-Canonical source: https://asxbiotech.com/companies/atx/
+Canonical source: https://asxbiotech.com.au/companies/atx/
 
 ## Amplia Therapeutics
 
@@ -24,7 +24,7 @@ $0.082 – $0.086
 
 $0.070 – $0.275
 
-[Filings](https://asxbiotech.com/companies/atx/#announcements) [Catalysts](https://asxbiotech.com/companies/atx/#catalysts) [Financials](https://asxbiotech.com/companies/atx/#financials) [Dilution](https://asxbiotech.com/companies/atx/#ownership) [Company](https://asxbiotech.com/companies/atx/#company)
+[Filings](https://asxbiotech.com.au/companies/atx/#announcements) [Catalysts](https://asxbiotech.com.au/companies/atx/#catalysts) [Financials](https://asxbiotech.com.au/companies/atx/#financials) [Dilution](https://asxbiotech.com.au/companies/atx/#ownership) [Company](https://asxbiotech.com.au/companies/atx/#company)
 
 ### Share price
 
@@ -80,7 +80,7 @@ Earlier announcements
 
 ### Upcoming catalysts
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 Late 2026 · Company guidance [First patient dosed in the Lilly olomorasib lung trial](https://announcements.asx.com.au/asxpdf/20261127/pdf/0774ss8jx9r2pm.pdf)
 
@@ -102,7 +102,7 @@ A$3.087m
 
 [Mar 2026](https://announcements.asx.com.au/asxpdf/20260428/pdf/06yxsgxmxj3c4s.pdf) $27.854m
 
-Item 8.5 reported 6.7 quarters of funding. [Compare cash runway →](https://asxbiotech.com/cash-runway/)
+Item 8.5 reported 6.7 quarters of funding. [Compare cash runway →](https://asxbiotech.com.au/cash-runway/)
 
 ### Cash runway calculator
 
@@ -114,7 +114,7 @@ Cash ÷ net quarterly operating outflow × 3. Excludes financing and other flows
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Sep 2026 · [Share count source](https://stockanalysis.com/quote/asx/ATX/financials/balance-sheet/?p=quarterly)
 
 Share count change +0.05%
@@ -301,6 +301,6 @@ Dr Robert Peach Non-Executive Director [Source](https://announcements.asx.com.au
 Dr Warwick Tong Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260529/pdf/0703dp17mrxm73.pdf)
 
 Brett Carter Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20261125/pdf/07721b0c06bdp0.pdf)
-[Analysis · How should investors read the next Narmafotinib combination update? →](https://asxbiotech.com/company-research/atx/)
+[Analysis · How should investors read the next Narmafotinib combination update? →](https://asxbiotech.com.au/company-research/atx/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/atx/posts/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/atx/posts/)

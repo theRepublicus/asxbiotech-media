@@ -1,8 +1,8 @@
 # NXN · What would move StrepSure from preparation to US review?
 
-Canonical source: https://asxbiotech.com/company-research/nxn/
+Canonical source: https://asxbiotech.com.au/company-research/nxn/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## NXN · What would move StrepSure from preparation to US review?
 
@@ -25,4 +25,4 @@ Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/NXN/
 ### Operating cash flow
 
 Cash stood at [A$4.49m](https://stockanalysis.com/quote/asx/NXN/financials/balance-sheet/) on 30 June 2026. Operations used A$3.34m in the [year to that date](https://stockanalysis.com/quote/asx/NXN/financials/cash-flow-statement/) . That outflow was 74.4% of closing cash. The comparison excludes subsequent funding and changes in spending.
-[NXN company profile →](https://asxbiotech.com/companies/nxn/)
+[NXN company profile →](https://asxbiotech.com.au/companies/nxn/)

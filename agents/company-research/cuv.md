@@ -1,8 +1,8 @@
 # CUV · How much can SCENESSE sales fund beyond the existing business?
 
-Canonical source: https://asxbiotech.com/company-research/cuv/
+Canonical source: https://asxbiotech.com.au/company-research/cuv/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## CUV · How much can SCENESSE sales fund beyond the existing business?
 
@@ -25,4 +25,4 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250828/pdf/06nh4s2v3dst
 ### Operating cash flow
 
 Cash stood at [A$21.39m](https://stockanalysis.com/quote/asx/CUV/financials/balance-sheet/) on 30 June 2026. Operations generated A$36.91m in the [year to that date](https://stockanalysis.com/quote/asx/CUV/financials/cash-flow-statement/) . Check customer receipts and working capital movements before treating that inflow as recurring.
-[CUV company profile →](https://asxbiotech.com/companies/cuv/)
+[CUV company profile →](https://asxbiotech.com.au/companies/cuv/)

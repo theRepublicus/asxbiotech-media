@@ -1,8 +1,8 @@
 # RAD · Which Radiopharm milestone moves the clinical timetable?
 
-Canonical source: https://asxbiotech.com/company-research/rad/
+Canonical source: https://asxbiotech.com.au/company-research/rad/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## RAD · Which Radiopharm milestone moves the clinical timetable?
 
@@ -25,4 +25,4 @@ Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/RAD/
 ### Operating cash flow
 
 Cash stood at A$7.46m on 30 September 2026. Operations used A$10.69m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261030/pdf/07620p3xf4sxd2.pdf) . That outflow was 143.2% of closing cash. The comparison excludes subsequent funding and changes in spending.
-[RAD company profile →](https://asxbiotech.com/companies/rad/)
+[RAD company profile →](https://asxbiotech.com.au/companies/rad/)

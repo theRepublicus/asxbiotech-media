@@ -1,8 +1,8 @@
 # EPN · Can new dosage forms raise factory utilisation?
 
-Canonical source: https://asxbiotech.com/company-research/epn/
+Canonical source: https://asxbiotech.com.au/company-research/epn/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## EPN · Can new dosage forms raise factory utilisation?
 
@@ -25,4 +25,4 @@ Between [FY24](https://asx.api.markitdigital.com/asx-research/1.0/companies/EPN/
 ### Operating cash flow
 
 Cash stood at A$997,000 on 30 September 2026. Operations used A$500,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261030/pdf/07617993q0dvm8.pdf) . That outflow was 50.2% of closing cash. The comparison excludes subsequent funding and changes in spending.
-[EPN company profile →](https://asxbiotech.com/companies/epn/)
+[EPN company profile →](https://asxbiotech.com.au/companies/epn/)

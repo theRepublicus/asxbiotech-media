@@ -1,6 +1,6 @@
 # Immuron (ASX:IMC)
 
-Canonical source: https://asxbiotech.com/companies/imc/
+Canonical source: https://asxbiotech.com.au/companies/imc/
 
 ## Immuron
 
@@ -24,7 +24,7 @@ $0.050 – $0.058
 
 $0.026 – $0.065
 
-[Filings](https://asxbiotech.com/companies/imc/#announcements) [Watch](https://asxbiotech.com/companies/imc/#catalysts) [Financials](https://asxbiotech.com/companies/imc/#financials) [Dilution](https://asxbiotech.com/companies/imc/#ownership) [Company](https://asxbiotech.com/companies/imc/#company)
+[Filings](https://asxbiotech.com.au/companies/imc/#announcements) [Watch](https://asxbiotech.com.au/companies/imc/#catalysts) [Financials](https://asxbiotech.com.au/companies/imc/#financials) [Dilution](https://asxbiotech.com.au/companies/imc/#ownership) [Company](https://asxbiotech.com.au/companies/imc/#company)
 
 ### Share price
 
@@ -80,7 +80,7 @@ Earlier announcements
 
 ### What to watch
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 Timing unconfirmed [FDA End-of-Phase 2 meeting for Travelan](https://announcements.asx.com.au/asxpdf/20261013/pdf/0757sj7blkhfvs.pdf)
 Watch point from 13 Oct 2026. Check later filings for changes.
@@ -107,7 +107,7 @@ Cash ÷ net operating outflow × 12 months. Assumes constant spending from perio
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/IMC/financials/balance-sheet/?p=quarterly)
 
 Share count change +37.99%
@@ -263,6 +263,6 @@ Daniel Pollock Independent Non-Executive Director [Source](https://announcements
 Prof. Ravi Savarirayan Independent Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260924/pdf/074h0bvrmx4bs7.pdf)
 
 Dr Jeannette Joughin Independent Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260924/pdf/074h0bvrmx4bs7.pdf)
-[Analysis · What does the next FDA discussion mean for Travelan? →](https://asxbiotech.com/company-research/imc/)
+[Analysis · What does the next FDA discussion mean for Travelan? →](https://asxbiotech.com.au/company-research/imc/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/imc/posts/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/imc/posts/)

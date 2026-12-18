@@ -1,8 +1,8 @@
 # DXB · Which Dimerix trial is moving towards a readout?
 
-Canonical source: https://asxbiotech.com/company-research/dxb/
+Canonical source: https://asxbiotech.com.au/company-research/dxb/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## DXB · Which Dimerix trial is moving towards a readout?
 
@@ -25,4 +25,4 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250828/pdf/06ngtwnvw13t
 ### Operating cash flow
 
 Cash stood at A$34.84m on 30 September 2026. Operations generated A$9.05m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261029/pdf/075y5h9hgbwnwf.pdf) . Check customer receipts and working capital movements before treating that inflow as recurring.
-Historical cash figures. Check more recent filings before assessing current liquidity. [DXB company profile →](https://asxbiotech.com/companies/dxb/)
+Historical cash figures. Check more recent filings before assessing current liquidity. [DXB company profile →](https://asxbiotech.com.au/companies/dxb/)

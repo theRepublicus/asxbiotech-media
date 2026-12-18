@@ -1,8 +1,8 @@
 # AGN · What would resolve the US hold on Xaranetide?
 
-Canonical source: https://asxbiotech.com/company-research/agn/
+Canonical source: https://asxbiotech.com.au/company-research/agn/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## AGN · What would resolve the US hold on Xaranetide?
 
@@ -25,4 +25,4 @@ Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/AGN/
 ### Operating cash flow
 
 Cash stood at A$5.39m on 30 September 2026. Operations used A$970,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760m6ch08w9c1.pdf) . That outflow was 18.0% of closing cash. The comparison excludes subsequent funding and changes in spending.
-[AGN company profile →](https://asxbiotech.com/companies/agn/)
+[AGN company profile →](https://asxbiotech.com.au/companies/agn/)

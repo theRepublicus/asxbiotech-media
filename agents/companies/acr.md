@@ -1,6 +1,6 @@
 # ACRUX LIMITED (ASX:ACR)
 
-Canonical source: https://asxbiotech.com/companies/acr/
+Canonical source: https://asxbiotech.com.au/companies/acr/
 
 ## ACRUX LIMITED
 
@@ -20,7 +20,7 @@ Volume
 
 $0.0090 – $0.021
 
-[Filings](https://asxbiotech.com/companies/acr/#announcements) [Watch](https://asxbiotech.com/companies/acr/#catalysts) [Financials](https://asxbiotech.com/companies/acr/#financials) [Dilution](https://asxbiotech.com/companies/acr/#ownership) [Company](https://asxbiotech.com/companies/acr/#company)
+[Filings](https://asxbiotech.com.au/companies/acr/#announcements) [Watch](https://asxbiotech.com.au/companies/acr/#catalysts) [Financials](https://asxbiotech.com.au/companies/acr/#financials) [Dilution](https://asxbiotech.com.au/companies/acr/#ownership) [Company](https://asxbiotech.com.au/companies/acr/#company)
 
 ### Share price
 
@@ -76,7 +76,7 @@ Earlier announcements
 
 ### What to watch
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 Timing unconfirmed [Female Testosterone MDTS Phase 3 development](https://announcements.asx.com.au/asxpdf/20261215/pdf/077vtl651g2dvf.pdf)
 Watch point from 15 Dec 2026. Check later filings for changes.
@@ -101,7 +101,7 @@ Operating cash flow was nonnegative over this period, so it cannot support a fin
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/ACR/financials/balance-sheet/?p=quarterly)
 
 Share count change +28.21%
@@ -176,6 +176,6 @@ Mr Don Brumley Non Exec. Director [Source](https://asx.api.markitdigital.com/asx
 Mr Timothy Oldham Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/ACR/about)
 
 Ms Yelda Adal-Hall CFO [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/ACR/about)
-[Analysis · What remains before the testosterone spray enters Phase 3? →](https://asxbiotech.com/company-research/acr/)
+[Analysis · What remains before the testosterone spray enters Phase 3? →](https://asxbiotech.com.au/company-research/acr/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

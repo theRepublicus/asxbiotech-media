@@ -1,6 +1,6 @@
 # RADIOPHARM THERANOSTICS LIMITED (ASX:RAD)
 
-Canonical source: https://asxbiotech.com/companies/rad/
+Canonical source: https://asxbiotech.com.au/companies/rad/
 
 ## RADIOPHARM THERANOSTICS LIMITED
 
@@ -20,7 +20,7 @@ Volume
 
 $0.0020 – $0.027
 
-[Filings](https://asxbiotech.com/companies/rad/#announcements) [Catalysts](https://asxbiotech.com/companies/rad/#catalysts) [Financials](https://asxbiotech.com/companies/rad/#financials) [Dilution](https://asxbiotech.com/companies/rad/#ownership) [Company](https://asxbiotech.com/companies/rad/#company)
+[Filings](https://asxbiotech.com.au/companies/rad/#announcements) [Catalysts](https://asxbiotech.com.au/companies/rad/#catalysts) [Financials](https://asxbiotech.com.au/companies/rad/#financials) [Dilution](https://asxbiotech.com.au/companies/rad/#ownership) [Company](https://asxbiotech.com.au/companies/rad/#company)
 
 ### Share price
 
@@ -76,7 +76,7 @@ Earlier announcements
 
 ### Upcoming catalysts
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 H1 2027 · Company target [RAD101 Phase 3 dosing target](https://announcements.asx.com.au/asxpdf/20261104/pdf/0766j0y9gh6xgh.pdf)
 
@@ -102,7 +102,7 @@ Cash ÷ net operating outflow × 3 months. Assumes constant spending from period
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/RAD/financials/balance-sheet/?p=quarterly)
 
 Share count change +49.86%
@@ -184,6 +184,6 @@ Mr Bruce Goodwin Non Exec. Director [Source](https://asx.api.markitdigital.com/a
 Ms Hester Larkin Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/RAD/about)
 
 Mr Ian Turner Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/RAD/about)
-[Analysis · Which Radiopharm milestone moves the clinical timetable? →](https://asxbiotech.com/company-research/rad/)
+[Analysis · Which Radiopharm milestone moves the clinical timetable? →](https://asxbiotech.com.au/company-research/rad/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

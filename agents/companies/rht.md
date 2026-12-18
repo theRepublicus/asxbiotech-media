@@ -1,6 +1,6 @@
 # Resonance Health (ASX:RHT)
 
-Canonical source: https://asxbiotech.com/companies/rht/
+Canonical source: https://asxbiotech.com.au/companies/rht/
 
 ## Resonance Health
 
@@ -24,7 +24,7 @@ $0.069 – $0.071
 
 $0.035 – $0.099
 
-[Filings](https://asxbiotech.com/companies/rht/#announcements) [Catalysts](https://asxbiotech.com/companies/rht/#catalysts) [Financials](https://asxbiotech.com/companies/rht/#financials) [Dilution](https://asxbiotech.com/companies/rht/#ownership) [Company](https://asxbiotech.com/companies/rht/#company)
+[Filings](https://asxbiotech.com.au/companies/rht/#announcements) [Catalysts](https://asxbiotech.com.au/companies/rht/#catalysts) [Financials](https://asxbiotech.com.au/companies/rht/#financials) [Dilution](https://asxbiotech.com.au/companies/rht/#ownership) [Company](https://asxbiotech.com.au/companies/rht/#company)
 
 ### Share price
 
@@ -80,7 +80,7 @@ Earlier announcements
 
 ### Upcoming catalysts
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 Early calendar 2027 · Company milestone [The A$13.8m global pharma trial run by Resonance Clinical completes (A$7.5m of FY26 revenue)](https://announcements.asx.com.au/asxpdf/20260828/pdf/073czypcz4t1g2.pdf)
 
@@ -106,7 +106,7 @@ Operating cash flow was nonnegative over this period, so it cannot support a fin
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/RHT/financials/balance-sheet/?p=quarterly)
 
 Share count change +3.74%
@@ -258,6 +258,6 @@ Dr Travis Baroni Non-Executive Director [Source](https://announcements.asx.com.a
 Dr David Fuller Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260828/pdf/073czypcz4t1g2.pdf)
 
 Michael Sistenich Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260828/pdf/073czypcz4t1g2.pdf)
-[Analysis · How much of a large imaging contract can be booked this year? →](https://asxbiotech.com/company-research/rht/)
+[Analysis · How much of a large imaging contract can be booked this year? →](https://asxbiotech.com.au/company-research/rht/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/rht/posts/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/rht/posts/)

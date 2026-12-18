@@ -1,6 +1,6 @@
 # ECS BOTANICS HOLDINGS LTD (ASX:ECS)
 
-Canonical source: https://asxbiotech.com/companies/ecs/
+Canonical source: https://asxbiotech.com.au/companies/ecs/
 
 ## ECS BOTANICS HOLDINGS LTD
 
@@ -20,7 +20,7 @@ Volume
 
 $0.0030 – $0.0075
 
-[Filings](https://asxbiotech.com/companies/ecs/#announcements) [Watch](https://asxbiotech.com/companies/ecs/#catalysts) [Financials](https://asxbiotech.com/companies/ecs/#financials) [Dilution](https://asxbiotech.com/companies/ecs/#ownership) [Company](https://asxbiotech.com/companies/ecs/#company)
+[Filings](https://asxbiotech.com.au/companies/ecs/#announcements) [Watch](https://asxbiotech.com.au/companies/ecs/#catalysts) [Financials](https://asxbiotech.com.au/companies/ecs/#financials) [Dilution](https://asxbiotech.com.au/companies/ecs/#ownership) [Company](https://asxbiotech.com.au/companies/ecs/#company)
 
 ### Share price
 
@@ -76,7 +76,7 @@ Earlier announcements
 
 ### What to watch
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 Timing unconfirmed [UK manufacturing and distribution under the Curaleaf agreement](https://announcements.asx.com.au/asxpdf/20261007/pdf/07510wrpx7836g.pdf)
 Watch point from 7 Oct 2026. Check later filings for changes.
@@ -101,7 +101,7 @@ Operating cash flow was nonnegative over this period, so it cannot support a fin
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/ECS/financials/balance-sheet/?p=quarterly)
 
 Share count change +23.15%
@@ -170,6 +170,6 @@ Mr Jeremy King Non Exec. Chair [Source](https://asx.api.markitdigital.com/asx-re
 Ms Nan-Maree Schoerie Managing Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/ECS/about)
 
 Mr Michael Nitsche Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/ECS/about)
-[Analysis · How much UK distribution revenue stays with the company? →](https://asxbiotech.com/company-research/ecs/)
+[Analysis · How much UK distribution revenue stays with the company? →](https://asxbiotech.com.au/company-research/ecs/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

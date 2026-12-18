@@ -1,8 +1,8 @@
 # ARX · How does outpatient reimbursement affect Symphony demand?
 
-Canonical source: https://asxbiotech.com/company-research/arx/
+Canonical source: https://asxbiotech.com.au/company-research/arx/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## ARX · How does outpatient reimbursement affect Symphony demand?
 
@@ -25,4 +25,4 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250529/pdf/06k6pkwd8f6v
 ### Operating cash flow
 
 Cash stood at [NZ$21.06m](https://stockanalysis.com/quote/asx/ARX/financials/balance-sheet/) on 31 March 2026. Operations generated NZ$10.55m in the [year to that date](https://stockanalysis.com/quote/asx/ARX/financials/cash-flow-statement/) . Check customer receipts and working capital movements before treating that inflow as recurring.
-[ARX company profile →](https://asxbiotech.com/companies/arx/)
+[ARX company profile →](https://asxbiotech.com.au/companies/arx/)

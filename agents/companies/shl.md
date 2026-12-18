@@ -1,6 +1,6 @@
 # Sonic Healthcare (ASX:SHL)
 
-Canonical source: https://asxbiotech.com/companies/shl/
+Canonical source: https://asxbiotech.com.au/companies/shl/
 
 ## Sonic Healthcare
 
@@ -24,7 +24,7 @@ $22.65 – $22.88
 
 $18.11 – $24.27
 
-[Filings](https://asxbiotech.com/companies/shl/#announcements) [Watch](https://asxbiotech.com/companies/shl/#catalysts) [Financials](https://asxbiotech.com/companies/shl/#financials) [Dilution](https://asxbiotech.com/companies/shl/#ownership) [Company](https://asxbiotech.com/companies/shl/#company)
+[Filings](https://asxbiotech.com.au/companies/shl/#announcements) [Watch](https://asxbiotech.com.au/companies/shl/#catalysts) [Financials](https://asxbiotech.com.au/companies/shl/#financials) [Dilution](https://asxbiotech.com.au/companies/shl/#ownership) [Company](https://asxbiotech.com.au/companies/shl/#company)
 
 ### Share price
 
@@ -80,7 +80,7 @@ Earlier announcements
 
 ### What to watch
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 Timing unconfirmed [Half-year result to 31 Dec 2026](https://announcements.asx.com.au/asxpdf/20260219/pdf/06wh11cstf01vf.pdf)
 Watch point from 19 Feb 2026. Check later filings for changes.
@@ -105,7 +105,7 @@ Operating cash flow was nonnegative over this period, so it cannot support a fin
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/SHL/financials/balance-sheet/?p=quarterly)
 
 Share count change +2.90%
@@ -273,6 +273,6 @@ Neville Mitchell Non-Executive Director; Chair of Audit Committee [Source](https
 Nicola Wakefield Evans Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260924/pdf/074h4h6f94xv23.pdf)
 
 Kate Spargo Non-Executive Director; Chair of Remuneration and Nomination Committee [Source](https://announcements.asx.com.au/asxpdf/20260924/pdf/074h4h6f94xv23.pdf)
-[Analysis · How much German pathology growth is organic? →](https://asxbiotech.com/company-research/shl/)
+[Analysis · How much German pathology growth is organic? →](https://asxbiotech.com.au/company-research/shl/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/shl/posts/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/shl/posts/)

@@ -1,8 +1,8 @@
 # ALA · What does the first ALA-101 dose group establish?
 
-Canonical source: https://asxbiotech.com/company-research/ala/
+Canonical source: https://asxbiotech.com.au/company-research/ala/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## ALA · What does the first ALA-101 dose group establish?
 
@@ -25,4 +25,4 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250822/pdf/06n5v4m6fy33
 ### Operating cash flow
 
 Cash stood at A$11.60m on 30 September 2026. Operations used A$2.73m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261023/pdf/075nyk65qdk1dd.pdf) . That outflow was 23.5% of closing cash. The comparison excludes subsequent funding and changes in spending.
-[ALA company profile →](https://asxbiotech.com/companies/ala/)
+[ALA company profile →](https://asxbiotech.com.au/companies/ala/)

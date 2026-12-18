@@ -1,8 +1,8 @@
 # IXC · How could a transaction change funding for REVIVE?
 
-Canonical source: https://asxbiotech.com/company-research/ixc/
+Canonical source: https://asxbiotech.com.au/company-research/ixc/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## IXC · How could a transaction change funding for REVIVE?
 
@@ -25,4 +25,4 @@ Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/IXC/
 ### Operating cash flow
 
 Cash stood at A$3.59m on 30 September 2026. Operations used A$425,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261030/pdf/0761bwyylj2b1s.pdf) . That outflow was 11.8% of closing cash. The comparison excludes subsequent funding and changes in spending.
-[IXC company profile →](https://asxbiotech.com/companies/ixc/)
+[IXC company profile →](https://asxbiotech.com.au/companies/ixc/)

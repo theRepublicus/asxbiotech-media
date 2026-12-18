@@ -1,6 +1,6 @@
 # ANTEOTECH LTD (ASX:ADO)
 
-Canonical source: https://asxbiotech.com/companies/ado/
+Canonical source: https://asxbiotech.com.au/companies/ado/
 
 ## ANTEOTECH LTD
 
@@ -20,7 +20,7 @@ Volume
 
 $0.010 – $0.049
 
-[Filings](https://asxbiotech.com/companies/ado/#announcements) [Catalysts](https://asxbiotech.com/companies/ado/#catalysts) [Financials](https://asxbiotech.com/companies/ado/#financials) [Dilution](https://asxbiotech.com/companies/ado/#ownership) [Company](https://asxbiotech.com/companies/ado/#company)
+[Filings](https://asxbiotech.com.au/companies/ado/#announcements) [Catalysts](https://asxbiotech.com.au/companies/ado/#catalysts) [Financials](https://asxbiotech.com.au/companies/ado/#financials) [Dilution](https://asxbiotech.com.au/companies/ado/#ownership) [Company](https://asxbiotech.com.au/companies/ado/#company)
 
 ### Share price
 
@@ -76,7 +76,7 @@ Earlier announcements
 
 ### Upcoming catalysts
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 13 May 2027 · Company target [ARENA grant milestone deadline](https://announcements.asx.com.au/asxpdf/20261029/pdf/075ygxcfsq6v10.pdf)
 
@@ -102,7 +102,7 @@ Cash ÷ net operating outflow × 3 months. Assumes constant spending from period
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/ADO/financials/balance-sheet/?p=quarterly)
 
 Share count change +20.50%
@@ -173,6 +173,6 @@ Ms Merrill Gray Managing Director [Source](https://asx.api.markitdigital.com/asx
 Dr Geoffrey Cumming Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/ADO/about)
 
 Mr Luke Oxenham CFO [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/ADO/about)
-[Analysis · How much of the grant can support operations? →](https://asxbiotech.com/company-research/ado/)
+[Analysis · How much of the grant can support operations? →](https://asxbiotech.com.au/company-research/ado/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

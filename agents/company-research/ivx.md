@@ -1,8 +1,8 @@
 # IVX · What can the next INV386 results say about wet AMD?
 
-Canonical source: https://asxbiotech.com/company-research/ivx/
+Canonical source: https://asxbiotech.com.au/company-research/ivx/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## IVX · What can the next INV386 results say about wet AMD?
 
@@ -25,4 +25,4 @@ Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/IVX/
 ### Operating cash flow
 
 Cash stood at A$512,000 on 30 September 2026. Operations generated A$18,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261029/pdf/075ybnvt9gjzh4.pdf) . Check customer receipts and working capital movements before treating that inflow as recurring.
-Historical cash figures. Check more recent filings before assessing current liquidity. [IVX company profile →](https://asxbiotech.com/companies/ivx/)
+Historical cash figures. Check more recent filings before assessing current liquidity. [IVX company profile →](https://asxbiotech.com.au/companies/ivx/)

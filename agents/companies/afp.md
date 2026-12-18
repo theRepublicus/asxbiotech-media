@@ -1,6 +1,6 @@
 # AFT Pharmaceuticals (ASX:AFP)
 
-Canonical source: https://asxbiotech.com/companies/afp/
+Canonical source: https://asxbiotech.com.au/companies/afp/
 
 ## AFT Pharmaceuticals
 
@@ -24,7 +24,7 @@ $4.36 – $4.42
 
 $2.73 – $4.58
 
-[Filings](https://asxbiotech.com/companies/afp/#announcements) [Catalysts](https://asxbiotech.com/companies/afp/#catalysts) [Financials](https://asxbiotech.com/companies/afp/#financials) [Dilution](https://asxbiotech.com/companies/afp/#ownership) [Company](https://asxbiotech.com/companies/afp/#company)
+[Filings](https://asxbiotech.com.au/companies/afp/#announcements) [Catalysts](https://asxbiotech.com.au/companies/afp/#catalysts) [Financials](https://asxbiotech.com.au/companies/afp/#financials) [Dilution](https://asxbiotech.com.au/companies/afp/#ownership) [Company](https://asxbiotech.com.au/companies/afp/#company)
 
 ### Share price
 
@@ -80,7 +80,7 @@ Earlier announcements
 
 ### Upcoming catalysts
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 First quarter of calendar 2027 · Company guidance [Antibiotic eye drop IND submission to the US FDA](https://announcements.asx.com.au/asxpdf/20260728/pdf/0723hbbcthcddn.pdf)
 
@@ -110,7 +110,7 @@ Cash ÷ net operating outflow × 12 months. Assumes constant spending from perio
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Sep 2026 · [Share count source](https://stockanalysis.com/quote/nze/AFT/financials/balance-sheet/?p=quarterly)
 
 Share count change +0.01%
@@ -259,6 +259,6 @@ Andrew Lane Independent Non-Executive Director [Source](https://announcements.as
 Dr Ted Witek Independent Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260521/pdf/06zt3513wdtfgj.pdf)
 
 Allison Yorston Independent Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260521/pdf/06zt3513wdtfgj.pdf)
-[Analysis · What would a US eye drop filing change? →](https://asxbiotech.com/company-research/afp/)
+[Analysis · What would a US eye drop filing change? →](https://asxbiotech.com.au/company-research/afp/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/afp/posts/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/afp/posts/)

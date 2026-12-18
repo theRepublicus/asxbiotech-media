@@ -1,8 +1,8 @@
 # NYR · How does a US filing affect the Xolatryp timetable?
 
-Canonical source: https://asxbiotech.com/company-research/nyr/
+Canonical source: https://asxbiotech.com.au/company-research/nyr/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## NYR · How does a US filing affect the Xolatryp timetable?
 
@@ -25,4 +25,4 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250822/pdf/06n64cnm8fmy
 ### Operating cash flow
 
 Cash stood at A$13.72m on 30 September 2026. Operations used A$1.22m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261019/pdf/075gw9hvywcy92.pdf) . That outflow was 8.9% of closing cash. The comparison excludes subsequent funding and changes in spending.
-[NYR company profile →](https://asxbiotech.com/companies/nyr/)
+[NYR company profile →](https://asxbiotech.com.au/companies/nyr/)

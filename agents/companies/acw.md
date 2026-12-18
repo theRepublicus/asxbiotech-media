@@ -1,6 +1,6 @@
 # Actinogen Medical (ASX:ACW)
 
-Canonical source: https://asxbiotech.com/companies/acw/
+Canonical source: https://asxbiotech.com.au/companies/acw/
 
 ## Actinogen Medical
 
@@ -24,7 +24,7 @@ $0.010 – $0.010
 
 $0.0050 – $0.072
 
-[Filings](https://asxbiotech.com/companies/acw/#announcements) [Catalysts](https://asxbiotech.com/companies/acw/#catalysts) [Financials](https://asxbiotech.com/companies/acw/#financials) [Dilution](https://asxbiotech.com/companies/acw/#ownership) [Company](https://asxbiotech.com/companies/acw/#company)
+[Filings](https://asxbiotech.com.au/companies/acw/#announcements) [Catalysts](https://asxbiotech.com.au/companies/acw/#catalysts) [Financials](https://asxbiotech.com.au/companies/acw/#financials) [Dilution](https://asxbiotech.com.au/companies/acw/#ownership) [Company](https://asxbiotech.com.au/companies/acw/#company)
 
 ### Share price
 
@@ -80,7 +80,7 @@ Earlier announcements
 
 ### Upcoming catalysts
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 Q1 CY2027 · Company guidance [Open-label extension data at about 100 participants with 24 weeks of treatment](https://announcements.asx.com.au/asxpdf/20261119/pdf/076s82q9dnvg97.pdf)
 
@@ -108,7 +108,7 @@ Cash ÷ net operating outflow × 3 months. Assumes constant spending from period
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/ACW/financials/balance-sheet/?p=quarterly)
 
 Share count change +16.99%
@@ -240,6 +240,6 @@ Dr George Morstyn Non-Executive Director [Source](https://announcements.asx.com.
 Mr Malcolm McComas Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260827/pdf/073brszvq7b9gw.pdf)
 
 Dr Nicki Vasquez Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260827/pdf/073brszvq7b9gw.pdf)
-[Analysis · What can the Xanamem extension actually show? →](https://asxbiotech.com/company-research/acw/)
+[Analysis · What can the Xanamem extension actually show? →](https://asxbiotech.com.au/company-research/acw/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/acw/posts/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/acw/posts/)

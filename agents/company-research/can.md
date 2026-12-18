@@ -1,8 +1,8 @@
 # CAN · How quickly do Mildura shipments turn into cash?
 
-Canonical source: https://asxbiotech.com/company-research/can/
+Canonical source: https://asxbiotech.com.au/company-research/can/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## CAN · How quickly do Mildura shipments turn into cash?
 
@@ -25,4 +25,4 @@ Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/CAN/
 ### Operating cash flow
 
 Cash stood at A$49,000 on 30 September 2026. Operations used A$733,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261030/pdf/076134l78vg6tt.pdf) . That outflow was 1495.9% of closing cash. The comparison excludes subsequent funding and changes in spending.
-[CAN company profile →](https://asxbiotech.com/companies/can/)
+[CAN company profile →](https://asxbiotech.com.au/companies/can/)

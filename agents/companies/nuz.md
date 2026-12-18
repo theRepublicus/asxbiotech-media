@@ -1,6 +1,6 @@
 # Neurizon Therapeutics (ASX:NUZ)
 
-Canonical source: https://asxbiotech.com/companies/nuz/
+Canonical source: https://asxbiotech.com.au/companies/nuz/
 
 ## Neurizon Therapeutics
 
@@ -24,7 +24,7 @@ $0.058 – $0.059
 
 $0.053 – $0.108
 
-[Filings](https://asxbiotech.com/companies/nuz/#announcements) [Catalysts](https://asxbiotech.com/companies/nuz/#catalysts) [Financials](https://asxbiotech.com/companies/nuz/#financials) [Dilution](https://asxbiotech.com/companies/nuz/#ownership) [Company](https://asxbiotech.com/companies/nuz/#company)
+[Filings](https://asxbiotech.com.au/companies/nuz/#announcements) [Catalysts](https://asxbiotech.com.au/companies/nuz/#catalysts) [Financials](https://asxbiotech.com.au/companies/nuz/#financials) [Dilution](https://asxbiotech.com.au/companies/nuz/#ownership) [Company](https://asxbiotech.com.au/companies/nuz/#company)
 
 ### Share price
 
@@ -80,7 +80,7 @@ Earlier announcements
 
 ### Upcoming catalysts
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 Q3 FY2027 · Company guidance [NIH-funded expanded access programme starts enrolling](https://announcements.asx.com.au/asxpdf/20261028/pdf/075wkwkcr6tdlb.pdf)
 
@@ -110,7 +110,7 @@ Cash ÷ net operating outflow × 3 months. Assumes constant spending from period
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/NUZ/financials/balance-sheet/?p=quarterly)
 
 Share count change +55.11%
@@ -254,6 +254,6 @@ Marcus Hughes Non-Executive Director [Source](https://announcements.asx.com.au/a
 Dr Katie MacFarlane Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260825/pdf/07364449qmqfb2.pdf)
 
 Dr Ross Murdoch Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20261130/pdf/0777rrtjz5q678.pdf)
-[Analysis · What does expanded access add to the NUZ-001 evidence? →](https://asxbiotech.com/company-research/nuz/)
+[Analysis · What does expanded access add to the NUZ-001 evidence? →](https://asxbiotech.com.au/company-research/nuz/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/nuz/posts/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/nuz/posts/)

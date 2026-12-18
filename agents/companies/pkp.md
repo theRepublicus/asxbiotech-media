@@ -1,6 +1,6 @@
 # PEAK PROCESSING LIMITED (ASX:PKP)
 
-Canonical source: https://asxbiotech.com/companies/pkp/
+Canonical source: https://asxbiotech.com.au/companies/pkp/
 
 ## PEAK PROCESSING LIMITED
 
@@ -20,7 +20,7 @@ Volume
 
 $0.011 – $0.021
 
-[Filings](https://asxbiotech.com/companies/pkp/#announcements) [Watch](https://asxbiotech.com/companies/pkp/#catalysts) [Financials](https://asxbiotech.com/companies/pkp/#financials) [Dilution](https://asxbiotech.com/companies/pkp/#ownership) [Company](https://asxbiotech.com/companies/pkp/#company)
+[Filings](https://asxbiotech.com.au/companies/pkp/#announcements) [Watch](https://asxbiotech.com.au/companies/pkp/#catalysts) [Financials](https://asxbiotech.com.au/companies/pkp/#financials) [Dilution](https://asxbiotech.com.au/companies/pkp/#ownership) [Company](https://asxbiotech.com.au/companies/pkp/#company)
 
 ### Share price
 
@@ -77,7 +77,7 @@ Earlier announcements
 
 ### What to watch
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 Timing unconfirmed [Beverage production and operating cash flow](https://announcements.asx.com.au/asxpdf/20261030/pdf/0762hlj6hgst6l.pdf)
 Watch point from 30 Oct 2026. Check later filings for changes.
@@ -96,7 +96,7 @@ A$0.317m
 
 [Mar 2026](https://announcements.asx.com.au/asxpdf/20260429/pdf/06yzcm80vd7tms.pdf) $0.538m
 
-Item 8.5 reported 2.56 quarters of funding. [Compare cash runway →](https://asxbiotech.com/cash-runway/)
+Item 8.5 reported 2.56 quarters of funding. [Compare cash runway →](https://asxbiotech.com.au/cash-runway/)
 
 ### Cash runway calculator
 
@@ -108,7 +108,7 @@ Cash ÷ net quarterly operating outflow × 3. Excludes financing and other flows
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 31 Mar 2026 · [Share count source](https://stockanalysis.com/quote/asx/PKP/financials/balance-sheet/?p=quarterly)
 
 Share count change +61.53%
@@ -199,6 +199,6 @@ Mr Barry Katzman Managing Director, CEO [Source](https://asx.api.markitdigital.c
 Mr Zakary Fleisher-Sharbanee Executive Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/PKP/about)
 
 Mr Matt Adams Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/PKP/about)
-[Analysis · Does beverage production growth release or consume cash? →](https://asxbiotech.com/company-research/pkp/)
+[Analysis · Does beverage production growth release or consume cash? →](https://asxbiotech.com.au/company-research/pkp/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

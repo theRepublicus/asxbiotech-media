@@ -1,6 +1,6 @@
 # Firebrick Pharma (ASX:FRE)
 
-Canonical source: https://asxbiotech.com/companies/fre/
+Canonical source: https://asxbiotech.com.au/companies/fre/
 
 ## Firebrick Pharma
 
@@ -24,7 +24,7 @@ $0.028 – $0.028
 
 $0.024 – $0.070
 
-[Filings](https://asxbiotech.com/companies/fre/#announcements) [Catalysts](https://asxbiotech.com/companies/fre/#catalysts) [Financials](https://asxbiotech.com/companies/fre/#financials) [Dilution](https://asxbiotech.com/companies/fre/#ownership) [Company](https://asxbiotech.com/companies/fre/#company)
+[Filings](https://asxbiotech.com.au/companies/fre/#announcements) [Catalysts](https://asxbiotech.com.au/companies/fre/#catalysts) [Financials](https://asxbiotech.com.au/companies/fre/#financials) [Dilution](https://asxbiotech.com.au/companies/fre/#ownership) [Company](https://asxbiotech.com.au/companies/fre/#company)
 
 ### Share price
 
@@ -80,7 +80,7 @@ Earlier announcements
 
 ### Upcoming catalysts
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 Dec 2026 quarter · Company milestone [R&D tax incentive refund of A$259,078 due](https://announcements.asx.com.au/asxpdf/20260831/pdf/073jjfk6k2hfhg.pdf)
 
@@ -100,7 +100,7 @@ A$0.398m
 
 [Mar 2026](https://announcements.asx.com.au/asxpdf/20260421/pdf/06yq3sgc6htlt3.pdf) $0.791m
 
-Item 8.5 reported 2.2 quarters of funding. [Compare cash runway →](https://asxbiotech.com/cash-runway/)
+Item 8.5 reported 2.2 quarters of funding. [Compare cash runway →](https://asxbiotech.com.au/cash-runway/)
 
 ### Cash runway calculator
 
@@ -112,7 +112,7 @@ Cash ÷ net quarterly operating outflow × 3. Excludes financing and other flows
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/FRE/financials/balance-sheet/?p=quarterly)
 
 Share count change +26.99%
@@ -256,6 +256,6 @@ Dr Stephen Goodall Executive Director and Chief Operating Officer; founder [Sour
 Rick Legleiter Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20261117/pdf/076nvtqy67xjvf.pdf)
 
 Al Moghaddam Non-Executive Director and US Commercial Director (consultant) [Source](https://announcements.asx.com.au/asxpdf/20261117/pdf/076nvk7pysvslw.pdf)
-[Analysis · How much of Nasodine spending can product receipts cover? →](https://asxbiotech.com/company-research/fre/)
+[Analysis · How much of Nasodine spending can product receipts cover? →](https://asxbiotech.com.au/company-research/fre/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/fre/posts/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/fre/posts/)

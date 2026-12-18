@@ -1,8 +1,8 @@
 # DVL · Are distributor agreements creating repeat demand?
 
-Canonical source: https://asxbiotech.com/company-research/dvl/
+Canonical source: https://asxbiotech.com.au/company-research/dvl/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## DVL · Are distributor agreements creating repeat demand?
 
@@ -25,4 +25,4 @@ Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/DVL/
 ### Operating cash flow
 
 Cash stood at A$1.12m on 30 September 2026. Operations used A$996,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261023/pdf/075pbx5k4j8btl.pdf) . That outflow was 88.7% of closing cash. The comparison excludes subsequent funding and changes in spending.
-[DVL company profile →](https://asxbiotech.com/companies/dvl/)
+[DVL company profile →](https://asxbiotech.com.au/companies/dvl/)

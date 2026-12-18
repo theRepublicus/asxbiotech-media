@@ -1,6 +1,6 @@
 # Epiminder (ASX:EPI)
 
-Canonical source: https://asxbiotech.com/companies/epi/
+Canonical source: https://asxbiotech.com.au/companies/epi/
 
 ## Epiminder
 
@@ -24,7 +24,7 @@ $0.290 – $0.290
 
 $0.240 – $1.11
 
-[Filings](https://asxbiotech.com/companies/epi/#announcements) [Catalysts](https://asxbiotech.com/companies/epi/#catalysts) [Financials](https://asxbiotech.com/companies/epi/#financials) [Dilution](https://asxbiotech.com/companies/epi/#ownership) [Company](https://asxbiotech.com/companies/epi/#company)
+[Filings](https://asxbiotech.com.au/companies/epi/#announcements) [Catalysts](https://asxbiotech.com.au/companies/epi/#catalysts) [Financials](https://asxbiotech.com.au/companies/epi/#financials) [Dilution](https://asxbiotech.com.au/companies/epi/#ownership) [Company](https://asxbiotech.com.au/companies/epi/#company)
 
 ### Share price
 
@@ -80,7 +80,7 @@ Earlier announcements
 
 ### Upcoming catalysts
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 By end H1 2027 · Company target [DETECT enrolment completion](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760x8v5p3w96t.pdf)
 
@@ -108,7 +108,7 @@ Cash ÷ net operating outflow × 3 months. Assumes constant spending from period
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/EPI/financials/balance-sheet/?p=quarterly)
 
 Share count change +152.62%
@@ -236,6 +236,6 @@ Patricia O'Rourke Independent Non-Executive Director [Source](https://announceme
 Donal O'Dwyer Independent Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20261002/pdf/074vx5dfp90jnr.pdf)
 
 Jeffrey Sells Independent Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260820/pdf/072zwjkbffmwh2.pdf)
-[Analysis · How much observation remains after DETECT recruitment? →](https://asxbiotech.com/company-research/epi/)
+[Analysis · How much observation remains after DETECT recruitment? →](https://asxbiotech.com.au/company-research/epi/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/epi/posts/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/epi/posts/)

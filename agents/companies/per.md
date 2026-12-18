@@ -1,6 +1,6 @@
 # PERCHERON THERAPEUTICS LIMITED (ASX:PER)
 
-Canonical source: https://asxbiotech.com/companies/per/
+Canonical source: https://asxbiotech.com.au/companies/per/
 
 ## PERCHERON THERAPEUTICS LIMITED
 
@@ -20,7 +20,7 @@ Volume
 
 $0.0020 – $0.010
 
-[Filings](https://asxbiotech.com/companies/per/#announcements) [Catalysts](https://asxbiotech.com/companies/per/#catalysts) [Financials](https://asxbiotech.com/companies/per/#financials) [Dilution](https://asxbiotech.com/companies/per/#ownership) [Company](https://asxbiotech.com/companies/per/#company)
+[Filings](https://asxbiotech.com.au/companies/per/#announcements) [Catalysts](https://asxbiotech.com.au/companies/per/#catalysts) [Financials](https://asxbiotech.com.au/companies/per/#financials) [Dilution](https://asxbiotech.com.au/companies/per/#ownership) [Company](https://asxbiotech.com.au/companies/per/#company)
 
 ### Share price
 
@@ -76,7 +76,7 @@ Earlier announcements
 
 ### Upcoming catalysts
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 Q1 2027 · Company target [Stanford Phase 1 recruitment start](https://announcements.asx.com.au/asxpdf/20261217/pdf/077y7fqc26l486.pdf)
 
@@ -102,7 +102,7 @@ Cash ÷ net operating outflow × 3 months. Assumes constant spending from period
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/PER/financials/balance-sheet/?p=quarterly)
 
 Share count change +40.00%
@@ -173,6 +173,6 @@ Dr James Garner Non Exec. Director [Source](https://asx.api.markitdigital.com/as
 Dr Gil Price Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/PER/about)
 
 Ms Deborah Ambrosini CFO [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/PER/about)
-[Analysis · What can the Stanford study tell us about HMBD-002? →](https://asxbiotech.com/company-research/per/)
+[Analysis · What can the Stanford study tell us about HMBD-002? →](https://asxbiotech.com.au/company-research/per/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

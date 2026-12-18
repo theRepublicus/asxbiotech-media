@@ -1,8 +1,8 @@
 # NAN · How much can CORIS add to the trophon business?
 
-Canonical source: https://asxbiotech.com/company-research/nan/
+Canonical source: https://asxbiotech.com.au/company-research/nan/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## NAN · How much can CORIS add to the trophon business?
 
@@ -25,4 +25,4 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20260825/pdf/07352fnd9n2p
 ### Operating cash flow
 
 Cash stood at [A$155.22m](https://stockanalysis.com/quote/asx/NAN/financials/balance-sheet/) on 30 June 2026. Operations generated A$22.55m in the [year to that date](https://stockanalysis.com/quote/asx/NAN/financials/cash-flow-statement/) . Check customer receipts and working capital movements before treating that inflow as recurring.
-[NAN company profile →](https://asxbiotech.com/companies/nan/)
+[NAN company profile →](https://asxbiotech.com.au/companies/nan/)

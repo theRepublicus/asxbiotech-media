@@ -1,8 +1,8 @@
 # AVE · Are new insomnia study sites bringing in patients?
 
-Canonical source: https://asxbiotech.com/company-research/ave/
+Canonical source: https://asxbiotech.com.au/company-research/ave/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## AVE · Are new insomnia study sites bringing in patients?
 
@@ -25,4 +25,4 @@ Between [FY24](https://asx.api.markitdigital.com/asx-research/1.0/companies/AVE/
 ### Operating cash flow
 
 Cash stood at A$5.28m on 30 September 2026. Operations used A$1.77m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261028/pdf/075wly19dj8wyq.pdf) . That outflow was 33.6% of closing cash. The comparison excludes subsequent funding and changes in spending.
-[AVE company profile →](https://asxbiotech.com/companies/ave/)
+[AVE company profile →](https://asxbiotech.com.au/companies/ave/)

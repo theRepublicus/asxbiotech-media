@@ -1,8 +1,8 @@
 # ANR · What would make the obesity program ready for the next stage?
 
-Canonical source: https://asxbiotech.com/company-research/anr/
+Canonical source: https://asxbiotech.com.au/company-research/anr/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## ANR · What would make the obesity program ready for the next stage?
 
@@ -25,4 +25,4 @@ Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/ANR/
 ### Operating cash flow
 
 Cash stood at A$551,000 on 30 September 2026. Operations generated A$80,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261013/pdf/07582jfp0yndtg.pdf) . Check customer receipts and working capital movements before treating that inflow as recurring.
-Historical cash figures. Check more recent filings before assessing current liquidity. [ANR company profile →](https://asxbiotech.com/companies/anr/)
+Historical cash figures. Check more recent filings before assessing current liquidity. [ANR company profile →](https://asxbiotech.com.au/companies/anr/)

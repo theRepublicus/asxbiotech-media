@@ -1,6 +1,6 @@
 # Fisher & Paykel Healthcare (ASX:FPH)
 
-Canonical source: https://asxbiotech.com/companies/fph/
+Canonical source: https://asxbiotech.com.au/companies/fph/
 
 ## Fisher & Paykel Healthcare
 
@@ -24,7 +24,7 @@ $39.85 – $40.46
 
 $26.51 – $42.11
 
-[Filings](https://asxbiotech.com/companies/fph/#announcements) [Catalysts](https://asxbiotech.com/companies/fph/#catalysts) [Financials](https://asxbiotech.com/companies/fph/#financials) [Dilution](https://asxbiotech.com/companies/fph/#ownership) [Company](https://asxbiotech.com/companies/fph/#company)
+[Filings](https://asxbiotech.com.au/companies/fph/#announcements) [Catalysts](https://asxbiotech.com.au/companies/fph/#catalysts) [Financials](https://asxbiotech.com.au/companies/fph/#financials) [Dilution](https://asxbiotech.com.au/companies/fph/#ownership) [Company](https://asxbiotech.com.au/companies/fph/#company)
 
 ### Share price
 
@@ -76,7 +76,7 @@ Earlier announcements
 
 ### Upcoming catalysts
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 December 2026 · Company milestone [Final NZ$15.0m settlement for the Karaka land for the second New Zealand campus](https://announcements.asx.com.au/asxpdf/20261126/pdf/0772krlmvdc5q7.pdf)
 
@@ -100,7 +100,7 @@ Operating cash flow was nonnegative over this period, so it cannot support a fin
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Sep 2026 · [Share count source](https://stockanalysis.com/quote/nze/FPH/financials/balance-sheet/?p=quarterly)
 
 Share count change +0.17%
@@ -262,6 +262,6 @@ Dr Lisa McIntyre Non-executive director [Source](https://announcements.asx.com.a
 Graham McLean Non-executive director [Source](https://announcements.asx.com.au/asxpdf/20260526/pdf/06zymdlgjkwk32.pdf)
 
 Dr Cather Simpson Non-executive director [Source](https://announcements.asx.com.au/asxpdf/20260526/pdf/06zymdlgjkwk32.pdf)
-[Analysis · How does the Karaka settlement affect cash available for investment? →](https://asxbiotech.com/company-research/fph/)
+[Analysis · How does the Karaka settlement affect cash available for investment? →](https://asxbiotech.com.au/company-research/fph/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/fph/posts/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/fph/posts/)

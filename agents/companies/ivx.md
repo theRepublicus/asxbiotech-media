@@ -1,6 +1,6 @@
 # INVION LIMITED (ASX:IVX)
 
-Canonical source: https://asxbiotech.com/companies/ivx/
+Canonical source: https://asxbiotech.com.au/companies/ivx/
 
 ## INVION LIMITED
 
@@ -20,7 +20,7 @@ Volume
 
 $0.032 – $0.110
 
-[Filings](https://asxbiotech.com/companies/ivx/#announcements) [Watch](https://asxbiotech.com/companies/ivx/#catalysts) [Financials](https://asxbiotech.com/companies/ivx/#financials) [Dilution](https://asxbiotech.com/companies/ivx/#ownership) [Company](https://asxbiotech.com/companies/ivx/#company)
+[Filings](https://asxbiotech.com.au/companies/ivx/#announcements) [Watch](https://asxbiotech.com.au/companies/ivx/#catalysts) [Financials](https://asxbiotech.com.au/companies/ivx/#financials) [Dilution](https://asxbiotech.com.au/companies/ivx/#ownership) [Company](https://asxbiotech.com.au/companies/ivx/#company)
 
 ### Share price
 
@@ -76,7 +76,7 @@ Earlier announcements
 
 ### What to watch
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 Timing unconfirmed [Further wet AMD preclinical results](https://announcements.asx.com.au/asxpdf/20261130/pdf/0777krt7yz2bbr.pdf)
 Watch point from 30 Nov 2026. Check later filings for changes.
@@ -101,7 +101,7 @@ Operating cash flow was nonnegative over this period, so it cannot support a fin
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/IVX/financials/balance-sheet/?p=quarterly)
 
 Share count change +28.66%
@@ -172,6 +172,6 @@ Mr Paul Field Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-
 Mr Philip Wood Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/IVX/about)
 
 Mr Alan Yamashita Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/IVX/about)
-[Analysis · What can the next INV386 results say about wet AMD? →](https://asxbiotech.com/company-research/ivx/)
+[Analysis · What can the next INV386 results say about wet AMD? →](https://asxbiotech.com.au/company-research/ivx/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

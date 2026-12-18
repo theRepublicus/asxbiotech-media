@@ -1,8 +1,8 @@
 # Which ASX companies have multiple clinical milestones ahead?
 
-Canonical source: https://asxbiotech.com/sector/clinical-outlook/
+Canonical source: https://asxbiotech.com.au/sector/clinical-outlook/
 
-[News & analysis](https://asxbiotech.com/news/) / Sector analysis
+[News & analysis](https://asxbiotech.com.au/news/) / Sector analysis
 
 ## Which ASX companies have multiple clinical milestones ahead?
 
@@ -79,4 +79,4 @@ Helix data analysis · 19 December 2026
 ### What the count leaves out
 
 The other 72 issuers have no eligible entry. We exclude undated watch points and commercial targets. A stated window can change and does not establish a trial outcome.
-[See the full clinical calendar →](https://asxbiotech.com/clinical-calendar/)
+[See the full clinical calendar →](https://asxbiotech.com.au/clinical-calendar/)

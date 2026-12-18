@@ -1,8 +1,8 @@
 # ECS · How much UK distribution revenue stays with the company?
 
-Canonical source: https://asxbiotech.com/company-research/ecs/
+Canonical source: https://asxbiotech.com.au/company-research/ecs/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## ECS · How much UK distribution revenue stays with the company?
 
@@ -25,4 +25,4 @@ Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/ECS/
 ### Operating cash flow
 
 Cash stood at A$1.77m on 30 September 2026. Operations generated A$243,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261019/pdf/075grwrh7clwgt.pdf) . Check customer receipts and working capital movements before treating that inflow as recurring.
-[ECS company profile →](https://asxbiotech.com/companies/ecs/)
+[ECS company profile →](https://asxbiotech.com.au/companies/ecs/)

@@ -1,8 +1,8 @@
 # VFY · When can the Guardion system begin generating service income?
 
-Canonical source: https://asxbiotech.com/company-research/vfy/
+Canonical source: https://asxbiotech.com.au/company-research/vfy/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## VFY · When can the Guardion system begin generating service income?
 
@@ -25,4 +25,4 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20260804/pdf/072d7f66vqpz
 ### Operating cash flow
 
 Cash stood at A$23.17m on 30 September 2026. Operations used A$4.86m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261028/pdf/075w2696vdjbq8.pdf) . That outflow was 21.0% of closing cash. The comparison excludes subsequent funding and changes in spending.
-[VFY company profile →](https://asxbiotech.com/companies/vfy/)
+[VFY company profile →](https://asxbiotech.com.au/companies/vfy/)

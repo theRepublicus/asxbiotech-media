@@ -1,8 +1,8 @@
 # ACL · How much flexibility does the next bank facility give pathology operations?
 
-Canonical source: https://asxbiotech.com/company-research/acl/
+Canonical source: https://asxbiotech.com.au/company-research/acl/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## ACL · How much flexibility does the next bank facility give pathology operations?
 
@@ -25,4 +25,4 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250826/pdf/06nb3mcrxhw4
 ### Operating cash flow
 
 Cash stood at [A$24.73m](https://stockanalysis.com/quote/asx/ACL/financials/balance-sheet/) on 30 June 2026. Operations generated A$163.31m in the [year to that date](https://stockanalysis.com/quote/asx/ACL/financials/cash-flow-statement/) . Check customer receipts and working capital movements before treating that inflow as recurring.
-[ACL company profile →](https://asxbiotech.com/companies/acl/)
+[ACL company profile →](https://asxbiotech.com.au/companies/acl/)

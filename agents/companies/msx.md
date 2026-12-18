@@ -1,6 +1,6 @@
 # Miro Sciences (ASX:MSX)
 
-Canonical source: https://asxbiotech.com/companies/msx/
+Canonical source: https://asxbiotech.com.au/companies/msx/
 
 ## Miro Sciences
 
@@ -24,7 +24,7 @@ $0.042 – $0.042
 
 $0.040 – $0.180
 
-[Filings](https://asxbiotech.com/companies/msx/#announcements) [Catalysts](https://asxbiotech.com/companies/msx/#catalysts) [Financials](https://asxbiotech.com/companies/msx/#financials) [Dilution](https://asxbiotech.com/companies/msx/#ownership) [Company](https://asxbiotech.com/companies/msx/#company)
+[Filings](https://asxbiotech.com.au/companies/msx/#announcements) [Catalysts](https://asxbiotech.com.au/companies/msx/#catalysts) [Financials](https://asxbiotech.com.au/companies/msx/#financials) [Dilution](https://asxbiotech.com.au/companies/msx/#ownership) [Company](https://asxbiotech.com.au/companies/msx/#company)
 
 ### Share price
 
@@ -58,7 +58,7 @@ Shares on issue
 
 ### Upcoming catalysts
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 By end of CY2026 · Company guidance [Australian Phase 2 trial initiated in refractory Crohn's disease](https://announcements.asx.com.au/asxpdf/20261105/pdf/0767yztzfksbry.pdf)
 
@@ -100,7 +100,7 @@ Cash ÷ net operating outflow × 12 months. Assumes constant spending from perio
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/MSX/financials/balance-sheet/?p=quarterly)
 
 Share count change +17.18%
@@ -207,6 +207,6 @@ Dr Anton Uvarov Non-Executive Director (founding director) [Source](https://anno
 Paul Fry Non-Executive Director and Commercial Officer [Source](https://announcements.asx.com.au/asxpdf/20250828/pdf/06nj8ht3bn570b.pdf)
 
 Clarke Barlow Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20250828/pdf/06nj8ht3bn570b.pdf)
-[Analysis · When will StemSmart begin producing Crohn’s disease data? →](https://asxbiotech.com/company-research/msx/)
+[Analysis · When will StemSmart begin producing Crohn’s disease data? →](https://asxbiotech.com.au/company-research/msx/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/msx/posts/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/msx/posts/)

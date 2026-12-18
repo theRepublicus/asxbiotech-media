@@ -4,299 +4,306 @@
   "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
   "filings": [
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20261218/pdf/078135k7lwknt1.pdf",
+      "asxPathDate": "2026-12-18",
+      "citedBy": [
+        "https://asxbiotech.com.au/companies/myx/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20261211/pdf/077qlx8x0rnd34.pdf",
       "asxPathDate": "2026-12-11",
       "citedBy": [
-        "https://asxbiotech.com/companies/myx/"
+        "https://asxbiotech.com.au/companies/myx/"
       ]
     },
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261117/pdf/076p3c2f8vv7cz.pdf",
       "asxPathDate": "2026-11-17",
       "citedBy": [
-        "https://asxbiotech.com/companies/myx/",
-        "https://asxbiotech.com/company-research/myx/"
+        "https://asxbiotech.com.au/companies/myx/",
+        "https://asxbiotech.com.au/company-research/myx/"
       ]
     },
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261106/pdf/0769dsgny79nbx.pdf",
       "asxPathDate": "2026-11-06",
       "citedBy": [
-        "https://asxbiotech.com/companies/myx/"
+        "https://asxbiotech.com.au/companies/myx/"
       ]
     },
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261026/pdf/075rnwfkwnmchj.pdf",
       "asxPathDate": "2026-10-26",
       "citedBy": [
-        "https://asxbiotech.com/companies/myx/"
+        "https://asxbiotech.com.au/companies/myx/"
       ]
     },
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261016/pdf/075dlkh9h90sj7.pdf",
       "asxPathDate": "2026-10-16",
       "citedBy": [
-        "https://asxbiotech.com/companies/myx/"
+        "https://asxbiotech.com.au/companies/myx/"
       ]
     },
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261014/pdf/0759tbjwhnljq5.pdf",
       "asxPathDate": "2026-10-14",
       "citedBy": [
-        "https://asxbiotech.com/companies/myx/"
+        "https://asxbiotech.com.au/companies/myx/"
       ]
     },
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261014/pdf/0758zyddgf29gm.pdf",
       "asxPathDate": "2026-10-14",
       "citedBy": [
-        "https://asxbiotech.com/companies/myx/"
+        "https://asxbiotech.com.au/companies/myx/"
       ]
     },
     {
       "url": "https://announcements.asx.com.au/asxpdf/20260930/pdf/074q9d21lcb614.pdf",
       "asxPathDate": "2026-09-30",
       "citedBy": [
-        "https://asxbiotech.com/companies/myx/"
+        "https://asxbiotech.com.au/companies/myx/"
       ]
     },
     {
       "url": "https://announcements.asx.com.au/asxpdf/20260827/pdf/0739cyd4kqt28m.pdf",
       "asxPathDate": "2026-08-27",
       "citedBy": [
-        "https://asxbiotech.com/companies/myx/"
+        "https://asxbiotech.com.au/companies/myx/"
       ]
     },
     {
       "url": "https://announcements.asx.com.au/asxpdf/20260827/pdf/0739clm7672t5m.pdf",
       "asxPathDate": "2026-08-27",
       "citedBy": [
-        "https://asxbiotech.com/companies/myx/",
-        "https://asxbiotech.com/company-research/myx/"
+        "https://asxbiotech.com.au/companies/myx/",
+        "https://asxbiotech.com.au/company-research/myx/"
       ]
     },
     {
       "url": "https://announcements.asx.com.au/asxpdf/20260731/pdf/0728fx3t3rq6xg.pdf",
       "asxPathDate": "2026-07-31",
       "citedBy": [
-        "https://asxbiotech.com/companies/myx/"
+        "https://asxbiotech.com.au/companies/myx/"
       ]
     },
     {
       "url": "https://announcements.asx.com.au/asxpdf/20260626/pdf/071154dd9l1794.pdf",
       "asxPathDate": "2026-06-26",
       "citedBy": [
-        "https://asxbiotech.com/companies/myx/"
+        "https://asxbiotech.com.au/companies/myx/"
       ]
     },
     {
       "url": "https://announcements.asx.com.au/asxpdf/20260618/pdf/070rvp0yhns8gv.pdf",
       "asxPathDate": "2026-06-18",
       "citedBy": [
-        "https://asxbiotech.com/companies/myx/"
+        "https://asxbiotech.com.au/companies/myx/"
       ]
     },
     {
       "url": "https://announcements.asx.com.au/asxpdf/20260605/pdf/070c2g1syrvtym.pdf",
       "asxPathDate": "2026-06-05",
       "citedBy": [
-        "https://asxbiotech.com/companies/myx/"
+        "https://asxbiotech.com.au/companies/myx/"
       ]
     },
     {
       "url": "https://announcements.asx.com.au/asxpdf/20260522/pdf/06zvvm192jpm9g.pdf",
       "asxPathDate": "2026-05-22",
       "citedBy": [
-        "https://asxbiotech.com/companies/myx/"
+        "https://asxbiotech.com.au/companies/myx/"
       ]
     },
     {
       "url": "https://announcements.asx.com.au/asxpdf/20260429/pdf/06yzl19ttybj11.pdf",
       "asxPathDate": "2026-04-29",
       "citedBy": [
-        "https://asxbiotech.com/companies/myx/"
+        "https://asxbiotech.com.au/companies/myx/"
       ]
     },
     {
       "url": "https://announcements.asx.com.au/asxpdf/20251022/pdf/06qvjqgjtb80f2.pdf",
       "asxPathDate": "2025-10-22",
       "citedBy": [
-        "https://asxbiotech.com/companies/myx/"
+        "https://asxbiotech.com.au/companies/myx/"
       ]
     },
     {
       "url": "https://announcements.asx.com.au/asxpdf/20250908/pdf/06ny9slxgyyf90.pdf",
       "asxPathDate": "2025-09-08",
       "citedBy": [
-        "https://asxbiotech.com/companies/myx/"
+        "https://asxbiotech.com.au/companies/myx/"
       ]
     },
     {
       "url": "https://announcements.asx.com.au/asxpdf/20250815/pdf/06mxvmxlx8tdkx.pdf",
       "asxPathDate": "2025-08-15",
       "citedBy": [
-        "https://asxbiotech.com/companies/myx/"
+        "https://asxbiotech.com.au/companies/myx/"
       ]
     },
     {
       "url": "https://announcements.asx.com.au/asxpdf/20250806/pdf/06mly5kzl52jy6.pdf",
       "asxPathDate": "2025-08-06",
       "citedBy": [
-        "https://asxbiotech.com/companies/myx/"
+        "https://asxbiotech.com.au/companies/myx/"
       ]
     },
     {
       "url": "https://announcements.asx.com.au/asxpdf/20250624/pdf/06l22kyzjjx1wl.pdf",
       "asxPathDate": "2025-06-24",
       "citedBy": [
-        "https://asxbiotech.com/companies/myx/"
+        "https://asxbiotech.com.au/companies/myx/"
       ]
     },
     {
       "url": "https://announcements.asx.com.au/asxpdf/20250617/pdf/06kv1rrl0jjssv.pdf",
       "asxPathDate": "2025-06-17",
       "citedBy": [
-        "https://asxbiotech.com/companies/myx/"
+        "https://asxbiotech.com.au/companies/myx/"
       ]
     },
     {
       "url": "https://announcements.asx.com.au/asxpdf/20250611/pdf/06kn5rv6ddpx4d.pdf",
       "asxPathDate": "2025-06-11",
       "citedBy": [
-        "https://asxbiotech.com/companies/myx/"
+        "https://asxbiotech.com.au/companies/myx/"
       ]
     },
     {
       "url": "https://announcements.asx.com.au/asxpdf/20250610/pdf/06km2b7vh71000.pdf",
       "asxPathDate": "2025-06-10",
       "citedBy": [
-        "https://asxbiotech.com/companies/myx/"
+        "https://asxbiotech.com.au/companies/myx/"
       ]
     },
     {
       "url": "https://announcements.asx.com.au/asxpdf/20250610/pdf/06klzyk142f6dm.pdf",
       "asxPathDate": "2025-06-10",
       "citedBy": [
-        "https://asxbiotech.com/companies/myx/"
+        "https://asxbiotech.com.au/companies/myx/"
       ]
     },
     {
       "url": "https://announcements.asx.com.au/asxpdf/20250604/pdf/06kdn0knd7gl80.pdf",
       "asxPathDate": "2025-06-04",
       "citedBy": [
-        "https://asxbiotech.com/companies/myx/"
+        "https://asxbiotech.com.au/companies/myx/"
       ]
     },
     {
       "url": "https://announcements.asx.com.au/asxpdf/20250602/pdf/06kc18fzlzdb4n.pdf",
       "asxPathDate": "2025-06-02",
       "citedBy": [
-        "https://asxbiotech.com/companies/myx/"
+        "https://asxbiotech.com.au/companies/myx/"
       ]
     },
     {
       "url": "https://announcements.asx.com.au/asxpdf/20250527/pdf/06k4xn9vpmq6ht.pdf",
       "asxPathDate": "2025-05-27",
       "citedBy": [
-        "https://asxbiotech.com/companies/myx/"
+        "https://asxbiotech.com.au/companies/myx/"
       ]
     },
     {
       "url": "https://announcements.asx.com.au/asxpdf/20250527/pdf/06k407hfcp1lvk.pdf",
       "asxPathDate": "2025-05-27",
       "citedBy": [
-        "https://asxbiotech.com/companies/myx/"
+        "https://asxbiotech.com.au/companies/myx/"
       ]
     },
     {
       "url": "https://announcements.asx.com.au/asxpdf/20250520/pdf/06jxvrh490x528.pdf",
       "asxPathDate": "2025-05-20",
       "citedBy": [
-        "https://asxbiotech.com/companies/myx/"
+        "https://asxbiotech.com.au/companies/myx/"
       ]
     },
     {
       "url": "https://announcements.asx.com.au/asxpdf/20250428/pdf/06j3tz7hc9q1pz.pdf",
       "asxPathDate": "2025-04-28",
       "citedBy": [
-        "https://asxbiotech.com/companies/myx/"
+        "https://asxbiotech.com.au/companies/myx/"
       ]
     },
     {
       "url": "https://announcements.asx.com.au/asxpdf/20250416/pdf/06htd5y9clvsz0.pdf",
       "asxPathDate": "2025-04-16",
       "citedBy": [
-        "https://asxbiotech.com/companies/myx/"
+        "https://asxbiotech.com.au/companies/myx/"
       ]
     },
     {
       "url": "https://announcements.asx.com.au/asxpdf/20250321/pdf/06gw8stlsm6np0.pdf",
       "asxPathDate": "2025-03-21",
       "citedBy": [
-        "https://asxbiotech.com/companies/myx/"
+        "https://asxbiotech.com.au/companies/myx/"
       ]
     },
     {
       "url": "https://announcements.asx.com.au/asxpdf/20250311/pdf/06ghh3zscncjm8.pdf",
       "asxPathDate": "2025-03-11",
       "citedBy": [
-        "https://asxbiotech.com/companies/myx/"
+        "https://asxbiotech.com.au/companies/myx/"
       ]
     },
     {
       "url": "https://announcements.asx.com.au/asxpdf/20250210/pdf/06fbmz6kqfvd9l.pdf",
       "asxPathDate": "2025-02-10",
       "citedBy": [
-        "https://asxbiotech.com/companies/myx/"
+        "https://asxbiotech.com.au/companies/myx/"
       ]
     },
     {
       "url": "https://announcements.asx.com.au/asxpdf/20240823/pdf/066yhqdjyzd76b.pdf",
       "asxPathDate": "2024-08-23",
       "citedBy": [
-        "https://asxbiotech.com/companies/myx/"
+        "https://asxbiotech.com.au/companies/myx/"
       ]
     },
     {
       "url": "https://announcements.asx.com.au/asxpdf/20230726/pdf/05rzk9mb7w1rk0.pdf",
       "asxPathDate": "2023-07-26",
       "citedBy": [
-        "https://asxbiotech.com/companies/myx/"
+        "https://asxbiotech.com.au/companies/myx/"
       ]
     },
     {
       "url": "https://announcements.asx.com.au/asxpdf/20230627/pdf/05r1gtm7d8pq6w.pdf",
       "asxPathDate": "2023-06-27",
       "citedBy": [
-        "https://asxbiotech.com/companies/myx/"
+        "https://asxbiotech.com.au/companies/myx/"
       ]
     },
     {
       "url": "https://announcements.asx.com.au/asxpdf/20230531/pdf/05q6tqj4b5ch7w.pdf",
       "asxPathDate": "2023-05-31",
       "citedBy": [
-        "https://asxbiotech.com/companies/myx/"
+        "https://asxbiotech.com.au/companies/myx/"
       ]
     },
     {
       "url": "https://announcements.asx.com.au/asxpdf/20230316/pdf/45mrb7406cw7j0.pdf",
       "asxPathDate": "2023-03-16",
       "citedBy": [
-        "https://asxbiotech.com/companies/myx/"
+        "https://asxbiotech.com.au/companies/myx/"
       ]
     },
     {
       "url": "https://announcements.asx.com.au/asxpdf/20210420/pdf/44vpxnsly6mp7k.pdf",
       "asxPathDate": "2021-04-20",
       "citedBy": [
-        "https://asxbiotech.com/companies/myx/"
+        "https://asxbiotech.com.au/companies/myx/"
       ]
     },
     {
       "url": "https://announcements.asx.com.au/asxpdf/20210305/pdf/44td5gbsp5217w.pdf",
       "asxPathDate": "2021-03-05",
       "citedBy": [
-        "https://asxbiotech.com/companies/myx/"
+        "https://asxbiotech.com.au/companies/myx/"
       ]
     }
   ]

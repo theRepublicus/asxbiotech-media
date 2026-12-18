@@ -1,6 +1,6 @@
 # Artrya (ASX:AYA)
 
-Canonical source: https://asxbiotech.com/companies/aya/
+Canonical source: https://asxbiotech.com.au/companies/aya/
 
 ## Artrya
 
@@ -24,7 +24,7 @@ $1.91 – $2.08
 
 $1.70 – $6.49
 
-[Filings](https://asxbiotech.com/companies/aya/#announcements) [Catalysts](https://asxbiotech.com/companies/aya/#catalysts) [Financials](https://asxbiotech.com/companies/aya/#financials) [Dilution](https://asxbiotech.com/companies/aya/#ownership) [Company](https://asxbiotech.com/companies/aya/#company)
+[Filings](https://asxbiotech.com.au/companies/aya/#announcements) [Catalysts](https://asxbiotech.com.au/companies/aya/#catalysts) [Financials](https://asxbiotech.com.au/companies/aya/#financials) [Dilution](https://asxbiotech.com.au/companies/aya/#ownership) [Company](https://asxbiotech.com.au/companies/aya/#company)
 
 ### Share price
 
@@ -80,7 +80,7 @@ Earlier announcements
 
 ### Upcoming catalysts
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 Early 2027 · Company milestone [Receipt of A$4.8m FY26 R&D rebate](https://announcements.asx.com.au/asxpdf/20261026/pdf/075rmnq9zmhjsb.pdf)
 
@@ -106,7 +106,7 @@ Cash ÷ net operating outflow × 3 months. Assumes constant spending from period
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/AYA/financials/balance-sheet/?p=quarterly)
 
 Share count change +43.77%
@@ -266,6 +266,6 @@ Dr Jacque Sokolov Non-Executive Director; Chairman of Artrya USA [Source](https:
 Dr Jeff Le Benger Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260819/pdf/072xx98g3ndqfg.pdf)
 
 Helen Kurincic Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260820/pdf/072ytvg1tbvzws.pdf)
-[Analysis · How much cash comes from Salix customers? →](https://asxbiotech.com/company-research/aya/)
+[Analysis · How much cash comes from Salix customers? →](https://asxbiotech.com.au/company-research/aya/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/aya/posts/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/aya/posts/)

@@ -1,6 +1,6 @@
 # BCAL DIAGNOSTICS LIMITED (ASX:BDX)
 
-Canonical source: https://asxbiotech.com/companies/bdx/
+Canonical source: https://asxbiotech.com.au/companies/bdx/
 
 ## BCAL DIAGNOSTICS LIMITED
 
@@ -20,7 +20,7 @@ Volume
 
 $0.047 – $0.155
 
-[Filings](https://asxbiotech.com/companies/bdx/#announcements) [Watch](https://asxbiotech.com/companies/bdx/#catalysts) [Financials](https://asxbiotech.com/companies/bdx/#financials) [Dilution](https://asxbiotech.com/companies/bdx/#ownership) [Company](https://asxbiotech.com/companies/bdx/#company)
+[Filings](https://asxbiotech.com.au/companies/bdx/#announcements) [Watch](https://asxbiotech.com.au/companies/bdx/#catalysts) [Financials](https://asxbiotech.com.au/companies/bdx/#financials) [Dilution](https://asxbiotech.com.au/companies/bdx/#ownership) [Company](https://asxbiotech.com.au/companies/bdx/#company)
 
 ### Share price
 
@@ -76,7 +76,7 @@ Earlier announcements
 
 ### What to watch
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 Timing unconfirmed [Confirmation of launch and accreditation](https://announcements.asx.com.au/asxpdf/20261030/pdf/076190l2gcb5mz.pdf)
 Watch point from 30 Oct 2026. Check later filings for changes.
@@ -97,7 +97,7 @@ A$1.895m
 
 [Mar 2026](https://announcements.asx.com.au/asxpdf/20260422/pdf/06yqq8c1f441bw.pdf) $2.364m
 
-Item 8.5 reported 1.6 quarters of funding. [Compare cash runway →](https://asxbiotech.com/cash-runway/)
+Item 8.5 reported 1.6 quarters of funding. [Compare cash runway →](https://asxbiotech.com.au/cash-runway/)
 
 ### Cash runway calculator
 
@@ -109,7 +109,7 @@ Cash ÷ net quarterly operating outflow × 3. Excludes financing and other flows
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/BDX/financials/balance-sheet/?p=quarterly)
 
 Share count change +0.74%
@@ -184,6 +184,6 @@ Mr Mark McConnell Non Exec. Director [Source](https://asx.api.markitdigital.com/
 Mr Jonathan Alfred Grey Trollip Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/BDX/about)
 
 Mr Guy Adrian Robertson CFO [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/BDX/about)
-[Analysis · What stands between BREASTESTplus 2 validation and paid tests? →](https://asxbiotech.com/company-research/bdx/)
+[Analysis · What stands between BREASTESTplus 2 validation and paid tests? →](https://asxbiotech.com.au/company-research/bdx/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

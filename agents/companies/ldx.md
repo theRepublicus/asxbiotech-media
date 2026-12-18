@@ -1,6 +1,6 @@
 # Lumos Diagnostics (ASX:LDX)
 
-Canonical source: https://asxbiotech.com/companies/ldx/
+Canonical source: https://asxbiotech.com.au/companies/ldx/
 
 ## Lumos Diagnostics
 
@@ -24,7 +24,7 @@ $0.064 – $0.067
 
 $0.055 – $0.330
 
-[Filings](https://asxbiotech.com/companies/ldx/#announcements) [Catalysts](https://asxbiotech.com/companies/ldx/#catalysts) [Financials](https://asxbiotech.com/companies/ldx/#financials) [Dilution](https://asxbiotech.com/companies/ldx/#ownership) [Company](https://asxbiotech.com/companies/ldx/#company)
+[Filings](https://asxbiotech.com.au/companies/ldx/#announcements) [Catalysts](https://asxbiotech.com.au/companies/ldx/#catalysts) [Financials](https://asxbiotech.com.au/companies/ldx/#financials) [Dilution](https://asxbiotech.com.au/companies/ldx/#ownership) [Company](https://asxbiotech.com.au/companies/ldx/#company)
 
 ### Share price
 
@@ -80,7 +80,7 @@ Earlier announcements
 
 ### Upcoming catalysts
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 By end of calendar 2026 · Company guidance [Lumos and BARDA discuss the paediatric study parameters with the FDA](https://announcements.asx.com.au/asxpdf/20261027/pdf/075ttj4zx1r83r.pdf)
 
@@ -108,7 +108,7 @@ Cash ÷ net operating outflow × 3 months. Assumes constant spending from period
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/LDX/financials/balance-sheet/?p=quarterly)
 
 Share count change +26.17%
@@ -248,6 +248,6 @@ Catherine Robson Non-Executive Director [Source](https://announcements.asx.com.a
 Bronwyn Le Grice Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260826/pdf/0737mq3cj08f87.pdf)
 
 Aizaz Syed Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20261012/pdf/0756mmt85y3g0f.pdf)
-[Analysis · Which patients could a FebriDx expansion reach? →](https://asxbiotech.com/company-research/ldx/)
+[Analysis · Which patients could a FebriDx expansion reach? →](https://asxbiotech.com.au/company-research/ldx/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/ldx/posts/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/ldx/posts/)

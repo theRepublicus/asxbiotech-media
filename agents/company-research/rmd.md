@@ -1,8 +1,8 @@
 # RMD · Can sleep device growth meet the revenue outlook?
 
-Canonical source: https://asxbiotech.com/company-research/rmd/
+Canonical source: https://asxbiotech.com.au/company-research/rmd/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## RMD · Can sleep device growth meet the revenue outlook?
 
@@ -25,4 +25,4 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250811/pdf/06mqk9k5js9w
 ### Operating cash flow
 
 Cash stood at [US$1,469.23m](https://stockanalysis.com/stocks/rmd/financials/balance-sheet/) on 30 June 2026. Operations generated US$1,805.83m in the [year to that date](https://stockanalysis.com/stocks/rmd/financials/cash-flow-statement/) . Check customer receipts and working capital movements before treating that inflow as recurring.
-[RMD company profile →](https://asxbiotech.com/companies/rmd/)
+[RMD company profile →](https://asxbiotech.com.au/companies/rmd/)

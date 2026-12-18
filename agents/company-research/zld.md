@@ -1,8 +1,8 @@
 # ZLD · What does the director loan cover before the next HOPE 1 decision?
 
-Canonical source: https://asxbiotech.com/company-research/zld/
+Canonical source: https://asxbiotech.com.au/company-research/zld/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## ZLD · What does the director loan cover before the next HOPE 1 decision?
 
@@ -25,4 +25,4 @@ Between [FY24](https://announcements.asx.com.au/asxpdf/20240828/pdf/06759508n0lb
 ### What moved the cash balance?
 
 Cash stood at A$47,000 on 30 September 2026. Operations used A$56,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261030/pdf/0761d3zznhklz5.pdf) . Compared with [30 June 2026](https://announcements.asx.com.au/asxpdf/20260730/pdf/07270cn9hxft85.pdf) , cash fell by A$15,000. That left A$41,000 more cash than operating flows alone explain. Check investing, financing and exchange movements in the cash flow statement.
-[ZLD company profile →](https://asxbiotech.com/companies/zld/)
+[ZLD company profile →](https://asxbiotech.com.au/companies/zld/)

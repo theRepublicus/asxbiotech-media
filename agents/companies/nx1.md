@@ -1,6 +1,6 @@
 # NEXALIS THERAPEUTICS LTD (ASX:NX1)
 
-Canonical source: https://asxbiotech.com/companies/nx1/
+Canonical source: https://asxbiotech.com.au/companies/nx1/
 
 ## NEXALIS THERAPEUTICS LTD
 
@@ -20,7 +20,7 @@ Volume
 
 $0.0070 – $0.030
 
-[Filings](https://asxbiotech.com/companies/nx1/#announcements) [Watch](https://asxbiotech.com/companies/nx1/#catalysts) [Financials](https://asxbiotech.com/companies/nx1/#financials) [Dilution](https://asxbiotech.com/companies/nx1/#ownership) [Company](https://asxbiotech.com/companies/nx1/#company)
+[Filings](https://asxbiotech.com.au/companies/nx1/#announcements) [Watch](https://asxbiotech.com.au/companies/nx1/#catalysts) [Financials](https://asxbiotech.com.au/companies/nx1/#financials) [Dilution](https://asxbiotech.com.au/companies/nx1/#ownership) [Company](https://asxbiotech.com.au/companies/nx1/#company)
 
 ### Share price
 
@@ -76,7 +76,7 @@ Earlier announcements
 
 ### What to watch
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 Timing unconfirmed [IRX-616a close-out](https://announcements.asx.com.au/asxpdf/20261214/pdf/077syn8kpq930m.pdf)
 Watch point from 14 Dec 2026. Check later filings for changes.
@@ -93,7 +93,7 @@ A$0.419m
 
 [Sep 2026](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760lzwsg44fyd.pdf) $0.371m
 
-Item 8.5 reported 0.9 quarters of funding. [Compare cash runway →](https://asxbiotech.com/cash-runway/)
+Item 8.5 reported 0.9 quarters of funding. [Compare cash runway →](https://asxbiotech.com.au/cash-runway/)
 
 ### Cash runway calculator
 
@@ -105,7 +105,7 @@ Cash ÷ net quarterly operating outflow × 3. Excludes financing and other flows
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/NX1/financials/balance-sheet/?p=quarterly)
 
 Share count change +18.55%
@@ -174,6 +174,6 @@ Mr Niv Dagan Non Exec. Chair [Source](https://asx.api.markitdigital.com/asx-rese
 Mr Darryl Davies CEO, Executive Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/NX1/about)
 
 Mr James Barrie Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/NX1/about)
-[Analysis · What obligations remain after IRX-616a close-out? →](https://asxbiotech.com/company-research/nx1/)
+[Analysis · What obligations remain after IRX-616a close-out? →](https://asxbiotech.com.au/company-research/nx1/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

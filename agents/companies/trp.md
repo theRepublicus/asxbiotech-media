@@ -1,6 +1,6 @@
 # TISSUE REPAIR LTD (ASX:TRP)
 
-Canonical source: https://asxbiotech.com/companies/trp/
+Canonical source: https://asxbiotech.com.au/companies/trp/
 
 ## TISSUE REPAIR LTD
 
@@ -20,7 +20,7 @@ Volume
 
 $0.055 – $0.410
 
-[Filings](https://asxbiotech.com/companies/trp/#announcements) [Catalysts](https://asxbiotech.com/companies/trp/#catalysts) [Financials](https://asxbiotech.com/companies/trp/#financials) [Dilution](https://asxbiotech.com/companies/trp/#ownership) [Company](https://asxbiotech.com/companies/trp/#company)
+[Filings](https://asxbiotech.com.au/companies/trp/#announcements) [Catalysts](https://asxbiotech.com.au/companies/trp/#catalysts) [Financials](https://asxbiotech.com.au/companies/trp/#financials) [Dilution](https://asxbiotech.com.au/companies/trp/#ownership) [Company](https://asxbiotech.com.au/companies/trp/#company)
 
 ### Share price
 
@@ -70,7 +70,7 @@ Earlier announcements
 
 ### Upcoming catalysts
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 March 2027 · Company target [FDA 510(k) submission target](https://announcements.asx.com.au/asxpdf/20261124/pdf/076zhtcm0mhs1p.pdf)
 
@@ -96,7 +96,7 @@ Cash ÷ net operating outflow × 3 months. Assumes constant spending from period
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/TRP/financials/balance-sheet/?p=quarterly)
 
 Share count change +0.00%
@@ -174,6 +174,6 @@ Mr Patryk Kania Non Exec. Director [Source](https://asx.api.markitdigital.com/as
 Mr Alistair McKeough Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/TRP/about)
 
 Mr Dion Peter Cohen CFO [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/TRP/about)
-[Analysis · Which US pathway applies to the next wound care update? →](https://asxbiotech.com/company-research/trp/)
+[Analysis · Which US pathway applies to the next wound care update? →](https://asxbiotech.com.au/company-research/trp/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

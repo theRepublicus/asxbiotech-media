@@ -1,8 +1,8 @@
 # 1AD · What would move EW-001 from manufacturing to the clinic?
 
-Canonical source: https://asxbiotech.com/company-research/1ad/
+Canonical source: https://asxbiotech.com.au/company-research/1ad/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## 1AD · What would move EW-001 from manufacturing to the clinic?
 
@@ -25,4 +25,4 @@ Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/1AD/
 ### What moved the cash balance?
 
 Cash stood at A$648,000 on 30 September 2026. Operations used A$584,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261026/pdf/075s1rbzvcfvjh.pdf) . Compared with [30 June 2026](https://announcements.asx.com.au/asxpdf/20260729/pdf/072582c21my9gx.pdf) , cash fell by A$636,000. That left A$52,000 less cash than operating flows alone explain. Check investing, financing and exchange movements in the cash flow statement.
-[1AD company profile →](https://asxbiotech.com/companies/1ad/)
+[1AD company profile →](https://asxbiotech.com.au/companies/1ad/)

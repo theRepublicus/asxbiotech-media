@@ -1,8 +1,8 @@
 # PTX · How far can available cash support PTX-100 follow-up?
 
-Canonical source: https://asxbiotech.com/company-research/ptx/
+Canonical source: https://asxbiotech.com.au/company-research/ptx/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## PTX · How far can available cash support PTX-100 follow-up?
 
@@ -25,4 +25,4 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250820/pdf/06n38d4tccxh
 ### Operating cash flow
 
 Cash stood at A$5.79m on 30 September 2026. Operations used A$3.22m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261013/pdf/0757wycx471znb.pdf) . That outflow was 55.6% of closing cash. The comparison excludes subsequent funding and changes in spending.
-[PTX company profile →](https://asxbiotech.com/companies/ptx/)
+[PTX company profile →](https://asxbiotech.com.au/companies/ptx/)

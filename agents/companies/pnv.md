@@ -1,6 +1,6 @@
 # PolyNovo (ASX:PNV)
 
-Canonical source: https://asxbiotech.com/companies/pnv/
+Canonical source: https://asxbiotech.com.au/companies/pnv/
 
 ## PolyNovo
 
@@ -24,7 +24,7 @@ $0.852 – $0.875
 
 $0.760 – $1.30
 
-[Filings](https://asxbiotech.com/companies/pnv/#announcements) [Watch](https://asxbiotech.com/companies/pnv/#catalysts) [Financials](https://asxbiotech.com/companies/pnv/#financials) [Dilution](https://asxbiotech.com/companies/pnv/#ownership) [Company](https://asxbiotech.com/companies/pnv/#company)
+[Filings](https://asxbiotech.com.au/companies/pnv/#announcements) [Watch](https://asxbiotech.com.au/companies/pnv/#catalysts) [Financials](https://asxbiotech.com.au/companies/pnv/#financials) [Dilution](https://asxbiotech.com.au/companies/pnv/#ownership) [Company](https://asxbiotech.com.au/companies/pnv/#company)
 
 ### Share price
 
@@ -80,7 +80,7 @@ Earlier announcements
 
 ### What to watch
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 Timing unconfirmed [NovoSorb MTX UK registration](https://announcements.asx.com.au/asxpdf/20260915/pdf/07439xl2n8483j.pdf)
 Watch point from 15 Sep 2026. Check later filings for changes.
@@ -105,7 +105,7 @@ Operating cash flow was nonnegative over this period, so it cannot support a fin
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/PNV/financials/balance-sheet/?p=quarterly)
 
 Share count change +0.00%
@@ -310,6 +310,6 @@ Andrew Lumsden Independent Non-Executive Director [Source](https://announcements
 Dean Phizacklea Independent Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20261126/pdf/0773ysxwh3cr6w.pdf)
 
 Andrew Price Independent Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20261126/pdf/0773z4ys332fxt.pdf)
-[Analysis · Could UK registration broaden the NovoSorb business? →](https://asxbiotech.com/company-research/pnv/)
+[Analysis · Could UK registration broaden the NovoSorb business? →](https://asxbiotech.com.au/company-research/pnv/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/pnv/posts/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/pnv/posts/)

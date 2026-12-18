@@ -1,6 +1,6 @@
 # Cryosite (ASX:CTE)
 
-Canonical source: https://asxbiotech.com/companies/cte/
+Canonical source: https://asxbiotech.com.au/companies/cte/
 
 ## Cryosite
 
@@ -24,7 +24,7 @@ $1.23 – $1.24
 
 $1.00 – $1.40
 
-[Filings](https://asxbiotech.com/companies/cte/#announcements) [Catalysts](https://asxbiotech.com/companies/cte/#catalysts) [Financials](https://asxbiotech.com/companies/cte/#financials) [Dilution](https://asxbiotech.com/companies/cte/#ownership) [Company](https://asxbiotech.com/companies/cte/#company)
+[Filings](https://asxbiotech.com.au/companies/cte/#announcements) [Catalysts](https://asxbiotech.com.au/companies/cte/#catalysts) [Financials](https://asxbiotech.com.au/companies/cte/#financials) [Dilution](https://asxbiotech.com.au/companies/cte/#ownership) [Company](https://asxbiotech.com.au/companies/cte/#company)
 
 ### Share price
 
@@ -74,7 +74,7 @@ Earlier announcements
 
 ### Upcoming catalysts
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 FY27 · Company guidance [First client revenue from the Auburn site after TGA licence variation](https://announcements.asx.com.au/asxpdf/20261117/pdf/076nxm38ptp5t7.pdf)
 
@@ -98,7 +98,7 @@ Operating cash flow was nonnegative over this period, so it cannot support a fin
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/CTE/financials/balance-sheet/?p=quarterly)
 
 Share count change +0.00%
@@ -195,6 +195,6 @@ Mark Kerr Non-Executive Chairman [Source](https://announcements.asx.com.au/asxpd
 Andrew Kerr Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260818/pdf/072wmkgb771rxl.pdf)
 
 Scott Thomas Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260818/pdf/072wmkgb771rxl.pdf)
-[Analysis · Can Auburn earn enough to absorb its fixed costs? →](https://asxbiotech.com/company-research/cte/)
+[Analysis · Can Auburn earn enough to absorb its fixed costs? →](https://asxbiotech.com.au/company-research/cte/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/cte/posts/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/cte/posts/)

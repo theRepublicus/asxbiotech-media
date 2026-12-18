@@ -1,8 +1,8 @@
 # ADO · How much of the grant can support operations?
 
-Canonical source: https://asxbiotech.com/company-research/ado/
+Canonical source: https://asxbiotech.com.au/company-research/ado/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## ADO · How much of the grant can support operations?
 
@@ -25,4 +25,4 @@ Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/ADO/
 ### Operating cash flow
 
 Cash stood at A$11.00m on 30 September 2026. Operations used A$28,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261029/pdf/075ygxcfsq6v10.pdf) . That outflow was 0.3% of closing cash. The comparison excludes subsequent funding and changes in spending.
-Historical cash figures. Check more recent filings before assessing current liquidity. [ADO company profile →](https://asxbiotech.com/companies/ado/)
+Historical cash figures. Check more recent filings before assessing current liquidity. [ADO company profile →](https://asxbiotech.com.au/companies/ado/)

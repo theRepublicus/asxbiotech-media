@@ -1,8 +1,8 @@
 # GSS · What does EasyScreen need to support a standalone business?
 
-Canonical source: https://asxbiotech.com/company-research/gss/
+Canonical source: https://asxbiotech.com.au/company-research/gss/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## GSS · What does EasyScreen need to support a standalone business?
 
@@ -25,4 +25,4 @@ Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/GSS/
 ### What moved the cash balance?
 
 Cash stood at A$20.93m on 30 September 2026. Operations used A$983,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261008/pdf/075307199c6bkp.pdf) . Compared with [30 June 2026](https://announcements.asx.com.au/asxpdf/20260723/pdf/071zr10n2dqg3l.pdf) , cash fell by A$1.14m. That left A$152,000 less cash than operating flows alone explain. Check investing, financing and exchange movements in the cash flow statement.
-[GSS company profile →](https://asxbiotech.com/companies/gss/)
+[GSS company profile →](https://asxbiotech.com.au/companies/gss/)

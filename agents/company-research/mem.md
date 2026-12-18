@@ -1,8 +1,8 @@
 # MEM · What would a US clearance mean for Felix adoption?
 
-Canonical source: https://asxbiotech.com/company-research/mem/
+Canonical source: https://asxbiotech.com.au/company-research/mem/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## MEM · What would a US clearance mean for Felix adoption?
 
@@ -25,4 +25,4 @@ Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/MEM/
 ### What moved the cash balance?
 
 Cash stood at A$3.46m on 30 September 2026. Operations used A$1.16m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261013/pdf/0757scxnh319yp.pdf) . Compared with [30 June 2026](https://announcements.asx.com.au/asxpdf/20260716/pdf/071rpv0wb2fqqv.pdf) , cash rose by A$2.28m. That left A$3.44m more cash than operating flows alone explain. Check investing, financing and exchange movements in the cash flow statement.
-[MEM company profile →](https://asxbiotech.com/companies/mem/)
+[MEM company profile →](https://asxbiotech.com.au/companies/mem/)

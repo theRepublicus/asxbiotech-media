@@ -1,8 +1,8 @@
 # ANN · Can industrial sales translate into better earnings?
 
-Canonical source: https://asxbiotech.com/company-research/ann/
+Canonical source: https://asxbiotech.com.au/company-research/ann/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## ANN · Can industrial sales translate into better earnings?
 
@@ -25,4 +25,4 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250825/pdf/06n7vjrcmtg1
 ### Operating cash flow
 
 Cash stood at [US$249.50m](https://stockanalysis.com/quote/asx/ANN/financials/balance-sheet/) on 30 June 2026. Operations generated US$388.60m in the [year to that date](https://stockanalysis.com/quote/asx/ANN/financials/cash-flow-statement/) . Check customer receipts and working capital movements before treating that inflow as recurring.
-[ANN company profile →](https://asxbiotech.com/companies/ann/)
+[ANN company profile →](https://asxbiotech.com.au/companies/ann/)

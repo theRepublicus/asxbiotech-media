@@ -1,6 +1,6 @@
 # Pro Medicus (ASX:PME)
 
-Canonical source: https://asxbiotech.com/companies/pme/
+Canonical source: https://asxbiotech.com.au/companies/pme/
 
 ## Pro Medicus
 
@@ -12,7 +12,7 @@ Market cap
 
 A$26,040.20m
 
-[Filings](https://asxbiotech.com/companies/pme/#announcements) [Catalysts](https://asxbiotech.com/companies/pme/#catalysts) [Financials](https://asxbiotech.com/companies/pme/#financials) [Dilution](https://asxbiotech.com/companies/pme/#ownership) [Company](https://asxbiotech.com/companies/pme/#company)
+[Filings](https://asxbiotech.com.au/companies/pme/#announcements) [Catalysts](https://asxbiotech.com.au/companies/pme/#catalysts) [Financials](https://asxbiotech.com.au/companies/pme/#financials) [Dilution](https://asxbiotech.com.au/companies/pme/#ownership) [Company](https://asxbiotech.com.au/companies/pme/#company)
 
 ### Share price
 
@@ -60,7 +60,7 @@ Earlier announcements
 
 ### Upcoming catalysts
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 1Q CY27 · Company milestone [Beth Israel Lahey Health (A$90m, 7 years) go-live](https://announcements.asx.com.au/asxpdf/20261125/pdf/077194jr1yjtlp.pdf)
 
@@ -84,7 +84,7 @@ Operating cash flow was nonnegative over this period, so it cannot support a fin
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/PME/financials/balance-sheet/?p=quarterly)
 
 Share count change +0.01%
@@ -226,6 +226,6 @@ Deena Shiff Non-Executive Director [Source](https://announcements.asx.com.au/asx
 Alice Williams Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260818/pdf/072w8h7mqc909z.pdf)
 
 Timothy Reed Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260923/pdf/074dg4p3wcx54n.pdf)
-[Analysis · How much of a Visage contract reaches annual revenue? →](https://asxbiotech.com/company-research/pme/)
+[Analysis · How much of a Visage contract reaches annual revenue? →](https://asxbiotech.com.au/company-research/pme/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/pme/posts/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/pme/posts/)

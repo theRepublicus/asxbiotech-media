@@ -1,6 +1,6 @@
 # Medical Developments International (ASX:MVP)
 
-Canonical source: https://asxbiotech.com/companies/mvp/
+Canonical source: https://asxbiotech.com.au/companies/mvp/
 
 ## Medical Developments International
 
@@ -24,7 +24,7 @@ $0.410 – $0.420
 
 $0.365 – $0.585
 
-[Filings](https://asxbiotech.com/companies/mvp/#announcements) [Watch](https://asxbiotech.com/companies/mvp/#catalysts) [Financials](https://asxbiotech.com/companies/mvp/#financials) [Dilution](https://asxbiotech.com/companies/mvp/#ownership) [Company](https://asxbiotech.com/companies/mvp/#company)
+[Filings](https://asxbiotech.com.au/companies/mvp/#announcements) [Watch](https://asxbiotech.com.au/companies/mvp/#catalysts) [Financials](https://asxbiotech.com.au/companies/mvp/#financials) [Dilution](https://asxbiotech.com.au/companies/mvp/#ownership) [Company](https://asxbiotech.com.au/companies/mvp/#company)
 
 ### Share price
 
@@ -80,7 +80,7 @@ Earlier announcements
 
 ### What to watch
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 Timing unconfirmed [Permanent CEO appointment](https://announcements.asx.com.au/asxpdf/20261015/pdf/075c0sg2xgqhn4.pdf)
 Watch point from 15 Oct 2026. Check later filings for changes.
@@ -97,7 +97,7 @@ A$0.329m
 
 [Sep 2026](https://announcements.asx.com.au/asxpdf/20261015/pdf/075c18hbq35tns.pdf) $20.599m
 
-Item 8.5 reported 62.61 quarters of funding. [Compare cash runway →](https://asxbiotech.com/cash-runway/)
+Item 8.5 reported 62.61 quarters of funding. [Compare cash runway →](https://asxbiotech.com.au/cash-runway/)
 
 ### Cash runway calculator
 
@@ -109,7 +109,7 @@ Cash ÷ net quarterly operating outflow × 3. Excludes financing and other flows
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/MVP/financials/balance-sheet/?p=quarterly)
 
 Share count change +0.00%
@@ -242,6 +242,6 @@ Christine Emmanuel-Donnelly Non-Executive Director [Source](https://announcement
 Dr Russell Basser Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20261009/pdf/07545f2hgvqvhn.pdf)
 
 Paul Townsend Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20261009/pdf/07545f2hgvqvhn.pdf)
-[Analysis · Where can a new chief executive change Penthrox economics? →](https://asxbiotech.com/company-research/mvp/)
+[Analysis · Where can a new chief executive change Penthrox economics? →](https://asxbiotech.com.au/company-research/mvp/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/mvp/posts/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/mvp/posts/)

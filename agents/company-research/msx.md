@@ -1,8 +1,8 @@
 # MSX · When will StemSmart begin producing Crohn’s disease data?
 
-Canonical source: https://asxbiotech.com/company-research/msx/
+Canonical source: https://asxbiotech.com.au/company-research/msx/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## MSX · When will StemSmart begin producing Crohn’s disease data?
 
@@ -25,4 +25,4 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250828/pdf/06nj8ht3bn57
 ### Operating cash flow
 
 Cash stood at [A$2.63m](https://stockanalysis.com/quote/asx/MSX/financials/balance-sheet/) on 30 June 2026. Operations used A$2.78m in the [year to that date](https://stockanalysis.com/quote/asx/MSX/financials/cash-flow-statement/) . That outflow was 105.6% of closing cash. The comparison excludes subsequent funding and changes in spending.
-[MSX company profile →](https://asxbiotech.com/companies/msx/)
+[MSX company profile →](https://asxbiotech.com.au/companies/msx/)

@@ -1,6 +1,6 @@
 # Ansell (ASX:ANN)
 
-Canonical source: https://asxbiotech.com/companies/ann/
+Canonical source: https://asxbiotech.com.au/companies/ann/
 
 ## Ansell
 
@@ -24,7 +24,7 @@ $46.00 – $46.74
 
 $25.05 – $49.13
 
-[Filings](https://asxbiotech.com/companies/ann/#announcements) [Catalysts](https://asxbiotech.com/companies/ann/#catalysts) [Financials](https://asxbiotech.com/companies/ann/#financials) [Dilution](https://asxbiotech.com/companies/ann/#ownership) [Company](https://asxbiotech.com/companies/ann/#company)
+[Filings](https://asxbiotech.com.au/companies/ann/#announcements) [Catalysts](https://asxbiotech.com.au/companies/ann/#catalysts) [Financials](https://asxbiotech.com.au/companies/ann/#financials) [Dilution](https://asxbiotech.com.au/companies/ann/#ownership) [Company](https://asxbiotech.com.au/companies/ann/#company)
 
 ### Share price
 
@@ -80,7 +80,7 @@ Earlier announcements
 
 ### Upcoming catalysts
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 22 Feb 2027 · Company milestone [Half-year result to Dec 2026 against FY27 EPS guidance of US158c to 170c](https://announcements.asx.com.au/asxpdf/20260824/pdf/0732zs3b90w0c9.pdf)
 
@@ -104,7 +104,7 @@ Operating cash flow was nonnegative over this period, so it cannot support a fin
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/ANN/financials/balance-sheet/?p=quarterly)
 
 Share count change -4.00%
@@ -280,6 +280,6 @@ Randy Stone Independent Non-Executive Director [Source](https://announcements.as
 Christina Stercken Independent Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260824/pdf/0732zs3b90w0c9.pdf)
 
 Christine Yan Independent Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260824/pdf/0732zs3b90w0c9.pdf)
-[Analysis · Can industrial sales translate into better earnings? →](https://asxbiotech.com/company-research/ann/)
+[Analysis · Can industrial sales translate into better earnings? →](https://asxbiotech.com.au/company-research/ann/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/ann/posts/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/ann/posts/)

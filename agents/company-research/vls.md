@@ -1,8 +1,8 @@
 # VLS · How does the vitamins business compare with management guidance?
 
-Canonical source: https://asxbiotech.com/company-research/vls/
+Canonical source: https://asxbiotech.com.au/company-research/vls/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## VLS · How does the vitamins business compare with management guidance?
 
@@ -25,4 +25,4 @@ Between [FY24](https://asx.api.markitdigital.com/asx-research/1.0/companies/VLS/
 ### Operating cash flow
 
 Cash stood at [A$35.56m](https://stockanalysis.com/quote/asx/VLS/financials/balance-sheet/) on 31 December 2025. Operations generated A$16.43m in the [year to that date](https://stockanalysis.com/quote/asx/VLS/financials/cash-flow-statement/) . Check customer receipts and working capital movements before treating that inflow as recurring.
-[VLS company profile →](https://asxbiotech.com/companies/vls/)
+[VLS company profile →](https://asxbiotech.com.au/companies/vls/)

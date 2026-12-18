@@ -1,8 +1,8 @@
 # AN1 · What is the haircare IP earn-out worth in cash?
 
-Canonical source: https://asxbiotech.com/company-research/an1/
+Canonical source: https://asxbiotech.com.au/company-research/an1/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## AN1 · What is the haircare IP earn-out worth in cash?
 
@@ -25,4 +25,4 @@ Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/AN1/
 ### What moved the cash balance?
 
 Cash stood at A$532,000 on 30 September 2026. Operations used A$10,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261022/pdf/075n8w6dy315f8.pdf) . Compared with [30 June 2026](https://announcements.asx.com.au/asxpdf/20260730/pdf/0726z85859khpc.pdf) , cash fell by A$32,000. That left A$22,000 less cash than operating flows alone explain. Check investing, financing and exchange movements in the cash flow statement.
-[AN1 company profile →](https://asxbiotech.com/companies/an1/)
+[AN1 company profile →](https://asxbiotech.com.au/companies/an1/)

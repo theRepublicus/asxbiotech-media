@@ -1,6 +1,6 @@
 # Mach7 Technologies (ASX:M7T)
 
-Canonical source: https://asxbiotech.com/companies/m7t/
+Canonical source: https://asxbiotech.com.au/companies/m7t/
 
 ## Mach7 Technologies
 
@@ -24,7 +24,7 @@ $0.255 – $0.260
 
 $0.210 – $0.685
 
-[Filings](https://asxbiotech.com/companies/m7t/#announcements) [Catalysts](https://asxbiotech.com/companies/m7t/#catalysts) [Financials](https://asxbiotech.com/companies/m7t/#financials) [Dilution](https://asxbiotech.com/companies/m7t/#ownership) [Company](https://asxbiotech.com/companies/m7t/#company)
+[Filings](https://asxbiotech.com.au/companies/m7t/#announcements) [Catalysts](https://asxbiotech.com.au/companies/m7t/#catalysts) [Financials](https://asxbiotech.com.au/companies/m7t/#financials) [Dilution](https://asxbiotech.com.au/companies/m7t/#ownership) [Company](https://asxbiotech.com.au/companies/m7t/#company)
 
 ### Share price
 
@@ -80,7 +80,7 @@ Earlier announcements
 
 ### Upcoming catalysts
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 January 2027 · Company milestone [First customers start on Flamingo modules shown at RSNA](https://announcements.asx.com.au/asxpdf/20261117/pdf/076p1bhypy86x9.pdf)
 
@@ -104,7 +104,7 @@ Operating cash flow was nonnegative over this period, so it cannot support a fin
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/M7T/financials/balance-sheet/?p=quarterly)
 
 Share count change +0.02%
@@ -248,6 +248,6 @@ Rob Bazzani Non-Executive Chair [Source](https://www.mach7t.com/about-us/board-o
 Dr Eliot Siegel Non-Executive Director [Source](https://www.mach7t.com/about-us/board-of-directors)
 
 Rebecca Fitzgibbon Independent Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760txf9jxlsjw.pdf)
-[Analysis · How quickly do Flamingo customers begin paying for modules? →](https://asxbiotech.com/company-research/m7t/)
+[Analysis · How quickly do Flamingo customers begin paying for modules? →](https://asxbiotech.com.au/company-research/m7t/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/m7t/posts/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/m7t/posts/)

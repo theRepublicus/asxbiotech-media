@@ -1,8 +1,8 @@
 # MVP · Where can a new chief executive change Penthrox economics?
 
-Canonical source: https://asxbiotech.com/company-research/mvp/
+Canonical source: https://asxbiotech.com.au/company-research/mvp/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## MVP · Where can a new chief executive change Penthrox economics?
 
@@ -25,4 +25,4 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250821/pdf/06n4bv2fhnmq
 ### Operating cash flow
 
 Cash stood at A$20.60m on 30 September 2026. Operations used A$329,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261015/pdf/075c18hbq35tns.pdf) . That outflow was 1.6% of closing cash. The comparison excludes subsequent funding and changes in spending.
-[MVP company profile →](https://asxbiotech.com/companies/mvp/)
+[MVP company profile →](https://asxbiotech.com.au/companies/mvp/)

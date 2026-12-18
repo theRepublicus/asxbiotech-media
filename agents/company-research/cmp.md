@@ -1,8 +1,8 @@
 # CMP · Which parts of Somfit can support US sales?
 
-Canonical source: https://asxbiotech.com/company-research/cmp/
+Canonical source: https://asxbiotech.com.au/company-research/cmp/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## CMP · Which parts of Somfit can support US sales?
 
@@ -25,4 +25,4 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250930/pdf/06pxllvf06y8
 ### Operating cash flow
 
 Cash stood at [A$6.15m](https://stockanalysis.com/quote/asx/CMP/financials/balance-sheet/) on 30 June 2026. Operations generated A$6.64m in the [year to that date](https://stockanalysis.com/quote/asx/CMP/financials/cash-flow-statement/) . Check customer receipts and working capital movements before treating that inflow as recurring.
-[CMP company profile →](https://asxbiotech.com/companies/cmp/)
+[CMP company profile →](https://asxbiotech.com.au/companies/cmp/)

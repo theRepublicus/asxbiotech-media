@@ -1,6 +1,6 @@
 # PARADIGM BIOPHARMACEUTICALS LIMITED (ASX:PAR)
 
-Canonical source: https://asxbiotech.com/companies/par/
+Canonical source: https://asxbiotech.com.au/companies/par/
 
 ## PARADIGM BIOPHARMACEUTICALS LIMITED
 
@@ -16,7 +16,7 @@ Volume
 
 $0.135 – $0.370
 
-[Filings](https://asxbiotech.com/companies/par/#announcements) [Catalysts](https://asxbiotech.com/companies/par/#catalysts) [Financials](https://asxbiotech.com/companies/par/#financials) [Dilution](https://asxbiotech.com/companies/par/#ownership) [Company](https://asxbiotech.com/companies/par/#company)
+[Filings](https://asxbiotech.com.au/companies/par/#announcements) [Catalysts](https://asxbiotech.com.au/companies/par/#catalysts) [Financials](https://asxbiotech.com.au/companies/par/#financials) [Dilution](https://asxbiotech.com.au/companies/par/#ownership) [Company](https://asxbiotech.com.au/companies/par/#company)
 
 ### Share price
 
@@ -68,7 +68,7 @@ Earlier announcements
 
 ### Upcoming catalysts
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 February 2027 · Company target [Conditional shareholder meeting under board proposal](https://announcements.asx.com.au/asxpdf/20261218/pdf/0780mlzs530cmn.pdf)
 
@@ -88,7 +88,7 @@ A$13.452m
 
 [Mar 2026](https://announcements.asx.com.au/asxpdf/20260427/pdf/06ywpjdp7hm5r9.pdf) $11.284m
 
-Item 8.5 reported 0.3 quarters of funding. [Compare cash runway →](https://asxbiotech.com/cash-runway/)
+Item 8.5 reported 0.3 quarters of funding. [Compare cash runway →](https://asxbiotech.com.au/cash-runway/)
 
 ### Cash runway calculator
 
@@ -100,7 +100,7 @@ Cash ÷ net quarterly operating outflow × 3. Excludes financing and other flows
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/PAR/financials/balance-sheet/?p=quarterly)
 
 Share count change +50.18%
@@ -160,6 +160,11 @@ Management guidance history
 Statements reflect their publication dates. Automated matches may include context beyond management guidance.
 
 18 Dec 2026
+The purpose(s) for which the entity is issuing the securities To raise funds to be applied towards corporate costs, ROW Phase 3 preparation and working capital, ASX reinstatement costs and creditor claims.
+
+[AI-reviewed ASX guidance](https://announcements.asx.com.au/asxpdf/20261218/pdf/0780wpclqbq7dh.pdf)
+
+18 Dec 2026
 The board proposal envisaged a February 2027 shareholder meeting, conditional on restructuring. The proposed raising was not underwritten.
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261218/pdf/0780mlzs530cmn.pdf)
@@ -169,6 +174,6 @@ Directors · 19 Dec 2026
 Mr Paul Rennie Chair, CEO [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/PAR/about)
 
 Mr Amos Meltzer Independent Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/PAR/about)
-[Analysis · What would a restructuring vote mean for existing shares? →](https://asxbiotech.com/company-research/par/)
+[Analysis · What would a restructuring vote mean for existing shares? →](https://asxbiotech.com.au/company-research/par/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

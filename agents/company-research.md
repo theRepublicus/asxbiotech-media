@@ -1,1 +1,1 @@
-[Company profiles and analysis](https://asxbiotech.com/agents/companies.md)
+[Company profiles and analysis](https://asxbiotech.com.au/agents/companies.md)

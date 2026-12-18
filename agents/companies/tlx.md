@@ -1,6 +1,6 @@
 # Telix Pharmaceuticals (ASX:TLX)
 
-Canonical source: https://asxbiotech.com/companies/tlx/
+Canonical source: https://asxbiotech.com.au/companies/tlx/
 
 ## Telix Pharmaceuticals
 
@@ -24,7 +24,7 @@ $13.29 – $13.55
 
 $8.26 – $18.22
 
-[Filings](https://asxbiotech.com/companies/tlx/#announcements) [Catalysts](https://asxbiotech.com/companies/tlx/#catalysts) [Financials](https://asxbiotech.com/companies/tlx/#financials) [Dilution](https://asxbiotech.com/companies/tlx/#ownership) [Company](https://asxbiotech.com/companies/tlx/#company)
+[Filings](https://asxbiotech.com.au/companies/tlx/#announcements) [Catalysts](https://asxbiotech.com.au/companies/tlx/#catalysts) [Financials](https://asxbiotech.com.au/companies/tlx/#financials) [Dilution](https://asxbiotech.com.au/companies/tlx/#ownership) [Company](https://asxbiotech.com.au/companies/tlx/#company)
 
 ### Share price
 
@@ -80,7 +80,7 @@ Earlier announcements
 
 ### Upcoming catalysts
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 January 2027 · Company guidance [ITM closing conditional on ITM-11 NDA resubmission or satisfactory progress toward it](https://announcements.asx.com.au/asxpdf/20261201/pdf/0779rxwvfwr8c3.pdf)
 
@@ -110,7 +110,7 @@ Cash ÷ net operating outflow × 12 months. Assumes constant spending from perio
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/TLX/financials/balance-sheet/?p=quarterly)
 
 Share count change +0.41%
@@ -350,6 +350,6 @@ Jann Skinner Independent Non-Executive Director [Source](https://announcements.a
 William Jellison Independent Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260409/pdf/06y9430bvmlpy2.pdf)
 
 Dr Maria Rivas Independent Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260409/pdf/06y9430bvmlpy2.pdf)
-[Analysis · What still has to happen for the ITM transaction to close? →](https://asxbiotech.com/company-research/tlx/)
+[Analysis · What still has to happen for the ITM transaction to close? →](https://asxbiotech.com.au/company-research/tlx/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/tlx/posts/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/tlx/posts/)

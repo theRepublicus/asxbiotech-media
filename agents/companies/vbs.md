@@ -1,6 +1,6 @@
 # VECTUS BIOSYSTEMS LIMITED (ASX:VBS)
 
-Canonical source: https://asxbiotech.com/companies/vbs/
+Canonical source: https://asxbiotech.com.au/companies/vbs/
 
 ## VECTUS BIOSYSTEMS LIMITED
 
@@ -20,7 +20,7 @@ Volume
 
 $0.035 – $0.220
 
-[Filings](https://asxbiotech.com/companies/vbs/#announcements) [Watch](https://asxbiotech.com/companies/vbs/#catalysts) [Financials](https://asxbiotech.com/companies/vbs/#financials) [Dilution](https://asxbiotech.com/companies/vbs/#ownership) [Company](https://asxbiotech.com/companies/vbs/#company)
+[Filings](https://asxbiotech.com.au/companies/vbs/#announcements) [Watch](https://asxbiotech.com.au/companies/vbs/#catalysts) [Financials](https://asxbiotech.com.au/companies/vbs/#financials) [Dilution](https://asxbiotech.com.au/companies/vbs/#ownership) [Company](https://asxbiotech.com.au/companies/vbs/#company)
 
 ### Share price
 
@@ -76,7 +76,7 @@ Earlier announcements
 
 ### What to watch
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 Timing unconfirmed [Confirmation of FDA feedback on VB0004](https://announcements.asx.com.au/asxpdf/20261029/pdf/075zh5nkf724m8.pdf)
 Watch point from 29 Oct 2026. Check later filings for changes.
@@ -103,7 +103,7 @@ Cash ÷ net operating outflow × 3 months. Assumes constant spending from period
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/VBS/financials/balance-sheet/?p=quarterly)
 
 Share count change +15.79%
@@ -172,6 +172,6 @@ Dr Ronald Shnier Non Exec. Chair, Non Exec. Director [Source](https://asx.api.ma
 Mr Maurie Stang Deputy Chair, Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/VBS/about)
 
 Ms Linda Walters Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/VBS/about)
-[Analysis · How could FDA feedback change the VB0004 development plan? →](https://asxbiotech.com/company-research/vbs/)
+[Analysis · How could FDA feedback change the VB0004 development plan? →](https://asxbiotech.com.au/company-research/vbs/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

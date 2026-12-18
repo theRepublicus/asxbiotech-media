@@ -1,6 +1,6 @@
 # Cyclopharm (ASX:CYC)
 
-Canonical source: https://asxbiotech.com/companies/cyc/
+Canonical source: https://asxbiotech.com.au/companies/cyc/
 
 ## Cyclopharm
 
@@ -24,7 +24,7 @@ $0.385 – $0.420
 
 $0.330 – $1.29
 
-[Filings](https://asxbiotech.com/companies/cyc/#announcements) [Watch](https://asxbiotech.com/companies/cyc/#catalysts) [Financials](https://asxbiotech.com/companies/cyc/#financials) [Dilution](https://asxbiotech.com/companies/cyc/#ownership) [Company](https://asxbiotech.com/companies/cyc/#company)
+[Filings](https://asxbiotech.com.au/companies/cyc/#announcements) [Watch](https://asxbiotech.com.au/companies/cyc/#catalysts) [Financials](https://asxbiotech.com.au/companies/cyc/#financials) [Dilution](https://asxbiotech.com.au/companies/cyc/#ownership) [Company](https://asxbiotech.com.au/companies/cyc/#company)
 
 ### Share price
 
@@ -80,7 +80,7 @@ Earlier announcements
 
 ### What to watch
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 Timing unconfirmed [250 to 300 revenue-generating US Technegas locations (84 systems installed at 30 Sep 2026)](https://announcements.asx.com.au/asxpdf/20260702/pdf/07190xctc64f4p.pdf)
 Watch point from 2 Jul 2026. Check later filings for changes.
@@ -107,7 +107,7 @@ Cash ÷ net operating outflow × 12 months. Assumes constant spending from perio
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/CYC/financials/balance-sheet/?p=quarterly)
 
 Share count change +13.43%
@@ -263,6 +263,6 @@ Directors · 17 Dec 2026
 Doug Cubbin Non-Executive Chair [Source](https://announcements.asx.com.au/asxpdf/20260504/pdf/06z6cg1kdm32hk.pdf)
 
 Professor Greg King Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260327/pdf/06xws3prftry22.pdf)
-[Analysis · How many US Technegas sites generate repeat orders? →](https://asxbiotech.com/company-research/cyc/)
+[Analysis · How many US Technegas sites generate repeat orders? →](https://asxbiotech.com.au/company-research/cyc/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/cyc/posts/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/cyc/posts/)

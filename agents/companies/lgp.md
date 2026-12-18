@@ -1,6 +1,6 @@
 # LITTLE GREEN PHARMA LTD (ASX:LGP)
 
-Canonical source: https://asxbiotech.com/companies/lgp/
+Canonical source: https://asxbiotech.com.au/companies/lgp/
 
 ## LITTLE GREEN PHARMA LTD
 
@@ -20,7 +20,7 @@ Volume
 
 $0.056 – $0.140
 
-[Filings](https://asxbiotech.com/companies/lgp/#announcements) [Watch](https://asxbiotech.com/companies/lgp/#catalysts) [Financials](https://asxbiotech.com/companies/lgp/#financials) [Dilution](https://asxbiotech.com/companies/lgp/#ownership) [Company](https://asxbiotech.com/companies/lgp/#company)
+[Filings](https://asxbiotech.com.au/companies/lgp/#announcements) [Watch](https://asxbiotech.com.au/companies/lgp/#catalysts) [Financials](https://asxbiotech.com.au/companies/lgp/#financials) [Dilution](https://asxbiotech.com.au/companies/lgp/#ownership) [Company](https://asxbiotech.com.au/companies/lgp/#company)
 
 ### Share price
 
@@ -76,7 +76,7 @@ Earlier announcements
 
 ### What to watch
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 Timing unconfirmed [Operations update against the second-half FY27 target](https://announcements.asx.com.au/asxpdf/20261030/pdf/0762694ln536cr.pdf)
 Watch point from 30 Oct 2026. Check later filings for changes.
@@ -101,7 +101,7 @@ Operating cash flow was nonnegative over this period, so it cannot support a fin
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Sep 2026 · [Share count source](https://stockanalysis.com/quote/asx/LGP/financials/balance-sheet/?p=quarterly)
 
 Share count change +172.01%
@@ -162,6 +162,6 @@ Mr Thomas Huppert Non Exec. Director [Source](https://asx.api.markitdigital.com/
 Mr Michael David Lynch-Bell Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/LGP/about)
 
 Mr Seth Yakatan Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/LGP/about)
-[Analysis · Are higher production volumes turning into customer payments? →](https://asxbiotech.com/company-research/lgp/)
+[Analysis · Are higher production volumes turning into customer payments? →](https://asxbiotech.com.au/company-research/lgp/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

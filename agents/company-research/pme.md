@@ -1,8 +1,8 @@
 # PME · How much of a Visage contract reaches annual revenue?
 
-Canonical source: https://asxbiotech.com/company-research/pme/
+Canonical source: https://asxbiotech.com.au/company-research/pme/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## PME · How much of a Visage contract reaches annual revenue?
 
@@ -25,4 +25,4 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250814/pdf/06mvy2n8zxdy
 ### Operating cash flow
 
 Cash stood at [A$146.48m](https://stockanalysis.com/quote/asx/PME/financials/balance-sheet/) on 30 June 2026. Operations generated A$127.48m in the [year to that date](https://stockanalysis.com/quote/asx/PME/financials/cash-flow-statement/) . Check customer receipts and working capital movements before treating that inflow as recurring.
-[PME company profile →](https://asxbiotech.com/companies/pme/)
+[PME company profile →](https://asxbiotech.com.au/companies/pme/)

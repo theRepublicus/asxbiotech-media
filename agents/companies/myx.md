@@ -1,6 +1,6 @@
 # Mayne Pharma (ASX:MYX)
 
-Canonical source: https://asxbiotech.com/companies/myx/
+Canonical source: https://asxbiotech.com.au/companies/myx/
 
 ## Mayne Pharma
 
@@ -24,7 +24,7 @@ $6.15 – $6.17
 
 $2.04 – $6.19
 
-[Filings](https://asxbiotech.com/companies/myx/#announcements) [Catalysts](https://asxbiotech.com/companies/myx/#catalysts) [Financials](https://asxbiotech.com/companies/myx/#financials) [Dilution](https://asxbiotech.com/companies/myx/#ownership) [Company](https://asxbiotech.com/companies/myx/#company)
+[Filings](https://asxbiotech.com.au/companies/myx/#announcements) [Catalysts](https://asxbiotech.com.au/companies/myx/#catalysts) [Financials](https://asxbiotech.com.au/companies/myx/#financials) [Dilution](https://asxbiotech.com.au/companies/myx/#ownership) [Company](https://asxbiotech.com.au/companies/myx/#company)
 
 ### Share price
 
@@ -80,9 +80,11 @@ Earlier announcements
 
 ### Upcoming catalysts
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 31 December 2026 · Company milestone [Rubric Capital's convertible notes mature: convert into 7,685,488 shares at A$5.356 or are redeemed](https://announcements.asx.com.au/asxpdf/20261117/pdf/076p3c2f8vv7cz.pdf)
+
+1 February 2027 · Company target [ACCC approval and completion of sale of International segment](https://announcements.asx.com.au/asxpdf/20261218/pdf/078135k7lwknt1.pdf)
 
 ### Cash position
 
@@ -104,7 +106,7 @@ Operating cash flow was nonnegative over this period, so it cannot support a fin
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/MYX/financials/balance-sheet/?p=quarterly)
 
 Share count change +0.00%
@@ -344,6 +346,6 @@ David Petrie Independent Non-Executive Director [Source](https://announcements.a
 Meghan Rivera Independent Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260827/pdf/0739clm7672t5m.pdf)
 
 Jacob Ma-Weaver Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260827/pdf/0739clm7672t5m.pdf)
-[Analysis · How could the convertible notes affect existing shareholders? →](https://asxbiotech.com/company-research/myx/)
+[Analysis · How could the convertible notes affect existing shareholders? →](https://asxbiotech.com.au/company-research/myx/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/myx/posts/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/myx/posts/)

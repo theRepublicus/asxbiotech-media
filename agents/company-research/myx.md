@@ -1,8 +1,8 @@
 # MYX · How could the convertible notes affect existing shareholders?
 
-Canonical source: https://asxbiotech.com/company-research/myx/
+Canonical source: https://asxbiotech.com.au/company-research/myx/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## MYX · How could the convertible notes affect existing shareholders?
 
@@ -25,4 +25,4 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20260827/pdf/0739clm7672t
 ### Operating cash flow
 
 Cash stood at [A$80.00m](https://stockanalysis.com/quote/asx/MYX/financials/balance-sheet/) on 30 June 2026. Operations generated A$13.87m in the [year to that date](https://stockanalysis.com/quote/asx/MYX/financials/cash-flow-statement/) . Check customer receipts and working capital movements before treating that inflow as recurring.
-[MYX company profile →](https://asxbiotech.com/companies/myx/)
+[MYX company profile →](https://asxbiotech.com.au/companies/myx/)

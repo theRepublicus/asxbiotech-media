@@ -1,8 +1,8 @@
 # 4DX · When does a CT:VQ agreement become recurring revenue?
 
-Canonical source: https://asxbiotech.com/company-research/4dx/
+Canonical source: https://asxbiotech.com.au/company-research/4dx/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## 4DX · When does a CT:VQ agreement become recurring revenue?
 
@@ -25,4 +25,4 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250829/pdf/06nkpp7r481h
 ### What moved the cash balance?
 
 Cash stood at A$242.76m on 30 September 2026. Operations used A$15.17m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261028/pdf/075wjmryq5ykxd.pdf) . Compared with [30 June 2026](https://announcements.asx.com.au/asxpdf/20260731/pdf/0728mtlwfrq57v.pdf) , cash fell by A$35.19m. That left A$20.02m less cash than operating flows alone explain. Check investing, financing and exchange movements in the cash flow statement.
-[4DX company profile →](https://asxbiotech.com/companies/4dx/)
+[4DX company profile →](https://asxbiotech.com.au/companies/4dx/)

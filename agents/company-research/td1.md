@@ -1,8 +1,8 @@
 # TD1 · Will another REPlenish intake generate repeat business?
 
-Canonical source: https://asxbiotech.com/company-research/td1/
+Canonical source: https://asxbiotech.com.au/company-research/td1/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## TD1 · Will another REPlenish intake generate repeat business?
 
@@ -25,4 +25,4 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20260826/pdf/0737lqmxn341
 ### What moved the cash balance?
 
 Cash stood at A$3.89m on 30 September 2026. Operations used A$314,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760g853wwfs3d.pdf) . Compared with [30 June 2026](https://announcements.asx.com.au/asxpdf/20260730/pdf/0727fpgfl44zbm.pdf) , cash rose by A$2.92m. That left A$3.23m more cash than operating flows alone explain. Check investing, financing and exchange movements in the cash flow statement.
-[TD1 company profile →](https://asxbiotech.com/companies/td1/)
+[TD1 company profile →](https://asxbiotech.com.au/companies/td1/)

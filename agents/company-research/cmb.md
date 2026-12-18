@@ -1,8 +1,8 @@
 # CMB · When will CAMOMILE-2 begin generating evidence?
 
-Canonical source: https://asxbiotech.com/company-research/cmb/
+Canonical source: https://asxbiotech.com.au/company-research/cmb/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## CMB · When will CAMOMILE-2 begin generating evidence?
 
@@ -25,4 +25,4 @@ Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/CMB/
 ### Operating cash flow
 
 Cash stood at A$1.19m on 30 September 2026. Operations used A$735,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261028/pdf/075xkc3pzjt97b.pdf) . That outflow was 61.6% of closing cash. The comparison excludes subsequent funding and changes in spending.
-[CMB company profile →](https://asxbiotech.com/companies/cmb/)
+[CMB company profile →](https://asxbiotech.com.au/companies/cmb/)

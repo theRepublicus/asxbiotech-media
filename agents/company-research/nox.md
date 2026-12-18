@@ -1,8 +1,8 @@
 # NOX · How much weight can early SOF-SKN signals carry?
 
-Canonical source: https://asxbiotech.com/company-research/nox/
+Canonical source: https://asxbiotech.com.au/company-research/nox/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## NOX · How much weight can early SOF-SKN signals carry?
 
@@ -25,4 +25,4 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250829/pdf/06njv8b5cvnn
 ### What moved the cash balance?
 
 Cash stood at A$31,000 on 30 September 2026. Operations used A$663,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261102/pdf/0764ccv2b2nf3p.pdf) . Compared with [30 June 2026](https://announcements.asx.com.au/asxpdf/20260722/pdf/071y02zc5pmm7c.pdf) , cash fell by A$262,000. That left A$401,000 more cash than operating flows alone explain. Check investing, financing and exchange movements in the cash flow statement.
-[NOX company profile →](https://asxbiotech.com/companies/nox/)
+[NOX company profile →](https://asxbiotech.com.au/companies/nox/)

@@ -1,6 +1,6 @@
 # EPSILON HEALTHCARE LIMITED (ASX:EPN)
 
-Canonical source: https://asxbiotech.com/companies/epn/
+Canonical source: https://asxbiotech.com.au/companies/epn/
 
 ## EPSILON HEALTHCARE LIMITED
 
@@ -20,7 +20,7 @@ Volume
 
 $0.019 – $0.040
 
-[Filings](https://asxbiotech.com/companies/epn/#announcements) [Watch](https://asxbiotech.com/companies/epn/#catalysts) [Financials](https://asxbiotech.com/companies/epn/#financials) [Dilution](https://asxbiotech.com/companies/epn/#ownership) [Company](https://asxbiotech.com/companies/epn/#company)
+[Filings](https://asxbiotech.com.au/companies/epn/#announcements) [Watch](https://asxbiotech.com.au/companies/epn/#catalysts) [Financials](https://asxbiotech.com.au/companies/epn/#financials) [Dilution](https://asxbiotech.com.au/companies/epn/#ownership) [Company](https://asxbiotech.com.au/companies/epn/#company)
 
 ### Share price
 
@@ -68,7 +68,7 @@ Earlier announcements
 
 ### What to watch
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 Timing unconfirmed [Expansion of contract manufacturing dosage forms](https://announcements.asx.com.au/asxpdf/20261030/pdf/07617993q0dvm8.pdf)
 Watch point from 30 Oct 2026. Check later filings for changes.
@@ -95,7 +95,7 @@ Cash ÷ net operating outflow × 3 months. Assumes constant spending from period
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/EPN/financials/balance-sheet/?p=quarterly)
 
 Share count change +4.71%
@@ -166,6 +166,6 @@ Mr Peter Giannopoulos CEO, Executive Director [Source](https://asx.api.markitdig
 Ms Zoe Hutchings Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/EPN/about)
 
 Mr Daniel Kaplon CFO [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/EPN/about)
-[Analysis · Can new dosage forms raise factory utilisation? →](https://asxbiotech.com/company-research/epn/)
+[Analysis · Can new dosage forms raise factory utilisation? →](https://asxbiotech.com.au/company-research/epn/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

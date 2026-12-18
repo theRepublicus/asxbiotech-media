@@ -1,6 +1,6 @@
 # Tetratherix (ASX:TTX)
 
-Canonical source: https://asxbiotech.com/companies/ttx/
+Canonical source: https://asxbiotech.com.au/companies/ttx/
 
 ## Tetratherix
 
@@ -24,7 +24,7 @@ $4.75 – $4.95
 
 $3.09 – $8.08
 
-[Filings](https://asxbiotech.com/companies/ttx/#announcements) [Catalysts](https://asxbiotech.com/companies/ttx/#catalysts) [Financials](https://asxbiotech.com/companies/ttx/#financials) [Dilution](https://asxbiotech.com/companies/ttx/#ownership) [Company](https://asxbiotech.com/companies/ttx/#company)
+[Filings](https://asxbiotech.com.au/companies/ttx/#announcements) [Catalysts](https://asxbiotech.com.au/companies/ttx/#catalysts) [Financials](https://asxbiotech.com.au/companies/ttx/#financials) [Dilution](https://asxbiotech.com.au/companies/ttx/#ownership) [Company](https://asxbiotech.com.au/companies/ttx/#company)
 
 ### Share price
 
@@ -80,7 +80,7 @@ Earlier announcements
 
 ### Upcoming catalysts
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 FY27 · Company guidance [FDA clearance for TegenEOS and selection of a long-term strategic partner](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760dxng1x276f.pdf)
 
@@ -116,7 +116,7 @@ Cash ÷ net operating outflow × 3 months. Assumes constant spending from period
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/TTX/financials/balance-sheet/?p=quarterly)
 
 Share count change +5.37%
@@ -238,6 +238,6 @@ Atlanta Daniel Non-Executive Director [Source](https://announcements.asx.com.au/
 John Kelly Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260820/pdf/072z9l1c9h02lz.pdf)
 
 Maurizio Vecchione Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260820/pdf/072z9l1c9h02lz.pdf)
-[Analysis · What would TegenEOS clearance mean for distribution? →](https://asxbiotech.com/company-research/ttx/)
+[Analysis · What would TegenEOS clearance mean for distribution? →](https://asxbiotech.com.au/company-research/ttx/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/ttx/posts/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/ttx/posts/)

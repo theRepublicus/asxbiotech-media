@@ -1,8 +1,8 @@
 # COV · What needs to happen before the ovarian test can launch?
 
-Canonical source: https://asxbiotech.com/company-research/cov/
+Canonical source: https://asxbiotech.com.au/company-research/cov/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## COV · What needs to happen before the ovarian test can launch?
 
@@ -25,4 +25,4 @@ Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/COV/
 ### What moved the cash balance?
 
 Cash stood at A$4.37m on 30 September 2026. Operations used A$3.33m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261030/pdf/0761xqrrdsnwhn.pdf) . Compared with [30 June 2026](https://announcements.asx.com.au/asxpdf/20260729/pdf/0725bk3h1v57mw.pdf) , cash fell by A$1.86m. That left A$1.47m more cash than operating flows alone explain. Check investing, financing and exchange movements in the cash flow statement.
-[COV company profile →](https://asxbiotech.com/companies/cov/)
+[COV company profile →](https://asxbiotech.com.au/companies/cov/)

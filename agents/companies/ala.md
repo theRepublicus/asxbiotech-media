@@ -1,6 +1,6 @@
 # Arovella Therapeutics (ASX:ALA)
 
-Canonical source: https://asxbiotech.com/companies/ala/
+Canonical source: https://asxbiotech.com.au/companies/ala/
 
 ## Arovella Therapeutics
 
@@ -24,7 +24,7 @@ $0.046 – $0.047
 
 $0.042 – $0.100
 
-[Filings](https://asxbiotech.com/companies/ala/#announcements) [Catalysts](https://asxbiotech.com/companies/ala/#catalysts) [Financials](https://asxbiotech.com/companies/ala/#financials) [Dilution](https://asxbiotech.com/companies/ala/#ownership) [Company](https://asxbiotech.com/companies/ala/#company)
+[Filings](https://asxbiotech.com.au/companies/ala/#announcements) [Catalysts](https://asxbiotech.com.au/companies/ala/#catalysts) [Financials](https://asxbiotech.com.au/companies/ala/#financials) [Dilution](https://asxbiotech.com.au/companies/ala/#ownership) [Company](https://asxbiotech.com.au/companies/ala/#company)
 
 ### Share price
 
@@ -80,7 +80,7 @@ Earlier announcements
 
 ### Upcoming catalysts
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 By end Q1 2027 · Company target [ALA-101 first dose level completed and second started](https://announcements.asx.com.au/asxpdf/20261023/pdf/075nyk65qdk1dd.pdf)
 
@@ -100,7 +100,7 @@ A$2.732m
 
 [Mar 2026](https://announcements.asx.com.au/asxpdf/20260428/pdf/06yyblzll6w4jr.pdf) $16.644m
 
-Item 8.5 reported 4.2 quarters of funding. [Compare cash runway →](https://asxbiotech.com/cash-runway/)
+Item 8.5 reported 4.2 quarters of funding. [Compare cash runway →](https://asxbiotech.com.au/cash-runway/)
 
 ### Cash runway calculator
 
@@ -112,7 +112,7 @@ Cash ÷ net quarterly operating outflow × 3. Excludes financing and other flows
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/ALA/financials/balance-sheet/?p=quarterly)
 
 Share count change +1.71%
@@ -242,6 +242,6 @@ David Williams Non-Executive Chair [Source](https://announcements.asx.com.au/asx
 Mark Diamond Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20261116/pdf/076n9vcrhcg7sf.pdf)
 
 Dr Michael Thurn Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260820/pdf/072zv03q8lwnf8.pdf)
-[Analysis · What does the first ALA-101 dose group establish? →](https://asxbiotech.com/company-research/ala/)
+[Analysis · What does the first ALA-101 dose group establish? →](https://asxbiotech.com.au/company-research/ala/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/ala/posts/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/ala/posts/)

@@ -1,8 +1,8 @@
 # ILA · What would the Marburg survival data establish?
 
-Canonical source: https://asxbiotech.com/company-research/ila/
+Canonical source: https://asxbiotech.com.au/company-research/ila/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## ILA · What would the Marburg survival data establish?
 
@@ -25,4 +25,4 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250829/pdf/06nk2wrb2yxq
 ### Operating cash flow
 
 Cash stood at A$7.83m on 30 September 2026. Operations used A$4.93m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261026/pdf/075rzjszykc9dk.pdf) . That outflow was 62.9% of closing cash. The comparison excludes subsequent funding and changes in spending.
-[ILA company profile →](https://asxbiotech.com/companies/ila/)
+[ILA company profile →](https://asxbiotech.com.au/companies/ila/)

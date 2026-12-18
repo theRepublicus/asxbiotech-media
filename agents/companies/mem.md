@@ -1,6 +1,6 @@
 # MEMPHASYS LIMITED (ASX:MEM)
 
-Canonical source: https://asxbiotech.com/companies/mem/
+Canonical source: https://asxbiotech.com.au/companies/mem/
 
 ## MEMPHASYS LIMITED
 
@@ -20,7 +20,7 @@ Volume
 
 $0.030 – $0.090
 
-[Filings](https://asxbiotech.com/companies/mem/#announcements) [Catalysts](https://asxbiotech.com/companies/mem/#catalysts) [Financials](https://asxbiotech.com/companies/mem/#financials) [Dilution](https://asxbiotech.com/companies/mem/#ownership) [Company](https://asxbiotech.com/companies/mem/#company)
+[Filings](https://asxbiotech.com.au/companies/mem/#announcements) [Catalysts](https://asxbiotech.com.au/companies/mem/#catalysts) [Financials](https://asxbiotech.com.au/companies/mem/#financials) [Dilution](https://asxbiotech.com.au/companies/mem/#ownership) [Company](https://asxbiotech.com.au/companies/mem/#company)
 
 ### Share price
 
@@ -76,7 +76,7 @@ Earlier announcements
 
 ### Upcoming catalysts
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 2027 · Company target [Felix US 510(k) clearance target](https://announcements.asx.com.au/asxpdf/20261209/pdf/077n25gpfmtn5g.pdf)
 
@@ -96,7 +96,7 @@ A$1.159m
 
 [Mar 2026](https://announcements.asx.com.au/asxpdf/20260417/pdf/06yl7ch1mg5c74.pdf) $0.420m
 
-Item 8.5 reported 2.98 quarters of funding. [Compare cash runway →](https://asxbiotech.com/cash-runway/)
+Item 8.5 reported 2.98 quarters of funding. [Compare cash runway →](https://asxbiotech.com.au/cash-runway/)
 
 ### Cash runway calculator
 
@@ -108,7 +108,7 @@ Cash ÷ net quarterly operating outflow × 3. Excludes financing and other flows
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/MEM/financials/balance-sheet/?p=quarterly)
 
 Share count change +55.64%
@@ -179,6 +179,6 @@ Mr David Tasker Non Exec. Chair [Source](https://asx.api.markitdigital.com/asx-r
 Mr Marjan Mikel Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/MEM/about)
 
 Mr Mathew Watkins Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/MEM/about)
-[Analysis · What would a US clearance mean for Felix adoption? →](https://asxbiotech.com/company-research/mem/)
+[Analysis · What would a US clearance mean for Felix adoption? →](https://asxbiotech.com.au/company-research/mem/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

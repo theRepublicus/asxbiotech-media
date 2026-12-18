@@ -1,8 +1,8 @@
 # PIQ · Will the PromarkerEndo launch translate into paid tests?
 
-Canonical source: https://asxbiotech.com/company-research/piq/
+Canonical source: https://asxbiotech.com.au/company-research/piq/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## PIQ · Will the PromarkerEndo launch translate into paid tests?
 
@@ -25,4 +25,4 @@ Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/PIQ/
 ### Operating cash flow
 
 Cash stood at A$1.83m on 30 September 2026. Operations used A$1.61m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261030/pdf/07625c3cw5tlz3.pdf) . That outflow was 87.7% of closing cash. The comparison excludes subsequent funding and changes in spending.
-[PIQ company profile →](https://asxbiotech.com/companies/piq/)
+[PIQ company profile →](https://asxbiotech.com.au/companies/piq/)

@@ -1,8 +1,8 @@
 # AYA · How much cash comes from Salix customers?
 
-Canonical source: https://asxbiotech.com/company-research/aya/
+Canonical source: https://asxbiotech.com.au/company-research/aya/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## AYA · How much cash comes from Salix customers?
 
@@ -25,4 +25,4 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20251013/pdf/06qgtqd8cw01
 ### Operating cash flow
 
 Cash stood at A$37.17m on 30 September 2026. Operations used A$6.82m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261026/pdf/075rmnq9zmhjsb.pdf) . That outflow was 18.4% of closing cash. The comparison excludes subsequent funding and changes in spending.
-[AYA company profile →](https://asxbiotech.com/companies/aya/)
+[AYA company profile →](https://asxbiotech.com.au/companies/aya/)

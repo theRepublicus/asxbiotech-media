@@ -1,6 +1,6 @@
 # Immutep (ASX:IMM)
 
-Canonical source: https://asxbiotech.com/companies/imm/
+Canonical source: https://asxbiotech.com.au/companies/imm/
 
 ## Immutep
 
@@ -24,7 +24,7 @@ $0.020 – $0.022
 
 $0.020 – $0.470
 
-[Filings](https://asxbiotech.com/companies/imm/#announcements) [Catalysts](https://asxbiotech.com/companies/imm/#catalysts) [Financials](https://asxbiotech.com/companies/imm/#financials) [Dilution](https://asxbiotech.com/companies/imm/#ownership) [Company](https://asxbiotech.com/companies/imm/#company)
+[Filings](https://asxbiotech.com.au/companies/imm/#announcements) [Catalysts](https://asxbiotech.com.au/companies/imm/#catalysts) [Financials](https://asxbiotech.com.au/companies/imm/#financials) [Dilution](https://asxbiotech.com.au/companies/imm/#ownership) [Company](https://asxbiotech.com.au/companies/imm/#company)
 
 ### Share price
 
@@ -80,7 +80,7 @@ Earlier announcements
 
 ### Upcoming catalysts
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 H2 CY2027 · Company guidance [Possible IMP761 Phase II start (for example in rheumatoid arthritis)](https://announcements.asx.com.au/asxpdf/20261127/pdf/0774n44jlqsxpk.pdf)
 
@@ -106,7 +106,7 @@ Cash ÷ net operating outflow × 3 months. Assumes constant spending from period
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/IMM/financials/balance-sheet/?p=quarterly)
 
 Share count change +0.91%
@@ -488,6 +488,6 @@ Lis Boyce Non-Executive Director [Source](https://announcements.asx.com.au/asxpd
 Marc Voigt Executive Director and Chief Executive Officer [Source](https://announcements.asx.com.au/asxpdf/20261027/pdf/075v4c4yq4lfmz.pdf)
 
 Prof Frederic Triebel Executive Director and Chief Scientific Officer [Source](https://announcements.asx.com.au/asxpdf/20261027/pdf/075v4c4yq4lfmz.pdf)
-[Analysis · Which Immutep program does the next clinical update concern? →](https://asxbiotech.com/company-research/imm/)
+[Analysis · Which Immutep program does the next clinical update concern? →](https://asxbiotech.com.au/company-research/imm/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/imm/posts/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/imm/posts/)

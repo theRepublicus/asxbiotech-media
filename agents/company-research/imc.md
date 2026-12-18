@@ -1,8 +1,8 @@
 # IMC · What does the next FDA discussion mean for Travelan?
 
-Canonical source: https://asxbiotech.com/company-research/imc/
+Canonical source: https://asxbiotech.com.au/company-research/imc/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## IMC · What does the next FDA discussion mean for Travelan?
 
@@ -25,4 +25,4 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250925/pdf/06pntph11fhy
 ### Operating cash flow
 
 Cash stood at [A$9.02m](https://stockanalysis.com/quote/asx/IMC/financials/balance-sheet/) on 30 June 2026. Operations used A$3.26m in the [year to that date](https://stockanalysis.com/quote/asx/IMC/financials/cash-flow-statement/) . That outflow was 36.1% of closing cash. The comparison excludes subsequent funding and changes in spending.
-[IMC company profile →](https://asxbiotech.com/companies/imc/)
+[IMC company profile →](https://asxbiotech.com.au/companies/imc/)

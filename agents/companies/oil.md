@@ -1,6 +1,6 @@
 # Optiscan Imaging (ASX:OIL)
 
-Canonical source: https://asxbiotech.com/companies/oil/
+Canonical source: https://asxbiotech.com.au/companies/oil/
 
 ## Optiscan Imaging
 
@@ -24,7 +24,7 @@ $0.115 – $0.115
 
 $0.080 – $0.200
 
-[Filings](https://asxbiotech.com/companies/oil/#announcements) [Catalysts](https://asxbiotech.com/companies/oil/#catalysts) [Financials](https://asxbiotech.com/companies/oil/#financials) [Dilution](https://asxbiotech.com/companies/oil/#ownership) [Company](https://asxbiotech.com/companies/oil/#company)
+[Filings](https://asxbiotech.com.au/companies/oil/#announcements) [Catalysts](https://asxbiotech.com.au/companies/oil/#catalysts) [Financials](https://asxbiotech.com.au/companies/oil/#financials) [Dilution](https://asxbiotech.com.au/companies/oil/#ownership) [Company](https://asxbiotech.com.au/companies/oil/#company)
 
 ### Share price
 
@@ -80,7 +80,7 @@ Earlier announcements
 
 ### Upcoming catalysts
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 Mid 2027 · Company guidance [Authorised use at reference sites ahead of clearance](https://announcements.asx.com.au/asxpdf/20261123/pdf/076xck8t505j9m.pdf)
 
@@ -100,7 +100,7 @@ A$3.184m
 
 [Mar 2026](https://announcements.asx.com.au/asxpdf/20260430/pdf/06z193db91fbwk.pdf) $15.126m
 
-Item 8.5 reported 3.5 quarters of funding. [Compare cash runway →](https://asxbiotech.com/cash-runway/)
+Item 8.5 reported 3.5 quarters of funding. [Compare cash runway →](https://asxbiotech.com.au/cash-runway/)
 
 ### Cash runway calculator
 
@@ -112,7 +112,7 @@ Cash ÷ net quarterly operating outflow × 3. Excludes financing and other flows
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/OIL/financials/balance-sheet/?p=quarterly)
 
 Share count change +25.00%
@@ -250,6 +250,6 @@ Karen Borg Non-Executive Director [Source](https://announcements.asx.com.au/asxp
 Ron Song Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260825/pdf/0735bsk9nqvgbr.pdf)
 
 Russell Low Non-Executive Director (Clermont nominee) [Source](https://announcements.asx.com.au/asxpdf/20261105/pdf/0768dyrkwf65fr.pdf)
-[Analysis · What can InVue reference sites establish before launch? →](https://asxbiotech.com/company-research/oil/)
+[Analysis · What can InVue reference sites establish before launch? →](https://asxbiotech.com.au/company-research/oil/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/oil/posts/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/oil/posts/)

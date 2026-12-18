@@ -1,8 +1,8 @@
 # IVG · What would turn the Curtin research into a commercial asset?
 
-Canonical source: https://asxbiotech.com/company-research/ivg/
+Canonical source: https://asxbiotech.com.au/company-research/ivg/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## IVG · What would turn the Curtin research into a commercial asset?
 
@@ -25,4 +25,4 @@ Between [FY24](https://asx.api.markitdigital.com/asx-research/1.0/companies/IVG/
 ### Operating cash flow
 
 Cash stood at A$3.20m on 30 September 2026. Operations used A$454,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261021/pdf/075l51gv5fhgnw.pdf) . That outflow was 14.2% of closing cash. The comparison excludes subsequent funding and changes in spending.
-[IVG company profile →](https://asxbiotech.com/companies/ivg/)
+[IVG company profile →](https://asxbiotech.com.au/companies/ivg/)

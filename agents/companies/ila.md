@@ -1,6 +1,6 @@
 # Island Pharmaceuticals (ASX:ILA)
 
-Canonical source: https://asxbiotech.com/companies/ila/
+Canonical source: https://asxbiotech.com.au/companies/ila/
 
 ## Island Pharmaceuticals
 
@@ -24,7 +24,7 @@ $0.255 – $0.265
 
 $0.255 – $0.550
 
-[Filings](https://asxbiotech.com/companies/ila/#announcements) [Catalysts](https://asxbiotech.com/companies/ila/#catalysts) [Financials](https://asxbiotech.com/companies/ila/#financials) [Dilution](https://asxbiotech.com/companies/ila/#ownership) [Company](https://asxbiotech.com/companies/ila/#company)
+[Filings](https://asxbiotech.com.au/companies/ila/#announcements) [Catalysts](https://asxbiotech.com.au/companies/ila/#catalysts) [Financials](https://asxbiotech.com.au/companies/ila/#financials) [Dilution](https://asxbiotech.com.au/companies/ila/#ownership) [Company](https://asxbiotech.com.au/companies/ila/#company)
 
 ### Share price
 
@@ -80,7 +80,7 @@ Earlier announcements
 
 ### Upcoming catalysts
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 Mid Jan 2027 · Company guidance [Topline survival results from the USAMRIID Marburg dose optimisation study](https://announcements.asx.com.au/asxpdf/20261117/pdf/076pbftw1zccq1.pdf)
 
@@ -110,7 +110,7 @@ A$4.926m
 
 [Mar 2026](https://announcements.asx.com.au/asxpdf/20260427/pdf/06ywn9j9st4rbs.pdf) $14.180m
 
-Item 8.5 reported 1.6 quarters of funding. [Compare cash runway →](https://asxbiotech.com/cash-runway/)
+Item 8.5 reported 1.6 quarters of funding. [Compare cash runway →](https://asxbiotech.com.au/cash-runway/)
 
 ### Cash runway calculator
 
@@ -122,7 +122,7 @@ Cash ÷ net quarterly operating outflow × 3. Excludes financing and other flows
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/ILA/financials/balance-sheet/?p=quarterly)
 
 Share count change +25.34%
@@ -274,6 +274,6 @@ Jason Carroll Non-Executive Chairman [Source](https://announcements.asx.com.au/a
 Dr David Foster Co-founder, CEO and Managing Director [Source](https://announcements.asx.com.au/asxpdf/20260826/pdf/07387smmbmjgh7.pdf)
 
 Christopher Ntoumenopoulos Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20261208/pdf/077ltlkxqq19ds.pdf)
-[Analysis · What would the Marburg survival data establish? →](https://asxbiotech.com/company-research/ila/)
+[Analysis · What would the Marburg survival data establish? →](https://asxbiotech.com.au/company-research/ila/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/ila/posts/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/ila/posts/)

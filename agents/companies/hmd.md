@@ -1,6 +1,6 @@
 # HeraMED (ASX:HMD)
 
-Canonical source: https://asxbiotech.com/companies/hmd/
+Canonical source: https://asxbiotech.com.au/companies/hmd/
 
 ## HeraMED
 
@@ -24,7 +24,7 @@ $0.035 – $0.038
 
 $0.030 – $0.055
 
-[Filings](https://asxbiotech.com/companies/hmd/#announcements) [Catalysts](https://asxbiotech.com/companies/hmd/#catalysts) [Financials](https://asxbiotech.com/companies/hmd/#financials) [Dilution](https://asxbiotech.com/companies/hmd/#ownership) [Company](https://asxbiotech.com/companies/hmd/#company)
+[Filings](https://asxbiotech.com.au/companies/hmd/#announcements) [Catalysts](https://asxbiotech.com.au/companies/hmd/#catalysts) [Financials](https://asxbiotech.com.au/companies/hmd/#financials) [Dilution](https://asxbiotech.com.au/companies/hmd/#ownership) [Company](https://asxbiotech.com.au/companies/hmd/#company)
 
 ### Share price
 
@@ -80,7 +80,7 @@ Earlier announcements
 
 ### Upcoming catalysts
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 Completion targeted for March 2027 · Company milestone [Epic EMR integration with Lee Health completes](https://announcements.asx.com.au/asxpdf/20261030/pdf/07612d4r6rnfxm.pdf)
 
@@ -106,7 +106,7 @@ Cash ÷ net operating outflow × 3 months. Assumes constant spending from period
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/HMD/financials/balance-sheet/?p=quarterly)
 
 Share count change +32.32%
@@ -211,6 +211,6 @@ Anoushka Gungadin Chief Executive Officer and Managing Director [Source](https:/
 David Hinton Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260227/pdf/06wvr3glj69lbf.pdf)
 
 Dr Sharon Richardson Howell Non-Executive Director and Chair of the Advisory Board [Source](https://announcements.asx.com.au/asxpdf/20260227/pdf/06wvr3glj69lbf.pdf)
-[Analysis · Will the Lee Health integration lift use of HeraCARE? →](https://asxbiotech.com/company-research/hmd/)
+[Analysis · Will the Lee Health integration lift use of HeraCARE? →](https://asxbiotech.com.au/company-research/hmd/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/hmd/posts/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/hmd/posts/)

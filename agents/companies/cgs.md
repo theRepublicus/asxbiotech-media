@@ -1,6 +1,6 @@
 # Cogstate (ASX:CGS)
 
-Canonical source: https://asxbiotech.com/companies/cgs/
+Canonical source: https://asxbiotech.com.au/companies/cgs/
 
 ## Cogstate
 
@@ -24,7 +24,7 @@ $3.76 – $3.90
 
 $2.01 – $3.98
 
-[Filings](https://asxbiotech.com/companies/cgs/#announcements) [Catalysts](https://asxbiotech.com/companies/cgs/#catalysts) [Financials](https://asxbiotech.com/companies/cgs/#financials) [Dilution](https://asxbiotech.com/companies/cgs/#ownership) [Company](https://asxbiotech.com/companies/cgs/#company)
+[Filings](https://asxbiotech.com.au/companies/cgs/#announcements) [Catalysts](https://asxbiotech.com.au/companies/cgs/#catalysts) [Financials](https://asxbiotech.com.au/companies/cgs/#financials) [Dilution](https://asxbiotech.com.au/companies/cgs/#ownership) [Company](https://asxbiotech.com.au/companies/cgs/#company)
 
 ### Share price
 
@@ -80,7 +80,7 @@ Earlier announcements
 
 ### Upcoming catalysts
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 Year end 30 Jun 2027 · Company milestone [FY27 year end: US$56.8m of FY27 revenue contracted and EBITDA margin held near FY26](https://announcements.asx.com.au/asxpdf/20260818/pdf/072vvqt4lj74ny.pdf)
 
@@ -104,7 +104,7 @@ Operating cash flow was nonnegative over this period, so it cannot support a fin
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/CGS/financials/balance-sheet/?p=quarterly)
 
 Share count change +0.59%
@@ -247,6 +247,6 @@ Ingrid Player Independent Non-Executive Director, Audit Chair [Source](https://a
 Kim Wenn Independent Non-Executive Director, Remuneration and Nomination Chair [Source](https://announcements.asx.com.au/asxpdf/20260818/pdf/072vvjcvtywvmk.pdf)
 
 Darryl Inns Independent Non-Executive Director (elected 15 Oct 2026) [Source](https://announcements.asx.com.au/asxpdf/20261027/pdf/075tdffqlqxy4d.pdf)
-[Analysis · How much clinical trial work converts to revenue this year? →](https://asxbiotech.com/company-research/cgs/)
+[Analysis · How much clinical trial work converts to revenue this year? →](https://asxbiotech.com.au/company-research/cgs/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/cgs/posts/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/cgs/posts/)

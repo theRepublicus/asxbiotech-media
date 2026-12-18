@@ -1,8 +1,8 @@
 # ATH · When does ATH434 Phase 3 spending become committed?
 
-Canonical source: https://asxbiotech.com/company-research/ath/
+Canonical source: https://asxbiotech.com.au/company-research/ath/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## ATH · When does ATH434 Phase 3 spending become committed?
 
@@ -25,4 +25,4 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250829/pdf/06nkqgcm0scf
 ### What moved the cash balance?
 
 Cash stood at A$41.31m on 30 September 2026. Operations used A$1.34m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261030/pdf/07618qz0t18b2g.pdf) . Compared with [30 June 2026](https://announcements.asx.com.au/asxpdf/20260730/pdf/0726y1tbbt96pf.pdf) , cash rose by A$3.99m. That left A$5.33m more cash than operating flows alone explain. Check investing, financing and exchange movements in the cash flow statement.
-[ATH company profile →](https://asxbiotech.com/companies/ath/)
+[ATH company profile →](https://asxbiotech.com.au/companies/ath/)

@@ -1,8 +1,8 @@
 # TLX · What still has to happen for the ITM transaction to close?
 
-Canonical source: https://asxbiotech.com/company-research/tlx/
+Canonical source: https://asxbiotech.com.au/company-research/tlx/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## TLX · What still has to happen for the ITM transaction to close?
 
@@ -25,4 +25,4 @@ Between [2024](https://announcements.asx.com.au/asxpdf/20260220/pdf/06wjh9ptg0z8
 ### Operating cash flow
 
 Cash stood at [US$141.87m](https://stockanalysis.com/quote/asx/TLX/financials/balance-sheet/) on 31 December 2025. Operations used US$17.29m in the [year to that date](https://stockanalysis.com/quote/asx/TLX/financials/cash-flow-statement/) . That outflow was 12.2% of closing cash. The comparison excludes subsequent funding and changes in spending.
-[TLX company profile →](https://asxbiotech.com/companies/tlx/)
+[TLX company profile →](https://asxbiotech.com.au/companies/tlx/)

@@ -1,8 +1,8 @@
 # LTP · What could change the cost of the SPONTAN Phase 3 program?
 
-Canonical source: https://asxbiotech.com/company-research/ltp/
+Canonical source: https://asxbiotech.com.au/company-research/ltp/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## LTP · What could change the cost of the SPONTAN Phase 3 program?
 
@@ -25,4 +25,4 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250829/pdf/06nk7ww17ywl
 ### Operating cash flow
 
 Cash stood at A$18.17m on 30 September 2026. Operations used A$1.59m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261028/pdf/075w6ky8x0zh6n.pdf) . That outflow was 8.7% of closing cash. The comparison excludes subsequent funding and changes in spending.
-[LTP company profile →](https://asxbiotech.com/companies/ltp/)
+[LTP company profile →](https://asxbiotech.com.au/companies/ltp/)

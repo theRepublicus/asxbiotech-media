@@ -1,6 +1,6 @@
 # Racura Oncology (ASX:RAC)
 
-Canonical source: https://asxbiotech.com/companies/rac/
+Canonical source: https://asxbiotech.com.au/companies/rac/
 
 ## Racura Oncology
 
@@ -24,7 +24,7 @@ $1.40 – $1.50
 
 $1.19 – $3.60
 
-[Filings](https://asxbiotech.com/companies/rac/#announcements) [Catalysts](https://asxbiotech.com/companies/rac/#catalysts) [Financials](https://asxbiotech.com/companies/rac/#financials) [Dilution](https://asxbiotech.com/companies/rac/#ownership) [Company](https://asxbiotech.com/companies/rac/#company)
+[Filings](https://asxbiotech.com.au/companies/rac/#announcements) [Catalysts](https://asxbiotech.com.au/companies/rac/#catalysts) [Financials](https://asxbiotech.com.au/companies/rac/#financials) [Dilution](https://asxbiotech.com.au/companies/rac/#ownership) [Company](https://asxbiotech.com.au/companies/rac/#company)
 
 ### Share price
 
@@ -80,7 +80,7 @@ Earlier announcements
 
 ### Upcoming catalysts
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 Early January 2027 · Scheduled [HARNESS-1 · St Leonards initiation visit](https://announcements.asx.com.au/asxpdf/20261218/pdf/077zxbpj2jy3tx.pdf)
 
@@ -108,7 +108,7 @@ A$3.542m
 
 [Mar 2026](https://announcements.asx.com.au/asxpdf/20260430/pdf/06z19lfm50hfdd.pdf) $19.375m
 
-Item 8.5 reported 8.68 quarters of funding. [Compare cash runway →](https://asxbiotech.com/cash-runway/)
+Item 8.5 reported 8.68 quarters of funding. [Compare cash runway →](https://asxbiotech.com.au/cash-runway/)
 
 ### Cash runway calculator
 
@@ -120,7 +120,7 @@ Cash ÷ net quarterly operating outflow × 3. Excludes financing and other flows
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/RAC/financials/balance-sheet/?p=quarterly)
 
 Share count change +12.85%
@@ -320,6 +320,6 @@ Dr Daniel Tillett Executive Chair [Source](https://announcements.asx.com.au/asxp
 Christopher Ntoumenopoulos Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20261216/pdf/077wt17xfw9k90.pdf)
 
 Dr David Fox Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20261216/pdf/077wt17xfw9k90.pdf)
-[Analysis · Are HARNESS-1 site openings translating into enrolment? →](https://asxbiotech.com/company-research/rac/) [Racura opens three more Australian sites for its HARNESS-1 lung cancer trial →](https://asxbiotech.com/news/rac-03180357/)
+[Analysis · Are HARNESS-1 site openings translating into enrolment? →](https://asxbiotech.com.au/company-research/rac/) [Racura opens three more Australian sites for its HARNESS-1 lung cancer trial →](https://asxbiotech.com.au/news/rac-03180357/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/rac/posts/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/rac/posts/)

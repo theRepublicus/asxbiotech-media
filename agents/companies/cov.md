@@ -1,6 +1,6 @@
 # CLEO DIAGNOSTICS LTD (ASX:COV)
 
-Canonical source: https://asxbiotech.com/companies/cov/
+Canonical source: https://asxbiotech.com.au/companies/cov/
 
 ## CLEO DIAGNOSTICS LTD
 
@@ -20,7 +20,7 @@ Volume
 
 $0.205 – $0.900
 
-[Filings](https://asxbiotech.com/companies/cov/#announcements) [Catalysts](https://asxbiotech.com/companies/cov/#catalysts) [Financials](https://asxbiotech.com/companies/cov/#financials) [Dilution](https://asxbiotech.com/companies/cov/#ownership) [Company](https://asxbiotech.com/companies/cov/#company)
+[Filings](https://asxbiotech.com.au/companies/cov/#announcements) [Catalysts](https://asxbiotech.com.au/companies/cov/#catalysts) [Financials](https://asxbiotech.com.au/companies/cov/#financials) [Dilution](https://asxbiotech.com.au/companies/cov/#ownership) [Company](https://asxbiotech.com.au/companies/cov/#company)
 
 ### Share price
 
@@ -76,7 +76,7 @@ Earlier announcements
 
 ### Upcoming catalysts
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 2027 · Company target [Ovarian test submission and launch targets](https://announcements.asx.com.au/asxpdf/20261112/pdf/076j16k8172r1q.pdf)
 
@@ -96,7 +96,7 @@ A$3.327m
 
 [Mar 2026](https://announcements.asx.com.au/asxpdf/20260429/pdf/06yzkpq6ftfng9.pdf) $7.828m
 
-Item 8.5 reported 1.3 quarters of funding. [Compare cash runway →](https://asxbiotech.com/cash-runway/)
+Item 8.5 reported 1.3 quarters of funding. [Compare cash runway →](https://asxbiotech.com.au/cash-runway/)
 
 ### Cash runway calculator
 
@@ -108,7 +108,7 @@ Cash ÷ net quarterly operating outflow × 3. Excludes financing and other flows
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/COV/financials/balance-sheet/?p=quarterly)
 
 Share count change +6.70%
@@ -173,6 +173,6 @@ Dr Andrew Stephens Executive Director [Source](https://asx.api.markitdigital.com
 Prof. Tom Jobling Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/COV/about)
 
 Ms Lucinda Nolan Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/COV/about)
-[Analysis · What needs to happen before the ovarian test can launch? →](https://asxbiotech.com/company-research/cov/)
+[Analysis · What needs to happen before the ovarian test can launch? →](https://asxbiotech.com.au/company-research/cov/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

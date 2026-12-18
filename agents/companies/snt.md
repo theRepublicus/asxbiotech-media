@@ -1,6 +1,6 @@
 # SYNTARA LIMITED (ASX:SNT)
 
-Canonical source: https://asxbiotech.com/companies/snt/
+Canonical source: https://asxbiotech.com.au/companies/snt/
 
 ## SYNTARA LIMITED
 
@@ -20,7 +20,7 @@ Volume
 
 $0.012 – $0.036
 
-[Filings](https://asxbiotech.com/companies/snt/#announcements) [Catalysts](https://asxbiotech.com/companies/snt/#catalysts) [Financials](https://asxbiotech.com/companies/snt/#financials) [Dilution](https://asxbiotech.com/companies/snt/#ownership) [Company](https://asxbiotech.com/companies/snt/#company)
+[Filings](https://asxbiotech.com.au/companies/snt/#announcements) [Catalysts](https://asxbiotech.com.au/companies/snt/#catalysts) [Financials](https://asxbiotech.com.au/companies/snt/#financials) [Dilution](https://asxbiotech.com.au/companies/snt/#ownership) [Company](https://asxbiotech.com.au/companies/snt/#company)
 
 ### Share price
 
@@ -76,7 +76,7 @@ Earlier announcements
 
 ### Upcoming catalysts
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 H1 2027 · Company target [MESSAGE preliminary results](https://announcements.asx.com.au/asxpdf/20261030/pdf/0761jc4fjg32wz.pdf)
 
@@ -100,7 +100,7 @@ Operating cash flow was nonnegative over this period, so it cannot support a fin
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/SNT/financials/balance-sheet/?p=quarterly)
 
 Share count change +20.73%
@@ -184,6 +184,6 @@ Dr Simon Green Independent Director [Source](https://asx.api.markitdigital.com/a
 Miss Teresa Paredes Finance Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/SNT/about)
 
 Mr Timothy Luscombe CFO [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/SNT/about)
-[Analysis · What remains after the SNT-9465 development decision? →](https://asxbiotech.com/company-research/snt/)
+[Analysis · What remains after the SNT-9465 development decision? →](https://asxbiotech.com.au/company-research/snt/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

@@ -1,8 +1,8 @@
 # CVB · Would a new HiRise indication lift use of existing scanners?
 
-Canonical source: https://asxbiotech.com/company-research/cvb/
+Canonical source: https://asxbiotech.com.au/company-research/cvb/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## CVB · Would a new HiRise indication lift use of existing scanners?
 
@@ -25,4 +25,4 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250930/pdf/06pvqkkpgz1h
 ### What moved the cash balance?
 
 Cash stood at A$5.83m on 30 September 2026. Operations used A$1.36m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261021/pdf/075ktxjwl30cgy.pdf) . Compared with [30 June 2026](https://announcements.asx.com.au/asxpdf/20260708/pdf/071hk0pzjwlvn4.pdf) , cash rose by A$4.19m. That left A$5.55m more cash than operating flows alone explain. Check investing, financing and exchange movements in the cash flow statement.
-[CVB company profile →](https://asxbiotech.com/companies/cvb/)
+[CVB company profile →](https://asxbiotech.com.au/companies/cvb/)

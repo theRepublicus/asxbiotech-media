@@ -1,8 +1,8 @@
 # SOM · Can Connected Care add revenue per oral appliance?
 
-Canonical source: https://asxbiotech.com/company-research/som/
+Canonical source: https://asxbiotech.com.au/company-research/som/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## SOM · Can Connected Care add revenue per oral appliance?
 
@@ -25,4 +25,4 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250828/pdf/06ngx5sm27b6
 ### Operating cash flow
 
 Cash stood at [A$17.18m](https://stockanalysis.com/quote/asx/SOM/financials/balance-sheet/) on 30 June 2026. Operations generated A$8.28m in the [year to that date](https://stockanalysis.com/quote/asx/SOM/financials/cash-flow-statement/) . Check customer receipts and working capital movements before treating that inflow as recurring.
-[SOM company profile →](https://asxbiotech.com/companies/som/)
+[SOM company profile →](https://asxbiotech.com.au/companies/som/)

@@ -1,8 +1,8 @@
 # MSB · Can Ryoncil growth narrow Mesoblast’s funding gap?
 
-Canonical source: https://asxbiotech.com/company-research/msb/
+Canonical source: https://asxbiotech.com.au/company-research/msb/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## MSB · Can Ryoncil growth narrow Mesoblast’s funding gap?
 
@@ -25,4 +25,4 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250829/pdf/06nk28sqc04v
 ### Operating cash flow
 
 Cash stood at US$98.55m on 30 September 2026. Operations used US$2.13m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261029/pdf/075ynddjbpmhwr.pdf) . That outflow was 2.2% of closing cash. The comparison excludes subsequent funding and changes in spending.
-[MSB company profile →](https://asxbiotech.com/companies/msb/)
+[MSB company profile →](https://asxbiotech.com.au/companies/msb/)

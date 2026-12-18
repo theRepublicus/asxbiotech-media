@@ -1,8 +1,8 @@
 # RCE · What does a monitoring committee review mean for R327G?
 
-Canonical source: https://asxbiotech.com/company-research/rce/
+Canonical source: https://asxbiotech.com.au/company-research/rce/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## RCE · What does a monitoring committee review mean for R327G?
 
@@ -25,4 +25,4 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250829/pdf/06nmh8rn1qq1
 ### Operating cash flow
 
 Cash stood at A$1.04m on 30 September 2026. Operations used A$3.83m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261030/pdf/0761bp8xktr6mh.pdf) . That outflow was 368.3% of closing cash. The comparison excludes subsequent funding and changes in spending.
-[RCE company profile →](https://asxbiotech.com/companies/rce/)
+[RCE company profile →](https://asxbiotech.com.au/companies/rce/)

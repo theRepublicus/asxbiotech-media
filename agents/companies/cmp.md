@@ -1,6 +1,6 @@
 # Compumedics (ASX:CMP)
 
-Canonical source: https://asxbiotech.com/companies/cmp/
+Canonical source: https://asxbiotech.com.au/companies/cmp/
 
 ## Compumedics
 
@@ -24,7 +24,7 @@ $0.190 – $0.210
 
 $0.180 – $0.450
 
-[Filings](https://asxbiotech.com/companies/cmp/#announcements) [Catalysts](https://asxbiotech.com/companies/cmp/#catalysts) [Financials](https://asxbiotech.com/companies/cmp/#financials) [Dilution](https://asxbiotech.com/companies/cmp/#ownership) [Company](https://asxbiotech.com/companies/cmp/#company)
+[Filings](https://asxbiotech.com.au/companies/cmp/#announcements) [Catalysts](https://asxbiotech.com.au/companies/cmp/#catalysts) [Financials](https://asxbiotech.com.au/companies/cmp/#financials) [Dilution](https://asxbiotech.com.au/companies/cmp/#ownership) [Company](https://asxbiotech.com.au/companies/cmp/#company)
 
 ### Share price
 
@@ -80,7 +80,7 @@ Earlier announcements
 
 ### Upcoming catalysts
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 December 2026 quarter · Company guidance [FDA 510(k) submission for a Somfit respiratory-effort channel and central apnoea](https://announcements.asx.com.au/asxpdf/20261111/pdf/076glbfpnrk274.pdf)
 
@@ -104,7 +104,7 @@ Operating cash flow was nonnegative over this period, so it cannot support a fin
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/CMP/financials/balance-sheet/?p=quarterly)
 
 Share count change +3.92%
@@ -236,6 +236,6 @@ Dr David Burton Executive Chairman and CEO (founder) [Source](https://announceme
 David Lawson Executive Director and Finance Director [Source](https://announcements.asx.com.au/asxpdf/20260930/pdf/074qft5pz8g9px.pdf)
 
 Rod North Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260930/pdf/074qft5pz8g9px.pdf)
-[Analysis · Which parts of Somfit can support US sales? →](https://asxbiotech.com/company-research/cmp/)
+[Analysis · Which parts of Somfit can support US sales? →](https://asxbiotech.com.au/company-research/cmp/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/cmp/posts/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/cmp/posts/)

@@ -1,6 +1,6 @@
 # VITA LIFE SCIENCES LIMITED (ASX:VLS)
 
-Canonical source: https://asxbiotech.com/companies/vls/
+Canonical source: https://asxbiotech.com.au/companies/vls/
 
 ## VITA LIFE SCIENCES LIMITED
 
@@ -20,7 +20,7 @@ Volume
 
 $2.27 – $2.90
 
-[Filings](https://asxbiotech.com/companies/vls/#announcements) [Watch](https://asxbiotech.com/companies/vls/#catalysts) [Financials](https://asxbiotech.com/companies/vls/#financials) [Dilution](https://asxbiotech.com/companies/vls/#ownership) [Company](https://asxbiotech.com/companies/vls/#company)
+[Filings](https://asxbiotech.com.au/companies/vls/#announcements) [Watch](https://asxbiotech.com.au/companies/vls/#catalysts) [Financials](https://asxbiotech.com.au/companies/vls/#financials) [Dilution](https://asxbiotech.com.au/companies/vls/#ownership) [Company](https://asxbiotech.com.au/companies/vls/#company)
 
 ### Share price
 
@@ -60,7 +60,7 @@ Price source
 
 ### What to watch
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 Timing unconfirmed [FY2026 results versus management guidance](https://announcements.asx.com.au/asxpdf/20261210/pdf/077py9wcjrdz6n.pdf)
 Watch point from 10 Dec 2026. Check later filings for changes.
@@ -85,7 +85,7 @@ Operating cash flow was nonnegative over this period, so it cannot support a fin
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/VLS/financials/balance-sheet/?p=quarterly)
 
 Share count change +0.84%
@@ -158,6 +158,6 @@ Mr Peter L Osborne Non Exec. Director [Source](https://asx.api.markitdigital.com
 Mr Jack Teoh Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/VLS/about)
 
 Mr Chin L Khoo CFO [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/VLS/about)
-[Analysis · How does the vitamins business compare with management guidance? →](https://asxbiotech.com/company-research/vls/)
+[Analysis · How does the vitamins business compare with management guidance? →](https://asxbiotech.com.au/company-research/vls/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

@@ -1,8 +1,8 @@
 # EBR · What would Medicare coverage mean for WiSE CRT?
 
-Canonical source: https://asxbiotech.com/company-research/ebr/
+Canonical source: https://asxbiotech.com.au/company-research/ebr/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## EBR · What would Medicare coverage mean for WiSE CRT?
 
@@ -25,4 +25,4 @@ Between [2024](https://announcements.asx.com.au/asxpdf/20250325/pdf/06gz1y89hcqs
 ### Operating cash flow
 
 Cash stood at [US$5.79m](https://stockanalysis.com/quote/asx/EBR/financials/balance-sheet/) on 31 December 2025. Operations used US$53.19m in the [year to that date](https://stockanalysis.com/quote/asx/EBR/financials/cash-flow-statement/) . That outflow was 918.1% of closing cash. The comparison excludes subsequent funding and changes in spending.
-[EBR company profile →](https://asxbiotech.com/companies/ebr/)
+[EBR company profile →](https://asxbiotech.com.au/companies/ebr/)

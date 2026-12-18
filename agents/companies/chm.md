@@ -1,6 +1,6 @@
 # CHIMERIC THERAPEUTICS LIMITED (ASX:CHM)
 
-Canonical source: https://asxbiotech.com/companies/chm/
+Canonical source: https://asxbiotech.com.au/companies/chm/
 
 ## CHIMERIC THERAPEUTICS LIMITED
 
@@ -16,7 +16,7 @@ Volume
 
 $0.0030 – $0.400
 
-[Filings](https://asxbiotech.com/companies/chm/#announcements) [Watch](https://asxbiotech.com/companies/chm/#catalysts) [Financials](https://asxbiotech.com/companies/chm/#financials) [Dilution](https://asxbiotech.com/companies/chm/#ownership) [Company](https://asxbiotech.com/companies/chm/#company)
+[Filings](https://asxbiotech.com.au/companies/chm/#announcements) [Watch](https://asxbiotech.com.au/companies/chm/#catalysts) [Financials](https://asxbiotech.com.au/companies/chm/#financials) [Dilution](https://asxbiotech.com.au/companies/chm/#ownership) [Company](https://asxbiotech.com.au/companies/chm/#company)
 
 ### Share price
 
@@ -68,7 +68,7 @@ Earlier announcements
 
 ### What to watch
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 Timing unconfirmed [Follow-up for remaining participants after the safety review](https://announcements.asx.com.au/asxpdf/20261029/pdf/075zjdwmbptf4p.pdf)
 Watch point from 29 Oct 2026. Check later filings for changes.
@@ -89,7 +89,7 @@ A$1.683m
 
 [Mar 2026](https://announcements.asx.com.au/asxpdf/20260429/pdf/06z05k82bp53qk.pdf) $1.750m
 
-Item 8.5 reported 0.8 quarters of funding. [Compare cash runway →](https://asxbiotech.com/cash-runway/)
+Item 8.5 reported 0.8 quarters of funding. [Compare cash runway →](https://asxbiotech.com.au/cash-runway/)
 
 ### Cash runway calculator
 
@@ -101,7 +101,7 @@ Cash ÷ net quarterly operating outflow × 3. Excludes financing and other flows
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/CHM/financials/balance-sheet/?p=quarterly)
 
 Share count change +171.58%
@@ -170,6 +170,6 @@ Mr Phillip Hains Non Exec. Chair, Non Exec. Director [Source](https://asx.api.ma
 Dr Rebecca McQualter Managing Director, CEO [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/CHM/about)
 
 Prof. Miles Prince Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/CHM/about)
-[Analysis · What can follow-up add to the CDH17 results? →](https://asxbiotech.com/company-research/chm/)
+[Analysis · What can follow-up add to the CDH17 results? →](https://asxbiotech.com.au/company-research/chm/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

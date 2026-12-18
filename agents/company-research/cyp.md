@@ -1,8 +1,8 @@
 # CYP · What would a Cymerus deal leave with shareholders?
 
-Canonical source: https://asxbiotech.com/company-research/cyp/
+Canonical source: https://asxbiotech.com.au/company-research/cyp/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## CYP · What would a Cymerus deal leave with shareholders?
 
@@ -25,4 +25,4 @@ Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/CYP/
 ### Operating cash flow
 
 Cash stood at A$175,000 on 30 September 2026. Operations used A$1.32m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261027/pdf/075ts9g6hvpq55.pdf) . That outflow was 752.0% of closing cash. The comparison excludes subsequent funding and changes in spending.
-[CYP company profile →](https://asxbiotech.com/companies/cyp/)
+[CYP company profile →](https://asxbiotech.com.au/companies/cyp/)

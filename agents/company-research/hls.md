@@ -1,8 +1,8 @@
 # HLS · What will the pathology business retain from an Agilex sale?
 
-Canonical source: https://asxbiotech.com/company-research/hls/
+Canonical source: https://asxbiotech.com.au/company-research/hls/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## HLS · What will the pathology business retain from an Agilex sale?
 
@@ -25,4 +25,4 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20260819/pdf/072xpmk9rkjq
 ### Operating cash flow
 
 Cash stood at [A$67.20m](https://stockanalysis.com/quote/asx/HLS/financials/balance-sheet/) on 30 June 2026. Operations generated A$211.10m in the [year to that date](https://stockanalysis.com/quote/asx/HLS/financials/cash-flow-statement/) . Check customer receipts and working capital movements before treating that inflow as recurring.
-[HLS company profile →](https://asxbiotech.com/companies/hls/)
+[HLS company profile →](https://asxbiotech.com.au/companies/hls/)

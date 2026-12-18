@@ -1,6 +1,6 @@
 # TALi Digital (ASX:TD1)
 
-Canonical source: https://asxbiotech.com/companies/td1/
+Canonical source: https://asxbiotech.com.au/companies/td1/
 
 ## TALi Digital
 
@@ -24,7 +24,7 @@ $0.067 – $0.067
 
 $0.040 – $0.135
 
-[Filings](https://asxbiotech.com/companies/td1/#announcements) [Catalysts](https://asxbiotech.com/companies/td1/#catalysts) [Financials](https://asxbiotech.com/companies/td1/#financials) [Dilution](https://asxbiotech.com/companies/td1/#ownership) [Company](https://asxbiotech.com/companies/td1/#company)
+[Filings](https://asxbiotech.com.au/companies/td1/#announcements) [Catalysts](https://asxbiotech.com.au/companies/td1/#catalysts) [Financials](https://asxbiotech.com.au/companies/td1/#financials) [Dilution](https://asxbiotech.com.au/companies/td1/#ownership) [Company](https://asxbiotech.com.au/companies/td1/#company)
 
 ### Share price
 
@@ -80,7 +80,7 @@ Earlier announcements
 
 ### Upcoming catalysts
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 February 2027 · Company milestone [Second REPlenish educator intake](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760g853wwfs3d.pdf)
 
@@ -100,7 +100,7 @@ A$0.314m
 
 [Mar 2026](https://announcements.asx.com.au/asxpdf/20260428/pdf/06yxfgs9l9mq8v.pdf) $1.119m
 
-Item 8.5 reported 12.4 quarters of funding. [Compare cash runway →](https://asxbiotech.com/cash-runway/)
+Item 8.5 reported 12.4 quarters of funding. [Compare cash runway →](https://asxbiotech.com.au/cash-runway/)
 
 ### Cash runway calculator
 
@@ -112,7 +112,7 @@ Cash ÷ net quarterly operating outflow × 3. Excludes financing and other flows
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/TD1/financials/balance-sheet/?p=quarterly)
 
 Share count change +14.10%
@@ -226,6 +226,6 @@ George Rolleston Non-Executive Director [Source](https://announcements.asx.com.a
 Mark Simari Former Executive Chair (resigned 24 Mar 2026) [Source](https://announcements.asx.com.au/asxpdf/20260826/pdf/0737lqmxn341n4.pdf)
 
 Stephen Munday Former Non-Executive Director (resigned 16 Jun 2026) [Source](https://announcements.asx.com.au/asxpdf/20260826/pdf/0737lqmxn341n4.pdf)
-[Analysis · Will another REPlenish intake generate repeat business? →](https://asxbiotech.com/company-research/td1/)
+[Analysis · Will another REPlenish intake generate repeat business? →](https://asxbiotech.com.au/company-research/td1/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/td1/posts/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/td1/posts/)

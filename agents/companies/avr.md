@@ -1,6 +1,6 @@
 # Anteris Technologies (ASX:AVR)
 
-Canonical source: https://asxbiotech.com/companies/avr/
+Canonical source: https://asxbiotech.com.au/companies/avr/
 
 ## Anteris Technologies
 
@@ -24,7 +24,7 @@ $9.73 – $10.02
 
 $6.70 – $15.47
 
-[Filings](https://asxbiotech.com/companies/avr/#announcements) [Catalysts](https://asxbiotech.com/companies/avr/#catalysts) [Financials](https://asxbiotech.com/companies/avr/#financials) [Dilution](https://asxbiotech.com/companies/avr/#ownership) [Company](https://asxbiotech.com/companies/avr/#company)
+[Filings](https://asxbiotech.com.au/companies/avr/#announcements) [Catalysts](https://asxbiotech.com.au/companies/avr/#catalysts) [Financials](https://asxbiotech.com.au/companies/avr/#financials) [Dilution](https://asxbiotech.com.au/companies/avr/#ownership) [Company](https://asxbiotech.com.au/companies/avr/#company)
 
 ### Share price
 
@@ -80,7 +80,7 @@ Earlier announcements
 
 ### Upcoming catalysts
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 22 May 2027 · Scheduled [Medtronic's standstill ends](https://announcements.asx.com.au/asxpdf/20261110/pdf/076f89s7kjwq1r.pdf)
 
@@ -106,7 +106,7 @@ Cash ÷ net operating outflow × 12 months. Assumes constant spending from perio
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Sep 2026 · [Share count source](https://stockanalysis.com/quote/asx/AVR/financials/balance-sheet/?p=quarterly)
 
 Share count change +170.35%
@@ -224,6 +224,6 @@ Gregory Moss Non-Executive Director [Source](https://announcements.asx.com.au/as
 Susan Knight Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20261110/pdf/076f89s7kjwq1r.pdf)
 
 Stephen Denaro Director [Source](https://announcements.asx.com.au/asxpdf/20261110/pdf/076f89s7kjwq1r.pdf)
-[Analysis · What changes when the Medtronic standstill ends? →](https://asxbiotech.com/company-research/avr/)
+[Analysis · What changes when the Medtronic standstill ends? →](https://asxbiotech.com.au/company-research/avr/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/avr/posts/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/avr/posts/)

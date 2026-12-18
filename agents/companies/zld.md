@@ -1,6 +1,6 @@
 # Zelira Therapeutics (ASX:ZLD)
 
-Canonical source: https://asxbiotech.com/companies/zld/
+Canonical source: https://asxbiotech.com.au/companies/zld/
 
 ## Zelira Therapeutics
 
@@ -24,7 +24,7 @@ $0.500 – $0.500
 
 $0.350 – $1.15
 
-[Filings](https://asxbiotech.com/companies/zld/#announcements) [Catalysts](https://asxbiotech.com/companies/zld/#catalysts) [Financials](https://asxbiotech.com/companies/zld/#financials) [Dilution](https://asxbiotech.com/companies/zld/#ownership) [Company](https://asxbiotech.com/companies/zld/#company)
+[Filings](https://asxbiotech.com.au/companies/zld/#announcements) [Catalysts](https://asxbiotech.com.au/companies/zld/#catalysts) [Financials](https://asxbiotech.com.au/companies/zld/#financials) [Dilution](https://asxbiotech.com.au/companies/zld/#ownership) [Company](https://asxbiotech.com.au/companies/zld/#company)
 
 ### Share price
 
@@ -80,7 +80,7 @@ Earlier announcements
 
 ### Upcoming catalysts
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 15 Jun 2027 · Company milestone [US$100,000 director loan from Osagie Imasogie matures](https://announcements.asx.com.au/asxpdf/20261030/pdf/0761d3zznhklz5.pdf)
 
@@ -100,7 +100,7 @@ A$0.056m
 
 [Mar 2026](https://announcements.asx.com.au/asxpdf/20260429/pdf/06yzx3k5lhpg00.pdf) $0.028m
 
-Item 8.5 reported 0.8 quarters of funding. [Compare cash runway →](https://asxbiotech.com/cash-runway/)
+Item 8.5 reported 0.8 quarters of funding. [Compare cash runway →](https://asxbiotech.com.au/cash-runway/)
 
 ### Cash runway calculator
 
@@ -112,7 +112,7 @@ Cash ÷ net quarterly operating outflow × 3. Excludes financing and other flows
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2025 · [Share count source](https://stockanalysis.com/quote/asx/ZLD/financials/balance-sheet/?p=quarterly)
 
 Share count change +4.85%
@@ -229,6 +229,6 @@ Osagie Imasogie Non-Executive Chair [Source](https://announcements.asx.com.au/as
 Tim Slate Non-Executive Director and Company Secretary [Source](https://announcements.asx.com.au/asxpdf/20250926/pdf/06pqjty14n1jyg.pdf)
 
 Dr Donna Gentile O'Donnell Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20250926/pdf/06pqjty14n1jyg.pdf)
-[Analysis · What does the director loan cover before the next HOPE 1 decision? →](https://asxbiotech.com/company-research/zld/)
+[Analysis · What does the director loan cover before the next HOPE 1 decision? →](https://asxbiotech.com.au/company-research/zld/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/zld/posts/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/zld/posts/)

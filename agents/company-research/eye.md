@@ -1,8 +1,8 @@
 # EYE · How much of iTrack growth comes from outside China?
 
-Canonical source: https://asxbiotech.com/company-research/eye/
+Canonical source: https://asxbiotech.com.au/company-research/eye/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## EYE · How much of iTrack growth comes from outside China?
 
@@ -25,4 +25,4 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20260826/pdf/0738drlkgmlh
 ### Operating cash flow
 
 Cash stood at A$2.11m on 30 September 2026. Operations generated A$515,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261027/pdf/075v36727q0ktw.pdf) . Check customer receipts and working capital movements before treating that inflow as recurring.
-[EYE company profile →](https://asxbiotech.com/companies/eye/)
+[EYE company profile →](https://asxbiotech.com.au/companies/eye/)

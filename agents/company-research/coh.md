@@ -1,8 +1,8 @@
 # COH · Is cochlear implant growth coming from new users or upgrades?
 
-Canonical source: https://asxbiotech.com/company-research/coh/
+Canonical source: https://asxbiotech.com.au/company-research/coh/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## COH · Is cochlear implant growth coming from new users or upgrades?
 
@@ -25,4 +25,4 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250815/pdf/06mwwc8bndj7
 ### Operating cash flow
 
 Cash stood at [A$187.70m](https://stockanalysis.com/quote/asx/COH/financials/balance-sheet/) on 30 June 2026. Operations generated A$368.00m in the [year to that date](https://stockanalysis.com/quote/asx/COH/financials/cash-flow-statement/) . Check customer receipts and working capital movements before treating that inflow as recurring.
-[COH company profile →](https://asxbiotech.com/companies/coh/)
+[COH company profile →](https://asxbiotech.com.au/companies/coh/)

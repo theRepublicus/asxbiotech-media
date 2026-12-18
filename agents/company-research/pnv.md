@@ -1,8 +1,8 @@
 # PNV · Could UK registration broaden the NovoSorb business?
 
-Canonical source: https://asxbiotech.com/company-research/pnv/
+Canonical source: https://asxbiotech.com.au/company-research/pnv/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## PNV · Could UK registration broaden the NovoSorb business?
 
@@ -25,4 +25,4 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250825/pdf/06n91qdgw564
 ### Operating cash flow
 
 Cash stood at [A$35.42m](https://stockanalysis.com/quote/asx/PNV/financials/balance-sheet/) on 30 June 2026. Operations generated A$23.11m in the [year to that date](https://stockanalysis.com/quote/asx/PNV/financials/cash-flow-statement/) . Check customer receipts and working capital movements before treating that inflow as recurring.
-[PNV company profile →](https://asxbiotech.com/companies/pnv/)
+[PNV company profile →](https://asxbiotech.com.au/companies/pnv/)

@@ -1,6 +1,6 @@
 # Australian Clinical Labs (ASX:ACL)
 
-Canonical source: https://asxbiotech.com/companies/acl/
+Canonical source: https://asxbiotech.com.au/companies/acl/
 
 ## Australian Clinical Labs
 
@@ -24,7 +24,7 @@ $3.54 – $3.60
 
 $1.83 – $3.64
 
-[Filings](https://asxbiotech.com/companies/acl/#announcements) [Catalysts](https://asxbiotech.com/companies/acl/#catalysts) [Financials](https://asxbiotech.com/companies/acl/#financials) [Dilution](https://asxbiotech.com/companies/acl/#ownership) [Company](https://asxbiotech.com/companies/acl/#company)
+[Filings](https://asxbiotech.com.au/companies/acl/#announcements) [Catalysts](https://asxbiotech.com.au/companies/acl/#catalysts) [Financials](https://asxbiotech.com.au/companies/acl/#financials) [Dilution](https://asxbiotech.com.au/companies/acl/#ownership) [Company](https://asxbiotech.com.au/companies/acl/#company)
 
 ### Share price
 
@@ -80,7 +80,7 @@ Earlier announcements
 
 ### Upcoming catalysts
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 By 31 Dec 2026 · Company milestone [Bank facility renewal or refinance](https://announcements.asx.com.au/asxpdf/20260817/pdf/072t65zr65ph87.pdf)
 
@@ -104,7 +104,7 @@ Operating cash flow was nonnegative over this period, so it cannot support a fin
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/ACL/financials/balance-sheet/?p=quarterly)
 
 Share count change -4.84%
@@ -516,6 +516,6 @@ Sarah Butler Independent Non-Executive Director [Source](https://announcements.a
 Dr Amandeep Hansra Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260702/pdf/071933kfcs06vp.pdf)
 
 Jill Watts Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20261119/pdf/076snh8zpl3l8v.pdf)
-[Analysis · How much flexibility does the next bank facility give pathology operations? →](https://asxbiotech.com/company-research/acl/)
+[Analysis · How much flexibility does the next bank facility give pathology operations? →](https://asxbiotech.com.au/company-research/acl/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/acl/posts/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/acl/posts/)

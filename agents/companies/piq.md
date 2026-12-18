@@ -1,6 +1,6 @@
 # PROTEOMICS INTERNATIONAL LABORATORIES LTD (ASX:PIQ)
 
-Canonical source: https://asxbiotech.com/companies/piq/
+Canonical source: https://asxbiotech.com.au/companies/piq/
 
 ## PROTEOMICS INTERNATIONAL LABORATORIES LTD
 
@@ -20,7 +20,7 @@ Volume
 
 $0.057 – $0.860
 
-[Filings](https://asxbiotech.com/companies/piq/#announcements) [Catalysts](https://asxbiotech.com/companies/piq/#catalysts) [Financials](https://asxbiotech.com/companies/piq/#financials) [Dilution](https://asxbiotech.com/companies/piq/#ownership) [Company](https://asxbiotech.com/companies/piq/#company)
+[Filings](https://asxbiotech.com.au/companies/piq/#announcements) [Catalysts](https://asxbiotech.com.au/companies/piq/#catalysts) [Financials](https://asxbiotech.com.au/companies/piq/#financials) [Dilution](https://asxbiotech.com.au/companies/piq/#ownership) [Company](https://asxbiotech.com.au/companies/piq/#company)
 
 ### Share price
 
@@ -76,7 +76,7 @@ Earlier announcements
 
 ### Upcoming catalysts
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 Q1 2027 · Company target [PromarkerEndo launch target](https://announcements.asx.com.au/asxpdf/20261102/pdf/0763znlcnynd0n.pdf)
 
@@ -94,7 +94,7 @@ A$1.605m
 
 [Jun 2026](https://announcements.asx.com.au/asxpdf/20260727/pdf/0722nmwc1wp6k0.pdf) $3.500m
 
-Item 8.5 reported 1.1 quarters of funding. [Compare cash runway →](https://asxbiotech.com/cash-runway/)
+Item 8.5 reported 1.1 quarters of funding. [Compare cash runway →](https://asxbiotech.com.au/cash-runway/)
 
 ### Cash runway calculator
 
@@ -106,7 +106,7 @@ Cash ÷ net quarterly operating outflow × 3. Excludes financing and other flows
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/PIQ/financials/balance-sheet/?p=quarterly)
 
 Share count change +1.02%
@@ -177,6 +177,6 @@ Mr Aaron Brinkworth Non Exec. Director [Source](https://asx.api.markitdigital.co
 Mr Paul Edward House Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/PIQ/about)
 
 Ms Vicki Robinson Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/PIQ/about)
-[Analysis · Will the PromarkerEndo launch translate into paid tests? →](https://asxbiotech.com/company-research/piq/)
+[Analysis · Will the PromarkerEndo launch translate into paid tests? →](https://asxbiotech.com.au/company-research/piq/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

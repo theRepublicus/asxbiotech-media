@@ -1,6 +1,6 @@
 # Clarity Pharmaceuticals (ASX:CU6)
 
-Canonical source: https://asxbiotech.com/companies/cu6/
+Canonical source: https://asxbiotech.com.au/companies/cu6/
 
 ## Clarity Pharmaceuticals
 
@@ -24,7 +24,7 @@ $1.89 – $2.00
 
 $1.34 – $4.26
 
-[Filings](https://asxbiotech.com/companies/cu6/#announcements) [Catalysts](https://asxbiotech.com/companies/cu6/#catalysts) [Financials](https://asxbiotech.com/companies/cu6/#financials) [Dilution](https://asxbiotech.com/companies/cu6/#ownership) [Company](https://asxbiotech.com/companies/cu6/#company)
+[Filings](https://asxbiotech.com.au/companies/cu6/#announcements) [Catalysts](https://asxbiotech.com.au/companies/cu6/#catalysts) [Financials](https://asxbiotech.com.au/companies/cu6/#financials) [Dilution](https://asxbiotech.com.au/companies/cu6/#ownership) [Company](https://asxbiotech.com.au/companies/cu6/#company)
 
 ### Share price
 
@@ -80,7 +80,7 @@ Earlier announcements
 
 ### Upcoming catalysts
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 Coming weeks from 25 Nov 2026 · Scheduled [Last CLARIFY participants complete follow-up](https://announcements.asx.com.au/asxpdf/20261125/pdf/0771408z01jdpf.pdf)
 
@@ -110,7 +110,7 @@ Cash ÷ net operating outflow × 3 months. Assumes constant spending from period
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/CU6/financials/balance-sheet/?p=quarterly)
 
 Share count change +16.02%
@@ -332,6 +332,6 @@ Dr Christopher Roberts AO Independent Non-Executive Director [Source](https://an
 Dr Thomas Ramdahl Independent Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260930/pdf/074r4rs6j4f8rf.pdf)
 
 Allison Rossiter Independent Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260930/pdf/074r4rs6j4f8rf.pdf)
-[Analysis · Which imaging study will answer the next question? →](https://asxbiotech.com/company-research/cu6/)
+[Analysis · Which imaging study will answer the next question? →](https://asxbiotech.com.au/company-research/cu6/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/cu6/posts/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/cu6/posts/)

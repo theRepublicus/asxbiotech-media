@@ -1,8 +1,8 @@
 # PKP · Does beverage production growth release or consume cash?
 
-Canonical source: https://asxbiotech.com/company-research/pkp/
+Canonical source: https://asxbiotech.com.au/company-research/pkp/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## PKP · Does beverage production growth release or consume cash?
 
@@ -25,4 +25,4 @@ Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/PKP/
 ### Operating cash flow
 
 Cash stood at A$813,000 on 30 September 2026. Operations used A$317,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261030/pdf/0762hlj6hgst6l.pdf) . That outflow was 39.0% of closing cash. The comparison excludes subsequent funding and changes in spending.
-[PKP company profile →](https://asxbiotech.com/companies/pkp/)
+[PKP company profile →](https://asxbiotech.com.au/companies/pkp/)

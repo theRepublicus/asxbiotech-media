@@ -1,8 +1,8 @@
 # FPH · How does the Karaka settlement affect cash available for investment?
 
-Canonical source: https://asxbiotech.com/company-research/fph/
+Canonical source: https://asxbiotech.com.au/company-research/fph/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## FPH · How does the Karaka settlement affect cash available for investment?
 
@@ -25,4 +25,4 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250528/pdf/06k56fclp51n
 ### Operating cash flow
 
 Cash stood at [NZ$461.10m](https://stockanalysis.com/quote/nze/FPH/financials/balance-sheet/) on 31 March 2026. Operations generated NZ$663.20m in the [year to that date](https://stockanalysis.com/quote/nze/FPH/financials/cash-flow-statement/) . Check customer receipts and working capital movements before treating that inflow as recurring.
-[FPH company profile →](https://asxbiotech.com/companies/fph/)
+[FPH company profile →](https://asxbiotech.com.au/companies/fph/)

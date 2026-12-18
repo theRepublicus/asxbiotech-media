@@ -1,8 +1,8 @@
 # NEU · How much of Neuren’s income is repeatable?
 
-Canonical source: https://asxbiotech.com/company-research/neu/
+Canonical source: https://asxbiotech.com.au/company-research/neu/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## NEU · How much of Neuren’s income is repeatable?
 
@@ -25,4 +25,4 @@ Between [2024](https://announcements.asx.com.au/asxpdf/20260227/pdf/06wvx8ph5z3c
 ### Operating cash flow
 
 Cash stood at [A$4.23m](https://stockanalysis.com/quote/asx/NEU/financials/balance-sheet/) on 31 December 2025. Operations generated A$125.42m in the [year to that date](https://stockanalysis.com/quote/asx/NEU/financials/cash-flow-statement/) . Check customer receipts and working capital movements before treating that inflow as recurring.
-[NEU company profile →](https://asxbiotech.com/companies/neu/)
+[NEU company profile →](https://asxbiotech.com.au/companies/neu/)

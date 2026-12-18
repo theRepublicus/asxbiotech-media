@@ -1,8 +1,8 @@
 # ATX · How should investors read the next Narmafotinib combination update?
 
-Canonical source: https://asxbiotech.com/company-research/atx/
+Canonical source: https://asxbiotech.com.au/company-research/atx/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## ATX · How should investors read the next Narmafotinib combination update?
 
@@ -25,4 +25,4 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250530/pdf/06k8qjbkfl11
 ### Operating cash flow
 
 Cash stood at A$20.77m on 30 September 2026. Operations used A$3.09m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261028/pdf/075w6htjhyc82y.pdf) . That outflow was 14.9% of closing cash. The comparison excludes subsequent funding and changes in spending.
-[ATX company profile →](https://asxbiotech.com/companies/atx/)
+[ATX company profile →](https://asxbiotech.com.au/companies/atx/)

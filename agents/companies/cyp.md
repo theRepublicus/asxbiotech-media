@@ -1,6 +1,6 @@
 # CYNATA THERAPEUTICS LIMITED (ASX:CYP)
 
-Canonical source: https://asxbiotech.com/companies/cyp/
+Canonical source: https://asxbiotech.com.au/companies/cyp/
 
 ## CYNATA THERAPEUTICS LIMITED
 
@@ -20,7 +20,7 @@ Volume
 
 $0.0092 – $0.401
 
-[Filings](https://asxbiotech.com/companies/cyp/#announcements) [Watch](https://asxbiotech.com/companies/cyp/#catalysts) [Financials](https://asxbiotech.com/companies/cyp/#financials) [Dilution](https://asxbiotech.com/companies/cyp/#ownership) [Company](https://asxbiotech.com/companies/cyp/#company)
+[Filings](https://asxbiotech.com.au/companies/cyp/#announcements) [Watch](https://asxbiotech.com.au/companies/cyp/#catalysts) [Financials](https://asxbiotech.com.au/companies/cyp/#financials) [Dilution](https://asxbiotech.com.au/companies/cyp/#ownership) [Company](https://asxbiotech.com.au/companies/cyp/#company)
 
 ### Share price
 
@@ -76,7 +76,7 @@ Earlier announcements
 
 ### What to watch
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 Timing unconfirmed [Outcome of the Cymerus strategic review](https://announcements.asx.com.au/asxpdf/20261027/pdf/075ts9g6hvpq55.pdf)
 Watch point from 27 Oct 2026. Check later filings for changes.
@@ -103,7 +103,7 @@ Cash ÷ net operating outflow × 3 months. Assumes constant spending from period
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/CYP/financials/balance-sheet/?p=quarterly)
 
 Share count change +7.74%
@@ -176,6 +176,6 @@ Dr Kilian Kelly Non Exec. Director [Source](https://asx.api.markitdigital.com/as
 Mr Geoffrey Pocock Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/CYP/about)
 
 Ms Janine Rolfe Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/CYP/about)
-[Analysis · What would a Cymerus deal leave with shareholders? →](https://asxbiotech.com/company-research/cyp/)
+[Analysis · What would a Cymerus deal leave with shareholders? →](https://asxbiotech.com.au/company-research/cyp/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

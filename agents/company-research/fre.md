@@ -1,8 +1,8 @@
 # FRE · How much of Nasodine spending can product receipts cover?
 
-Canonical source: https://asxbiotech.com/company-research/fre/
+Canonical source: https://asxbiotech.com.au/company-research/fre/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## FRE · How much of Nasodine spending can product receipts cover?
 
@@ -25,4 +25,4 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250829/pdf/06nlmflx6k5j
 ### What moved the cash balance?
 
 Cash stood at A$875,000 on 30 September 2026. Operations used A$398,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261023/pdf/075p0450brclhj.pdf) . Compared with [30 June 2026](https://announcements.asx.com.au/asxpdf/20260727/pdf/0722l771z698ft.pdf) , cash fell by A$447,000. That left A$49,000 less cash than operating flows alone explain. Check investing, financing and exchange movements in the cash flow statement.
-[FRE company profile →](https://asxbiotech.com/companies/fre/)
+[FRE company profile →](https://asxbiotech.com.au/companies/fre/)

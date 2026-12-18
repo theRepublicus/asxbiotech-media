@@ -1,6 +1,6 @@
 # LTR Pharma (ASX:LTP)
 
-Canonical source: https://asxbiotech.com/companies/ltp/
+Canonical source: https://asxbiotech.com.au/companies/ltp/
 
 ## LTR Pharma
 
@@ -24,7 +24,7 @@ $0.310 – $0.330
 
 $0.275 – $0.750
 
-[Filings](https://asxbiotech.com/companies/ltp/#announcements) [Catalysts](https://asxbiotech.com/companies/ltp/#catalysts) [Financials](https://asxbiotech.com/companies/ltp/#financials) [Dilution](https://asxbiotech.com/companies/ltp/#ownership) [Company](https://asxbiotech.com/companies/ltp/#company)
+[Filings](https://asxbiotech.com.au/companies/ltp/#announcements) [Catalysts](https://asxbiotech.com.au/companies/ltp/#catalysts) [Financials](https://asxbiotech.com.au/companies/ltp/#financials) [Dilution](https://asxbiotech.com.au/companies/ltp/#ownership) [Company](https://asxbiotech.com.au/companies/ltp/#company)
 
 ### Share price
 
@@ -80,7 +80,7 @@ Earlier announcements
 
 ### Upcoming catalysts
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 Q1 2027, subject to FDA scheduling · Company guidance [FDA meeting on the SPONTAN Phase III design and 505(b)(2) pathway](https://announcements.asx.com.au/asxpdf/20261211/pdf/077qp2pvqcktjw.pdf)
 
@@ -110,7 +110,7 @@ Cash ÷ net operating outflow × 3 months. Assumes constant spending from period
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/LTP/financials/balance-sheet/?p=quarterly)
 
 Share count change +0.44%
@@ -222,6 +222,6 @@ Lee Rodne Executive Chairman [Source](https://announcements.asx.com.au/asxpdf/20
 Julian Chick Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260828/pdf/073cfytv1skrt4.pdf)
 
 Maja McGuire Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260828/pdf/073cfytv1skrt4.pdf)
-[Analysis · What could change the cost of the SPONTAN Phase 3 program? →](https://asxbiotech.com/company-research/ltp/)
+[Analysis · What could change the cost of the SPONTAN Phase 3 program? →](https://asxbiotech.com.au/company-research/ltp/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/ltp/posts/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/ltp/posts/)

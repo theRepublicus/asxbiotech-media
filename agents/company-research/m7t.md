@@ -1,8 +1,8 @@
 # M7T · How quickly do Flamingo customers begin paying for modules?
 
-Canonical source: https://asxbiotech.com/company-research/m7t/
+Canonical source: https://asxbiotech.com.au/company-research/m7t/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## M7T · How quickly do Flamingo customers begin paying for modules?
 
@@ -25,4 +25,4 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250827/pdf/06ndcv3y0hzw
 ### Operating cash flow
 
 Cash stood at A$19.32m on 30 September 2026. Operations generated A$344,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261026/pdf/075rqt2nbjc110.pdf) . Check customer receipts and working capital movements before treating that inflow as recurring.
-[M7T company profile →](https://asxbiotech.com/companies/m7t/)
+[M7T company profile →](https://asxbiotech.com.au/companies/m7t/)

@@ -1,6 +1,6 @@
 # Echo IQ (ASX:EIQ)
 
-Canonical source: https://asxbiotech.com/companies/eiq/
+Canonical source: https://asxbiotech.com.au/companies/eiq/
 
 ## Echo IQ
 
@@ -24,7 +24,7 @@ $0.375 – $0.447
 
 $0.240 – $1.88
 
-[Filings](https://asxbiotech.com/companies/eiq/#announcements) [Catalysts](https://asxbiotech.com/companies/eiq/#catalysts) [Financials](https://asxbiotech.com/companies/eiq/#financials) [Dilution](https://asxbiotech.com/companies/eiq/#ownership) [Company](https://asxbiotech.com/companies/eiq/#company)
+[Filings](https://asxbiotech.com.au/companies/eiq/#announcements) [Catalysts](https://asxbiotech.com.au/companies/eiq/#catalysts) [Financials](https://asxbiotech.com.au/companies/eiq/#financials) [Dilution](https://asxbiotech.com.au/companies/eiq/#ownership) [Company](https://asxbiotech.com.au/companies/eiq/#company)
 
 ### Share price
 
@@ -80,7 +80,7 @@ Earlier announcements
 
 ### Upcoming catalysts
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 2027 · Company guidance [US health outcomes study commences](https://announcements.asx.com.au/asxpdf/20261117/pdf/076pm3hfd64dgd.pdf)
 
@@ -100,7 +100,7 @@ A$5.876m
 
 [Mar 2026](https://announcements.asx.com.au/asxpdf/20260430/pdf/06z0tbqyq3cjhn.pdf) $11.140m
 
-Item 8.5 reported 18.3 quarters of funding. [Compare cash runway →](https://asxbiotech.com/cash-runway/)
+Item 8.5 reported 18.3 quarters of funding. [Compare cash runway →](https://asxbiotech.com.au/cash-runway/)
 
 ### Cash runway calculator
 
@@ -112,7 +112,7 @@ Cash ÷ net quarterly operating outflow × 3. Excludes financing and other flows
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/EIQ/financials/balance-sheet/?p=quarterly)
 
 Share count change +2.43%
@@ -248,6 +248,6 @@ Stephen Picton Non-Executive Director [Source](https://announcements.asx.com.au/
 Kenneth Nelson Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260828/pdf/073dq389ky31nj.pdf)
 
 Scott Wilkin Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260901/pdf/073k9n4dtptk51.pdf)
-[Analysis · Will EchoSolv change care after a positive scan? →](https://asxbiotech.com/company-research/eiq/)
+[Analysis · Will EchoSolv change care after a positive scan? →](https://asxbiotech.com.au/company-research/eiq/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/eiq/posts/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/eiq/posts/)

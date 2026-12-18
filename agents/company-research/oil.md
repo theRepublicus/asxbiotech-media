@@ -1,8 +1,8 @@
 # OIL · What can InVue reference sites establish before launch?
 
-Canonical source: https://asxbiotech.com/company-research/oil/
+Canonical source: https://asxbiotech.com.au/company-research/oil/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## OIL · What can InVue reference sites establish before launch?
 
@@ -25,4 +25,4 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250829/pdf/06nlj3zg4lc7
 ### Operating cash flow
 
 Cash stood at A$11.09m on 30 September 2026. Operations used A$3.18m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760jjpzy5n036.pdf) . That outflow was 28.7% of closing cash. The comparison excludes subsequent funding and changes in spending.
-[OIL company profile →](https://asxbiotech.com/companies/oil/)
+[OIL company profile →](https://asxbiotech.com.au/companies/oil/)

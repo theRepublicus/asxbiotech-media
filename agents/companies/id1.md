@@ -1,6 +1,6 @@
 # Identifai Genetics (ASX:ID1)
 
-Canonical source: https://asxbiotech.com/companies/id1/
+Canonical source: https://asxbiotech.com.au/companies/id1/
 
 ## Identifai Genetics
 
@@ -20,7 +20,7 @@ Day range
 
 $0.410 – $0.410
 
-[Filings](https://asxbiotech.com/companies/id1/#announcements) [Catalysts](https://asxbiotech.com/companies/id1/#catalysts) [Financials](https://asxbiotech.com/companies/id1/#financials) [Dilution](https://asxbiotech.com/companies/id1/#ownership) [Company](https://asxbiotech.com/companies/id1/#company)
+[Filings](https://asxbiotech.com.au/companies/id1/#announcements) [Catalysts](https://asxbiotech.com.au/companies/id1/#catalysts) [Financials](https://asxbiotech.com.au/companies/id1/#financials) [Dilution](https://asxbiotech.com.au/companies/id1/#ownership) [Company](https://asxbiotech.com.au/companies/id1/#company)
 
 ### Share price
 
@@ -52,7 +52,7 @@ Shares on issue
 
 ### Upcoming catalysts
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 Q3 to Q4 2027 · Company guidance [Sample collection for the US clinical validation study](https://announcements.asx.com.au/asxpdf/20261009/pdf/0754kdq8v160wg.pdf)
 
@@ -80,7 +80,7 @@ Cash ÷ net operating outflow × 12 months. Assumes constant spending from perio
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 191,979,023 shares · 6 Oct 2026. A second comparable count is needed to calculate dilution.
 [Share count source](https://announcements.asx.com.au/asxpdf/20261009/pdf/0754l570pfbr5b.pdf)
 
@@ -148,6 +148,6 @@ Kobi Caspi Non-Executive Director [Source](https://announcements.asx.com.au/asxp
 Ata Gokyildirim Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20261013/pdf/0758cq31kq15jw.pdf)
 
 Damian Black Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20261211/pdf/077qvw6grn4j9y.pdf)
-[Analysis · What makes a Windrose validation sample useful? →](https://asxbiotech.com/company-research/id1/)
+[Analysis · What makes a Windrose validation sample useful? →](https://asxbiotech.com.au/company-research/id1/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/id1/posts/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/id1/posts/)

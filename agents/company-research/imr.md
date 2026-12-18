@@ -1,8 +1,8 @@
 # IMR · What remains after the final VISABL-AFL submission module?
 
-Canonical source: https://asxbiotech.com/company-research/imr/
+Canonical source: https://asxbiotech.com.au/company-research/imr/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## IMR · What remains after the final VISABL-AFL submission module?
 
@@ -25,4 +25,4 @@ Between [2024](https://announcements.asx.com.au/asxpdf/20250227/pdf/06g0cmz7329v
 ### Operating cash flow
 
 Cash stood at [US$19.50m](https://stockanalysis.com/quote/asx/IMR/financials/balance-sheet/) on 31 December 2025. Operations used US$19.08m in the [year to that date](https://stockanalysis.com/quote/asx/IMR/financials/cash-flow-statement/) . That outflow was 97.8% of closing cash. The comparison excludes subsequent funding and changes in spending.
-[IMR company profile →](https://asxbiotech.com/companies/imr/)
+[IMR company profile →](https://asxbiotech.com.au/companies/imr/)

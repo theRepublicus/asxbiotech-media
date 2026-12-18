@@ -1,8 +1,8 @@
 # IDT · Could contract manufacturing hit revenue guidance but miss earnings?
 
-Canonical source: https://asxbiotech.com/company-research/idt/
+Canonical source: https://asxbiotech.com.au/company-research/idt/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## IDT · Could contract manufacturing hit revenue guidance but miss earnings?
 
@@ -25,4 +25,4 @@ Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/IDT/
 ### Operating cash flow
 
 Cash stood at [A$2.52m](https://stockanalysis.com/quote/asx/IDT/financials/balance-sheet/) on 30 June 2026. Operations generated A$1.07m in the [year to that date](https://stockanalysis.com/quote/asx/IDT/financials/cash-flow-statement/) . Check customer receipts and working capital movements before treating that inflow as recurring.
-[IDT company profile →](https://asxbiotech.com/companies/idt/)
+[IDT company profile →](https://asxbiotech.com.au/companies/idt/)

@@ -1,8 +1,8 @@
 # PER · What can the Stanford study tell us about HMBD-002?
 
-Canonical source: https://asxbiotech.com/company-research/per/
+Canonical source: https://asxbiotech.com.au/company-research/per/
 
-[Companies](https://asxbiotech.com/companies/) / Company analysis
+[Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
 ## PER · What can the Stanford study tell us about HMBD-002?
 
@@ -25,4 +25,4 @@ Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/PER/
 ### Operating cash flow
 
 Cash stood at A$4.88m on 30 September 2026. Operations used A$572,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261020/pdf/075jqjk0ywhgws.pdf) . That outflow was 11.7% of closing cash. The comparison excludes subsequent funding and changes in spending.
-Historical cash figures. Check more recent filings before assessing current liquidity. [PER company profile →](https://asxbiotech.com/companies/per/)
+Historical cash figures. Check more recent filings before assessing current liquidity. [PER company profile →](https://asxbiotech.com.au/companies/per/)

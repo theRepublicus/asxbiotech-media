@@ -1,6 +1,6 @@
 # BlinkLab (ASX:BB1)
 
-Canonical source: https://asxbiotech.com/companies/bb1/
+Canonical source: https://asxbiotech.com.au/companies/bb1/
 
 ## BlinkLab
 
@@ -24,7 +24,7 @@ $0.490 – $0.525
 
 $0.470 – $1.07
 
-[Filings](https://asxbiotech.com/companies/bb1/#announcements) [Catalysts](https://asxbiotech.com/companies/bb1/#catalysts) [Financials](https://asxbiotech.com/companies/bb1/#financials) [Dilution](https://asxbiotech.com/companies/bb1/#ownership) [Company](https://asxbiotech.com/companies/bb1/#company)
+[Filings](https://asxbiotech.com.au/companies/bb1/#announcements) [Catalysts](https://asxbiotech.com.au/companies/bb1/#catalysts) [Financials](https://asxbiotech.com.au/companies/bb1/#financials) [Dilution](https://asxbiotech.com.au/companies/bb1/#ownership) [Company](https://asxbiotech.com.au/companies/bb1/#company)
 
 ### Share price
 
@@ -80,7 +80,7 @@ Earlier announcements
 
 ### Upcoming catalysts
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 Q1 CY2027 · Company guidance [Dx 1 510(k) submission to the FDA](https://announcements.asx.com.au/asxpdf/20261029/pdf/075ycfz7bb7wdw.pdf)
 
@@ -104,7 +104,7 @@ A$1.802m
 
 [Mar 2026](https://announcements.asx.com.au/asxpdf/20260430/pdf/06z17hlkcr6xy9.pdf) $4.319m
 
-Item 8.5 reported 9.0 quarters of funding. [Compare cash runway →](https://asxbiotech.com/cash-runway/)
+Item 8.5 reported 9.0 quarters of funding. [Compare cash runway →](https://asxbiotech.com.au/cash-runway/)
 
 ### Cash runway calculator
 
@@ -116,7 +116,7 @@ Cash ÷ net quarterly operating outflow × 3. Excludes financing and other flows
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/BB1/financials/balance-sheet/?p=quarterly)
 
 Share count change +22.95%
@@ -232,6 +232,6 @@ Dr Henk-Jan Boele Co-founder, Chief Executive Officer and Managing Director [Sou
 Dr Anton Uvarov Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260911/pdf/074038fdlq9z5y.pdf)
 
 Dr Raphael Bernier Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260908/pdf/073vffcq4pg3g6.pdf)
-[Analysis · What evidence will support the BlinkLab Dx 1 submission? →](https://asxbiotech.com/company-research/bb1/)
+[Analysis · What evidence will support the BlinkLab Dx 1 submission? →](https://asxbiotech.com.au/company-research/bb1/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/bb1/posts/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/bb1/posts/)

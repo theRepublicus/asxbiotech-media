@@ -1,6 +1,6 @@
 # Integral Diagnostics (ASX:IDX)
 
-Canonical source: https://asxbiotech.com/companies/idx/
+Canonical source: https://asxbiotech.com.au/companies/idx/
 
 ## Integral Diagnostics
 
@@ -24,7 +24,7 @@ $1.69 – $1.74
 
 $1.61 – $2.71
 
-[Filings](https://asxbiotech.com/companies/idx/#announcements) [Catalysts](https://asxbiotech.com/companies/idx/#catalysts) [Financials](https://asxbiotech.com/companies/idx/#financials) [Dilution](https://asxbiotech.com/companies/idx/#ownership) [Company](https://asxbiotech.com/companies/idx/#company)
+[Filings](https://asxbiotech.com.au/companies/idx/#announcements) [Catalysts](https://asxbiotech.com.au/companies/idx/#catalysts) [Financials](https://asxbiotech.com.au/companies/idx/#financials) [Dilution](https://asxbiotech.com.au/companies/idx/#ownership) [Company](https://asxbiotech.com.au/companies/idx/#company)
 
 ### Share price
 
@@ -80,7 +80,7 @@ Earlier announcements
 
 ### Upcoming catalysts
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 February 2027 company timetable · Company milestone [1H FY27 result, with cost initiatives quantified](https://announcements.asx.com.au/asxpdf/20261029/pdf/075yl8p42r9m41.pdf)
 
@@ -104,7 +104,7 @@ Operating cash flow was nonnegative over this period, so it cannot support a fin
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/IDX/financials/balance-sheet/?p=quarterly)
 
 Share count change +0.07%
@@ -234,6 +234,6 @@ Laura McBain Non-Executive Director [Source](https://announcements.asx.com.au/as
 Dr Kevin Shaw Non-Executive Director (ex Capitol Health director) [Source](https://announcements.asx.com.au/asxpdf/20260825/pdf/0735l08x9hs91r.pdf)
 
 Dr Manish Mittal Non-Executive Radiologist Director [Source](https://announcements.asx.com.au/asxpdf/20260825/pdf/0735l08x9hs91r.pdf)
-[Analysis · How much of the imaging cost program reaches cash flow? →](https://asxbiotech.com/company-research/idx/)
+[Analysis · How much of the imaging cost program reaches cash flow? →](https://asxbiotech.com.au/company-research/idx/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/idx/posts/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/idx/posts/)

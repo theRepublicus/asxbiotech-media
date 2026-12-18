@@ -1,6 +1,6 @@
 # ALGORAE PHARMACEUTICALS LIMITED (ASX:1AI)
 
-Canonical source: https://asxbiotech.com/companies/1ai/
+Canonical source: https://asxbiotech.com.au/companies/1ai/
 
 ## ALGORAE PHARMACEUTICALS LIMITED
 
@@ -20,7 +20,7 @@ Volume
 
 $0.0080 – $0.024
 
-[Filings](https://asxbiotech.com/companies/1ai/#announcements) [Catalysts](https://asxbiotech.com/companies/1ai/#catalysts) [Financials](https://asxbiotech.com/companies/1ai/#financials) [Dilution](https://asxbiotech.com/companies/1ai/#ownership) [Company](https://asxbiotech.com/companies/1ai/#company)
+[Filings](https://asxbiotech.com.au/companies/1ai/#announcements) [Catalysts](https://asxbiotech.com.au/companies/1ai/#catalysts) [Financials](https://asxbiotech.com.au/companies/1ai/#financials) [Dilution](https://asxbiotech.com.au/companies/1ai/#ownership) [Company](https://asxbiotech.com.au/companies/1ai/#company)
 
 ### Share price
 
@@ -76,7 +76,7 @@ Earlier announcements
 
 ### Upcoming catalysts
 
-[Calendar →](https://asxbiotech.com/clinical-calendar/)
+[Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 2027 · Company target [GapWatch forecast publication](https://announcements.asx.com.au/asxpdf/20261207/pdf/077jqlb3g1y379.pdf)
 
@@ -102,7 +102,7 @@ Cash ÷ net operating outflow × 3 months. Assumes constant spending from period
 
 ### Share dilution
 
-[Compare share inflation →](https://asxbiotech.com/share-inflation/)
+[Compare share inflation →](https://asxbiotech.com.au/share-inflation/)
 Period-end common shares through 30 Jun 2026 · [Share count source](https://stockanalysis.com/quote/asx/1AI/financials/balance-sheet/?p=quarterly)
 
 Share count change +20.04%
@@ -178,6 +178,6 @@ Mr David Hainsworth Executive Chair [Source](https://asx.api.markitdigital.com/a
 Mr David Gulland Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/1AI/about)
 
 Mr Troy Valentine Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/1AI/about)
-[Analysis · How useful are GapWatch shortage forecasts? →](https://asxbiotech.com/company-research/1ai/)
+[Analysis · How useful are GapWatch shortage forecasts? →](https://asxbiotech.com.au/company-research/1ai/)
 
-[All companies →](https://asxbiotech.com/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)
+[All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)
