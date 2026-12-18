@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com/companies/zld/
 
 ASX · ZLD / Cannabinoids
 
-A$0.500 +0.00% Close · 16 Dec 2026
+A$0.500 +0.00% Close · 17 Dec 2026
 
 Market cap
 

@@ -10,7 +10,7 @@ A$0.755 +2.72% Close · 18 Dec 2026
 
 Market cap
 
-A$205.70m
+A$206.00m
 
 Volume
 
@@ -46,7 +46,7 @@ A$0.740
 
 Shares on issue
 
-272.39m
+272.87m
 
 ### Announcements
 

@@ -46,7 +46,7 @@ A$0.038
 
 Shares on issue
 
-1,158.64m
+1,159.39m
 
 ### Announcements
 
