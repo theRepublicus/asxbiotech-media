@@ -1,7 +1,7 @@
 {
   "ticker": "SHL",
   "company": "Sonic Healthcare",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261209/pdf/077mv17bvjnc81.pdf",
@@ -166,6 +166,25 @@
       "citedBy": [
         "https://asxbiotech.com.au/companies/shl/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20240801/pdf/0666j5hgf8sdmb.pdf",
+      "asxPathDate": "2024-08-01",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "SHL",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240801/pdf/0666j5hgf8sdmb.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-08-01",
+      "summary": "Debt notes · EUR gross €400,000,000 Price not captured",
+      "detail": "Priced in the US private placement market. Closing remained subject to diligence and documentation."
     }
   ]
 }

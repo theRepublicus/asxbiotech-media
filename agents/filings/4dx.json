@@ -1,7 +1,7 @@
 {
   "ticker": "4DX",
   "company": "4DMedical",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261127/pdf/0775tngy9dwcdl.pdf",
@@ -140,6 +140,13 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20260327/pdf/06xw717qc23v90.pdf",
+      "asxPathDate": "2026-03-27",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20260130/pdf/06vsdtqhj3mf2w.pdf",
       "asxPathDate": "2026-01-30",
       "citedBy": [
@@ -151,6 +158,27 @@
       "asxPathDate": "2026-01-27",
       "citedBy": [
         "https://asxbiotech.com.au/companies/4dx/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260115/pdf/06v8xjd4g508sn.pdf",
+      "asxPathDate": "2026-01-15",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20251212/pdf/06t835nxkzgqpc.pdf",
+      "asxPathDate": "2025-12-12",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20251003/pdf/06q2r41sxl7lfy.pdf",
+      "asxPathDate": "2025-10-03",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
       ]
     },
     {
@@ -176,11 +204,104 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20250325/pdf/06gz6zhh3qfhfb.pdf",
+      "asxPathDate": "2025-03-25",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250221/pdf/06fs6h47sp6n91.pdf",
+      "asxPathDate": "2025-02-21",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20240830/pdf/06798crhv1tf24.pdf",
       "asxPathDate": "2024-08-30",
       "citedBy": [
         "https://asxbiotech.com.au/companies/4dx/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20230529/pdf/05q4cx7jgzmxfq.pdf",
+      "asxPathDate": "2023-05-29",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "4DX",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260327/pdf/06xw717qc23v90.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-03-27",
+      "summary": "Placement · AUD gross A$83,000,000 A$5.9 per share",
+      "detail": "Private placement supporting European expansion."
+    },
+    {
+      "ticker": "4DX",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260115/pdf/06v8xjd4g508sn.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-01-15",
+      "summary": "Placement commitments · AUD gross A$150,000,000 A$3.8 per share",
+      "detail": "Single institutional tranche."
+    },
+    {
+      "ticker": "4DX",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20251212/pdf/06t835nxkzgqpc.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-12-12",
+      "summary": "Options underwriting · AUD gross A$30,200,000 A$1.365 per option",
+      "detail": "Underwriting agreement covering the December 4DXO expiry. The amount describes funding secured under the agreement."
+    },
+    {
+      "ticker": "4DX",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20251003/pdf/06q2r41sxl7lfy.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-10-03",
+      "summary": "Option exercises · AUD gross A$22,600,000 A$0.55 per option",
+      "detail": "4DXOA series only. Approximately 99.7% exercised."
+    },
+    {
+      "ticker": "4DX",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250325/pdf/06gz6zhh3qfhfb.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-03-25",
+      "summary": "Purchase plan · AUD gross A$8,400,000 A$0.36 per share",
+      "detail": "Applications accepted without scaling back."
+    },
+    {
+      "ticker": "4DX",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250221/pdf/06fs6h47sp6n91.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-02-21",
+      "summary": "Placement commitments · AUD gross A$5,500,000 A$0.425 per share",
+      "detail": "Excludes the subsequent purchase plan."
+    },
+    {
+      "ticker": "4DX",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230529/pdf/05q4cx7jgzmxfq.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-05-29",
+      "summary": "Purchase plan · AUD gross A$25,000,000 A$0.89 per share",
+      "detail": "Securities purchase plan only. Excludes the earlier placement."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "ticker": "NAN",
   "company": "Nanosonics",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261207/pdf/077kg38jb71t11.pdf",
@@ -73,7 +73,8 @@
       "asxPathDate": "2026-08-25",
       "citedBy": [
         "https://asxbiotech.com.au/companies/nan/",
-        "https://asxbiotech.com.au/company-research/nan/"
+        "https://asxbiotech.com.au/company-research/nan/",
+        "https://asxbiotech.com.au/capital-raises/"
       ]
     },
     {
@@ -171,7 +172,8 @@
       "url": "https://announcements.asx.com.au/asxpdf/20250826/pdf/06nb6x97kv17r5.pdf",
       "asxPathDate": "2025-08-26",
       "citedBy": [
-        "https://asxbiotech.com.au/companies/nan/"
+        "https://asxbiotech.com.au/companies/nan/",
+        "https://asxbiotech.com.au/capital-raises/"
       ]
     },
     {
@@ -283,7 +285,8 @@
       "url": "https://announcements.asx.com.au/asxpdf/20240827/pdf/0672kz723xxvz4.pdf",
       "asxPathDate": "2024-08-27",
       "citedBy": [
-        "https://asxbiotech.com.au/companies/nan/"
+        "https://asxbiotech.com.au/companies/nan/",
+        "https://asxbiotech.com.au/capital-raises/"
       ]
     },
     {
@@ -311,7 +314,8 @@
       "url": "https://announcements.asx.com.au/asxpdf/20230822/pdf/05swc0ppx6z827.pdf",
       "asxPathDate": "2023-08-22",
       "citedBy": [
-        "https://asxbiotech.com.au/companies/nan/"
+        "https://asxbiotech.com.au/companies/nan/",
+        "https://asxbiotech.com.au/capital-raises/"
       ]
     },
     {
@@ -395,7 +399,8 @@
       "url": "https://announcements.asx.com.au/asxpdf/20220823/pdf/45d46wc7crcl5n.pdf",
       "asxPathDate": "2022-08-23",
       "citedBy": [
-        "https://asxbiotech.com.au/companies/nan/"
+        "https://asxbiotech.com.au/companies/nan/",
+        "https://asxbiotech.com.au/capital-raises/"
       ]
     },
     {
@@ -411,6 +416,58 @@
       "citedBy": [
         "https://asxbiotech.com.au/companies/nan/"
       ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "NAN",
+      "kind": "annualIssuance",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20220823/pdf/45d46wc7crcl5n.pdf",
+      "pages": "67",
+      "asxPathDate": "2022-08-23",
+      "summary": "AUD · Year to 30 Jun 2022 A$316,000",
+      "detail": "Employee share plans"
+    },
+    {
+      "ticker": "NAN",
+      "kind": "annualIssuance",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230822/pdf/05swc0ppx6z827.pdf",
+      "pages": "69",
+      "asxPathDate": "2023-08-22",
+      "summary": "AUD · Year to 30 Jun 2023 A$356,000",
+      "detail": "Employee share plans"
+    },
+    {
+      "ticker": "NAN",
+      "kind": "annualIssuance",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240827/pdf/0672kz723xxvz4.pdf",
+      "pages": "73",
+      "asxPathDate": "2024-08-27",
+      "summary": "AUD · Year to 30 Jun 2024 A$334,000",
+      "detail": "Employee share plans"
+    },
+    {
+      "ticker": "NAN",
+      "kind": "annualIssuance",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250826/pdf/06nb6x97kv17r5.pdf",
+      "pages": "67",
+      "asxPathDate": "2025-08-26",
+      "summary": "AUD · Year to 30 Jun 2025 A$310,000",
+      "detail": "Employee share plans"
+    },
+    {
+      "ticker": "NAN",
+      "kind": "annualIssuance",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260825/pdf/07352fnd9n2p7s.pdf",
+      "pages": "67",
+      "asxPathDate": "2026-08-25",
+      "summary": "AUD · Year to 30 Jun 2026 A$205,000",
+      "detail": "Option exercises"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "ticker": "ADO",
   "company": "ANTEOTECH LTD",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261029/pdf/075ygxcfsq6v10.pdf",
@@ -24,6 +24,76 @@
       "citedBy": [
         "https://asxbiotech.com.au/companies/ado/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260127/pdf/06vlv69mnrhwb3.pdf",
+      "asxPathDate": "2026-01-27",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20241213/pdf/06clsy3y4m2jg5.pdf",
+      "asxPathDate": "2024-12-13",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20240514/pdf/063kf0pt2sk1rl.pdf",
+      "asxPathDate": "2024-05-14",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20230911/pdf/05tqvnvv32076s.pdf",
+      "asxPathDate": "2023-09-11",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "ADO",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260127/pdf/06vlv69mnrhwb3.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-01-27",
+      "summary": "Placement · AUD net A$3,500,000 A$0.0155 per share",
+      "detail": "AnteoTech reported proceeds after costs."
+    },
+    {
+      "ticker": "ADO",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20241213/pdf/06clsy3y4m2jg5.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-12-13",
+      "summary": "Entitlement offer · AUD gross A$810,606 A$0.02 per share",
+      "detail": "Applications at close, excluding any later shortfall funding."
+    },
+    {
+      "ticker": "ADO",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240514/pdf/063kf0pt2sk1rl.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-05-14",
+      "summary": "Purchase plan · AUD gross A$1,400,000 A$0.025 per share",
+      "detail": "Approximate purchase plan proceeds."
+    },
+    {
+      "ticker": "ADO",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230911/pdf/05tqvnvv32076s.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-09-11",
+      "summary": "Purchase plan · AUD gross A$700,000 A$0.032 per share",
+      "detail": "Approximate subscriptions including director participation."
     }
   ]
 }

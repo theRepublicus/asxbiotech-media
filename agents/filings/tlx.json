@@ -1,7 +1,7 @@
 {
   "ticker": "TLX",
   "company": "Telix Pharmaceuticals",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261216/pdf/077wpd58skt1m5.pdf",
@@ -279,10 +279,24 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20250416/pdf/06hsgtd2cxcwxw.pdf",
+      "asxPathDate": "2025-04-16",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20250402/pdf/06h9glskylyg4k.pdf",
       "asxPathDate": "2025-04-02",
       "citedBy": [
         "https://asxbiotech.com.au/companies/tlx/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20221107/pdf/45h9559xxh5gqt.pdf",
+      "asxPathDate": "2022-11-07",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
       ]
     },
     {
@@ -319,6 +333,28 @@
       "citedBy": [
         "https://asxbiotech.com.au/companies/tlx/"
       ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "TLX",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250416/pdf/06hsgtd2cxcwxw.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-04-16",
+      "summary": "TLX101 · Phase II IPAX-Linz Recurrent glioma safety",
+      "detail": "Telix reported no serious adverse events in the preliminary analysis of TLX101 with external beam radiation. Limit · The combination and preliminary follow-up limit conclusions about the drug alone."
+    },
+    {
+      "ticker": "TLX",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20221107/pdf/45h9559xxh5gqt.pdf",
+      "pages": "1",
+      "asxPathDate": "2022-11-07",
+      "summary": "ZIRCON phase 3 Kidney cancer imaging",
+      "detail": "The study reported 86% sensitivity and 87% specificity, meeting both co-primary endpoints. Limit · Diagnostic accuracy does not measure treatment outcomes."
     }
   ]
 }

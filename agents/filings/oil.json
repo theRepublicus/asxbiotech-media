@@ -1,7 +1,7 @@
 {
   "ticker": "OIL",
   "company": "Optiscan Imaging",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261215/pdf/077vq08z1jg96b.pdf",
@@ -141,6 +141,13 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20250923/pdf/06pk78fwm0q0pr.pdf",
+      "asxPathDate": "2025-09-23",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20250829/pdf/06nlj3zg4lc7k6.pdf",
       "asxPathDate": "2025-08-29",
       "citedBy": [
@@ -175,6 +182,18 @@
       "citedBy": [
         "https://asxbiotech.com.au/companies/oil/"
       ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "OIL",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250923/pdf/06pk78fwm0q0pr.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-09-23",
+      "summary": "Entitlement offer · AUD gross A$17,751,045.47 Price not captured",
+      "detail": "Final reported issue including underwriting."
     }
   ]
 }

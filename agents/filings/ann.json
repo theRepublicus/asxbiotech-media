@@ -1,7 +1,7 @@
 {
   "ticker": "ANN",
   "company": "Ansell",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261210/pdf/077pm95xq5qv3h.pdf",
@@ -222,6 +222,25 @@
       "citedBy": [
         "https://asxbiotech.com.au/companies/ann/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20240409/pdf/062b7hld343jt5.pdf",
+      "asxPathDate": "2024-04-09",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "ANN",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240409/pdf/062b7hld343jt5.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-04-09",
+      "summary": "Placement · AUD gross A$400,000,000 A$22.45 per share",
+      "detail": "Institutional placement supporting the acquisition. Excludes the purchase plan."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "ticker": "NYR",
   "company": "Nyrada",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261217/pdf/077y82lnk4c0c7.pdf",
@@ -40,6 +40,13 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20261028/pdf/075wbb3r9czn8y.pdf",
+      "asxPathDate": "2026-10-28",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20261019/pdf/075gw9hvywcy92.pdf",
       "asxPathDate": "2026-10-19",
       "citedBy": [
@@ -73,7 +80,8 @@
       "url": "https://announcements.asx.com.au/asxpdf/20260921/pdf/0749r6h0rww3kw.pdf",
       "asxPathDate": "2026-09-21",
       "citedBy": [
-        "https://asxbiotech.com.au/companies/nyr/"
+        "https://asxbiotech.com.au/companies/nyr/",
+        "https://asxbiotech.com.au/capital-raises/"
       ]
     },
     {
@@ -170,11 +178,84 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20250804/pdf/06mhc062yd5w04.pdf",
+      "asxPathDate": "2025-08-04",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20241028/pdf/069mv9kzt06fbb.pdf",
+      "asxPathDate": "2024-10-28",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20240822/pdf/066xyqrjllps9z.pdf",
       "asxPathDate": "2024-08-22",
       "citedBy": [
         "https://asxbiotech.com.au/companies/nyr/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20240306/pdf/0616dxgn4hhynb.pdf",
+      "asxPathDate": "2024-03-06",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "NYR",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20261028/pdf/075wbb3r9czn8y.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-10-28",
+      "summary": "Purchase plan · AUD gross A$730,000 A$0.62 per CDI",
+      "detail": "Purchase plan for CDI holders."
+    },
+    {
+      "ticker": "NYR",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260921/pdf/0749r6h0rww3kw.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-09-21",
+      "summary": "Conditional placement · AUD gross A$12,000,000 A$0.62 per CDI",
+      "detail": "15.1% below the last trade. The amount includes A$5.125m from directors subject to holder approval. Excludes the purchase plan."
+    },
+    {
+      "ticker": "NYR",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250804/pdf/06mhc062yd5w04.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-08-04",
+      "summary": "Placement · AUD gross A$8,250,000 A$0.3 per CDI",
+      "detail": "Issue of 27.5 million CDIs."
+    },
+    {
+      "ticker": "NYR",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20241028/pdf/069mv9kzt06fbb.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-10-28",
+      "summary": "Conditional placement · AUD gross A$3,360,000 A$0.12 per CDI",
+      "detail": "Includes conditional director participation."
+    },
+    {
+      "ticker": "NYR",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240306/pdf/0616dxgn4hhynb.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-03-06",
+      "summary": "Placement · AUD gross A$1,755,000 A$0.075 per CDI",
+      "detail": "Excludes a further A$210,000 director subscription subject to approval."
     }
   ]
 }

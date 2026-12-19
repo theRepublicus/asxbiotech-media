@@ -1,7 +1,7 @@
 {
   "ticker": "IMU",
   "company": "IMUGENE LIMITED",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261214/pdf/077tbmb2g8jnnx.pdf",
@@ -28,11 +28,166 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20260707/pdf/071g7jy70pgt90.pdf",
+      "asxPathDate": "2026-07-07",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20260430/pdf/06z24j1qtjxj31.pdf",
       "asxPathDate": "2026-04-30",
       "citedBy": [
         "https://asxbiotech.com.au/companies/imu/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260423/pdf/06ysjjk8fjghs4.pdf",
+      "asxPathDate": "2026-04-23",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260311/pdf/06x9h7rlh0ftgd.pdf",
+      "asxPathDate": "2026-03-11",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20251201/pdf/06srm7b843d55h.pdf",
+      "asxPathDate": "2025-12-01",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20251029/pdf/06r6v8tyq3hfzn.pdf",
+      "asxPathDate": "2025-10-29",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250828/pdf/06nhwv15n0j1x0.pdf",
+      "asxPathDate": "2025-08-28",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250716/pdf/06lv9l77343kcy.pdf",
+      "asxPathDate": "2025-07-16",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20230925/pdf/05v7ph8q78x1mq.pdf",
+      "asxPathDate": "2023-09-25",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20220627/pdf/45b86j72v78v50.pdf",
+      "asxPathDate": "2022-06-27",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "IMU",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260707/pdf/071g7jy70pgt90.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-07-07",
+      "summary": "Placement · AUD gross A$11,120,000 A$0.095 per share",
+      "detail": "Approximate placement proceeds before costs."
+    },
+    {
+      "ticker": "IMU",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260423/pdf/06ysjjk8fjghs4.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-04-23",
+      "summary": "Purchase plan · AUD gross A$2,180,000 A$0.145 per share",
+      "detail": "Final purchase plan amount at the revised issue price."
+    },
+    {
+      "ticker": "IMU",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260311/pdf/06x9h7rlh0ftgd.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-03-11",
+      "summary": "Placement commitments · AUD gross A$12,000,000 A$0.18 per share",
+      "detail": "Placement component of the proposed A$20m round."
+    },
+    {
+      "ticker": "IMU",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250828/pdf/06nhwv15n0j1x0.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-08-28",
+      "summary": "Purchase plan · AUD gross A$2,420,000 A$0.33 per share",
+      "detail": "Final purchase plan allotment, separate from the placement."
+    },
+    {
+      "ticker": "IMU",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250716/pdf/06lv9l77343kcy.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-07-16",
+      "summary": "Placement commitments · AUD gross A$22,500,000 A$0.33 per share",
+      "detail": "Excludes the purchase plan."
+    },
+    {
+      "ticker": "IMU",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230925/pdf/05v7ph8q78x1mq.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-09-25",
+      "summary": "Purchase plan · AUD gross A$18,200,000 A$0.056 per share",
+      "detail": "Purchase plan proceeds excluding any future option exercise."
+    },
+    {
+      "ticker": "IMU",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20251201/pdf/06srm7b843d55h.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-12-01",
+      "summary": "Azer-cel · Phase Ib Lymphoma after CAR T therapy",
+      "detail": "Imugene reported an 82% overall response rate with seven complete and seven partial responses. Limit · This update covers relapsed patients. The separate CAR T-naïve cohort has a different denominator."
+    },
+    {
+      "ticker": "IMU",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20251029/pdf/06r6v8tyq3hfzn.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-10-29",
+      "summary": "Azer-cel · Phase Ib CAR T-naïve lymphoma",
+      "detail": "Five responses were reported among six patients, with the sixth result still pending. Limit · The small preliminary cohort limits comparisons with previously treated patients."
+    },
+    {
+      "ticker": "IMU",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20220627/pdf/45b86j72v78v50.pdf",
+      "pages": "1",
+      "asxPathDate": "2022-06-27",
+      "summary": "HER-Vaxx phase 2 Advanced gastric cancer survival",
+      "detail": "The final overall survival hazard ratio was 0.585 for HER-Vaxx plus chemotherapy versus chemotherapy alone. Limit · The reported interval of 0.368 to 0.930 uses 80% confidence."
     }
   ]
 }

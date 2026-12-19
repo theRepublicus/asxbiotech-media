@@ -1,7 +1,7 @@
 {
   "ticker": "ENP",
   "company": "ENTROPY NEURODYNAMICS LIMITED",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261210/pdf/077pdy76y15l1c.pdf",
@@ -20,11 +20,47 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20261019/pdf/075gnrf8v54y22.pdf",
+      "asxPathDate": "2026-10-19",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20260722/pdf/071y077yhb32gr.pdf",
       "asxPathDate": "2026-07-22",
       "citedBy": [
         "https://asxbiotech.com.au/companies/enp/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260113/pdf/06v6b0wkbmr6df.pdf",
+      "asxPathDate": "2026-01-13",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "ENP",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20261019/pdf/075gnrf8v54y22.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-10-19",
+      "summary": "TRP-8803 · Binge eating disorder Tolerability",
+      "detail": "Entropy reported no serious adverse events or treatment discontinuations across 12 dosing sessions in six patients. Limit · Repeat sessions in the same participants limit the safety sample."
+    },
+    {
+      "ticker": "ENP",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260113/pdf/06v6b0wkbmr6df.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-01-13",
+      "summary": "TRP-8802 · Phase IIa Binge eating episodes",
+      "detail": "Entropy reported an 80% reduction in binge eating episodes across study patients. Limit · The reported change alone cannot establish how much improvement was attributable to oral psilocybin."
     }
   ]
 }

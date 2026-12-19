@@ -1,7 +1,7 @@
 {
   "ticker": "IMC",
   "company": "Immuron",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261211/pdf/077qtvt6684l2d.pdf",
@@ -23,7 +23,8 @@
       "asxPathDate": "2026-10-13",
       "citedBy": [
         "https://asxbiotech.com.au/companies/imc/",
-        "https://asxbiotech.com.au/company-research/imc/"
+        "https://asxbiotech.com.au/company-research/imc/",
+        "https://asxbiotech.com.au/clinical-trial-results/"
       ]
     },
     {
@@ -181,6 +182,18 @@
       "citedBy": [
         "https://asxbiotech.com.au/companies/imc/"
       ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "IMC",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20261013/pdf/0757sj7blkhfvs.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-10-13",
+      "summary": "Travelan · Phase II ETEC challenge",
+      "detail": "The trial missed its primary efficacy endpoint. The company also reported 50% fewer challenge-related adverse events versus placebo (p = 0.0001). Limit · The adverse event comparison addresses a separate question from the primary endpoint."
     }
   ]
 }

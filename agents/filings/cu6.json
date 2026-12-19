@@ -1,7 +1,7 @@
 {
   "ticker": "CU6",
   "company": "Clarity Pharmaceuticals",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261202/pdf/077cyb0jmc9hrk.pdf",
@@ -169,6 +169,13 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20251014/pdf/06qhkrr9284z5b.pdf",
+      "asxPathDate": "2025-10-14",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20251008/pdf/06q7xt159gwcd9.pdf",
       "asxPathDate": "2025-10-08",
       "citedBy": [
@@ -205,6 +212,13 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20250728/pdf/06m6fclzdgq5q2.pdf",
+      "asxPathDate": "2025-07-28",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20250724/pdf/06m2qp2cwc9h4w.pdf",
       "asxPathDate": "2025-07-24",
       "citedBy": [
@@ -222,7 +236,8 @@
       "url": "https://announcements.asx.com.au/asxpdf/20250613/pdf/06kq2t8kzz5g73.pdf",
       "asxPathDate": "2025-06-13",
       "citedBy": [
-        "https://asxbiotech.com.au/companies/cu6/"
+        "https://asxbiotech.com.au/companies/cu6/",
+        "https://asxbiotech.com.au/clinical-trial-results/"
       ]
     },
     {
@@ -254,6 +269,13 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20240424/pdf/062tszzgdqc42f.pdf",
+      "asxPathDate": "2024-04-24",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20240415/pdf/062jjw9nsdvgr7.pdf",
       "asxPathDate": "2024-04-15",
       "citedBy": [
@@ -265,6 +287,13 @@
       "asxPathDate": "2024-04-15",
       "citedBy": [
         "https://asxbiotech.com.au/companies/cu6/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20240328/pdf/061z1ycp36zvww.pdf",
+      "asxPathDate": "2024-03-28",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
       ]
     },
     {
@@ -282,11 +311,80 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20221214/pdf/45jskw0gj9g1z7.pdf",
+      "asxPathDate": "2022-12-14",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20220915/pdf/45f3xnxq4n6m0l.pdf",
       "asxPathDate": "2022-09-15",
       "citedBy": [
         "https://asxbiotech.com.au/companies/cu6/"
       ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "CU6",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250728/pdf/06m6fclzdgq5q2.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-07-28",
+      "summary": "Placement · AUD gross A$203,600,000 A$4.2 per share",
+      "detail": "Proceeds before costs from footnote 1. The headline rounds this to A$203m."
+    },
+    {
+      "ticker": "CU6",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240424/pdf/062tszzgdqc42f.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-04-24",
+      "summary": "Retail offer · AUD gross A$10,800,000 A$2.55 per share",
+      "detail": "Retail component including the underwritten shortfall."
+    },
+    {
+      "ticker": "CU6",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240328/pdf/061z1ycp36zvww.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-03-28",
+      "summary": "Combined raising · AUD gross A$110,000,000 A$2.55 per share",
+      "detail": "Placement and institutional entitlements only. Excludes the retail component."
+    },
+    {
+      "ticker": "CU6",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20251014/pdf/06qhkrr9284z5b.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-10-14",
+      "summary": "Co-PSMA Prostate lesion detection",
+      "detail": "The study detected significantly more PSMA-positive lesions with copper-64 SAR-bisPSMA than with gallium-68 PSMA-11 PET/CT. Limit · Lesion detection alone cannot show an improvement in survival."
+    },
+    {
+      "ticker": "CU6",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250613/pdf/06kq2t8kzz5g73.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-06-13",
+      "summary": "SABRE · Topline Lesion detection",
+      "detail": "In a study enrolling 53 patients, copper-64 SAR-Bombesin identified lesions in about 35% on same-day imaging and 28% on next-day imaging. Limit · These percentages describe participants at each scan time. They may overlap."
+    },
+    {
+      "ticker": "CU6",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20221214/pdf/45jskw0gj9g1z7.pdf",
+      "pages": "1",
+      "asxPathDate": "2022-12-14",
+      "summary": "PROPELLER phase 1 Prostate cancer imaging",
+      "detail": "Clarity reported meeting all primary and secondary objectives for copper-64 SAR-bisPSMA in 30 participants. Limit · The non-randomised study assessed imaging before surgery."
     }
   ]
 }

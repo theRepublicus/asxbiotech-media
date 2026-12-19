@@ -1,7 +1,7 @@
 {
   "ticker": "IMR",
   "company": "Imricor Medical Systems",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261215/pdf/077vgs0fbrp55b.pdf",
@@ -111,6 +111,13 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20260504/pdf/06z65lj57tx2nj.pdf",
+      "asxPathDate": "2026-05-04",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20260327/pdf/06xw3nknyrfjxn.pdf",
       "asxPathDate": "2026-03-27",
       "citedBy": [
@@ -140,6 +147,13 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20250320/pdf/06gtmlgfg3ckbk.pdf",
+      "asxPathDate": "2025-03-20",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20250227/pdf/06g0cmz7329vsk.pdf",
       "asxPathDate": "2025-02-27",
       "citedBy": [
@@ -148,11 +162,101 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20240719/pdf/065qzw2vsf3vk1.pdf",
+      "asxPathDate": "2024-07-19",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20240229/pdf/060z77g5gyrmhk.pdf",
       "asxPathDate": "2024-02-29",
       "citedBy": [
         "https://asxbiotech.com.au/companies/imr/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20230816/pdf/05spdf14bwyybh.pdf",
+      "asxPathDate": "2023-08-16",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20230718/pdf/05rqmrzkgb4wyf.pdf",
+      "asxPathDate": "2023-07-18",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20221219/pdf/45jypgmg9bwbh9.pdf",
+      "asxPathDate": "2022-12-19",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "IMR",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260504/pdf/06z65lj57tx2nj.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-05-04",
+      "summary": "Placement commitments · AUD gross A$60,000,000 A$1.85 per CDI",
+      "detail": "Australian dollar commitments for new CDIs."
+    },
+    {
+      "ticker": "IMR",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250320/pdf/06gtmlgfg3ckbk.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-03-20",
+      "summary": "Placement commitments · AUD gross A$70,000,000 A$1.41 per CDI",
+      "detail": "Australian dollar commitments for new CDIs."
+    },
+    {
+      "ticker": "IMR",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240719/pdf/065qzw2vsf3vk1.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-07-19",
+      "summary": "Placement · AUD gross A$35,000,000 A$0.52 per security",
+      "detail": "Two-tranche placement of new securities."
+    },
+    {
+      "ticker": "IMR",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230816/pdf/05spdf14bwyybh.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-08-16",
+      "summary": "Placement · AUD gross A$2,840,000 Price not captured",
+      "detail": "Combined placement to US, Australian and New Zealand investors. US shares were priced at US$0.39."
+    },
+    {
+      "ticker": "IMR",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230718/pdf/05rqmrzkgb4wyf.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-07-18",
+      "summary": "Placement · USD gross US$1,000,000 US$0.35 per share",
+      "detail": "Class A common stock sold to a US investor, with a 12-month holding lock."
+    },
+    {
+      "ticker": "IMR",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20221219/pdf/45jypgmg9bwbh9.pdf",
+      "pages": "1",
+      "asxPathDate": "2022-12-19",
+      "summary": "Convertible notes · USD gross US$5,000,000 Price not captured",
+      "detail": "Maximum under a two-tranche convertible note agreement."
     }
   ]
 }

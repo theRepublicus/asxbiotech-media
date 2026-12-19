@@ -1,14 +1,15 @@
 {
   "ticker": "NX1",
   "company": "NEXALIS THERAPEUTICS LTD",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261214/pdf/077syn8kpq930m.pdf",
       "asxPathDate": "2026-12-14",
       "citedBy": [
         "https://asxbiotech.com.au/companies/nx1/",
-        "https://asxbiotech.com.au/company-research/nx1/"
+        "https://asxbiotech.com.au/company-research/nx1/",
+        "https://asxbiotech.com.au/capital-raises/"
       ]
     },
     {
@@ -32,6 +33,52 @@
       "citedBy": [
         "https://asxbiotech.com.au/companies/nx1/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260706/pdf/071f1f4k30dnm4.pdf",
+      "asxPathDate": "2026-07-06",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260331/pdf/06y0rrvdm94h73.pdf",
+      "asxPathDate": "2026-03-31",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "NX1",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20261214/pdf/077syn8kpq930m.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-12-14",
+      "summary": "R&D tax refund financing · AUD net A$469,359 Debt financing",
+      "detail": "Nexalis received the advance on 10 December 2026 after a 1% fee on a A$474,100 facility. This is debt financing."
+    },
+    {
+      "ticker": "NX1",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260331/pdf/06y0rrvdm94h73.pdf",
+      "pages": "4",
+      "asxPathDate": "2026-03-31",
+      "summary": "Two-stage placement · AUD gross A$750,000 Price not captured",
+      "detail": "Nexalis (formerly InhaleRx) reported A$750,000 across both stages. Excludes the separate A$107,730 entitlement offer in December 2025."
+    },
+    {
+      "ticker": "NX1",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260706/pdf/071f1f4k30dnm4.pdf",
+      "pages": "2",
+      "asxPathDate": "2026-07-06",
+      "summary": "Nexalis (formerly InhaleRx) · IRX-616a phase 1 Safety in healthy volunteers",
+      "detail": "Nexalis reported no serious adverse events following completion of the trial. Limit · The formal study report was delayed. Healthy volunteer data cannot establish patient benefit."
     }
   ]
 }

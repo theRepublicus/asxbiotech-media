@@ -1,7 +1,7 @@
 {
   "ticker": "CAN",
   "company": "CANN GROUP LIMITED",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261030/pdf/076134l78vg6tt.pdf",
@@ -24,6 +24,93 @@
       "citedBy": [
         "https://asxbiotech.com.au/companies/can/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260316/pdf/06xgftwgzwhmlb.pdf",
+      "asxPathDate": "2026-03-16",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20251120/pdf/06s84lw7nnglmt.pdf",
+      "asxPathDate": "2025-11-20",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250408/pdf/06hhgr4q14zms7.pdf",
+      "asxPathDate": "2025-04-08",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20241128/pdf/06bz0g0sg958l2.pdf",
+      "asxPathDate": "2024-11-28",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20230728/pdf/05s20970gg33by.pdf",
+      "asxPathDate": "2023-07-28",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "CAN",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260316/pdf/06xgftwgzwhmlb.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-03-16",
+      "summary": "Convertible note · AUD gross A$750,000 Price not captured",
+      "detail": "Convertible securities purchase agreement. No ordinary share issue price at signing."
+    },
+    {
+      "ticker": "CAN",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20251120/pdf/06s84lw7nnglmt.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-11-20",
+      "summary": "Combined raising · AUD gross A$2,500,000 A$0.01 per share",
+      "detail": "Purchase plan and shortfall placement together."
+    },
+    {
+      "ticker": "CAN",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250408/pdf/06hhgr4q14zms7.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-04-08",
+      "summary": "Placement commitments · AUD gross A$712,000 A$0.017 per share",
+      "detail": "Approximate private placement commitments."
+    },
+    {
+      "ticker": "CAN",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20241128/pdf/06bz0g0sg958l2.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-11-28",
+      "summary": "Entitlement offer · AUD gross A$2,000,000 Price not captured",
+      "detail": "Non-renounceable entitlement offer."
+    },
+    {
+      "ticker": "CAN",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230728/pdf/05s20970gg33by.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-07-28",
+      "summary": "Entitlement offer · AUD gross A$4,460,000 Price not captured",
+      "detail": "Non-renounceable rights offer."
     }
   ]
 }

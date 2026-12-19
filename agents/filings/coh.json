@@ -1,7 +1,7 @@
 {
   "ticker": "COH",
   "company": "Cochlear",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261218/pdf/077zqrm75lxmkl.pdf",
@@ -284,8 +284,21 @@
       "url": "https://announcements.asx.com.au/asxpdf/20240815/pdf/066mmnxwsg85ht.pdf",
       "asxPathDate": "2024-08-15",
       "citedBy": [
-        "https://asxbiotech.com.au/companies/coh/"
+        "https://asxbiotech.com.au/companies/coh/",
+        "https://asxbiotech.com.au/clinical-trial-results/"
       ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "COH",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240815/pdf/066mmnxwsg85ht.pdf",
+      "pages": "12-14",
+      "asxPathDate": "2024-08-15",
+      "summary": "Cochlear-sponsored Melbourne follow-up Cognition after cochlear implantation",
+      "detail": "Investigators reported improved executive function and working memory in older adults after four and a half years of implant use. Limit · Follow-up study. Changes over time alone cannot establish causality."
     }
   ]
 }

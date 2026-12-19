@@ -1,7 +1,7 @@
 {
   "ticker": "IDT",
   "company": "IDT AUSTRALIA LIMITED",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261118/pdf/076qsnrvznjq0z.pdf",
@@ -10,6 +10,42 @@
         "https://asxbiotech.com.au/companies/idt/",
         "https://asxbiotech.com.au/company-research/idt/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20240710/pdf/065fzpf3z2fm4d.pdf",
+      "asxPathDate": "2024-07-10",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20230720/pdf/05rt2qs7gs3fy3.pdf",
+      "asxPathDate": "2023-07-20",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "IDT",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240710/pdf/065fzpf3z2fm4d.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-07-10",
+      "summary": "Entitlement offer · AUD gross A$7,000,000 A$0.09 per share",
+      "detail": "Approximate entitlement proceeds before costs."
+    },
+    {
+      "ticker": "IDT",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230720/pdf/05rt2qs7gs3fy3.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-07-20",
+      "summary": "Purchase plan · AUD gross A$2,000,000 A$0.065 per share",
+      "detail": "Scaled back from A$2,078,332 in applications."
     }
   ]
 }

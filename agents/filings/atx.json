@@ -1,7 +1,7 @@
 {
   "ticker": "ATX",
   "company": "Amplia Therapeutics",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261216/pdf/077ws7c49tl83d.pdf",
@@ -151,7 +151,15 @@
       "url": "https://announcements.asx.com.au/asxpdf/20250826/pdf/06nbkphjxsmvqs.pdf",
       "asxPathDate": "2025-08-26",
       "citedBy": [
-        "https://asxbiotech.com.au/companies/atx/"
+        "https://asxbiotech.com.au/companies/atx/",
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250806/pdf/06ml1j2n9zwnr0.pdf",
+      "asxPathDate": "2025-08-06",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
       ]
     },
     {
@@ -166,6 +174,13 @@
       "asxPathDate": "2025-07-30",
       "citedBy": [
         "https://asxbiotech.com.au/companies/atx/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250723/pdf/06m1vmvqs891ts.pdf",
+      "asxPathDate": "2025-07-23",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
       ]
     },
     {
@@ -240,6 +255,13 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20231030/pdf/05wnl2vsf11s6h.pdf",
+      "asxPathDate": "2023-10-30",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20211222/pdf/454fxvcmtkxlmf.pdf",
       "asxPathDate": "2021-12-22",
       "citedBy": [
@@ -266,6 +288,48 @@
       "citedBy": [
         "https://asxbiotech.com.au/companies/atx/"
       ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "ATX",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250826/pdf/06nbkphjxsmvqs.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-08-26",
+      "summary": "Purchase plan · AUD gross A$2,650,000 A$0.18 per share",
+      "detail": "Above the original A$2.5m target."
+    },
+    {
+      "ticker": "ATX",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250723/pdf/06m1vmvqs891ts.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-07-23",
+      "summary": "Placement · AUD gross A$25,000,000 A$0.23 per share",
+      "detail": "Placement leg only. Excludes the later purchase plan."
+    },
+    {
+      "ticker": "ATX",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250806/pdf/06ml1j2n9zwnr0.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-08-06",
+      "summary": "ACCENT · Topline Progression-free survival",
+      "detail": "Amplia reported progression-free survival of 7.6 months and an objective response rate of 31%. Limit · Seventeen patients were still on study at the cutoff. The response estimate could change."
+    },
+    {
+      "ticker": "ATX",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20231030/pdf/05wnl2vsf11s6h.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-10-30",
+      "summary": "ACCENT phase 1b Pancreatic cancer dose selection",
+      "detail": "Investigators identified a tolerated dose of narmafotinib with chemotherapy for phase 2a. Limit · Dose selection cannot establish survival benefit."
     }
   ]
 }

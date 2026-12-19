@@ -1,7 +1,7 @@
 {
   "ticker": "ALC",
   "company": "Alcidion Group",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261112/pdf/076jmktxcpr2v1.pdf",
@@ -126,6 +126,42 @@
       "citedBy": [
         "https://asxbiotech.com.au/companies/alc/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20231208/pdf/05yc31xfzx5dyv.pdf",
+      "asxPathDate": "2023-12-08",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20211229/pdf/454m9psx51w48m.pdf",
+      "asxPathDate": "2021-12-29",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "ALC",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20231208/pdf/05yc31xfzx5dyv.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-12-08",
+      "summary": "Purchase plan · AUD gross A$378,000 A$0.075 per share",
+      "detail": "Final subscriptions at the placement price."
+    },
+    {
+      "ticker": "ALC",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20211229/pdf/454m9psx51w48m.pdf",
+      "pages": "1",
+      "asxPathDate": "2021-12-29",
+      "summary": "Entitlement offer · AUD gross A$11,600,000 Price not captured",
+      "detail": "Retail component of the entitlement offer only."
     }
   ]
 }

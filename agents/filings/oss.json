@@ -1,8 +1,15 @@
 {
   "ticker": "OSS",
   "company": "OCEAN SCIENCES LTD",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261104/pdf/0766t7gk6hn2fj.pdf",
+      "asxPathDate": "2026-11-04",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261030/pdf/076236lmvgmcf0.pdf",
       "asxPathDate": "2026-10-30",
@@ -32,6 +39,18 @@
       "citedBy": [
         "https://asxbiotech.com.au/companies/oss/"
       ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "OSS",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20261104/pdf/0766t7gk6hn2fj.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-11-04",
+      "summary": "Placement commitments · AUD gross A$700,000 A$0.011 per share",
+      "detail": "Private placement commitments before costs."
     }
   ]
 }

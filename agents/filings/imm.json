@@ -1,7 +1,7 @@
 {
   "ticker": "IMM",
   "company": "Immutep",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261216/pdf/077wlzbp81p42d.pdf",
@@ -14,7 +14,8 @@
       "url": "https://announcements.asx.com.au/asxpdf/20261210/pdf/077plk9bs7zxwz.pdf",
       "asxPathDate": "2026-12-10",
       "citedBy": [
-        "https://asxbiotech.com.au/companies/imm/"
+        "https://asxbiotech.com.au/companies/imm/",
+        "https://asxbiotech.com.au/clinical-trial-results/"
       ]
     },
     {
@@ -106,6 +107,13 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20260604/pdf/07098dj1bl0fnl.pdf",
+      "asxPathDate": "2026-06-04",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20260430/pdf/06z1d2yc78pk6l.pdf",
       "asxPathDate": "2026-04-30",
       "citedBy": [
@@ -191,6 +199,13 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20250526/pdf/06k2rjy0tfffjy.pdf",
+      "asxPathDate": "2025-05-26",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20250501/pdf/06j9n8sk5sh4w5.pdf",
       "asxPathDate": "2025-05-01",
       "citedBy": [
@@ -209,6 +224,13 @@
       "asxPathDate": "2024-11-18",
       "citedBy": [
         "https://asxbiotech.com.au/companies/imm/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20241114/pdf/06bcrr3kggwhly.pdf",
+      "asxPathDate": "2024-11-14",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
       ]
     },
     {
@@ -254,10 +276,24 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20240712/pdf/065j308gdsht9p.pdf",
+      "asxPathDate": "2024-07-12",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20240704/pdf/0657r3yvyx9kc7.pdf",
       "asxPathDate": "2024-07-04",
       "citedBy": [
         "https://asxbiotech.com.au/companies/imm/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20240627/pdf/064zdjcd474hg3.pdf",
+      "asxPathDate": "2024-06-27",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
       ]
     },
     {
@@ -282,6 +318,13 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20240605/pdf/0648srswsbmqrj.pdf",
+      "asxPathDate": "2024-06-05",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20240222/pdf/060pz9b2094v2y.pdf",
       "asxPathDate": "2024-02-22",
       "citedBy": [
@@ -300,6 +343,13 @@
       "asxPathDate": "2024-01-15",
       "citedBy": [
         "https://asxbiotech.com.au/companies/imm/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20231023/pdf/05wbs9yln63l4x.pdf",
+      "asxPathDate": "2023-10-23",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
       ]
     },
     {
@@ -331,6 +381,20 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20230605/pdf/05qbwctqp8tb6q.pdf",
+      "asxPathDate": "2023-06-05",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20230602/pdf/05q96zyhsjw5cq.pdf",
+      "asxPathDate": "2023-06-02",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20230601/pdf/05q7s40qltghph.pdf",
       "asxPathDate": "2023-06-01",
       "citedBy": [
@@ -349,6 +413,13 @@
       "asxPathDate": "2022-10-18",
       "citedBy": [
         "https://asxbiotech.com.au/companies/imm/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20220606/pdf/459n5yws2r5rwh.pdf",
+      "asxPathDate": "2022-06-06",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
       ]
     },
     {
@@ -462,6 +533,118 @@
       "citedBy": [
         "https://asxbiotech.com.au/companies/imm/"
       ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "IMM",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240605/pdf/0648srswsbmqrj.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-06-05",
+      "summary": "Combined raising · AUD gross A$89,600,000 A$0.38 per share",
+      "detail": "Placement and institutional entitlements only."
+    },
+    {
+      "ticker": "IMM",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230602/pdf/05q96zyhsjw5cq.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-06-02",
+      "summary": "Combined raising · AUD gross A$67,900,000 A$0.26 per share",
+      "detail": "Placement and institutional entitlements only."
+    },
+    {
+      "ticker": "IMM",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20261210/pdf/077plk9bs7zxwz.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-12-10",
+      "summary": "Efti plus pembrolizumab PD-L1 negative head and neck cancer",
+      "detail": "Median overall survival was 17.6 months and the objective response rate was 35.5%. Limit · The comparison with pembrolizumab alone was historical."
+    },
+    {
+      "ticker": "IMM",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260604/pdf/07098dj1bl0fnl.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-06-04",
+      "summary": "IMP761 · Phase I interim Safety in healthy volunteers",
+      "detail": "Immutep reported meeting the primary safety and tolerability endpoint in the single ascending dose stage. Limit · Healthy volunteer data cannot establish benefit in patients."
+    },
+    {
+      "ticker": "IMM",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250526/pdf/06k2rjy0tfffjy.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-05-26",
+      "summary": "Efti combination · Phase II Soft tissue sarcoma",
+      "detail": "Immutep reported meeting the preoperative tumour hyalinisation and fibrosis endpoint with radiotherapy and pembrolizumab. Limit · A tissue response cannot establish a survival benefit."
+    },
+    {
+      "ticker": "IMM",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20241114/pdf/06bcrr3kggwhly.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-11-14",
+      "summary": "Efti combination phase 2 Soft tissue sarcoma pathology",
+      "detail": "Tumour hyalinisation was more than three times the historical comparison with efti, pembrolizumab and radiotherapy. Limit · This tissue measure cannot establish a survival gain."
+    },
+    {
+      "ticker": "IMM",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240712/pdf/065j308gdsht9p.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-07-12",
+      "summary": "Efti plus pembrolizumab PD-L1 negative head and neck cancer",
+      "detail": "11 of 31 evaluable patients responded (35.5%) by RECIST 1.1. Limit · The response rate covers the evaluable first-line subgroup."
+    },
+    {
+      "ticker": "IMM",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240627/pdf/064zdjcd474hg3.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-06-27",
+      "summary": "TACTI-003 phase 2b First-line head and neck cancer response",
+      "detail": "Response rates in the high PD-L1 subgroup were 31% with combination therapy and 18.5% with pembrolizumab alone. Limit · This subgroup comparison does not establish an overall survival benefit."
+    },
+    {
+      "ticker": "IMM",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20231023/pdf/05wbs9yln63l4x.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-10-23",
+      "summary": "Efti plus pembrolizumab First-line metastatic lung cancer survival",
+      "detail": "Median overall survival reached 35.5 months for patients with PD-L1 tumour proportion scores above 1%. Limit · The estimate applies to a selected subgroup."
+    },
+    {
+      "ticker": "IMM",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230605/pdf/05qbwctqp8tb6q.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-06-05",
+      "summary": "Efti plus pembrolizumab Second-line head and neck cancer survival",
+      "detail": "Median overall survival was 12.6 months and 52% were alive at 12 months. Limit · The study population had already received prior treatment."
+    },
+    {
+      "ticker": "IMM",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20220606/pdf/459n5yws2r5rwh.pdf",
+      "pages": "1",
+      "asxPathDate": "2022-06-06",
+      "summary": "TACTI-002 phase 2 First-line lung cancer response",
+      "detail": "Local review found 44 responses among 114 participants (38.6%) on efti plus pembrolizumab. Limit · Restricting analysis to the 103 evaluable patients gives 42.7% for the same responses."
     }
   ]
 }

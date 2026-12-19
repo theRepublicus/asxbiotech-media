@@ -1,7 +1,7 @@
 {
   "ticker": "SPL",
   "company": "Starpharma Holdings",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261217/pdf/077yh2bw67s820.pdf",
@@ -95,7 +95,8 @@
       "url": "https://announcements.asx.com.au/asxpdf/20260811/pdf/072mntcpyqzj0r.pdf",
       "asxPathDate": "2026-08-11",
       "citedBy": [
-        "https://asxbiotech.com.au/companies/spl/"
+        "https://asxbiotech.com.au/companies/spl/",
+        "https://asxbiotech.com.au/capital-raises/"
       ]
     },
     {
@@ -176,6 +177,18 @@
       "citedBy": [
         "https://asxbiotech.com.au/companies/spl/"
       ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "SPL",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260811/pdf/072mntcpyqzj0r.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-08-11",
+      "summary": "Entitlement offer closed · AUD gross A$32,000,000 Price not captured",
+      "detail": "One new share for every 7.5 held. Approximately 99% take-up including oversubscriptions. The announcement covers the offer close."
     }
   ]
 }

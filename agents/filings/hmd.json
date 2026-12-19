@@ -1,7 +1,7 @@
 {
   "ticker": "HMD",
   "company": "HeraMED",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261215/pdf/077vjmbgnl6ld5.pdf",
@@ -98,10 +98,24 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20260127/pdf/06vltmnxqcj3nv.pdf",
+      "asxPathDate": "2026-01-27",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20250922/pdf/06ph3yx9ms15zn.pdf",
       "asxPathDate": "2025-09-22",
       "citedBy": [
         "https://asxbiotech.com.au/companies/hmd/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250804/pdf/06mhnwlj0pdm9l.pdf",
+      "asxPathDate": "2025-08-04",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
       ]
     },
     {
@@ -111,6 +125,45 @@
         "https://asxbiotech.com.au/companies/hmd/",
         "https://asxbiotech.com.au/company-research/hmd/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20220502/pdf/458l5h1kl5296c.pdf",
+      "asxPathDate": "2022-05-02",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "HMD",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260127/pdf/06vltmnxqcj3nv.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-01-27",
+      "summary": "Placement commitments · AUD gross A$3,200,000 A$0.04 per share",
+      "detail": "Placement amount before costs."
+    },
+    {
+      "ticker": "HMD",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250804/pdf/06mhnwlj0pdm9l.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-08-04",
+      "summary": "Placement commitments · AUD gross A$1,980,000 A$0.012 per share",
+      "detail": "Placement commitments before costs."
+    },
+    {
+      "ticker": "HMD",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20220502/pdf/458l5h1kl5296c.pdf",
+      "pages": "1",
+      "asxPathDate": "2022-05-02",
+      "summary": "HeraBEAT second Joondalup trial Foetal heart rate detection",
+      "detail": "Investigators detected the foetal heart rate on every reported attempt. Limit · Detection alone does not establish diagnostic accuracy for complications."
     }
   ]
 }

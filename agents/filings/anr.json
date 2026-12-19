@@ -1,7 +1,7 @@
 {
   "ticker": "ANR",
   "company": "ANATARA LIFESCIENCES LTD",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261013/pdf/07582jfp0yndtg.pdf",
@@ -24,6 +24,76 @@
       "citedBy": [
         "https://asxbiotech.com.au/companies/anr/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20251001/pdf/06pz4b7vz2vz4m.pdf",
+      "asxPathDate": "2025-10-01",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250417/pdf/06hv9mjsbgkfcs.pdf",
+      "asxPathDate": "2025-04-17",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20241220/pdf/06cx1h7fdmkb80.pdf",
+      "asxPathDate": "2024-12-20",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20240501/pdf/0633qct4jnxyk9.pdf",
+      "asxPathDate": "2024-05-01",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "ANR",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20251001/pdf/06pz4b7vz2vz4m.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-10-01",
+      "summary": "Placement commitments · AUD gross A$1,200,000 A$0.012 per share",
+      "detail": "Commitments for 100 million new shares."
+    },
+    {
+      "ticker": "ANR",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20241220/pdf/06cx1h7fdmkb80.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-12-20",
+      "summary": "Purchase plan · AUD gross A$274,500 A$0.05 per share",
+      "detail": "Purchase plan subscriptions at close."
+    },
+    {
+      "ticker": "ANR",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240501/pdf/0633qct4jnxyk9.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-05-01",
+      "summary": "Placement commitments · AUD gross A$1,000,000 A$0.04 per share",
+      "detail": "Commitments before costs."
+    },
+    {
+      "ticker": "ANR",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250417/pdf/06hv9mjsbgkfcs.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-04-17",
+      "summary": "GaRP-IBS · Phase II Irritable bowel syndrome",
+      "detail": "The treatment did not meet the primary endpoint for reduction in symptom severity versus placebo. Limit · Improvement within the treatment group alone cannot isolate a treatment effect."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "ticker": "LDX",
   "company": "Lumos Diagnostics",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261215/pdf/077vf88r5fch5f.pdf",
@@ -119,6 +119,13 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20260501/pdf/06z44jt40njxq5.pdf",
+      "asxPathDate": "2026-05-01",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20260414/pdf/06ygbkynr1bp24.pdf",
       "asxPathDate": "2026-04-14",
       "citedBy": [
@@ -129,7 +136,8 @@
       "url": "https://announcements.asx.com.au/asxpdf/20260327/pdf/06xw8bbxtmkp6n.pdf",
       "asxPathDate": "2026-03-27",
       "citedBy": [
-        "https://asxbiotech.com.au/companies/ldx/"
+        "https://asxbiotech.com.au/companies/ldx/",
+        "https://asxbiotech.com.au/capital-raises/"
       ]
     },
     {
@@ -169,11 +177,50 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20241008/pdf/068vjnb9clgmd7.pdf",
+      "asxPathDate": "2024-10-08",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20240827/pdf/0672zgybg5knd8.pdf",
       "asxPathDate": "2024-08-27",
       "citedBy": [
         "https://asxbiotech.com.au/companies/ldx/"
       ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "LDX",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260501/pdf/06z44jt40njxq5.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-05-01",
+      "summary": "Purchase plan · AUD gross A$265,000 A$0.225 per share",
+      "detail": "Applications for 1,177,770 shares."
+    },
+    {
+      "ticker": "LDX",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260327/pdf/06xw8bbxtmkp6n.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-03-27",
+      "summary": "Placement · AUD gross A$20,000,000 Price not captured",
+      "detail": "Placement only. Excludes the subsequent purchase plan."
+    },
+    {
+      "ticker": "LDX",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20241008/pdf/068vjnb9clgmd7.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-10-08",
+      "summary": "Combined raising · AUD gross A$10,000,000 A$0.038 per share",
+      "detail": "Completed equity raising including both institutional and retail components."
     }
   ]
 }

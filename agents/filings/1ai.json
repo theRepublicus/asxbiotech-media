@@ -1,7 +1,7 @@
 {
   "ticker": "1AI",
   "company": "ALGORAE PHARMACEUTICALS LIMITED",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261207/pdf/077jqlb3g1y379.pdf",
@@ -25,6 +25,25 @@
       "citedBy": [
         "https://asxbiotech.com.au/companies/1ai/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260402/pdf/06y423gmlh4hxt.pdf",
+      "asxPathDate": "2026-04-02",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "1AI",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260402/pdf/06y423gmlh4hxt.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-04-02",
+      "summary": "Combined raising · AUD gross A$3,988,183 A$0.012 per share",
+      "detail": "Includes listed option exercises and a shortfall placement. Price shown is for the shortfall."
     }
   ]
 }

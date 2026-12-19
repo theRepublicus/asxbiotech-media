@@ -1,7 +1,7 @@
 {
   "ticker": "PKP",
   "company": "PEAK PROCESSING LIMITED",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261030/pdf/0762hlj6hgst6l.pdf",
@@ -24,6 +24,25 @@
       "citedBy": [
         "https://asxbiotech.com.au/companies/pkp/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260202/pdf/06vvrxn5n5yj5f.pdf",
+      "asxPathDate": "2026-02-02",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "PKP",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260202/pdf/06vvrxn5n5yj5f.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-02-02",
+      "summary": "Placement commitments · AUD gross A$2,720,000 A$0.017 per share",
+      "detail": "Includes A$170,000 from directors and management. Director participation required approval."
     }
   ]
 }

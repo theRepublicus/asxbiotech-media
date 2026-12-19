@@ -1,7 +1,7 @@
 {
   "ticker": "AVR",
   "company": "Anteris Technologies",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261203/pdf/077dxc8jf5fss2.pdf",
@@ -112,10 +112,24 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20260123/pdf/06vj64q4rw21tq.pdf",
+      "asxPathDate": "2026-01-23",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20260121/pdf/06vgblqht53mq5.pdf",
       "asxPathDate": "2026-01-21",
       "citedBy": [
         "https://asxbiotech.com.au/companies/avr/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20251028/pdf/06r4ndps395qqw.pdf",
+      "asxPathDate": "2025-10-28",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
       ]
     },
     {
@@ -134,6 +148,13 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20241217/pdf/06cqymgs3798z4.pdf",
+      "asxPathDate": "2024-12-17",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20241101/pdf/069yyn5ln6bd5p.pdf",
       "asxPathDate": "2024-11-01",
       "citedBy": [
@@ -146,6 +167,123 @@
       "citedBy": [
         "https://asxbiotech.com.au/companies/avr/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20240724/pdf/065wc77s4lrjp5.pdf",
+      "asxPathDate": "2024-07-24",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20231026/pdf/05wjf13hk63bx6.pdf",
+      "asxPathDate": "2023-10-26",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20230215/pdf/45lmmm8crhyg4r.pdf",
+      "asxPathDate": "2023-02-15",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20230116/pdf/45kpfpnqpkylf8.pdf",
+      "asxPathDate": "2023-01-16",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20220302/pdf/456m7797467x8k.pdf",
+      "asxPathDate": "2022-03-02",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "AVR",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260123/pdf/06vj64q4rw21tq.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-01-23",
+      "summary": "Public offering · USD gross US$230,000,000 US$5.75 per share",
+      "detail": "US public offering including the exercised overallotment. Excludes the concurrent private placement to Medtronic."
+    },
+    {
+      "ticker": "AVR",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20251028/pdf/06r4ndps395qqw.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-10-28",
+      "summary": "Placement · USD gross US$25,200,000 Price not captured",
+      "detail": "Combined subscriptions for US shares and Australian CDIs at different prices."
+    },
+    {
+      "ticker": "AVR",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20241217/pdf/06cqymgs3798z4.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-12-17",
+      "summary": "Initial public offering (IPO) · USD gross US$88,800,000 US$6 per share",
+      "detail": "US IPO of 14.8 million shares following redomiciliation. Excludes the optional additional allocation."
+    },
+    {
+      "ticker": "AVR",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240724/pdf/065wc77s4lrjp5.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-07-24",
+      "summary": "Placement · AUD gross A$30,000,000 A$16 per share",
+      "detail": "New ordinary shares under the placement."
+    },
+    {
+      "ticker": "AVR",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20231026/pdf/05wjf13hk63bx6.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-10-26",
+      "summary": "Placement · AUD gross A$40,000,000 A$20 per share",
+      "detail": "Two million shares to support the DurAVR programme."
+    },
+    {
+      "ticker": "AVR",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230215/pdf/45lmmm8crhyg4r.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-02-15",
+      "summary": "Placement · AUD gross A$35,000,000 A$24 per share",
+      "detail": "Settlement of the placement. The option exercise price was separate."
+    },
+    {
+      "ticker": "AVR",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20220302/pdf/456m7797467x8k.pdf",
+      "pages": "1",
+      "asxPathDate": "2022-03-02",
+      "summary": "Placement commitments · USD gross US$20,000,000 A$15 per share",
+      "detail": "Perceptive Life Sciences commitment. Issuer quoted the total in US dollars and the price in Australian dollars."
+    },
+    {
+      "ticker": "AVR",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230116/pdf/45kpfpnqpkylf8.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-01-16",
+      "summary": "DurAVR first-in-human study Aortic valve performance",
+      "detail": "Anteris reported that valve performance met all study targets through 12 months. Limit · Longer-term durability remained uncertain."
     }
   ]
 }

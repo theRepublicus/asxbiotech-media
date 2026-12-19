@@ -1,7 +1,7 @@
 {
   "ticker": "SNT",
   "company": "SYNTARA LIMITED",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261216/pdf/077x3k8s3tsv4v.pdf",
@@ -27,11 +27,183 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20261007/pdf/075144bspyw4xv.pdf",
+      "asxPathDate": "2026-10-07",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20260727/pdf/0722jn3z51j90v.pdf",
       "asxPathDate": "2026-07-27",
       "citedBy": [
         "https://asxbiotech.com.au/companies/snt/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260706/pdf/071dvbvh16cwhn.pdf",
+      "asxPathDate": "2026-07-06",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260610/pdf/070hbw0r9chkzl.pdf",
+      "asxPathDate": "2026-06-10",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260429/pdf/06yzrby6163ggk.pdf",
+      "asxPathDate": "2026-04-29",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250930/pdf/06pvq6zn3cwrhb.pdf",
+      "asxPathDate": "2025-09-30",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20241212/pdf/06ckk0hdqv31sv.pdf",
+      "asxPathDate": "2024-12-12",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20241210/pdf/06cgsbvwm2m9v3.pdf",
+      "asxPathDate": "2024-12-10",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20240730/pdf/0662jcj0k2c1yp.pdf",
+      "asxPathDate": "2024-07-30",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20240202/pdf/06015953vybsnh.pdf",
+      "asxPathDate": "2024-02-02",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20231219/pdf/05yqn269m4xvx6.pdf",
+      "asxPathDate": "2023-12-19",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "SNT",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260610/pdf/070hbw0r9chkzl.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-06-10",
+      "summary": "Purchase plan · AUD gross A$840,000 A$0.027 per share",
+      "detail": "Approximate purchase plan proceeds."
+    },
+    {
+      "ticker": "SNT",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260429/pdf/06yzrby6163ggk.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-04-29",
+      "summary": "Placement · AUD gross A$8,000,000 Price not captured",
+      "detail": "Excludes the proposed purchase plan."
+    },
+    {
+      "ticker": "SNT",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20241212/pdf/06ckk0hdqv31sv.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-12-12",
+      "summary": "Placement commitments · AUD gross A$15,000,000 A$0.06 per share",
+      "detail": "Firm placement commitments."
+    },
+    {
+      "ticker": "SNT",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240730/pdf/0662jcj0k2c1yp.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-07-30",
+      "summary": "Placement commitments · AUD gross A$5,000,000 A$0.028 per share",
+      "detail": "Firm placement commitments."
+    },
+    {
+      "ticker": "SNT",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240202/pdf/06015953vybsnh.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-02-02",
+      "summary": "Purchase plan · AUD gross A$303,000 A$0.022 per share",
+      "detail": "All eligible applications accepted."
+    },
+    {
+      "ticker": "SNT",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20231219/pdf/05yqn269m4xvx6.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-12-19",
+      "summary": "Placement commitments · AUD gross A$10,000,000 A$0.022 per share",
+      "detail": "Placement excluding the separate purchase plan."
+    },
+    {
+      "ticker": "SNT",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20261007/pdf/075144bspyw4xv.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-10-07",
+      "summary": "SNT-4728 · Phase II follow-up Motor signs at week 24",
+      "detail": "Syntara reported a difference versus placebo on clinician-rated MDS-UPDRS Part III at week 24 (p = 0.021). Limit · This follow-up assessed motor signs 12 weeks after treatment. It cannot establish prevention of Parkinson’s disease."
+    },
+    {
+      "ticker": "SNT",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260706/pdf/071dvbvh16cwhn.pdf",
+      "pages": "2",
+      "asxPathDate": "2026-07-06",
+      "summary": "SNT-4728 · Phase II Brain imaging in isolated REM sleep behaviour disorder",
+      "detail": "In a 41-patient study, Syntara reported reduced inflammation on one side of the putamen after 12 weeks (p = 0.0145). Other predefined regions showed no significant change. Limit · This preliminary imaging finding alone cannot establish improvement in symptoms or prevention of Parkinson’s disease."
+    },
+    {
+      "ticker": "SNT",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250930/pdf/06pvq6zn3cwrhb.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-09-30",
+      "summary": "Amsulostat · Phase IIa Myelofibrosis symptom score",
+      "detail": "Eight of 11 evaluable patients achieved at least a 50% symptom score reduction at week 24 or beyond. Limit · Sixteen enrolled and seven completed 52 weeks. Follow-up differed across participants."
+    },
+    {
+      "ticker": "SNT",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20241210/pdf/06cgsbvwm2m9v3.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-12-10",
+      "summary": "SNT-5505 phase 2 Myelofibrosis symptoms",
+      "detail": "At 12 weeks, 46% of evaluable patients achieved at least a 50% reduction in total symptom score. Limit · Interim combination data cannot isolate the effect of SNT-5505."
     }
   ]
 }

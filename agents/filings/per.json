@@ -1,7 +1,7 @@
 {
   "ticker": "PER",
   "company": "PERCHERON THERAPEUTICS LIMITED",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261217/pdf/077y7fqc26l486.pdf",
@@ -20,6 +20,13 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20260901/pdf/073kmzr8fnrf3f.pdf",
+      "asxPathDate": "2026-09-01",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20260731/pdf/07280sgc52r789.pdf",
       "asxPathDate": "2026-07-31",
       "citedBy": [
@@ -32,6 +39,69 @@
       "citedBy": [
         "https://asxbiotech.com.au/companies/per/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20251007/pdf/06q66l3k8ldlf2.pdf",
+      "asxPathDate": "2025-10-07",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20241218/pdf/06cshch7x5mcq3.pdf",
+      "asxPathDate": "2024-12-18",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20241018/pdf/0698dhkpj94k7h.pdf",
+      "asxPathDate": "2024-10-18",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "PER",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260901/pdf/073kmzr8fnrf3f.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-09-01",
+      "summary": "Placement · AUD gross A$2,300,000 A$0.005 per share",
+      "detail": "Institutional placement for the AML trial."
+    },
+    {
+      "ticker": "PER",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20241018/pdf/0698dhkpj94k7h.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-10-18",
+      "summary": "Conditional placement · AUD gross A$13,000,000 A$0.08 per share",
+      "detail": "Two-tranche institutional placement."
+    },
+    {
+      "ticker": "PER",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20251007/pdf/06q66l3k8ldlf2.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-10-07",
+      "summary": "HMBD-002 · Phase I Dose safety in advanced cancer",
+      "detail": "Percheron reported a favourable safety profile at doses up to 1,400 mg weekly alone and with pembrolizumab. Limit · The 48 patients had a range of advanced cancers. This was a safety assessment."
+    },
+    {
+      "ticker": "PER",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20241218/pdf/06cshch7x5mcq3.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-12-18",
+      "summary": "Avicursen · Phase IIb Duchenne muscular dystrophy",
+      "detail": "The study missed its primary endpoint comparing upper limb performance at week 25 with placebo. Limit · The result applies to the prespecified PUL 2.0 assessment."
     }
   ]
 }

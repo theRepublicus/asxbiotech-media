@@ -1,7 +1,7 @@
 {
   "ticker": "EBR",
   "company": "EBR Systems",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261120/pdf/076v1395v8w590.pdf",
@@ -90,6 +90,13 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20260624/pdf/070z2tz4v3mh9n.pdf",
+      "asxPathDate": "2026-06-24",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20260611/pdf/070jbgwzsl28d6.pdf",
       "asxPathDate": "2026-06-11",
       "citedBy": [
@@ -100,7 +107,8 @@
       "url": "https://announcements.asx.com.au/asxpdf/20260605/pdf/070bx1d58v370f.pdf",
       "asxPathDate": "2026-06-05",
       "citedBy": [
-        "https://asxbiotech.com.au/companies/ebr/"
+        "https://asxbiotech.com.au/companies/ebr/",
+        "https://asxbiotech.com.au/capital-raises/"
       ]
     },
     {
@@ -126,6 +134,13 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20250522/pdf/06k06p1108q09k.pdf",
+      "asxPathDate": "2025-05-22",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20250325/pdf/06gz1y89hcqsk0.pdf",
       "asxPathDate": "2025-03-25",
       "citedBy": [
@@ -141,6 +156,13 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20241014/pdf/069221tc7fm4ks.pdf",
+      "asxPathDate": "2024-10-14",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20240228/pdf/060xp08wx3pvj4.pdf",
       "asxPathDate": "2024-02-28",
       "citedBy": [
@@ -153,6 +175,82 @@
       "citedBy": [
         "https://asxbiotech.com.au/companies/ebr/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20230725/pdf/05ry36hrsv5lk0.pdf",
+      "asxPathDate": "2023-07-25",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20230522/pdf/05px1mjpcvpvrq.pdf",
+      "asxPathDate": "2023-05-22",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "EBR",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260624/pdf/070z2tz4v3mh9n.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-06-24",
+      "summary": "Entitlement offer · AUD gross A$43,600,000 A$0.38 per CDI",
+      "detail": "Approximate retail component including underwriting. Excludes the institutional component."
+    },
+    {
+      "ticker": "EBR",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260605/pdf/070bx1d58v370f.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-06-05",
+      "summary": "Conditional placement · AUD gross A$64,400,000 Price not captured",
+      "detail": "Placement only. The A$35m second tranche required approval. Excludes institutional entitlements."
+    },
+    {
+      "ticker": "EBR",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250522/pdf/06k06p1108q09k.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-05-22",
+      "summary": "Placement commitments · AUD gross A$55,900,000 A$1 per CDI",
+      "detail": "Fully underwritten institutional placement. Excludes the purchase plan."
+    },
+    {
+      "ticker": "EBR",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20241014/pdf/069221tc7fm4ks.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-10-14",
+      "summary": "Retail offer · AUD gross A$3,060,000 A$0.82 per CDI",
+      "detail": "Retail applications including top-ups, before any underwriting balance."
+    },
+    {
+      "ticker": "EBR",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230725/pdf/05ry36hrsv5lk0.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-07-25",
+      "summary": "Purchase plan · AUD gross A$2,660,000 A$0.91 per CDI",
+      "detail": "Purchase plan only. Excludes the institutional placement."
+    },
+    {
+      "ticker": "EBR",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230522/pdf/05px1mjpcvpvrq.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-05-22",
+      "summary": "SOLVE-CRT pivotal study Cardiac resynchronisation",
+      "detail": "EBR reported meeting both primary efficacy and safety endpoints. Limit · The comparisons used performance goals."
     }
   ]
 }

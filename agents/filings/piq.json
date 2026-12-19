@@ -1,8 +1,15 @@
 {
   "ticker": "PIQ",
   "company": "PROTEOMICS INTERNATIONAL LABORATORIES LTD",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261127/pdf/0774wbdvgvyxrr.pdf",
+      "asxPathDate": "2026-11-27",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261102/pdf/0763znlcnynd0n.pdf",
       "asxPathDate": "2026-11-02",
@@ -25,6 +32,35 @@
       "citedBy": [
         "https://asxbiotech.com.au/companies/piq/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250605/pdf/06kg5q7fl4wvl3.pdf",
+      "asxPathDate": "2025-06-05",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "PIQ",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20261127/pdf/0774wbdvgvyxrr.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-11-27",
+      "summary": "Purchase plan · AUD gross A$970,000 A$0.1 per share",
+      "detail": "Approximate amount accepted. Shareholders did not approve the attaching options."
+    },
+    {
+      "ticker": "PIQ",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250605/pdf/06kg5q7fl4wvl3.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-06-05",
+      "summary": "Purchase plan · AUD gross A$7,500,000 A$0.37 per share",
+      "detail": "Accepted subscriptions only. Excludes the A$4.5m placement."
     }
   ]
 }

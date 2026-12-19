@@ -1,8 +1,22 @@
 {
   "ticker": "CYP",
   "company": "CYNATA THERAPEUTICS LIMITED",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261113/pdf/076kblpdb6f57z.pdf",
+      "asxPathDate": "2026-11-13",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261030/pdf/0760jb7vh8k1hq.pdf",
+      "asxPathDate": "2026-10-30",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261027/pdf/075ts9g6hvpq55.pdf",
       "asxPathDate": "2026-10-27",
@@ -24,6 +38,147 @@
       "citedBy": [
         "https://asxbiotech.com.au/companies/cyp/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260619/pdf/070sqb8pqzqn8f.pdf",
+      "asxPathDate": "2026-06-19",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260617/pdf/070qgvb6ly3lkn.pdf",
+      "asxPathDate": "2026-06-17",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260504/pdf/06z64bhzytmtmz.pdf",
+      "asxPathDate": "2026-05-04",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20241206/pdf/06cbndnw373yn6.pdf",
+      "asxPathDate": "2024-12-06",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20241205/pdf/06c95nbyq7qlsk.pdf",
+      "asxPathDate": "2024-12-05",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20240226/pdf/060sx2rn3q3yfh.pdf",
+      "asxPathDate": "2024-02-26",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20230522/pdf/05pxgb6qjsj79x.pdf",
+      "asxPathDate": "2023-05-22",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "CYP",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20261113/pdf/076kblpdb6f57z.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-11-13",
+      "summary": "Conditional placement · AUD gross A$750,000 Price not captured",
+      "detail": "Proposed amount subject to approval. Updated from A$550,000."
+    },
+    {
+      "ticker": "CYP",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20261030/pdf/0760jb7vh8k1hq.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-10-30",
+      "summary": "Entitlement offer · AUD gross A$235,150 A$0.01 per share",
+      "detail": "Initial subscriptions before shortfall underwriting."
+    },
+    {
+      "ticker": "CYP",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260504/pdf/06z64bhzytmtmz.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-05-04",
+      "summary": "Placement commitments · AUD gross A$1,500,000 A$0.25 per share",
+      "detail": "Institutional placement."
+    },
+    {
+      "ticker": "CYP",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20241206/pdf/06cbndnw373yn6.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-12-06",
+      "summary": "Conditional placement · AUD gross A$8,100,000 A$0.18 per share",
+      "detail": "Includes a conditional A$100,000 director placement."
+    },
+    {
+      "ticker": "CYP",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260619/pdf/070sqb8pqzqn8f.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-06-19",
+      "summary": "CYP-004 · Osteoarthritis Co-primary efficacy endpoints",
+      "detail": "Neither co-primary endpoint differed significantly between active treatment and control. Limit · The comparison does not establish equivalence."
+    },
+    {
+      "ticker": "CYP",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260617/pdf/070qgvb6ly3lkn.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-06-17",
+      "summary": "CYP-001 · Graft-versus-host disease Response at day 28",
+      "detail": "Overall response was 57.7% on active treatment versus 54.8% in controls (p > 0.9999). Limit · The primary comparison showed no statistically significant difference."
+    },
+    {
+      "ticker": "CYP",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20241205/pdf/06c95nbyq7qlsk.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-12-05",
+      "summary": "CYP-006TK diabetic foot ulcers Treatment discontinuations",
+      "detail": "Cynata reported no withdrawals due to adverse events. Limit · Safety follow-up from the same programme should not be counted as a second efficacy trial."
+    },
+    {
+      "ticker": "CYP",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240226/pdf/060sx2rn3q3yfh.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-02-26",
+      "summary": "CYP-006TK phase 1 Diabetic foot ulcer area",
+      "detail": "At week 10, median wound area fell 87.6% with the dressing and 51.1% in controls. Limit · Initial analysis of eight patients per group. Area reduction differs from complete healing."
+    },
+    {
+      "ticker": "CYP",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230522/pdf/05pxgb6qjsj79x.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-05-22",
+      "summary": "CYP-001 phase 1 Two-year survival after steroid-resistant acute graft-versus-host disease",
+      "detail": "Nine of 15 participants were alive at two years. Limit · Historical comparisons cannot isolate a treatment effect."
     }
   ]
 }

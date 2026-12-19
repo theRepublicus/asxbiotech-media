@@ -1,7 +1,7 @@
 {
   "ticker": "ACR",
   "company": "ACRUX LIMITED",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261215/pdf/077vtl651g2dvf.pdf",
@@ -25,6 +25,42 @@
       "citedBy": [
         "https://asxbiotech.com.au/companies/acr/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260511/pdf/06zgdsf8w84mmg.pdf",
+      "asxPathDate": "2026-05-11",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20241223/pdf/06cz0xn13qmmb5.pdf",
+      "asxPathDate": "2024-12-23",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "ACR",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260511/pdf/06zgdsf8w84mmg.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-05-11",
+      "summary": "Placement commitments · AUD gross A$1,600,000 A$0.0095 per share",
+      "detail": "Bids of A$2.6m were scaled back."
+    },
+    {
+      "ticker": "ACR",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20241223/pdf/06cz0xn13qmmb5.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-12-23",
+      "summary": "Purchase plan · AUD gross A$1,340,000 Price not captured",
+      "detail": "Share purchase plan proceeds."
     }
   ]
 }

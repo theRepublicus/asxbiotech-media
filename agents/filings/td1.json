@@ -1,7 +1,7 @@
 {
   "ticker": "TD1",
   "company": "TALi Digital",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261203/pdf/077f88kmnz65nn.pdf",
@@ -15,7 +15,8 @@
       "asxPathDate": "2026-10-30",
       "citedBy": [
         "https://asxbiotech.com.au/companies/td1/",
-        "https://asxbiotech.com.au/company-research/td1/"
+        "https://asxbiotech.com.au/company-research/td1/",
+        "https://asxbiotech.com.au/capital-raises/"
       ]
     },
     {
@@ -105,6 +106,27 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20250902/pdf/06nqc80pt8jz9x.pdf",
+      "asxPathDate": "2025-09-02",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250711/pdf/06lq2pjdrz6l00.pdf",
+      "asxPathDate": "2025-07-11",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250618/pdf/06kw2wgnsy3t3t.pdf",
+      "asxPathDate": "2025-06-18",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20250131/pdf/06f12v2gtg7ww4.pdf",
       "asxPathDate": "2025-01-31",
       "citedBy": [
@@ -124,6 +146,82 @@
       "citedBy": [
         "https://asxbiotech.com.au/companies/td1/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20221214/pdf/45jsb2hdr99nb7.pdf",
+      "asxPathDate": "2022-12-14",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20220419/pdf/4583dwbbkmrpqh.pdf",
+      "asxPathDate": "2022-04-19",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "TD1",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20261030/pdf/0760g853wwfs3d.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-10-30",
+      "summary": "Combined raising · AUD gross A$3,300,000 Price not captured",
+      "detail": "Quarterly confirmation of the completed August round including the purchase plan."
+    },
+    {
+      "ticker": "TD1",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250902/pdf/06nqc80pt8jz9x.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-09-02",
+      "summary": "Shortfall placement · AUD gross A$446,137 A$0.001 per share",
+      "detail": "Shortfall shares placed with eligible investors."
+    },
+    {
+      "ticker": "TD1",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250711/pdf/06lq2pjdrz6l00.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-07-11",
+      "summary": "Entitlement offer · AUD gross A$131,388.38 A$0.001 per share",
+      "detail": "Initial subscriptions before the shortfall placement."
+    },
+    {
+      "ticker": "TD1",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250618/pdf/06kw2wgnsy3t3t.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-06-18",
+      "summary": "Placement · AUD gross A$800,000 Price not captured",
+      "detail": "Placement completed before the entitlement offer."
+    },
+    {
+      "ticker": "TD1",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20221214/pdf/45jsb2hdr99nb7.pdf",
+      "pages": "1",
+      "asxPathDate": "2022-12-14",
+      "summary": "Entitlement offer · AUD gross A$529,164.74 A$0.002 per share",
+      "detail": "Subscriptions at close before costs."
+    },
+    {
+      "ticker": "TD1",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20220419/pdf/4583dwbbkmrpqh.pdf",
+      "pages": "1",
+      "asxPathDate": "2022-04-19",
+      "summary": "Entitlement offer · AUD gross A$916,829.57 A$0.011 per share",
+      "detail": "Subscriptions at close before costs."
     }
   ]
 }

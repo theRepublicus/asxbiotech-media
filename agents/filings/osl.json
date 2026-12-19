@@ -1,7 +1,7 @@
 {
   "ticker": "OSL",
   "company": "ONCOSIL MEDICAL LTD",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261210/pdf/077pfl0z0xdj32.pdf",
@@ -20,6 +20,20 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20261027/pdf/075tj60lzl99pn.pdf",
+      "asxPathDate": "2026-10-27",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261021/pdf/075l1217d2wx37.pdf",
+      "asxPathDate": "2026-10-21",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20260730/pdf/0726kkkff32q3l.pdf",
       "asxPathDate": "2026-07-30",
       "citedBy": [
@@ -28,11 +42,169 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20260609/pdf/070fn674mxvf7l.pdf",
+      "asxPathDate": "2026-06-09",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20260428/pdf/06yxrx17pq9n4w.pdf",
       "asxPathDate": "2026-04-28",
       "citedBy": [
         "https://asxbiotech.com.au/companies/osl/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260317/pdf/06xhtgq5mj6v4z.pdf",
+      "asxPathDate": "2026-03-17",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260203/pdf/06vx5065r9nf8m.pdf",
+      "asxPathDate": "2026-02-03",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250918/pdf/06pc7ghj3427j6.pdf",
+      "asxPathDate": "2025-09-18",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250707/pdf/06lkcb133k2nj8.pdf",
+      "asxPathDate": "2025-07-07",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250526/pdf/06k3706bywfw8b.pdf",
+      "asxPathDate": "2025-05-26",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20241213/pdf/06clnh3cfmr02p.pdf",
+      "asxPathDate": "2024-12-13",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20241028/pdf/069mwnpqkrpg4q.pdf",
+      "asxPathDate": "2024-10-28",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "OSL",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260317/pdf/06xhtgq5mj6v4z.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-03-17",
+      "summary": "Entitlement offer · AUD gross A$2,000,000 A$0.68 per share",
+      "detail": "Approximate entitlement component of the round."
+    },
+    {
+      "ticker": "OSL",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260203/pdf/06vx5065r9nf8m.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-02-03",
+      "summary": "Placement commitments · AUD gross A$6,000,000 A$0.68 per share",
+      "detail": "Placement component only. Excludes the entitlement offer."
+    },
+    {
+      "ticker": "OSL",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250707/pdf/06lkcb133k2nj8.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-07-07",
+      "summary": "Purchase plan · AUD gross A$2,000,000 A$1.158 per share",
+      "detail": "Scaled back from approximately A$4.5m in applications."
+    },
+    {
+      "ticker": "OSL",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250526/pdf/06k3706bywfw8b.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-05-26",
+      "summary": "Placement · AUD gross A$6,700,000 Price not captured",
+      "detail": "Placement leg of the announced A$8.7m round."
+    },
+    {
+      "ticker": "OSL",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20241213/pdf/06clnh3cfmr02p.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-12-13",
+      "summary": "Purchase plan · AUD gross A$1,000,000 A$0.01 per share",
+      "detail": "Share purchase plan following the placement."
+    },
+    {
+      "ticker": "OSL",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20241028/pdf/069mwnpqkrpg4q.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-10-28",
+      "summary": "Placement · AUD gross A$7,000,000 A$0.01 per share",
+      "detail": "Placement component excluding the purchase plan."
+    },
+    {
+      "ticker": "OSL",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20261027/pdf/075tj60lzl99pn.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-10-27",
+      "summary": "OncoSil plus chemotherapy · Early outcomes Local pancreatic disease control",
+      "detail": "A study of 17 patients reported 100% local disease control among those assessed at approximately 16 weeks, including stable disease. Limit · The small series combined device therapy and chemotherapy. Local control does not measure survival."
+    },
+    {
+      "ticker": "OSL",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20261021/pdf/075l1217d2wx37.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-10-21",
+      "summary": "OSPREY · Registry follow-up Pancreatic cancer survival",
+      "detail": "Across an updated registry of 88 patients, median survival from diagnosis was 19.8 months for those implanted within four months of starting first-line chemotherapy. Limit · The registry grouped patients by timing. Differences in patient selection can affect survival comparisons."
+    },
+    {
+      "ticker": "OSL",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260609/pdf/070fn674mxvf7l.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-06-09",
+      "summary": "TRIPP-FFX Pancreatic cancer local control",
+      "detail": "OncoSil reported meeting both co-primary endpoints covering safety and tolerability and local disease control at 16 weeks. Limit · Local control at 16 weeks cannot establish longer-term survival."
+    },
+    {
+      "ticker": "OSL",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250918/pdf/06pc7ghj3427j6.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-09-18",
+      "summary": "PANCOSIL · Phase I/II Pancreatic cancer device safety",
+      "detail": "Investigators reported feasible CT-guided administration. Grade 3 serious adverse device events occurred in 10% of patients. Limit · One event was considered possibly device related. The analysis was preliminary."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "ticker": "PAR",
   "company": "PARADIGM BIOPHARMACEUTICALS LIMITED",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261218/pdf/0780wpclqbq7dh.pdf",
@@ -34,6 +34,13 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20260923/pdf/074f5dq09nz1m6.pdf",
+      "asxPathDate": "2026-09-23",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20260730/pdf/0726x0h0vsbj3j.pdf",
       "asxPathDate": "2026-07-30",
       "citedBy": [
@@ -42,11 +49,108 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20260601/pdf/0705m73mcgqnjj.pdf",
+      "asxPathDate": "2026-06-01",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20260427/pdf/06ywpjdp7hm5r9.pdf",
       "asxPathDate": "2026-04-27",
       "citedBy": [
         "https://asxbiotech.com.au/companies/par/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260427/pdf/06ywp9vzwtwhzl.pdf",
+      "asxPathDate": "2026-04-27",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20241209/pdf/06cdvlj9dm52f1.pdf",
+      "asxPathDate": "2024-12-09",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20240209/pdf/0607drjms16pf2.pdf",
+      "asxPathDate": "2024-02-09",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20221004/pdf/45fvrz8tg5r7kx.pdf",
+      "asxPathDate": "2022-10-04",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "PAR",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260601/pdf/0705m73mcgqnjj.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-06-01",
+      "summary": "Purchase plan · AUD gross A$7,375,000 A$0.17 per share",
+      "detail": "Above the original A$2m target."
+    },
+    {
+      "ticker": "PAR",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260427/pdf/06ywp9vzwtwhzl.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-04-27",
+      "summary": "Placement · AUD gross A$14,000,000 Price not captured",
+      "detail": "Upsized placement excluding the purchase plan."
+    },
+    {
+      "ticker": "PAR",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20241209/pdf/06cdvlj9dm52f1.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-12-09",
+      "summary": "Placement · AUD gross A$16,000,000 A$0.4 per share",
+      "detail": "Funding for the global Phase III trial."
+    },
+    {
+      "ticker": "PAR",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260923/pdf/074f5dq09nz1m6.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-09-23",
+      "summary": "PARA_OA_012 · Phase III Knee osteoarthritis interim review",
+      "detail": "The interim efficacy result fell below the prespecified continuation threshold and met the futility criterion. Limit · The decision concerns this trial at its interim review."
+    },
+    {
+      "ticker": "PAR",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240209/pdf/0607drjms16pf2.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-02-09",
+      "summary": "iPPS phase 2 MPS VI safety",
+      "detail": "Once-weekly treatment met the primary safety endpoint over 24 weeks in participants aged five or older. Limit · The primary outcome concerned tolerability."
+    },
+    {
+      "ticker": "PAR",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20221004/pdf/45fvrz8tg5r7kx.pdf",
+      "pages": "1",
+      "asxPathDate": "2022-10-04",
+      "summary": "PARA_OA_008 phase 2 Osteoarthritis biomarkers",
+      "detail": "Paradigm reported meeting its primary synovial fluid biomarker endpoint in a 61-person study. Limit · Biomarker changes alone cannot establish pain relief."
     }
   ]
 }

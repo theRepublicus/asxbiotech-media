@@ -1,7 +1,7 @@
 {
   "ticker": "SOM",
   "company": "SomnoMed",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261215/pdf/077w7hn42zgyqj.pdf",
@@ -138,6 +138,42 @@
       "citedBy": [
         "https://asxbiotech.com.au/companies/som/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20240503/pdf/0636yxhrd6sl6d.pdf",
+      "asxPathDate": "2024-05-03",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20230926/pdf/05v8x1r8z0rppx.pdf",
+      "asxPathDate": "2023-09-26",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "SOM",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240503/pdf/0636yxhrd6sl6d.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-05-03",
+      "summary": "Entitlement offer · AUD gross A$22,600,000 A$0.21 per share",
+      "detail": "Approximate total across institutional and retail legs of the 1-for-1.01 underwritten offer."
+    },
+    {
+      "ticker": "SOM",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230926/pdf/05v8x1r8z0rppx.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-09-26",
+      "summary": "Combined raising · AUD gross A$15,500,000 A$0.6 per share",
+      "detail": "Approximate total across the placement and both entitlement legs, including the retail shortfall allocation."
     }
   ]
 }

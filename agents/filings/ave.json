@@ -1,7 +1,7 @@
 {
   "ticker": "AVE",
   "company": "AVECHO BIOTECHNOLOGY LIMITED",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261210/pdf/077pgpz1hn61q6.pdf",
@@ -27,11 +27,64 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20260624/pdf/070ybr28199703.pdf",
+      "asxPathDate": "2026-06-24",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20260429/pdf/06yz6xx7hc5c6y.pdf",
       "asxPathDate": "2026-04-29",
       "citedBy": [
         "https://asxbiotech.com.au/companies/ave/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20251023/pdf/06qxlsk93m2w4h.pdf",
+      "asxPathDate": "2025-10-23",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20230828/pdf/05t4t3hcmf91y5.pdf",
+      "asxPathDate": "2023-08-28",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "AVE",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20251023/pdf/06qxlsk93m2w4h.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-10-23",
+      "summary": "Placement commitments · AUD gross A$2,500,000 Price not captured",
+      "detail": "Commitments from institutional and sophisticated investors."
+    },
+    {
+      "ticker": "AVE",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230828/pdf/05t4t3hcmf91y5.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-08-28",
+      "summary": "Placement · AUD gross A$6,000,000 A$0.006 per share",
+      "detail": "Placement for the Phase III trial."
+    },
+    {
+      "ticker": "AVE",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260624/pdf/070ybr28199703.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-06-24",
+      "summary": "Insomnia · Phase III Interim continuation decision",
+      "detail": "The interim analysis met the criteria to continue towards the planned enrolment of 519 participants. Limit · A continuation decision leaves the final efficacy question open."
     }
   ]
 }

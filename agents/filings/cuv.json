@@ -1,7 +1,7 @@
 {
   "ticker": "CUV",
   "company": "Clinuvel",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261216/pdf/077x0kd5n8vn40.pdf",
@@ -14,7 +14,8 @@
       "url": "https://announcements.asx.com.au/asxpdf/20261216/pdf/077x0bypw0fgvv.pdf",
       "asxPathDate": "2026-12-16",
       "citedBy": [
-        "https://asxbiotech.com.au/companies/cuv/"
+        "https://asxbiotech.com.au/companies/cuv/",
+        "https://asxbiotech.com.au/clinical-trial-results/"
       ]
     },
     {
@@ -162,10 +163,24 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20250326/pdf/06h0d8vf3qqmsk.pdf",
+      "asxPathDate": "2025-03-26",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20250217/pdf/06fkn255k38s7k.pdf",
       "asxPathDate": "2025-02-17",
       "citedBy": [
         "https://asxbiotech.com.au/companies/cuv/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250210/pdf/06fbqwr5rd1t34.pdf",
+      "asxPathDate": "2025-02-10",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
       ]
     },
     {
@@ -188,6 +203,55 @@
       "citedBy": [
         "https://asxbiotech.com.au/companies/cuv/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20220504/pdf/458p0b2r7233vf.pdf",
+      "asxPathDate": "2022-05-04",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "CUV",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20261216/pdf/077x0bypw0fgvv.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-12-16",
+      "summary": "CUV105 · Phase III Vitiligo repigmentation",
+      "detail": "At days 140 and 224, adding afamelanotide to narrowband UVB showed no statistically significant difference versus light therapy alone on either the total or facial vitiligo score. Limit · These were topline results from a non-registration study. The analysis does not establish equivalence."
+    },
+    {
+      "ticker": "CUV",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250326/pdf/06h0d8vf3qqmsk.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-03-26",
+      "summary": "PRÉNUMBRA Instant · Preliminary Stroke recovery",
+      "detail": "Eight of nine patients showed functional improvement at day 42. Six showed radiological improvement or stability. Limit · The small cohort cannot separate treatment effects from natural recovery."
+    },
+    {
+      "ticker": "CUV",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250210/pdf/06fbqwr5rd1t34.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-02-10",
+      "summary": "CUV052 · Preliminary Adolescent safety",
+      "detail": "Clinuvel reported similar safety profiles in adolescents and adults with erythropoietic protoporphyria. Limit · The preliminary safety comparison does not quantify treatment benefit."
+    },
+    {
+      "ticker": "CUV",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20220504/pdf/458p0b2r7233vf.pdf",
+      "pages": "1",
+      "asxPathDate": "2022-05-04",
+      "summary": "CUV801 pilot Stroke safety",
+      "detail": "Investigators reported that six patients with mild to moderate ischaemic stroke tolerated afamelanotide. Limit · Six participants provide limited evidence about uncommon harms."
     }
   ]
 }

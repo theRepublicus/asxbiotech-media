@@ -1,7 +1,7 @@
 {
   "ticker": "OCC",
   "company": "Orthocell",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261113/pdf/076kb2njvvk2tv.pdf",
@@ -127,6 +127,13 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20251017/pdf/06qnr250ptntxl.pdf",
+      "asxPathDate": "2025-10-17",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20250829/pdf/06nl5f83n7sft3.pdf",
       "asxPathDate": "2025-08-29",
       "citedBy": [
@@ -135,11 +142,57 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20241031/pdf/069vl03h2tnfyg.pdf",
+      "asxPathDate": "2024-10-31",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20240830/pdf/067b0qfzmy2slh.pdf",
       "asxPathDate": "2024-08-30",
       "citedBy": [
         "https://asxbiotech.com.au/companies/occ/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20220607/pdf/459pwgslttm1vx.pdf",
+      "asxPathDate": "2022-06-07",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "OCC",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20251017/pdf/06qnr250ptntxl.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-10-17",
+      "summary": "Placement commitments · AUD gross A$30,000,000 Price not captured",
+      "detail": "Institutional placement for commercialisation."
+    },
+    {
+      "ticker": "OCC",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20241031/pdf/069vl03h2tnfyg.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-10-31",
+      "summary": "Placement · AUD gross A$17,000,000 A$0.6 per share",
+      "detail": "Funding for the US launch of Remplir."
+    },
+    {
+      "ticker": "OCC",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20220607/pdf/459pwgslttm1vx.pdf",
+      "pages": "1",
+      "asxPathDate": "2022-06-07",
+      "summary": "Orthocell nerve reconstruction Muscle function at 12 months",
+      "detail": "25 of 33 reconstructed nerves were associated with functional recovery (76%). Limit · The denominator counts nerves, not individual patients."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "ticker": "EPI",
   "company": "Epiminder",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261203/pdf/077f81fd93qqty.pdf",
@@ -139,6 +139,25 @@
       "citedBy": [
         "https://asxbiotech.com.au/companies/epi/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20251127/pdf/06smfjyn6mhv0w.pdf",
+      "asxPathDate": "2025-11-27",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "EPI",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20251127/pdf/06smfjyn6mhv0w.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-11-27",
+      "summary": "Initial public offering (IPO) · AUD gross A$125,000,000 A$1.5 per share",
+      "detail": "Epiminder issued 83,333,332 shares. Amount rounded as reported by ASX."
     }
   ]
 }

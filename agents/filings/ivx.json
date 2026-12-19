@@ -1,7 +1,7 @@
 {
   "ticker": "IVX",
   "company": "INVION LIMITED",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261130/pdf/0777krt7yz2bbr.pdf",
@@ -32,6 +32,42 @@
       "citedBy": [
         "https://asxbiotech.com.au/companies/ivx/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260130/pdf/06vt1k1ln1dcdz.pdf",
+      "asxPathDate": "2026-01-30",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250304/pdf/06g77zkn7yykkj.pdf",
+      "asxPathDate": "2025-03-04",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "IVX",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260130/pdf/06vt1k1ln1dcdz.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-01-30",
+      "summary": "Convertible note · AUD gross A$1,300,000 Price not captured",
+      "detail": "Approximate convertible note amount. The conversion floor is not a share issue price."
+    },
+    {
+      "ticker": "IVX",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250304/pdf/06g77zkn7yykkj.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-03-04",
+      "summary": "Placement · AUD gross A$2,000,000 A$0.14 per share",
+      "detail": "Placement with attaching options."
     }
   ]
 }

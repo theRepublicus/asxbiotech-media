@@ -1,7 +1,7 @@
 {
   "ticker": "ID1",
   "company": "Identifai Genetics",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261211/pdf/077qvw6grn4j9y.pdf",
@@ -60,6 +60,25 @@
         "https://asxbiotech.com.au/companies/id1/",
         "https://asxbiotech.com.au/company-research/id1/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261009/pdf/0754k7rvjtsnxl.pdf",
+      "asxPathDate": "2026-10-09",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "ID1",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20261009/pdf/0754k7rvjtsnxl.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-10-09",
+      "summary": "Initial public offering (IPO) · AUD gross A$10,000,000 A$0.2 per share",
+      "detail": "Identifai issued 50 million shares under its public offer."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "ticker": "RCE",
   "company": "Recce Pharmaceuticals",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261214/pdf/077t9jw4vf5hwr.pdf",
@@ -87,7 +87,8 @@
       "url": "https://announcements.asx.com.au/asxpdf/20260626/pdf/0711brs67kp4k0.pdf",
       "asxPathDate": "2026-06-26",
       "citedBy": [
-        "https://asxbiotech.com.au/companies/rce/"
+        "https://asxbiotech.com.au/companies/rce/",
+        "https://asxbiotech.com.au/capital-raises/"
       ]
     },
     {
@@ -113,11 +114,125 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20250603/pdf/06kcs9fv0ny4km.pdf",
+      "asxPathDate": "2025-06-03",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250516/pdf/06jswyydfc07vb.pdf",
+      "asxPathDate": "2025-05-16",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250417/pdf/06hv7dcyhx7l4n.pdf",
+      "asxPathDate": "2025-04-17",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250217/pdf/06fl0w85y6lj8z.pdf",
+      "asxPathDate": "2025-02-17",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20240830/pdf/067bq3d60380mg.pdf",
       "asxPathDate": "2024-08-30",
       "citedBy": [
         "https://asxbiotech.com.au/companies/rce/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20240118/pdf/05zjnnyjb1v8hk.pdf",
+      "asxPathDate": "2024-01-18",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20230929/pdf/05vgq8wn2hz92s.pdf",
+      "asxPathDate": "2023-09-29",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "RCE",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260626/pdf/0711brs67kp4k0.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-06-26",
+      "summary": "Placement commitments · AUD gross A$4,000,000 A$0.4 per share",
+      "detail": "Institutional placement excluding the purchase plan."
+    },
+    {
+      "ticker": "RCE",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250603/pdf/06kcs9fv0ny4km.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-06-03",
+      "summary": "Shortfall placement · AUD gross A$7,400,000 Price not captured",
+      "detail": "Approximate proceeds from 26.4 million shortfall shares."
+    },
+    {
+      "ticker": "RCE",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250516/pdf/06jswyydfc07vb.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-05-16",
+      "summary": "Entitlement offer · AUD gross A$3,400,000 A$0.28 per share",
+      "detail": "Approximate initial subscriptions before the shortfall placement."
+    },
+    {
+      "ticker": "RCE",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250417/pdf/06hv7dcyhx7l4n.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-04-17",
+      "summary": "Placement · AUD gross A$5,000,000 A$0.28 per share",
+      "detail": "Settlement confirmed. Excludes the entitlement offer."
+    },
+    {
+      "ticker": "RCE",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230929/pdf/05vgq8wn2hz92s.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-09-29",
+      "summary": "Entitlement offer · AUD gross A$2,700,000 A$0.44 per share",
+      "detail": "Initial applications before the subsequent shortfall placement."
+    },
+    {
+      "ticker": "RCE",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250217/pdf/06fl0w85y6lj8z.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-02-17",
+      "summary": "R327 gel · Phase II Diabetic foot infections",
+      "detail": "Recce reported a 93% primary efficacy result over 14 days of treatment. Limit · The short assessment period leaves durability uncertain."
+    },
+    {
+      "ticker": "RCE",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240118/pdf/05zjnnyjb1v8hk.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-01-18",
+      "summary": "R327 phase 1/2 Diabetic foot infection",
+      "detail": "Recce reported meeting all primary endpoints for topical R327. Limit · Early findings preceded site expansion."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "ticker": "ATH",
   "company": "Alterity Therapeutics",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261208/pdf/077mb7d8hmdp6f.pdf",
@@ -134,6 +134,13 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20250908/pdf/06nyjy8b1z812b.pdf",
+      "asxPathDate": "2025-09-08",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20250829/pdf/06nkqgcm0scfqp.pdf",
       "asxPathDate": "2025-08-29",
       "citedBy": [
@@ -145,7 +152,8 @@
       "url": "https://announcements.asx.com.au/asxpdf/20250728/pdf/06m6hm3r7qg2ky.pdf",
       "asxPathDate": "2025-07-28",
       "citedBy": [
-        "https://asxbiotech.com.au/companies/ath/"
+        "https://asxbiotech.com.au/companies/ath/",
+        "https://asxbiotech.com.au/clinical-trial-results/"
       ]
     },
     {
@@ -184,6 +192,13 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20250407/pdf/06hg1sjcpsyvsy.pdf",
+      "asxPathDate": "2025-04-07",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20250219/pdf/06fnlfjxmx0tpy.pdf",
       "asxPathDate": "2025-02-19",
       "citedBy": [
@@ -198,10 +213,24 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20250130/pdf/06dz2n0ql4g9dm.pdf",
+      "asxPathDate": "2025-01-30",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20240829/pdf/0677lw9x4gkkbl.pdf",
       "asxPathDate": "2024-08-29",
       "citedBy": [
         "https://asxbiotech.com.au/companies/ath/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20240717/pdf/065nsfnhj8k27w.pdf",
+      "asxPathDate": "2024-07-17",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
       ]
     },
     {
@@ -237,6 +266,13 @@
       "asxPathDate": "2024-02-29",
       "citedBy": [
         "https://asxbiotech.com.au/companies/ath/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20240223/pdf/060qydtcwhh8h3.pdf",
+      "asxPathDate": "2024-02-23",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
       ]
     },
     {
@@ -328,6 +364,13 @@
       "asxPathDate": "2023-12-01",
       "citedBy": [
         "https://asxbiotech.com.au/companies/ath/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20231122/pdf/05xmz0gbq6v4mk.pdf",
+      "asxPathDate": "2023-11-22",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
       ]
     },
     {
@@ -581,6 +624,78 @@
       "citedBy": [
         "https://asxbiotech.com.au/companies/ath/"
       ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "ATH",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250908/pdf/06nyjy8b1z812b.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-09-08",
+      "summary": "Placement · AUD gross A$20,000,000 A$0.012 per share",
+      "detail": "Strategic placement priced 7.7% below the previous close."
+    },
+    {
+      "ticker": "ATH",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250407/pdf/06hg1sjcpsyvsy.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-04-07",
+      "summary": "Placement · AUD gross A$38,790,000 Price not captured",
+      "detail": "Overall receipts reported on completion, including executive participation."
+    },
+    {
+      "ticker": "ATH",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240223/pdf/060qydtcwhh8h3.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-02-23",
+      "summary": "Placement · AUD gross A$3,250,000 A$0.0038 per share",
+      "detail": "Price excludes the exercise cost of attaching options."
+    },
+    {
+      "ticker": "ATH",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20231122/pdf/05xmz0gbq6v4mk.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-11-22",
+      "summary": "Placement · AUD gross A$4,800,000 A$0.0035 per share",
+      "detail": "Two-tranche placement. Excludes the later purchase plan."
+    },
+    {
+      "ticker": "ATH",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250728/pdf/06m6hm3r7qg2ky.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-07-28",
+      "summary": "ATH434 · Open-label Phase II Neurological progression",
+      "detail": "Alterity reported stable neurological symptoms in 30% of participants over the study. Limit · The progression comparison used historical controls."
+    },
+    {
+      "ticker": "ATH",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250130/pdf/06dz2n0ql4g9dm.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-01-30",
+      "summary": "ATH434 · Phase II Multiple system atrophy",
+      "detail": "Alterity reported statistically significant slowing of progression on the UMSARS rating scale, by up to 48%. Limit · The maximum reported effect should not be applied to both doses."
+    },
+    {
+      "ticker": "ATH",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240717/pdf/065nsfnhj8k27w.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-07-17",
+      "summary": "ATH434-202 phase 2 Daily living in multiple system atrophy",
+      "detail": "43% improved on the UMSARS activities of daily living scale. Limit · Interim data. Improvement from baseline alone cannot establish a treatment effect."
     }
   ]
 }

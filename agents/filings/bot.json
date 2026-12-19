@@ -1,7 +1,7 @@
 {
   "ticker": "BOT",
   "company": "Botanix Pharmaceuticals",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261210/pdf/077pd4lqt54dr2.pdf",
@@ -109,7 +109,8 @@
       "url": "https://announcements.asx.com.au/asxpdf/20260217/pdf/06wd7dh5wy4wn3.pdf",
       "asxPathDate": "2026-02-17",
       "citedBy": [
-        "https://asxbiotech.com.au/companies/bot/"
+        "https://asxbiotech.com.au/companies/bot/",
+        "https://asxbiotech.com.au/capital-raises/"
       ]
     },
     {
@@ -128,11 +129,142 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20250415/pdf/06hrlqytkrgvwp.pdf",
+      "asxPathDate": "2025-04-15",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20240919/pdf/06827yt2774mbl.pdf",
       "asxPathDate": "2024-09-19",
       "citedBy": [
         "https://asxbiotech.com.au/companies/bot/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20240621/pdf/064sxttmrqp6hq.pdf",
+      "asxPathDate": "2024-06-21",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20231201/pdf/05y2gsms455w1p.pdf",
+      "asxPathDate": "2023-12-01",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20230727/pdf/05s0jf3mzftlbq.pdf",
+      "asxPathDate": "2023-07-27",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20230413/pdf/45nlyx4140y4v0.pdf",
+      "asxPathDate": "2023-04-13",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20221013/pdf/45g7d4r8m96xqc.pdf",
+      "asxPathDate": "2022-10-13",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20220902/pdf/45dnxqpvl10pp4.pdf",
+      "asxPathDate": "2022-09-02",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "BOT",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260217/pdf/06wd7dh5wy4wn3.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-02-17",
+      "summary": "Placement commitments · AUD gross A$40,000,000 A$0.06 per share",
+      "detail": "Approximate two-tranche placement only. Excludes the purchase plan."
+    },
+    {
+      "ticker": "BOT",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250415/pdf/06hrlqytkrgvwp.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-04-15",
+      "summary": "Placement commitments · AUD gross A$40,000,000 A$0.33 per share",
+      "detail": "Funding for the Sofdra rollout."
+    },
+    {
+      "ticker": "BOT",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240621/pdf/064sxttmrqp6hq.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-06-21",
+      "summary": "Placement commitments · AUD gross A$70,000,000 A$0.3 per share",
+      "detail": "Institutional commitments to fund the Sofdra launch."
+    },
+    {
+      "ticker": "BOT",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20231201/pdf/05y2gsms455w1p.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-12-01",
+      "summary": "Placement · AUD gross A$13,500,000 A$0.13 per share",
+      "detail": "Institutional placement for Sofdra launch preparations."
+    },
+    {
+      "ticker": "BOT",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230727/pdf/05s0jf3mzftlbq.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-07-27",
+      "summary": "Placement · AUD gross A$12,500,000 A$0.12 per share",
+      "detail": "Placement associated with a milestone and royalty buyout."
+    },
+    {
+      "ticker": "BOT",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230413/pdf/45nlyx4140y4v0.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-04-13",
+      "summary": "Placement · AUD gross A$10,000,000 A$0.09 per share",
+      "detail": "New shares issued on completion."
+    },
+    {
+      "ticker": "BOT",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20220902/pdf/45dnxqpvl10pp4.pdf",
+      "pages": "1",
+      "asxPathDate": "2022-09-02",
+      "summary": "Placement commitments · AUD gross A$7,500,000 A$0.066 per share",
+      "detail": "Announced placement ceiling including the conditional component."
+    },
+    {
+      "ticker": "BOT",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20221013/pdf/45g7d4r8m96xqc.pdf",
+      "pages": "1",
+      "asxPathDate": "2022-10-13",
+      "summary": "BTX 1702 phase 1b/2 Rosacea lesion count",
+      "detail": "The 10% dose significantly reduced inflammatory lesions compared with vehicle. Limit · This comparison is specific to the 10% dose."
     }
   ]
 }

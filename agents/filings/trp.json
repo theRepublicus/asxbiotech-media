@@ -1,7 +1,7 @@
 {
   "ticker": "TRP",
   "company": "TISSUE REPAIR LTD",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261124/pdf/076zhtcm0mhs1p.pdf",
@@ -32,6 +32,25 @@
       "citedBy": [
         "https://asxbiotech.com.au/companies/trp/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250129/pdf/06dy44mbbtf1ks.pdf",
+      "asxPathDate": "2025-01-29",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "TRP",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250129/pdf/06dy44mbbtf1ks.pdf",
+      "pages": "2",
+      "asxPathDate": "2025-01-29",
+      "summary": "TR987 phase 2b · historical readout Complete wound closure",
+      "detail": "Tissue Repair cited a 20 percentage point absolute improvement in the proportion achieving complete wound closure. Limit · The 2025 phase 3 programme announcement recaps earlier data. It provides no phase 3 outcome."
     }
   ]
 }

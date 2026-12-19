@@ -1,7 +1,7 @@
 {
   "ticker": "EMV",
   "company": "EMVision Medical Devices",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261210/pdf/077p4pnd8gfqdj.pdf",
@@ -118,6 +118,13 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20251031/pdf/06rbz9q246t7jz.pdf",
+      "asxPathDate": "2025-10-31",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20250828/pdf/06nh6d4xwkblqt.pdf",
       "asxPathDate": "2025-08-28",
       "citedBy": [
@@ -126,11 +133,40 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20241112/pdf/06b8xv6l115jq9.pdf",
+      "asxPathDate": "2024-11-12",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20240828/pdf/06744cnr9nrqbh.pdf",
       "asxPathDate": "2024-08-28",
       "citedBy": [
         "https://asxbiotech.com.au/companies/emv/"
       ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "EMV",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20251031/pdf/06rbz9q246t7jz.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-10-31",
+      "summary": "Purchase plan · AUD gross A$2,000,000 Price not captured",
+      "detail": "Approximate purchase plan amount. Excludes the A$12m placement."
+    },
+    {
+      "ticker": "EMV",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20241112/pdf/06b8xv6l115jq9.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-11-12",
+      "summary": "EMView diagnostic study Haemorrhage detection",
+      "detail": "On unseen data the algorithm achieved 92% sensitivity and 85% specificity for haemorrhage. Limit · The study enrolled 307 participants, including 277 with suspected acute stroke. Performance may differ in other settings."
     }
   ]
 }

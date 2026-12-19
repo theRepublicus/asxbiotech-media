@@ -1,7 +1,7 @@
 {
   "ticker": "RAC",
   "company": "Racura Oncology",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261218/pdf/077zxbpj2jy3tx.pdf",
@@ -92,10 +92,31 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20260604/pdf/0709tmnlc8mp26.pdf",
+      "asxPathDate": "2026-06-04",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260604/pdf/0709f186klqpxz.pdf",
+      "asxPathDate": "2026-06-04",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20260430/pdf/06z19lfm50hfdd.pdf",
       "asxPathDate": "2026-04-30",
       "citedBy": [
         "https://asxbiotech.com.au/companies/rac/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20251209/pdf/06t3l79pmx4pfw.pdf",
+      "asxPathDate": "2025-12-09",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
       ]
     },
     {
@@ -107,10 +128,24 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20250804/pdf/06mhyrvx92kp4l.pdf",
+      "asxPathDate": "2025-08-04",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20240827/pdf/06738r6fhjft42.pdf",
       "asxPathDate": "2024-08-27",
       "citedBy": [
         "https://asxbiotech.com.au/companies/rac/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20231106/pdf/05x148chkqrfgt.pdf",
+      "asxPathDate": "2023-11-06",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
       ]
     },
     {
@@ -132,6 +167,13 @@
       "asxPathDate": "2021-12-21",
       "citedBy": [
         "https://asxbiotech.com.au/companies/rac/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20211221/pdf/454djq24qf2nm4.pdf",
+      "asxPathDate": "2021-12-21",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
       ]
     },
     {
@@ -189,6 +231,68 @@
       "citedBy": [
         "https://asxbiotech.com.au/companies/rac/"
       ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "RAC",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260604/pdf/0709tmnlc8mp26.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-06-04",
+      "summary": "Option exercises · AUD gross A$24,380,000 A$1.25 per option",
+      "detail": "Piggyback option exercises only. Included in the subsequent A$34.3m aggregate fundraising update."
+    },
+    {
+      "ticker": "RAC",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260604/pdf/0709f186klqpxz.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-06-04",
+      "summary": "Placement commitments · AUD gross A$1,000,000 A$1.9 per share",
+      "detail": "Approximately A$1m for 526,315 shares. Excludes option proceeds. Included in the later aggregate funding update."
+    },
+    {
+      "ticker": "RAC",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20251209/pdf/06t3l79pmx4pfw.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-12-09",
+      "summary": "Placement · AUD gross A$3,220,000 A$2.83 per share",
+      "detail": "Race Oncology reported more than this amount at the five-day volume-weighted average price."
+    },
+    {
+      "ticker": "RAC",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20211221/pdf/454djq24qf2nm4.pdf",
+      "pages": "1",
+      "asxPathDate": "2021-12-21",
+      "summary": "Purchase plan · AUD gross A$29,700,000 Price not captured",
+      "detail": "Race Oncology reported an oversubscribed purchase plan."
+    },
+    {
+      "ticker": "RAC",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250804/pdf/06mhyrvx92kp4l.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-08-04",
+      "summary": "RC110 bisantrene · Phase Ib/II Relapsed or refractory AML",
+      "detail": "Race Oncology reported a 40% response rate with combination therapy, including five complete and one partial response. Limit · The combination data cannot isolate the contribution of bisantrene."
+    },
+    {
+      "ticker": "RAC",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20231106/pdf/05x148chkqrfgt.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-11-06",
+      "summary": "Bisantrene combination phase 2 Acute myeloid leukaemia response",
+      "detail": "Six of 15 evaluable patients responded to bisantrene with fludarabine and clofarabine. Limit · The small combination study cannot isolate the contribution of bisantrene."
     }
   ]
 }

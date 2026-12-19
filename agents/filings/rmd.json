@@ -1,7 +1,7 @@
 {
   "ticker": "RMD",
   "company": "ResMed",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261102/pdf/0763mj72p1mk2d.pdf",
@@ -44,7 +44,8 @@
       "asxPathDate": "2026-08-14",
       "citedBy": [
         "https://asxbiotech.com.au/companies/rmd/",
-        "https://asxbiotech.com.au/company-research/rmd/"
+        "https://asxbiotech.com.au/company-research/rmd/",
+        "https://asxbiotech.com.au/capital-raises/"
       ]
     },
     {
@@ -101,15 +102,83 @@
       "asxPathDate": "2025-08-11",
       "citedBy": [
         "https://asxbiotech.com.au/companies/rmd/",
-        "https://asxbiotech.com.au/company-research/rmd/"
+        "https://asxbiotech.com.au/company-research/rmd/",
+        "https://asxbiotech.com.au/capital-raises/"
       ]
     },
     {
       "url": "https://announcements.asx.com.au/asxpdf/20240812/pdf/066j407pq39tcq.pdf",
       "asxPathDate": "2024-08-12",
       "citedBy": [
-        "https://asxbiotech.com.au/companies/rmd/"
+        "https://asxbiotech.com.au/companies/rmd/",
+        "https://asxbiotech.com.au/capital-raises/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20230814/pdf/05slqnv4z532qf.pdf",
+      "asxPathDate": "2023-08-14",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20220815/pdf/45cvlckv9xxqsy.pdf",
+      "asxPathDate": "2022-08-15",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "RMD",
+      "kind": "annualIssuance",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20220815/pdf/45cvlckv9xxqsy.pdf",
+      "pages": "70",
+      "asxPathDate": "2022-08-15",
+      "summary": "USD · Year to 30 Jun 2022 US$47,384,000",
+      "detail": "Common stock issuance, net"
+    },
+    {
+      "ticker": "RMD",
+      "kind": "annualIssuance",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230814/pdf/05slqnv4z532qf.pdf",
+      "pages": "71",
+      "asxPathDate": "2023-08-14",
+      "summary": "USD · Year to 30 Jun 2023 US$49,142,000",
+      "detail": "Common stock issuance, net"
+    },
+    {
+      "ticker": "RMD",
+      "kind": "annualIssuance",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240812/pdf/066j407pq39tcq.pdf",
+      "pages": "74",
+      "asxPathDate": "2024-08-12",
+      "summary": "USD · Year to 30 Jun 2024 US$53,094,000",
+      "detail": "Common stock issuance, net"
+    },
+    {
+      "ticker": "RMD",
+      "kind": "annualIssuance",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250811/pdf/06mqk9k5js9wb3.pdf",
+      "pages": "79",
+      "asxPathDate": "2025-08-11",
+      "summary": "USD · Year to 30 Jun 2025 US$74,439,000",
+      "detail": "Common stock issuance, net"
+    },
+    {
+      "ticker": "RMD",
+      "kind": "annualIssuance",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260814/pdf/072r6pv5kkgfys.pdf",
+      "pages": "83",
+      "asxPathDate": "2026-08-14",
+      "summary": "USD · Year to 30 Jun 2026 US$74,503,000",
+      "detail": "Common stock issuance, net"
     }
   ]
 }

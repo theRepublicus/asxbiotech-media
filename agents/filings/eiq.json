@@ -1,7 +1,7 @@
 {
   "ticker": "EIQ",
   "company": "Echo IQ",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261123/pdf/076xj07txygfzj.pdf",
@@ -123,7 +123,8 @@
       "url": "https://announcements.asx.com.au/asxpdf/20260701/pdf/07170x3zbnyqwv.pdf",
       "asxPathDate": "2026-07-01",
       "citedBy": [
-        "https://asxbiotech.com.au/companies/eiq/"
+        "https://asxbiotech.com.au/companies/eiq/",
+        "https://asxbiotech.com.au/capital-raises/"
       ]
     },
     {
@@ -161,6 +162,52 @@
       "citedBy": [
         "https://asxbiotech.com.au/companies/eiq/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250507/pdf/06jhjkyh78b5sb.pdf",
+      "asxPathDate": "2025-05-07",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20240906/pdf/067ljqrdj3hw6d.pdf",
+      "asxPathDate": "2024-09-06",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "EIQ",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260701/pdf/07170x3zbnyqwv.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-07-01",
+      "summary": "Placement commitments · AUD gross A$110,000,000 A$1.45 per share",
+      "detail": "Approximate institutional placement."
+    },
+    {
+      "ticker": "EIQ",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250507/pdf/06jhjkyh78b5sb.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-05-07",
+      "summary": "Placement commitments · AUD gross A$17,300,000 A$0.3 per share",
+      "detail": "Institutional placement commitments."
+    },
+    {
+      "ticker": "EIQ",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240906/pdf/067ljqrdj3hw6d.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-09-06",
+      "summary": "Placement commitments · AUD gross A$7,100,000 A$0.15 per share",
+      "detail": "Placement commitments."
     }
   ]
 }

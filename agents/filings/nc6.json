@@ -1,7 +1,7 @@
 {
   "ticker": "NC6",
   "company": "Nanollose",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261030/pdf/0760pvh8ckx0n7.pdf",
@@ -54,6 +54,13 @@
       "asxPathDate": "2026-05-12",
       "citedBy": [
         "https://asxbiotech.com.au/companies/nc6/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260506/pdf/06z9151c041ffn.pdf",
+      "asxPathDate": "2026-05-06",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
       ]
     },
     {
@@ -156,6 +163,13 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20250520/pdf/06jxhrty76jg70.pdf",
+      "asxPathDate": "2025-05-20",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20250520/pdf/06jwxlr8hf8fp4.pdf",
       "asxPathDate": "2025-05-20",
       "citedBy": [
@@ -182,6 +196,28 @@
       "citedBy": [
         "https://asxbiotech.com.au/companies/nc6/"
       ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "NC6",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260506/pdf/06z9151c041ffn.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-05-06",
+      "summary": "Option exercises · AUD gross A$1,580,000 Price not captured",
+      "detail": "Cumulative proceeds since 1 April from options exercised at A$0.025 and A$0.05."
+    },
+    {
+      "ticker": "NC6",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250520/pdf/06jxhrty76jg70.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-05-20",
+      "summary": "Entitlement offer · AUD gross A$1,050,000 Price not captured",
+      "detail": "Approximate total at completion including shortfall. Excludes the concurrent strategic placement. ASX lodgement date shown."
     }
   ]
 }

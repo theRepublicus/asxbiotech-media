@@ -1,7 +1,7 @@
 {
   "ticker": "NEU",
   "company": "Neuren Pharmaceuticals",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261204/pdf/077ghw635nf3qg.pdf",
@@ -126,10 +126,38 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20260107/pdf/06v1f1ntdsv29p.pdf",
+      "asxPathDate": "2026-01-07",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20250228/pdf/06g30h1bxsb62r.pdf",
       "asxPathDate": "2025-02-28",
       "citedBy": [
         "https://asxbiotech.com.au/companies/neu/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20240809/pdf/066gd3hmzlyp3z.pdf",
+      "asxPathDate": "2024-08-09",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20240527/pdf/063ysycd36ykzt.pdf",
+      "asxPathDate": "2024-05-27",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20231218/pdf/05ynsltjgwkzz2.pdf",
+      "asxPathDate": "2023-12-18",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
       ]
     },
     {
@@ -145,6 +173,48 @@
       "citedBy": [
         "https://asxbiotech.com.au/companies/neu/"
       ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "NEU",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260107/pdf/06v1f1ntdsv29p.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-01-07",
+      "summary": "NNZ-2591 · Phase II publication Phelan-McDermid syndrome",
+      "detail": "Neuren reported that clinicians and caregivers observed symptom improvements during the 13-week study in children aged 3 to 12. Limit · This publication describes a previously completed open-label trial without a blinded comparison."
+    },
+    {
+      "ticker": "NEU",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240809/pdf/066gd3hmzlyp3z.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-08-09",
+      "summary": "NNZ-2591 phase 2 Angelman syndrome",
+      "detail": "Clinician and caregiver global assessments improved significantly from baseline. Limit · The measures were specific to Angelman syndrome."
+    },
+    {
+      "ticker": "NEU",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240527/pdf/063ysycd36ykzt.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-05-27",
+      "summary": "NNZ-2591 phase 2 Pitt Hopkins syndrome",
+      "detail": "All four syndrome-specific measures showed statistically significant improvement from baseline. Limit · Long-term persistence of the changes remained uncertain."
+    },
+    {
+      "ticker": "NEU",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20231218/pdf/05ynsltjgwkzz2.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-12-18",
+      "summary": "NNZ-2591 phase 2 Phelan-McDermid syndrome",
+      "detail": "Clinicians and caregivers reported improvement across several measures. Limit · Changes from baseline do not establish benefit over placebo."
     }
   ]
 }

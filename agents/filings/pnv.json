@@ -1,7 +1,7 @@
 {
   "ticker": "PNV",
   "company": "PolyNovo",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261126/pdf/0773z4ys332fxt.pdf",
@@ -220,7 +220,8 @@
       "url": "https://announcements.asx.com.au/asxpdf/20250912/pdf/06p4qm27hlxlsj.pdf",
       "asxPathDate": "2025-09-12",
       "citedBy": [
-        "https://asxbiotech.com.au/companies/pnv/"
+        "https://asxbiotech.com.au/companies/pnv/",
+        "https://asxbiotech.com.au/clinical-trial-results/"
       ]
     },
     {
@@ -321,6 +322,35 @@
       "citedBy": [
         "https://asxbiotech.com.au/companies/pnv/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20221123/pdf/45hxlgqh8z3hdm.pdf",
+      "asxPathDate": "2022-11-23",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "PNV",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20221123/pdf/45hxlgqh8z3hdm.pdf",
+      "pages": "1",
+      "asxPathDate": "2022-11-23",
+      "summary": "Placement commitments · AUD gross A$30,000,000 A$1.9 per share",
+      "detail": "Institutional commitments only."
+    },
+    {
+      "ticker": "PNV",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250912/pdf/06p4qm27hlxlsj.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-09-12",
+      "summary": "NovoSorb BTM · Interim Diabetes-related wound healing",
+      "detail": "At 12 months, 66.7% of treated wounds healed completely versus 56.5% under standard care (p = 0.48). Limit · The difference was not statistically significant. The percentages refer to wounds."
     }
   ]
 }

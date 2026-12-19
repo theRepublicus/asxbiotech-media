@@ -1,7 +1,7 @@
 {
   "ticker": "FPH",
   "company": "Fisher & Paykel Healthcare",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261126/pdf/0772krlmvdc5q7.pdf",
@@ -73,7 +73,8 @@
       "asxPathDate": "2025-05-28",
       "citedBy": [
         "https://asxbiotech.com.au/companies/fph/",
-        "https://asxbiotech.com.au/company-research/fph/"
+        "https://asxbiotech.com.au/company-research/fph/",
+        "https://asxbiotech.com.au/clinical-trial-results/"
       ]
     },
     {
@@ -131,6 +132,18 @@
       "citedBy": [
         "https://asxbiotech.com.au/companies/fph/"
       ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "FPH",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250528/pdf/06k56fclp51n30.pdf",
+      "pages": "20",
+      "asxPathDate": "2025-05-28",
+      "summary": "Nasal high flow versus noninvasive ventilation Acute respiratory failure",
+      "detail": "Fisher & Paykel Healthcare cited a randomised trial supporting nasal high flow as an alternative for most causes of acute respiratory failure. Limit · The issuer summarised an external study. This does not establish superiority or apply to every patient group."
     }
   ]
 }

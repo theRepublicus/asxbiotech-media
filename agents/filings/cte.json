@@ -1,7 +1,7 @@
 {
   "ticker": "CTE",
   "company": "Cryosite",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261117/pdf/076nxm38ptp5t7.pdf",
@@ -23,7 +23,8 @@
       "asxPathDate": "2026-08-18",
       "citedBy": [
         "https://asxbiotech.com.au/companies/cte/",
-        "https://asxbiotech.com.au/company-research/cte/"
+        "https://asxbiotech.com.au/company-research/cte/",
+        "https://asxbiotech.com.au/capital-raises/"
       ]
     },
     {
@@ -81,6 +82,18 @@
       "citedBy": [
         "https://asxbiotech.com.au/companies/cte/"
       ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "CTE",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260818/pdf/072wmkgb771rxl.pdf",
+      "pages": "44",
+      "asxPathDate": "2026-08-18",
+      "summary": "Secured loan · AUD gross A$6,650,000 Debt financing",
+      "detail": "Cryosite financed part of its Auburn warehouse acquisition with an interest-only bank loan in FY2026. The amount is debt financing."
     }
   ]
 }

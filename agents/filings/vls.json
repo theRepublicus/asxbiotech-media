@@ -1,7 +1,7 @@
 {
   "ticker": "VLS",
   "company": "VITA LIFE SCIENCES LIMITED",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261210/pdf/077py9wcjrdz6n.pdf",
@@ -19,5 +19,6 @@
         "https://asxbiotech.com.au/company-research/vls/"
       ]
     }
-  ]
+  ],
+  "disclosures": []
 }

@@ -1,7 +1,7 @@
 {
   "ticker": "ILA",
   "company": "Island Pharmaceuticals",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261214/pdf/077td80lb5x459.pdf",
@@ -36,6 +36,13 @@
       "asxPathDate": "2026-12-08",
       "citedBy": [
         "https://asxbiotech.com.au/companies/ila/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261204/pdf/077gc10k5bswwz.pdf",
+      "asxPathDate": "2026-12-04",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
       ]
     },
     {
@@ -148,11 +155,32 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20260204/pdf/06vychj66y0mn1.pdf",
+      "asxPathDate": "2026-02-04",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20251203/pdf/06sw17b0mg9q6w.pdf",
+      "asxPathDate": "2025-12-03",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20250829/pdf/06nk2wrb2yxq9z.pdf",
       "asxPathDate": "2025-08-29",
       "citedBy": [
         "https://asxbiotech.com.au/companies/ila/",
         "https://asxbiotech.com.au/company-research/ila/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250811/pdf/06mr14k2vmlwsw.pdf",
+      "asxPathDate": "2025-08-11",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
       ]
     },
     {
@@ -163,11 +191,104 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20250521/pdf/06jyfrhwf587q2.pdf",
+      "asxPathDate": "2025-05-21",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20241003/pdf/068pk1ng0f19j4.pdf",
+      "asxPathDate": "2024-10-03",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20240829/pdf/0677r7qxy4kxc0.pdf",
       "asxPathDate": "2024-08-29",
       "citedBy": [
         "https://asxbiotech.com.au/companies/ila/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20240319/pdf/061n74k2skhbnc.pdf",
+      "asxPathDate": "2024-03-19",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "ILA",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20261204/pdf/077gc10k5bswwz.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-12-04",
+      "summary": "Option exercises · AUD gross A$1,360,000 A$0.07 per option",
+      "detail": "Proceeds from 19,428,969 options."
+    },
+    {
+      "ticker": "ILA",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260204/pdf/06vychj66y0mn1.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-02-04",
+      "summary": "Placement · AUD gross A$9,000,000 A$0.35 per share",
+      "detail": "Strategic placement for US biodefence work."
+    },
+    {
+      "ticker": "ILA",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20251203/pdf/06sw17b0mg9q6w.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-12-03",
+      "summary": "Option exercises · AUD gross A$1,010,028 A$0.07 per option",
+      "detail": "New funding from option exercise."
+    },
+    {
+      "ticker": "ILA",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250811/pdf/06mr14k2vmlwsw.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-08-11",
+      "summary": "Option exercises · AUD gross A$350,000 A$0.07 per option",
+      "detail": "Five million options exercised by MWP Partners."
+    },
+    {
+      "ticker": "ILA",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250521/pdf/06jyfrhwf587q2.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-05-21",
+      "summary": "Placement · AUD gross A$3,600,000 A$0.15 per share",
+      "detail": "Placement of ordinary shares."
+    },
+    {
+      "ticker": "ILA",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20241003/pdf/068pk1ng0f19j4.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-10-03",
+      "summary": "Placement commitments · AUD gross A$3,500,000 A$0.07 per share",
+      "detail": "Placement price excludes attached options."
+    },
+    {
+      "ticker": "ILA",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240319/pdf/061n74k2skhbnc.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-03-19",
+      "summary": "Entitlement offer · AUD gross A$1,950,000 A$0.06 per share",
+      "detail": "Approximate fully underwritten rights issue amount."
     }
   ]
 }

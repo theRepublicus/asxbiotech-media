@@ -1,7 +1,7 @@
 {
   "ticker": "COV",
   "company": "CLEO DIAGNOSTICS LTD",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261112/pdf/076j16k8172r1q.pdf",
@@ -33,6 +33,42 @@
       "citedBy": [
         "https://asxbiotech.com.au/companies/cov/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20251218/pdf/06th555qm9dyb2.pdf",
+      "asxPathDate": "2025-12-18",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20230818/pdf/05ssh213mbf8cz.pdf",
+      "asxPathDate": "2023-08-18",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "COV",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20251218/pdf/06th555qm9dyb2.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-12-18",
+      "summary": "Placement · AUD gross A$5,000,000 A$0.6 per share",
+      "detail": "Placement supporting US expansion."
+    },
+    {
+      "ticker": "COV",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230818/pdf/05ssh213mbf8cz.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-08-18",
+      "summary": "Initial public offering (IPO) · AUD gross A$12,000,000 A$0.2 per share",
+      "detail": "CLEO issued 60 million shares under the replacement prospectus."
     }
   ]
 }

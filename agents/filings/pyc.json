@@ -1,7 +1,7 @@
 {
   "ticker": "PYC",
   "company": "PYC Therapeutics",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261211/pdf/077r4p7yzsmpym.pdf",
@@ -108,7 +108,8 @@
       "url": "https://announcements.asx.com.au/asxpdf/20260304/pdf/06x1c0h7vwqftt.pdf",
       "asxPathDate": "2026-03-04",
       "citedBy": [
-        "https://asxbiotech.com.au/companies/pyc/"
+        "https://asxbiotech.com.au/companies/pyc/",
+        "https://asxbiotech.com.au/capital-raises/"
       ]
     },
     {
@@ -126,6 +127,13 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20260204/pdf/06vydgqhy5cdph.pdf",
+      "asxPathDate": "2026-02-04",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20250828/pdf/06nj84k1s43zyx.pdf",
       "asxPathDate": "2025-08-28",
       "citedBy": [
@@ -138,6 +146,13 @@
       "asxPathDate": "2025-04-28",
       "citedBy": [
         "https://asxbiotech.com.au/companies/pyc/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250417/pdf/06htvsbxlmplcy.pdf",
+      "asxPathDate": "2025-04-17",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
       ]
     },
     {
@@ -176,6 +191,13 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20240318/pdf/061lwj0147mg94.pdf",
+      "asxPathDate": "2024-03-18",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20230718/pdf/05rr0p1n54kwrg.pdf",
       "asxPathDate": "2023-07-18",
       "citedBy": [
@@ -188,6 +210,65 @@
       "citedBy": [
         "https://asxbiotech.com.au/companies/pyc/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20230511/pdf/05plp2qsc6rs2f.pdf",
+      "asxPathDate": "2023-05-11",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "PYC",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260304/pdf/06x1c0h7vwqftt.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-03-04",
+      "summary": "Entitlement offer · AUD gross A$47,000,000 A$1.5 per share",
+      "detail": "Approximate retail component only."
+    },
+    {
+      "ticker": "PYC",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260204/pdf/06vydgqhy5cdph.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-02-04",
+      "summary": "Combined raising · AUD gross A$537,000,000 Price not captured",
+      "detail": "Placement and institutional entitlement commitments. Excludes the retail component."
+    },
+    {
+      "ticker": "PYC",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250417/pdf/06htvsbxlmplcy.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-04-17",
+      "summary": "Entitlement offer · AUD gross A$146,000,000 Price not captured",
+      "detail": "Approximate total proceeds including shortfall proceeds."
+    },
+    {
+      "ticker": "PYC",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240318/pdf/061lwj0147mg94.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-03-18",
+      "summary": "Institutional entitlement offer · AUD gross A$40,000,000 Price not captured",
+      "detail": "Institutional component only."
+    },
+    {
+      "ticker": "PYC",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230511/pdf/05plp2qsc6rs2f.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-05-11",
+      "summary": "Placement · AUD gross A$30,000,000 A$0.055 per share",
+      "detail": "Sophisticated and institutional investor placement."
     }
   ]
 }

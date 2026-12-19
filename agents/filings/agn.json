@@ -1,7 +1,7 @@
 {
   "ticker": "AGN",
   "company": "ARGENICA THERAPEUTICS LIMITED",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261119/pdf/076tb2sn23mtrg.pdf",
@@ -32,6 +32,76 @@
       "citedBy": [
         "https://asxbiotech.com.au/companies/agn/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250903/pdf/06nrzpyg3y3hj2.pdf",
+      "asxPathDate": "2025-09-03",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20240412/pdf/062fs7hzzjnpcl.pdf",
+      "asxPathDate": "2024-04-12",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20230602/pdf/05q99487ct4kz1.pdf",
+      "asxPathDate": "2023-06-02",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20220603/pdf/459lnsxf84vt30.pdf",
+      "asxPathDate": "2022-06-03",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "AGN",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240412/pdf/062fs7hzzjnpcl.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-04-12",
+      "summary": "Placement commitments · AUD gross A$12,000,000 Price not captured",
+      "detail": "Placement commitments before settlement."
+    },
+    {
+      "ticker": "AGN",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230602/pdf/05q99487ct4kz1.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-06-02",
+      "summary": "Placement commitments · AUD gross A$4,000,000 Price not captured",
+      "detail": "Binding placement commitments."
+    },
+    {
+      "ticker": "AGN",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20220603/pdf/459lnsxf84vt30.pdf",
+      "pages": "1",
+      "asxPathDate": "2022-06-03",
+      "summary": "Placement commitments · AUD gross A$5,500,000 Price not captured",
+      "detail": "Binding commitments for the placement."
+    },
+    {
+      "ticker": "AGN",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250903/pdf/06nrzpyg3y3hj2.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-09-03",
+      "summary": "ARG-007 · Phase II Acute ischaemic stroke",
+      "detail": "Argenica reported meeting the primary safety endpoint with no significant difference in treatment-emergent adverse events. Limit · The safety endpoint does not establish functional recovery."
     }
   ]
 }

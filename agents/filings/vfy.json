@@ -1,7 +1,7 @@
 {
   "ticker": "VFY",
   "company": "Vitrafy Life Sciences",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261117/pdf/076pj4vsgzgx7p.pdf",
@@ -63,6 +63,13 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20260708/pdf/071h9nj9k1pvp4.pdf",
+      "asxPathDate": "2026-07-08",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20260619/pdf/070sh2r550q0ly.pdf",
       "asxPathDate": "2026-06-19",
       "citedBy": [
@@ -80,7 +87,8 @@
       "url": "https://announcements.asx.com.au/asxpdf/20260612/pdf/070khv1963ydm6.pdf",
       "asxPathDate": "2026-06-12",
       "citedBy": [
-        "https://asxbiotech.com.au/companies/vfy/"
+        "https://asxbiotech.com.au/companies/vfy/",
+        "https://asxbiotech.com.au/capital-raises/"
       ]
     },
     {
@@ -138,6 +146,45 @@
       "citedBy": [
         "https://asxbiotech.com.au/companies/vfy/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20241122/pdf/06br72jh27hcfr.pdf",
+      "asxPathDate": "2024-11-22",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "VFY",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260708/pdf/071h9nj9k1pvp4.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-07-08",
+      "summary": "Purchase plan · AUD gross A$2,000,000 A$2.6 per share",
+      "detail": "Capped offer after approximately A$9.4m in applications."
+    },
+    {
+      "ticker": "VFY",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260612/pdf/070khv1963ydm6.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-06-12",
+      "summary": "Placement commitments · AUD gross A$30,000,000 A$2.6 per share",
+      "detail": "Institutional placement excluding the purchase plan."
+    },
+    {
+      "ticker": "VFY",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20241122/pdf/06br72jh27hcfr.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-11-22",
+      "summary": "Initial public offering (IPO) · AUD gross A$35,000,000 A$1.84 per share",
+      "detail": "Vitrafy offer. Quotation scheduled for 26 November."
     }
   ]
 }

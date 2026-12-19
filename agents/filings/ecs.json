@@ -1,7 +1,7 @@
 {
   "ticker": "ECS",
   "company": "ECS BOTANICS HOLDINGS LTD",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261019/pdf/075grwrh7clwgt.pdf",
@@ -32,6 +32,25 @@
       "citedBy": [
         "https://asxbiotech.com.au/companies/ecs/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20251113/pdf/06rwkgm5j412h1.pdf",
+      "asxPathDate": "2025-11-13",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "ECS",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20251113/pdf/06rwkgm5j412h1.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-11-13",
+      "summary": "Placement commitments · AUD gross A$1,950,000 A$0.0065 per share",
+      "detail": "Price per ordinary share, excluding option exercise."
     }
   ]
 }

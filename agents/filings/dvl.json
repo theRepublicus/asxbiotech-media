@@ -1,7 +1,7 @@
 {
   "ticker": "DVL",
   "company": "DORSAVI LTD",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261119/pdf/076sbh01886hlq.pdf",
@@ -20,10 +20,24 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20261006/pdf/074zb6817vpz24.pdf",
+      "asxPathDate": "2026-10-06",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20260730/pdf/0726qg05v1b9ns.pdf",
       "asxPathDate": "2026-07-30",
       "citedBy": [
         "https://asxbiotech.com.au/companies/dvl/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260615/pdf/070msywzx0xbng.pdf",
+      "asxPathDate": "2026-06-15",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
       ]
     },
     {
@@ -32,6 +46,79 @@
       "citedBy": [
         "https://asxbiotech.com.au/companies/dvl/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250818/pdf/06mz4qx9cxq8rs.pdf",
+      "asxPathDate": "2025-08-18",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20240724/pdf/065w8m69bvx093.pdf",
+      "asxPathDate": "2024-07-24",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20220826/pdf/45dbh071nh65dt.pdf",
+      "asxPathDate": "2022-08-26",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "DVL",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20261006/pdf/074zb6817vpz24.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-10-06",
+      "summary": "Placement commitments · AUD gross A$3,000,000 A$0.022 per share",
+      "detail": "Funding for robotics and RRAM development."
+    },
+    {
+      "ticker": "DVL",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260615/pdf/070msywzx0xbng.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-06-15",
+      "summary": "Option exercises · AUD gross A$500,000 Price not captured",
+      "detail": "Proceeds from 25 million unlisted options."
+    },
+    {
+      "ticker": "DVL",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250818/pdf/06mz4qx9cxq8rs.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-08-18",
+      "summary": "Placement commitments · AUD gross A$5,000,000 A$0.04 per share",
+      "detail": "Funding for RRAM development."
+    },
+    {
+      "ticker": "DVL",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240724/pdf/065w8m69bvx093.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-07-24",
+      "summary": "Placement commitments · AUD gross A$1,100,000 A$0.011 per share",
+      "detail": "Firm placement commitments."
+    },
+    {
+      "ticker": "DVL",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20220826/pdf/45dbh071nh65dt.pdf",
+      "pages": "1",
+      "asxPathDate": "2022-08-26",
+      "summary": "Entitlement offer · AUD gross A$297,073 A$0.01 per share",
+      "detail": "Entitlements only. Excludes the associated placement."
     }
   ]
 }

@@ -1,8 +1,15 @@
 {
   "ticker": "VBS",
   "company": "VECTUS BIOSYSTEMS LIMITED",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261210/pdf/077pmcrnz1mw49.pdf",
+      "asxPathDate": "2026-12-10",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261029/pdf/075zh5nkf724m8.pdf",
       "asxPathDate": "2026-10-29",
@@ -19,11 +26,57 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20260522/pdf/06zw30s6msg87d.pdf",
+      "asxPathDate": "2026-05-22",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20260430/pdf/06z2nngt84z735.pdf",
       "asxPathDate": "2026-04-30",
       "citedBy": [
         "https://asxbiotech.com.au/companies/vbs/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20221202/pdf/45jcs75b4x4kyj.pdf",
+      "asxPathDate": "2022-12-02",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "VBS",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20261210/pdf/077pmcrnz1mw49.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-12-10",
+      "summary": "Placement commitments · AUD gross A$372,000 A$0.05 per share",
+      "detail": "7.44 million shares. Vectus expected quotation around 17 December."
+    },
+    {
+      "ticker": "VBS",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260522/pdf/06zw30s6msg87d.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-05-22",
+      "summary": "Placement commitments · AUD gross A$791,000 A$0.1 per share",
+      "detail": "Placement amount before costs."
+    },
+    {
+      "ticker": "VBS",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20221202/pdf/45jcs75b4x4kyj.pdf",
+      "pages": "1",
+      "asxPathDate": "2022-12-02",
+      "summary": "Placement · AUD gross A$3,653,069.6 A$0.8 per share",
+      "detail": "Final amount before costs."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "ticker": "1AD",
   "company": "ADALTA LIMITED",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261217/pdf/077y40ry24nj07.pdf",
@@ -36,11 +36,115 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20260504/pdf/06z6bk1dlp5zb6.pdf",
+      "asxPathDate": "2026-05-04",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20260430/pdf/06z15tv3ml2v8p.pdf",
       "asxPathDate": "2026-04-30",
       "citedBy": [
         "https://asxbiotech.com.au/companies/1ad/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260113/pdf/06v6fddqrvwxxs.pdf",
+      "asxPathDate": "2026-01-13",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250613/pdf/06kpyxf7lfgmwm.pdf",
+      "asxPathDate": "2025-06-13",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20240603/pdf/06461sjmh0vyc2.pdf",
+      "asxPathDate": "2024-06-03",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20231107/pdf/05x1nk55c6cnzc.pdf",
+      "asxPathDate": "2023-11-07",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20230713/pdf/05rljzk5jf0rsm.pdf",
+      "asxPathDate": "2023-07-13",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "1AD",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260504/pdf/06z6bk1dlp5zb6.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-05-04",
+      "summary": "Placement · AUD gross A$2,500,000 A$0.004 per share",
+      "detail": "Strategic placement for the BZDS1901 programme."
+    },
+    {
+      "ticker": "1AD",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260113/pdf/06v6fddqrvwxxs.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-01-13",
+      "summary": "Placement · AUD gross A$1,200,000 A$0.005 per share",
+      "detail": "Strategic placement for CAR-T development."
+    },
+    {
+      "ticker": "1AD",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250613/pdf/06kpyxf7lfgmwm.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-06-13",
+      "summary": "Entitlement offer · AUD gross A$1,284,281 A$0.003 per share",
+      "detail": "Final rights issue total including the June shortfall placement. Supersedes the initial close."
+    },
+    {
+      "ticker": "1AD",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240603/pdf/06461sjmh0vyc2.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-06-03",
+      "summary": "Option exercises · AUD gross A$1,877,109 A$0.03 per option",
+      "detail": "Exercise of the 1ADOA series."
+    },
+    {
+      "ticker": "1AD",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20231107/pdf/05x1nk55c6cnzc.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-11-07",
+      "summary": "Placement · AUD gross A$1,650,000 A$0.02 per share",
+      "detail": "Institutional placement for clinical development and partnering."
+    },
+    {
+      "ticker": "1AD",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230713/pdf/05rljzk5jf0rsm.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-07-13",
+      "summary": "Shortfall placement · AUD gross A$1,870,000 A$0.025 per share",
+      "detail": "Shortfall facility only. Excludes initial rights subscriptions."
     }
   ]
 }

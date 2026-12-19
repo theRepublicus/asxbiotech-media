@@ -4,6 +4,10 @@
 
 Cite the canonical web page and check the linked filings. Preserve reporting dates, currencies and qualifications. Targets can change. Missing values are unknown.
 
+[Full text of all canonical pages in one download](https://asxbiotech.com.au/llms-full.txt)
+[Financings, annual issuance and clinical results with ASX page references](https://asxbiotech.com.au/agents/disclosures.json)
+Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.
+
 [All pages, canonical URLs and SHA-256 hashes of Markdown](https://asxbiotech.com.au/agents/index.json)
 [Ticker lookup with profiles, analysis and linked ASX filings](https://asxbiotech.com.au/agents/companies.json)
 Use the profile for reported facts and the analysis for interpretation. Check the reporting period in each source. Filing lists cover linked PDFs only.

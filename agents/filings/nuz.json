@@ -1,13 +1,14 @@
 {
   "ticker": "NUZ",
   "company": "Neurizon Therapeutics",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261211/pdf/077qwdsvmd1c0s.pdf",
       "asxPathDate": "2026-12-11",
       "citedBy": [
-        "https://asxbiotech.com.au/companies/nuz/"
+        "https://asxbiotech.com.au/companies/nuz/",
+        "https://asxbiotech.com.au/capital-raises/"
       ]
     },
     {
@@ -49,7 +50,8 @@
       "url": "https://announcements.asx.com.au/asxpdf/20261102/pdf/07643bh23g0nvx.pdf",
       "asxPathDate": "2026-11-02",
       "citedBy": [
-        "https://asxbiotech.com.au/companies/nuz/"
+        "https://asxbiotech.com.au/companies/nuz/",
+        "https://asxbiotech.com.au/capital-raises/"
       ]
     },
     {
@@ -118,6 +120,27 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20260416/pdf/06yjzr2frhg46y.pdf",
+      "asxPathDate": "2026-04-16",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260127/pdf/06vlslbgqlb3n1.pdf",
+      "asxPathDate": "2026-01-27",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250918/pdf/06pcc0j0gxbjv2.pdf",
+      "asxPathDate": "2025-09-18",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20250826/pdf/06nbsr5kvmcyqw.pdf",
       "asxPathDate": "2025-08-26",
       "citedBy": [
@@ -126,11 +149,114 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20250820/pdf/06n2pcbnzyprvd.pdf",
+      "asxPathDate": "2025-08-20",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20241216/pdf/06cp96987n0mt3.pdf",
+      "asxPathDate": "2024-12-16",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20240830/pdf/067bjzg3xb3pf1.pdf",
       "asxPathDate": "2024-08-30",
       "citedBy": [
         "https://asxbiotech.com.au/companies/nuz/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20240621/pdf/064sw19qlg60h4.pdf",
+      "asxPathDate": "2024-06-21",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "NUZ",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20261211/pdf/077qwdsvmd1c0s.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-12-11",
+      "summary": "Purchase plan · AUD gross A$906,500 A$0.068 per share",
+      "detail": "Purchase plan proceeds, separate from the placement."
+    },
+    {
+      "ticker": "NUZ",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20261102/pdf/07643bh23g0nvx.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-11-02",
+      "summary": "Placement commitments · AUD gross A$4,300,000 A$0.068 per share",
+      "detail": "Includes A$150,000 from directors and management. Director participation required approval."
+    },
+    {
+      "ticker": "NUZ",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260416/pdf/06yjzr2frhg46y.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-04-16",
+      "summary": "Shortfall placement · AUD gross A$2,657,000 A$0.08 per share",
+      "detail": "Commitments for part of the entitlement shortfall."
+    },
+    {
+      "ticker": "NUZ",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260127/pdf/06vlslbgqlb3n1.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-01-27",
+      "summary": "Entitlement offer · AUD gross A$5,880,000 A$0.08 per share",
+      "detail": "Initial proceeds from 73.5 million shares before the shortfall placement."
+    },
+    {
+      "ticker": "NUZ",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250918/pdf/06pcc0j0gxbjv2.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-09-18",
+      "summary": "Placement commitments · AUD gross A$5,000,000 A$0.12 per share",
+      "detail": "Institutional placement."
+    },
+    {
+      "ticker": "NUZ",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240621/pdf/064sw19qlg60h4.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-06-21",
+      "summary": "Placement commitments · AUD gross A$10,000,000 A$0.19 per share",
+      "detail": "PharmAust institutional placement before the change of name to Neurizon."
+    },
+    {
+      "ticker": "NUZ",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250820/pdf/06n2pcbnzyprvd.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-08-20",
+      "summary": "NUZ-001 · Open-label extension Long-term tolerability",
+      "detail": "Neurizon reported meeting the primary safety and tolerability endpoint at the recommended Phase II dose. Limit · Patients continuing into an extension may differ from those who withdrew."
+    },
+    {
+      "ticker": "NUZ",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20241216/pdf/06cp96987n0mt3.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-12-16",
+      "summary": "NUZ-001 extension ALS survival",
+      "detail": "The eight-month interim analysis reported a death hazard ratio of 0.219 against matched untreated controls. Limit · The open-label extension used external controls. Matching cannot eliminate selection bias."
     }
   ]
 }

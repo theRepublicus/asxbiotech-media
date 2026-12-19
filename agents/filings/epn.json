@@ -1,7 +1,7 @@
 {
   "ticker": "EPN",
   "company": "EPSILON HEALTHCARE LIMITED",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261030/pdf/07617993q0dvm8.pdf",
@@ -24,6 +24,42 @@
       "citedBy": [
         "https://asxbiotech.com.au/companies/epn/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20241219/pdf/06cvsd916mswk5.pdf",
+      "asxPathDate": "2024-12-19",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20220902/pdf/45dnzftcfh9fqn.pdf",
+      "asxPathDate": "2022-09-02",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "EPN",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20241219/pdf/06cvsd916mswk5.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-12-19",
+      "summary": "Placement ceiling · AUD gross A$720,000 A$0.016 per share",
+      "detail": "Maximum implied by up to 45 million shares at A$0.016. Final subscriptions may differ."
+    },
+    {
+      "ticker": "EPN",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20220902/pdf/45dnzftcfh9fqn.pdf",
+      "pages": "1",
+      "asxPathDate": "2022-09-02",
+      "summary": "Placement commitments · AUD gross A$1,650,000 A$0.0275 per share",
+      "detail": "Working capital placement."
     }
   ]
 }

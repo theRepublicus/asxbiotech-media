@@ -1,7 +1,7 @@
 {
   "ticker": "CVB",
   "company": "CurveBeam AI",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261201/pdf/077bhwhwfykw3c.pdf",
@@ -86,7 +86,8 @@
       "url": "https://announcements.asx.com.au/asxpdf/20260918/pdf/07477yqgc1hrzx.pdf",
       "asxPathDate": "2026-09-18",
       "citedBy": [
-        "https://asxbiotech.com.au/companies/cvb/"
+        "https://asxbiotech.com.au/companies/cvb/",
+        "https://asxbiotech.com.au/capital-raises/"
       ]
     },
     {
@@ -150,7 +151,8 @@
       "url": "https://announcements.asx.com.au/asxpdf/20260901/pdf/073kgtgpqt2pyz.pdf",
       "asxPathDate": "2026-09-01",
       "citedBy": [
-        "https://asxbiotech.com.au/companies/cvb/"
+        "https://asxbiotech.com.au/companies/cvb/",
+        "https://asxbiotech.com.au/capital-raises/"
       ]
     },
     {
@@ -173,7 +175,8 @@
       "url": "https://announcements.asx.com.au/asxpdf/20260708/pdf/071hjnjsd1y16d.pdf",
       "asxPathDate": "2026-07-08",
       "citedBy": [
-        "https://asxbiotech.com.au/companies/cvb/"
+        "https://asxbiotech.com.au/companies/cvb/",
+        "https://asxbiotech.com.au/capital-raises/"
       ]
     },
     {
@@ -233,6 +236,13 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20251007/pdf/06q6c6x42q7448.pdf",
+      "asxPathDate": "2025-10-07",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20250930/pdf/06pvqkkpgz1hh6.pdf",
       "asxPathDate": "2025-09-30",
       "citedBy": [
@@ -262,6 +272,13 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20240828/pdf/0674pct10h4dy8.pdf",
+      "asxPathDate": "2024-08-28",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20240820/pdf/066szpw9n0pfwd.pdf",
       "asxPathDate": "2024-08-20",
       "citedBy": [
@@ -281,6 +298,75 @@
       "citedBy": [
         "https://asxbiotech.com.au/companies/cvb/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20230821/pdf/05svh4dwcbxns2.pdf",
+      "asxPathDate": "2023-08-21",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "CVB",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260918/pdf/07477yqgc1hrzx.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-09-18",
+      "summary": "Combined raising · AUD gross A$1,750,000 A$0.018 per share",
+      "detail": "A$1.39m shortfall plus an A$360,000 placement. Excludes the original subscriptions."
+    },
+    {
+      "ticker": "CVB",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260901/pdf/073kgtgpqt2pyz.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-09-01",
+      "summary": "Purchase plan · AUD gross A$606,150.26 A$0.018 per share",
+      "detail": "Initial subscriptions before the shortfall offer."
+    },
+    {
+      "ticker": "CVB",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260708/pdf/071hjnjsd1y16d.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-07-08",
+      "summary": "Conditional placement · AUD gross A$5,000,000 A$0.02 per share",
+      "detail": "Institutional and related party placement subject to shareholder approval. Excludes the purchase plan."
+    },
+    {
+      "ticker": "CVB",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20251007/pdf/06q6c6x42q7448.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-10-07",
+      "summary": "Placement · AUD gross A$5,600,000 A$0.09 per share",
+      "detail": "Settled portion of an A$6.5m placement. A$900,000 remained pending at this update."
+    },
+    {
+      "ticker": "CVB",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240828/pdf/0674pct10h4dy8.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-08-28",
+      "summary": "Retail offer · AUD gross A$1,640,000 A$0.18 per share",
+      "detail": "Approximately 9.13 million new shares including top-ups."
+    },
+    {
+      "ticker": "CVB",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230821/pdf/05svh4dwcbxns2.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-08-21",
+      "summary": "Initial public offering (IPO) · AUD gross A$25,000,000 A$0.48 per share",
+      "detail": "CurveBeam AI offer. Quotation scheduled for 23 August."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "ticker": "NOX",
   "company": "Noxopharm",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261217/pdf/077y4krm6m6328.pdf",
@@ -14,7 +14,8 @@
       "url": "https://announcements.asx.com.au/asxpdf/20261216/pdf/077wpw399vkgf0.pdf",
       "asxPathDate": "2026-12-16",
       "citedBy": [
-        "https://asxbiotech.com.au/companies/nox/"
+        "https://asxbiotech.com.au/companies/nox/",
+        "https://asxbiotech.com.au/capital-raises/"
       ]
     },
     {
@@ -87,7 +88,8 @@
       "url": "https://announcements.asx.com.au/asxpdf/20261102/pdf/0764c15j3k4c0k.pdf",
       "asxPathDate": "2026-11-02",
       "citedBy": [
-        "https://asxbiotech.com.au/companies/nox/"
+        "https://asxbiotech.com.au/companies/nox/",
+        "https://asxbiotech.com.au/capital-raises/"
       ]
     },
     {
@@ -176,6 +178,28 @@
       "citedBy": [
         "https://asxbiotech.com.au/companies/nox/"
       ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "NOX",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20261216/pdf/077wpw399vkgf0.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-12-16",
+      "summary": "Purchase plan · AUD gross A$393,000 A$0.042 per share",
+      "detail": "Gross purchase plan proceeds."
+    },
+    {
+      "ticker": "NOX",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20261102/pdf/0764c15j3k4c0k.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-11-02",
+      "summary": "Placement commitments · AUD gross A$1,500,000 A$0.042 per share",
+      "detail": "19.2% below the last trade. Excludes the share purchase plan and note conversion."
     }
   ]
 }

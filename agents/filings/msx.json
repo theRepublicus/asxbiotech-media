@@ -1,7 +1,7 @@
 {
   "ticker": "MSX",
   "company": "Miro Sciences",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261216/pdf/077x4259z0283h.pdf",
@@ -14,7 +14,8 @@
       "url": "https://announcements.asx.com.au/asxpdf/20261125/pdf/077167t1xsdlwb.pdf",
       "asxPathDate": "2026-11-25",
       "citedBy": [
-        "https://asxbiotech.com.au/companies/msx/"
+        "https://asxbiotech.com.au/companies/msx/",
+        "https://asxbiotech.com.au/capital-raises/"
       ]
     },
     {
@@ -53,6 +54,18 @@
       "citedBy": [
         "https://asxbiotech.com.au/companies/msx/"
       ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "MSX",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20261125/pdf/077167t1xsdlwb.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-11-25",
+      "summary": "Placement · AUD gross A$6,000,000 A$0.04 per share",
+      "detail": "Placement to progress Phase II work."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "ticker": "AN1",
   "company": "ANAGENICS LIMITED",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261105/pdf/07686z8kbtrlym.pdf",
@@ -33,6 +33,42 @@
       "citedBy": [
         "https://asxbiotech.com.au/companies/an1/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20251210/pdf/06t59qff6n4lbp.pdf",
+      "asxPathDate": "2025-12-10",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20240207/pdf/0605bsvszw3hf9.pdf",
+      "asxPathDate": "2024-02-07",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "AN1",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20251210/pdf/06t59qff6n4lbp.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-12-10",
+      "summary": "Placement commitments · AUD gross A$2,250,000 A$0.0046 per share",
+      "detail": "Two tranches before costs."
+    },
+    {
+      "ticker": "AN1",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240207/pdf/0605bsvszw3hf9.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-02-07",
+      "summary": "Placement · AUD gross A$1,300,000 A$0.016 per share",
+      "detail": "Approximate amount before costs."
     }
   ]
 }

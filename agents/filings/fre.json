@@ -1,7 +1,7 @@
 {
   "ticker": "FRE",
   "company": "Firebrick Pharma",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261117/pdf/076nw375x9qcl3.pdf",
@@ -65,7 +65,8 @@
       "url": "https://announcements.asx.com.au/asxpdf/20261012/pdf/07564swt8clfhb.pdf",
       "asxPathDate": "2026-10-12",
       "citedBy": [
-        "https://asxbiotech.com.au/companies/fre/"
+        "https://asxbiotech.com.au/companies/fre/",
+        "https://asxbiotech.com.au/capital-raises/"
       ]
     },
     {
@@ -137,7 +138,8 @@
       "url": "https://announcements.asx.com.au/asxpdf/20260331/pdf/06xzrrwsjtddqf.pdf",
       "asxPathDate": "2026-03-31",
       "citedBy": [
-        "https://asxbiotech.com.au/companies/fre/"
+        "https://asxbiotech.com.au/companies/fre/",
+        "https://asxbiotech.com.au/capital-raises/"
       ]
     },
     {
@@ -155,11 +157,25 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20251016/pdf/06qm93cxz0ql48.pdf",
+      "asxPathDate": "2025-10-16",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20250829/pdf/06nlmflx6k5j5w.pdf",
       "asxPathDate": "2025-08-29",
       "citedBy": [
         "https://asxbiotech.com.au/companies/fre/",
         "https://asxbiotech.com.au/company-research/fre/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250826/pdf/06nb0gcq2dk6f1.pdf",
+      "asxPathDate": "2025-08-26",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
       ]
     },
     {
@@ -173,7 +189,29 @@
       "url": "https://announcements.asx.com.au/asxpdf/20250626/pdf/06l3yq4nswnlbs.pdf",
       "asxPathDate": "2025-06-26",
       "citedBy": [
-        "https://asxbiotech.com.au/companies/fre/"
+        "https://asxbiotech.com.au/companies/fre/",
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250610/pdf/06kkzdtgfmnjtv.pdf",
+      "asxPathDate": "2025-06-10",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250304/pdf/06g71bq1pq661h.pdf",
+      "asxPathDate": "2025-03-04",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20241010/pdf/068ygk6x1n8gzt.pdf",
+      "asxPathDate": "2024-10-10",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
       ]
     },
     {
@@ -187,8 +225,118 @@
       "url": "https://announcements.asx.com.au/asxpdf/20230913/pdf/05ttqq62864zkl.pdf",
       "asxPathDate": "2023-09-13",
       "citedBy": [
-        "https://asxbiotech.com.au/companies/fre/"
+        "https://asxbiotech.com.au/companies/fre/",
+        "https://asxbiotech.com.au/clinical-trial-results/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20220125/pdf/45591dm35zkypd.pdf",
+      "asxPathDate": "2022-01-25",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "FRE",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20261012/pdf/07564swt8clfhb.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-10-12",
+      "summary": "Placement commitments · AUD gross A$732,000 A$0.035 per share",
+      "detail": "Approximate strategic placement commitments."
+    },
+    {
+      "ticker": "FRE",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260331/pdf/06xzrrwsjtddqf.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-03-31",
+      "summary": "Placement · AUD gross A$1,500,000 A$0.047 per share",
+      "detail": "Approximate placement amount."
+    },
+    {
+      "ticker": "FRE",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20251016/pdf/06qm93cxz0ql48.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-10-16",
+      "summary": "Placement · AUD gross A$102,000 A$0.085 per share",
+      "detail": "Additional investment of 1.2 million shares from the existing strategic investor."
+    },
+    {
+      "ticker": "FRE",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250826/pdf/06nb0gcq2dk6f1.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-08-26",
+      "summary": "Placement · AUD gross A$1,400,000 A$0.063 per share",
+      "detail": "Approximate follow-up funding after the June shortfall."
+    },
+    {
+      "ticker": "FRE",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250626/pdf/06l3yq4nswnlbs.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-06-26",
+      "summary": "Placement · AUD gross A$200,000 A$0.063 per share",
+      "detail": "Approximate initial amount raised before the August follow-up."
+    },
+    {
+      "ticker": "FRE",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250304/pdf/06g71bq1pq661h.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-03-04",
+      "summary": "Placement · AUD gross A$1,100,000 A$0.095 per share",
+      "detail": "Strategic investment linked to the Philippine licensing partner."
+    },
+    {
+      "ticker": "FRE",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20241010/pdf/068ygk6x1n8gzt.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-10-10",
+      "summary": "Purchase plan · AUD gross A$635,600 Price not captured",
+      "detail": "Purchase plan only. Excludes the expected shortfall placement."
+    },
+    {
+      "ticker": "FRE",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20220125/pdf/45591dm35zkypd.pdf",
+      "pages": "1",
+      "asxPathDate": "2022-01-25",
+      "summary": "Initial public offering (IPO) · AUD gross A$7,000,000 A$0.2 per share",
+      "detail": "Firebrick issued 35 million shares under its prospectus."
+    },
+    {
+      "ticker": "FRE",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250610/pdf/06kkzdtgfmnjtv.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-06-10",
+      "summary": "Nasodine · Phase III publication Common cold severity",
+      "detail": "Firebrick reported 40% lower overall cold severity versus saline spray when treatment began within 24 hours of symptom onset. Limit · This timing subgroup cannot establish the average effect for everyone enrolled."
+    },
+    {
+      "ticker": "FRE",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230913/pdf/05ttqq62864zkl.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-09-13",
+      "summary": "Nasodine phase 3 Overall cold severity",
+      "detail": "Nasodine missed the primary global severity score endpoint. Limit · The comparison assessed symptom severity in the common cold."
     }
   ]
 }

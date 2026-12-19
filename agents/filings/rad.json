@@ -1,7 +1,7 @@
 {
   "ticker": "RAD",
   "company": "RADIOPHARM THERANOSTICS LIMITED",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261216/pdf/077xln8xlf0qpg.pdf",
@@ -28,11 +28,132 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20260917/pdf/07465q7gl8cy58.pdf",
+      "asxPathDate": "2026-09-17",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260909/pdf/073wwv3tgpb00k.pdf",
+      "asxPathDate": "2026-09-09",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20260731/pdf/0728qncfkmpf0h.pdf",
       "asxPathDate": "2026-07-31",
       "citedBy": [
         "https://asxbiotech.com.au/companies/rad/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260724/pdf/07214f6j4x9m92.pdf",
+      "asxPathDate": "2026-07-24",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260722/pdf/071xy1fjltfzqx.pdf",
+      "asxPathDate": "2026-07-22",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20251203/pdf/06swzjdkfj5sfc.pdf",
+      "asxPathDate": "2025-12-03",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250110/pdf/06ddzgf095cphc.pdf",
+      "asxPathDate": "2025-01-10",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20240625/pdf/064x8glymdb295.pdf",
+      "asxPathDate": "2024-06-25",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "RAD",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260917/pdf/07465q7gl8cy58.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-09-17",
+      "summary": "Purchase plan · AUD gross A$3,000,000 A$0.009 per share",
+      "detail": "Approximate total including shareholder, director and shortfall subscriptions."
+    },
+    {
+      "ticker": "RAD",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260724/pdf/07214f6j4x9m92.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-07-24",
+      "summary": "Placement commitments · AUD gross A$6,700,000 A$0.015 per share",
+      "detail": "Approximate Australian and international placement only. Excludes the US direct offering and the share purchase plan."
+    },
+    {
+      "ticker": "RAD",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20251203/pdf/06swzjdkfj5sfc.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-12-03",
+      "summary": "Purchase plan · AUD gross A$400,000 A$0.03 per share",
+      "detail": "Rounded purchase plan amount."
+    },
+    {
+      "ticker": "RAD",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250110/pdf/06ddzgf095cphc.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-01-10",
+      "summary": "Placement · USD gross US$5,000,000 A$0.06 per share",
+      "detail": "Lantheus placement at an Australian-dollar share price."
+    },
+    {
+      "ticker": "RAD",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240625/pdf/064x8glymdb295.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-06-25",
+      "summary": "Placement · AUD gross A$70,000,000 Price not captured",
+      "detail": "Includes A$7.5m at A$0.05 and a further A$62.5m at A$0.04 per share."
+    },
+    {
+      "ticker": "RAD",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260909/pdf/073wwv3tgpb00k.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-09-09",
+      "summary": "RAD301 · Phase I Pancreatic cancer imaging",
+      "detail": "Radiopharm reported favourable biodistribution and safety in the subjects dosed. Limit · Early imaging data do not establish diagnostic accuracy in routine care."
+    },
+    {
+      "ticker": "RAD",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260722/pdf/071xy1fjltfzqx.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-07-22",
+      "summary": "RAD101 · Phase IIb Brain metastasis detection",
+      "detail": "PET showed 93% concordance with MRI across evaluable lesions, meeting the primary endpoint. Limit · This is a lesion-level comparison. Earlier patient-level percentages use a different denominator."
     }
   ]
 }

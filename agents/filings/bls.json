@@ -1,7 +1,7 @@
 {
   "ticker": "BLS",
   "company": "BLS Pharmaceuticals",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261118/pdf/076qqmqwzjdfkw.pdf",
@@ -81,7 +81,8 @@
       "asxPathDate": "2026-08-31",
       "citedBy": [
         "https://asxbiotech.com.au/companies/bls/",
-        "https://asxbiotech.com.au/company-research/bls/"
+        "https://asxbiotech.com.au/company-research/bls/",
+        "https://asxbiotech.com.au/capital-raises/"
       ]
     },
     {
@@ -102,8 +103,31 @@
       "url": "https://announcements.asx.com.au/asxpdf/20250829/pdf/06nl3f69fjjgmp.pdf",
       "asxPathDate": "2025-08-29",
       "citedBy": [
-        "https://asxbiotech.com.au/companies/bls/"
+        "https://asxbiotech.com.au/companies/bls/",
+        "https://asxbiotech.com.au/capital-raises/"
       ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "BLS",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260831/pdf/073htftwn12l5j.pdf",
+      "pages": "27",
+      "asxPathDate": "2026-08-31",
+      "summary": "Placement · AUD gross A$110,000 Price not captured",
+      "detail": "FY2026 placement for BLS Pharmaceuticals (formerly Bioxyne). Excludes A$1,337,420 from option conversions."
+    },
+    {
+      "ticker": "BLS",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250829/pdf/06nl3f69fjjgmp.pdf",
+      "pages": "24",
+      "asxPathDate": "2025-08-29",
+      "summary": "Placement · AUD gross A$2,890,000 Price not captured",
+      "detail": "Bioxyne (BXN, now BLS Pharmaceuticals) issued 115.6 million shares in FY2025. Quantities precede the June 2026 consolidation."
     }
   ]
 }

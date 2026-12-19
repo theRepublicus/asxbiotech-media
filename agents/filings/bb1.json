@@ -1,7 +1,7 @@
 {
   "ticker": "BB1",
   "company": "BlinkLab",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261119/pdf/076ss75wfc9yc1.pdf",
@@ -50,7 +50,8 @@
       "url": "https://announcements.asx.com.au/asxpdf/20260805/pdf/072fn74wkd9cqh.pdf",
       "asxPathDate": "2026-08-05",
       "citedBy": [
-        "https://asxbiotech.com.au/companies/bb1/"
+        "https://asxbiotech.com.au/companies/bb1/",
+        "https://asxbiotech.com.au/clinical-trial-results/"
       ]
     },
     {
@@ -86,7 +87,8 @@
       "url": "https://announcements.asx.com.au/asxpdf/20260416/pdf/06yjznyrpj7xt2.pdf",
       "asxPathDate": "2026-04-16",
       "citedBy": [
-        "https://asxbiotech.com.au/companies/bb1/"
+        "https://asxbiotech.com.au/companies/bb1/",
+        "https://asxbiotech.com.au/capital-raises/"
       ]
     },
     {
@@ -118,11 +120,67 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20250501/pdf/06j94z3v8zw5j8.pdf",
+      "asxPathDate": "2025-05-01",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20250401/pdf/06h7242b62qkxp.pdf",
       "asxPathDate": "2025-04-01",
       "citedBy": [
         "https://asxbiotech.com.au/companies/bb1/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20240402/pdf/0622x6r0l25j8d.pdf",
+      "asxPathDate": "2024-04-02",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "BB1",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260416/pdf/06yjznyrpj7xt2.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-04-16",
+      "summary": "Placement commitments · AUD gross A$17,500,000 A$0.65 per share",
+      "detail": "Institutional and sophisticated investor commitments before costs."
+    },
+    {
+      "ticker": "BB1",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250501/pdf/06j94z3v8zw5j8.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-05-01",
+      "summary": "Placement commitments · AUD gross A$7,660,000 A$0.3 per share",
+      "detail": "Includes A$210,000 subject to shareholder approval."
+    },
+    {
+      "ticker": "BB1",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240402/pdf/0622x6r0l25j8d.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-04-02",
+      "summary": "Initial public offering (IPO) · AUD gross A$7,000,000 A$0.2 per share",
+      "detail": "BlinkLab issued 35 million shares. Quotation was scheduled for 4 April."
+    },
+    {
+      "ticker": "BB1",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260805/pdf/072fn74wkd9cqh.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-08-05",
+      "summary": "European ADHD study Diagnostic performance",
+      "detail": "BlinkLab reported 82% sensitivity and 83% specificity in children aged 6 to 17 years. Limit · Case-control performance may differ in a general screening population."
     }
   ]
 }

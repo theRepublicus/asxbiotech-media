@@ -1,7 +1,7 @@
 {
   "ticker": "LGP",
   "company": "LITTLE GREEN PHARMA LTD",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261030/pdf/0762694ln536cr.pdf",
@@ -24,6 +24,25 @@
       "citedBy": [
         "https://asxbiotech.com.au/companies/lgp/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20230119/pdf/45ks0ww86sm05l.pdf",
+      "asxPathDate": "2023-01-19",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "LGP",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230119/pdf/45ks0ww86sm05l.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-01-19",
+      "summary": "Purchase plan · AUD gross A$897,500 A$0.2 per share",
+      "detail": "Applications for 4,487,500 shares."
     }
   ]
 }

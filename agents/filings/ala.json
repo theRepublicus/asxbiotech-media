@@ -1,7 +1,7 @@
 {
   "ticker": "ALA",
   "company": "Arovella Therapeutics",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261207/pdf/077jxbc3fc8szv.pdf",
@@ -141,11 +141,81 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20250226/pdf/06fz6cly8jy2v1.pdf",
+      "asxPathDate": "2025-02-26",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250110/pdf/06df13jb5rz2wx.pdf",
+      "asxPathDate": "2025-01-10",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20240822/pdf/066x8zkbyvcr0d.pdf",
       "asxPathDate": "2024-08-22",
       "citedBy": [
         "https://asxbiotech.com.au/companies/ala/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20240326/pdf/061w6rq84wdrsw.pdf",
+      "asxPathDate": "2024-03-26",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20230711/pdf/05rj8cpc6t7vtq.pdf",
+      "asxPathDate": "2023-07-11",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "ALA",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250226/pdf/06fz6cly8jy2v1.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-02-26",
+      "summary": "Placement commitments · AUD gross A$15,000,000 A$0.125 per share",
+      "detail": "New placement after an A$15m cornerstone default. See the earlier January commitment."
+    },
+    {
+      "ticker": "ALA",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250110/pdf/06df13jb5rz2wx.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-01-10",
+      "summary": "Placement commitments · AUD gross A$20,000,000 A$0.17 per share",
+      "detail": "Arovella subsequently reported an A$15m default on 26 Feb 2025. This headline cannot be treated as cash received."
+    },
+    {
+      "ticker": "ALA",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240326/pdf/061w6rq84wdrsw.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-03-26",
+      "summary": "Placement commitments · AUD gross A$12,500,000 A$0.1 per share",
+      "detail": "Placement commitments for clinical development."
+    },
+    {
+      "ticker": "ALA",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230711/pdf/05rj8cpc6t7vtq.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-07-11",
+      "summary": "Purchase plan · AUD gross A$2,200,000 Price not captured",
+      "detail": "Oversubscribed purchase plan."
     }
   ]
 }

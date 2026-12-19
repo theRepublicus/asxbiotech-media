@@ -1,7 +1,7 @@
 {
   "ticker": "BIT",
   "company": "BIOTRON LIMITED",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261028/pdf/075wrxljswpl8s.pdf",
@@ -24,6 +24,93 @@
       "citedBy": [
         "https://asxbiotech.com.au/companies/bit/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260130/pdf/06vrtwmtg460ys.pdf",
+      "asxPathDate": "2026-01-30",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20251202/pdf/06sv7l6q0jjll3.pdf",
+      "asxPathDate": "2025-12-02",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250408/pdf/06hhft1qmsr6x6.pdf",
+      "asxPathDate": "2025-04-08",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20240405/pdf/0626mpp3my6tft.pdf",
+      "asxPathDate": "2024-04-05",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20221124/pdf/45hzjpnt91m27p.pdf",
+      "asxPathDate": "2022-11-24",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "BIT",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260130/pdf/06vrtwmtg460ys.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-01-30",
+      "summary": "Entitlement offer · AUD gross A$1,523,862 Price not captured",
+      "detail": "Cumulative amount including a further A$878,000. Includes the December subscriptions."
+    },
+    {
+      "ticker": "BIT",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20251202/pdf/06sv7l6q0jjll3.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-12-02",
+      "summary": "Placement · AUD gross A$1,000,000 A$0.003 per share",
+      "detail": "Combined amount across two tranches, excluding the rights issue."
+    },
+    {
+      "ticker": "BIT",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250408/pdf/06hhft1qmsr6x6.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-04-08",
+      "summary": "Entitlement offer · AUD gross A$1,274,589 Price not captured",
+      "detail": "Amount at close before costs."
+    },
+    {
+      "ticker": "BIT",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20221124/pdf/45hzjpnt91m27p.pdf",
+      "pages": "1",
+      "asxPathDate": "2022-11-24",
+      "summary": "Entitlement offer · AUD gross A$4,200,000 A$0.06 per share",
+      "detail": "Rights component only. Excludes the A$1.8m top-up."
+    },
+    {
+      "ticker": "BIT",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240405/pdf/0626mpp3my6tft.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-04-05",
+      "summary": "BIT225-010 phase 2 HIV treatment safety",
+      "detail": "Biotron reported no serious adverse events attributed to BIT225. Limit · Preliminary safety findings cannot establish long-term viral control."
     }
   ]
 }

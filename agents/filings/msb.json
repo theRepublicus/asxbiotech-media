@@ -1,7 +1,7 @@
 {
   "ticker": "MSB",
   "company": "Mesoblast",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261201/pdf/077bqgmqx9x7df.pdf",
@@ -126,6 +126,13 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20250114/pdf/06dj1j012nhp57.pdf",
+      "asxPathDate": "2025-01-14",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20250110/pdf/06ddw3xs0nf9dg.pdf",
       "asxPathDate": "2025-01-10",
       "citedBy": [
@@ -172,6 +179,13 @@
       "asxPathDate": "2024-03-20",
       "citedBy": [
         "https://asxbiotech.com.au/companies/msb/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20240314/pdf/061h7yd8smq7pw.pdf",
+      "asxPathDate": "2024-03-14",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
       ]
     },
     {
@@ -224,11 +238,101 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20230426/pdf/45nzwjj1crpvs2.pdf",
+      "asxPathDate": "2023-04-26",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20221123/pdf/45hxl0bn3rmz48.pdf",
+      "asxPathDate": "2022-11-23",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20220816/pdf/45cwg0kntgdcg4.pdf",
       "asxPathDate": "2022-08-16",
       "citedBy": [
         "https://asxbiotech.com.au/companies/msb/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20220809/pdf/45cp3x3qd99p15.pdf",
+      "asxPathDate": "2022-08-09",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20220112/pdf/454xwg6lq84xz8.pdf",
+      "asxPathDate": "2022-01-12",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "MSB",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250114/pdf/06dj1j012nhp57.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-01-14",
+      "summary": "Placement · AUD gross A$260,000,000 A$2.5 per share",
+      "detail": "Global placement for the Ryoncil commercial launch."
+    },
+    {
+      "ticker": "MSB",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240314/pdf/061h7yd8smq7pw.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-03-14",
+      "summary": "Combined raising · AUD gross A$97,000,000 Price not captured",
+      "detail": "Cumulative entitlement and institutional placement proceeds including A$36.7m of new commitments."
+    },
+    {
+      "ticker": "MSB",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230426/pdf/45nzwjj1crpvs2.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-04-26",
+      "summary": "Placement · USD net US$40,000,000 A$0.85 per share",
+      "detail": "Approximate proceeds after transaction costs. The share price was quoted in Australian dollars."
+    },
+    {
+      "ticker": "MSB",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20220809/pdf/45cp3x3qd99p15.pdf",
+      "pages": "1",
+      "asxPathDate": "2022-08-09",
+      "summary": "Placement · USD gross US$45,000,000 A$0.75 per share",
+      "detail": "Global placement of 86.7 million ordinary shares. The issuer quoted the price in Australian dollars."
+    },
+    {
+      "ticker": "MSB",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20221123/pdf/45hxl0bn3rmz48.pdf",
+      "pages": "1",
+      "asxPathDate": "2022-11-23",
+      "summary": "MSB-GVHD001 phase 3 Paediatric graft-versus-host disease survival",
+      "detail": "Two-year overall survival was 51% in children treated with remestemcel-L. Limit · Published comparison cohorts included different patient populations."
+    },
+    {
+      "ticker": "MSB",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20220112/pdf/454xwg6lq84xz8.pdf",
+      "pages": "1",
+      "asxPathDate": "2022-01-12",
+      "summary": "Rexlemestrocel-L phase 3 Opioid use in chronic low back pain",
+      "detail": "Among baseline opioid users, 28% on cell therapy plus hyaluronic acid and 8% on saline were off opioids at 36 months. Limit · This subgroup does not represent all participants."
     }
   ]
 }

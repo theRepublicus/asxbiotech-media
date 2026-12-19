@@ -1,3 +1,9 @@
 User-agent: *
 Allow: /
+
 Sitemap: https://asxbiotech.com.au/sitemap.xml
+
+# Research guide: https://asxbiotech.com.au/llms.txt
+# Full text: https://asxbiotech.com.au/llms-full.txt
+# Page catalogue: https://asxbiotech.com.au/agents/index.json
+# ASX disclosures: https://asxbiotech.com.au/agents/disclosures.json

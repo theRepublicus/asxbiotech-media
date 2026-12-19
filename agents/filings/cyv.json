@@ -1,7 +1,7 @@
 {
   "ticker": "CYV",
   "company": "CERYVYN THERAPEUTICS LIMITED",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261202/pdf/077ccpk6zcytgs.pdf",
@@ -20,12 +20,42 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20260831/pdf/073jsb5lv7bg40.pdf",
+      "asxPathDate": "2026-08-31",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/",
+        "https://asxbiotech.com.au/clinical-trial-results/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20260727/pdf/0722qcvf9c0bcj.pdf",
       "asxPathDate": "2026-07-27",
       "citedBy": [
         "https://asxbiotech.com.au/companies/cyv/",
         "https://asxbiotech.com.au/company-research/cyv/"
       ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "CYV",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260831/pdf/073jsb5lv7bg40.pdf",
+      "pages": "34",
+      "asxPathDate": "2026-08-31",
+      "summary": "Ordinary share issue · AUD net A$41,407,000 Price not captured",
+      "detail": "Opthea (OPT, now Ceryvyn) reported this restated FY2025 amount after issue costs in Australian dollars. Excludes option exercises."
+    },
+    {
+      "ticker": "CYV",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260831/pdf/073jsb5lv7bg40.pdf",
+      "pages": "14",
+      "asxPathDate": "2026-08-31",
+      "summary": "Opthea (OPT) · COAST and ShORe phase 3 Wet age-related macular degeneration",
+      "detail": "Ceryvyn reported that the two 2025 trials failed to demonstrate efficacy for sozinibercept. Limit · Retrospective summary of two eye trials. It does not assess the later respiratory programme."
     }
   ]
 }

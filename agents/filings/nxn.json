@@ -1,7 +1,7 @@
 {
   "ticker": "NXN",
   "company": "NEXSEN LIMITED",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261102/pdf/076414nkhvx8gt.pdf",
@@ -17,6 +17,25 @@
         "https://asxbiotech.com.au/companies/nxn/",
         "https://asxbiotech.com.au/company-research/nxn/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20251010/pdf/06qcydnf73l0vm.pdf",
+      "asxPathDate": "2025-10-10",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "NXN",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20251010/pdf/06qcydnf73l0vm.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-10-10",
+      "summary": "Initial public offering (IPO) · AUD gross A$8,000,000 A$0.2 per share",
+      "detail": "Nexsen issued 40 million shares. Quotation was scheduled for 14 October."
     }
   ]
 }

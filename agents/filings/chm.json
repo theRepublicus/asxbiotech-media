@@ -1,7 +1,7 @@
 {
   "ticker": "CHM",
   "company": "CHIMERIC THERAPEUTICS LIMITED",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261029/pdf/075zjdwmbptf4p.pdf",
@@ -20,11 +20,115 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20260601/pdf/07054ddw98yjn1.pdf",
+      "asxPathDate": "2026-06-01",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20260429/pdf/06z05k82bp53qk.pdf",
       "asxPathDate": "2026-04-29",
       "citedBy": [
         "https://asxbiotech.com.au/companies/chm/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250520/pdf/06jxd3cdlm6p4c.pdf",
+      "asxPathDate": "2025-05-20",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250424/pdf/06j0fbnn7qvlsx.pdf",
+      "asxPathDate": "2025-04-24",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20241021/pdf/069c6lfrgcfbtc.pdf",
+      "asxPathDate": "2024-10-21",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20230623/pdf/05qxvyh4pf54w0.pdf",
+      "asxPathDate": "2023-06-23",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20220307/pdf/456rtj0drmd6t2.pdf",
+      "asxPathDate": "2022-03-07",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "CHM",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250520/pdf/06jxd3cdlm6p4c.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-05-20",
+      "summary": "Placement commitments · AUD gross A$6,600,000 A$0.004 per share",
+      "detail": "Share price excludes the exercise cost of attached options."
+    },
+    {
+      "ticker": "CHM",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250424/pdf/06j0fbnn7qvlsx.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-04-24",
+      "summary": "Entitlement offer · AUD gross A$1,000,000 A$0.005 per share",
+      "detail": "Approximate initial subscriptions from 365 holders. Excludes the shortfall."
+    },
+    {
+      "ticker": "CHM",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20241021/pdf/069c6lfrgcfbtc.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-10-21",
+      "summary": "Placement commitments · AUD gross A$5,000,000 A$0.008 per share",
+      "detail": "Two-tranche placement for CDH17 development."
+    },
+    {
+      "ticker": "CHM",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230623/pdf/05qxvyh4pf54w0.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-06-23",
+      "summary": "Purchase plan · AUD gross A$1,500,000 A$0.035 per share",
+      "detail": "Plan subscriptions only. Excludes the board and management placement."
+    },
+    {
+      "ticker": "CHM",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260601/pdf/07054ddw98yjn1.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-06-01",
+      "summary": "CHM CDH17 · Phase I/II Disease stabilisation",
+      "detail": "Nine of 11 evaluable patients had stable disease under RECIST criteria, including one for over 12 months. Limit · Stable disease and tumour shrinkage are distinct outcomes."
+    },
+    {
+      "ticker": "CHM",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20220307/pdf/456rtj0drmd6t2.pdf",
+      "pages": "1",
+      "asxPathDate": "2022-03-07",
+      "summary": "CORE NK phase 1 Blood cancer disease control",
+      "detail": "All three blood cancer patients had disease control at day 28. Limit · Disease control at one visit does not show how long a response lasts."
     }
   ]
 }

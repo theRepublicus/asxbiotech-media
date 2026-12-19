@@ -1,7 +1,7 @@
 {
   "ticker": "CGS",
   "company": "Cogstate",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261029/pdf/075yx3yz84kgrt.pdf",
@@ -51,7 +51,8 @@
       "asxPathDate": "2026-08-18",
       "citedBy": [
         "https://asxbiotech.com.au/companies/cgs/",
-        "https://asxbiotech.com.au/company-research/cgs/"
+        "https://asxbiotech.com.au/company-research/cgs/",
+        "https://asxbiotech.com.au/capital-raises/"
       ]
     },
     {
@@ -129,7 +130,8 @@
       "asxPathDate": "2025-08-22",
       "citedBy": [
         "https://asxbiotech.com.au/companies/cgs/",
-        "https://asxbiotech.com.au/company-research/cgs/"
+        "https://asxbiotech.com.au/company-research/cgs/",
+        "https://asxbiotech.com.au/capital-raises/"
       ]
     },
     {
@@ -143,8 +145,75 @@
       "url": "https://announcements.asx.com.au/asxpdf/20240822/pdf/066wsdcgvf5zg7.pdf",
       "asxPathDate": "2024-08-22",
       "citedBy": [
-        "https://asxbiotech.com.au/companies/cgs/"
+        "https://asxbiotech.com.au/companies/cgs/",
+        "https://asxbiotech.com.au/capital-raises/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20230822/pdf/05swfn5zcwcwb0.pdf",
+      "asxPathDate": "2023-08-22",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20220830/pdf/45dggwn78d861x.pdf",
+      "asxPathDate": "2022-08-30",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "CGS",
+      "kind": "annualIssuance",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20220830/pdf/45dggwn78d861x.pdf",
+      "pages": "44",
+      "asxPathDate": "2022-08-30",
+      "summary": "USD · Year to 30 Jun 2022 US$1,408,267",
+      "detail": "Share issue proceeds"
+    },
+    {
+      "ticker": "CGS",
+      "kind": "annualIssuance",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230822/pdf/05swfn5zcwcwb0.pdf",
+      "pages": "44",
+      "asxPathDate": "2023-08-22",
+      "summary": "USD · Year to 30 Jun 2023 US$184,367",
+      "detail": "Share issue proceeds"
+    },
+    {
+      "ticker": "CGS",
+      "kind": "annualIssuance",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240822/pdf/066wsdcgvf5zg7.pdf",
+      "pages": "22",
+      "asxPathDate": "2024-08-22",
+      "summary": "USD · Year to 30 Jun 2024 US$620,193",
+      "detail": "Share issue proceeds"
+    },
+    {
+      "ticker": "CGS",
+      "kind": "annualIssuance",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250822/pdf/06n5q0yp7j5rv0.pdf",
+      "pages": "39",
+      "asxPathDate": "2025-08-22",
+      "summary": "USD · Year to 30 Jun 2025 US$1,154,547",
+      "detail": "Share issue proceeds"
+    },
+    {
+      "ticker": "CGS",
+      "kind": "annualIssuance",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260818/pdf/072vvjcvtywvmk.pdf",
+      "pages": "47",
+      "asxPathDate": "2026-08-18",
+      "summary": "USD · Year to 30 Jun 2026 US$1,439,409",
+      "detail": "Share issue proceeds"
     }
   ]
 }

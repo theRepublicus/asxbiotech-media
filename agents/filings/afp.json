@@ -1,7 +1,7 @@
 {
   "ticker": "AFP",
   "company": "AFT Pharmaceuticals",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261126/pdf/0772kgy1t78lyz.pdf",
@@ -145,6 +145,25 @@
       "citedBy": [
         "https://asxbiotech.com.au/companies/afp/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20220727/pdf/45c669ny89s9jz.pdf",
+      "asxPathDate": "2022-07-27",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "AFP",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20220727/pdf/45c669ny89s9jz.pdf",
+      "pages": "2",
+      "asxPathDate": "2022-07-27",
+      "summary": "Pascomer · facial angiofibromas Two-point investigator assessment response",
+      "detail": "Neither dose significantly outperformed placebo on the two-point criterion at 26 weeks. The study enrolled 107 participants. Limit · The one-point analysis favoured both doses but used an exploratory threshold."
     }
   ]
 }

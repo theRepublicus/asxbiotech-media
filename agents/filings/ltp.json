@@ -1,7 +1,7 @@
 {
   "ticker": "LTP",
   "company": "LTR Pharma",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261211/pdf/077qp2pvqcktjw.pdf",
@@ -58,7 +58,8 @@
       "url": "https://announcements.asx.com.au/asxpdf/20261001/pdf/074srksy3nn88g.pdf",
       "asxPathDate": "2026-10-01",
       "citedBy": [
-        "https://asxbiotech.com.au/companies/ltp/"
+        "https://asxbiotech.com.au/companies/ltp/",
+        "https://asxbiotech.com.au/clinical-trial-results/"
       ]
     },
     {
@@ -80,7 +81,8 @@
       "url": "https://announcements.asx.com.au/asxpdf/20260811/pdf/072mg3s56ckgkp.pdf",
       "asxPathDate": "2026-08-11",
       "citedBy": [
-        "https://asxbiotech.com.au/companies/ltp/"
+        "https://asxbiotech.com.au/companies/ltp/",
+        "https://asxbiotech.com.au/clinical-trial-results/"
       ]
     },
     {
@@ -148,11 +150,84 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20241210/pdf/06cgc8bfvtglvz.pdf",
+      "asxPathDate": "2024-12-10",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20241028/pdf/069nyn4rjb8bz0.pdf",
       "asxPathDate": "2024-10-28",
       "citedBy": [
         "https://asxbiotech.com.au/companies/ltp/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20240724/pdf/065w6rrhw64zfm.pdf",
+      "asxPathDate": "2024-07-24",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20231207/pdf/05y9tntg44zlfn.pdf",
+      "asxPathDate": "2023-12-07",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "LTP",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20241210/pdf/06cgc8bfvtglvz.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-12-10",
+      "summary": "Placement commitments · AUD gross A$25,000,000 A$0.92 per share",
+      "detail": "Binding commitments for SPONTAN development."
+    },
+    {
+      "ticker": "LTP",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240724/pdf/065w6rrhw64zfm.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-07-24",
+      "summary": "Placement commitments · AUD gross A$10,500,000 A$0.73 per share",
+      "detail": "Placement for commercialisation of SPONTAN."
+    },
+    {
+      "ticker": "LTP",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20231207/pdf/05y9tntg44zlfn.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-12-07",
+      "summary": "Initial public offering (IPO) · AUD gross A$7,000,000 A$0.2 per share",
+      "detail": "LTR Pharma issued 35 million shares under its replacement prospectus."
+    },
+    {
+      "ticker": "LTP",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20261001/pdf/074srksy3nn88g.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-10-01",
+      "summary": "SPONTAN · Phase II Drug absorption",
+      "detail": "Median time to peak concentration was 10 minutes for 5 mg SPONTAN versus 60 minutes for a 20 mg oral vardenafil tablet (p < 0.0001). Limit · The doses and delivery routes differed. Time to peak concentration alone cannot establish how quickly patients experience relief."
+    },
+    {
+      "ticker": "LTP",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260811/pdf/072mg3s56ckgkp.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-08-11",
+      "summary": "SPONTAN · Observational study Patient-reported response",
+      "detail": "In a 147-patient study, 42 of 45 previously treated men seeking greater convenience reported a response. Limit · The 93% figure applies to this subgroup. The study was observational."
     }
   ]
 }

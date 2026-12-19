@@ -1,7 +1,7 @@
 {
   "ticker": "ACW",
   "company": "Actinogen Medical",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261204/pdf/077gmgmrvjw5qf.pdf",
@@ -29,7 +29,8 @@
       "asxPathDate": "2026-11-19",
       "citedBy": [
         "https://asxbiotech.com.au/companies/acw/",
-        "https://asxbiotech.com.au/company-research/acw/"
+        "https://asxbiotech.com.au/company-research/acw/",
+        "https://asxbiotech.com.au/clinical-trial-results/"
       ]
     },
     {
@@ -79,7 +80,8 @@
       "url": "https://announcements.asx.com.au/asxpdf/20260923/pdf/074f250gzn4fg6.pdf",
       "asxPathDate": "2026-09-23",
       "citedBy": [
-        "https://asxbiotech.com.au/companies/acw/"
+        "https://asxbiotech.com.au/companies/acw/",
+        "https://asxbiotech.com.au/capital-raises/"
       ]
     },
     {
@@ -126,10 +128,24 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20260720/pdf/071vrb1s271f94.pdf",
+      "asxPathDate": "2026-07-20",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20260618/pdf/070rfk86zrfhms.pdf",
       "asxPathDate": "2026-06-18",
       "citedBy": [
         "https://asxbiotech.com.au/companies/acw/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260227/pdf/06wvr9v8vzjxgp.pdf",
+      "asxPathDate": "2026-02-27",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
       ]
     },
     {
@@ -151,8 +167,112 @@
       "url": "https://announcements.asx.com.au/asxpdf/20240812/pdf/066j2h2hy4yks3.pdf",
       "asxPathDate": "2024-08-12",
       "citedBy": [
-        "https://asxbiotech.com.au/companies/acw/"
+        "https://asxbiotech.com.au/companies/acw/",
+        "https://asxbiotech.com.au/clinical-trial-results/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20240605/pdf/0648pw0819447z.pdf",
+      "asxPathDate": "2024-06-05",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20230907/pdf/05tmml5kltj5nz.pdf",
+      "asxPathDate": "2023-09-07",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20211220/pdf/454c2vb08hjpq0.pdf",
+      "asxPathDate": "2021-12-20",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "ACW",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260923/pdf/074f250gzn4fg6.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-09-23",
+      "summary": "Combined raising · AUD gross A$4,771,336.65 Price not captured",
+      "detail": "Exercise proceeds and shares issued for the underwritten shortfall together."
+    },
+    {
+      "ticker": "ACW",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260227/pdf/06wvr9v8vzjxgp.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-02-27",
+      "summary": "Purchase plan · AUD gross A$4,800,000 A$0.042 per share",
+      "detail": "Purchase plan leg of the A$16.8m round. Excludes the A$12m placement."
+    },
+    {
+      "ticker": "ACW",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240605/pdf/0648pw0819447z.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-06-05",
+      "summary": "Entitlement offer · AUD gross A$3,880,000 Price not captured",
+      "detail": "Includes A$2.01m of additional applications after scaling back."
+    },
+    {
+      "ticker": "ACW",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230907/pdf/05tmml5kltj5nz.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-09-07",
+      "summary": "Entitlement offer · AUD gross A$10,001,449 Price not captured",
+      "detail": "Total rights proceeds including the shortfall."
+    },
+    {
+      "ticker": "ACW",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20211220/pdf/454c2vb08hjpq0.pdf",
+      "pages": "1",
+      "asxPathDate": "2021-12-20",
+      "summary": "Combined raising · AUD gross A$13,322,500 A$0.135 per share",
+      "detail": "A$12m placement and A$1,322,500 in purchase plan subscriptions."
+    },
+    {
+      "ticker": "ACW",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20261119/pdf/076s82q9dnvg97.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-11-19",
+      "summary": "XanaMIA · Alzheimer’s disease Progression at 36 weeks",
+      "detail": "In the overall population, Xanamem did not show statistically significant superiority to placebo on the primary CDR-SB measure. Limit · The study enrolled 247 patients. A subgroup signal cannot establish benefit across the full population."
+    },
+    {
+      "ticker": "ACW",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260720/pdf/071vrb1s271f94.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-07-20",
+      "summary": "Xanamem · Phase II depression Cognition and depressive symptoms",
+      "detail": "In its published analysis, Actinogen reported no correlation between changes in cognition and changes in depression. Limit · This association does not measure the treatment effect versus placebo."
+    },
+    {
+      "ticker": "ACW",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240812/pdf/066j2h2hy4yks3.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-08-12",
+      "summary": "XanaCIDD phase 2a Attention composite",
+      "detail": "Xanamem missed the primary cognition endpoint in the depression trial. Limit · Improvement on the secondary depression scale does not establish a cognitive benefit."
     }
   ]
 }

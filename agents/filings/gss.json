@@ -1,7 +1,7 @@
 {
   "ticker": "GSS",
   "company": "GENETIC SIGNATURES LIMITED",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261118/pdf/076qwpgdxx6zbc.pdf",
@@ -41,6 +41,42 @@
       "citedBy": [
         "https://asxbiotech.com.au/companies/gss/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20240704/pdf/0658ml4kckt47l.pdf",
+      "asxPathDate": "2024-07-04",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20240124/pdf/05zpllt4q6t5mn.pdf",
+      "asxPathDate": "2024-01-24",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "GSS",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240704/pdf/0658ml4kckt47l.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-07-04",
+      "summary": "Retail offer · AUD gross A$8,500,000 A$0.75 per share",
+      "detail": "Underwritten retail leg including approximately A$7.8m shortfall. Excludes the institutional component."
+    },
+    {
+      "ticker": "GSS",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240124/pdf/05zpllt4q6t5mn.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-01-24",
+      "summary": "Combined raising · AUD gross A$15,900,000 A$0.37 per share",
+      "detail": "Approximate placement and rights issue total. The price shown is for the rights issue."
     }
   ]
 }

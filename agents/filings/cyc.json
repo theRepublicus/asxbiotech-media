@@ -1,7 +1,7 @@
 {
   "ticker": "CYC",
   "company": "Cyclopharm",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261208/pdf/077mcb7pqfpfz2.pdf",
@@ -132,6 +132,13 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20260309/pdf/06x6g9z0w0bp8c.pdf",
+      "asxPathDate": "2026-03-09",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20260225/pdf/06wrft8plnxq7j.pdf",
       "asxPathDate": "2026-02-25",
       "citedBy": [
@@ -150,6 +157,13 @@
       "asxPathDate": "2026-02-18",
       "citedBy": [
         "https://asxbiotech.com.au/companies/cyc/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260204/pdf/06vydm16578kbf.pdf",
+      "asxPathDate": "2026-02-04",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
       ]
     },
     {
@@ -172,6 +186,45 @@
       "citedBy": [
         "https://asxbiotech.com.au/companies/cyc/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20240625/pdf/064x49tbm019f4.pdf",
+      "asxPathDate": "2024-06-25",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "CYC",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260309/pdf/06x6g9z0w0bp8c.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-03-09",
+      "summary": "Purchase plan · AUD gross A$182,500 A$0.95 per share",
+      "detail": "Approximate purchase plan proceeds."
+    },
+    {
+      "ticker": "CYC",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260204/pdf/06vydm16578kbf.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-02-04",
+      "summary": "Placement · AUD gross A$14,000,000 A$0.95 per share",
+      "detail": "Excludes the separate purchase plan."
+    },
+    {
+      "ticker": "CYC",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240625/pdf/064x49tbm019f4.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-06-25",
+      "summary": "Purchase plan · AUD gross A$4,000,000 A$1.42 per share",
+      "detail": "Final purchase plan amount against an initial A$2m target."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "ticker": "MVP",
   "company": "Medical Developments International",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261117/pdf/076pxd7zq7kcj8.pdf",
@@ -154,6 +154,42 @@
       "citedBy": [
         "https://asxbiotech.com.au/companies/mvp/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20240730/pdf/06623ywsc3qb8y.pdf",
+      "asxPathDate": "2024-07-30",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20220830/pdf/45dgy1yk231k1t.pdf",
+      "asxPathDate": "2022-08-30",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "MVP",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240730/pdf/06623ywsc3qb8y.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-07-30",
+      "summary": "Combined raising · AUD gross A$6,900,000 A$0.38 per share",
+      "detail": "Placement and institutional component before the retail offer."
+    },
+    {
+      "ticker": "MVP",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20220830/pdf/45dgy1yk231k1t.pdf",
+      "pages": "1",
+      "asxPathDate": "2022-08-30",
+      "summary": "Retail offer · AUD gross A$10,000,000 Price not captured",
+      "detail": "Approximate retail component only."
     }
   ]
 }

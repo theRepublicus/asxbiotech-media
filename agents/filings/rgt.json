@@ -1,7 +1,7 @@
 {
   "ticker": "RGT",
   "company": "ARGENT BIOPHARMA LIMITED",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261201/pdf/0779c8hq25t400.pdf",
@@ -33,6 +33,59 @@
       "citedBy": [
         "https://asxbiotech.com.au/companies/rgt/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250317/pdf/06gpbqdpg9g0gr.pdf",
+      "asxPathDate": "2025-03-17",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20240716/pdf/065mcp7jgq3z7y.pdf",
+      "asxPathDate": "2024-07-16",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20240701/pdf/0653ntyqffc2bk.pdf",
+      "asxPathDate": "2024-07-01",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "RGT",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240716/pdf/065mcp7jgq3z7y.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-07-16",
+      "summary": "Placement · USD gross US$2,000,000 US$0.8 per share",
+      "detail": "Additional 2.5 million shares following the earlier July commitment."
+    },
+    {
+      "ticker": "RGT",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240701/pdf/0653ntyqffc2bk.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-07-01",
+      "summary": "Placement commitments · USD gross US$500,000 US$0.8 per share",
+      "detail": "Commitments for 625,000 ordinary shares."
+    },
+    {
+      "ticker": "RGT",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250317/pdf/06gpbqdpg9g0gr.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-03-17",
+      "summary": "CimetrA · Phase IIb Treatment safety",
+      "detail": "Argent BioPharma reported no drug-related adverse events in this trial. Limit · The finding cannot rule out uncommon adverse events in larger populations."
     }
   ]
 }

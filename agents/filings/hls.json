@@ -1,7 +1,7 @@
 {
   "ticker": "HLS",
   "company": "Healius",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261210/pdf/077pz9k2p3jms4.pdf",
@@ -313,6 +313,42 @@
       "citedBy": [
         "https://asxbiotech.com.au/companies/hls/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20231212/pdf/05ygdn12nbbkw6.pdf",
+      "asxPathDate": "2023-12-12",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20231122/pdf/05xmr36z5fj3cd.pdf",
+      "asxPathDate": "2023-11-22",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "HLS",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20231212/pdf/05ygdn12nbbkw6.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-12-12",
+      "summary": "Retail offer · AUD gross A$33,500,000 A$1.2 per share",
+      "detail": "Retail component only."
+    },
+    {
+      "ticker": "HLS",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20231122/pdf/05xmr36z5fj3cd.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-11-22",
+      "summary": "Institutional entitlement offer · AUD gross A$154,000,000 A$1.2 per share",
+      "detail": "Institutional component before the retail offer."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "ticker": "CMP",
   "company": "Compumedics",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261111/pdf/076glbfpnrk274.pdf",
@@ -79,7 +79,8 @@
       "url": "https://announcements.asx.com.au/asxpdf/20251015/pdf/06qkbx89pc8v3h.pdf",
       "asxPathDate": "2025-10-15",
       "citedBy": [
-        "https://asxbiotech.com.au/companies/cmp/"
+        "https://asxbiotech.com.au/companies/cmp/",
+        "https://asxbiotech.com.au/capital-raises/"
       ]
     },
     {
@@ -126,11 +127,40 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20241205/pdf/06c8yp6qcv7w3p.pdf",
+      "asxPathDate": "2024-12-05",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20240930/pdf/068k8c58jzvx0w.pdf",
       "asxPathDate": "2024-09-30",
       "citedBy": [
         "https://asxbiotech.com.au/companies/cmp/"
       ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "CMP",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20251015/pdf/06qkbx89pc8v3h.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-10-15",
+      "summary": "Placement · AUD gross A$2,150,000 A$0.285 per share",
+      "detail": "Placement to fund commercialisation."
+    },
+    {
+      "ticker": "CMP",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20241205/pdf/06c8yp6qcv7w3p.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-12-05",
+      "summary": "Placement · AUD gross A$2,150,000 A$0.26 per share",
+      "detail": "Equity raised to accelerate sales."
     }
   ]
 }

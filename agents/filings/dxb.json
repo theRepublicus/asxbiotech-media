@@ -1,7 +1,7 @@
 {
   "ticker": "DXB",
   "company": "Dimerix",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261217/pdf/077y55y3y4b1fn.pdf",
@@ -155,10 +155,24 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20240312/pdf/061ddrbkmp1grc.pdf",
+      "asxPathDate": "2024-03-12",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20230606/pdf/05qdt6h2t1ty01.pdf",
       "asxPathDate": "2023-06-06",
       "citedBy": [
         "https://asxbiotech.com.au/companies/dxb/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20230605/pdf/05qc3xzb7w5qth.pdf",
+      "asxPathDate": "2023-06-05",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
       ]
     },
     {
@@ -174,6 +188,28 @@
       "citedBy": [
         "https://asxbiotech.com.au/companies/dxb/"
       ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "DXB",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240312/pdf/061ddrbkmp1grc.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-03-12",
+      "summary": "Placement commitments · AUD gross A$20,000,000 A$0.3 per share",
+      "detail": "Institutional placement following the ACTION3 interim analysis."
+    },
+    {
+      "ticker": "DXB",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230605/pdf/05qc3xzb7w5qth.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-06-05",
+      "summary": "Entitlement offer · AUD gross A$5,200,000 Price not captured",
+      "detail": "Rights proceeds only. Excludes convertible notes."
     }
   ]
 }

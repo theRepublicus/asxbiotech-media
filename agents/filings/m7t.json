@@ -1,7 +1,7 @@
 {
   "ticker": "M7T",
   "company": "Mach7 Technologies",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261117/pdf/076p1bhypy86x9.pdf",
@@ -22,7 +22,8 @@
       "url": "https://announcements.asx.com.au/asxpdf/20261030/pdf/0760txf9jxlsjw.pdf",
       "asxPathDate": "2026-10-30",
       "citedBy": [
-        "https://asxbiotech.com.au/companies/m7t/"
+        "https://asxbiotech.com.au/companies/m7t/",
+        "https://asxbiotech.com.au/capital-raises/"
       ]
     },
     {
@@ -155,11 +156,74 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20241031/pdf/069v1cmhyttjmg.pdf",
+      "asxPathDate": "2024-10-31",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20240828/pdf/06749zcc8rbyxl.pdf",
       "asxPathDate": "2024-08-28",
       "citedBy": [
         "https://asxbiotech.com.au/companies/m7t/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20231017/pdf/05w4h6pl83zbqw.pdf",
+      "asxPathDate": "2023-10-17",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20220929/pdf/45fmk5nw1nnxqf.pdf",
+      "asxPathDate": "2022-09-29",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "M7T",
+      "kind": "annualIssuance",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20220929/pdf/45fmk5nw1nnxqf.pdf",
+      "pages": "61",
+      "asxPathDate": "2022-09-29",
+      "summary": "AUD · Year to 30 Jun 2022 A$957,722",
+      "detail": "Share issue proceeds"
+    },
+    {
+      "ticker": "M7T",
+      "kind": "annualIssuance",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20231017/pdf/05w4h6pl83zbqw.pdf",
+      "pages": "65",
+      "asxPathDate": "2023-10-17",
+      "summary": "AUD · Year to 30 Jun 2023 A$185,241",
+      "detail": "Share issue proceeds"
+    },
+    {
+      "ticker": "M7T",
+      "kind": "annualIssuance",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20241031/pdf/069v1cmhyttjmg.pdf",
+      "pages": "64",
+      "asxPathDate": "2024-10-31",
+      "summary": "AUD · Year to 30 Jun 2024 A$187,483",
+      "detail": "Option exercises"
+    },
+    {
+      "ticker": "M7T",
+      "kind": "annualIssuance",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20261030/pdf/0760txf9jxlsjw.pdf",
+      "pages": "65",
+      "asxPathDate": "2026-10-30",
+      "summary": "AUD · Year to 30 Jun 2026 A$15,833",
+      "detail": "Option exercises"
     }
   ]
 }

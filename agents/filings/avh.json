@@ -1,7 +1,7 @@
 {
   "ticker": "AVH",
   "company": "AVITA Medical",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261215/pdf/077v8dwgl4x1wm.pdf",
@@ -43,7 +43,8 @@
       "url": "https://announcements.asx.com.au/asxpdf/20260819/pdf/072x79nv1sm9hr.pdf",
       "asxPathDate": "2026-08-19",
       "citedBy": [
-        "https://asxbiotech.com.au/companies/avh/"
+        "https://asxbiotech.com.au/companies/avh/",
+        "https://asxbiotech.com.au/clinical-trial-results/"
       ]
     },
     {
@@ -124,6 +125,13 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20260415/pdf/06yh8r0x913601.pdf",
+      "asxPathDate": "2026-04-15",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20260409/pdf/06y913d62mdsm4.pdf",
       "asxPathDate": "2026-04-09",
       "citedBy": [
@@ -139,11 +147,67 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20250813/pdf/06mt854h7b9xdj.pdf",
+      "asxPathDate": "2025-08-13",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20240223/pdf/060qfq206g4jyv.pdf",
       "asxPathDate": "2024-02-23",
       "citedBy": [
         "https://asxbiotech.com.au/companies/avh/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20221110/pdf/45hg3qd9y08y13.pdf",
+      "asxPathDate": "2022-11-10",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "AVH",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250813/pdf/06mt854h7b9xdj.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-08-13",
+      "summary": "Placement · USD gross US$15,000,000 A$1.32 per CDI",
+      "detail": "Approximately 17.2 million CDIs at an Australian-dollar price. Proceeds are approximate."
+    },
+    {
+      "ticker": "AVH",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260819/pdf/072x79nv1sm9hr.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-08-19",
+      "summary": "PermeaDerm Product cost in burn care",
+      "detail": "AVITA reported a 70% cost advantage over allograft per percentage of body surface area treated (p < 0.001). Limit · The comparison measures product cost. Total care costs and healing outcomes are separate questions."
+    },
+    {
+      "ticker": "AVH",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260415/pdf/06yh8r0x913601.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-04-15",
+      "summary": "Cohealyx · Interim Time to skin grafting",
+      "detail": "AVITA reported a mean of 13.6 days to grafting against a 33.2-day real-world benchmark. Limit · The comparator came from published data. The study was ongoing."
+    },
+    {
+      "ticker": "AVH",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20221110/pdf/45hg3qd9y08y13.pdf",
+      "pages": "1",
+      "asxPathDate": "2022-11-10",
+      "summary": "RECELL soft tissue repair Co-primary endpoints",
+      "detail": "AVITA reported meeting both endpoints in its updated pivotal analysis. Limit · This was a reanalysis of the trial, not a separate patient cohort."
     }
   ]
 }

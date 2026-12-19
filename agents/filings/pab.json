@@ -1,7 +1,7 @@
 {
   "ticker": "PAB",
   "company": "PATRYS LIMITED",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261217/pdf/077ydk9btnnyx5.pdf",
@@ -33,6 +33,42 @@
       "citedBy": [
         "https://asxbiotech.com.au/companies/pab/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260420/pdf/06yn9yvkljcmls.pdf",
+      "asxPathDate": "2026-04-20",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250827/pdf/06ndz73l4lm6c4.pdf",
+      "asxPathDate": "2025-08-27",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "PAB",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260420/pdf/06yn9yvkljcmls.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-04-20",
+      "summary": "Placement commitments · AUD gross A$3,200,000 A$0.024 per share",
+      "detail": "Approximately 133 million shares for clinical development."
+    },
+    {
+      "ticker": "PAB",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250827/pdf/06ndz73l4lm6c4.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-08-27",
+      "summary": "Entitlement offer · AUD gross A$423,479.44 A$0.001 per share",
+      "detail": "Accepted subscriptions before any subsequent shortfall issue."
     }
   ]
 }

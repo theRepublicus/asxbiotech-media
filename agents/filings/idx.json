@@ -1,7 +1,7 @@
 {
   "ticker": "IDX",
   "company": "Integral Diagnostics",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261102/pdf/0764spj9s7vzkm.pdf",
@@ -139,6 +139,42 @@
       "citedBy": [
         "https://asxbiotech.com.au/companies/idx/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20220317/pdf/4573dpkyh139c0.pdf",
+      "asxPathDate": "2022-03-17",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20220225/pdf/456dg0yvlqwgtv.pdf",
+      "asxPathDate": "2022-02-25",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "IDX",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20220317/pdf/4573dpkyh139c0.pdf",
+      "pages": "1",
+      "asxPathDate": "2022-03-17",
+      "summary": "Retail offer · AUD gross A$47,000,000 A$3.44 per share",
+      "detail": "Retail component following the institutional offer."
+    },
+    {
+      "ticker": "IDX",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20220225/pdf/456dg0yvlqwgtv.pdf",
+      "pages": "1",
+      "asxPathDate": "2022-02-25",
+      "summary": "Institutional entitlement offer · AUD gross A$43,000,000 A$3.44 per share",
+      "detail": "Institutional component only."
     }
   ]
 }

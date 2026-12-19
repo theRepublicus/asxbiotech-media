@@ -1,7 +1,7 @@
 {
   "ticker": "ZLD",
   "company": "Zelira Therapeutics",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261030/pdf/0761d3zznhklz5.pdf",
@@ -66,7 +66,8 @@
       "asxPathDate": "2026-01-16",
       "citedBy": [
         "https://asxbiotech.com.au/companies/zld/",
-        "https://asxbiotech.com.au/company-research/zld/"
+        "https://asxbiotech.com.au/company-research/zld/",
+        "https://asxbiotech.com.au/capital-raises/"
       ]
     },
     {
@@ -126,6 +127,35 @@
       "citedBy": [
         "https://asxbiotech.com.au/companies/zld/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20230315/pdf/45mp31lw83kyj7.pdf",
+      "asxPathDate": "2023-03-15",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "ZLD",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260116/pdf/06vb071nv440xh.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-01-16",
+      "summary": "Special purpose vehicle financing · USD gross US$32,981,075 Price not captured",
+      "detail": "Definitive agreements at the HOPE 1 vehicle. Zelira expected to retain a 39.7% interest on closing."
+    },
+    {
+      "ticker": "ZLD",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230315/pdf/45mp31lw83kyj7.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-03-15",
+      "summary": "Placement · AUD gross A$1,770,000 Price not captured",
+      "detail": "Reported in Australian dollars despite participation by US investors."
     }
   ]
 }

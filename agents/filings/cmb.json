@@ -1,7 +1,7 @@
 {
   "ticker": "CMB",
   "company": "CAMBIUM BIO LIMITED",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261125/pdf/0771bxw9hfljm5.pdf",
@@ -20,10 +20,24 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20260916/pdf/0744xnsg648ps0.pdf",
+      "asxPathDate": "2026-09-16",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20260730/pdf/0726m1nj49prdd.pdf",
       "asxPathDate": "2026-07-30",
       "citedBy": [
         "https://asxbiotech.com.au/companies/cmb/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260722/pdf/071y3d91qsg1wb.pdf",
+      "asxPathDate": "2026-07-22",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
       ]
     },
     {
@@ -32,6 +46,45 @@
       "citedBy": [
         "https://asxbiotech.com.au/companies/cmb/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20250827/pdf/06nf5fq4wpd9p9.pdf",
+      "asxPathDate": "2025-08-27",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "CMB",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260916/pdf/0744xnsg648ps0.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-09-16",
+      "summary": "Conditional placement · AUD gross A$7,100,000 A$0.48 per share",
+      "detail": "Equity component only. Excludes the tax incentive financing facility."
+    },
+    {
+      "ticker": "CMB",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260722/pdf/071y3d91qsg1wb.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-07-22",
+      "summary": "Placement · AUD gross A$1,008,000 A$0.48 per share",
+      "detail": "New ordinary shares."
+    },
+    {
+      "ticker": "CMB",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250827/pdf/06nf5fq4wpd9p9.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-08-27",
+      "summary": "Conditional placement · AUD gross A$2,170,000 A$0.4637 per share",
+      "detail": "Updated total including subscriptions subject to shareholder approval."
     }
   ]
 }

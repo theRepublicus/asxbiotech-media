@@ -1,7 +1,7 @@
 {
   "ticker": "PEB",
   "company": "Pacific Edge",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261208/pdf/077lpyzw0hgxhy.pdf",
@@ -101,7 +101,8 @@
       "url": "https://announcements.asx.com.au/asxpdf/20260603/pdf/0707qvmlsntjty.pdf",
       "asxPathDate": "2026-06-03",
       "citedBy": [
-        "https://asxbiotech.com.au/companies/peb/"
+        "https://asxbiotech.com.au/companies/peb/",
+        "https://asxbiotech.com.au/capital-raises/"
       ]
     },
     {
@@ -143,7 +144,8 @@
       "url": "https://announcements.asx.com.au/asxpdf/20260513/pdf/06zjn84scrfjkx.pdf",
       "asxPathDate": "2026-05-13",
       "citedBy": [
-        "https://asxbiotech.com.au/companies/peb/"
+        "https://asxbiotech.com.au/companies/peb/",
+        "https://asxbiotech.com.au/capital-raises/"
       ]
     },
     {
@@ -220,7 +222,8 @@
       "url": "https://announcements.asx.com.au/asxpdf/20250603/pdf/06kchydcqbypd4.pdf",
       "asxPathDate": "2025-06-03",
       "citedBy": [
-        "https://asxbiotech.com.au/companies/peb/"
+        "https://asxbiotech.com.au/companies/peb/",
+        "https://asxbiotech.com.au/capital-raises/"
       ]
     },
     {
@@ -229,6 +232,38 @@
       "citedBy": [
         "https://asxbiotech.com.au/companies/peb/"
       ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "PEB",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260603/pdf/0707qvmlsntjty.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-06-03",
+      "summary": "Retail offer · NZD gross NZ$10,700,000 NZ$0.17 per share",
+      "detail": "Retail proceeds only, including NZ$4.7m in oversubscriptions."
+    },
+    {
+      "ticker": "PEB",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260513/pdf/06zjn84scrfjkx.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-05-13",
+      "summary": "Placement · NZD gross NZ$25,400,000 NZ$0.17 per share",
+      "detail": "Upsized institutional placement. Excludes the later retail offer."
+    },
+    {
+      "ticker": "PEB",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250603/pdf/06kchydcqbypd4.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-06-03",
+      "summary": "Conditional placement · NZD gross NZ$16,000,000 Price not captured",
+      "detail": "Placement increased by NZ$1m, subject to shareholder approval. Excludes the purchase plan."
     }
   ]
 }

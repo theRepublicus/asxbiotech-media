@@ -1,0 +1,4125 @@
+{
+  "scope": "Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
+  "records": [
+    {
+      "ticker": "1AD",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260504/pdf/06z6bk1dlp5zb6.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-05-04",
+      "summary": "Placement · AUD gross A$2,500,000 A$0.004 per share",
+      "detail": "Strategic placement for the BZDS1901 programme."
+    },
+    {
+      "ticker": "1AD",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260113/pdf/06v6fddqrvwxxs.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-01-13",
+      "summary": "Placement · AUD gross A$1,200,000 A$0.005 per share",
+      "detail": "Strategic placement for CAR-T development."
+    },
+    {
+      "ticker": "1AD",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250613/pdf/06kpyxf7lfgmwm.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-06-13",
+      "summary": "Entitlement offer · AUD gross A$1,284,281 A$0.003 per share",
+      "detail": "Final rights issue total including the June shortfall placement. Supersedes the initial close."
+    },
+    {
+      "ticker": "1AD",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240603/pdf/06461sjmh0vyc2.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-06-03",
+      "summary": "Option exercises · AUD gross A$1,877,109 A$0.03 per option",
+      "detail": "Exercise of the 1ADOA series."
+    },
+    {
+      "ticker": "1AD",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20231107/pdf/05x1nk55c6cnzc.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-11-07",
+      "summary": "Placement · AUD gross A$1,650,000 A$0.02 per share",
+      "detail": "Institutional placement for clinical development and partnering."
+    },
+    {
+      "ticker": "1AD",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230713/pdf/05rljzk5jf0rsm.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-07-13",
+      "summary": "Shortfall placement · AUD gross A$1,870,000 A$0.025 per share",
+      "detail": "Shortfall facility only. Excludes initial rights subscriptions."
+    },
+    {
+      "ticker": "1AI",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260402/pdf/06y423gmlh4hxt.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-04-02",
+      "summary": "Combined raising · AUD gross A$3,988,183 A$0.012 per share",
+      "detail": "Includes listed option exercises and a shortfall placement. Price shown is for the shortfall."
+    },
+    {
+      "ticker": "4DX",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260327/pdf/06xw717qc23v90.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-03-27",
+      "summary": "Placement · AUD gross A$83,000,000 A$5.9 per share",
+      "detail": "Private placement supporting European expansion."
+    },
+    {
+      "ticker": "4DX",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260115/pdf/06v8xjd4g508sn.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-01-15",
+      "summary": "Placement commitments · AUD gross A$150,000,000 A$3.8 per share",
+      "detail": "Single institutional tranche."
+    },
+    {
+      "ticker": "4DX",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20251212/pdf/06t835nxkzgqpc.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-12-12",
+      "summary": "Options underwriting · AUD gross A$30,200,000 A$1.365 per option",
+      "detail": "Underwriting agreement covering the December 4DXO expiry. The amount describes funding secured under the agreement."
+    },
+    {
+      "ticker": "4DX",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20251003/pdf/06q2r41sxl7lfy.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-10-03",
+      "summary": "Option exercises · AUD gross A$22,600,000 A$0.55 per option",
+      "detail": "4DXOA series only. Approximately 99.7% exercised."
+    },
+    {
+      "ticker": "4DX",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250325/pdf/06gz6zhh3qfhfb.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-03-25",
+      "summary": "Purchase plan · AUD gross A$8,400,000 A$0.36 per share",
+      "detail": "Applications accepted without scaling back."
+    },
+    {
+      "ticker": "4DX",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250221/pdf/06fs6h47sp6n91.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-02-21",
+      "summary": "Placement commitments · AUD gross A$5,500,000 A$0.425 per share",
+      "detail": "Excludes the subsequent purchase plan."
+    },
+    {
+      "ticker": "4DX",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230529/pdf/05q4cx7jgzmxfq.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-05-29",
+      "summary": "Purchase plan · AUD gross A$25,000,000 A$0.89 per share",
+      "detail": "Securities purchase plan only. Excludes the earlier placement."
+    },
+    {
+      "ticker": "ACR",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260511/pdf/06zgdsf8w84mmg.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-05-11",
+      "summary": "Placement commitments · AUD gross A$1,600,000 A$0.0095 per share",
+      "detail": "Bids of A$2.6m were scaled back."
+    },
+    {
+      "ticker": "ACR",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20241223/pdf/06cz0xn13qmmb5.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-12-23",
+      "summary": "Purchase plan · AUD gross A$1,340,000 Price not captured",
+      "detail": "Share purchase plan proceeds."
+    },
+    {
+      "ticker": "ACW",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260923/pdf/074f250gzn4fg6.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-09-23",
+      "summary": "Combined raising · AUD gross A$4,771,336.65 Price not captured",
+      "detail": "Exercise proceeds and shares issued for the underwritten shortfall together."
+    },
+    {
+      "ticker": "ACW",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260227/pdf/06wvr9v8vzjxgp.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-02-27",
+      "summary": "Purchase plan · AUD gross A$4,800,000 A$0.042 per share",
+      "detail": "Purchase plan leg of the A$16.8m round. Excludes the A$12m placement."
+    },
+    {
+      "ticker": "ACW",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240605/pdf/0648pw0819447z.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-06-05",
+      "summary": "Entitlement offer · AUD gross A$3,880,000 Price not captured",
+      "detail": "Includes A$2.01m of additional applications after scaling back."
+    },
+    {
+      "ticker": "ACW",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230907/pdf/05tmml5kltj5nz.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-09-07",
+      "summary": "Entitlement offer · AUD gross A$10,001,449 Price not captured",
+      "detail": "Total rights proceeds including the shortfall."
+    },
+    {
+      "ticker": "ACW",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20211220/pdf/454c2vb08hjpq0.pdf",
+      "pages": "1",
+      "asxPathDate": "2021-12-20",
+      "summary": "Combined raising · AUD gross A$13,322,500 A$0.135 per share",
+      "detail": "A$12m placement and A$1,322,500 in purchase plan subscriptions."
+    },
+    {
+      "ticker": "ACW",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20261119/pdf/076s82q9dnvg97.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-11-19",
+      "summary": "XanaMIA · Alzheimer’s disease Progression at 36 weeks",
+      "detail": "In the overall population, Xanamem did not show statistically significant superiority to placebo on the primary CDR-SB measure. Limit · The study enrolled 247 patients. A subgroup signal cannot establish benefit across the full population."
+    },
+    {
+      "ticker": "ACW",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260720/pdf/071vrb1s271f94.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-07-20",
+      "summary": "Xanamem · Phase II depression Cognition and depressive symptoms",
+      "detail": "In its published analysis, Actinogen reported no correlation between changes in cognition and changes in depression. Limit · This association does not measure the treatment effect versus placebo."
+    },
+    {
+      "ticker": "ACW",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240812/pdf/066j2h2hy4yks3.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-08-12",
+      "summary": "XanaCIDD phase 2a Attention composite",
+      "detail": "Xanamem missed the primary cognition endpoint in the depression trial. Limit · Improvement on the secondary depression scale does not establish a cognitive benefit."
+    },
+    {
+      "ticker": "ADO",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260127/pdf/06vlv69mnrhwb3.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-01-27",
+      "summary": "Placement · AUD net A$3,500,000 A$0.0155 per share",
+      "detail": "AnteoTech reported proceeds after costs."
+    },
+    {
+      "ticker": "ADO",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20241213/pdf/06clsy3y4m2jg5.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-12-13",
+      "summary": "Entitlement offer · AUD gross A$810,606 A$0.02 per share",
+      "detail": "Applications at close, excluding any later shortfall funding."
+    },
+    {
+      "ticker": "ADO",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240514/pdf/063kf0pt2sk1rl.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-05-14",
+      "summary": "Purchase plan · AUD gross A$1,400,000 A$0.025 per share",
+      "detail": "Approximate purchase plan proceeds."
+    },
+    {
+      "ticker": "ADO",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230911/pdf/05tqvnvv32076s.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-09-11",
+      "summary": "Purchase plan · AUD gross A$700,000 A$0.032 per share",
+      "detail": "Approximate subscriptions including director participation."
+    },
+    {
+      "ticker": "AFP",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20220727/pdf/45c669ny89s9jz.pdf",
+      "pages": "2",
+      "asxPathDate": "2022-07-27",
+      "summary": "Pascomer · facial angiofibromas Two-point investigator assessment response",
+      "detail": "Neither dose significantly outperformed placebo on the two-point criterion at 26 weeks. The study enrolled 107 participants. Limit · The one-point analysis favoured both doses but used an exploratory threshold."
+    },
+    {
+      "ticker": "AGN",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240412/pdf/062fs7hzzjnpcl.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-04-12",
+      "summary": "Placement commitments · AUD gross A$12,000,000 Price not captured",
+      "detail": "Placement commitments before settlement."
+    },
+    {
+      "ticker": "AGN",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230602/pdf/05q99487ct4kz1.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-06-02",
+      "summary": "Placement commitments · AUD gross A$4,000,000 Price not captured",
+      "detail": "Binding placement commitments."
+    },
+    {
+      "ticker": "AGN",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20220603/pdf/459lnsxf84vt30.pdf",
+      "pages": "1",
+      "asxPathDate": "2022-06-03",
+      "summary": "Placement commitments · AUD gross A$5,500,000 Price not captured",
+      "detail": "Binding commitments for the placement."
+    },
+    {
+      "ticker": "AGN",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250903/pdf/06nrzpyg3y3hj2.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-09-03",
+      "summary": "ARG-007 · Phase II Acute ischaemic stroke",
+      "detail": "Argenica reported meeting the primary safety endpoint with no significant difference in treatment-emergent adverse events. Limit · The safety endpoint does not establish functional recovery."
+    },
+    {
+      "ticker": "ALA",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250226/pdf/06fz6cly8jy2v1.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-02-26",
+      "summary": "Placement commitments · AUD gross A$15,000,000 A$0.125 per share",
+      "detail": "New placement after an A$15m cornerstone default. See the earlier January commitment."
+    },
+    {
+      "ticker": "ALA",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250110/pdf/06df13jb5rz2wx.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-01-10",
+      "summary": "Placement commitments · AUD gross A$20,000,000 A$0.17 per share",
+      "detail": "Arovella subsequently reported an A$15m default on 26 Feb 2025. This headline cannot be treated as cash received."
+    },
+    {
+      "ticker": "ALA",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240326/pdf/061w6rq84wdrsw.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-03-26",
+      "summary": "Placement commitments · AUD gross A$12,500,000 A$0.1 per share",
+      "detail": "Placement commitments for clinical development."
+    },
+    {
+      "ticker": "ALA",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230711/pdf/05rj8cpc6t7vtq.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-07-11",
+      "summary": "Purchase plan · AUD gross A$2,200,000 Price not captured",
+      "detail": "Oversubscribed purchase plan."
+    },
+    {
+      "ticker": "ALC",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20231208/pdf/05yc31xfzx5dyv.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-12-08",
+      "summary": "Purchase plan · AUD gross A$378,000 A$0.075 per share",
+      "detail": "Final subscriptions at the placement price."
+    },
+    {
+      "ticker": "ALC",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20211229/pdf/454m9psx51w48m.pdf",
+      "pages": "1",
+      "asxPathDate": "2021-12-29",
+      "summary": "Entitlement offer · AUD gross A$11,600,000 Price not captured",
+      "detail": "Retail component of the entitlement offer only."
+    },
+    {
+      "ticker": "AN1",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20251210/pdf/06t59qff6n4lbp.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-12-10",
+      "summary": "Placement commitments · AUD gross A$2,250,000 A$0.0046 per share",
+      "detail": "Two tranches before costs."
+    },
+    {
+      "ticker": "AN1",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240207/pdf/0605bsvszw3hf9.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-02-07",
+      "summary": "Placement · AUD gross A$1,300,000 A$0.016 per share",
+      "detail": "Approximate amount before costs."
+    },
+    {
+      "ticker": "ANN",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240409/pdf/062b7hld343jt5.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-04-09",
+      "summary": "Placement · AUD gross A$400,000,000 A$22.45 per share",
+      "detail": "Institutional placement supporting the acquisition. Excludes the purchase plan."
+    },
+    {
+      "ticker": "ANR",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20251001/pdf/06pz4b7vz2vz4m.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-10-01",
+      "summary": "Placement commitments · AUD gross A$1,200,000 A$0.012 per share",
+      "detail": "Commitments for 100 million new shares."
+    },
+    {
+      "ticker": "ANR",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20241220/pdf/06cx1h7fdmkb80.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-12-20",
+      "summary": "Purchase plan · AUD gross A$274,500 A$0.05 per share",
+      "detail": "Purchase plan subscriptions at close."
+    },
+    {
+      "ticker": "ANR",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240501/pdf/0633qct4jnxyk9.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-05-01",
+      "summary": "Placement commitments · AUD gross A$1,000,000 A$0.04 per share",
+      "detail": "Commitments before costs."
+    },
+    {
+      "ticker": "ANR",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250417/pdf/06hv9mjsbgkfcs.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-04-17",
+      "summary": "GaRP-IBS · Phase II Irritable bowel syndrome",
+      "detail": "The treatment did not meet the primary endpoint for reduction in symptom severity versus placebo. Limit · Improvement within the treatment group alone cannot isolate a treatment effect."
+    },
+    {
+      "ticker": "ARX",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260904/pdf/073qbh6hy9nybq.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-09-04",
+      "summary": "Myriad · MASTRR prospective study Soft tissue reconstruction",
+      "detail": "Across 411 patients, the study reported deep infection in 0.7% and superficial infection in 2.9%. Limit · The study covered 474 defects. The reported percentages use patients as the denominator."
+    },
+    {
+      "ticker": "ATH",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250908/pdf/06nyjy8b1z812b.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-09-08",
+      "summary": "Placement · AUD gross A$20,000,000 A$0.012 per share",
+      "detail": "Strategic placement priced 7.7% below the previous close."
+    },
+    {
+      "ticker": "ATH",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250407/pdf/06hg1sjcpsyvsy.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-04-07",
+      "summary": "Placement · AUD gross A$38,790,000 Price not captured",
+      "detail": "Overall receipts reported on completion, including executive participation."
+    },
+    {
+      "ticker": "ATH",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240223/pdf/060qydtcwhh8h3.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-02-23",
+      "summary": "Placement · AUD gross A$3,250,000 A$0.0038 per share",
+      "detail": "Price excludes the exercise cost of attaching options."
+    },
+    {
+      "ticker": "ATH",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20231122/pdf/05xmz0gbq6v4mk.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-11-22",
+      "summary": "Placement · AUD gross A$4,800,000 A$0.0035 per share",
+      "detail": "Two-tranche placement. Excludes the later purchase plan."
+    },
+    {
+      "ticker": "ATH",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250728/pdf/06m6hm3r7qg2ky.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-07-28",
+      "summary": "ATH434 · Open-label Phase II Neurological progression",
+      "detail": "Alterity reported stable neurological symptoms in 30% of participants over the study. Limit · The progression comparison used historical controls."
+    },
+    {
+      "ticker": "ATH",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250130/pdf/06dz2n0ql4g9dm.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-01-30",
+      "summary": "ATH434 · Phase II Multiple system atrophy",
+      "detail": "Alterity reported statistically significant slowing of progression on the UMSARS rating scale, by up to 48%. Limit · The maximum reported effect should not be applied to both doses."
+    },
+    {
+      "ticker": "ATH",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240717/pdf/065nsfnhj8k27w.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-07-17",
+      "summary": "ATH434-202 phase 2 Daily living in multiple system atrophy",
+      "detail": "43% improved on the UMSARS activities of daily living scale. Limit · Interim data. Improvement from baseline alone cannot establish a treatment effect."
+    },
+    {
+      "ticker": "ATX",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250826/pdf/06nbkphjxsmvqs.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-08-26",
+      "summary": "Purchase plan · AUD gross A$2,650,000 A$0.18 per share",
+      "detail": "Above the original A$2.5m target."
+    },
+    {
+      "ticker": "ATX",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250723/pdf/06m1vmvqs891ts.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-07-23",
+      "summary": "Placement · AUD gross A$25,000,000 A$0.23 per share",
+      "detail": "Placement leg only. Excludes the later purchase plan."
+    },
+    {
+      "ticker": "ATX",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250806/pdf/06ml1j2n9zwnr0.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-08-06",
+      "summary": "ACCENT · Topline Progression-free survival",
+      "detail": "Amplia reported progression-free survival of 7.6 months and an objective response rate of 31%. Limit · Seventeen patients were still on study at the cutoff. The response estimate could change."
+    },
+    {
+      "ticker": "ATX",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20231030/pdf/05wnl2vsf11s6h.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-10-30",
+      "summary": "ACCENT phase 1b Pancreatic cancer dose selection",
+      "detail": "Investigators identified a tolerated dose of narmafotinib with chemotherapy for phase 2a. Limit · Dose selection cannot establish survival benefit."
+    },
+    {
+      "ticker": "AVE",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20251023/pdf/06qxlsk93m2w4h.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-10-23",
+      "summary": "Placement commitments · AUD gross A$2,500,000 Price not captured",
+      "detail": "Commitments from institutional and sophisticated investors."
+    },
+    {
+      "ticker": "AVE",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230828/pdf/05t4t3hcmf91y5.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-08-28",
+      "summary": "Placement · AUD gross A$6,000,000 A$0.006 per share",
+      "detail": "Placement for the Phase III trial."
+    },
+    {
+      "ticker": "AVE",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260624/pdf/070ybr28199703.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-06-24",
+      "summary": "Insomnia · Phase III Interim continuation decision",
+      "detail": "The interim analysis met the criteria to continue towards the planned enrolment of 519 participants. Limit · A continuation decision leaves the final efficacy question open."
+    },
+    {
+      "ticker": "AVH",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250813/pdf/06mt854h7b9xdj.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-08-13",
+      "summary": "Placement · USD gross US$15,000,000 A$1.32 per CDI",
+      "detail": "Approximately 17.2 million CDIs at an Australian-dollar price. Proceeds are approximate."
+    },
+    {
+      "ticker": "AVH",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260819/pdf/072x79nv1sm9hr.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-08-19",
+      "summary": "PermeaDerm Product cost in burn care",
+      "detail": "AVITA reported a 70% cost advantage over allograft per percentage of body surface area treated (p < 0.001). Limit · The comparison measures product cost. Total care costs and healing outcomes are separate questions."
+    },
+    {
+      "ticker": "AVH",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260415/pdf/06yh8r0x913601.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-04-15",
+      "summary": "Cohealyx · Interim Time to skin grafting",
+      "detail": "AVITA reported a mean of 13.6 days to grafting against a 33.2-day real-world benchmark. Limit · The comparator came from published data. The study was ongoing."
+    },
+    {
+      "ticker": "AVH",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20221110/pdf/45hg3qd9y08y13.pdf",
+      "pages": "1",
+      "asxPathDate": "2022-11-10",
+      "summary": "RECELL soft tissue repair Co-primary endpoints",
+      "detail": "AVITA reported meeting both endpoints in its updated pivotal analysis. Limit · This was a reanalysis of the trial, not a separate patient cohort."
+    },
+    {
+      "ticker": "AVR",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260123/pdf/06vj64q4rw21tq.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-01-23",
+      "summary": "Public offering · USD gross US$230,000,000 US$5.75 per share",
+      "detail": "US public offering including the exercised overallotment. Excludes the concurrent private placement to Medtronic."
+    },
+    {
+      "ticker": "AVR",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20251028/pdf/06r4ndps395qqw.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-10-28",
+      "summary": "Placement · USD gross US$25,200,000 Price not captured",
+      "detail": "Combined subscriptions for US shares and Australian CDIs at different prices."
+    },
+    {
+      "ticker": "AVR",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20241217/pdf/06cqymgs3798z4.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-12-17",
+      "summary": "Initial public offering (IPO) · USD gross US$88,800,000 US$6 per share",
+      "detail": "US IPO of 14.8 million shares following redomiciliation. Excludes the optional additional allocation."
+    },
+    {
+      "ticker": "AVR",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240724/pdf/065wc77s4lrjp5.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-07-24",
+      "summary": "Placement · AUD gross A$30,000,000 A$16 per share",
+      "detail": "New ordinary shares under the placement."
+    },
+    {
+      "ticker": "AVR",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20231026/pdf/05wjf13hk63bx6.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-10-26",
+      "summary": "Placement · AUD gross A$40,000,000 A$20 per share",
+      "detail": "Two million shares to support the DurAVR programme."
+    },
+    {
+      "ticker": "AVR",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230215/pdf/45lmmm8crhyg4r.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-02-15",
+      "summary": "Placement · AUD gross A$35,000,000 A$24 per share",
+      "detail": "Settlement of the placement. The option exercise price was separate."
+    },
+    {
+      "ticker": "AVR",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20220302/pdf/456m7797467x8k.pdf",
+      "pages": "1",
+      "asxPathDate": "2022-03-02",
+      "summary": "Placement commitments · USD gross US$20,000,000 A$15 per share",
+      "detail": "Perceptive Life Sciences commitment. Issuer quoted the total in US dollars and the price in Australian dollars."
+    },
+    {
+      "ticker": "AVR",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230116/pdf/45kpfpnqpkylf8.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-01-16",
+      "summary": "DurAVR first-in-human study Aortic valve performance",
+      "detail": "Anteris reported that valve performance met all study targets through 12 months. Limit · Longer-term durability remained uncertain."
+    },
+    {
+      "ticker": "AYA",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20251003/pdf/06q2wjs6dd1j1n.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-10-03",
+      "summary": "Purchase plan · AUD gross A$5,000,000 A$2.05 per share",
+      "detail": "Approximate amount after scaling back A$8.7m of applications."
+    },
+    {
+      "ticker": "AYA",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250909/pdf/06p0130rmzrjyw.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-09-09",
+      "summary": "Placement · AUD gross A$75,000,000 A$2.05 per share",
+      "detail": "Excludes the subsequent purchase plan."
+    },
+    {
+      "ticker": "AYA",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250214/pdf/06fhybmv50jyg0.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-02-14",
+      "summary": "Placement commitments · AUD gross A$15,000,000 A$0.73 per share",
+      "detail": "Binding commitments."
+    },
+    {
+      "ticker": "AYA",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20241112/pdf/06b90fs2rnn56t.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-11-12",
+      "summary": "Placement commitments · AUD gross A$5,000,000 A$0.42 per share",
+      "detail": "Binding commitments."
+    },
+    {
+      "ticker": "BB1",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260416/pdf/06yjznyrpj7xt2.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-04-16",
+      "summary": "Placement commitments · AUD gross A$17,500,000 A$0.65 per share",
+      "detail": "Institutional and sophisticated investor commitments before costs."
+    },
+    {
+      "ticker": "BB1",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250501/pdf/06j94z3v8zw5j8.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-05-01",
+      "summary": "Placement commitments · AUD gross A$7,660,000 A$0.3 per share",
+      "detail": "Includes A$210,000 subject to shareholder approval."
+    },
+    {
+      "ticker": "BB1",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240402/pdf/0622x6r0l25j8d.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-04-02",
+      "summary": "Initial public offering (IPO) · AUD gross A$7,000,000 A$0.2 per share",
+      "detail": "BlinkLab issued 35 million shares. Quotation was scheduled for 4 April."
+    },
+    {
+      "ticker": "BB1",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260805/pdf/072fn74wkd9cqh.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-08-05",
+      "summary": "European ADHD study Diagnostic performance",
+      "detail": "BlinkLab reported 82% sensitivity and 83% specificity in children aged 6 to 17 years. Limit · Case-control performance may differ in a general screening population."
+    },
+    {
+      "ticker": "BDX",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240603/pdf/0646b2lxd6pbcb.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-06-03",
+      "summary": "Placement commitments · AUD gross A$10,500,000 A$0.1 per share",
+      "detail": "Firm commitments for commercialisation."
+    },
+    {
+      "ticker": "BDX",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230918/pdf/05tzz593p2y3xg.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-09-18",
+      "summary": "Purchase plan · AUD gross A$615,500 A$0.1 per share",
+      "detail": "BCAL Diagnostics issued 6,155,000 shares under the plan."
+    },
+    {
+      "ticker": "BDX",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260930/pdf/074q0bzq55xzx3.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-09-30",
+      "summary": "BREASTESTplus 2 · Clinical validation Early breast cancer detection",
+      "detail": "For stages 0 to 2, the study reported 80.3% sensitivity and 48.5% specificity. Limit · The specificity implies that over half of participants without the condition tested positive in this validation sample."
+    },
+    {
+      "ticker": "BIT",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260130/pdf/06vrtwmtg460ys.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-01-30",
+      "summary": "Entitlement offer · AUD gross A$1,523,862 Price not captured",
+      "detail": "Cumulative amount including a further A$878,000. Includes the December subscriptions."
+    },
+    {
+      "ticker": "BIT",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20251202/pdf/06sv7l6q0jjll3.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-12-02",
+      "summary": "Placement · AUD gross A$1,000,000 A$0.003 per share",
+      "detail": "Combined amount across two tranches, excluding the rights issue."
+    },
+    {
+      "ticker": "BIT",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250408/pdf/06hhft1qmsr6x6.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-04-08",
+      "summary": "Entitlement offer · AUD gross A$1,274,589 Price not captured",
+      "detail": "Amount at close before costs."
+    },
+    {
+      "ticker": "BIT",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20221124/pdf/45hzjpnt91m27p.pdf",
+      "pages": "1",
+      "asxPathDate": "2022-11-24",
+      "summary": "Entitlement offer · AUD gross A$4,200,000 A$0.06 per share",
+      "detail": "Rights component only. Excludes the A$1.8m top-up."
+    },
+    {
+      "ticker": "BIT",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240405/pdf/0626mpp3my6tft.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-04-05",
+      "summary": "BIT225-010 phase 2 HIV treatment safety",
+      "detail": "Biotron reported no serious adverse events attributed to BIT225. Limit · Preliminary safety findings cannot establish long-term viral control."
+    },
+    {
+      "ticker": "BLS",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260831/pdf/073htftwn12l5j.pdf",
+      "pages": "27",
+      "asxPathDate": "2026-08-31",
+      "summary": "Placement · AUD gross A$110,000 Price not captured",
+      "detail": "FY2026 placement for BLS Pharmaceuticals (formerly Bioxyne). Excludes A$1,337,420 from option conversions."
+    },
+    {
+      "ticker": "BLS",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250829/pdf/06nl3f69fjjgmp.pdf",
+      "pages": "24",
+      "asxPathDate": "2025-08-29",
+      "summary": "Placement · AUD gross A$2,890,000 Price not captured",
+      "detail": "Bioxyne (BXN, now BLS Pharmaceuticals) issued 115.6 million shares in FY2025. Quantities precede the June 2026 consolidation."
+    },
+    {
+      "ticker": "BOT",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260217/pdf/06wd7dh5wy4wn3.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-02-17",
+      "summary": "Placement commitments · AUD gross A$40,000,000 A$0.06 per share",
+      "detail": "Approximate two-tranche placement only. Excludes the purchase plan."
+    },
+    {
+      "ticker": "BOT",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250415/pdf/06hrlqytkrgvwp.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-04-15",
+      "summary": "Placement commitments · AUD gross A$40,000,000 A$0.33 per share",
+      "detail": "Funding for the Sofdra rollout."
+    },
+    {
+      "ticker": "BOT",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240621/pdf/064sxttmrqp6hq.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-06-21",
+      "summary": "Placement commitments · AUD gross A$70,000,000 A$0.3 per share",
+      "detail": "Institutional commitments to fund the Sofdra launch."
+    },
+    {
+      "ticker": "BOT",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20231201/pdf/05y2gsms455w1p.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-12-01",
+      "summary": "Placement · AUD gross A$13,500,000 A$0.13 per share",
+      "detail": "Institutional placement for Sofdra launch preparations."
+    },
+    {
+      "ticker": "BOT",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230727/pdf/05s0jf3mzftlbq.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-07-27",
+      "summary": "Placement · AUD gross A$12,500,000 A$0.12 per share",
+      "detail": "Placement associated with a milestone and royalty buyout."
+    },
+    {
+      "ticker": "BOT",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230413/pdf/45nlyx4140y4v0.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-04-13",
+      "summary": "Placement · AUD gross A$10,000,000 A$0.09 per share",
+      "detail": "New shares issued on completion."
+    },
+    {
+      "ticker": "BOT",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20220902/pdf/45dnxqpvl10pp4.pdf",
+      "pages": "1",
+      "asxPathDate": "2022-09-02",
+      "summary": "Placement commitments · AUD gross A$7,500,000 A$0.066 per share",
+      "detail": "Announced placement ceiling including the conditional component."
+    },
+    {
+      "ticker": "BOT",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20221013/pdf/45g7d4r8m96xqc.pdf",
+      "pages": "1",
+      "asxPathDate": "2022-10-13",
+      "summary": "BTX 1702 phase 1b/2 Rosacea lesion count",
+      "detail": "The 10% dose significantly reduced inflammatory lesions compared with vehicle. Limit · This comparison is specific to the 10% dose."
+    },
+    {
+      "ticker": "CAN",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260316/pdf/06xgftwgzwhmlb.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-03-16",
+      "summary": "Convertible note · AUD gross A$750,000 Price not captured",
+      "detail": "Convertible securities purchase agreement. No ordinary share issue price at signing."
+    },
+    {
+      "ticker": "CAN",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20251120/pdf/06s84lw7nnglmt.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-11-20",
+      "summary": "Combined raising · AUD gross A$2,500,000 A$0.01 per share",
+      "detail": "Purchase plan and shortfall placement together."
+    },
+    {
+      "ticker": "CAN",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250408/pdf/06hhgr4q14zms7.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-04-08",
+      "summary": "Placement commitments · AUD gross A$712,000 A$0.017 per share",
+      "detail": "Approximate private placement commitments."
+    },
+    {
+      "ticker": "CAN",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20241128/pdf/06bz0g0sg958l2.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-11-28",
+      "summary": "Entitlement offer · AUD gross A$2,000,000 Price not captured",
+      "detail": "Non-renounceable entitlement offer."
+    },
+    {
+      "ticker": "CAN",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230728/pdf/05s20970gg33by.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-07-28",
+      "summary": "Entitlement offer · AUD gross A$4,460,000 Price not captured",
+      "detail": "Non-renounceable rights offer."
+    },
+    {
+      "ticker": "CGS",
+      "kind": "annualIssuance",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20220830/pdf/45dggwn78d861x.pdf",
+      "pages": "44",
+      "asxPathDate": "2022-08-30",
+      "summary": "USD · Year to 30 Jun 2022 US$1,408,267",
+      "detail": "Share issue proceeds"
+    },
+    {
+      "ticker": "CGS",
+      "kind": "annualIssuance",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230822/pdf/05swfn5zcwcwb0.pdf",
+      "pages": "44",
+      "asxPathDate": "2023-08-22",
+      "summary": "USD · Year to 30 Jun 2023 US$184,367",
+      "detail": "Share issue proceeds"
+    },
+    {
+      "ticker": "CGS",
+      "kind": "annualIssuance",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240822/pdf/066wsdcgvf5zg7.pdf",
+      "pages": "22",
+      "asxPathDate": "2024-08-22",
+      "summary": "USD · Year to 30 Jun 2024 US$620,193",
+      "detail": "Share issue proceeds"
+    },
+    {
+      "ticker": "CGS",
+      "kind": "annualIssuance",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250822/pdf/06n5q0yp7j5rv0.pdf",
+      "pages": "39",
+      "asxPathDate": "2025-08-22",
+      "summary": "USD · Year to 30 Jun 2025 US$1,154,547",
+      "detail": "Share issue proceeds"
+    },
+    {
+      "ticker": "CGS",
+      "kind": "annualIssuance",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260818/pdf/072vvjcvtywvmk.pdf",
+      "pages": "47",
+      "asxPathDate": "2026-08-18",
+      "summary": "USD · Year to 30 Jun 2026 US$1,439,409",
+      "detail": "Share issue proceeds"
+    },
+    {
+      "ticker": "CHM",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250520/pdf/06jxd3cdlm6p4c.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-05-20",
+      "summary": "Placement commitments · AUD gross A$6,600,000 A$0.004 per share",
+      "detail": "Share price excludes the exercise cost of attached options."
+    },
+    {
+      "ticker": "CHM",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250424/pdf/06j0fbnn7qvlsx.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-04-24",
+      "summary": "Entitlement offer · AUD gross A$1,000,000 A$0.005 per share",
+      "detail": "Approximate initial subscriptions from 365 holders. Excludes the shortfall."
+    },
+    {
+      "ticker": "CHM",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20241021/pdf/069c6lfrgcfbtc.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-10-21",
+      "summary": "Placement commitments · AUD gross A$5,000,000 A$0.008 per share",
+      "detail": "Two-tranche placement for CDH17 development."
+    },
+    {
+      "ticker": "CHM",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230623/pdf/05qxvyh4pf54w0.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-06-23",
+      "summary": "Purchase plan · AUD gross A$1,500,000 A$0.035 per share",
+      "detail": "Plan subscriptions only. Excludes the board and management placement."
+    },
+    {
+      "ticker": "CHM",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260601/pdf/07054ddw98yjn1.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-06-01",
+      "summary": "CHM CDH17 · Phase I/II Disease stabilisation",
+      "detail": "Nine of 11 evaluable patients had stable disease under RECIST criteria, including one for over 12 months. Limit · Stable disease and tumour shrinkage are distinct outcomes."
+    },
+    {
+      "ticker": "CHM",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20220307/pdf/456rtj0drmd6t2.pdf",
+      "pages": "1",
+      "asxPathDate": "2022-03-07",
+      "summary": "CORE NK phase 1 Blood cancer disease control",
+      "detail": "All three blood cancer patients had disease control at day 28. Limit · Disease control at one visit does not show how long a response lasts."
+    },
+    {
+      "ticker": "CMB",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260916/pdf/0744xnsg648ps0.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-09-16",
+      "summary": "Conditional placement · AUD gross A$7,100,000 A$0.48 per share",
+      "detail": "Equity component only. Excludes the tax incentive financing facility."
+    },
+    {
+      "ticker": "CMB",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260722/pdf/071y3d91qsg1wb.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-07-22",
+      "summary": "Placement · AUD gross A$1,008,000 A$0.48 per share",
+      "detail": "New ordinary shares."
+    },
+    {
+      "ticker": "CMB",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250827/pdf/06nf5fq4wpd9p9.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-08-27",
+      "summary": "Conditional placement · AUD gross A$2,170,000 A$0.4637 per share",
+      "detail": "Updated total including subscriptions subject to shareholder approval."
+    },
+    {
+      "ticker": "CMP",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20251015/pdf/06qkbx89pc8v3h.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-10-15",
+      "summary": "Placement · AUD gross A$2,150,000 A$0.285 per share",
+      "detail": "Placement to fund commercialisation."
+    },
+    {
+      "ticker": "CMP",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20241205/pdf/06c8yp6qcv7w3p.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-12-05",
+      "summary": "Placement · AUD gross A$2,150,000 A$0.26 per share",
+      "detail": "Equity raised to accelerate sales."
+    },
+    {
+      "ticker": "COH",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240815/pdf/066mmnxwsg85ht.pdf",
+      "pages": "12-14",
+      "asxPathDate": "2024-08-15",
+      "summary": "Cochlear-sponsored Melbourne follow-up Cognition after cochlear implantation",
+      "detail": "Investigators reported improved executive function and working memory in older adults after four and a half years of implant use. Limit · Follow-up study. Changes over time alone cannot establish causality."
+    },
+    {
+      "ticker": "COV",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20251218/pdf/06th555qm9dyb2.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-12-18",
+      "summary": "Placement · AUD gross A$5,000,000 A$0.6 per share",
+      "detail": "Placement supporting US expansion."
+    },
+    {
+      "ticker": "COV",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230818/pdf/05ssh213mbf8cz.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-08-18",
+      "summary": "Initial public offering (IPO) · AUD gross A$12,000,000 A$0.2 per share",
+      "detail": "CLEO issued 60 million shares under the replacement prospectus."
+    },
+    {
+      "ticker": "CSL",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20220214/pdf/455xrdsgdsnm06.pdf",
+      "pages": "1",
+      "asxPathDate": "2022-02-14",
+      "summary": "Purchase plan · AUD gross A$750,000,000 A$253.57 per share",
+      "detail": "Share purchase plan only. Excludes institutional proceeds."
+    },
+    {
+      "ticker": "CSL",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240212/pdf/060908q5sfbc9y.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-02-12",
+      "summary": "AEGIS-II phase 3 Major cardiovascular events at 90 days",
+      "detail": "CSL112 missed the primary efficacy endpoint after acute myocardial infarction. Limit · The finding applies to the prespecified 90-day comparison."
+    },
+    {
+      "ticker": "CTE",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260818/pdf/072wmkgb771rxl.pdf",
+      "pages": "44",
+      "asxPathDate": "2026-08-18",
+      "summary": "Secured loan · AUD gross A$6,650,000 Debt financing",
+      "detail": "Cryosite financed part of its Auburn warehouse acquisition with an interest-only bank loan in FY2026. The amount is debt financing."
+    },
+    {
+      "ticker": "CU6",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250728/pdf/06m6fclzdgq5q2.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-07-28",
+      "summary": "Placement · AUD gross A$203,600,000 A$4.2 per share",
+      "detail": "Proceeds before costs from footnote 1. The headline rounds this to A$203m."
+    },
+    {
+      "ticker": "CU6",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240424/pdf/062tszzgdqc42f.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-04-24",
+      "summary": "Retail offer · AUD gross A$10,800,000 A$2.55 per share",
+      "detail": "Retail component including the underwritten shortfall."
+    },
+    {
+      "ticker": "CU6",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240328/pdf/061z1ycp36zvww.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-03-28",
+      "summary": "Combined raising · AUD gross A$110,000,000 A$2.55 per share",
+      "detail": "Placement and institutional entitlements only. Excludes the retail component."
+    },
+    {
+      "ticker": "CU6",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20251014/pdf/06qhkrr9284z5b.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-10-14",
+      "summary": "Co-PSMA Prostate lesion detection",
+      "detail": "The study detected significantly more PSMA-positive lesions with copper-64 SAR-bisPSMA than with gallium-68 PSMA-11 PET/CT. Limit · Lesion detection alone cannot show an improvement in survival."
+    },
+    {
+      "ticker": "CU6",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250613/pdf/06kq2t8kzz5g73.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-06-13",
+      "summary": "SABRE · Topline Lesion detection",
+      "detail": "In a study enrolling 53 patients, copper-64 SAR-Bombesin identified lesions in about 35% on same-day imaging and 28% on next-day imaging. Limit · These percentages describe participants at each scan time. They may overlap."
+    },
+    {
+      "ticker": "CU6",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20221214/pdf/45jskw0gj9g1z7.pdf",
+      "pages": "1",
+      "asxPathDate": "2022-12-14",
+      "summary": "PROPELLER phase 1 Prostate cancer imaging",
+      "detail": "Clarity reported meeting all primary and secondary objectives for copper-64 SAR-bisPSMA in 30 participants. Limit · The non-randomised study assessed imaging before surgery."
+    },
+    {
+      "ticker": "CUV",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20261216/pdf/077x0bypw0fgvv.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-12-16",
+      "summary": "CUV105 · Phase III Vitiligo repigmentation",
+      "detail": "At days 140 and 224, adding afamelanotide to narrowband UVB showed no statistically significant difference versus light therapy alone on either the total or facial vitiligo score. Limit · These were topline results from a non-registration study. The analysis does not establish equivalence."
+    },
+    {
+      "ticker": "CUV",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250326/pdf/06h0d8vf3qqmsk.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-03-26",
+      "summary": "PRÉNUMBRA Instant · Preliminary Stroke recovery",
+      "detail": "Eight of nine patients showed functional improvement at day 42. Six showed radiological improvement or stability. Limit · The small cohort cannot separate treatment effects from natural recovery."
+    },
+    {
+      "ticker": "CUV",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250210/pdf/06fbqwr5rd1t34.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-02-10",
+      "summary": "CUV052 · Preliminary Adolescent safety",
+      "detail": "Clinuvel reported similar safety profiles in adolescents and adults with erythropoietic protoporphyria. Limit · The preliminary safety comparison does not quantify treatment benefit."
+    },
+    {
+      "ticker": "CUV",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20220504/pdf/458p0b2r7233vf.pdf",
+      "pages": "1",
+      "asxPathDate": "2022-05-04",
+      "summary": "CUV801 pilot Stroke safety",
+      "detail": "Investigators reported that six patients with mild to moderate ischaemic stroke tolerated afamelanotide. Limit · Six participants provide limited evidence about uncommon harms."
+    },
+    {
+      "ticker": "CVB",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260918/pdf/07477yqgc1hrzx.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-09-18",
+      "summary": "Combined raising · AUD gross A$1,750,000 A$0.018 per share",
+      "detail": "A$1.39m shortfall plus an A$360,000 placement. Excludes the original subscriptions."
+    },
+    {
+      "ticker": "CVB",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260901/pdf/073kgtgpqt2pyz.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-09-01",
+      "summary": "Purchase plan · AUD gross A$606,150.26 A$0.018 per share",
+      "detail": "Initial subscriptions before the shortfall offer."
+    },
+    {
+      "ticker": "CVB",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260708/pdf/071hjnjsd1y16d.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-07-08",
+      "summary": "Conditional placement · AUD gross A$5,000,000 A$0.02 per share",
+      "detail": "Institutional and related party placement subject to shareholder approval. Excludes the purchase plan."
+    },
+    {
+      "ticker": "CVB",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20251007/pdf/06q6c6x42q7448.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-10-07",
+      "summary": "Placement · AUD gross A$5,600,000 A$0.09 per share",
+      "detail": "Settled portion of an A$6.5m placement. A$900,000 remained pending at this update."
+    },
+    {
+      "ticker": "CVB",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240828/pdf/0674pct10h4dy8.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-08-28",
+      "summary": "Retail offer · AUD gross A$1,640,000 A$0.18 per share",
+      "detail": "Approximately 9.13 million new shares including top-ups."
+    },
+    {
+      "ticker": "CVB",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230821/pdf/05svh4dwcbxns2.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-08-21",
+      "summary": "Initial public offering (IPO) · AUD gross A$25,000,000 A$0.48 per share",
+      "detail": "CurveBeam AI offer. Quotation scheduled for 23 August."
+    },
+    {
+      "ticker": "CYC",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260309/pdf/06x6g9z0w0bp8c.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-03-09",
+      "summary": "Purchase plan · AUD gross A$182,500 A$0.95 per share",
+      "detail": "Approximate purchase plan proceeds."
+    },
+    {
+      "ticker": "CYC",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260204/pdf/06vydm16578kbf.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-02-04",
+      "summary": "Placement · AUD gross A$14,000,000 A$0.95 per share",
+      "detail": "Excludes the separate purchase plan."
+    },
+    {
+      "ticker": "CYC",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240625/pdf/064x49tbm019f4.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-06-25",
+      "summary": "Purchase plan · AUD gross A$4,000,000 A$1.42 per share",
+      "detail": "Final purchase plan amount against an initial A$2m target."
+    },
+    {
+      "ticker": "CYP",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20261113/pdf/076kblpdb6f57z.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-11-13",
+      "summary": "Conditional placement · AUD gross A$750,000 Price not captured",
+      "detail": "Proposed amount subject to approval. Updated from A$550,000."
+    },
+    {
+      "ticker": "CYP",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20261030/pdf/0760jb7vh8k1hq.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-10-30",
+      "summary": "Entitlement offer · AUD gross A$235,150 A$0.01 per share",
+      "detail": "Initial subscriptions before shortfall underwriting."
+    },
+    {
+      "ticker": "CYP",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260504/pdf/06z64bhzytmtmz.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-05-04",
+      "summary": "Placement commitments · AUD gross A$1,500,000 A$0.25 per share",
+      "detail": "Institutional placement."
+    },
+    {
+      "ticker": "CYP",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20241206/pdf/06cbndnw373yn6.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-12-06",
+      "summary": "Conditional placement · AUD gross A$8,100,000 A$0.18 per share",
+      "detail": "Includes a conditional A$100,000 director placement."
+    },
+    {
+      "ticker": "CYP",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260619/pdf/070sqb8pqzqn8f.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-06-19",
+      "summary": "CYP-004 · Osteoarthritis Co-primary efficacy endpoints",
+      "detail": "Neither co-primary endpoint differed significantly between active treatment and control. Limit · The comparison does not establish equivalence."
+    },
+    {
+      "ticker": "CYP",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260617/pdf/070qgvb6ly3lkn.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-06-17",
+      "summary": "CYP-001 · Graft-versus-host disease Response at day 28",
+      "detail": "Overall response was 57.7% on active treatment versus 54.8% in controls (p > 0.9999). Limit · The primary comparison showed no statistically significant difference."
+    },
+    {
+      "ticker": "CYP",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20241205/pdf/06c95nbyq7qlsk.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-12-05",
+      "summary": "CYP-006TK diabetic foot ulcers Treatment discontinuations",
+      "detail": "Cynata reported no withdrawals due to adverse events. Limit · Safety follow-up from the same programme should not be counted as a second efficacy trial."
+    },
+    {
+      "ticker": "CYP",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240226/pdf/060sx2rn3q3yfh.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-02-26",
+      "summary": "CYP-006TK phase 1 Diabetic foot ulcer area",
+      "detail": "At week 10, median wound area fell 87.6% with the dressing and 51.1% in controls. Limit · Initial analysis of eight patients per group. Area reduction differs from complete healing."
+    },
+    {
+      "ticker": "CYP",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230522/pdf/05pxgb6qjsj79x.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-05-22",
+      "summary": "CYP-001 phase 1 Two-year survival after steroid-resistant acute graft-versus-host disease",
+      "detail": "Nine of 15 participants were alive at two years. Limit · Historical comparisons cannot isolate a treatment effect."
+    },
+    {
+      "ticker": "CYV",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260831/pdf/073jsb5lv7bg40.pdf",
+      "pages": "34",
+      "asxPathDate": "2026-08-31",
+      "summary": "Ordinary share issue · AUD net A$41,407,000 Price not captured",
+      "detail": "Opthea (OPT, now Ceryvyn) reported this restated FY2025 amount after issue costs in Australian dollars. Excludes option exercises."
+    },
+    {
+      "ticker": "CYV",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260831/pdf/073jsb5lv7bg40.pdf",
+      "pages": "14",
+      "asxPathDate": "2026-08-31",
+      "summary": "Opthea (OPT) · COAST and ShORe phase 3 Wet age-related macular degeneration",
+      "detail": "Ceryvyn reported that the two 2025 trials failed to demonstrate efficacy for sozinibercept. Limit · Retrospective summary of two eye trials. It does not assess the later respiratory programme."
+    },
+    {
+      "ticker": "DVL",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20261006/pdf/074zb6817vpz24.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-10-06",
+      "summary": "Placement commitments · AUD gross A$3,000,000 A$0.022 per share",
+      "detail": "Funding for robotics and RRAM development."
+    },
+    {
+      "ticker": "DVL",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260615/pdf/070msywzx0xbng.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-06-15",
+      "summary": "Option exercises · AUD gross A$500,000 Price not captured",
+      "detail": "Proceeds from 25 million unlisted options."
+    },
+    {
+      "ticker": "DVL",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250818/pdf/06mz4qx9cxq8rs.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-08-18",
+      "summary": "Placement commitments · AUD gross A$5,000,000 A$0.04 per share",
+      "detail": "Funding for RRAM development."
+    },
+    {
+      "ticker": "DVL",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240724/pdf/065w8m69bvx093.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-07-24",
+      "summary": "Placement commitments · AUD gross A$1,100,000 A$0.011 per share",
+      "detail": "Firm placement commitments."
+    },
+    {
+      "ticker": "DVL",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20220826/pdf/45dbh071nh65dt.pdf",
+      "pages": "1",
+      "asxPathDate": "2022-08-26",
+      "summary": "Entitlement offer · AUD gross A$297,073 A$0.01 per share",
+      "detail": "Entitlements only. Excludes the associated placement."
+    },
+    {
+      "ticker": "DXB",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240312/pdf/061ddrbkmp1grc.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-03-12",
+      "summary": "Placement commitments · AUD gross A$20,000,000 A$0.3 per share",
+      "detail": "Institutional placement following the ACTION3 interim analysis."
+    },
+    {
+      "ticker": "DXB",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230605/pdf/05qc3xzb7w5qth.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-06-05",
+      "summary": "Entitlement offer · AUD gross A$5,200,000 Price not captured",
+      "detail": "Rights proceeds only. Excludes convertible notes."
+    },
+    {
+      "ticker": "EBR",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260624/pdf/070z2tz4v3mh9n.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-06-24",
+      "summary": "Entitlement offer · AUD gross A$43,600,000 A$0.38 per CDI",
+      "detail": "Approximate retail component including underwriting. Excludes the institutional component."
+    },
+    {
+      "ticker": "EBR",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260605/pdf/070bx1d58v370f.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-06-05",
+      "summary": "Conditional placement · AUD gross A$64,400,000 Price not captured",
+      "detail": "Placement only. The A$35m second tranche required approval. Excludes institutional entitlements."
+    },
+    {
+      "ticker": "EBR",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250522/pdf/06k06p1108q09k.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-05-22",
+      "summary": "Placement commitments · AUD gross A$55,900,000 A$1 per CDI",
+      "detail": "Fully underwritten institutional placement. Excludes the purchase plan."
+    },
+    {
+      "ticker": "EBR",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20241014/pdf/069221tc7fm4ks.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-10-14",
+      "summary": "Retail offer · AUD gross A$3,060,000 A$0.82 per CDI",
+      "detail": "Retail applications including top-ups, before any underwriting balance."
+    },
+    {
+      "ticker": "EBR",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230725/pdf/05ry36hrsv5lk0.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-07-25",
+      "summary": "Purchase plan · AUD gross A$2,660,000 A$0.91 per CDI",
+      "detail": "Purchase plan only. Excludes the institutional placement."
+    },
+    {
+      "ticker": "EBR",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230522/pdf/05px1mjpcvpvrq.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-05-22",
+      "summary": "SOLVE-CRT pivotal study Cardiac resynchronisation",
+      "detail": "EBR reported meeting both primary efficacy and safety endpoints. Limit · The comparisons used performance goals."
+    },
+    {
+      "ticker": "ECS",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20251113/pdf/06rwkgm5j412h1.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-11-13",
+      "summary": "Placement commitments · AUD gross A$1,950,000 A$0.0065 per share",
+      "detail": "Price per ordinary share, excluding option exercise."
+    },
+    {
+      "ticker": "EIQ",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260701/pdf/07170x3zbnyqwv.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-07-01",
+      "summary": "Placement commitments · AUD gross A$110,000,000 A$1.45 per share",
+      "detail": "Approximate institutional placement."
+    },
+    {
+      "ticker": "EIQ",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250507/pdf/06jhjkyh78b5sb.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-05-07",
+      "summary": "Placement commitments · AUD gross A$17,300,000 A$0.3 per share",
+      "detail": "Institutional placement commitments."
+    },
+    {
+      "ticker": "EIQ",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240906/pdf/067ljqrdj3hw6d.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-09-06",
+      "summary": "Placement commitments · AUD gross A$7,100,000 A$0.15 per share",
+      "detail": "Placement commitments."
+    },
+    {
+      "ticker": "EMV",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20251031/pdf/06rbz9q246t7jz.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-10-31",
+      "summary": "Purchase plan · AUD gross A$2,000,000 Price not captured",
+      "detail": "Approximate purchase plan amount. Excludes the A$12m placement."
+    },
+    {
+      "ticker": "EMV",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20241112/pdf/06b8xv6l115jq9.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-11-12",
+      "summary": "EMView diagnostic study Haemorrhage detection",
+      "detail": "On unseen data the algorithm achieved 92% sensitivity and 85% specificity for haemorrhage. Limit · The study enrolled 307 participants, including 277 with suspected acute stroke. Performance may differ in other settings."
+    },
+    {
+      "ticker": "ENP",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20261019/pdf/075gnrf8v54y22.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-10-19",
+      "summary": "TRP-8803 · Binge eating disorder Tolerability",
+      "detail": "Entropy reported no serious adverse events or treatment discontinuations across 12 dosing sessions in six patients. Limit · Repeat sessions in the same participants limit the safety sample."
+    },
+    {
+      "ticker": "ENP",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260113/pdf/06v6b0wkbmr6df.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-01-13",
+      "summary": "TRP-8802 · Phase IIa Binge eating episodes",
+      "detail": "Entropy reported an 80% reduction in binge eating episodes across study patients. Limit · The reported change alone cannot establish how much improvement was attributable to oral psilocybin."
+    },
+    {
+      "ticker": "EPI",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20251127/pdf/06smfjyn6mhv0w.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-11-27",
+      "summary": "Initial public offering (IPO) · AUD gross A$125,000,000 A$1.5 per share",
+      "detail": "Epiminder issued 83,333,332 shares. Amount rounded as reported by ASX."
+    },
+    {
+      "ticker": "EPN",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20241219/pdf/06cvsd916mswk5.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-12-19",
+      "summary": "Placement ceiling · AUD gross A$720,000 A$0.016 per share",
+      "detail": "Maximum implied by up to 45 million shares at A$0.016. Final subscriptions may differ."
+    },
+    {
+      "ticker": "EPN",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20220902/pdf/45dnzftcfh9fqn.pdf",
+      "pages": "1",
+      "asxPathDate": "2022-09-02",
+      "summary": "Placement commitments · AUD gross A$1,650,000 A$0.0275 per share",
+      "detail": "Working capital placement."
+    },
+    {
+      "ticker": "EYE",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250131/pdf/06f13bv8gw155b.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-01-31",
+      "summary": "Placement · AUD gross A$6,600,000 A$0.12 per share",
+      "detail": "Two-tranche placement."
+    },
+    {
+      "ticker": "EYE",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230302/pdf/45m7t1lltxw1w9.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-03-02",
+      "summary": "Placement commitments · AUD gross A$8,000,000 A$0.18 per share",
+      "detail": "Firm commitments for new shares."
+    },
+    {
+      "ticker": "FPH",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250528/pdf/06k56fclp51n30.pdf",
+      "pages": "20",
+      "asxPathDate": "2025-05-28",
+      "summary": "Nasal high flow versus noninvasive ventilation Acute respiratory failure",
+      "detail": "Fisher & Paykel Healthcare cited a randomised trial supporting nasal high flow as an alternative for most causes of acute respiratory failure. Limit · The issuer summarised an external study. This does not establish superiority or apply to every patient group."
+    },
+    {
+      "ticker": "FRE",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20261012/pdf/07564swt8clfhb.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-10-12",
+      "summary": "Placement commitments · AUD gross A$732,000 A$0.035 per share",
+      "detail": "Approximate strategic placement commitments."
+    },
+    {
+      "ticker": "FRE",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260331/pdf/06xzrrwsjtddqf.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-03-31",
+      "summary": "Placement · AUD gross A$1,500,000 A$0.047 per share",
+      "detail": "Approximate placement amount."
+    },
+    {
+      "ticker": "FRE",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20251016/pdf/06qm93cxz0ql48.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-10-16",
+      "summary": "Placement · AUD gross A$102,000 A$0.085 per share",
+      "detail": "Additional investment of 1.2 million shares from the existing strategic investor."
+    },
+    {
+      "ticker": "FRE",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250826/pdf/06nb0gcq2dk6f1.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-08-26",
+      "summary": "Placement · AUD gross A$1,400,000 A$0.063 per share",
+      "detail": "Approximate follow-up funding after the June shortfall."
+    },
+    {
+      "ticker": "FRE",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250626/pdf/06l3yq4nswnlbs.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-06-26",
+      "summary": "Placement · AUD gross A$200,000 A$0.063 per share",
+      "detail": "Approximate initial amount raised before the August follow-up."
+    },
+    {
+      "ticker": "FRE",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250304/pdf/06g71bq1pq661h.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-03-04",
+      "summary": "Placement · AUD gross A$1,100,000 A$0.095 per share",
+      "detail": "Strategic investment linked to the Philippine licensing partner."
+    },
+    {
+      "ticker": "FRE",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20241010/pdf/068ygk6x1n8gzt.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-10-10",
+      "summary": "Purchase plan · AUD gross A$635,600 Price not captured",
+      "detail": "Purchase plan only. Excludes the expected shortfall placement."
+    },
+    {
+      "ticker": "FRE",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20220125/pdf/45591dm35zkypd.pdf",
+      "pages": "1",
+      "asxPathDate": "2022-01-25",
+      "summary": "Initial public offering (IPO) · AUD gross A$7,000,000 A$0.2 per share",
+      "detail": "Firebrick issued 35 million shares under its prospectus."
+    },
+    {
+      "ticker": "FRE",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250610/pdf/06kkzdtgfmnjtv.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-06-10",
+      "summary": "Nasodine · Phase III publication Common cold severity",
+      "detail": "Firebrick reported 40% lower overall cold severity versus saline spray when treatment began within 24 hours of symptom onset. Limit · This timing subgroup cannot establish the average effect for everyone enrolled."
+    },
+    {
+      "ticker": "FRE",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230913/pdf/05ttqq62864zkl.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-09-13",
+      "summary": "Nasodine phase 3 Overall cold severity",
+      "detail": "Nasodine missed the primary global severity score endpoint. Limit · The comparison assessed symptom severity in the common cold."
+    },
+    {
+      "ticker": "GSS",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240704/pdf/0658ml4kckt47l.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-07-04",
+      "summary": "Retail offer · AUD gross A$8,500,000 A$0.75 per share",
+      "detail": "Underwritten retail leg including approximately A$7.8m shortfall. Excludes the institutional component."
+    },
+    {
+      "ticker": "GSS",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240124/pdf/05zpllt4q6t5mn.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-01-24",
+      "summary": "Combined raising · AUD gross A$15,900,000 A$0.37 per share",
+      "detail": "Approximate placement and rights issue total. The price shown is for the rights issue."
+    },
+    {
+      "ticker": "HLS",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20231212/pdf/05ygdn12nbbkw6.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-12-12",
+      "summary": "Retail offer · AUD gross A$33,500,000 A$1.2 per share",
+      "detail": "Retail component only."
+    },
+    {
+      "ticker": "HLS",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20231122/pdf/05xmr36z5fj3cd.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-11-22",
+      "summary": "Institutional entitlement offer · AUD gross A$154,000,000 A$1.2 per share",
+      "detail": "Institutional component before the retail offer."
+    },
+    {
+      "ticker": "HMD",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260127/pdf/06vltmnxqcj3nv.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-01-27",
+      "summary": "Placement commitments · AUD gross A$3,200,000 A$0.04 per share",
+      "detail": "Placement amount before costs."
+    },
+    {
+      "ticker": "HMD",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250804/pdf/06mhnwlj0pdm9l.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-08-04",
+      "summary": "Placement commitments · AUD gross A$1,980,000 A$0.012 per share",
+      "detail": "Placement commitments before costs."
+    },
+    {
+      "ticker": "HMD",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20220502/pdf/458l5h1kl5296c.pdf",
+      "pages": "1",
+      "asxPathDate": "2022-05-02",
+      "summary": "HeraBEAT second Joondalup trial Foetal heart rate detection",
+      "detail": "Investigators detected the foetal heart rate on every reported attempt. Limit · Detection alone does not establish diagnostic accuracy for complications."
+    },
+    {
+      "ticker": "ID1",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20261009/pdf/0754k7rvjtsnxl.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-10-09",
+      "summary": "Initial public offering (IPO) · AUD gross A$10,000,000 A$0.2 per share",
+      "detail": "Identifai issued 50 million shares under its public offer."
+    },
+    {
+      "ticker": "IDT",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240710/pdf/065fzpf3z2fm4d.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-07-10",
+      "summary": "Entitlement offer · AUD gross A$7,000,000 A$0.09 per share",
+      "detail": "Approximate entitlement proceeds before costs."
+    },
+    {
+      "ticker": "IDT",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230720/pdf/05rt2qs7gs3fy3.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-07-20",
+      "summary": "Purchase plan · AUD gross A$2,000,000 A$0.065 per share",
+      "detail": "Scaled back from A$2,078,332 in applications."
+    },
+    {
+      "ticker": "IDX",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20220317/pdf/4573dpkyh139c0.pdf",
+      "pages": "1",
+      "asxPathDate": "2022-03-17",
+      "summary": "Retail offer · AUD gross A$47,000,000 A$3.44 per share",
+      "detail": "Retail component following the institutional offer."
+    },
+    {
+      "ticker": "IDX",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20220225/pdf/456dg0yvlqwgtv.pdf",
+      "pages": "1",
+      "asxPathDate": "2022-02-25",
+      "summary": "Institutional entitlement offer · AUD gross A$43,000,000 A$3.44 per share",
+      "detail": "Institutional component only."
+    },
+    {
+      "ticker": "ILA",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20261204/pdf/077gc10k5bswwz.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-12-04",
+      "summary": "Option exercises · AUD gross A$1,360,000 A$0.07 per option",
+      "detail": "Proceeds from 19,428,969 options."
+    },
+    {
+      "ticker": "ILA",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260204/pdf/06vychj66y0mn1.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-02-04",
+      "summary": "Placement · AUD gross A$9,000,000 A$0.35 per share",
+      "detail": "Strategic placement for US biodefence work."
+    },
+    {
+      "ticker": "ILA",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20251203/pdf/06sw17b0mg9q6w.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-12-03",
+      "summary": "Option exercises · AUD gross A$1,010,028 A$0.07 per option",
+      "detail": "New funding from option exercise."
+    },
+    {
+      "ticker": "ILA",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250811/pdf/06mr14k2vmlwsw.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-08-11",
+      "summary": "Option exercises · AUD gross A$350,000 A$0.07 per option",
+      "detail": "Five million options exercised by MWP Partners."
+    },
+    {
+      "ticker": "ILA",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250521/pdf/06jyfrhwf587q2.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-05-21",
+      "summary": "Placement · AUD gross A$3,600,000 A$0.15 per share",
+      "detail": "Placement of ordinary shares."
+    },
+    {
+      "ticker": "ILA",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20241003/pdf/068pk1ng0f19j4.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-10-03",
+      "summary": "Placement commitments · AUD gross A$3,500,000 A$0.07 per share",
+      "detail": "Placement price excludes attached options."
+    },
+    {
+      "ticker": "ILA",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240319/pdf/061n74k2skhbnc.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-03-19",
+      "summary": "Entitlement offer · AUD gross A$1,950,000 A$0.06 per share",
+      "detail": "Approximate fully underwritten rights issue amount."
+    },
+    {
+      "ticker": "IMC",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20261013/pdf/0757sj7blkhfvs.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-10-13",
+      "summary": "Travelan · Phase II ETEC challenge",
+      "detail": "The trial missed its primary efficacy endpoint. The company also reported 50% fewer challenge-related adverse events versus placebo (p = 0.0001). Limit · The adverse event comparison addresses a separate question from the primary endpoint."
+    },
+    {
+      "ticker": "IMM",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240605/pdf/0648srswsbmqrj.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-06-05",
+      "summary": "Combined raising · AUD gross A$89,600,000 A$0.38 per share",
+      "detail": "Placement and institutional entitlements only."
+    },
+    {
+      "ticker": "IMM",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230602/pdf/05q96zyhsjw5cq.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-06-02",
+      "summary": "Combined raising · AUD gross A$67,900,000 A$0.26 per share",
+      "detail": "Placement and institutional entitlements only."
+    },
+    {
+      "ticker": "IMM",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20261210/pdf/077plk9bs7zxwz.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-12-10",
+      "summary": "Efti plus pembrolizumab PD-L1 negative head and neck cancer",
+      "detail": "Median overall survival was 17.6 months and the objective response rate was 35.5%. Limit · The comparison with pembrolizumab alone was historical."
+    },
+    {
+      "ticker": "IMM",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260604/pdf/07098dj1bl0fnl.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-06-04",
+      "summary": "IMP761 · Phase I interim Safety in healthy volunteers",
+      "detail": "Immutep reported meeting the primary safety and tolerability endpoint in the single ascending dose stage. Limit · Healthy volunteer data cannot establish benefit in patients."
+    },
+    {
+      "ticker": "IMM",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250526/pdf/06k2rjy0tfffjy.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-05-26",
+      "summary": "Efti combination · Phase II Soft tissue sarcoma",
+      "detail": "Immutep reported meeting the preoperative tumour hyalinisation and fibrosis endpoint with radiotherapy and pembrolizumab. Limit · A tissue response cannot establish a survival benefit."
+    },
+    {
+      "ticker": "IMM",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20241114/pdf/06bcrr3kggwhly.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-11-14",
+      "summary": "Efti combination phase 2 Soft tissue sarcoma pathology",
+      "detail": "Tumour hyalinisation was more than three times the historical comparison with efti, pembrolizumab and radiotherapy. Limit · This tissue measure cannot establish a survival gain."
+    },
+    {
+      "ticker": "IMM",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240712/pdf/065j308gdsht9p.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-07-12",
+      "summary": "Efti plus pembrolizumab PD-L1 negative head and neck cancer",
+      "detail": "11 of 31 evaluable patients responded (35.5%) by RECIST 1.1. Limit · The response rate covers the evaluable first-line subgroup."
+    },
+    {
+      "ticker": "IMM",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240627/pdf/064zdjcd474hg3.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-06-27",
+      "summary": "TACTI-003 phase 2b First-line head and neck cancer response",
+      "detail": "Response rates in the high PD-L1 subgroup were 31% with combination therapy and 18.5% with pembrolizumab alone. Limit · This subgroup comparison does not establish an overall survival benefit."
+    },
+    {
+      "ticker": "IMM",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20231023/pdf/05wbs9yln63l4x.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-10-23",
+      "summary": "Efti plus pembrolizumab First-line metastatic lung cancer survival",
+      "detail": "Median overall survival reached 35.5 months for patients with PD-L1 tumour proportion scores above 1%. Limit · The estimate applies to a selected subgroup."
+    },
+    {
+      "ticker": "IMM",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230605/pdf/05qbwctqp8tb6q.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-06-05",
+      "summary": "Efti plus pembrolizumab Second-line head and neck cancer survival",
+      "detail": "Median overall survival was 12.6 months and 52% were alive at 12 months. Limit · The study population had already received prior treatment."
+    },
+    {
+      "ticker": "IMM",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20220606/pdf/459n5yws2r5rwh.pdf",
+      "pages": "1",
+      "asxPathDate": "2022-06-06",
+      "summary": "TACTI-002 phase 2 First-line lung cancer response",
+      "detail": "Local review found 44 responses among 114 participants (38.6%) on efti plus pembrolizumab. Limit · Restricting analysis to the 103 evaluable patients gives 42.7% for the same responses."
+    },
+    {
+      "ticker": "IMR",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260504/pdf/06z65lj57tx2nj.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-05-04",
+      "summary": "Placement commitments · AUD gross A$60,000,000 A$1.85 per CDI",
+      "detail": "Australian dollar commitments for new CDIs."
+    },
+    {
+      "ticker": "IMR",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250320/pdf/06gtmlgfg3ckbk.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-03-20",
+      "summary": "Placement commitments · AUD gross A$70,000,000 A$1.41 per CDI",
+      "detail": "Australian dollar commitments for new CDIs."
+    },
+    {
+      "ticker": "IMR",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240719/pdf/065qzw2vsf3vk1.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-07-19",
+      "summary": "Placement · AUD gross A$35,000,000 A$0.52 per security",
+      "detail": "Two-tranche placement of new securities."
+    },
+    {
+      "ticker": "IMR",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230816/pdf/05spdf14bwyybh.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-08-16",
+      "summary": "Placement · AUD gross A$2,840,000 Price not captured",
+      "detail": "Combined placement to US, Australian and New Zealand investors. US shares were priced at US$0.39."
+    },
+    {
+      "ticker": "IMR",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230718/pdf/05rqmrzkgb4wyf.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-07-18",
+      "summary": "Placement · USD gross US$1,000,000 US$0.35 per share",
+      "detail": "Class A common stock sold to a US investor, with a 12-month holding lock."
+    },
+    {
+      "ticker": "IMR",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20221219/pdf/45jypgmg9bwbh9.pdf",
+      "pages": "1",
+      "asxPathDate": "2022-12-19",
+      "summary": "Convertible notes · USD gross US$5,000,000 Price not captured",
+      "detail": "Maximum under a two-tranche convertible note agreement."
+    },
+    {
+      "ticker": "IMU",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260707/pdf/071g7jy70pgt90.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-07-07",
+      "summary": "Placement · AUD gross A$11,120,000 A$0.095 per share",
+      "detail": "Approximate placement proceeds before costs."
+    },
+    {
+      "ticker": "IMU",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260423/pdf/06ysjjk8fjghs4.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-04-23",
+      "summary": "Purchase plan · AUD gross A$2,180,000 A$0.145 per share",
+      "detail": "Final purchase plan amount at the revised issue price."
+    },
+    {
+      "ticker": "IMU",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260311/pdf/06x9h7rlh0ftgd.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-03-11",
+      "summary": "Placement commitments · AUD gross A$12,000,000 A$0.18 per share",
+      "detail": "Placement component of the proposed A$20m round."
+    },
+    {
+      "ticker": "IMU",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250828/pdf/06nhwv15n0j1x0.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-08-28",
+      "summary": "Purchase plan · AUD gross A$2,420,000 A$0.33 per share",
+      "detail": "Final purchase plan allotment, separate from the placement."
+    },
+    {
+      "ticker": "IMU",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250716/pdf/06lv9l77343kcy.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-07-16",
+      "summary": "Placement commitments · AUD gross A$22,500,000 A$0.33 per share",
+      "detail": "Excludes the purchase plan."
+    },
+    {
+      "ticker": "IMU",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230925/pdf/05v7ph8q78x1mq.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-09-25",
+      "summary": "Purchase plan · AUD gross A$18,200,000 A$0.056 per share",
+      "detail": "Purchase plan proceeds excluding any future option exercise."
+    },
+    {
+      "ticker": "IMU",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20251201/pdf/06srm7b843d55h.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-12-01",
+      "summary": "Azer-cel · Phase Ib Lymphoma after CAR T therapy",
+      "detail": "Imugene reported an 82% overall response rate with seven complete and seven partial responses. Limit · This update covers relapsed patients. The separate CAR T-naïve cohort has a different denominator."
+    },
+    {
+      "ticker": "IMU",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20251029/pdf/06r6v8tyq3hfzn.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-10-29",
+      "summary": "Azer-cel · Phase Ib CAR T-naïve lymphoma",
+      "detail": "Five responses were reported among six patients, with the sixth result still pending. Limit · The small preliminary cohort limits comparisons with previously treated patients."
+    },
+    {
+      "ticker": "IMU",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20220627/pdf/45b86j72v78v50.pdf",
+      "pages": "1",
+      "asxPathDate": "2022-06-27",
+      "summary": "HER-Vaxx phase 2 Advanced gastric cancer survival",
+      "detail": "The final overall survival hazard ratio was 0.585 for HER-Vaxx plus chemotherapy versus chemotherapy alone. Limit · The reported interval of 0.368 to 0.930 uses 80% confidence."
+    },
+    {
+      "ticker": "IVG",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250529/pdf/06k794q16src68.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-05-29",
+      "summary": "Public offer · AUD gross A$3,500,000 A$0.03 per share",
+      "detail": "Maximum subscription under the InVert Graphite prospectus."
+    },
+    {
+      "ticker": "IVX",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260130/pdf/06vt1k1ln1dcdz.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-01-30",
+      "summary": "Convertible note · AUD gross A$1,300,000 Price not captured",
+      "detail": "Approximate convertible note amount. The conversion floor is not a share issue price."
+    },
+    {
+      "ticker": "IVX",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250304/pdf/06g77zkn7yykkj.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-03-04",
+      "summary": "Placement · AUD gross A$2,000,000 A$0.14 per share",
+      "detail": "Placement with attaching options."
+    },
+    {
+      "ticker": "IXC",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20261214/pdf/077t52ybwbb6y2.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-12-14",
+      "summary": "Placement commitments · AUD gross A$9,100,000 A$0.08 per share",
+      "detail": "113.75 million shares. Excludes the separate A$900,000 preliminary placement completed in October."
+    },
+    {
+      "ticker": "LDX",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260501/pdf/06z44jt40njxq5.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-05-01",
+      "summary": "Purchase plan · AUD gross A$265,000 A$0.225 per share",
+      "detail": "Applications for 1,177,770 shares."
+    },
+    {
+      "ticker": "LDX",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260327/pdf/06xw8bbxtmkp6n.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-03-27",
+      "summary": "Placement · AUD gross A$20,000,000 Price not captured",
+      "detail": "Placement only. Excludes the subsequent purchase plan."
+    },
+    {
+      "ticker": "LDX",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20241008/pdf/068vjnb9clgmd7.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-10-08",
+      "summary": "Combined raising · AUD gross A$10,000,000 A$0.038 per share",
+      "detail": "Completed equity raising including both institutional and retail components."
+    },
+    {
+      "ticker": "LGP",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230119/pdf/45ks0ww86sm05l.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-01-19",
+      "summary": "Purchase plan · AUD gross A$897,500 A$0.2 per share",
+      "detail": "Applications for 4,487,500 shares."
+    },
+    {
+      "ticker": "LTP",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20241210/pdf/06cgc8bfvtglvz.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-12-10",
+      "summary": "Placement commitments · AUD gross A$25,000,000 A$0.92 per share",
+      "detail": "Binding commitments for SPONTAN development."
+    },
+    {
+      "ticker": "LTP",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240724/pdf/065w6rrhw64zfm.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-07-24",
+      "summary": "Placement commitments · AUD gross A$10,500,000 A$0.73 per share",
+      "detail": "Placement for commercialisation of SPONTAN."
+    },
+    {
+      "ticker": "LTP",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20231207/pdf/05y9tntg44zlfn.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-12-07",
+      "summary": "Initial public offering (IPO) · AUD gross A$7,000,000 A$0.2 per share",
+      "detail": "LTR Pharma issued 35 million shares under its replacement prospectus."
+    },
+    {
+      "ticker": "LTP",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20261001/pdf/074srksy3nn88g.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-10-01",
+      "summary": "SPONTAN · Phase II Drug absorption",
+      "detail": "Median time to peak concentration was 10 minutes for 5 mg SPONTAN versus 60 minutes for a 20 mg oral vardenafil tablet (p < 0.0001). Limit · The doses and delivery routes differed. Time to peak concentration alone cannot establish how quickly patients experience relief."
+    },
+    {
+      "ticker": "LTP",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260811/pdf/072mg3s56ckgkp.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-08-11",
+      "summary": "SPONTAN · Observational study Patient-reported response",
+      "detail": "In a 147-patient study, 42 of 45 previously treated men seeking greater convenience reported a response. Limit · The 93% figure applies to this subgroup. The study was observational."
+    },
+    {
+      "ticker": "M7T",
+      "kind": "annualIssuance",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20220929/pdf/45fmk5nw1nnxqf.pdf",
+      "pages": "61",
+      "asxPathDate": "2022-09-29",
+      "summary": "AUD · Year to 30 Jun 2022 A$957,722",
+      "detail": "Share issue proceeds"
+    },
+    {
+      "ticker": "M7T",
+      "kind": "annualIssuance",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20231017/pdf/05w4h6pl83zbqw.pdf",
+      "pages": "65",
+      "asxPathDate": "2023-10-17",
+      "summary": "AUD · Year to 30 Jun 2023 A$185,241",
+      "detail": "Share issue proceeds"
+    },
+    {
+      "ticker": "M7T",
+      "kind": "annualIssuance",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20241031/pdf/069v1cmhyttjmg.pdf",
+      "pages": "64",
+      "asxPathDate": "2024-10-31",
+      "summary": "AUD · Year to 30 Jun 2024 A$187,483",
+      "detail": "Option exercises"
+    },
+    {
+      "ticker": "M7T",
+      "kind": "annualIssuance",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20261030/pdf/0760txf9jxlsjw.pdf",
+      "pages": "65",
+      "asxPathDate": "2026-10-30",
+      "summary": "AUD · Year to 30 Jun 2026 A$15,833",
+      "detail": "Option exercises"
+    },
+    {
+      "ticker": "MEM",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260618/pdf/070rlsq29y764k.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-06-18",
+      "summary": "Placement commitments · AUD gross A$1,200,000 A$0.005 per share",
+      "detail": "Share placement component."
+    },
+    {
+      "ticker": "MEM",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260206/pdf/06w10cjm9mmbpn.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-02-06",
+      "summary": "Placement commitments · AUD gross A$800,000 A$0.005 per share",
+      "detail": "Placement commitments."
+    },
+    {
+      "ticker": "MEM",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20251230/pdf/06ttxhql4t4qv6.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-12-30",
+      "summary": "Shortfall placement · AUD gross A$579,166.62 A$0.003 per share",
+      "detail": "Shortfall shares only. Excludes option exercise."
+    },
+    {
+      "ticker": "MEM",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250922/pdf/06ph5sy03vf686.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-09-22",
+      "summary": "Placement · AUD gross A$840,000 A$0.003 per share",
+      "detail": "Approximate placement proceeds before the entitlement offer."
+    },
+    {
+      "ticker": "MEM",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250414/pdf/06hpy97fks9t2p.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-04-14",
+      "summary": "Placement commitments · AUD gross A$1,275,000 A$0.006 per share",
+      "detail": "Strategic placement commitments."
+    },
+    {
+      "ticker": "MSB",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250114/pdf/06dj1j012nhp57.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-01-14",
+      "summary": "Placement · AUD gross A$260,000,000 A$2.5 per share",
+      "detail": "Global placement for the Ryoncil commercial launch."
+    },
+    {
+      "ticker": "MSB",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240314/pdf/061h7yd8smq7pw.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-03-14",
+      "summary": "Combined raising · AUD gross A$97,000,000 Price not captured",
+      "detail": "Cumulative entitlement and institutional placement proceeds including A$36.7m of new commitments."
+    },
+    {
+      "ticker": "MSB",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230426/pdf/45nzwjj1crpvs2.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-04-26",
+      "summary": "Placement · USD net US$40,000,000 A$0.85 per share",
+      "detail": "Approximate proceeds after transaction costs. The share price was quoted in Australian dollars."
+    },
+    {
+      "ticker": "MSB",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20220809/pdf/45cp3x3qd99p15.pdf",
+      "pages": "1",
+      "asxPathDate": "2022-08-09",
+      "summary": "Placement · USD gross US$45,000,000 A$0.75 per share",
+      "detail": "Global placement of 86.7 million ordinary shares. The issuer quoted the price in Australian dollars."
+    },
+    {
+      "ticker": "MSB",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20221123/pdf/45hxl0bn3rmz48.pdf",
+      "pages": "1",
+      "asxPathDate": "2022-11-23",
+      "summary": "MSB-GVHD001 phase 3 Paediatric graft-versus-host disease survival",
+      "detail": "Two-year overall survival was 51% in children treated with remestemcel-L. Limit · Published comparison cohorts included different patient populations."
+    },
+    {
+      "ticker": "MSB",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20220112/pdf/454xwg6lq84xz8.pdf",
+      "pages": "1",
+      "asxPathDate": "2022-01-12",
+      "summary": "Rexlemestrocel-L phase 3 Opioid use in chronic low back pain",
+      "detail": "Among baseline opioid users, 28% on cell therapy plus hyaluronic acid and 8% on saline were off opioids at 36 months. Limit · This subgroup does not represent all participants."
+    },
+    {
+      "ticker": "MSX",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20261125/pdf/077167t1xsdlwb.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-11-25",
+      "summary": "Placement · AUD gross A$6,000,000 A$0.04 per share",
+      "detail": "Placement to progress Phase II work."
+    },
+    {
+      "ticker": "MVP",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240730/pdf/06623ywsc3qb8y.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-07-30",
+      "summary": "Combined raising · AUD gross A$6,900,000 A$0.38 per share",
+      "detail": "Placement and institutional component before the retail offer."
+    },
+    {
+      "ticker": "MVP",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20220830/pdf/45dgy1yk231k1t.pdf",
+      "pages": "1",
+      "asxPathDate": "2022-08-30",
+      "summary": "Retail offer · AUD gross A$10,000,000 Price not captured",
+      "detail": "Approximate retail component only."
+    },
+    {
+      "ticker": "MYX",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230323/pdf/45mywsq29fncg1.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-03-23",
+      "summary": "Convertible notes · USD gross US$27,950,000 US$1000 per note",
+      "detail": "Mayne issued 27,950 notes on 31 December 2022 at US$1,000 face value each to fund licensing. Amount shows aggregate face value."
+    },
+    {
+      "ticker": "MYX",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20261009/pdf/07545zb478g484.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-10-09",
+      "summary": "IMVEXXY · post-marketing observational study Endometrial cancer risk",
+      "detail": "Mayne reported a pooled hazard ratio of 1.00 for prescribed very-low-dose vaginal oestrogen use (95% CI 0.69–1.45). Limit · Observational safety analysis across products. The interval does not exclude a change in risk."
+    },
+    {
+      "ticker": "NAN",
+      "kind": "annualIssuance",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20220823/pdf/45d46wc7crcl5n.pdf",
+      "pages": "67",
+      "asxPathDate": "2022-08-23",
+      "summary": "AUD · Year to 30 Jun 2022 A$316,000",
+      "detail": "Employee share plans"
+    },
+    {
+      "ticker": "NAN",
+      "kind": "annualIssuance",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230822/pdf/05swc0ppx6z827.pdf",
+      "pages": "69",
+      "asxPathDate": "2023-08-22",
+      "summary": "AUD · Year to 30 Jun 2023 A$356,000",
+      "detail": "Employee share plans"
+    },
+    {
+      "ticker": "NAN",
+      "kind": "annualIssuance",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240827/pdf/0672kz723xxvz4.pdf",
+      "pages": "73",
+      "asxPathDate": "2024-08-27",
+      "summary": "AUD · Year to 30 Jun 2024 A$334,000",
+      "detail": "Employee share plans"
+    },
+    {
+      "ticker": "NAN",
+      "kind": "annualIssuance",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250826/pdf/06nb6x97kv17r5.pdf",
+      "pages": "67",
+      "asxPathDate": "2025-08-26",
+      "summary": "AUD · Year to 30 Jun 2025 A$310,000",
+      "detail": "Employee share plans"
+    },
+    {
+      "ticker": "NAN",
+      "kind": "annualIssuance",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260825/pdf/07352fnd9n2p7s.pdf",
+      "pages": "67",
+      "asxPathDate": "2026-08-25",
+      "summary": "AUD · Year to 30 Jun 2026 A$205,000",
+      "detail": "Option exercises"
+    },
+    {
+      "ticker": "NC6",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260506/pdf/06z9151c041ffn.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-05-06",
+      "summary": "Option exercises · AUD gross A$1,580,000 Price not captured",
+      "detail": "Cumulative proceeds since 1 April from options exercised at A$0.025 and A$0.05."
+    },
+    {
+      "ticker": "NC6",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250520/pdf/06jxhrty76jg70.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-05-20",
+      "summary": "Entitlement offer · AUD gross A$1,050,000 Price not captured",
+      "detail": "Approximate total at completion including shortfall. Excludes the concurrent strategic placement. ASX lodgement date shown."
+    },
+    {
+      "ticker": "NEU",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260107/pdf/06v1f1ntdsv29p.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-01-07",
+      "summary": "NNZ-2591 · Phase II publication Phelan-McDermid syndrome",
+      "detail": "Neuren reported that clinicians and caregivers observed symptom improvements during the 13-week study in children aged 3 to 12. Limit · This publication describes a previously completed open-label trial without a blinded comparison."
+    },
+    {
+      "ticker": "NEU",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240809/pdf/066gd3hmzlyp3z.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-08-09",
+      "summary": "NNZ-2591 phase 2 Angelman syndrome",
+      "detail": "Clinician and caregiver global assessments improved significantly from baseline. Limit · The measures were specific to Angelman syndrome."
+    },
+    {
+      "ticker": "NEU",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240527/pdf/063ysycd36ykzt.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-05-27",
+      "summary": "NNZ-2591 phase 2 Pitt Hopkins syndrome",
+      "detail": "All four syndrome-specific measures showed statistically significant improvement from baseline. Limit · Long-term persistence of the changes remained uncertain."
+    },
+    {
+      "ticker": "NEU",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20231218/pdf/05ynsltjgwkzz2.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-12-18",
+      "summary": "NNZ-2591 phase 2 Phelan-McDermid syndrome",
+      "detail": "Clinicians and caregivers reported improvement across several measures. Limit · Changes from baseline do not establish benefit over placebo."
+    },
+    {
+      "ticker": "NOX",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20261216/pdf/077wpw399vkgf0.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-12-16",
+      "summary": "Purchase plan · AUD gross A$393,000 A$0.042 per share",
+      "detail": "Gross purchase plan proceeds."
+    },
+    {
+      "ticker": "NOX",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20261102/pdf/0764c15j3k4c0k.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-11-02",
+      "summary": "Placement commitments · AUD gross A$1,500,000 A$0.042 per share",
+      "detail": "19.2% below the last trade. Excludes the share purchase plan and note conversion."
+    },
+    {
+      "ticker": "NUZ",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20261211/pdf/077qwdsvmd1c0s.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-12-11",
+      "summary": "Purchase plan · AUD gross A$906,500 A$0.068 per share",
+      "detail": "Purchase plan proceeds, separate from the placement."
+    },
+    {
+      "ticker": "NUZ",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20261102/pdf/07643bh23g0nvx.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-11-02",
+      "summary": "Placement commitments · AUD gross A$4,300,000 A$0.068 per share",
+      "detail": "Includes A$150,000 from directors and management. Director participation required approval."
+    },
+    {
+      "ticker": "NUZ",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260416/pdf/06yjzr2frhg46y.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-04-16",
+      "summary": "Shortfall placement · AUD gross A$2,657,000 A$0.08 per share",
+      "detail": "Commitments for part of the entitlement shortfall."
+    },
+    {
+      "ticker": "NUZ",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260127/pdf/06vlslbgqlb3n1.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-01-27",
+      "summary": "Entitlement offer · AUD gross A$5,880,000 A$0.08 per share",
+      "detail": "Initial proceeds from 73.5 million shares before the shortfall placement."
+    },
+    {
+      "ticker": "NUZ",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250918/pdf/06pcc0j0gxbjv2.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-09-18",
+      "summary": "Placement commitments · AUD gross A$5,000,000 A$0.12 per share",
+      "detail": "Institutional placement."
+    },
+    {
+      "ticker": "NUZ",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240621/pdf/064sw19qlg60h4.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-06-21",
+      "summary": "Placement commitments · AUD gross A$10,000,000 A$0.19 per share",
+      "detail": "PharmAust institutional placement before the change of name to Neurizon."
+    },
+    {
+      "ticker": "NUZ",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250820/pdf/06n2pcbnzyprvd.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-08-20",
+      "summary": "NUZ-001 · Open-label extension Long-term tolerability",
+      "detail": "Neurizon reported meeting the primary safety and tolerability endpoint at the recommended Phase II dose. Limit · Patients continuing into an extension may differ from those who withdrew."
+    },
+    {
+      "ticker": "NUZ",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20241216/pdf/06cp96987n0mt3.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-12-16",
+      "summary": "NUZ-001 extension ALS survival",
+      "detail": "The eight-month interim analysis reported a death hazard ratio of 0.219 against matched untreated controls. Limit · The open-label extension used external controls. Matching cannot eliminate selection bias."
+    },
+    {
+      "ticker": "NX1",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20261214/pdf/077syn8kpq930m.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-12-14",
+      "summary": "R&D tax refund financing · AUD net A$469,359 Debt financing",
+      "detail": "Nexalis received the advance on 10 December 2026 after a 1% fee on a A$474,100 facility. This is debt financing."
+    },
+    {
+      "ticker": "NX1",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260331/pdf/06y0rrvdm94h73.pdf",
+      "pages": "4",
+      "asxPathDate": "2026-03-31",
+      "summary": "Two-stage placement · AUD gross A$750,000 Price not captured",
+      "detail": "Nexalis (formerly InhaleRx) reported A$750,000 across both stages. Excludes the separate A$107,730 entitlement offer in December 2025."
+    },
+    {
+      "ticker": "NX1",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260706/pdf/071f1f4k30dnm4.pdf",
+      "pages": "2",
+      "asxPathDate": "2026-07-06",
+      "summary": "Nexalis (formerly InhaleRx) · IRX-616a phase 1 Safety in healthy volunteers",
+      "detail": "Nexalis reported no serious adverse events following completion of the trial. Limit · The formal study report was delayed. Healthy volunteer data cannot establish patient benefit."
+    },
+    {
+      "ticker": "NXN",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20251010/pdf/06qcydnf73l0vm.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-10-10",
+      "summary": "Initial public offering (IPO) · AUD gross A$8,000,000 A$0.2 per share",
+      "detail": "Nexsen issued 40 million shares. Quotation was scheduled for 14 October."
+    },
+    {
+      "ticker": "NYR",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20261028/pdf/075wbb3r9czn8y.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-10-28",
+      "summary": "Purchase plan · AUD gross A$730,000 A$0.62 per CDI",
+      "detail": "Purchase plan for CDI holders."
+    },
+    {
+      "ticker": "NYR",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260921/pdf/0749r6h0rww3kw.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-09-21",
+      "summary": "Conditional placement · AUD gross A$12,000,000 A$0.62 per CDI",
+      "detail": "15.1% below the last trade. The amount includes A$5.125m from directors subject to holder approval. Excludes the purchase plan."
+    },
+    {
+      "ticker": "NYR",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250804/pdf/06mhc062yd5w04.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-08-04",
+      "summary": "Placement · AUD gross A$8,250,000 A$0.3 per CDI",
+      "detail": "Issue of 27.5 million CDIs."
+    },
+    {
+      "ticker": "NYR",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20241028/pdf/069mv9kzt06fbb.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-10-28",
+      "summary": "Conditional placement · AUD gross A$3,360,000 A$0.12 per CDI",
+      "detail": "Includes conditional director participation."
+    },
+    {
+      "ticker": "NYR",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240306/pdf/0616dxgn4hhynb.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-03-06",
+      "summary": "Placement · AUD gross A$1,755,000 A$0.075 per CDI",
+      "detail": "Excludes a further A$210,000 director subscription subject to approval."
+    },
+    {
+      "ticker": "OCC",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20251017/pdf/06qnr250ptntxl.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-10-17",
+      "summary": "Placement commitments · AUD gross A$30,000,000 Price not captured",
+      "detail": "Institutional placement for commercialisation."
+    },
+    {
+      "ticker": "OCC",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20241031/pdf/069vl03h2tnfyg.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-10-31",
+      "summary": "Placement · AUD gross A$17,000,000 A$0.6 per share",
+      "detail": "Funding for the US launch of Remplir."
+    },
+    {
+      "ticker": "OCC",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20220607/pdf/459pwgslttm1vx.pdf",
+      "pages": "1",
+      "asxPathDate": "2022-06-07",
+      "summary": "Orthocell nerve reconstruction Muscle function at 12 months",
+      "detail": "25 of 33 reconstructed nerves were associated with functional recovery (76%). Limit · The denominator counts nerves, not individual patients."
+    },
+    {
+      "ticker": "OIL",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250923/pdf/06pk78fwm0q0pr.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-09-23",
+      "summary": "Entitlement offer · AUD gross A$17,751,045.47 Price not captured",
+      "detail": "Final reported issue including underwriting."
+    },
+    {
+      "ticker": "OSL",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260317/pdf/06xhtgq5mj6v4z.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-03-17",
+      "summary": "Entitlement offer · AUD gross A$2,000,000 A$0.68 per share",
+      "detail": "Approximate entitlement component of the round."
+    },
+    {
+      "ticker": "OSL",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260203/pdf/06vx5065r9nf8m.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-02-03",
+      "summary": "Placement commitments · AUD gross A$6,000,000 A$0.68 per share",
+      "detail": "Placement component only. Excludes the entitlement offer."
+    },
+    {
+      "ticker": "OSL",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250707/pdf/06lkcb133k2nj8.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-07-07",
+      "summary": "Purchase plan · AUD gross A$2,000,000 A$1.158 per share",
+      "detail": "Scaled back from approximately A$4.5m in applications."
+    },
+    {
+      "ticker": "OSL",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250526/pdf/06k3706bywfw8b.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-05-26",
+      "summary": "Placement · AUD gross A$6,700,000 Price not captured",
+      "detail": "Placement leg of the announced A$8.7m round."
+    },
+    {
+      "ticker": "OSL",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20241213/pdf/06clnh3cfmr02p.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-12-13",
+      "summary": "Purchase plan · AUD gross A$1,000,000 A$0.01 per share",
+      "detail": "Share purchase plan following the placement."
+    },
+    {
+      "ticker": "OSL",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20241028/pdf/069mwnpqkrpg4q.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-10-28",
+      "summary": "Placement · AUD gross A$7,000,000 A$0.01 per share",
+      "detail": "Placement component excluding the purchase plan."
+    },
+    {
+      "ticker": "OSL",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20261027/pdf/075tj60lzl99pn.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-10-27",
+      "summary": "OncoSil plus chemotherapy · Early outcomes Local pancreatic disease control",
+      "detail": "A study of 17 patients reported 100% local disease control among those assessed at approximately 16 weeks, including stable disease. Limit · The small series combined device therapy and chemotherapy. Local control does not measure survival."
+    },
+    {
+      "ticker": "OSL",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20261021/pdf/075l1217d2wx37.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-10-21",
+      "summary": "OSPREY · Registry follow-up Pancreatic cancer survival",
+      "detail": "Across an updated registry of 88 patients, median survival from diagnosis was 19.8 months for those implanted within four months of starting first-line chemotherapy. Limit · The registry grouped patients by timing. Differences in patient selection can affect survival comparisons."
+    },
+    {
+      "ticker": "OSL",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260609/pdf/070fn674mxvf7l.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-06-09",
+      "summary": "TRIPP-FFX Pancreatic cancer local control",
+      "detail": "OncoSil reported meeting both co-primary endpoints covering safety and tolerability and local disease control at 16 weeks. Limit · Local control at 16 weeks cannot establish longer-term survival."
+    },
+    {
+      "ticker": "OSL",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250918/pdf/06pc7ghj3427j6.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-09-18",
+      "summary": "PANCOSIL · Phase I/II Pancreatic cancer device safety",
+      "detail": "Investigators reported feasible CT-guided administration. Grade 3 serious adverse device events occurred in 10% of patients. Limit · One event was considered possibly device related. The analysis was preliminary."
+    },
+    {
+      "ticker": "OSS",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20261104/pdf/0766t7gk6hn2fj.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-11-04",
+      "summary": "Placement commitments · AUD gross A$700,000 A$0.011 per share",
+      "detail": "Private placement commitments before costs."
+    },
+    {
+      "ticker": "PAB",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260420/pdf/06yn9yvkljcmls.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-04-20",
+      "summary": "Placement commitments · AUD gross A$3,200,000 A$0.024 per share",
+      "detail": "Approximately 133 million shares for clinical development."
+    },
+    {
+      "ticker": "PAB",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250827/pdf/06ndz73l4lm6c4.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-08-27",
+      "summary": "Entitlement offer · AUD gross A$423,479.44 A$0.001 per share",
+      "detail": "Accepted subscriptions before any subsequent shortfall issue."
+    },
+    {
+      "ticker": "PAR",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260601/pdf/0705m73mcgqnjj.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-06-01",
+      "summary": "Purchase plan · AUD gross A$7,375,000 A$0.17 per share",
+      "detail": "Above the original A$2m target."
+    },
+    {
+      "ticker": "PAR",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260427/pdf/06ywp9vzwtwhzl.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-04-27",
+      "summary": "Placement · AUD gross A$14,000,000 Price not captured",
+      "detail": "Upsized placement excluding the purchase plan."
+    },
+    {
+      "ticker": "PAR",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20241209/pdf/06cdvlj9dm52f1.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-12-09",
+      "summary": "Placement · AUD gross A$16,000,000 A$0.4 per share",
+      "detail": "Funding for the global Phase III trial."
+    },
+    {
+      "ticker": "PAR",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260923/pdf/074f5dq09nz1m6.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-09-23",
+      "summary": "PARA_OA_012 · Phase III Knee osteoarthritis interim review",
+      "detail": "The interim efficacy result fell below the prespecified continuation threshold and met the futility criterion. Limit · The decision concerns this trial at its interim review."
+    },
+    {
+      "ticker": "PAR",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240209/pdf/0607drjms16pf2.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-02-09",
+      "summary": "iPPS phase 2 MPS VI safety",
+      "detail": "Once-weekly treatment met the primary safety endpoint over 24 weeks in participants aged five or older. Limit · The primary outcome concerned tolerability."
+    },
+    {
+      "ticker": "PAR",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20221004/pdf/45fvrz8tg5r7kx.pdf",
+      "pages": "1",
+      "asxPathDate": "2022-10-04",
+      "summary": "PARA_OA_008 phase 2 Osteoarthritis biomarkers",
+      "detail": "Paradigm reported meeting its primary synovial fluid biomarker endpoint in a 61-person study. Limit · Biomarker changes alone cannot establish pain relief."
+    },
+    {
+      "ticker": "PEB",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260603/pdf/0707qvmlsntjty.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-06-03",
+      "summary": "Retail offer · NZD gross NZ$10,700,000 NZ$0.17 per share",
+      "detail": "Retail proceeds only, including NZ$4.7m in oversubscriptions."
+    },
+    {
+      "ticker": "PEB",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260513/pdf/06zjn84scrfjkx.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-05-13",
+      "summary": "Placement · NZD gross NZ$25,400,000 NZ$0.17 per share",
+      "detail": "Upsized institutional placement. Excludes the later retail offer."
+    },
+    {
+      "ticker": "PEB",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250603/pdf/06kchydcqbypd4.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-06-03",
+      "summary": "Conditional placement · NZD gross NZ$16,000,000 Price not captured",
+      "detail": "Placement increased by NZ$1m, subject to shareholder approval. Excludes the purchase plan."
+    },
+    {
+      "ticker": "PER",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260901/pdf/073kmzr8fnrf3f.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-09-01",
+      "summary": "Placement · AUD gross A$2,300,000 A$0.005 per share",
+      "detail": "Institutional placement for the AML trial."
+    },
+    {
+      "ticker": "PER",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20241018/pdf/0698dhkpj94k7h.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-10-18",
+      "summary": "Conditional placement · AUD gross A$13,000,000 A$0.08 per share",
+      "detail": "Two-tranche institutional placement."
+    },
+    {
+      "ticker": "PER",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20251007/pdf/06q66l3k8ldlf2.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-10-07",
+      "summary": "HMBD-002 · Phase I Dose safety in advanced cancer",
+      "detail": "Percheron reported a favourable safety profile at doses up to 1,400 mg weekly alone and with pembrolizumab. Limit · The 48 patients had a range of advanced cancers. This was a safety assessment."
+    },
+    {
+      "ticker": "PER",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20241218/pdf/06cshch7x5mcq3.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-12-18",
+      "summary": "Avicursen · Phase IIb Duchenne muscular dystrophy",
+      "detail": "The study missed its primary endpoint comparing upper limb performance at week 25 with placebo. Limit · The result applies to the prespecified PUL 2.0 assessment."
+    },
+    {
+      "ticker": "PIQ",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20261127/pdf/0774wbdvgvyxrr.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-11-27",
+      "summary": "Purchase plan · AUD gross A$970,000 A$0.1 per share",
+      "detail": "Approximate amount accepted. Shareholders did not approve the attaching options."
+    },
+    {
+      "ticker": "PIQ",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250605/pdf/06kg5q7fl4wvl3.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-06-05",
+      "summary": "Purchase plan · AUD gross A$7,500,000 A$0.37 per share",
+      "detail": "Accepted subscriptions only. Excludes the A$4.5m placement."
+    },
+    {
+      "ticker": "PKP",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260202/pdf/06vvrxn5n5yj5f.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-02-02",
+      "summary": "Placement commitments · AUD gross A$2,720,000 A$0.017 per share",
+      "detail": "Includes A$170,000 from directors and management. Director participation required approval."
+    },
+    {
+      "ticker": "PNV",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20221123/pdf/45hxlgqh8z3hdm.pdf",
+      "pages": "1",
+      "asxPathDate": "2022-11-23",
+      "summary": "Placement commitments · AUD gross A$30,000,000 A$1.9 per share",
+      "detail": "Institutional commitments only."
+    },
+    {
+      "ticker": "PNV",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250912/pdf/06p4qm27hlxlsj.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-09-12",
+      "summary": "NovoSorb BTM · Interim Diabetes-related wound healing",
+      "detail": "At 12 months, 66.7% of treated wounds healed completely versus 56.5% under standard care (p = 0.48). Limit · The difference was not statistically significant. The percentages refer to wounds."
+    },
+    {
+      "ticker": "PTX",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260923/pdf/074dw8pqfcflww.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-09-23",
+      "summary": "Combined raising · AUD gross A$6,000,000 A$0.065 per share",
+      "detail": "Approximately A$4.8m in subscriptions plus A$1.2m in shortfall funding."
+    },
+    {
+      "ticker": "PTX",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250731/pdf/06mchfq47wq7wn.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-07-31",
+      "summary": "Placement · AUD gross A$3,000,000 A$0.04 per share",
+      "detail": "Placement component only. Excludes the purchase plan."
+    },
+    {
+      "ticker": "PTX",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20231211/pdf/05ydqr6tt7z49f.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-12-11",
+      "summary": "PTX-100 phase 1b Safety and drug exposure",
+      "detail": "Prescient reported meeting safety, pharmacokinetic and pharmacodynamic endpoints in a 25-person study. Limit · Only 19 participants had relapsed or refractory T-cell lymphoma."
+    },
+    {
+      "ticker": "PYC",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260304/pdf/06x1c0h7vwqftt.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-03-04",
+      "summary": "Entitlement offer · AUD gross A$47,000,000 A$1.5 per share",
+      "detail": "Approximate retail component only."
+    },
+    {
+      "ticker": "PYC",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260204/pdf/06vydgqhy5cdph.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-02-04",
+      "summary": "Combined raising · AUD gross A$537,000,000 Price not captured",
+      "detail": "Placement and institutional entitlement commitments. Excludes the retail component."
+    },
+    {
+      "ticker": "PYC",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250417/pdf/06htvsbxlmplcy.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-04-17",
+      "summary": "Entitlement offer · AUD gross A$146,000,000 Price not captured",
+      "detail": "Approximate total proceeds including shortfall proceeds."
+    },
+    {
+      "ticker": "PYC",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240318/pdf/061lwj0147mg94.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-03-18",
+      "summary": "Institutional entitlement offer · AUD gross A$40,000,000 Price not captured",
+      "detail": "Institutional component only."
+    },
+    {
+      "ticker": "PYC",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230511/pdf/05plp2qsc6rs2f.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-05-11",
+      "summary": "Placement · AUD gross A$30,000,000 A$0.055 per share",
+      "detail": "Sophisticated and institutional investor placement."
+    },
+    {
+      "ticker": "RAC",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260604/pdf/0709tmnlc8mp26.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-06-04",
+      "summary": "Option exercises · AUD gross A$24,380,000 A$1.25 per option",
+      "detail": "Piggyback option exercises only. Included in the subsequent A$34.3m aggregate fundraising update."
+    },
+    {
+      "ticker": "RAC",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260604/pdf/0709f186klqpxz.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-06-04",
+      "summary": "Placement commitments · AUD gross A$1,000,000 A$1.9 per share",
+      "detail": "Approximately A$1m for 526,315 shares. Excludes option proceeds. Included in the later aggregate funding update."
+    },
+    {
+      "ticker": "RAC",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20251209/pdf/06t3l79pmx4pfw.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-12-09",
+      "summary": "Placement · AUD gross A$3,220,000 A$2.83 per share",
+      "detail": "Race Oncology reported more than this amount at the five-day volume-weighted average price."
+    },
+    {
+      "ticker": "RAC",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20211221/pdf/454djq24qf2nm4.pdf",
+      "pages": "1",
+      "asxPathDate": "2021-12-21",
+      "summary": "Purchase plan · AUD gross A$29,700,000 Price not captured",
+      "detail": "Race Oncology reported an oversubscribed purchase plan."
+    },
+    {
+      "ticker": "RAC",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250804/pdf/06mhyrvx92kp4l.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-08-04",
+      "summary": "RC110 bisantrene · Phase Ib/II Relapsed or refractory AML",
+      "detail": "Race Oncology reported a 40% response rate with combination therapy, including five complete and one partial response. Limit · The combination data cannot isolate the contribution of bisantrene."
+    },
+    {
+      "ticker": "RAC",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20231106/pdf/05x148chkqrfgt.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-11-06",
+      "summary": "Bisantrene combination phase 2 Acute myeloid leukaemia response",
+      "detail": "Six of 15 evaluable patients responded to bisantrene with fludarabine and clofarabine. Limit · The small combination study cannot isolate the contribution of bisantrene."
+    },
+    {
+      "ticker": "RAD",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260917/pdf/07465q7gl8cy58.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-09-17",
+      "summary": "Purchase plan · AUD gross A$3,000,000 A$0.009 per share",
+      "detail": "Approximate total including shareholder, director and shortfall subscriptions."
+    },
+    {
+      "ticker": "RAD",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260724/pdf/07214f6j4x9m92.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-07-24",
+      "summary": "Placement commitments · AUD gross A$6,700,000 A$0.015 per share",
+      "detail": "Approximate Australian and international placement only. Excludes the US direct offering and the share purchase plan."
+    },
+    {
+      "ticker": "RAD",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20251203/pdf/06swzjdkfj5sfc.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-12-03",
+      "summary": "Purchase plan · AUD gross A$400,000 A$0.03 per share",
+      "detail": "Rounded purchase plan amount."
+    },
+    {
+      "ticker": "RAD",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250110/pdf/06ddzgf095cphc.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-01-10",
+      "summary": "Placement · USD gross US$5,000,000 A$0.06 per share",
+      "detail": "Lantheus placement at an Australian-dollar share price."
+    },
+    {
+      "ticker": "RAD",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240625/pdf/064x8glymdb295.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-06-25",
+      "summary": "Placement · AUD gross A$70,000,000 Price not captured",
+      "detail": "Includes A$7.5m at A$0.05 and a further A$62.5m at A$0.04 per share."
+    },
+    {
+      "ticker": "RAD",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260909/pdf/073wwv3tgpb00k.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-09-09",
+      "summary": "RAD301 · Phase I Pancreatic cancer imaging",
+      "detail": "Radiopharm reported favourable biodistribution and safety in the subjects dosed. Limit · Early imaging data do not establish diagnostic accuracy in routine care."
+    },
+    {
+      "ticker": "RAD",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260722/pdf/071xy1fjltfzqx.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-07-22",
+      "summary": "RAD101 · Phase IIb Brain metastasis detection",
+      "detail": "PET showed 93% concordance with MRI across evaluable lesions, meeting the primary endpoint. Limit · This is a lesion-level comparison. Earlier patient-level percentages use a different denominator."
+    },
+    {
+      "ticker": "RCE",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260626/pdf/0711brs67kp4k0.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-06-26",
+      "summary": "Placement commitments · AUD gross A$4,000,000 A$0.4 per share",
+      "detail": "Institutional placement excluding the purchase plan."
+    },
+    {
+      "ticker": "RCE",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250603/pdf/06kcs9fv0ny4km.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-06-03",
+      "summary": "Shortfall placement · AUD gross A$7,400,000 Price not captured",
+      "detail": "Approximate proceeds from 26.4 million shortfall shares."
+    },
+    {
+      "ticker": "RCE",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250516/pdf/06jswyydfc07vb.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-05-16",
+      "summary": "Entitlement offer · AUD gross A$3,400,000 A$0.28 per share",
+      "detail": "Approximate initial subscriptions before the shortfall placement."
+    },
+    {
+      "ticker": "RCE",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250417/pdf/06hv7dcyhx7l4n.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-04-17",
+      "summary": "Placement · AUD gross A$5,000,000 A$0.28 per share",
+      "detail": "Settlement confirmed. Excludes the entitlement offer."
+    },
+    {
+      "ticker": "RCE",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230929/pdf/05vgq8wn2hz92s.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-09-29",
+      "summary": "Entitlement offer · AUD gross A$2,700,000 A$0.44 per share",
+      "detail": "Initial applications before the subsequent shortfall placement."
+    },
+    {
+      "ticker": "RCE",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250217/pdf/06fl0w85y6lj8z.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-02-17",
+      "summary": "R327 gel · Phase II Diabetic foot infections",
+      "detail": "Recce reported a 93% primary efficacy result over 14 days of treatment. Limit · The short assessment period leaves durability uncertain."
+    },
+    {
+      "ticker": "RCE",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240118/pdf/05zjnnyjb1v8hk.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-01-18",
+      "summary": "R327 phase 1/2 Diabetic foot infection",
+      "detail": "Recce reported meeting all primary endpoints for topical R327. Limit · Early findings preceded site expansion."
+    },
+    {
+      "ticker": "RGT",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240716/pdf/065mcp7jgq3z7y.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-07-16",
+      "summary": "Placement · USD gross US$2,000,000 US$0.8 per share",
+      "detail": "Additional 2.5 million shares following the earlier July commitment."
+    },
+    {
+      "ticker": "RGT",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240701/pdf/0653ntyqffc2bk.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-07-01",
+      "summary": "Placement commitments · USD gross US$500,000 US$0.8 per share",
+      "detail": "Commitments for 625,000 ordinary shares."
+    },
+    {
+      "ticker": "RGT",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250317/pdf/06gpbqdpg9g0gr.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-03-17",
+      "summary": "CimetrA · Phase IIb Treatment safety",
+      "detail": "Argent BioPharma reported no drug-related adverse events in this trial. Limit · The finding cannot rule out uncommon adverse events in larger populations."
+    },
+    {
+      "ticker": "RHT",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20261027/pdf/075tt0vdb34l6y.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-10-27",
+      "summary": "Placement commitments · AUD gross A$6,000,000 A$0.072 per share",
+      "detail": "Institutional and sophisticated investor placement."
+    },
+    {
+      "ticker": "RHT",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20261027/pdf/075tswlx663qpl.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-10-27",
+      "summary": "Liver fibrosis · Proof of concept Detection of significant fibrosis",
+      "detail": "For fibrosis stage F2 or higher the reported AUROC was 0.82 (95% CI 0.67–0.94), with 75% sensitivity and 80% specificity. Limit · The interval shows uncertainty around discrimination in this sample."
+    },
+    {
+      "ticker": "RMD",
+      "kind": "annualIssuance",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20220815/pdf/45cvlckv9xxqsy.pdf",
+      "pages": "70",
+      "asxPathDate": "2022-08-15",
+      "summary": "USD · Year to 30 Jun 2022 US$47,384,000",
+      "detail": "Common stock issuance, net"
+    },
+    {
+      "ticker": "RMD",
+      "kind": "annualIssuance",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230814/pdf/05slqnv4z532qf.pdf",
+      "pages": "71",
+      "asxPathDate": "2023-08-14",
+      "summary": "USD · Year to 30 Jun 2023 US$49,142,000",
+      "detail": "Common stock issuance, net"
+    },
+    {
+      "ticker": "RMD",
+      "kind": "annualIssuance",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240812/pdf/066j407pq39tcq.pdf",
+      "pages": "74",
+      "asxPathDate": "2024-08-12",
+      "summary": "USD · Year to 30 Jun 2024 US$53,094,000",
+      "detail": "Common stock issuance, net"
+    },
+    {
+      "ticker": "RMD",
+      "kind": "annualIssuance",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250811/pdf/06mqk9k5js9wb3.pdf",
+      "pages": "79",
+      "asxPathDate": "2025-08-11",
+      "summary": "USD · Year to 30 Jun 2025 US$74,439,000",
+      "detail": "Common stock issuance, net"
+    },
+    {
+      "ticker": "RMD",
+      "kind": "annualIssuance",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260814/pdf/072r6pv5kkgfys.pdf",
+      "pages": "83",
+      "asxPathDate": "2026-08-14",
+      "summary": "USD · Year to 30 Jun 2026 US$74,503,000",
+      "detail": "Common stock issuance, net"
+    },
+    {
+      "ticker": "SHL",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240801/pdf/0666j5hgf8sdmb.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-08-01",
+      "summary": "Debt notes · EUR gross €400,000,000 Price not captured",
+      "detail": "Priced in the US private placement market. Closing remained subject to diligence and documentation."
+    },
+    {
+      "ticker": "SLD",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20251203/pdf/06swv140f8p6fy.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-12-03",
+      "summary": "Initial public offering (IPO) · AUD gross A$230,769,234.5 A$2.65 per CDI",
+      "detail": "Saluda issued 87,082,730 CDIs. Ten CDIs represent one share."
+    },
+    {
+      "ticker": "SNT",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260610/pdf/070hbw0r9chkzl.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-06-10",
+      "summary": "Purchase plan · AUD gross A$840,000 A$0.027 per share",
+      "detail": "Approximate purchase plan proceeds."
+    },
+    {
+      "ticker": "SNT",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260429/pdf/06yzrby6163ggk.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-04-29",
+      "summary": "Placement · AUD gross A$8,000,000 Price not captured",
+      "detail": "Excludes the proposed purchase plan."
+    },
+    {
+      "ticker": "SNT",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20241212/pdf/06ckk0hdqv31sv.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-12-12",
+      "summary": "Placement commitments · AUD gross A$15,000,000 A$0.06 per share",
+      "detail": "Firm placement commitments."
+    },
+    {
+      "ticker": "SNT",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240730/pdf/0662jcj0k2c1yp.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-07-30",
+      "summary": "Placement commitments · AUD gross A$5,000,000 A$0.028 per share",
+      "detail": "Firm placement commitments."
+    },
+    {
+      "ticker": "SNT",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240202/pdf/06015953vybsnh.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-02-02",
+      "summary": "Purchase plan · AUD gross A$303,000 A$0.022 per share",
+      "detail": "All eligible applications accepted."
+    },
+    {
+      "ticker": "SNT",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20231219/pdf/05yqn269m4xvx6.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-12-19",
+      "summary": "Placement commitments · AUD gross A$10,000,000 A$0.022 per share",
+      "detail": "Placement excluding the separate purchase plan."
+    },
+    {
+      "ticker": "SNT",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20261007/pdf/075144bspyw4xv.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-10-07",
+      "summary": "SNT-4728 · Phase II follow-up Motor signs at week 24",
+      "detail": "Syntara reported a difference versus placebo on clinician-rated MDS-UPDRS Part III at week 24 (p = 0.021). Limit · This follow-up assessed motor signs 12 weeks after treatment. It cannot establish prevention of Parkinson’s disease."
+    },
+    {
+      "ticker": "SNT",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260706/pdf/071dvbvh16cwhn.pdf",
+      "pages": "2",
+      "asxPathDate": "2026-07-06",
+      "summary": "SNT-4728 · Phase II Brain imaging in isolated REM sleep behaviour disorder",
+      "detail": "In a 41-patient study, Syntara reported reduced inflammation on one side of the putamen after 12 weeks (p = 0.0145). Other predefined regions showed no significant change. Limit · This preliminary imaging finding alone cannot establish improvement in symptoms or prevention of Parkinson’s disease."
+    },
+    {
+      "ticker": "SNT",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250930/pdf/06pvq6zn3cwrhb.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-09-30",
+      "summary": "Amsulostat · Phase IIa Myelofibrosis symptom score",
+      "detail": "Eight of 11 evaluable patients achieved at least a 50% symptom score reduction at week 24 or beyond. Limit · Sixteen enrolled and seven completed 52 weeks. Follow-up differed across participants."
+    },
+    {
+      "ticker": "SNT",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20241210/pdf/06cgsbvwm2m9v3.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-12-10",
+      "summary": "SNT-5505 phase 2 Myelofibrosis symptoms",
+      "detail": "At 12 weeks, 46% of evaluable patients achieved at least a 50% reduction in total symptom score. Limit · Interim combination data cannot isolate the effect of SNT-5505."
+    },
+    {
+      "ticker": "SOM",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240503/pdf/0636yxhrd6sl6d.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-05-03",
+      "summary": "Entitlement offer · AUD gross A$22,600,000 A$0.21 per share",
+      "detail": "Approximate total across institutional and retail legs of the 1-for-1.01 underwritten offer."
+    },
+    {
+      "ticker": "SOM",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230926/pdf/05v8x1r8z0rppx.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-09-26",
+      "summary": "Combined raising · AUD gross A$15,500,000 A$0.6 per share",
+      "detail": "Approximate total across the placement and both entitlement legs, including the retail shortfall allocation."
+    },
+    {
+      "ticker": "SPL",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260811/pdf/072mntcpyqzj0r.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-08-11",
+      "summary": "Entitlement offer closed · AUD gross A$32,000,000 Price not captured",
+      "detail": "One new share for every 7.5 held. Approximately 99% take-up including oversubscriptions. The announcement covers the offer close."
+    },
+    {
+      "ticker": "TD1",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20261030/pdf/0760g853wwfs3d.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-10-30",
+      "summary": "Combined raising · AUD gross A$3,300,000 Price not captured",
+      "detail": "Quarterly confirmation of the completed August round including the purchase plan."
+    },
+    {
+      "ticker": "TD1",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250902/pdf/06nqc80pt8jz9x.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-09-02",
+      "summary": "Shortfall placement · AUD gross A$446,137 A$0.001 per share",
+      "detail": "Shortfall shares placed with eligible investors."
+    },
+    {
+      "ticker": "TD1",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250711/pdf/06lq2pjdrz6l00.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-07-11",
+      "summary": "Entitlement offer · AUD gross A$131,388.38 A$0.001 per share",
+      "detail": "Initial subscriptions before the shortfall placement."
+    },
+    {
+      "ticker": "TD1",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250618/pdf/06kw2wgnsy3t3t.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-06-18",
+      "summary": "Placement · AUD gross A$800,000 Price not captured",
+      "detail": "Placement completed before the entitlement offer."
+    },
+    {
+      "ticker": "TD1",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20221214/pdf/45jsb2hdr99nb7.pdf",
+      "pages": "1",
+      "asxPathDate": "2022-12-14",
+      "summary": "Entitlement offer · AUD gross A$529,164.74 A$0.002 per share",
+      "detail": "Subscriptions at close before costs."
+    },
+    {
+      "ticker": "TD1",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20220419/pdf/4583dwbbkmrpqh.pdf",
+      "pages": "1",
+      "asxPathDate": "2022-04-19",
+      "summary": "Entitlement offer · AUD gross A$916,829.57 A$0.011 per share",
+      "detail": "Subscriptions at close before costs."
+    },
+    {
+      "ticker": "TLX",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250416/pdf/06hsgtd2cxcwxw.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-04-16",
+      "summary": "TLX101 · Phase II IPAX-Linz Recurrent glioma safety",
+      "detail": "Telix reported no serious adverse events in the preliminary analysis of TLX101 with external beam radiation. Limit · The combination and preliminary follow-up limit conclusions about the drug alone."
+    },
+    {
+      "ticker": "TLX",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20221107/pdf/45h9559xxh5gqt.pdf",
+      "pages": "1",
+      "asxPathDate": "2022-11-07",
+      "summary": "ZIRCON phase 3 Kidney cancer imaging",
+      "detail": "The study reported 86% sensitivity and 87% specificity, meeting both co-primary endpoints. Limit · Diagnostic accuracy does not measure treatment outcomes."
+    },
+    {
+      "ticker": "TRJ",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20220715/pdf/45bwf6fzd4p36h.pdf",
+      "pages": "1",
+      "asxPathDate": "2022-07-15",
+      "summary": "Purchase plan · AUD gross A$4,700,000 A$2 per share",
+      "detail": "Purchase plan only. Excludes the institutional placement."
+    },
+    {
+      "ticker": "TRP",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250129/pdf/06dy44mbbtf1ks.pdf",
+      "pages": "2",
+      "asxPathDate": "2025-01-29",
+      "summary": "TR987 phase 2b · historical readout Complete wound closure",
+      "detail": "Tissue Repair cited a 20 percentage point absolute improvement in the proportion achieving complete wound closure. Limit · The 2025 phase 3 programme announcement recaps earlier data. It provides no phase 3 outcome."
+    },
+    {
+      "ticker": "TTX",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260622/pdf/070vlhblrgrvpd.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-06-22",
+      "summary": "Purchase plan · AUD gross A$639,644 A$6 per share",
+      "detail": "Total valid applications."
+    },
+    {
+      "ticker": "TTX",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260528/pdf/0701lxzz1r6v73.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-05-28",
+      "summary": "Placement · AUD gross A$15,000,000 A$6 per share",
+      "detail": "Institutional placement excluding the subsequent purchase plan."
+    },
+    {
+      "ticker": "TTX",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250630/pdf/06l86rt4hl7521.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-06-30",
+      "summary": "Initial public offering (IPO) · AUD gross A$25,000,000 A$2.88 per share",
+      "detail": "Amount raised on listing, excluding the value of existing shares."
+    },
+    {
+      "ticker": "TTX",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260217/pdf/06wcxf29fb96z1.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-02-17",
+      "summary": "TetraDerm · Cohort 1 Scarring over time",
+      "detail": "Mean Vancouver Scar Scale scores fell from 1.8 out of 13 at three months to 1.1 at 12 months. Limit · The interim within-cohort trend cannot establish superiority to standard closure."
+    },
+    {
+      "ticker": "VBS",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20261210/pdf/077pmcrnz1mw49.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-12-10",
+      "summary": "Placement commitments · AUD gross A$372,000 A$0.05 per share",
+      "detail": "7.44 million shares. Vectus expected quotation around 17 December."
+    },
+    {
+      "ticker": "VBS",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260522/pdf/06zw30s6msg87d.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-05-22",
+      "summary": "Placement commitments · AUD gross A$791,000 A$0.1 per share",
+      "detail": "Placement amount before costs."
+    },
+    {
+      "ticker": "VBS",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20221202/pdf/45jcs75b4x4kyj.pdf",
+      "pages": "1",
+      "asxPathDate": "2022-12-02",
+      "summary": "Placement · AUD gross A$3,653,069.6 A$0.8 per share",
+      "detail": "Final amount before costs."
+    },
+    {
+      "ticker": "VFY",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260708/pdf/071h9nj9k1pvp4.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-07-08",
+      "summary": "Purchase plan · AUD gross A$2,000,000 A$2.6 per share",
+      "detail": "Capped offer after approximately A$9.4m in applications."
+    },
+    {
+      "ticker": "VFY",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260612/pdf/070khv1963ydm6.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-06-12",
+      "summary": "Placement commitments · AUD gross A$30,000,000 A$2.6 per share",
+      "detail": "Institutional placement excluding the purchase plan."
+    },
+    {
+      "ticker": "VFY",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20241122/pdf/06br72jh27hcfr.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-11-22",
+      "summary": "Initial public offering (IPO) · AUD gross A$35,000,000 A$1.84 per share",
+      "detail": "Vitrafy offer. Quotation scheduled for 26 November."
+    },
+    {
+      "ticker": "ZLD",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260116/pdf/06vb071nv440xh.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-01-16",
+      "summary": "Special purpose vehicle financing · USD gross US$32,981,075 Price not captured",
+      "detail": "Definitive agreements at the HOPE 1 vehicle. Zelira expected to retain a 39.7% interest on closing."
+    },
+    {
+      "ticker": "ZLD",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230315/pdf/45mp31lw83kyj7.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-03-15",
+      "summary": "Placement · AUD gross A$1,770,000 Price not captured",
+      "detail": "Reported in Australian dollars despite participation by US investors."
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "ticker": "RHT",
   "company": "Resonance Health",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261119/pdf/076syb3zm6kqz3.pdf",
@@ -42,14 +42,16 @@
       "url": "https://announcements.asx.com.au/asxpdf/20261027/pdf/075tt0vdb34l6y.pdf",
       "asxPathDate": "2026-10-27",
       "citedBy": [
-        "https://asxbiotech.com.au/companies/rht/"
+        "https://asxbiotech.com.au/companies/rht/",
+        "https://asxbiotech.com.au/capital-raises/"
       ]
     },
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261027/pdf/075tswlx663qpl.pdf",
       "asxPathDate": "2026-10-27",
       "citedBy": [
-        "https://asxbiotech.com.au/companies/rht/"
+        "https://asxbiotech.com.au/companies/rht/",
+        "https://asxbiotech.com.au/clinical-trial-results/"
       ]
     },
     {
@@ -139,6 +141,28 @@
       "citedBy": [
         "https://asxbiotech.com.au/companies/rht/"
       ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "RHT",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20261027/pdf/075tt0vdb34l6y.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-10-27",
+      "summary": "Placement commitments · AUD gross A$6,000,000 A$0.072 per share",
+      "detail": "Institutional and sophisticated investor placement."
+    },
+    {
+      "ticker": "RHT",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20261027/pdf/075tswlx663qpl.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-10-27",
+      "summary": "Liver fibrosis · Proof of concept Detection of significant fibrosis",
+      "detail": "For fibrosis stage F2 or higher the reported AUROC was 0.82 (95% CI 0.67–0.94), with 75% sensitivity and 80% specificity. Limit · The interval shows uncertainty around discrimination in this sample."
     }
   ]
 }

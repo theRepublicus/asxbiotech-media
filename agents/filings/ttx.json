@@ -1,7 +1,7 @@
 {
   "ticker": "TTX",
   "company": "Tetratherix",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261216/pdf/077wrr78nv1zyp.pdf",
@@ -63,10 +63,18 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20260622/pdf/070vlhblrgrvpd.pdf",
+      "asxPathDate": "2026-06-22",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20260528/pdf/0701lxzz1r6v73.pdf",
       "asxPathDate": "2026-05-28",
       "citedBy": [
-        "https://asxbiotech.com.au/companies/ttx/"
+        "https://asxbiotech.com.au/companies/ttx/",
+        "https://asxbiotech.com.au/capital-raises/"
       ]
     },
     {
@@ -108,7 +116,8 @@
       "url": "https://announcements.asx.com.au/asxpdf/20260217/pdf/06wcxf29fb96z1.pdf",
       "asxPathDate": "2026-02-17",
       "citedBy": [
-        "https://asxbiotech.com.au/companies/ttx/"
+        "https://asxbiotech.com.au/companies/ttx/",
+        "https://asxbiotech.com.au/clinical-trial-results/"
       ]
     },
     {
@@ -133,11 +142,60 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20250630/pdf/06l86rt4hl7521.pdf",
+      "asxPathDate": "2025-06-30",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20250627/pdf/06l5z7w9nlgdtf.pdf",
       "asxPathDate": "2025-06-27",
       "citedBy": [
         "https://asxbiotech.com.au/companies/ttx/"
       ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "TTX",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260622/pdf/070vlhblrgrvpd.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-06-22",
+      "summary": "Purchase plan · AUD gross A$639,644 A$6 per share",
+      "detail": "Total valid applications."
+    },
+    {
+      "ticker": "TTX",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260528/pdf/0701lxzz1r6v73.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-05-28",
+      "summary": "Placement · AUD gross A$15,000,000 A$6 per share",
+      "detail": "Institutional placement excluding the subsequent purchase plan."
+    },
+    {
+      "ticker": "TTX",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250630/pdf/06l86rt4hl7521.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-06-30",
+      "summary": "Initial public offering (IPO) · AUD gross A$25,000,000 A$2.88 per share",
+      "detail": "Amount raised on listing, excluding the value of existing shares."
+    },
+    {
+      "ticker": "TTX",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260217/pdf/06wcxf29fb96z1.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-02-17",
+      "summary": "TetraDerm · Cohort 1 Scarring over time",
+      "detail": "Mean Vancouver Scar Scale scores fell from 1.8 out of 13 at three months to 1.1 at 12 months. Limit · The interim within-cohort trend cannot establish superiority to standard closure."
     }
   ]
 }

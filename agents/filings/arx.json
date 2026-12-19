@@ -1,7 +1,7 @@
 {
   "ticker": "ARX",
   "company": "Aroa Biosurgery",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261209/pdf/077n0jc21d6h0r.pdf",
@@ -80,6 +80,13 @@
       "asxPathDate": "2026-10-05",
       "citedBy": [
         "https://asxbiotech.com.au/companies/arx/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260904/pdf/073qbh6hy9nybq.pdf",
+      "asxPathDate": "2026-09-04",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
       ]
     },
     {
@@ -181,6 +188,18 @@
       "citedBy": [
         "https://asxbiotech.com.au/companies/arx/"
       ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "ARX",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260904/pdf/073qbh6hy9nybq.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-09-04",
+      "summary": "Myriad · MASTRR prospective study Soft tissue reconstruction",
+      "detail": "Across 411 patients, the study reported deep infection in 0.7% and superficial infection in 2.9%. Limit · The study covered 474 defects. The reported percentages use patients as the denominator."
     }
   ]
 }

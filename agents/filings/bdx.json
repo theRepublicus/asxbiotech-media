@@ -1,7 +1,7 @@
 {
   "ticker": "BDX",
   "company": "BCAL DIAGNOSTICS LIMITED",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261030/pdf/076190l2gcb5mz.pdf",
@@ -9,6 +9,13 @@
       "citedBy": [
         "https://asxbiotech.com.au/companies/bdx/",
         "https://asxbiotech.com.au/company-research/bdx/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260930/pdf/074q0bzq55xzx3.pdf",
+      "asxPathDate": "2026-09-30",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
       ]
     },
     {
@@ -25,6 +32,52 @@
       "citedBy": [
         "https://asxbiotech.com.au/companies/bdx/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20240603/pdf/0646b2lxd6pbcb.pdf",
+      "asxPathDate": "2024-06-03",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20230918/pdf/05tzz593p2y3xg.pdf",
+      "asxPathDate": "2023-09-18",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "BDX",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20240603/pdf/0646b2lxd6pbcb.pdf",
+      "pages": "1",
+      "asxPathDate": "2024-06-03",
+      "summary": "Placement commitments · AUD gross A$10,500,000 A$0.1 per share",
+      "detail": "Firm commitments for commercialisation."
+    },
+    {
+      "ticker": "BDX",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20230918/pdf/05tzz593p2y3xg.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-09-18",
+      "summary": "Purchase plan · AUD gross A$615,500 A$0.1 per share",
+      "detail": "BCAL Diagnostics issued 6,155,000 shares under the plan."
+    },
+    {
+      "ticker": "BDX",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260930/pdf/074q0bzq55xzx3.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-09-30",
+      "summary": "BREASTESTplus 2 · Clinical validation Early breast cancer detection",
+      "detail": "For stages 0 to 2, the study reported 80.3% sensitivity and 48.5% specificity. Limit · The specificity implies that over half of participants without the condition tested positive in this validation sample."
     }
   ]
 }

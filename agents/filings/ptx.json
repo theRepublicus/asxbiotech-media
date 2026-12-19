@@ -1,7 +1,7 @@
 {
   "ticker": "PTX",
   "company": "Prescient Therapeutics",
-  "scope": "ASX PDFs linked on the profile and analysis. Path dates are not reporting periods.",
+  "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261125/pdf/07710xpxr852qy.pdf",
@@ -58,7 +58,8 @@
       "url": "https://announcements.asx.com.au/asxpdf/20260923/pdf/074dw8pqfcflww.pdf",
       "asxPathDate": "2026-09-23",
       "citedBy": [
-        "https://asxbiotech.com.au/companies/ptx/"
+        "https://asxbiotech.com.au/companies/ptx/",
+        "https://asxbiotech.com.au/capital-raises/"
       ]
     },
     {
@@ -134,11 +135,57 @@
       ]
     },
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20250731/pdf/06mchfq47wq7wn.pdf",
+      "asxPathDate": "2025-07-31",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20240826/pdf/06717lhf22wck9.pdf",
       "asxPathDate": "2024-08-26",
       "citedBy": [
         "https://asxbiotech.com.au/companies/ptx/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20231211/pdf/05ydqr6tt7z49f.pdf",
+      "asxPathDate": "2023-12-11",
+      "citedBy": [
+        "https://asxbiotech.com.au/clinical-trial-results/"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "ticker": "PTX",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20260923/pdf/074dw8pqfcflww.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-09-23",
+      "summary": "Combined raising · AUD gross A$6,000,000 A$0.065 per share",
+      "detail": "Approximately A$4.8m in subscriptions plus A$1.2m in shortfall funding."
+    },
+    {
+      "ticker": "PTX",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20250731/pdf/06mchfq47wq7wn.pdf",
+      "pages": "1",
+      "asxPathDate": "2025-07-31",
+      "summary": "Placement · AUD gross A$3,000,000 A$0.04 per share",
+      "detail": "Placement component only. Excludes the purchase plan."
+    },
+    {
+      "ticker": "PTX",
+      "kind": "clinical",
+      "canonical": "https://asxbiotech.com.au/clinical-trial-results/",
+      "source": "https://announcements.asx.com.au/asxpdf/20231211/pdf/05ydqr6tt7z49f.pdf",
+      "pages": "1",
+      "asxPathDate": "2023-12-11",
+      "summary": "PTX-100 phase 1b Safety and drug exposure",
+      "detail": "Prescient reported meeting safety, pharmacokinetic and pharmacodynamic endpoints in a 25-person study. Limit · Only 19 participants had relapsed or refractory T-cell lymphoma."
     }
   ]
 }
