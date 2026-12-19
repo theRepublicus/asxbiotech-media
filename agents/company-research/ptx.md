@@ -6,7 +6,9 @@ Canonical source: https://asxbiotech.com.au/company-research/ptx/
 
 ## PTX · How far can available cash support PTX-100 follow-up?
 
-Prescient Therapeutics · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Prescient Therapeutics · Helix data · Snapshot 19 December 2026
 
 Compare the next Appendix 4C research payments with the number of patients still under observation. A lower enrolment rate can reduce near-term spending while extending the trial timetable.
 

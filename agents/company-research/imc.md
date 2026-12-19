@@ -6,7 +6,9 @@ Canonical source: https://asxbiotech.com.au/company-research/imc/
 
 ## IMC · What does the next FDA discussion mean for Travelan?
 
-Immuron · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Immuron · Helix data · Snapshot 19 December 2026
 
 Look for agreement on the study population and endpoint required for the proposed indication. Existing over-the-counter sales answer a separate question about consumer demand.
 

@@ -6,7 +6,9 @@ Canonical source: https://asxbiotech.com.au/company-research/cuv/
 
 ## CUV · How much can SCENESSE sales fund beyond the existing business?
 
-Clinuvel · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Clinuvel · Helix data · Snapshot 19 December 2026
 
 Compare operating cash generation with research spending. Early work on VLRX-L has a different evidence base from a marketed treatment and should be assessed on its own results.
 

@@ -6,7 +6,9 @@ Canonical source: https://asxbiotech.com.au/company-research/shl/
 
 ## SHL · How much German pathology growth is organic?
 
-Sonic Healthcare · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Sonic Healthcare · Helix data · Snapshot 19 December 2026
 
 Compare revenue on a consistent ownership basis before attributing growth to test volumes. Including LADR for a longer period can change reported sales even with flat activity at existing labs.
 

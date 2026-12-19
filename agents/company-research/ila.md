@@ -6,7 +6,9 @@ Canonical source: https://asxbiotech.com.au/company-research/ila/
 
 ## ILA · What would the Marburg survival data establish?
 
-Island Pharmaceuticals · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Island Pharmaceuticals · Helix data · Snapshot 19 December 2026
 
 Check the study model, comparison group and observation period for Galidesivir. Survival evidence from a non-human study cannot directly establish a treatment effect in patients.
 

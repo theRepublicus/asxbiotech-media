@@ -6,7 +6,9 @@ Canonical source: https://asxbiotech.com.au/company-research/ecs/
 
 ## ECS · How much UK distribution revenue stays with the company?
 
-ECS BOTANICS HOLDINGS LTD · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+ECS BOTANICS HOLDINGS LTD · Helix data · Snapshot 19 December 2026
 
 Check which party pays for manufacturing, inventory and distribution. The same volume of medicinal cannabis can produce different cash returns under different supply terms.
 

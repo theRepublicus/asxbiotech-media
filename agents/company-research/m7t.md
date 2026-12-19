@@ -6,7 +6,9 @@ Canonical source: https://asxbiotech.com.au/company-research/m7t/
 
 ## M7T · How quickly do Flamingo customers begin paying for modules?
 
-Mach7 Technologies · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Mach7 Technologies · Helix data · Snapshot 19 December 2026
 
 Follow the first customer installations through to acceptance and billing. Revenue timing depends on contract terms and deployment, even when the customer has already signed.
 

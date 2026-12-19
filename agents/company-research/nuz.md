@@ -6,7 +6,9 @@ Canonical source: https://asxbiotech.com.au/company-research/nuz/
 
 ## NUZ · What does expanded access add to the NUZ-001 evidence?
 
-Neurizon Therapeutics · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Neurizon Therapeutics · Helix data · Snapshot 19 December 2026
 
 Separate observations from expanded access participants from the controlled HEALEY study. Different eligibility criteria and follow-up can make outcomes difficult to compare.
 

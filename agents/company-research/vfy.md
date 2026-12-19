@@ -6,7 +6,9 @@ Canonical source: https://asxbiotech.com.au/company-research/vfy/
 
 ## VFY · When can the Guardion system begin generating service income?
 
-Vitrafy Life Sciences · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Vitrafy Life Sciences · Helix data · Snapshot 19 December 2026
 
 Separate the device listing from installed freezers and paying LifeChain users. Hardware placements and continuing software fees should be measured independently.
 

@@ -6,7 +6,9 @@ Canonical source: https://asxbiotech.com.au/company-research/vbs/
 
 ## VBS · How could FDA feedback change the VB0004 development plan?
 
-VECTUS BIOSYSTEMS LIMITED · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+VECTUS BIOSYSTEMS LIMITED · Helix data · Snapshot 19 December 2026
 
 Look for any additional evidence requested before a clinical filing. That work could change both the preparation budget and the timing of an initial pulmonary fibrosis study.
 

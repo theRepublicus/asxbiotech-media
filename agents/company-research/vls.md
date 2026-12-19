@@ -6,7 +6,9 @@ Canonical source: https://asxbiotech.com.au/company-research/vls/
 
 ## VLS · How does the vitamins business compare with management guidance?
 
-VITA LIFE SCIENCES LIMITED · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+VITA LIFE SCIENCES LIMITED · Helix data · Snapshot 19 December 2026
 
 Match the period and earnings definition in the outlook to the final accounts. Changes in distributor inventory can cause shipments to diverge from retail demand.
 

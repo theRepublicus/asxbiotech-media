@@ -6,7 +6,9 @@ Canonical source: https://asxbiotech.com.au/company-research/occ/
 
 ## OCC · Which US opportunities could add to Remplir sales?
 
-Orthocell · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Orthocell · Helix data · Snapshot 19 December 2026
 
 Keep SmrtWrap regulatory discussions separate from nerve wrap orders. The tendon product has its own pathway, while repeat Remplir purchases can already be tracked through commercial updates.
 

@@ -6,7 +6,9 @@ Canonical source: https://asxbiotech.com.au/company-research/ttx/
 
 ## TTX · What would TegenEOS clearance mean for distribution?
 
-Tetratherix · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Tetratherix · Helix data · Snapshot 19 December 2026
 
 Check the indications covered and any minimum purchases in the distribution agreement. A regulatory decision can open the market before a sales channel is ready to deliver orders.
 

@@ -6,7 +6,9 @@ Canonical source: https://asxbiotech.com.au/sector/quarterly-cash-flows/
 
 ## How quarterly operating cash outflows changed across ASX biotech
 
-Helix data analysis · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Helix data analysis · Snapshot 19 December 2026
 
 Quarterly operating cash outflows increased at 15 of the 34 companies with comparable reports and fell at 19. The median change was -15.0%.
 

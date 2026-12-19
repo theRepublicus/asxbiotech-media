@@ -60,6 +60,56 @@ Cash-flow breakeven in Q4 2026
 
 ---
 
+# About ASXBiotech
+
+Canonical source: https://asxbiotech.com.au/about/
+
+ASXBiotech · 19 December 2026
+
+## About ASXBiotech
+
+ASXBiotech tracks Australian-listed biotech and healthcare companies using company disclosures and market data.
+
+### Two ways to follow a company
+
+Start with a [company profile](https://asxbiotech.com.au/companies/) for the latest figures and announcements we have. Follow the analysis link to see a question those figures raise and the evidence that could answer it.
+
+For example, a company can open a trial site before treating a patient. Our [comparison of six milestones](https://asxbiotech.com.au/sector/clinical-guidance-changes-2026/) follows those events separately.
+
+### Who is behind the research
+
+ASXBiotech publishes this site. We use Helix to organise company records and source documents. ASXBiotech and [Pylon Partners](https://pylon.partners/) share an operator. See our [disclosures](https://asxbiotech.com.au/disclosures/) for how that affects joint research. We have no affiliation with ASX Limited.
+
+Read [how we credit research](https://asxbiotech.com.au/authors/) or [contact the publication](https://asxbiotech.com.au/contact/) .
+
+---
+
+# Authors and research credits
+
+Canonical source: https://asxbiotech.com.au/authors/
+
+ASXBiotech · 19 December 2026
+
+## Authors and research credits
+
+How to interpret the ASXBiotech byline, source credits and dates on our research.
+
+### ASXBiotech
+
+The ASXBiotech byline identifies the publication responsible for the analysis. It does not imply that a named analyst, clinician or financial adviser reviewed the article. Helix data credits identify the underlying research records.
+
+### Source checks and dates
+
+On announcement analysis, “Source checked” refers to automated checks against selected filing passages. See the [editorial policy](https://asxbiotech.com.au/editorial-policy/) for limitations.
+
+“Published” gives the first publication date in Sydney. A filing date belongs to the company announcement. A data date describes the snapshot behind the analysis. None of those dates establishes a personal review.
+
+### Collaborations
+
+Our [disclosures](https://asxbiotech.com.au/disclosures/) explain the roles of Pylon Partners and ASXBiotech. Please [flag an attribution error](https://asxbiotech.com.au/contact/) if a source credit is missing.
+
+---
+
 # ASXBiotech 30 Index
 
 Canonical source: https://asxbiotech.com.au/biotech-index/
@@ -3686,9 +3736,9 @@ As of 19 Dec 2026 · Historical cash scenarios. The ranked comparison uses recon
 
 45 of 118 in quarterly comparison
 
-9 under 12 months, unflagged
+10 under 12 months, unflagged
 
-28 for review
+27 for review
 
 Methodology and review flags
 
@@ -3834,7 +3884,7 @@ Appendix 4C filed 30 Oct 2026 · Available funding $4.329m · [Model spending ch
 Disclosures to check
 18 Dec 2026 · [Voluntary Administration Update](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03180638)
 
-[OSS](https://asxbiotech.com.au/companies/oss/#funds) OCEAN SCIENCES LTD Check later filings
+[OSS](https://asxbiotech.com.au/companies/oss/#funds) OCEAN SCIENCES LTD
 
 $0.072m
 
@@ -3855,10 +3905,6 @@ Appendix 4C filed 30 Oct 2026 · Available funding $0.072m · [Model spending ch
 [30 Sep 2026](https://announcements.asx.com.au/asxpdf/20261030/pdf/076236lmvgmcf0.pdf) · Cash $0.072m · Outflow $0.177m
 
 [30 Jun 2026](https://announcements.asx.com.au/asxpdf/20260731/pdf/072984lflhs7vg.pdf) · Cash $0.253m · Outflow $0.468m
-Disclosures to check
-4 Nov 2026 · [Ocean Sciences secures commitments for $700,000 Placement](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03161914)
-
-2 Nov 2026 · [Trading Halt](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03160982)
 
 [IMU](https://asxbiotech.com.au/companies/imu/#funds) IMUGENE LIMITED
 
@@ -28442,20 +28488,6 @@ Price source
 
 [All filings](https://www.asx.com.au/markets/company/oss)
 
-4 Nov 2026 [Ocean Sciences secures commitments for $700,000 Placement](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03161914)
-
-2 Nov 2026 [Trading Halt](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03160982)
-
-30 Oct 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261030/pdf/076236lmvgmcf0.pdf)
-
-28 Oct 2026 [R&D PROGRAM TO TARGET RETIRED DATA CENTRE RECYCLING](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03158327)
-
-21 Oct 2026 [First commercial sale of Spinosum seaweed to China](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03155079)
-
-Earlier announcements
-
-20 Oct 2026 [Non-Binding MOU with Australia-Indonesia Centre](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03154501)
-
 31 Aug 2026 [Preliminary Final Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03133633)
 
 11 Aug 2026 [Notice of General Meeting, Proxy Form & Access Letter](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03124070)
@@ -28466,7 +28498,21 @@ Earlier announcements
 
 28 May 2026 [Strong seaweed trading results A$3.33M over first 12 months](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03098468)
 
+Earlier announcements
+
 7 May 2026 [Update to Quarterly Activities Report](https://announcements.asx.com.au/asxpdf/20260507/pdf/06zchbky25xnx7.pdf)
+
+7 May 2026 [Testing Agreement Executed for Project Giddy-Up](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03091535)
+
+6 May 2026 [Binding MoU to Progress Development of Makassar Coastal Site](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03090973)
+
+30 Apr 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260430/pdf/06z2kq52jdrpll.pdf)
+
+28 Apr 2026 [Trading Results Rebound as Seasonal Conditions Improve](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03086889)
+
+23 Apr 2026 [Development of Seaweed-based anti-aging supplement](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03085572)
+
+22 Apr 2026 [BPH Global Secures Coastal Site for Seaweed Cultivation](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03085101)
 
 ### What to watch
 
@@ -35754,7 +35800,9 @@ Canonical source: https://asxbiotech.com.au/company-research/1ad/
 
 ## 1AD · What would move EW-001 from manufacturing to the clinic?
 
-ADALTA LIMITED · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+ADALTA LIMITED · Helix data · Snapshot 19 December 2026
 
 Look for a release decision on the manufactured material and confirmation that a site can enrol patients. A completed manufacturing analysis alone leaves both questions open.
 
@@ -35785,7 +35833,9 @@ Canonical source: https://asxbiotech.com.au/company-research/1ai/
 
 ## 1AI · How useful are GapWatch shortage forecasts?
 
-ALGORAE PHARMACEUTICALS LIMITED · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+ALGORAE PHARMACEUTICALS LIMITED · Helix data · Snapshot 19 December 2026
 
 Compare a dated prediction with the shortage that followed. The lead time available to buyers and the frequency of false alarms tell more about the product than the number of forecasts published.
 
@@ -35816,7 +35866,9 @@ Canonical source: https://asxbiotech.com.au/company-research/4dx/
 
 ## 4DX · When does a CT:VQ agreement become recurring revenue?
 
-4DMedical · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+4DMedical · Helix data · Snapshot 19 December 2026
 
 Separate the contract term from the number of scans that attract a fee. A minimum payment would make revenue less sensitive to how quickly clinicians adopt the software.
 
@@ -35847,7 +35899,9 @@ Canonical source: https://asxbiotech.com.au/company-research/acl/
 
 ## ACL · How much flexibility does the next bank facility give pathology operations?
 
-Australian Clinical Labs · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Australian Clinical Labs · Helix data · Snapshot 19 December 2026
 
 Compare the new maturity, unused borrowing capacity and interest cost with cash generated by the labs. Extending a maturity can ease immediate pressure even if servicing the debt becomes more expensive.
 
@@ -35878,7 +35932,9 @@ Canonical source: https://asxbiotech.com.au/company-research/acr/
 
 ## ACR · What remains before the testosterone spray enters Phase 3?
 
-ACRUX LIMITED · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+ACRUX LIMITED · Helix data · Snapshot 19 December 2026
 
 Look for a final study design and a funded start date for Female Testosterone MDTS. A development plan gives less information about the cost still to come than a confirmed trial size and duration.
 
@@ -35909,7 +35965,9 @@ Canonical source: https://asxbiotech.com.au/company-research/acw/
 
 ## ACW · What can the Xanamem extension actually show?
 
-Actinogen Medical · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Actinogen Medical · Helix data · Snapshot 19 December 2026
 
 An open-label extension can show how long participants stay on treatment and what adverse events emerge. Without a concurrent control group it cannot settle whether Xanamem changes the course of Alzheimer’s disease.
 
@@ -35940,7 +35998,9 @@ Canonical source: https://asxbiotech.com.au/company-research/ado/
 
 ## ADO · How much of the grant can support operations?
 
-ANTEOTECH LTD · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+ANTEOTECH LTD · Helix data · Snapshot 19 December 2026
 
 Match the ARENA milestone to its payment conditions and any spending requirement. The grant headline can overstate cash available for the separate life sciences supply business.
 
@@ -35971,7 +36031,9 @@ Canonical source: https://asxbiotech.com.au/company-research/afp/
 
 ## AFP · What would a US eye drop filing change?
 
-AFT Pharmaceuticals · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+AFT Pharmaceuticals · Helix data · Snapshot 19 December 2026
 
 Follow the antibiotic eye drop from submission through regulatory feedback. The commercial medicines portfolio provides a separate measure of how much development spending the business can support.
 
@@ -36002,7 +36064,9 @@ Canonical source: https://asxbiotech.com.au/company-research/agn/
 
 ## AGN · What would resolve the US hold on Xaranetide?
 
-ARGENICA THERAPEUTICS LIMITED · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+ARGENICA THERAPEUTICS LIMITED · Helix data · Snapshot 19 December 2026
 
 A request for an FDA meeting establishes a route to discuss the hold. Look for the agency’s written requirements and subsequent confirmation that recruitment may resume.
 
@@ -36033,7 +36097,9 @@ Canonical source: https://asxbiotech.com.au/company-research/ala/
 
 ## ALA · What does the first ALA-101 dose group establish?
 
-Arovella Therapeutics · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Arovella Therapeutics · Helix data · Snapshot 19 December 2026
 
 Look for the safety review and the decision on dose escalation alongside the number of patients observed. An early response in a small group says little about how durable that response will be.
 
@@ -36064,7 +36130,9 @@ Canonical source: https://asxbiotech.com.au/company-research/alc/
 
 ## ALC · How much of Miya Flow is live in hospitals?
 
-Alcidion Group · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Alcidion Group · Helix data · Snapshot 19 December 2026
 
 Count hospitals using the system in daily care and compare that number with contracted sites. A gap can push recurring service revenue into later periods even after an agreement is signed.
 
@@ -36095,7 +36163,9 @@ Canonical source: https://asxbiotech.com.au/company-research/an1/
 
 ## AN1 · What is the haircare IP earn-out worth in cash?
 
-ANAGENICS LIMITED · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+ANAGENICS LIMITED · Helix data · Snapshot 19 December 2026
 
 Separate proceeds received at settlement from payments dependent on later sales or other conditions. The trigger and the collection date determine how much of the sale can fund current commitments.
 
@@ -36126,7 +36196,9 @@ Canonical source: https://asxbiotech.com.au/company-research/ann/
 
 ## ANN · Can industrial sales translate into better earnings?
 
-Ansell · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Ansell · Helix data · Snapshot 19 December 2026
 
 Read the industrial segment’s sales growth alongside its margin. A larger contribution from lower-margin products could lift reported revenue while leaving less profit per dollar of sales.
 
@@ -36157,7 +36229,9 @@ Canonical source: https://asxbiotech.com.au/company-research/anr/
 
 ## ANR · What would make the obesity program ready for the next stage?
 
-ANATARA LIFESCIENCES LTD · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+ANATARA LIFESCIENCES LTD · Helix data · Snapshot 19 December 2026
 
 Check whether the demonstration batch meets specification and how long the material remains stable. Manufacturing progress alone gives no evidence of weight loss in patients.
 
@@ -36188,7 +36262,9 @@ Canonical source: https://asxbiotech.com.au/company-research/arx/
 
 ## ARX · How does outpatient reimbursement affect Symphony demand?
 
-Aroa Biosurgery · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Aroa Biosurgery · Helix data · Snapshot 19 December 2026
 
 Compare the payment per procedure with the cost to the provider, then check how often clinicians reorder. Keep Symphony utilisation separate from sales of the Myriad range.
 
@@ -36219,7 +36295,9 @@ Canonical source: https://asxbiotech.com.au/company-research/ath/
 
 ## ATH · When does ATH434 Phase 3 spending become committed?
 
-Alterity Therapeutics · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Alterity Therapeutics · Helix data · Snapshot 19 December 2026
 
 Distinguish study preparation from signed site commitments and first enrolment. The latter two give a clearer indication of when the cost of a larger trial may reach the cash flow statement.
 
@@ -36250,7 +36328,9 @@ Canonical source: https://asxbiotech.com.au/company-research/atx/
 
 ## ATX · How should investors read the next Narmafotinib combination update?
 
-Amplia Therapeutics · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Amplia Therapeutics · Helix data · Snapshot 19 December 2026
 
 Check which partner drug and patient group the update covers. Results with one combination cannot establish what Narmafotinib contributes in another without a suitable comparison.
 
@@ -36281,7 +36361,9 @@ Canonical source: https://asxbiotech.com.au/company-research/ave/
 
 ## AVE · Are new insomnia study sites bringing in patients?
 
-AVECHO BIOTECHNOLOGY LIMITED · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+AVECHO BIOTECHNOLOGY LIMITED · Helix data · Snapshot 19 December 2026
 
 Compare the enrolment added each month with the number of active sites. A higher site count with flat recruitment would point to a slower path to the final study visit.
 
@@ -36312,7 +36394,9 @@ Canonical source: https://asxbiotech.com.au/company-research/avh/
 
 ## AVH · How repeatable is RECELL cash generation?
 
-AVITA Medical · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+AVITA Medical · Helix data · Snapshot 19 December 2026
 
 Check whether customer receipts cover operating payments across successive quarters. A single quarter can reach breakeven through earlier collections or deferred payments.
 
@@ -36343,7 +36427,9 @@ Canonical source: https://asxbiotech.com.au/company-research/avr/
 
 ## AVR · What changes when the Medtronic standstill ends?
 
-Anteris Technologies · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Anteris Technologies · Helix data · Snapshot 19 December 2026
 
 Expiry may change what a counterparty is permitted to do. Evidence of a transaction would require a separate disclosure, while the DurAVR clinical evidence remains a distinct issue.
 
@@ -36374,7 +36460,9 @@ Canonical source: https://asxbiotech.com.au/company-research/aya/
 
 ## AYA · How much cash comes from Salix customers?
 
-Artrya · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Artrya · Helix data · Snapshot 19 December 2026
 
 Separate any R&D rebate from recurring customer receipts. The rebate may fund further sales work, while paid use of the coronary software is the better measure of commercial adoption.
 
@@ -36405,7 +36493,9 @@ Canonical source: https://asxbiotech.com.au/company-research/bb1/
 
 ## BB1 · What evidence will support the BlinkLab Dx 1 submission?
 
-BlinkLab · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+BlinkLab · Helix data · Snapshot 19 December 2026
 
 Check how the pivotal study classified children against the reference assessment, including inconclusive results. A submission date alone gives no measure of diagnostic accuracy.
 
@@ -36436,7 +36526,9 @@ Canonical source: https://asxbiotech.com.au/company-research/bdx/
 
 ## BDX · What stands between BREASTESTplus 2 validation and paid tests?
 
-BCAL DIAGNOSTICS LIMITED · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+BCAL DIAGNOSTICS LIMITED · Helix data · Snapshot 19 December 2026
 
 Follow accreditation, availability to clinicians and actual orders separately. A laboratory can be ready to offer a test well before it receives enough samples to cover its costs.
 
@@ -36467,7 +36559,9 @@ Canonical source: https://asxbiotech.com.au/company-research/bit/
 
 ## BIT · How could EMA advice change the SedRx study budget?
 
-BIOTRON LIMITED · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+BIOTRON LIMITED · Helix data · Snapshot 19 December 2026
 
 Check whether the proposed endpoint, comparator and follow-up period survive regulatory feedback. A longer observation period could move both the readout and the next funding decision.
 
@@ -36498,7 +36592,9 @@ Canonical source: https://asxbiotech.com.au/company-research/bls/
 
 ## BLS · When can the Scottish facility contribute revenue?
 
-BLS Pharmaceuticals · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+BLS Pharmaceuticals · Helix data · Snapshot 19 December 2026
 
 Identify which licences are in place and whether customers have booked production. Compare actual batches with the Brisbane operation before attributing group sales growth to Scotland.
 
@@ -36529,7 +36625,9 @@ Canonical source: https://asxbiotech.com.au/company-research/bot/
 
 ## BOT · Does Sofdra use continue after the first prescription?
 
-Botanix Pharmaceuticals · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Botanix Pharmaceuticals · Helix data · Snapshot 19 December 2026
 
 Compare new prescriptions with paid refills. Evidence on the onset and duration of sweat reduction may help explain patient experience, while refills show whether use persists.
 
@@ -36560,7 +36658,9 @@ Canonical source: https://asxbiotech.com.au/company-research/can/
 
 ## CAN · How quickly do Mildura shipments turn into cash?
 
-CANN GROUP LIMITED · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+CANN GROUP LIMITED · Helix data · Snapshot 19 December 2026
 
 Match invoices with subsequent customer receipts and check the movement in trade receivables. Rising invoice values alongside slow collections would tie up more working capital.
 
@@ -36591,7 +36691,9 @@ Canonical source: https://asxbiotech.com.au/company-research/cgs/
 
 ## CGS · How much clinical trial work converts to revenue this year?
 
-Cogstate · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Cogstate · Helix data · Snapshot 19 December 2026
 
 Compare contracted work scheduled for the year with revenue actually recognised. A sponsor who delays a study can move revenue into another year without cancelling the underlying contract.
 
@@ -36622,7 +36724,9 @@ Canonical source: https://asxbiotech.com.au/company-research/chm/
 
 ## CHM · What can follow-up add to the CDH17 results?
 
-CHIMERIC THERAPEUTICS LIMITED · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+CHIMERIC THERAPEUTICS LIMITED · Helix data · Snapshot 19 December 2026
 
 Check the number of participants still under observation and time since treatment. A response rate calculated from a smaller group can obscure what happened to the original cohort.
 
@@ -36653,7 +36757,9 @@ Canonical source: https://asxbiotech.com.au/company-research/cmb/
 
 ## CMB · When will CAMOMILE-2 begin generating evidence?
 
-CAMBIUM BIO LIMITED · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+CAMBIUM BIO LIMITED · Helix data · Snapshot 19 December 2026
 
 First patient entry starts the observation period for that participant. Recruitment across the remaining sites and the required follow-up will determine when the full dry eye dataset can be read.
 
@@ -36684,7 +36790,9 @@ Canonical source: https://asxbiotech.com.au/company-research/cmp/
 
 ## CMP · Which parts of Somfit can support US sales?
 
-Compumedics · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Compumedics · Helix data · Snapshot 19 December 2026
 
 Check the exact indication and device version covered by each clearance. A new submission can expand the potential use of Somfit without changing what clinicians may order today.
 
@@ -36715,7 +36823,9 @@ Canonical source: https://asxbiotech.com.au/company-research/coh/
 
 ## COH · Is cochlear implant growth coming from new users or upgrades?
 
-Cochlear · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Cochlear · Helix data · Snapshot 19 December 2026
 
 Separate new implant volumes from processor replacements and service revenue. The two streams respond to different factors, including surgery capacity and the age of the installed base.
 
@@ -36746,7 +36856,9 @@ Canonical source: https://asxbiotech.com.au/company-research/cov/
 
 ## COV · What needs to happen before the ovarian test can launch?
 
-CLEO DIAGNOSTICS LTD · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+CLEO DIAGNOSTICS LTD · Helix data · Snapshot 19 December 2026
 
 Read the validation results against the intended patient population and then check the submission status. Performance in a selected group may differ from performance in routine referrals.
 
@@ -36777,7 +36889,9 @@ Canonical source: https://asxbiotech.com.au/company-research/csl/
 
 ## CSL · How much of CSL’s earnings change reached operating cash flow?
 
-CSL Limited · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+CSL Limited · Helix data · Snapshot 19 December 2026
 
 Reconcile the annual result with operating cash generation before attributing a change to demand for immunoglobulins. Separate non-cash charges and inventory movements from the economics of plasma collection.
 
@@ -36808,7 +36922,9 @@ Canonical source: https://asxbiotech.com.au/company-research/cte/
 
 ## CTE · Can Auburn earn enough to absorb its fixed costs?
 
-Cryosite · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Cryosite · Helix data · Snapshot 19 December 2026
 
 Look for the first customer billings and the share of storage capacity in use. A new facility can generate revenue while occupancy is still too low to cover staffing and refrigeration.
 
@@ -36839,7 +36955,9 @@ Canonical source: https://asxbiotech.com.au/company-research/cu6/
 
 ## CU6 · Which imaging study will answer the next question?
 
-Clarity Pharmaceuticals · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Clarity Pharmaceuticals · Helix data · Snapshot 19 December 2026
 
 Track CLARIFY follow-up separately from AMPLIFY recruitment. A final visit closes a data collection window for one study and says little about how quickly the other is progressing.
 
@@ -36870,7 +36988,9 @@ Canonical source: https://asxbiotech.com.au/company-research/cuv/
 
 ## CUV · How much can SCENESSE sales fund beyond the existing business?
 
-Clinuvel · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Clinuvel · Helix data · Snapshot 19 December 2026
 
 Compare operating cash generation with research spending. Early work on VLRX-L has a different evidence base from a marketed treatment and should be assessed on its own results.
 
@@ -36901,7 +37021,9 @@ Canonical source: https://asxbiotech.com.au/company-research/cvb/
 
 ## CVB · Would a new HiRise indication lift use of existing scanners?
 
-CurveBeam AI · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+CurveBeam AI · Helix data · Snapshot 19 December 2026
 
 Watch for the scope of any bone mineral density clearance and the number of sites adopting the feature. More scans per installed unit and sales of new units are distinct routes to growth.
 
@@ -36932,7 +37054,9 @@ Canonical source: https://asxbiotech.com.au/company-research/cyc/
 
 ## CYC · How many US Technegas sites generate repeat orders?
 
-Cyclopharm · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Cyclopharm · Helix data · Snapshot 19 December 2026
 
 Separate installations from sites placing recurring orders. The gap measures how much of the installed base still needs to move into routine clinical use.
 
@@ -36963,7 +37087,9 @@ Canonical source: https://asxbiotech.com.au/company-research/cyp/
 
 ## CYP · What would a Cymerus deal leave with shareholders?
 
-CYNATA THERAPEUTICS LIMITED · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+CYNATA THERAPEUTICS LIMITED · Helix data · Snapshot 19 December 2026
 
 Look for the upfront payment, obligations retained and rights transferred. A strategic review can lead to several outcomes, each with different implications for ongoing research costs.
 
@@ -36994,7 +37120,9 @@ Canonical source: https://asxbiotech.com.au/company-research/cyv/
 
 ## CYV · What evidence would justify further spending on CYV-101 ?
 
-CERYVYN THERAPEUTICS LIMITED · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+CERYVYN THERAPEUTICS LIMITED · Helix data · Snapshot 19 December 2026
 
 Check the scientific decision against the criteria set before the work began. A decision to continue research does not establish benefit in people with LAM.
 
@@ -37025,7 +37153,9 @@ Canonical source: https://asxbiotech.com.au/company-research/dvl/
 
 ## DVL · Are distributor agreements creating repeat demand?
 
-DORSAVI LTD · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+DORSAVI LTD · Helix data · Snapshot 19 December 2026
 
 Compare opening inventory orders with replenishment from the same markets. A first shipment to a new French distributor can lift sales before there is evidence of customer demand.
 
@@ -37056,7 +37186,9 @@ Canonical source: https://asxbiotech.com.au/company-research/dxb/
 
 ## DXB · Which Dimerix trial is moving towards a readout?
 
-Dimerix · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Dimerix · Helix data · Snapshot 19 December 2026
 
 Track DMX-652 enrolment separately from the DMX-200 Phase 3 program. A recruitment threshold can trigger a review, while the outcome of that review and evidence of efficacy are separate disclosures.
 
@@ -37087,7 +37219,9 @@ Canonical source: https://asxbiotech.com.au/company-research/ebr/
 
 ## EBR · What would Medicare coverage mean for WiSE CRT?
 
-EBR Systems · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+EBR Systems · Helix data · Snapshot 19 December 2026
 
 Read the population and site restrictions in any coverage determination. FDA approval establishes a different threshold from reimbursement, and both precede routine hospital purchases.
 
@@ -37118,7 +37252,9 @@ Canonical source: https://asxbiotech.com.au/company-research/ecs/
 
 ## ECS · How much UK distribution revenue stays with the company?
 
-ECS BOTANICS HOLDINGS LTD · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+ECS BOTANICS HOLDINGS LTD · Helix data · Snapshot 19 December 2026
 
 Check which party pays for manufacturing, inventory and distribution. The same volume of medicinal cannabis can produce different cash returns under different supply terms.
 
@@ -37149,7 +37285,9 @@ Canonical source: https://asxbiotech.com.au/company-research/eiq/
 
 ## EIQ · Will EchoSolv change care after a positive scan?
 
-Echo IQ · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Echo IQ · Helix data · Snapshot 19 December 2026
 
 Look for the share of flagged patients who receive a confirmatory assessment or a treatment referral. Detection accuracy alone cannot show whether a health system acts on the result.
 
@@ -37180,7 +37318,9 @@ Canonical source: https://asxbiotech.com.au/company-research/emv/
 
 ## EMV · Where will the emu scanner evidence apply?
 
-EMVision Medical Devices · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+EMVision Medical Devices · Helix data · Snapshot 19 December 2026
 
 Compare the patients, operators and setting in the pivotal study with those in first responder work. Accuracy measured in hospital may change when the device is used in the field.
 
@@ -37211,7 +37351,9 @@ Canonical source: https://asxbiotech.com.au/company-research/enp/
 
 ## ENP · What would establish a start date for the UCSF study?
 
-ENTROPY NEURODYNAMICS LIMITED · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+ENTROPY NEURODYNAMICS LIMITED · Helix data · Snapshot 19 December 2026
 
 Look for confirmation of funding, study approval and first enrolment for TRP-8803. A proposed study leaves the timing of both expenditure and results uncertain.
 
@@ -37242,7 +37384,9 @@ Canonical source: https://asxbiotech.com.au/company-research/epi/
 
 ## EPI · How much observation remains after DETECT recruitment?
 
-Epiminder · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Epiminder · Helix data · Snapshot 19 December 2026
 
 Check the monitoring period for the last participant and how much EEG recording is usable. Reaching the enrolment target alone cannot tell readers when the final analysis will be ready.
 
@@ -37273,7 +37417,9 @@ Canonical source: https://asxbiotech.com.au/company-research/epn/
 
 ## EPN · Can new dosage forms raise factory utilisation?
 
-EPSILON HEALTHCARE LIMITED · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+EPSILON HEALTHCARE LIMITED · Helix data · Snapshot 19 December 2026
 
 Look for commercial production orders after qualification of each new dosage form. Capacity expansion raises the sales ceiling, but repeat batches determine how much of that capacity earns revenue.
 
@@ -37304,7 +37450,9 @@ Canonical source: https://asxbiotech.com.au/company-research/eye/
 
 ## EYE · How much of iTrack growth comes from outside China?
 
-Nova Eye Medical · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Nova Eye Medical · Helix data · Snapshot 19 December 2026
 
 Reconcile the geographic scope and currency of guidance with reported sales. A change in Chinese orders can move the group total even if other markets meet their targets.
 
@@ -37335,7 +37483,9 @@ Canonical source: https://asxbiotech.com.au/company-research/fph/
 
 ## FPH · How does the Karaka settlement affect cash available for investment?
 
-Fisher & Paykel Healthcare · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Fisher & Paykel Healthcare · Helix data · Snapshot 19 December 2026
 
 Separate the land payment from cash generated by hospital and homecare products. The settlement changes available liquidity without measuring demand for respiratory equipment.
 
@@ -37366,7 +37516,9 @@ Canonical source: https://asxbiotech.com.au/company-research/fre/
 
 ## FRE · How much of Nasodine spending can product receipts cover?
 
-Firebrick Pharma · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Firebrick Pharma · Helix data · Snapshot 19 December 2026
 
 Compare collections from customers with payments to suppliers and staff before including the R&D refund. A refund can extend available funding even when repeat orders remain limited.
 
@@ -37397,7 +37549,9 @@ Canonical source: https://asxbiotech.com.au/company-research/gss/
 
 ## GSS · What does EasyScreen need to support a standalone business?
 
-GENETIC SIGNATURES LIMITED · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+GENETIC SIGNATURES LIMITED · Helix data · Snapshot 19 December 2026
 
 Compare recurring test kit revenue with the cost of supporting instruments and sales staff. The volume of tests per customer matters as much as the number of instruments placed.
 
@@ -37428,7 +37582,9 @@ Canonical source: https://asxbiotech.com.au/company-research/hls/
 
 ## HLS · What will the pathology business retain from an Agilex sale?
 
-Healius · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Healius · Helix data · Snapshot 19 December 2026
 
 Start with proceeds actually received and deduct any debt repayment and transaction costs. Future earnings comparisons also need to exclude the contribution of the business sold.
 
@@ -37459,7 +37615,9 @@ Canonical source: https://asxbiotech.com.au/company-research/hmd/
 
 ## HMD · Will the Lee Health integration lift use of HeraCARE?
 
-HeraMED · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+HeraMED · Helix data · Snapshot 19 December 2026
 
 Look for live patient enrolments and billable monitoring after the Epic connection. A technical integration can remove a workflow barrier without generating a fee for every eligible patient.
 
@@ -37490,7 +37648,9 @@ Canonical source: https://asxbiotech.com.au/company-research/id1/
 
 ## ID1 · What makes a Windrose validation sample useful?
 
-Identifai Genetics · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Identifai Genetics · Helix data · Snapshot 19 December 2026
 
 Check the mix of affected and unaffected samples and how many produce an interpretable result. For rare inherited conditions, total sample count can conceal a small number of confirmed cases.
 
@@ -37521,7 +37681,9 @@ Canonical source: https://asxbiotech.com.au/company-research/idt/
 
 ## IDT · Could contract manufacturing hit revenue guidance but miss earnings?
 
-IDT AUSTRALIA LIMITED · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+IDT AUSTRALIA LIMITED · Helix data · Snapshot 19 December 2026
 
 Compare the mix of development contracts and commercial batches with the EBITDA target. A shift toward lower-margin work can raise revenue without a similar increase in earnings.
 
@@ -37552,7 +37714,9 @@ Canonical source: https://asxbiotech.com.au/company-research/idx/
 
 ## IDX · How much of the imaging cost program reaches cash flow?
 
-Integral Diagnostics · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Integral Diagnostics · Helix data · Snapshot 19 December 2026
 
 Separate the annualised savings estimate from savings achieved during the half. Implementation costs and changes in scan volumes can obscure the underlying result.
 
@@ -37583,7 +37747,9 @@ Canonical source: https://asxbiotech.com.au/company-research/ila/
 
 ## ILA · What would the Marburg survival data establish?
 
-Island Pharmaceuticals · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Island Pharmaceuticals · Helix data · Snapshot 19 December 2026
 
 Check the study model, comparison group and observation period for Galidesivir. Survival evidence from a non-human study cannot directly establish a treatment effect in patients.
 
@@ -37614,7 +37780,9 @@ Canonical source: https://asxbiotech.com.au/company-research/imc/
 
 ## IMC · What does the next FDA discussion mean for Travelan?
 
-Immuron · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Immuron · Helix data · Snapshot 19 December 2026
 
 Look for agreement on the study population and endpoint required for the proposed indication. Existing over-the-counter sales answer a separate question about consumer demand.
 
@@ -37645,7 +37813,9 @@ Canonical source: https://asxbiotech.com.au/company-research/imm/
 
 ## IMM · Which Immutep program does the next clinical update concern?
 
-Immutep · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Immutep · Helix data · Snapshot 19 December 2026
 
 Separate IMP761 development plans from efti results. A decision to advance one molecule does not change the evidence for the other, even when the updates appear in the same announcement.
 
@@ -37676,7 +37846,9 @@ Canonical source: https://asxbiotech.com.au/company-research/imr/
 
 ## IMR · What remains after the final VISABL-AFL submission module?
 
-Imricor Medical Systems · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Imricor Medical Systems · Helix data · Snapshot 19 December 2026
 
 Track whether the regulator accepts the filing for review and requests further evidence. A complete submission and a decision allowing commercial use occur at different stages.
 
@@ -37707,7 +37879,9 @@ Canonical source: https://asxbiotech.com.au/company-research/imu/
 
 ## IMU · How much follow-up supports the Azer-cel response data?
 
-IMUGENE LIMITED · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+IMUGENE LIMITED · Helix data · Snapshot 19 December 2026
 
 Compare the third cohort with earlier cohorts at the same time after treatment. A shorter observation window can make a newly reported response look more durable than the evidence allows.
 
@@ -37738,7 +37912,9 @@ Canonical source: https://asxbiotech.com.au/company-research/ivg/
 
 ## IVG · What would turn the Curtin research into a commercial asset?
 
-INVERT GRAPHITE LIMITED · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+INVERT GRAPHITE LIMITED · Helix data · Snapshot 19 December 2026
 
 Look for ownership of the results, repeatable material specifications and customer qualification. The scheduled end of the research agreement alone does not establish demand for RapidGraphite.
 
@@ -37769,7 +37945,9 @@ Canonical source: https://asxbiotech.com.au/company-research/ivx/
 
 ## IVX · What can the next INV386 results say about wet AMD?
 
-INVION LIMITED · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+INVION LIMITED · Helix data · Snapshot 19 December 2026
 
 Check the model and comparator behind any reported change in eye disease measures. Preclinical results can inform further development without establishing a benefit for patients.
 
@@ -37800,7 +37978,9 @@ Canonical source: https://asxbiotech.com.au/company-research/ixc/
 
 ## IXC · How could a transaction change funding for REVIVE?
 
-INVEX THERAPEUTICS LTD · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+INVEX THERAPEUTICS LTD · Helix data · Snapshot 19 December 2026
 
 Separate conditions for closing the acquisition from commitments to fund the multiple sclerosis study. Completion of one does not guarantee the resources required for the other.
 
@@ -37831,7 +38011,9 @@ Canonical source: https://asxbiotech.com.au/company-research/ldx/
 
 ## LDX · Which patients could a FebriDx expansion reach?
 
-Lumos Diagnostics · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Lumos Diagnostics · Helix data · Snapshot 19 December 2026
 
 Check whether discussions with BARDA lead to a defined paediatric study. A new age group would require evidence beyond the population covered by the existing US indication.
 
@@ -37862,7 +38044,9 @@ Canonical source: https://asxbiotech.com.au/company-research/lgp/
 
 ## LGP · Are higher production volumes turning into customer payments?
 
-LITTLE GREEN PHARMA LTD · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+LITTLE GREEN PHARMA LTD · Helix data · Snapshot 19 December 2026
 
 Compare quantities sold with inventory and collections in the second half. Growing output ahead of demand can consume cash even when production costs per unit decline.
 
@@ -37893,7 +38077,9 @@ Canonical source: https://asxbiotech.com.au/company-research/ltp/
 
 ## LTP · What could change the cost of the SPONTAN Phase 3 program?
 
-LTR Pharma · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+LTR Pharma · Helix data · Snapshot 19 December 2026
 
 Look for the number and duration of studies proposed after FDA feedback. A change in the evidence required for the US pathway could alter funding needs before recruitment starts.
 
@@ -37924,7 +38110,9 @@ Canonical source: https://asxbiotech.com.au/company-research/m7t/
 
 ## M7T · How quickly do Flamingo customers begin paying for modules?
 
-Mach7 Technologies · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Mach7 Technologies · Helix data · Snapshot 19 December 2026
 
 Follow the first customer installations through to acceptance and billing. Revenue timing depends on contract terms and deployment, even when the customer has already signed.
 
@@ -37955,7 +38143,9 @@ Canonical source: https://asxbiotech.com.au/company-research/mem/
 
 ## MEM · What would a US clearance mean for Felix adoption?
 
-MEMPHASYS LIMITED · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+MEMPHASYS LIMITED · Helix data · Snapshot 19 December 2026
 
 Check the scope of any clearance and the number of fertility clinics placing repeat orders. Access to the US market would leave the economics of routine use to be demonstrated.
 
@@ -37986,7 +38176,9 @@ Canonical source: https://asxbiotech.com.au/company-research/msb/
 
 ## MSB · Can Ryoncil growth narrow Mesoblast’s funding gap?
 
-Mesoblast · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Mesoblast · Helix data · Snapshot 19 December 2026
 
 Compare the change in annual revenue with the movement in net losses and operating cash. Back pain trial results concern a separate indication and should be evaluated independently of Ryoncil sales.
 
@@ -38017,7 +38209,9 @@ Canonical source: https://asxbiotech.com.au/company-research/msx/
 
 ## MSX · When will StemSmart begin producing Crohn’s disease data?
 
-Miro Sciences · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Miro Sciences · Helix data · Snapshot 19 December 2026
 
 Check for the first treated participant and the follow-up required to assess response. An Australian site opening provides a starting point for recruitment, with clinical evidence still to come.
 
@@ -38048,7 +38242,9 @@ Canonical source: https://asxbiotech.com.au/company-research/mvp/
 
 ## MVP · Where can a new chief executive change Penthrox economics?
 
-Medical Developments International · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Medical Developments International · Helix data · Snapshot 19 December 2026
 
 Compare the volume sold through distributors with the cash retained after production and selling costs. A management appointment alone leaves the commercial trajectory unchanged.
 
@@ -38079,7 +38275,9 @@ Canonical source: https://asxbiotech.com.au/company-research/myx/
 
 ## MYX · How could the convertible notes affect existing shareholders?
 
-Mayne Pharma · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Mayne Pharma · Helix data · Snapshot 19 December 2026
 
 Compare the cash required at maturity with the shares that would be issued under the conversion terms. The two outcomes have different implications for liquidity and ownership.
 
@@ -38110,7 +38308,9 @@ Canonical source: https://asxbiotech.com.au/company-research/nan/
 
 ## NAN · How much can CORIS add to the trophon business?
 
-Nanosonics · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Nanosonics · Helix data · Snapshot 19 December 2026
 
 Track initial CORIS placements separately from repeat consumable orders. The existing trophon base can mask the pace at which a new product builds a recurring revenue stream.
 
@@ -38141,7 +38341,9 @@ Canonical source: https://asxbiotech.com.au/company-research/nc6/
 
 ## NC6 · What would demonstrate that the Nullarbor pilot can scale?
 
-Nanollose · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Nanollose · Helix data · Snapshot 19 December 2026
 
 Check output quality, yield and operating time after equipment installation. Delivery of the equipment alone cannot establish the cost of producing fibre at commercial volumes.
 
@@ -38172,7 +38374,9 @@ Canonical source: https://asxbiotech.com.au/company-research/neu/
 
 ## NEU · How much of Neuren’s income is repeatable?
 
-Neuren Pharmaceuticals · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Neuren Pharmaceuticals · Helix data · Snapshot 19 December 2026
 
 Separate recurring DAYBUE royalties from any milestone receipts in the partner accounts. An NNZ-2591 filing would advance a separate program without changing the royalty base for DAYBUE.
 
@@ -38203,7 +38407,9 @@ Canonical source: https://asxbiotech.com.au/company-research/nox/
 
 ## NOX · How much weight can early SOF-SKN signals carry?
 
-Noxopharm · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Noxopharm · Helix data · Snapshot 19 December 2026
 
 Look for the number of evaluable patients, the comparator and the duration of improvement. An early change in a skin score can be hard to interpret without a control group.
 
@@ -38234,7 +38440,9 @@ Canonical source: https://asxbiotech.com.au/company-research/nuz/
 
 ## NUZ · What does expanded access add to the NUZ-001 evidence?
 
-Neurizon Therapeutics · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Neurizon Therapeutics · Helix data · Snapshot 19 December 2026
 
 Separate observations from expanded access participants from the controlled HEALEY study. Different eligibility criteria and follow-up can make outcomes difficult to compare.
 
@@ -38265,7 +38473,9 @@ Canonical source: https://asxbiotech.com.au/company-research/nx1/
 
 ## NX1 · What obligations remain after IRX-616a close-out?
 
-NEXALIS THERAPEUTICS LTD · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+NEXALIS THERAPEUTICS LTD · Helix data · Snapshot 19 December 2026
 
 Check for final research invoices and any continuing commitments before estimating future spending. Costs recorded during close-out may be a poor guide to the following year.
 
@@ -38296,7 +38506,9 @@ Canonical source: https://asxbiotech.com.au/company-research/nxn/
 
 ## NXN · What would move StrepSure from preparation to US review?
 
-NEXSEN LIMITED · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+NEXSEN LIMITED · Helix data · Snapshot 19 December 2026
 
 Look for a filing receipt and the exact patient population covered. The intended screening use determines which validation results matter for a regulatory decision.
 
@@ -38327,7 +38539,9 @@ Canonical source: https://asxbiotech.com.au/company-research/nyr/
 
 ## NYR · How does a US filing affect the Xolatryp timetable?
 
-Nyrada · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Nyrada · Helix data · Snapshot 19 December 2026
 
 Separate submission of the IND from permission to proceed and the first US participant. Each step provides different evidence about when PROTECT-MI might generate additional results.
 
@@ -38358,7 +38572,9 @@ Canonical source: https://asxbiotech.com.au/company-research/occ/
 
 ## OCC · Which US opportunities could add to Remplir sales?
 
-Orthocell · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Orthocell · Helix data · Snapshot 19 December 2026
 
 Keep SmrtWrap regulatory discussions separate from nerve wrap orders. The tendon product has its own pathway, while repeat Remplir purchases can already be tracked through commercial updates.
 
@@ -38389,7 +38605,9 @@ Canonical source: https://asxbiotech.com.au/company-research/oil/
 
 ## OIL · What can InVue reference sites establish before launch?
 
-Optiscan Imaging · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Optiscan Imaging · Helix data · Snapshot 19 December 2026
 
 Check what use is authorised and whether sites pay for the device. Experience in a reference centre may inform training needs without demonstrating broader hospital demand.
 
@@ -38420,7 +38638,9 @@ Canonical source: https://asxbiotech.com.au/company-research/osl/
 
 ## OSL · What would a German study start mean for OncoSil spending?
 
-ONCOSIL MEDICAL LTD · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+ONCOSIL MEDICAL LTD · Helix data · Snapshot 19 December 2026
 
 Compare the number of sites open with patients actually treated. Site setup costs can precede enrolment, while follow-up obligations may continue well after recruitment ends.
 
@@ -38451,7 +38671,9 @@ Canonical source: https://asxbiotech.com.au/company-research/oss/
 
 ## OSS · How much of seaweed revenue comes from harvesting?
 
-OCEAN SCIENCES LTD · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+OCEAN SCIENCES LTD · Helix data · Snapshot 19 December 2026
 
 Separate own harvest volumes from third-party trading and compare gross margins. Higher traded volume can lift reported sales without a similar gain in harvest productivity.
 
@@ -38482,7 +38704,9 @@ Canonical source: https://asxbiotech.com.au/company-research/pab/
 
 ## PAB · What should readers look for in the RLS-2202 readout?
 
-PATRYS LIMITED · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+PATRYS LIMITED · Helix data · Snapshot 19 December 2026
 
 Check safety and exposure across the reported groups before interpreting any early activity signal. A small Phase 1a study has limited power to establish clinical benefit.
 
@@ -38513,7 +38737,9 @@ Canonical source: https://asxbiotech.com.au/company-research/par/
 
 ## PAR · What would a restructuring vote mean for existing shares?
 
-PARADIGM BIOPHARMACEUTICALS LIMITED · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+PARADIGM BIOPHARMACEUTICALS LIMITED · Helix data · Snapshot 19 December 2026
 
 Read the conditions on the board proposal and identify the claims that rank ahead of ordinary equity. Approval of a meeting or proposal alone cannot establish what shareholders retain.
 
@@ -38544,7 +38770,9 @@ Canonical source: https://asxbiotech.com.au/company-research/peb/
 
 ## PEB · When will the LOBSTER data support a Cxbladder claim?
 
-Pacific Edge · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Pacific Edge · Helix data · Snapshot 19 December 2026
 
 Database lock fixes the dataset for analysis. Check the prespecified test threshold and missed cases before judging whether results support the proposed use of Cxbladder Triage.
 
@@ -38575,7 +38803,9 @@ Canonical source: https://asxbiotech.com.au/company-research/per/
 
 ## PER · What can the Stanford study tell us about HMBD-002 ?
 
-PERCHERON THERAPEUTICS LIMITED · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+PERCHERON THERAPEUTICS LIMITED · Helix data · Snapshot 19 December 2026
 
 Check how many participants receive both treatments and how side effects are attributed. Recruitment into a combination study alone cannot isolate the contribution of HMBD-002.
 
@@ -38606,7 +38836,9 @@ Canonical source: https://asxbiotech.com.au/company-research/piq/
 
 ## PIQ · Will the PromarkerEndo launch translate into paid tests?
 
-PROTEOMICS INTERNATIONAL LABORATORIES LTD · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+PROTEOMICS INTERNATIONAL LABORATORIES LTD · Helix data · Snapshot 19 December 2026
 
 Look for ordering clinicians, samples processed and the amount collected per test. A launch date establishes availability, while repeat ordering measures adoption.
 
@@ -38637,7 +38869,9 @@ Canonical source: https://asxbiotech.com.au/company-research/pkp/
 
 ## PKP · Does beverage production growth release or consume cash?
 
-PEAK PROCESSING LIMITED · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+PEAK PROCESSING LIMITED · Helix data · Snapshot 19 December 2026
 
 Compare sales with the amount tied up in stock and customer invoices. Larger production runs can reduce unit costs while increasing the need for working capital.
 
@@ -38668,7 +38902,9 @@ Canonical source: https://asxbiotech.com.au/company-research/pme/
 
 ## PME · How much of a Visage contract reaches annual revenue?
 
-Pro Medicus · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Pro Medicus · Helix data · Snapshot 19 December 2026
 
 Check the deployment timetable and minimum commitments for the Beth Israel Lahey agreement. Dividing the headline value by the contract term can misstate revenue during rollout.
 
@@ -38699,7 +38935,9 @@ Canonical source: https://asxbiotech.com.au/company-research/pnv/
 
 ## PNV · Could UK registration broaden the NovoSorb business?
 
-PolyNovo · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+PolyNovo · Helix data · Snapshot 19 December 2026
 
 Track registration and first orders for MTX separately from BTM volumes. Existing BTM sales can obscure whether an additional product is attracting new customers.
 
@@ -38730,7 +38968,9 @@ Canonical source: https://asxbiotech.com.au/company-research/ptx/
 
 ## PTX · How far can available cash support PTX-100 follow-up?
 
-Prescient Therapeutics · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Prescient Therapeutics · Helix data · Snapshot 19 December 2026
 
 Compare the next Appendix 4C research payments with the number of patients still under observation. A lower enrolment rate can reduce near-term spending while extending the trial timetable.
 
@@ -38761,7 +39001,9 @@ Canonical source: https://asxbiotech.com.au/company-research/pyc/
 
 ## PYC · Which PYC program is absorbing the next round of spending?
 
-PYC Therapeutics · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+PYC Therapeutics · Helix data · Snapshot 19 December 2026
 
 Separate PYC-002 filing costs from PYC-003 clinical activity. The combined research bill cannot establish how far either individual program has progressed.
 
@@ -38792,7 +39034,9 @@ Canonical source: https://asxbiotech.com.au/company-research/rac/
 
 ## RAC · Are HARNESS-1 site openings translating into enrolment?
 
-Racura Oncology · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Racura Oncology · Helix data · Snapshot 19 December 2026
 
 A St Leonards initiation visit prepares a site to recruit. Look for patients screened and treated across active HARNESS-1 sites. EMILI enrolment concerns a different cancer and cannot answer that question.
 
@@ -38823,7 +39067,9 @@ Canonical source: https://asxbiotech.com.au/company-research/rad/
 
 ## RAD · Which Radiopharm milestone moves the clinical timetable?
 
-RADIOPHARM THERANOSTICS LIMITED · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+RADIOPHARM THERANOSTICS LIMITED · Helix data · Snapshot 19 December 2026
 
 Distinguish RAD101 dosing from the RAD202 HEAT study. The programs are at different stages, so progress in one does not shorten the observation period for the other.
 
@@ -38854,7 +39100,9 @@ Canonical source: https://asxbiotech.com.au/company-research/rce/
 
 ## RCE · What does a monitoring committee review mean for R327G?
 
-Recce Pharmaceuticals · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Recce Pharmaceuticals · Helix data · Snapshot 19 December 2026
 
 Check whether the committee recommends continuing, modifying or stopping the study. A recommendation to continue does not by itself establish that the gel is effective.
 
@@ -38885,7 +39133,9 @@ Canonical source: https://asxbiotech.com.au/company-research/rgt/
 
 ## RGT · What would justify moving CimetrA beyond preclinical work?
 
-ARGENT BIOPHARMA LIMITED · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+ARGENT BIOPHARMA LIMITED · Helix data · Snapshot 19 December 2026
 
 Look for a defined indication, supporting data and a budget for the proposed study. A decision to explore clinical development still leaves the cost and timing of patient recruitment open.
 
@@ -38916,7 +39166,9 @@ Canonical source: https://asxbiotech.com.au/company-research/rht/
 
 ## RHT · How much of a large imaging contract can be booked this year?
 
-Resonance Health · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Resonance Health · Helix data · Snapshot 19 December 2026
 
 Match the trial schedule with the scans processed and the billing milestones. A multi-period contract can add substantial committed work while contributing little immediate cash.
 
@@ -38947,7 +39199,9 @@ Canonical source: https://asxbiotech.com.au/company-research/rmd/
 
 ## RMD · Can sleep device growth meet the revenue outlook?
 
-ResMed · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+ResMed · Helix data · Snapshot 19 December 2026
 
 Separate new device shipments from repeat purchases of masks and accessories. A forecast based on group revenue can hide a slowdown in either source of demand.
 
@@ -38978,7 +39232,9 @@ Canonical source: https://asxbiotech.com.au/company-research/shl/
 
 ## SHL · How much German pathology growth is organic?
 
-Sonic Healthcare · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Sonic Healthcare · Helix data · Snapshot 19 December 2026
 
 Compare revenue on a consistent ownership basis before attributing growth to test volumes. Including LADR for a longer period can change reported sales even with flat activity at existing labs.
 
@@ -39009,7 +39265,9 @@ Canonical source: https://asxbiotech.com.au/company-research/sld/
 
 ## SLD · How much liquidity does the Perceptive facility actually provide?
 
-Saluda Medical · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Saluda Medical · Helix data · Snapshot 19 December 2026
 
 Check the conditions and deadline for drawing the next tranche, together with the interest cost. Undrawn borrowing capacity is conditional and should be kept separate from cash on hand.
 
@@ -39040,7 +39298,9 @@ Canonical source: https://asxbiotech.com.au/company-research/snt/
 
 ## SNT · What remains after the SNT-9465 development decision?
 
-SYNTARA LIMITED · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+SYNTARA LIMITED · Helix data · Snapshot 19 December 2026
 
 Compare the MESSAGE results with the scope of the discontinued work. Publication of study data can still inform the science without implying that company-funded development has restarted.
 
@@ -39071,7 +39331,9 @@ Canonical source: https://asxbiotech.com.au/company-research/som/
 
 ## SOM · Can Connected Care add revenue per oral appliance?
 
-SomnoMed · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+SomnoMed · Helix data · Snapshot 19 December 2026
 
 Watch for paid enrolments, continued usage and the share of device users who take up the service. Market validation matters most if it translates into sustained use after onboarding.
 
@@ -39102,7 +39364,9 @@ Canonical source: https://asxbiotech.com.au/company-research/spl/
 
 ## SPL · What can early DEP HER2-Lu imaging establish?
 
-Starpharma Holdings · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Starpharma Holdings · Helix data · Snapshot 19 December 2026
 
 Check where the signal appears and how consistently it is observed. Imaging can inform distribution of the compound, while tumour response and durability require separate evidence.
 
@@ -39133,7 +39397,9 @@ Canonical source: https://asxbiotech.com.au/company-research/td1/
 
 ## TD1 · Will another REPlenish intake generate repeat business?
 
-TALi Digital · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+TALi Digital · Helix data · Snapshot 19 December 2026
 
 Compare the size of each educator group with renewals and paid participation. A second intake may reflect new customer acquisition even if previous users have yet to return.
 
@@ -39164,7 +39430,9 @@ Canonical source: https://asxbiotech.com.au/company-research/tlx/
 
 ## TLX · What still has to happen for the ITM transaction to close?
 
-Telix Pharmaceuticals · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Telix Pharmaceuticals · Helix data · Snapshot 19 December 2026
 
 Check the precise ITM-11 regulatory condition and any other outstanding approvals in the transaction documents. A development affecting the deal should be assessed separately from Illuccix sales.
 
@@ -39195,7 +39463,9 @@ Canonical source: https://asxbiotech.com.au/company-research/trj/
 
 ## TRJ · How quickly can new components contribute to earnings?
 
-Trajan Group Holdings · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Trajan Group Holdings · Helix data · Snapshot 19 December 2026
 
 Follow product launches through customer qualification and repeat production orders. Development revenue and recurring consumable sales can have very different margins.
 
@@ -39226,7 +39496,9 @@ Canonical source: https://asxbiotech.com.au/company-research/trp/
 
 ## TRP · Which US pathway applies to the next wound care update?
 
-TISSUE REPAIR LTD · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+TISSUE REPAIR LTD · Helix data · Snapshot 19 December 2026
 
 Check the product and indication named in the 510(k) filing against the Phase 3 program. Progress on a device submission does not automatically resolve the clinical study requirements.
 
@@ -39257,7 +39529,9 @@ Canonical source: https://asxbiotech.com.au/company-research/ttx/
 
 ## TTX · What would TegenEOS clearance mean for distribution?
 
-Tetratherix · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Tetratherix · Helix data · Snapshot 19 December 2026
 
 Check the indications covered and any minimum purchases in the distribution agreement. A regulatory decision can open the market before a sales channel is ready to deliver orders.
 
@@ -39288,7 +39562,9 @@ Canonical source: https://asxbiotech.com.au/company-research/vbs/
 
 ## VBS · How could FDA feedback change the VB0004 development plan?
 
-VECTUS BIOSYSTEMS LIMITED · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+VECTUS BIOSYSTEMS LIMITED · Helix data · Snapshot 19 December 2026
 
 Look for any additional evidence requested before a clinical filing. That work could change both the preparation budget and the timing of an initial pulmonary fibrosis study.
 
@@ -39319,7 +39595,9 @@ Canonical source: https://asxbiotech.com.au/company-research/vfy/
 
 ## VFY · When can the Guardion system begin generating service income?
 
-Vitrafy Life Sciences · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Vitrafy Life Sciences · Helix data · Snapshot 19 December 2026
 
 Separate the device listing from installed freezers and paying LifeChain users. Hardware placements and continuing software fees should be measured independently.
 
@@ -39350,7 +39628,9 @@ Canonical source: https://asxbiotech.com.au/company-research/vls/
 
 ## VLS · How does the vitamins business compare with management guidance?
 
-VITA LIFE SCIENCES LIMITED · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+VITA LIFE SCIENCES LIMITED · Helix data · Snapshot 19 December 2026
 
 Match the period and earnings definition in the outlook to the final accounts. Changes in distributor inventory can cause shipments to diverge from retail demand.
 
@@ -39381,7 +39661,9 @@ Canonical source: https://asxbiotech.com.au/company-research/zld/
 
 ## ZLD · What does the director loan cover before the next HOPE 1 decision?
 
-Zelira Therapeutics · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Zelira Therapeutics · Helix data · Snapshot 19 December 2026
 
 Check repayment terms and the cash required for development work. A short-term funding commitment can bridge an immediate payment without covering the next stage of the program.
 
@@ -39401,6 +39683,108 @@ Between [FY24](https://announcements.asx.com.au/asxpdf/20240828/pdf/06759508n0lb
 
 Cash stood at A$47,000 on 30 September 2026. Operations used A$56,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261030/pdf/0761d3zznhklz5.pdf) . Compared with [30 June 2026](https://announcements.asx.com.au/asxpdf/20260730/pdf/07270cn9hxft85.pdf) , cash fell by A$15,000. That left A$41,000 more cash than operating flows alone explain. Check investing, financing and exchange movements in the cash flow statement.
 [ZLD company profile →](https://asxbiotech.com.au/companies/zld/)
+
+---
+
+# Contact ASXBiotech
+
+Canonical source: https://asxbiotech.com.au/contact/
+
+ASXBiotech · 19 December 2026
+
+## Contact ASXBiotech
+
+Raise a research question, suggest a source or report an error through the public community.
+
+### Research questions and corrections
+
+Open [Helix ASX Biotech discussions](https://therepublicus.github.io/asxbiotech/community/) , sign in and choose Create post . Start the title with “ASXBiotech correction” or “ASXBiotech research question” and include the ticker where relevant.
+
+Link to the ASXBiotech page and the source you want us to check. Our [corrections guide](https://asxbiotech.com.au/corrections/) lists the details needed to reproduce a calculation.
+
+### Keep private information out of posts
+
+Discussions are public. Leave out contact details, account information, personal medical records and unpublished company information. We cannot provide individual investment advice through this channel.
+
+---
+
+# Corrections
+
+Canonical source: https://asxbiotech.com.au/corrections/
+
+ASXBiotech · 19 December 2026
+
+## Corrections
+
+Report a factual error or check how we distinguish a correction from a new company announcement.
+
+### What to send
+
+Share the page URL, company code, exact wording or figure, and the replacement you propose. Include a link to the original announcement, its date and the PDF page. For a calculation, include the two inputs and their units.
+
+[Send a public correction request](https://asxbiotech.com.au/contact/) using only information already in the public domain.
+
+### How we handle changes
+
+We check the cited source and any later amendment. For a material error, our policy is to correct the affected article or record and add a dated note here linking to the page and explaining what changed. A new announcement that changes an earlier expectation is a subsequent development.
+
+### Correction log
+
+19 December 2026 · Tissue Repair (TRP)
+
+We removed March 2027 as a standalone target for the FDA 510(k) submission. The [24 November presentation](https://announcements.asx.com.au/asxpdf/20261124/pdf/076zhtcm0mhs1p.pdf) gives March on page 2 and April on pages 4 and 9. The [profile](https://asxbiotech.com.au/companies/trp/) and [analysis](https://asxbiotech.com.au/company-research/trp/) now flag the timing as unconfirmed. The conflicting dates alone do not establish a delay.
+
+---
+
+# Disclosures and interests
+
+Canonical source: https://asxbiotech.com.au/disclosures/
+
+ASXBiotech · 19 December 2026
+
+## Disclosures and interests
+
+How ASXBiotech relates to Pylon Partners and what to consider when using our research.
+
+### Shared operator
+
+ASXBiotech and Pylon Partners share an operator. Pylon describes itself as a [personal investment vehicle](https://pylon.partners/) . For the [joint dilution study](https://pylon.partners/thesis/asx-biotech-dilution/) , ASXBiotech supplied tracker data and Pylon calculated the comparisons. Treat that work as related research.
+
+### Financial interests
+
+This page does not list individual securities holdings or provide a complete register of commercial relationships. Silence about an issuer does not establish that the operator or a contributor has no financial interest in it.
+
+### Using the information
+
+We publish general information for research. Our coverage does not take account of your objectives, financial situation or needs. Inclusion in a screen or index is not a recommendation to buy, hold or sell a security. Prices and disclosures can be stale. Read the original documents and consider professional advice before acting.
+
+See our [calculation methods](https://asxbiotech.com.au/methodology/) and [editorial policy](https://asxbiotech.com.au/editorial-policy/) .
+
+---
+
+# Editorial policy
+
+Canonical source: https://asxbiotech.com.au/editorial-policy/
+
+ASXBiotech · 19 December 2026
+
+## Editorial policy
+
+How we select sources, use automation and distinguish company statements from our analysis.
+
+### Follow the evidence
+
+For a company claim, start with the issuer’s announcement. Match the ticker, programme, reporting period, currency and units. Check later disclosures for amendments. Where sources disagree, describe the discrepancy or hold the claim until it can be resolved.
+
+### Separate facts from interpretation
+
+Profiles summarise records. Analysis explains what the evidence suggests and what remains uncertain. We identify trial targets as management expectations and keep the assumptions behind financial comparisons visible.
+
+### Where automation enters
+
+Software extracts filing text and calculates comparisons. AI can select passages, draft summaries and compare claims with those passages. Our automated announcement workflow checks the draft against the source again before release. A story can publish without a person reviewing it.
+
+Automated checks can miss a table, a condition in a footnote or a later amendment. Follow the linked filing to check the context. See [bylines and dates](https://asxbiotech.com.au/authors/) and [how to flag an error](https://asxbiotech.com.au/corrections/) .
 
 ---
 
@@ -40602,12 +40986,6 @@ Up to 12 recent disclosures per company from the coverage feed.
 
 4 Nov 2026 · Clinical
 
-[OSS](https://asxbiotech.com.au/companies/oss/)
-
-### [Ocean Sciences secures commitments for $700,000 Placement](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03161914)
-
-4 Nov 2026 · Other
-
 [RAD](https://asxbiotech.com.au/companies/rad/)
 
 ### [RAD Alignment with US FDA for Development of RAD101](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03161787)
@@ -40685,12 +41063,6 @@ Up to 12 recent disclosures per company from the coverage feed.
 ### [Strongest U.S. Remplir Sales Month Since Launch](https://announcements.asx.com.au/asxpdf/20261102/pdf/0763vcp2zyh7z8.pdf)
 
 2 Nov 2026 · Guidance
-
-[OSS](https://asxbiotech.com.au/companies/oss/)
-
-### [Trading Halt](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03160982)
-
-2 Nov 2026 · Other
 
 [PIQ](https://asxbiotech.com.au/companies/piq/)
 
@@ -40827,12 +41199,6 @@ Up to 12 recent disclosures per company from the coverage feed.
 [OSL](https://asxbiotech.com.au/companies/osl/)
 
 ### [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760p4yct1xt44.pdf)
-
-30 Oct 2026 · Other
-
-[OSS](https://asxbiotech.com.au/companies/oss/)
-
-### [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261030/pdf/076236lmvgmcf0.pdf)
 
 30 Oct 2026 · Other
 
@@ -41091,12 +41457,6 @@ Up to 12 recent disclosures per company from the coverage feed.
 [NXN](https://asxbiotech.com.au/companies/nxn/)
 
 ### [Quarterly Report - Q1 FY27](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03158124)
-
-28 Oct 2026 · Other
-
-[OSS](https://asxbiotech.com.au/companies/oss/)
-
-### [R&D PROGRAM TO TARGET RETIRED DATA CENTRE RECYCLING](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03158327)
 
 28 Oct 2026 · Other
 
@@ -41466,12 +41826,6 @@ Up to 12 recent disclosures per company from the coverage feed.
 
 21 Oct 2026 · Other
 
-[OSS](https://asxbiotech.com.au/companies/oss/)
-
-### [First commercial sale of Spinosum seaweed to China](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03155079)
-
-21 Oct 2026 · Other
-
 [PIQ](https://asxbiotech.com.au/companies/piq/)
 
 ### [Proteomics International receives $2.0m in R&D tax incentive](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03155075)
@@ -41501,12 +41855,6 @@ Up to 12 recent disclosures per company from the coverage feed.
 ### [EBR Submits TGA ARTG Application for WiSE System](https://announcements.asx.com.au/asxpdf/20261020/pdf/075jd4gcpn73kw.pdf)
 
 20 Oct 2026 · Regulatory
-
-[OSS](https://asxbiotech.com.au/companies/oss/)
-
-### [Non-Binding MOU with Australia-Indonesia Centre](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03154501)
-
-20 Oct 2026 · Other
 
 [PER](https://asxbiotech.com.au/companies/per/)
 
@@ -45792,6 +46140,12 @@ Up to 12 recent disclosures per company from the coverage feed.
 
 7 May 2026 · Other
 
+[OSS](https://asxbiotech.com.au/companies/oss/)
+
+### [Testing Agreement Executed for Project Giddy-Up](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03091535)
+
+7 May 2026 · Other
+
 [PYC](https://asxbiotech.com.au/companies/pyc/)
 
 ### [PKD - Initiation of Multiple Dose Clinical Trial](https://announcements.asx.com.au/asxpdf/20260507/pdf/06zbl2gx1fp0dt.pdf)
@@ -45813,6 +46167,12 @@ Up to 12 recent disclosures per company from the coverage feed.
 [LGP](https://asxbiotech.com.au/companies/lgp/)
 
 ### [Investor webinar invitation - March 2026 Quarterly & 4C](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03090994)
+
+6 May 2026 · Other
+
+[OSS](https://asxbiotech.com.au/companies/oss/)
+
+### [Binding MoU to Progress Development of Makassar Coastal Site](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03090973)
 
 6 May 2026 · Other
 
@@ -45941,6 +46301,12 @@ Up to 12 recent disclosures per company from the coverage feed.
 ### [First Sales of Remplir Achieved in US$75m Canadian Market](https://announcements.asx.com.au/asxpdf/20260430/pdf/06z1h8mtt0ql5z.pdf)
 
 30 Apr 2026 · Guidance
+
+[OSS](https://asxbiotech.com.au/companies/oss/)
+
+### [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260430/pdf/06z2kq52jdrpll.pdf)
+
+30 Apr 2026 · Other
 
 [PER](https://asxbiotech.com.au/companies/per/)
 
@@ -46074,6 +46440,12 @@ Up to 12 recent disclosures per company from the coverage feed.
 
 28 Apr 2026 · Clinical
 
+[OSS](https://asxbiotech.com.au/companies/oss/)
+
+### [Trading Results Rebound as Seasonal Conditions Improve](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03086889)
+
+28 Apr 2026 · Other
+
 [PYC](https://asxbiotech.com.au/companies/pyc/)
 
 ### [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260428/pdf/06yxn87l39kknx.pdf)
@@ -46140,6 +46512,12 @@ Up to 12 recent disclosures per company from the coverage feed.
 
 23 Apr 2026 · Other
 
+[OSS](https://asxbiotech.com.au/companies/oss/)
+
+### [Development of Seaweed-based anti-aging supplement](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03085572)
+
+23 Apr 2026 · Other
+
 [TTX](https://asxbiotech.com.au/companies/ttx/)
 
 ### [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260423/pdf/06ys7ffgb967tk.pdf)
@@ -46151,6 +46529,12 @@ Up to 12 recent disclosures per company from the coverage feed.
 ### [Trading update and reduction to FY26 earnings guidance](https://announcements.asx.com.au/asxpdf/20260422/pdf/06yqjm0ttfryc1.pdf)
 
 22 Apr 2026 · Guidance
+
+[OSS](https://asxbiotech.com.au/companies/oss/)
+
+### [BPH Global Secures Coastal Site for Seaweed Cultivation](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03085101)
+
+22 Apr 2026 · Other
 
 [ACL](https://asxbiotech.com.au/companies/acl/)
 
@@ -51754,6 +52138,42 @@ Company Close Day 20 sessions
 
 ---
 
+# Research methodology
+
+Canonical source: https://asxbiotech.com.au/methodology/
+
+ASXBiotech · 19 December 2026
+
+## Research methodology
+
+How to reproduce our cash, share count and index calculations and check clinical milestones against the original filings.
+
+### Cash runway
+
+The [ranked comparison](https://asxbiotech.com.au/cash-runway/) uses comparable Australian-dollar quarterly figures. Divide closing cash by net operating cash used during the quarter and multiply by three. For example, A$6 million in cash and A$2 million used gives nine months at that rate.
+
+We exclude stale reports and quarters without a positive net outflow from the ranking. Available funding can include undrawn facilities. Check Appendix 4C item 8.5 and subsequent announcements before comparing the issuer’s estimate with ours. A later placement or a one-off receipt can change the picture.
+
+### Shares and financing
+
+In [share inflation](https://asxbiotech.com.au/share-inflation/) , divide the closing share count by the starting count, subtract one and multiply by 100. If shares rise from 100 million to 125 million, the count rises 25%. An unchanged holding of one million shares falls from 1% to 0.8% ownership. Check for splits and consolidations before interpreting that change.
+
+Use the [capital raises register](https://asxbiotech.com.au/capital-raises/) to check the original currency, conditions and status. An announced maximum can exceed the cash ultimately received.
+
+### Clinical evidence
+
+Match the programme, trial and endpoint before comparing dates. The [calendar](https://asxbiotech.com.au/clinical-calendar/) records targets. The [results register](https://asxbiotech.com.au/clinical-trial-results/) covers reported findings. A target date passing tells us nothing about the outcome.
+
+### ASXBiotech 30 Index
+
+For each launch member, divide the latest common close by its launch close. The index equals 100 times the average of those 30 ratios. Weights drift and dividends are excluded. The [index page](https://asxbiotech.com.au/biotech-index/) lists members, selection rules and the limits of reconstructed history.
+
+### Coverage and timing
+
+Samples vary with reporting periods, currencies and available evidence. A missing observation is unknown. Compare the [matched quarterly sample](https://asxbiotech.com.au/sector/quarterly-cash-flows/) with the wider directory and check the [refresh schedule](https://asxbiotech.com.au/tools/#updates) . A site refresh does not change an underlying balance date.
+
+---
+
 # Biotech news
 
 Canonical source: https://asxbiotech.com.au/news/
@@ -51995,7 +52415,9 @@ Canonical source: https://asxbiotech.com.au/news/par-03180746/
 
 ## PAR to issue convertible notes
 
-AI-assisted · Source checked · 18 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 19 December 2026
+
+AI-assisted · Source checked · Filing 18 December 2026
 
 PARADIGM BIOPHARMACEUTICALS LIMITED is proposing to issue 2,180 convertible notes, with the issue date set for 21/12/2026 [2026-12-18 p. 1](https://announcements.asx.com.au/asxpdf/20261218/pdf/0780wpclqbq7dh.pdf#page=1) · [2026-12-18 p. 2](https://announcements.asx.com.au/asxpdf/20261218/pdf/0780wpclqbq7dh.pdf#page=2)
 
@@ -52026,7 +52448,9 @@ Canonical source: https://asxbiotech.com.au/news/rac-03180357/
 
 ## Racura opens three more Australian sites for its HARNESS-1 lung cancer trial
 
-AI-assisted · Source checked · 18 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+AI-assisted · Source checked · Filing 18 December 2026
 
 Racura Oncology now has four Australian sites open for enrolment in HARNESS-1 . At Monash Health, a candidate for the next dose of RC220 was in final screening when the company reported on 18 December 2026. [2026-12-18 p. 1](https://announcements.asx.com.au/asxpdf/20261218/pdf/077zxbpj2jy3tx.pdf#page=1)
 
@@ -52057,7 +52481,9 @@ Canonical source: https://asxbiotech.com.au/sector/clinical-guidance-changes-202
 
 ## Which ASX biotech trial targets changed in 2026?
 
-Helix data analysis · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 19 December 2026
+
+Helix data analysis · Filings through 18 December 2026
 
 We compared 6 clinical milestones at four ASX companies. Cambium Bio pushed back two targets for the same trial. Two targets held, one window widened and one trial stopped.
 
@@ -52114,7 +52540,9 @@ Canonical source: https://asxbiotech.com.au/sector/clinical-outlook/
 
 ## Which ASX companies have multiple clinical milestones ahead?
 
-Helix data analysis · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Helix data analysis · Snapshot 19 December 2026
 
 45 of 118 covered issuers have a dated clinical or regulatory milestone. Together they account for 91 entries. The five issuers with the most entries account for 29% of the calendar.
 
@@ -52199,7 +52627,9 @@ Canonical source: https://asxbiotech.com.au/sector/quarterly-cash-flows/
 
 ## How quarterly operating cash outflows changed across ASX biotech
 
-Helix data analysis · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Helix data analysis · Snapshot 19 December 2026
 
 Quarterly operating cash outflows increased at 15 of the 34 companies with comparable reports and fell at 19. The median change was -15.0%.
 

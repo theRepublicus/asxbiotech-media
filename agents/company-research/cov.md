@@ -6,7 +6,9 @@ Canonical source: https://asxbiotech.com.au/company-research/cov/
 
 ## COV · What needs to happen before the ovarian test can launch?
 
-CLEO DIAGNOSTICS LTD · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+CLEO DIAGNOSTICS LTD · Helix data · Snapshot 19 December 2026
 
 Read the validation results against the intended patient population and then check the submission status. Performance in a selected group may differ from performance in routine referrals.
 

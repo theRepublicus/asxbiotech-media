@@ -6,7 +6,9 @@ Canonical source: https://asxbiotech.com.au/company-research/pme/
 
 ## PME · How much of a Visage contract reaches annual revenue?
 
-Pro Medicus · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Pro Medicus · Helix data · Snapshot 19 December 2026
 
 Check the deployment timetable and minimum commitments for the Beth Israel Lahey agreement. Dividing the headline value by the contract term can misstate revenue during rollout.
 

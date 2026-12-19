@@ -6,7 +6,9 @@ Canonical source: https://asxbiotech.com.au/company-research/rce/
 
 ## RCE · What does a monitoring committee review mean for R327G?
 
-Recce Pharmaceuticals · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Recce Pharmaceuticals · Helix data · Snapshot 19 December 2026
 
 Check whether the committee recommends continuing, modifying or stopping the study. A recommendation to continue does not by itself establish that the gel is effective.
 

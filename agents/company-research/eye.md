@@ -6,7 +6,9 @@ Canonical source: https://asxbiotech.com.au/company-research/eye/
 
 ## EYE · How much of iTrack growth comes from outside China?
 
-Nova Eye Medical · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Nova Eye Medical · Helix data · Snapshot 19 December 2026
 
 Reconcile the geographic scope and currency of guidance with reported sales. A change in Chinese orders can move the group total even if other markets meet their targets.
 

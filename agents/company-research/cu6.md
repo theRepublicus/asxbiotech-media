@@ -6,7 +6,9 @@ Canonical source: https://asxbiotech.com.au/company-research/cu6/
 
 ## CU6 · Which imaging study will answer the next question?
 
-Clarity Pharmaceuticals · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Clarity Pharmaceuticals · Helix data · Snapshot 19 December 2026
 
 Track CLARIFY follow-up separately from AMPLIFY recruitment. A final visit closes a data collection window for one study and says little about how quickly the other is progressing.
 

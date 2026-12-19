@@ -6,7 +6,9 @@ Canonical source: https://asxbiotech.com.au/company-research/avh/
 
 ## AVH · How repeatable is RECELL cash generation?
 
-AVITA Medical · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+AVITA Medical · Helix data · Snapshot 19 December 2026
 
 Check whether customer receipts cover operating payments across successive quarters. A single quarter can reach breakeven through earlier collections or deferred payments.
 

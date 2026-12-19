@@ -6,7 +6,9 @@ Canonical source: https://asxbiotech.com.au/company-research/imr/
 
 ## IMR · What remains after the final VISABL-AFL submission module?
 
-Imricor Medical Systems · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Imricor Medical Systems · Helix data · Snapshot 19 December 2026
 
 Track whether the regulator accepts the filing for review and requests further evidence. A complete submission and a decision allowing commercial use occur at different stages.
 

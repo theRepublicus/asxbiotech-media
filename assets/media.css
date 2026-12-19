@@ -645,3 +645,10 @@ header.expanded-nav {position:static}
   .directory-row .question {grid-column:1/-1}
 }
 @media print {.save-company,#watch-help,.directory-row.labels span:last-child{display:none}}
+
+.publisher-links {display:flex;flex-wrap:wrap;gap:4px 20px;margin:0 0 16px;padding:12px 0;border-block:1px solid var(--line);background:transparent;color:var(--ink);font-size:14px}
+.publisher-links a {padding:4px 0;display:inline-flex;align-items:center;min-height:36px}
+.reading .byline {font-size:15px;margin:8px 0;color:var(--ink2)}
+.standards p a {color:var(--acc);font:inherit;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:740px){.publisher-links a{min-height:44px}}
+@media print {.publisher-links{display:none}}

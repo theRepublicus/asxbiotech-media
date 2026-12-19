@@ -6,7 +6,9 @@ Canonical source: https://asxbiotech.com.au/company-research/mvp/
 
 ## MVP · Where can a new chief executive change Penthrox economics?
 
-Medical Developments International · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Medical Developments International · Helix data · Snapshot 19 December 2026
 
 Compare the volume sold through distributors with the cash retained after production and selling costs. A management appointment alone leaves the commercial trajectory unchanged.
 

@@ -6,7 +6,9 @@ Canonical source: https://asxbiotech.com.au/company-research/agn/
 
 ## AGN · What would resolve the US hold on Xaranetide?
 
-ARGENICA THERAPEUTICS LIMITED · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+ARGENICA THERAPEUTICS LIMITED · Helix data · Snapshot 19 December 2026
 
 A request for an FDA meeting establishes a route to discuss the hold. Look for the agency’s written requirements and subsequent confirmation that recruitment may resume.
 

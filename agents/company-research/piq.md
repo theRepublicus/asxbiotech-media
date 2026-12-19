@@ -6,7 +6,9 @@ Canonical source: https://asxbiotech.com.au/company-research/piq/
 
 ## PIQ · Will the PromarkerEndo launch translate into paid tests?
 
-PROTEOMICS INTERNATIONAL LABORATORIES LTD · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+PROTEOMICS INTERNATIONAL LABORATORIES LTD · Helix data · Snapshot 19 December 2026
 
 Look for ordering clinicians, samples processed and the amount collected per test. A launch date establishes availability, while repeat ordering measures adoption.
 

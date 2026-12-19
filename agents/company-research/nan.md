@@ -6,7 +6,9 @@ Canonical source: https://asxbiotech.com.au/company-research/nan/
 
 ## NAN · How much can CORIS add to the trophon business?
 
-Nanosonics · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Nanosonics · Helix data · Snapshot 19 December 2026
 
 Track initial CORIS placements separately from repeat consumable orders. The existing trophon base can mask the pace at which a new product builds a recurring revenue stream.
 

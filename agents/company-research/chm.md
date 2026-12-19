@@ -6,7 +6,9 @@ Canonical source: https://asxbiotech.com.au/company-research/chm/
 
 ## CHM · What can follow-up add to the CDH17 results?
 
-CHIMERIC THERAPEUTICS LIMITED · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+CHIMERIC THERAPEUTICS LIMITED · Helix data · Snapshot 19 December 2026
 
 Check the number of participants still under observation and time since treatment. A response rate calculated from a smaller group can obscure what happened to the original cohort.
 

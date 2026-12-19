@@ -6,7 +6,9 @@ Canonical source: https://asxbiotech.com.au/company-research/pab/
 
 ## PAB · What should readers look for in the RLS-2202 readout?
 
-PATRYS LIMITED · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+PATRYS LIMITED · Helix data · Snapshot 19 December 2026
 
 Check safety and exposure across the reported groups before interpreting any early activity signal. A small Phase 1a study has limited power to establish clinical benefit.
 

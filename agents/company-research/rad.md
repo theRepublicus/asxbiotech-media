@@ -6,7 +6,9 @@ Canonical source: https://asxbiotech.com.au/company-research/rad/
 
 ## RAD · Which Radiopharm milestone moves the clinical timetable?
 
-RADIOPHARM THERANOSTICS LIMITED · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+RADIOPHARM THERANOSTICS LIMITED · Helix data · Snapshot 19 December 2026
 
 Distinguish RAD101 dosing from the RAD202 HEAT study. The programs are at different stages, so progress in one does not shorten the observation period for the other.
 

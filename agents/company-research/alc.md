@@ -6,7 +6,9 @@ Canonical source: https://asxbiotech.com.au/company-research/alc/
 
 ## ALC · How much of Miya Flow is live in hospitals?
 
-Alcidion Group · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Alcidion Group · Helix data · Snapshot 19 December 2026
 
 Count hospitals using the system in daily care and compare that number with contracted sites. A gap can push recurring service revenue into later periods even after an agreement is signed.
 

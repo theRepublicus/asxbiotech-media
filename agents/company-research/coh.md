@@ -6,7 +6,9 @@ Canonical source: https://asxbiotech.com.au/company-research/coh/
 
 ## COH · Is cochlear implant growth coming from new users or upgrades?
 
-Cochlear · Helix data · 19 December 2026
+By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+
+Cochlear · Helix data · Snapshot 19 December 2026
 
 Separate new implant volumes from processor replacements and service revenue. The two streams respond to different factors, including surgery capacity and the age of the installed base.
 
