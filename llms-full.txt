@@ -3736,9 +3736,9 @@ As of 20 Dec 2026 · Historical cash scenarios. The ranked comparison uses recon
 
 45 of 118 in quarterly comparison
 
-10 under 12 months, unflagged
+9 under 12 months, unflagged
 
-27 for review
+28 for review
 
 Methodology and review flags
 
@@ -3884,7 +3884,7 @@ Appendix 4C filed 30 Oct 2026 · Available funding $4.329m · [Model spending ch
 Disclosures to check
 18 Dec 2026 · [Voluntary Administration Update](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03180638)
 
-[OSS](https://asxbiotech.com.au/companies/oss/#funds) OCEAN SCIENCES LTD
+[OSS](https://asxbiotech.com.au/companies/oss/#funds) OCEAN SCIENCES LTD Check later filings
 
 $0.072m
 
@@ -3905,6 +3905,10 @@ Appendix 4C filed 30 Oct 2026 · Available funding $0.072m · [Model spending ch
 [30 Sep 2026](https://announcements.asx.com.au/asxpdf/20261030/pdf/076236lmvgmcf0.pdf) · Cash $0.072m · Outflow $0.177m
 
 [30 Jun 2026](https://announcements.asx.com.au/asxpdf/20260731/pdf/072984lflhs7vg.pdf) · Cash $0.253m · Outflow $0.468m
+Disclosures to check
+4 Nov 2026 · [Ocean Sciences secures commitments for $700,000 Placement](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03161914)
+
+2 Nov 2026 · [Trading Halt](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03160982)
 
 [IMU](https://asxbiotech.com.au/companies/imu/#funds) IMUGENE LIMITED
 
@@ -7303,7 +7307,7 @@ A$1,271.60m
 
 Volume
 
-4,882,748
+4,894,783
 
 Day range
 
@@ -7571,7 +7575,7 @@ A$664.00m
 
 Volume
 
-321,227
+325,982
 
 Day range
 
@@ -9407,7 +9411,7 @@ A$158.30m
 
 Volume
 
-73,372
+74,197
 
 Day range
 
@@ -9858,7 +9862,7 @@ A$6,485.30m
 
 Volume
 
-567,102
+597,000
 
 Day range
 
@@ -11624,7 +11628,7 @@ A$927.40m
 
 Volume
 
-204,931
+206,196
 
 Day range
 
@@ -12124,7 +12128,7 @@ A$336.40m
 
 Volume
 
-998,296
+1,026,232
 
 Day range
 
@@ -13020,7 +13024,7 @@ A$203.40m
 
 Volume
 
-28,856
+28,868
 
 Day range
 
@@ -13255,7 +13259,7 @@ A$24.90m
 
 Volume
 
-1,106,309
+1,245,383
 
 Day range
 
@@ -14572,7 +14576,7 @@ A$10,561.90m
 
 Volume
 
-428,300
+465,617
 
 Day range
 
@@ -15072,7 +15076,7 @@ A$94,316.90m
 
 Volume
 
-3,730,125
+3,884,988
 
 Day range
 
@@ -15559,7 +15563,7 @@ A$742.40m
 
 Volume
 
-2,447,171
+2,533,937
 
 Day range
 
@@ -18145,7 +18149,7 @@ Volume
 
 Day range
 
-$0.375 – $0.447
+$0.375 – $0.448
 
 52-week range
 
@@ -19515,7 +19519,7 @@ A$23,801.20m
 
 Volume
 
-445,038
+456,888
 
 Day range
 
@@ -24538,7 +24542,7 @@ A$2,251.20m
 
 Volume
 
-3,441,917
+3,781,774
 
 Day range
 
@@ -26346,7 +26350,7 @@ A$2,843.50m
 
 Volume
 
-328,690
+330,258
 
 Day range
 
@@ -27759,7 +27763,7 @@ Volume
 
 Day range
 
-$0.732 – $0.770
+$0.733 – $0.770
 
 52-week range
 
@@ -28488,6 +28492,20 @@ Price source
 
 [All filings](https://www.asx.com.au/markets/company/oss)
 
+4 Nov 2026 [Ocean Sciences secures commitments for $700,000 Placement](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03161914)
+
+2 Nov 2026 [Trading Halt](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03160982)
+
+30 Oct 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261030/pdf/076236lmvgmcf0.pdf)
+
+28 Oct 2026 [R&D PROGRAM TO TARGET RETIRED DATA CENTRE RECYCLING](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03158327)
+
+21 Oct 2026 [First commercial sale of Spinosum seaweed to China](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03155079)
+
+Earlier announcements
+
+20 Oct 2026 [Non-Binding MOU with Australia-Indonesia Centre](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03154501)
+
 31 Aug 2026 [Preliminary Final Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03133633)
 
 11 Aug 2026 [Notice of General Meeting, Proxy Form & Access Letter](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03124070)
@@ -28498,21 +28516,7 @@ Price source
 
 28 May 2026 [Strong seaweed trading results A$3.33M over first 12 months](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03098468)
 
-Earlier announcements
-
 7 May 2026 [Update to Quarterly Activities Report](https://announcements.asx.com.au/asxpdf/20260507/pdf/06zchbky25xnx7.pdf)
-
-7 May 2026 [Testing Agreement Executed for Project Giddy-Up](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03091535)
-
-6 May 2026 [Binding MoU to Progress Development of Makassar Coastal Site](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03090973)
-
-30 Apr 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260430/pdf/06z2kq52jdrpll.pdf)
-
-28 Apr 2026 [Trading Results Rebound as Seasonal Conditions Improve](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03086889)
-
-23 Apr 2026 [Development of Seaweed-based anti-aging supplement](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03085572)
-
-22 Apr 2026 [BPH Global Secures Coastal Site for Seaweed Cultivation](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03085101)
 
 ### What to watch
 
@@ -30120,7 +30124,7 @@ Volume
 
 Day range
 
-$0.852 – $0.875
+$0.853 – $0.875
 
 52-week range
 
@@ -30685,7 +30689,7 @@ A$1,639.60m
 
 Volume
 
-26,763,945
+32,994,246
 
 Day range
 
@@ -30981,7 +30985,7 @@ A$274.20m
 
 Volume
 
-73,115
+73,144
 
 Day range
 
@@ -31501,7 +31505,7 @@ A$99.40m
 
 Volume
 
-9,773
+59,884
 
 Day range
 
@@ -31941,7 +31945,7 @@ Volume
 
 Day range
 
-$0.069 – $0.071
+$0.070 – $0.071
 
 52-week range
 
@@ -32203,7 +32207,7 @@ A$51,360.30m
 
 Volume
 
-1,117,962
+1,137,524
 
 Day range
 
@@ -32436,7 +32440,7 @@ A$11,273.60m
 
 Volume
 
-3,500,811
+3,765,633
 
 Day range
 
@@ -32721,7 +32725,7 @@ Volume
 
 Day range
 
-$0.185 – $0.197
+$0.185 – $0.198
 
 52-week range
 
@@ -32745,7 +32749,7 @@ A$0.200
 
 Open
 
-A$0.192
+A$0.193
 
 Shares on issue
 
@@ -33414,7 +33418,7 @@ A$229.40m
 
 Volume
 
-1,136,463
+1,177,142
 
 Day range
 
@@ -33934,7 +33938,7 @@ A$4,612.70m
 
 Volume
 
-1,824,853
+1,841,575
 
 Day range
 
@@ -40988,6 +40992,12 @@ Up to 12 recent disclosures per company from the coverage feed.
 
 4 Nov 2026 · Clinical
 
+[OSS](https://asxbiotech.com.au/companies/oss/)
+
+### [Ocean Sciences secures commitments for $700,000 Placement](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03161914)
+
+4 Nov 2026 · Other
+
 [RAD](https://asxbiotech.com.au/companies/rad/)
 
 ### [RAD Alignment with US FDA for Development of RAD101](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03161787)
@@ -41065,6 +41075,12 @@ Up to 12 recent disclosures per company from the coverage feed.
 ### [Strongest U.S. Remplir Sales Month Since Launch](https://announcements.asx.com.au/asxpdf/20261102/pdf/0763vcp2zyh7z8.pdf)
 
 2 Nov 2026 · Guidance
+
+[OSS](https://asxbiotech.com.au/companies/oss/)
+
+### [Trading Halt](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03160982)
+
+2 Nov 2026 · Other
 
 [PIQ](https://asxbiotech.com.au/companies/piq/)
 
@@ -41201,6 +41217,12 @@ Up to 12 recent disclosures per company from the coverage feed.
 [OSL](https://asxbiotech.com.au/companies/osl/)
 
 ### [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760p4yct1xt44.pdf)
+
+30 Oct 2026 · Other
+
+[OSS](https://asxbiotech.com.au/companies/oss/)
+
+### [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261030/pdf/076236lmvgmcf0.pdf)
 
 30 Oct 2026 · Other
 
@@ -41459,6 +41481,12 @@ Up to 12 recent disclosures per company from the coverage feed.
 [NXN](https://asxbiotech.com.au/companies/nxn/)
 
 ### [Quarterly Report - Q1 FY27](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03158124)
+
+28 Oct 2026 · Other
+
+[OSS](https://asxbiotech.com.au/companies/oss/)
+
+### [R&D PROGRAM TO TARGET RETIRED DATA CENTRE RECYCLING](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03158327)
 
 28 Oct 2026 · Other
 
@@ -41828,6 +41856,12 @@ Up to 12 recent disclosures per company from the coverage feed.
 
 21 Oct 2026 · Other
 
+[OSS](https://asxbiotech.com.au/companies/oss/)
+
+### [First commercial sale of Spinosum seaweed to China](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03155079)
+
+21 Oct 2026 · Other
+
 [PIQ](https://asxbiotech.com.au/companies/piq/)
 
 ### [Proteomics International receives $2.0m in R&D tax incentive](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03155075)
@@ -41857,6 +41891,12 @@ Up to 12 recent disclosures per company from the coverage feed.
 ### [EBR Submits TGA ARTG Application for WiSE System](https://announcements.asx.com.au/asxpdf/20261020/pdf/075jd4gcpn73kw.pdf)
 
 20 Oct 2026 · Regulatory
+
+[OSS](https://asxbiotech.com.au/companies/oss/)
+
+### [Non-Binding MOU with Australia-Indonesia Centre](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03154501)
+
+20 Oct 2026 · Other
 
 [PER](https://asxbiotech.com.au/companies/per/)
 
@@ -46142,12 +46182,6 @@ Up to 12 recent disclosures per company from the coverage feed.
 
 7 May 2026 · Other
 
-[OSS](https://asxbiotech.com.au/companies/oss/)
-
-### [Testing Agreement Executed for Project Giddy-Up](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03091535)
-
-7 May 2026 · Other
-
 [PYC](https://asxbiotech.com.au/companies/pyc/)
 
 ### [PKD - Initiation of Multiple Dose Clinical Trial](https://announcements.asx.com.au/asxpdf/20260507/pdf/06zbl2gx1fp0dt.pdf)
@@ -46169,12 +46203,6 @@ Up to 12 recent disclosures per company from the coverage feed.
 [LGP](https://asxbiotech.com.au/companies/lgp/)
 
 ### [Investor webinar invitation - March 2026 Quarterly & 4C](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03090994)
-
-6 May 2026 · Other
-
-[OSS](https://asxbiotech.com.au/companies/oss/)
-
-### [Binding MoU to Progress Development of Makassar Coastal Site](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03090973)
 
 6 May 2026 · Other
 
@@ -46303,12 +46331,6 @@ Up to 12 recent disclosures per company from the coverage feed.
 ### [First Sales of Remplir Achieved in US$75m Canadian Market](https://announcements.asx.com.au/asxpdf/20260430/pdf/06z1h8mtt0ql5z.pdf)
 
 30 Apr 2026 · Guidance
-
-[OSS](https://asxbiotech.com.au/companies/oss/)
-
-### [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260430/pdf/06z2kq52jdrpll.pdf)
-
-30 Apr 2026 · Other
 
 [PER](https://asxbiotech.com.au/companies/per/)
 
@@ -46442,12 +46464,6 @@ Up to 12 recent disclosures per company from the coverage feed.
 
 28 Apr 2026 · Clinical
 
-[OSS](https://asxbiotech.com.au/companies/oss/)
-
-### [Trading Results Rebound as Seasonal Conditions Improve](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03086889)
-
-28 Apr 2026 · Other
-
 [PYC](https://asxbiotech.com.au/companies/pyc/)
 
 ### [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260428/pdf/06yxn87l39kknx.pdf)
@@ -46514,12 +46530,6 @@ Up to 12 recent disclosures per company from the coverage feed.
 
 23 Apr 2026 · Other
 
-[OSS](https://asxbiotech.com.au/companies/oss/)
-
-### [Development of Seaweed-based anti-aging supplement](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03085572)
-
-23 Apr 2026 · Other
-
 [TTX](https://asxbiotech.com.au/companies/ttx/)
 
 ### [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260423/pdf/06ys7ffgb967tk.pdf)
@@ -46531,12 +46541,6 @@ Up to 12 recent disclosures per company from the coverage feed.
 ### [Trading update and reduction to FY26 earnings guidance](https://announcements.asx.com.au/asxpdf/20260422/pdf/06yqjm0ttfryc1.pdf)
 
 22 Apr 2026 · Guidance
-
-[OSS](https://asxbiotech.com.au/companies/oss/)
-
-### [BPH Global Secures Coastal Site for Seaweed Cultivation](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03085101)
-
-22 Apr 2026 · Other
 
 [ACL](https://asxbiotech.com.au/companies/acl/)
 

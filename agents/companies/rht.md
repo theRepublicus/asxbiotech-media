@@ -18,7 +18,7 @@ Volume
 
 Day range
 
-$0.069 – $0.071
+$0.070 – $0.071
 
 52-week range
 

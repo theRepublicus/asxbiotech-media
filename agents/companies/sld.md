@@ -18,7 +18,7 @@ Volume
 
 Day range
 
-$0.185 – $0.197
+$0.185 – $0.198
 
 52-week range
 
@@ -42,7 +42,7 @@ A$0.200
 
 Open
 
-A$0.192
+A$0.193
 
 Shares on issue
 
