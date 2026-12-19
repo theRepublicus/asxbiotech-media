@@ -4,7 +4,7 @@ Canonical source: https://asxbiotech.com.au/company-research/per/
 
 [Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
-## PER · What can the Stanford study tell us about HMBD-002?
+## PER · What can the Stanford study tell us about HMBD-002 ?
 
 PERCHERON THERAPEUTICS LIMITED · Helix data · 19 December 2026
 

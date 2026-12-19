@@ -4,7 +4,7 @@ Canonical source: https://asxbiotech.com.au/company-research/cyv/
 
 [Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
-## CYV · What evidence would justify further spending on CYV-101?
+## CYV · What evidence would justify further spending on CYV-101 ?
 
 CERYVYN THERAPEUTICS LIMITED · Helix data · 19 December 2026
 

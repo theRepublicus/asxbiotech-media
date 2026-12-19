@@ -407,3 +407,64 @@ footer {margin-top:32px;border-top:1px solid var(--line)}
 .basket-top{padding:12px}
 .basket-top svg{font-size:20px}
 }
+
+
+/* Publication typography. Keep data tables, controls and the masthead compact. */
+main h1:where(:not(.profile-head h1, .lead h1, .reading h1)) {
+  font: 650 clamp(1.875rem, 3vw, 2.5rem)/1.12 var(--serif);
+  letter-spacing: -.018em;
+  text-wrap: balance;
+  margin-bottom: 1.25rem;
+}
+.stack .head {flex-wrap: wrap}
+.resources h2 {border-top: 3px solid var(--ink); border-bottom: 1px solid var(--line); padding-block: 12px}
+.stack:has(> .article-row) {border: 0; border-radius: 0; border-top: 3px solid var(--ink)}
+.stack:has(> .article-row) > .head {padding-inline: 0}
+.stack > .article-row {margin-inline: 0}
+.front .lead, .front .stack {min-width: 0; overflow-wrap: anywhere}
+main a:focus-visible {outline: 2px solid var(--acc); outline-offset: 2px}
+
+.front .lead {
+  padding: 14px 0 0;
+  border-radius: 0;
+  border-top: 3px solid var(--ink);
+  background: var(--card);
+  color: var(--ink);
+  min-height: 0;
+  justify-content: flex-start;
+}
+.front .lead::after {
+  content: "";
+  width: 100%;
+  flex: 1 0 126px;
+  margin-top: 16px;
+  background: url(cells.jpg) center 40% / cover;
+}
+.front .lead div > span {color: var(--acc); font: 700 .8125rem/1.4 var(--font); letter-spacing: .045em}
+.front .lead p {color: var(--mut); margin: 0}
+.front .lead h1, .reading h1 {
+  font: 650 clamp(1.875rem, 3.3vw, 2.75rem)/1.08 var(--serif);
+  letter-spacing: -.018em;
+  text-wrap: balance;
+  margin: 10px 0 14px;
+}
+.reading h1 {font-size: clamp(2rem, 4vw, 3rem); margin: 16px 0}
+.front .head {border-top: 3px solid var(--ink); border-bottom: 1px solid var(--line); padding: 12px 0}
+:is(.stack .head, .resources, .sector-view) h2, .reading h2 {font: 700 1.25rem/1.2 var(--font); letter-spacing: -.02em}
+.reading h2 {font-size: 1.375rem}
+:is(#latest-announcements .brief, .stack .row.article-row, .stack.news .row > a) > b {
+  font: 600 1.3125rem/1.17 var(--serif);
+  letter-spacing: -.01em;
+}
+.front .meta, .reading .meta, .reading small a {font-size: .8125rem}
+.reading {border: 0; border-top: 3px solid var(--ink); padding-block: 24px}
+.front .lead:is(:hover,:focus-visible) h1, .brief:is(:hover,:focus-visible) b {text-decoration: underline; text-decoration-thickness: .06em}
+@media (max-width: 580px) {
+  .front .lead::after {flex-basis: 90px}
+  :is(.stack .head, .resources, .sector-view) h2 {font-size: 1.125rem}
+  :is(#latest-announcements .brief, .stack .row.article-row, .stack.news .row > a) > b {font-size: 1.1875rem}
+  .reading p.intro {font-size: 1.25rem; margin-top: 18px}
+  .reading p {font-size: 1.125rem}
+}
+.trial-id {white-space: nowrap}
+.front .lead h1 .trial-id {font: inherit; color: inherit; letter-spacing: inherit; text-transform: none}
