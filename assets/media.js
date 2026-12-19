@@ -248,3 +248,15 @@ if (research) {
     updateRanks()
   }
 }
+
+const sectorSearch = document.getElementById('sector-search')
+if (sectorSearch) {
+  const records = [...document.querySelectorAll('.sector-event')]
+  function filterDisclosures() {
+    const term = sectorSearch.value.toLowerCase().trim()
+    for (const row of records) row.hidden = !row.textContent.toLowerCase().includes(term)
+    document.getElementById('sector-count').textContent = records.filter(row => !row.hidden).length + ' of ' + records.length + ' filings'
+  }
+  sectorSearch.addEventListener('input', filterDisclosures)
+  filterDisclosures()
+}

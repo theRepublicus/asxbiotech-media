@@ -8,10 +8,26 @@
     "description": "Follow Australian biotech announcements, upcoming trial milestones and sector analysis alongside ASX market data."
   },
   {
+    "title": "ASXBiotech 30 Index",
+    "url": "https://asxbiotech.com.au/biotech-index/",
+    "markdown": "https://asxbiotech.com.au/agents/biotech-index.md",
+    "sha256": "9fe27e6c244046e9f50756bb5a991f8eda9eabb5a4163f61268090cae161f31e",
+    "kind": "page",
+    "description": "Track 30 ASX-listed biotech and healthcare companies with shared closing prices, constituent moves and contributions."
+  },
+  {
+    "title": "ASX biotech capital raises",
+    "url": "https://asxbiotech.com.au/capital-raises/",
+    "markdown": "https://asxbiotech.com.au/agents/capital-raises.md",
+    "sha256": "ae7cd679493b7190e30a29ecdfe7b745c3c941903e6f093f2932eb9aee4e3e10",
+    "kind": "page",
+    "description": "Selected offers in Australian dollars before costs. Status reflects the filing date. Commitments may change before settlement."
+  },
+  {
     "title": "ASX biotech cash runway tracker | Quarterly cash burn",
     "url": "https://asxbiotech.com.au/cash-runway/",
     "markdown": "https://asxbiotech.com.au/agents/cash-runway.md",
-    "sha256": "be8be861d5e9fbcfb4b4598fbf51bc99afb1c1d0b65504deea7eb29b0ae4db7c",
+    "sha256": "89631c96d5fcfaf9401dc227316d7d265be27a8585a8d01bf40e1513e0e26f2e",
     "kind": "page",
     "description": "Compare ASX biotech cash balances, operating outflows and estimated months of cash. Screen for under 12 months and verify each Appendix 4C."
   },
@@ -19,9 +35,17 @@
     "title": "ASX biotech clinical calendar",
     "url": "https://asxbiotech.com.au/clinical-calendar/",
     "markdown": "https://asxbiotech.com.au/agents/clinical-calendar.md",
-    "sha256": "e5712a473af5ffba5bf738c7379ccc18c61772f87bdd1fea736ec663a25c8f94",
+    "sha256": "34680dcaa57ce43a39a5037f1d6fe4eec05f0fbae1be21731cae6cad4ba680c2",
     "kind": "page",
     "description": "Find upcoming trial milestones by company and closing month. Clinical and regulatory targets may change. The filter groups windows by closing month. Early and mid-year estimates use April and August for sorting."
+  },
+  {
+    "title": "ASX biotech clinical trial results",
+    "url": "https://asxbiotech.com.au/clinical-trial-results/",
+    "markdown": "https://asxbiotech.com.au/agents/clinical-trial-results.md",
+    "sha256": "f3245f514a328db519d761b08977a18120228426137565a36e8fb94e05cd940d",
+    "kind": "page",
+    "description": "Selected issuer reports, with the measured outcome and limits of each comparison. Study designs differ across companies."
   },
   {
     "title": "ASX biotech companies",
@@ -2427,7 +2451,7 @@
     "title": "ASX biotech share prices",
     "url": "https://asxbiotech.com.au/market-data/",
     "markdown": "https://asxbiotech.com.au/agents/market-data.md",
-    "sha256": "5ea5fa9502bc389dc372bba352bd19d902e74ad6e80f354d184c6f16fa3e42c1",
+    "sha256": "e06200cc7120782a6415d3f75b3c8061cc8a61312c810e39225a958f98d91bd6",
     "kind": "page",
     "description": "Compare dated share prices, daily moves and market capitalisation for ASX biotech companies."
   },
@@ -2483,7 +2507,7 @@
     "title": "ASX biotech research",
     "url": "https://asxbiotech.com.au/tools/",
     "markdown": "https://asxbiotech.com.au/agents/tools.md",
-    "sha256": "841863c258a9800cb0e0b1a44062657944ac34fb75e98c2d232a4e0afba30213",
+    "sha256": "e37b613748b142f9aacc221c01653bee65c872ec6a4cb6043a860e811c4d9ae7",
     "kind": "page",
     "description": "Explore the clinical calendar, cash runway, share inflation and historical biotech deals."
   }

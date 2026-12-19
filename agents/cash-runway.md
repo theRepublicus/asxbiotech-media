@@ -7,6 +7,7 @@ Canonical source: https://asxbiotech.com.au/cash-runway/
 ## Cash runway
 
 Quarterly report checks are scheduled on weekdays. Runway changes when a new report qualifies or an older one expires. [Update schedule](https://asxbiotech.com.au/tools/#updates)
+[Capital raises →](https://asxbiotech.com.au/capital-raises/)
 
 As of 19 Dec 2026 · Historical cash scenarios. The ranked comparison uses reconciled AUD quarterly reports only.
 

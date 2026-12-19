@@ -12,12 +12,12 @@ These are planned checks. Delays and reviews can leave older figures in place. C
 
 ### Prices and funding
 
-[Market data Daily review target →](https://asxbiotech.com.au/market-data/) [Cash runway tracker Weekday checks →](https://asxbiotech.com.au/cash-runway/) [Share inflation rankings Weekday checks →](https://asxbiotech.com.au/share-inflation/)
+[ASXBiotech 30 Index Daily review target →](https://asxbiotech.com.au/biotech-index/) [Market data Daily review target →](https://asxbiotech.com.au/market-data/) [Cash runway tracker Weekday checks →](https://asxbiotech.com.au/cash-runway/) [Share inflation rankings Weekday checks →](https://asxbiotech.com.au/share-inflation/)
 
 ### Disclosures
 
-[Filing search Five scans per weekday →](https://asxbiotech.com.au/filings/) [Clinical calendar Five scans per weekday →](https://asxbiotech.com.au/clinical-calendar/) [Management guidance Five scans per weekday →](https://asxbiotech.com.au/guidance-tracker/)
+[Filing search Five scans per weekday →](https://asxbiotech.com.au/filings/) [Clinical calendar Five scans per weekday →](https://asxbiotech.com.au/clinical-calendar/) [Clinical trial results After review →](https://asxbiotech.com.au/clinical-trial-results/) [Management guidance Five scans per weekday →](https://asxbiotech.com.au/guidance-tracker/)
 
 ### Investment research
 
-[Company directory Every six hours →](https://asxbiotech.com.au/companies/) [Investor theses Sunday review target →](https://asxbiotech.com.au/investor-theses/) [Historical M&A tracker Periodic review →](https://asxbiotech.com.au/ma-tracker/)
+[Company directory Every six hours →](https://asxbiotech.com.au/companies/) [Investor theses Sunday review target →](https://asxbiotech.com.au/investor-theses/) [Capital raises After review →](https://asxbiotech.com.au/capital-raises/) [Historical M&A tracker Periodic review →](https://asxbiotech.com.au/ma-tracker/)
