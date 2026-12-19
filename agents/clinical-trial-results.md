@@ -8,6 +8,8 @@ Selected readouts are added after review. Later analyses may revise these findin
 
 Selected issuer reports, with the measured outcome and limits of each comparison. Study designs differ across companies. [Upcoming clinical milestones →](https://asxbiotech.com.au/clinical-calendar/)
 
+92 disclosures from 44 companies. We screened 118 companies for the five years from 19 Dec 2021 to 18 Dec 2026. Selected filings only. A missing entry does not rule out an event.
+
 [CUV](https://asxbiotech.com.au/companies/cuv/) Clinuvel
 16 Dec 2026 [ASX PDF · p. 1](https://announcements.asx.com.au/asxpdf/20261216/pdf/077x0bypw0fgvv.pdf)
 
@@ -590,3 +592,432 @@ Avicursen · Phase IIb
 The study missed its primary endpoint comparing upper limb performance at week 25 with placebo.
 
 Limit · The result applies to the prespecified PUL 2.0 assessment.
+
+[NUZ](https://asxbiotech.com.au/companies/nuz/) Neurizon Therapeutics
+16 Dec 2024 [ASX PDF · p. 1](https://announcements.asx.com.au/asxpdf/20241216/pdf/06cp96987n0mt3.pdf)
+
+NUZ-001 extension
+
+#### ALS survival
+
+The eight-month interim analysis reported a death hazard ratio of 0.219 against matched untreated controls.
+
+Limit · The open-label extension used external controls. Matching cannot eliminate selection bias.
+
+[SNT](https://asxbiotech.com.au/companies/snt/) SYNTARA LIMITED
+10 Dec 2024 [ASX PDF · p. 1](https://announcements.asx.com.au/asxpdf/20241210/pdf/06cgsbvwm2m9v3.pdf)
+
+SNT-5505 phase 2
+
+#### Myelofibrosis symptoms
+
+At 12 weeks, 46% of evaluable patients achieved at least a 50% reduction in total symptom score.
+
+Limit · Interim combination data cannot isolate the effect of SNT-5505.
+
+[CYP](https://asxbiotech.com.au/companies/cyp/) CYNATA THERAPEUTICS LIMITED
+5 Dec 2024 [ASX PDF · p. 1](https://announcements.asx.com.au/asxpdf/20241205/pdf/06c95nbyq7qlsk.pdf)
+
+CYP-006TK diabetic foot ulcers
+
+#### Treatment discontinuations
+
+Cynata reported no withdrawals due to adverse events.
+
+Limit · Safety follow-up from the same programme should not be counted as a second efficacy trial.
+
+[IMM](https://asxbiotech.com.au/companies/imm/) Immutep
+14 Nov 2024 [ASX PDF · p. 1](https://announcements.asx.com.au/asxpdf/20241114/pdf/06bcrr3kggwhly.pdf)
+
+Efti combination phase 2
+
+#### Soft tissue sarcoma pathology
+
+Tumour hyalinisation was more than three times the historical comparison with efti, pembrolizumab and radiotherapy.
+
+Limit · This tissue measure cannot establish a survival gain.
+
+[EMV](https://asxbiotech.com.au/companies/emv/) EMVision Medical Devices
+12 Nov 2024 [ASX PDF · p. 1](https://announcements.asx.com.au/asxpdf/20241112/pdf/06b8xv6l115jq9.pdf)
+
+EMView diagnostic study
+
+#### Haemorrhage detection
+
+On unseen data the algorithm achieved 92% sensitivity and 85% specificity for haemorrhage.
+
+Limit · The study enrolled 307 participants, including 277 with suspected acute stroke. Performance may differ in other settings.
+
+[ACW](https://asxbiotech.com.au/companies/acw/) Actinogen Medical
+12 Aug 2024 [ASX PDF · p. 1](https://announcements.asx.com.au/asxpdf/20240812/pdf/066j2h2hy4yks3.pdf)
+
+XanaCIDD phase 2a
+
+#### Attention composite
+
+Xanamem missed the primary cognition endpoint in the depression trial.
+
+Limit · Improvement on the secondary depression scale does not establish a cognitive benefit.
+
+[NEU](https://asxbiotech.com.au/companies/neu/) Neuren Pharmaceuticals
+9 Aug 2024 [ASX PDF · p. 1](https://announcements.asx.com.au/asxpdf/20240809/pdf/066gd3hmzlyp3z.pdf)
+
+NNZ-2591 phase 2
+
+#### Angelman syndrome
+
+Clinician and caregiver global assessments improved significantly from baseline.
+
+Limit · The measures were specific to Angelman syndrome.
+
+[ATH](https://asxbiotech.com.au/companies/ath/) Alterity Therapeutics
+17 Jul 2024 [ASX PDF · p. 1](https://announcements.asx.com.au/asxpdf/20240717/pdf/065nsfnhj8k27w.pdf)
+
+ATH434-202 phase 2
+
+#### Daily living in multiple system atrophy
+
+43% improved on the UMSARS activities of daily living scale.
+
+Limit · Interim data. Improvement from baseline alone cannot establish a treatment effect.
+
+[IMM](https://asxbiotech.com.au/companies/imm/) Immutep
+12 Jul 2024 [ASX PDF · p. 1](https://announcements.asx.com.au/asxpdf/20240712/pdf/065j308gdsht9p.pdf)
+
+Efti plus pembrolizumab
+
+#### PD-L1 negative head and neck cancer
+
+11 of 31 evaluable patients responded (35.5%) by RECIST 1.1.
+
+Limit · The response rate covers the evaluable first-line subgroup.
+
+[IMM](https://asxbiotech.com.au/companies/imm/) Immutep
+27 Jun 2024 [ASX PDF · p. 1](https://announcements.asx.com.au/asxpdf/20240627/pdf/064zdjcd474hg3.pdf)
+
+TACTI-003 phase 2b
+
+#### First-line head and neck cancer response
+
+Response rates in the high PD-L1 subgroup were 31% with combination therapy and 18.5% with pembrolizumab alone.
+
+Limit · This subgroup comparison does not establish an overall survival benefit.
+
+[NEU](https://asxbiotech.com.au/companies/neu/) Neuren Pharmaceuticals
+27 May 2024 [ASX PDF · p. 1](https://announcements.asx.com.au/asxpdf/20240527/pdf/063ysycd36ykzt.pdf)
+
+NNZ-2591 phase 2
+
+#### Pitt Hopkins syndrome
+
+All four syndrome-specific measures showed statistically significant improvement from baseline.
+
+Limit · Long-term persistence of the changes remained uncertain.
+
+[BIT](https://asxbiotech.com.au/companies/bit/) BIOTRON LIMITED
+5 Apr 2024 [ASX PDF · p. 1](https://announcements.asx.com.au/asxpdf/20240405/pdf/0626mpp3my6tft.pdf)
+
+BIT225-010 phase 2
+
+#### HIV treatment safety
+
+Biotron reported no serious adverse events attributed to BIT225.
+
+Limit · Preliminary safety findings cannot establish long-term viral control.
+
+[CYP](https://asxbiotech.com.au/companies/cyp/) CYNATA THERAPEUTICS LIMITED
+26 Feb 2024 [ASX PDF · p. 1](https://announcements.asx.com.au/asxpdf/20240226/pdf/060sx2rn3q3yfh.pdf)
+
+CYP-006TK phase 1
+
+#### Diabetic foot ulcer area
+
+At week 10, median wound area fell 87.6% with the dressing and 51.1% in controls.
+
+Limit · Initial analysis of eight patients per group. Area reduction differs from complete healing.
+
+[CSL](https://asxbiotech.com.au/companies/csl/) CSL Limited
+12 Feb 2024 [ASX PDF · p. 1](https://announcements.asx.com.au/asxpdf/20240212/pdf/060908q5sfbc9y.pdf)
+
+AEGIS-II phase 3
+
+#### Major cardiovascular events at 90 days
+
+CSL112 missed the primary efficacy endpoint after acute myocardial infarction.
+
+Limit · The finding applies to the prespecified 90-day comparison.
+
+[PAR](https://asxbiotech.com.au/companies/par/) PARADIGM BIOPHARMACEUTICALS LIMITED
+9 Feb 2024 [ASX PDF · p. 1](https://announcements.asx.com.au/asxpdf/20240209/pdf/0607drjms16pf2.pdf)
+
+iPPS phase 2
+
+#### MPS VI safety
+
+Once-weekly treatment met the primary safety endpoint over 24 weeks in participants aged five or older.
+
+Limit · The primary outcome concerned tolerability.
+
+[RCE](https://asxbiotech.com.au/companies/rce/) Recce Pharmaceuticals
+18 Jan 2024 [ASX PDF · p. 1](https://announcements.asx.com.au/asxpdf/20240118/pdf/05zjnnyjb1v8hk.pdf)
+
+R327 phase 1/2
+
+#### Diabetic foot infection
+
+Recce reported meeting all primary endpoints for topical R327.
+
+Limit · Early findings preceded site expansion.
+
+[NEU](https://asxbiotech.com.au/companies/neu/) Neuren Pharmaceuticals
+18 Dec 2023 [ASX PDF · p. 1](https://announcements.asx.com.au/asxpdf/20231218/pdf/05ynsltjgwkzz2.pdf)
+
+NNZ-2591 phase 2
+
+#### Phelan-McDermid syndrome
+
+Clinicians and caregivers reported improvement across several measures.
+
+Limit · Changes from baseline do not establish benefit over placebo.
+
+[PTX](https://asxbiotech.com.au/companies/ptx/) Prescient Therapeutics
+11 Dec 2023 [ASX PDF · p. 1](https://announcements.asx.com.au/asxpdf/20231211/pdf/05ydqr6tt7z49f.pdf)
+
+PTX-100 phase 1b
+
+#### Safety and drug exposure
+
+Prescient reported meeting safety, pharmacokinetic and pharmacodynamic endpoints in a 25-person study.
+
+Limit · Only 19 participants had relapsed or refractory T-cell lymphoma.
+
+[RAC](https://asxbiotech.com.au/companies/rac/) Racura Oncology
+6 Nov 2023 [ASX PDF · p. 1](https://announcements.asx.com.au/asxpdf/20231106/pdf/05x148chkqrfgt.pdf)
+
+Bisantrene combination phase 2
+
+#### Acute myeloid leukaemia response
+
+Six of 15 evaluable patients responded to bisantrene with fludarabine and clofarabine.
+
+Limit · The small combination study cannot isolate the contribution of bisantrene.
+
+[ATX](https://asxbiotech.com.au/companies/atx/) Amplia Therapeutics
+30 Oct 2023 [ASX PDF · p. 1](https://announcements.asx.com.au/asxpdf/20231030/pdf/05wnl2vsf11s6h.pdf)
+
+ACCENT phase 1b
+
+#### Pancreatic cancer dose selection
+
+Investigators identified a tolerated dose of narmafotinib with chemotherapy for phase 2a.
+
+Limit · Dose selection cannot establish survival benefit.
+
+[IMM](https://asxbiotech.com.au/companies/imm/) Immutep
+23 Oct 2023 [ASX PDF · p. 1](https://announcements.asx.com.au/asxpdf/20231023/pdf/05wbs9yln63l4x.pdf)
+
+Efti plus pembrolizumab
+
+#### First-line metastatic lung cancer survival
+
+Median overall survival reached 35.5 months for patients with PD-L1 tumour proportion scores above 1%.
+
+Limit · The estimate applies to a selected subgroup.
+
+[FRE](https://asxbiotech.com.au/companies/fre/) Firebrick Pharma
+13 Sep 2023 [ASX PDF · p. 1](https://announcements.asx.com.au/asxpdf/20230913/pdf/05ttqq62864zkl.pdf)
+
+Nasodine phase 3
+
+#### Overall cold severity
+
+Nasodine missed the primary global severity score endpoint.
+
+Limit · The comparison assessed symptom severity in the common cold.
+
+[IMM](https://asxbiotech.com.au/companies/imm/) Immutep
+5 Jun 2023 [ASX PDF · p. 1](https://announcements.asx.com.au/asxpdf/20230605/pdf/05qbwctqp8tb6q.pdf)
+
+Efti plus pembrolizumab
+
+#### Second-line head and neck cancer survival
+
+Median overall survival was 12.6 months and 52% were alive at 12 months.
+
+Limit · The study population had already received prior treatment.
+
+[EBR](https://asxbiotech.com.au/companies/ebr/) EBR Systems
+22 May 2023 [ASX PDF · p. 1](https://announcements.asx.com.au/asxpdf/20230522/pdf/05px1mjpcvpvrq.pdf)
+
+SOLVE-CRT pivotal study
+
+#### Cardiac resynchronisation
+
+EBR reported meeting both primary efficacy and safety endpoints.
+
+Limit · The comparisons used performance goals.
+
+[CYP](https://asxbiotech.com.au/companies/cyp/) CYNATA THERAPEUTICS LIMITED
+22 May 2023 [ASX PDF · p. 1](https://announcements.asx.com.au/asxpdf/20230522/pdf/05pxgb6qjsj79x.pdf)
+
+CYP-001 phase 1
+
+#### Two-year survival after steroid-resistant acute graft-versus-host disease
+
+Nine of 15 participants were alive at two years.
+
+Limit · Historical comparisons cannot isolate a treatment effect.
+
+[AVR](https://asxbiotech.com.au/companies/avr/) Anteris Technologies
+16 Jan 2023 [ASX PDF · p. 1](https://announcements.asx.com.au/asxpdf/20230116/pdf/45kpfpnqpkylf8.pdf)
+
+DurAVR first-in-human study
+
+#### Aortic valve performance
+
+Anteris reported that valve performance met all study targets through 12 months.
+
+Limit · Longer-term durability remained uncertain.
+
+[CU6](https://asxbiotech.com.au/companies/cu6/) Clarity Pharmaceuticals
+14 Dec 2022 [ASX PDF · p. 1](https://announcements.asx.com.au/asxpdf/20221214/pdf/45jskw0gj9g1z7.pdf)
+
+PROPELLER phase 1
+
+#### Prostate cancer imaging
+
+Clarity reported meeting all primary and secondary objectives for copper-64 SAR-bisPSMA in 30 participants.
+
+Limit · The non-randomised study assessed imaging before surgery.
+
+[MSB](https://asxbiotech.com.au/companies/msb/) Mesoblast
+23 Nov 2022 [ASX PDF · p. 1](https://announcements.asx.com.au/asxpdf/20221123/pdf/45hxl0bn3rmz48.pdf)
+
+MSB-GVHD001 phase 3
+
+#### Paediatric graft-versus-host disease survival
+
+Two-year overall survival was 51% in children treated with remestemcel-L.
+
+Limit · Published comparison cohorts included different patient populations.
+
+[AVH](https://asxbiotech.com.au/companies/avh/) AVITA Medical
+10 Nov 2022 [ASX PDF · p. 1](https://announcements.asx.com.au/asxpdf/20221110/pdf/45hg3qd9y08y13.pdf)
+
+RECELL soft tissue repair
+
+#### Co-primary endpoints
+
+AVITA reported meeting both endpoints in its updated pivotal analysis.
+
+Limit · This was a reanalysis of the trial, not a separate patient cohort.
+
+[TLX](https://asxbiotech.com.au/companies/tlx/) Telix Pharmaceuticals
+7 Nov 2022 [ASX PDF · p. 1](https://announcements.asx.com.au/asxpdf/20221107/pdf/45h9559xxh5gqt.pdf)
+
+ZIRCON phase 3
+
+#### Kidney cancer imaging
+
+The study reported 86% sensitivity and 87% specificity, meeting both co-primary endpoints.
+
+Limit · Diagnostic accuracy does not measure treatment outcomes.
+
+[BOT](https://asxbiotech.com.au/companies/bot/) Botanix Pharmaceuticals
+13 Oct 2022 [ASX PDF · p. 1](https://announcements.asx.com.au/asxpdf/20221013/pdf/45g7d4r8m96xqc.pdf)
+
+BTX 1702 phase 1b/2
+
+#### Rosacea lesion count
+
+The 10% dose significantly reduced inflammatory lesions compared with vehicle.
+
+Limit · This comparison is specific to the 10% dose.
+
+[PAR](https://asxbiotech.com.au/companies/par/) PARADIGM BIOPHARMACEUTICALS LIMITED
+4 Oct 2022 [ASX PDF · p. 1](https://announcements.asx.com.au/asxpdf/20221004/pdf/45fvrz8tg5r7kx.pdf)
+
+PARA_OA_008 phase 2
+
+#### Osteoarthritis biomarkers
+
+Paradigm reported meeting its primary synovial fluid biomarker endpoint in a 61-person study.
+
+Limit · Biomarker changes alone cannot establish pain relief.
+
+[IMU](https://asxbiotech.com.au/companies/imu/) IMUGENE LIMITED
+27 Jun 2022 [ASX PDF · p. 1](https://announcements.asx.com.au/asxpdf/20220627/pdf/45b86j72v78v50.pdf)
+
+HER-Vaxx phase 2
+
+#### Advanced gastric cancer survival
+
+The final overall survival hazard ratio was 0.585 for HER-Vaxx plus chemotherapy versus chemotherapy alone.
+
+Limit · The reported interval of 0.368 to 0.930 uses 80% confidence.
+
+[OCC](https://asxbiotech.com.au/companies/occ/) Orthocell
+7 Jun 2022 [ASX PDF · p. 1](https://announcements.asx.com.au/asxpdf/20220607/pdf/459pwgslttm1vx.pdf)
+
+Orthocell nerve reconstruction
+
+#### Muscle function at 12 months
+
+25 of 33 reconstructed nerves were associated with functional recovery (76%).
+
+Limit · The denominator counts nerves, not individual patients.
+
+[IMM](https://asxbiotech.com.au/companies/imm/) Immutep
+6 Jun 2022 [ASX PDF · p. 1](https://announcements.asx.com.au/asxpdf/20220606/pdf/459n5yws2r5rwh.pdf)
+
+TACTI-002 phase 2
+
+#### First-line lung cancer response
+
+Local review found 44 responses among 114 participants (38.6%) on efti plus pembrolizumab.
+
+Limit · Restricting analysis to the 103 evaluable patients gives 42.7% for the same responses.
+
+[CUV](https://asxbiotech.com.au/companies/cuv/) Clinuvel
+4 May 2022 [ASX PDF · p. 1](https://announcements.asx.com.au/asxpdf/20220504/pdf/458p0b2r7233vf.pdf)
+
+CUV801 pilot
+
+#### Stroke safety
+
+Investigators reported that six patients with mild to moderate ischaemic stroke tolerated afamelanotide.
+
+Limit · Six participants provide limited evidence about uncommon harms.
+
+[HMD](https://asxbiotech.com.au/companies/hmd/) HeraMED
+2 May 2022 [ASX PDF · p. 1](https://announcements.asx.com.au/asxpdf/20220502/pdf/458l5h1kl5296c.pdf)
+
+HeraBEAT second Joondalup trial
+
+#### Foetal heart rate detection
+
+Investigators detected the foetal heart rate on every reported attempt.
+
+Limit · Detection alone does not establish diagnostic accuracy for complications.
+
+[CHM](https://asxbiotech.com.au/companies/chm/) CHIMERIC THERAPEUTICS LIMITED
+7 Mar 2022 [ASX PDF · p. 1](https://announcements.asx.com.au/asxpdf/20220307/pdf/456rtj0drmd6t2.pdf)
+
+CORE NK phase 1
+
+#### Blood cancer disease control
+
+All three blood cancer patients had disease control at day 28.
+
+Limit · Disease control at one visit does not show how long a response lasts.
+
+[MSB](https://asxbiotech.com.au/companies/msb/) Mesoblast
+12 Jan 2022 [ASX PDF · p. 1](https://announcements.asx.com.au/asxpdf/20220112/pdf/454xwg6lq84xz8.pdf)
+
+Rexlemestrocel-L phase 3
+
+#### Opioid use in chronic low back pain
+
+Among baseline opioid users, 28% on cell therapy plus hyaluronic acid and 8% on saline were off opioids at 36 months.
+
+Limit · This subgroup does not represent all participants.

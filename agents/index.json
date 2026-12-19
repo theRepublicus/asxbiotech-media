@@ -19,9 +19,9 @@
     "title": "ASX biotech capital raises",
     "url": "https://asxbiotech.com.au/capital-raises/",
     "markdown": "https://asxbiotech.com.au/agents/capital-raises.md",
-    "sha256": "ae2a91b1befacf99f0392e5fa63929953cad973655029e803a82f9d72226626b",
+    "sha256": "241a8b2e366ea0df92de4cb36aa8ae5792629b7ddded012959eb3725a2cc93f3",
     "kind": "page",
-    "description": "Selected offers in Australian dollars before costs. Status reflects the filing date. Commitments may change before settlement."
+    "description": "Search IPOs, placements and other financings by ticker or currency. Amounts and prices use the currencies in each filing. Commitments may change before settlement."
   },
   {
     "title": "ASX biotech cash runway tracker | Quarterly cash burn",
@@ -43,7 +43,7 @@
     "title": "ASX biotech clinical trial results",
     "url": "https://asxbiotech.com.au/clinical-trial-results/",
     "markdown": "https://asxbiotech.com.au/agents/clinical-trial-results.md",
-    "sha256": "bd36d4e62d2f1b90485b01824c9471f6a899ea5fe85c81b4ff86444b7ac2deae",
+    "sha256": "a381f4d82af044fc774e42a993dbbb9d417b5516ea44a5f84758bae5b0939075",
     "kind": "page",
     "description": "Selected issuer reports, with the measured outcome and limits of each comparison. Study designs differ across companies."
   },
