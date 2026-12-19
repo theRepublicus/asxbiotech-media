@@ -41,6 +41,7 @@ Use the profile for reported facts and the analysis for interpretation. Check th
 - [Which ASX biotech trial targets changed in 2026?](https://asxbiotech.com.au/agents/sector/clinical-guidance-changes-2026.md)
 - [Which ASX companies have multiple clinical milestones ahead?](https://asxbiotech.com.au/agents/sector/clinical-outlook.md)
 - [How quarterly operating cash outflows changed across ASX biotech](https://asxbiotech.com.au/agents/sector/quarterly-cash-flows.md)
+- [State of ASX Biotech — September quarter 2026](https://asxbiotech.com.au/agents/sector/state-of-asx-biotech-2026-09.md)
 - [ASX biotech share inflation rankings](https://asxbiotech.com.au/agents/share-inflation.md)
 - [ASX biotech research](https://asxbiotech.com.au/agents/tools.md)
 

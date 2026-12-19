@@ -380,8 +380,19 @@ if (research) {
       b.disabled=!Array.from(period.options).some(o=>o.dataset.years===b.dataset.years)
       b.onclick=()=>horizon(b.dataset.years)
     }
-    const requested=new URLSearchParams(location.search).get('years')
+    const params=new URLSearchParams(location.search)
+    const requested=params.get('years')
     if (Array.from(buttons).some(b=>!b.disabled&&b.dataset.years===requested)) horizon(requested)
+    const pinned = Array.from(period.options).find(o=>!o.hidden && o.value===requested+'-'+params.get('end'))
+    if (pinned) period.value=pinned.value
+    function linkPeriod() {
+      const url=new URL(location.href)
+      url.searchParams.set('years',period.selectedOptions[0].dataset.years)
+      url.searchParams.set('end',period.value.slice(2))
+      history.replaceState(null,'',url)
+    }
+    period.addEventListener('input',linkPeriod)
+    for (const b of buttons) b.addEventListener('click',linkPeriod)
     for(const el of [period,query,view]) el.addEventListener('input',updateRanks)
     updateRanks()
   }

@@ -10,6 +10,12 @@ Share count checks are scheduled on weekdays, with a second annual source checke
 
 Percentage change in common shares outstanding over the selected period. Select a company to see how its share count affected an unchanged holding.
 
+Share the three-year chart · June 2026
+
+31 of 96 matched issuers at least doubled their share count from June 2023 to June 2026. This dated chart stays fixed when the rankings change.
+
+[Download PNG](https://asxbiotech.com.au/assets/ASXBiotech-Share-Inflation-2023-2026.png) · [June 2026 rankings](https://asxbiotech.com.au/share-inflation/?years=3&end=2026-06-30)
+
 Ranked 11 / 118
 
 Median inflation +1.54%
