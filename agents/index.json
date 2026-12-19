@@ -3,7 +3,7 @@
     "title": "Australian biotech news and market data",
     "url": "https://asxbiotech.com.au/",
     "markdown": "https://asxbiotech.com.au/agents/index.md",
-    "sha256": "2ef44259663f367a89d0e261567cf4ca0bd356b0cc585d8cf3fc6aa0eb95f0b1",
+    "sha256": "1f18992de3ac86d1271fc110138d0c0652639fc37031e056abe2fc7ecfa6ac6b",
     "kind": "page",
     "description": "Follow Australian biotech announcements, upcoming trial milestones and sector analysis alongside ASX market data."
   },
@@ -35,7 +35,7 @@
     "title": "ASX biotech clinical calendar",
     "url": "https://asxbiotech.com.au/clinical-calendar/",
     "markdown": "https://asxbiotech.com.au/agents/clinical-calendar.md",
-    "sha256": "34680dcaa57ce43a39a5037f1d6fe4eec05f0fbae1be21731cae6cad4ba680c2",
+    "sha256": "17735d938ef863e065db39382e50e297b2067eb3628b7919bda23ace391957e5",
     "kind": "page",
     "description": "Find upcoming trial milestones by company and closing month. Clinical and regulatory targets may change. The filter groups windows by closing month. Early and mid-year estimates use April and August for sorting."
   },
@@ -51,7 +51,7 @@
     "title": "ASX biotech companies",
     "url": "https://asxbiotech.com.au/companies/",
     "markdown": "https://asxbiotech.com.au/agents/companies.md",
-    "sha256": "45819991cf8339af5287ccaf28b38851cee796475d4fff9fb050a6007f6b1bc8",
+    "sha256": "b1a2ce07381a07ce04a24c10558ead3a07a0dd360c3794804704d7d147d7c831",
     "kind": "page",
     "description": "Find company profiles, filings and individual research on clinical evidence, commercial progress and funding across ASX biotech stocks."
   },
@@ -2459,7 +2459,7 @@
     "title": "Biotech news",
     "url": "https://asxbiotech.com.au/news/",
     "markdown": "https://asxbiotech.com.au/agents/news.md",
-    "sha256": "e03f489934a4e5b479f38ecd28bc041890111c7267982926c18761167edbdb68",
+    "sha256": "278f0aff37e2aeb31f70c519bdd28b2e671c8f67bc9454da966bf31db103bbb6",
     "kind": "page",
     "description": "Read ASX announcement analysis, sector comparisons and the latest Australian biotech filings."
   },

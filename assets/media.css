@@ -452,19 +452,139 @@ main a:focus-visible {outline: 2px solid var(--acc); outline-offset: 2px}
 .front .head {border-top: 3px solid var(--ink); border-bottom: 1px solid var(--line); padding: 12px 0}
 :is(.stack .head, .resources, .sector-view) h2, .reading h2 {font: 700 1.25rem/1.2 var(--font); letter-spacing: -.02em}
 .reading h2 {font-size: 1.375rem}
-:is(#latest-announcements .brief, .stack .row.article-row, .stack.news .row > a) > b {
+:is(#latest-announcements .brief .filing-title, .stack .row.article-row, .stack.news .row > a) > b {
   font: 600 1.3125rem/1.17 var(--serif);
   letter-spacing: -.01em;
 }
 .front .meta, .reading .meta, .reading small a {font-size: .8125rem}
 .reading {border: 0; border-top: 3px solid var(--ink); padding-block: 24px}
-.front .lead:is(:hover,:focus-visible) h1, .brief:is(:hover,:focus-visible) b {text-decoration: underline; text-decoration-thickness: .06em}
+.front .lead:is(:hover,:focus-visible) h1 {text-decoration: underline; text-decoration-thickness: .06em}
 @media (max-width: 580px) {
   .front .lead::after {flex-basis: 90px}
   :is(.stack .head, .resources, .sector-view) h2 {font-size: 1.125rem}
-  :is(#latest-announcements .brief, .stack .row.article-row, .stack.news .row > a) > b {font-size: 1.1875rem}
+  :is(#latest-announcements .brief .filing-title, .stack .row.article-row, .stack.news .row > a) > b {font-size: 1.1875rem}
   .reading p.intro {font-size: 1.25rem; margin-top: 18px}
   .reading p {font-size: 1.125rem}
 }
-.trial-id {white-space: nowrap}
 .front .lead h1 .trial-id {font: inherit; color: inherit; letter-spacing: inherit; text-transform: none}
+
+/* Reading, navigation and disclosures */
+.skip {position:fixed;left:10px;top:-100px;z-index:110;background:white;color:var(--acc);padding:12px}
+.skip:focus {top:8px}
+main:focus {outline:none}
+:where(button,summary,input,select):focus-visible {outline:2px solid var(--acc);outline-offset:2px}
+.front .lead h1 .trial-id, .trial-id {
+  display:inline-block;max-width:100%;white-space:normal;overflow-wrap:anywhere
+}
+.brief {padding:9px 0 13px}
+.brief .meta,.news .row .meta {display:flex;align-items:center;gap:10px;margin-bottom:3px}
+.brief .meta a,.news .row .meta a {display:inline-flex;align-items:center;min-height:32px}
+.filing-title {display:block;line-height:1.25;color:var(--ink)}
+.filing-title .format {font:650 12px var(--font);color:var(--acc);white-space:nowrap}
+.brief:hover {color:inherit}
+.filing-title:is(:hover,:focus-visible) b {text-decoration:underline;text-decoration-thickness:.06em}
+#result-count {display:block;color:var(--mut);font-size:13px;margin:4px 0 12px}
+.directory input {margin-bottom:4px}
+#empty,#start-watch,.no-records {background:var(--soft);padding:20px;margin:16px 0}
+#start-watch .btn {display:inline-flex;align-items:center;background:var(--acc);color:white}
+#empty button {margin-left:10px}
+#choices {display:contents}
+.research .filter-toggle {display:none}
+.research .rw-controls output {white-space:nowrap}
+.calendar-info {margin:0 0 12px}
+.research .calendar-info summary {margin:0;font-size:14px}
+.calendar-info .update-note {margin-bottom:0}
+.research:has(.calendar-info) h1 {margin-bottom:6px}
+.research:has(.calendar-info) .sector-related {display:inline-block;margin:0 0 5px;font-size:14px}
+.close-date {font-size:12px;text-transform:none;letter-spacing:normal;white-space:nowrap}
+@media(max-width:740px){
+  .top {padding-top:4px;column-gap:8px}
+  .top .watch,.top .search,.top nav a,.profile-tabs a,.footlinks a,.footlinks button,
+  .head a.link,.reading small a,.research article .meta a,.research summary {
+    display:inline-flex;align-items:center;min-height:44px
+  }
+  .top .watch,.top .search,.top nav a {justify-content:center;min-width:44px}
+  .top .watch {font-size:13px;gap:3px}
+  .top .watch span {display:inline}
+  .top .search {width:44px;padding:0}
+  .top nav a {padding:0;font-size:.8125rem}
+  .top .logo {font-size:20px}
+  .front .head {padding:3px 0}
+  .front .lead::after {flex-basis:76px;margin-top:10px}
+  .front .lead {padding-top:9px}
+  .front .lead h1 {margin:6px 0 8px}
+  .front {gap:18px}
+  main {padding-top:14px}
+  .brief .meta a,.news .row .meta a,.filing-title {min-height:44px}
+  .brief {padding:2px 0 10px}
+  .brief .meta {margin:0}
+  .reading small {margin:0}
+  .reading p {margin-bottom:8px}
+  .reading h2 {margin-top:20px}
+  .reading small a {text-transform:none;letter-spacing:normal}
+  .profile-tabs a {padding:0}
+  .profile .period,.research article button,[data-follow],.more,.outline,.btn,.rw-controls :is(select,input,button),.directory input {min-height:44px}
+  .profile .period {min-width:44px;padding:5px}
+  .research article button {padding:0 10px;background:var(--soft);border-radius:6px}
+  .research article button[aria-pressed=true] {background:var(--accsoft);font-weight:650}
+  .research .rw-controls {display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;margin:10px 0}
+  .research .rw-controls input {grid-column:auto}
+  .research .rw-controls .filter-toggle {display:block;font-weight:600;padding:8px}
+  .research .filter-toggle[aria-expanded=true] {background:var(--accsoft)}
+  .research .rw-controls output {grid-column:1;grid-row:3;white-space:normal}
+  .research .rw-controls .reset {grid-column:2;grid-row:3}
+  .research #choices {grid-column:1/-1;display:grid;gap:8px}
+  .rw-controls :is(input,select),.directory input,main input[type=search] {min-width:0;font-size:16px}
+  .research h1 {margin-top:4px}
+  .research article {padding:10px 0}
+  .research article h2 {margin:5px 0}
+  .footlinks {gap:0 16px}
+  .pricegrid.row {gap:8px}
+}
+@media(max-width:580px){
+  .row.pricegrid {grid-template-columns:minmax(0,1fr) minmax(82px,auto) minmax(61px,auto)}
+}
+@media(max-width:740px) and (min-height:500px){
+  header {position:sticky;top:-48px;z-index:50;background:white}
+  html {scroll-padding-top:52px}
+  #inflation th {top:45px}
+}
+
+.analytics-choice {
+  width:min(1200px,93%);margin:12px auto;padding:12px 16px;background:var(--soft);
+  display:flex;gap:10px;align-items:center;flex-wrap:wrap;justify-content:center;
+  font:400 14px/1.45 var(--font);color:var(--ink);border:1px solid var(--line)
+}
+main .analytics-choice {width:100%}
+.analytics-choice div {flex:1 1 350px}
+.analytics-choice a {color:#124acb;text-decoration:underline}
+.analytics-choice button {
+  background:white;color:#124acb;border:1px solid var(--line2);min-height:44px;
+  border-radius:5px;font:600 14px var(--font);padding:6px 14px
+}
+@media(max-width:740px){
+  .analytics-choice {padding:10px;gap:8px;font-size:13px}
+  .analytics-choice button {flex:1 1 auto;padding:6px}
+}
+/* Keep navigation labels separate at larger user text sizes. */
+@media(max-width:900px){.top nav {flex-wrap:wrap}}
+header.expanded-nav {position:static}
+.analytics-choice button,.rw-controls button {text-align:center}
+.analytics-choice button {flex-basis:0;flex-grow:1;max-width:170px;min-width:fit-content}
+.filing-title .format {display:inline-flex;align-items:center;gap:3px}
+#filter::placeholder {font-size:14px}
+@media(max-width:740px){
+  .top nav {column-gap:6px}
+  .top nav a {flex-shrink:0}
+  .profile-tabs {justify-content:flex-start;gap:0 12px}
+  .research .calendar-info summary {display:list-item;padding:11px 0;cursor:pointer}
+  .research .rw-controls {row-gap:5px}
+  .research .rw-controls output {font-size:13px}
+  .profile .block-head {flex-wrap:wrap}
+  .research .rw-controls input::placeholder {font-size:14px}
+  .front .head h2 {overflow-wrap:anywhere}
+  .stack .head {row-gap:0}
+  .stack .head .right {max-width:100%}
+  .reading h1,.research h1,main > h1 {overflow-wrap:anywhere}
+  .reading h1 {text-wrap:pretty}
+}

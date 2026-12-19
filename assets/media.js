@@ -1,3 +1,10 @@
+// Resolve the skip link against this page, including active query parameters.
+const skip = document.querySelector('.skip')
+if (skip) skip.onclick = event => {
+  event.preventDefault()
+  document.querySelector('main').focus()
+  window.scrollTo(0,0)
+}
 const query=new URLSearchParams(location.search), key='asxbiotech-media-saved'
 let saved=[]
 try {saved=JSON.parse(localStorage.getItem(key)||'[]')}catch{}
@@ -15,19 +22,46 @@ if(follow){
  }
 }
 const input=document.querySelector('#filter')
-if(input){
- const watching=query.has('saved')
- if(watching)document.querySelector('#directory').textContent='My watchlist'
- input.oninput=()=>{
-  let count=0
-  for(const a of document.querySelectorAll('[data-code]')){
-   a.hidden=(watching&&!saved.includes(a.dataset.code))||!a.textContent.toLowerCase().includes(input.value.trim().toLowerCase())
-   if(!a.hidden)count++
+if (input) {
+  const watching = query.has('saved')
+  const list = input.closest('.directory')
+  const rows = [...list.querySelectorAll('[data-code]')].map(el => ({
+    el, code:el.dataset.code.toLowerCase(), name:el.querySelector('strong').textContent.toLowerCase(),
+    text:el.textContent.toLowerCase()
+  }))
+  if (watching) document.querySelector('#directory').textContent = 'My watchlist'
+  const emptyWatch = watching && !rows.some(r => saved.includes(r.el.dataset.code))
+  document.querySelector('#start-watch').hidden = !emptyWatch
+  list.hidden = emptyWatch
+  function rank(row, term) {
+    if (!term || row.code === term) return 0
+    if (row.code.startsWith(term) || row.name.startsWith(term)) return 1
+    return 2
   }
-  document.querySelector('#empty').hidden=count>0
- }
- input.oninput()
- if(query.has('search'))input.focus()
+  function filterCompanies() {
+    const term = input.value.trim().toLowerCase()
+    const matches = rows.filter(({el,text}) => {
+      el.hidden = !text.includes(term) || (watching && !saved.includes(el.dataset.code))
+      return !el.hidden
+    })
+    matches.sort((a,b) => rank(a,term) - rank(b,term))
+    list.append(...matches.map(r=>r.el))
+    document.querySelector('#result-count').textContent =
+      matches.length + (matches.length === 1 ? ' company' : ' companies')
+    document.querySelector('#empty').hidden = emptyWatch || !!matches.length
+  }
+  document.querySelector('#empty button').onclick = () => {
+    input.value = ''
+    filterCompanies()
+    input.focus()
+  }
+  input.oninput = filterCompanies
+  filterCompanies()
+  if (query.has('search')) input.focus()
+  window.addEventListener('pageshow', e => {
+    if (e.persisted && watching) location.reload()
+    else filterCompanies()
+  })
 }
 const burn=document.querySelector('#burn')
 if(burn){
@@ -114,6 +148,36 @@ if (research) {
   more.className = 'more'
   more.textContent = 'Show more'
   research.append(more)
+  const toggle = bar.querySelector('.filter-toggle')
+  const choices = bar.querySelector('#choices')
+  const empty = research.querySelector('.no-records')
+  const compact = matchMedia('(max-width: 740px)')
+  function expand(open) {
+    toggle.setAttribute('aria-expanded', String(open))
+    choices.hidden = compact.matches && !open
+  }
+  toggle.onclick = () => expand(choices.hidden)
+  compact.addEventListener('change', () => expand(false))
+  expand(false)
+  const fields = {q:search, kind, collection}
+  function syncURL(push) {
+    const url = new URL(location.href)
+    for (const [key, field] of Object.entries(fields)) {
+      if (field.value) url.searchParams.set(key,field.value)
+      else url.searchParams.delete(key)
+    }
+    if (url.href !== location.href)
+      history[push ? 'pushState' : 'replaceState'](null,'',url)
+  }
+  function restoreFilters() {
+    const params = new URLSearchParams(location.search)
+    for (const [key,field] of Object.entries(fields)) {
+      field.value = params.get(key) || ''
+      if (field.selectedIndex === -1) field.selectedIndex = 0
+    }
+    limit = 25
+    filterRecords()
+  }
   let limit = 25
   more.onclick = () => { limit += 25; filterRecords() }
   function filterRecords() {
@@ -130,6 +194,15 @@ if (research) {
       }
     })
     more.hidden = count <= limit
+    const active = Number(!!kind.value) + Number(!!collection.value)
+    toggle.textContent = active ? 'Filters ('+active+')' : 'Filters'
+    bar.querySelector('.reset').hidden = !active && !term
+    empty.hidden = !!count || !rows.length
+    empty.querySelector('p').textContent = collection.value === 'saved' && !term && !kind.value
+      ? 'Nothing saved here yet. Tap Save on a record to return to it later.'
+      : collection.value === 'watch' && !saved.length
+        ? 'Your watchlist is empty. Add a company from its profile first.'
+        : 'No results for these filters.'
     bar.querySelector('output').textContent = count ? Math.min(count,limit)+' of '+count : 'No matches'
   }
   for (const row of rows) {
@@ -139,6 +212,7 @@ if (research) {
       button.hidden = false
       button.setAttribute('aria-pressed',marks.has(id))
       button.textContent = marks.has(id) ? '★ Saved' : '☆ Save'
+      button.setAttribute('aria-label', button.textContent + ' · ' + row.dataset.ticker + ' · ' + row.querySelector('h2').textContent.trim())
     }
     button.onclick = () => {
       const next = new Set(marks)
@@ -146,20 +220,42 @@ if (research) {
       else next.add(id)
       try { localStorage.setItem(storage,JSON.stringify([...next])) }
       catch { button.textContent = 'Storage unavailable'; return }
+      const visible = rows.filter(item => !item.hidden)
+      const index = visible.indexOf(row)
       marks = next
       label()
       filterRecords()
+      if (row.hidden) {
+        const remaining = rows.filter(item => !item.hidden)
+        const nextRow = remaining[index] || remaining.at(-1) || empty
+        nextRow.querySelector('button').focus()
+      }
     }
     label()
   }
   bar.hidden = false
-  bar.oninput = () => { limit = 25; filterRecords() }
-  bar.querySelector('button').onclick = () => {
+  function update(push) {
     limit = 25
-    search.value = kind.value = collection.value = ''
+    syncURL(push)
     filterRecords()
   }
-  filterRecords()
+  let editing = false
+  search.oninput = () => { update(!editing); editing = true }
+  search.onblur = () => { editing = false }
+  for (const select of [kind,collection]) select.onchange = () => update(true)
+  function reset() {
+    search.value = kind.value = collection.value = ''
+    expand(false)
+    update(true)
+    search.focus()
+  }
+  bar.querySelector('.reset').onclick = reset
+  empty.querySelector('button').onclick = reset
+  window.addEventListener('popstate', () => {
+    editing = false
+    restoreFilters()
+  })
+  restoreFilters()
 }
 
 {
@@ -267,4 +363,13 @@ if (sectorSearch) {
   }
   sectorSearch.addEventListener('input', filterDisclosures)
   filterDisclosures()
+}
+
+// A multi-row navigation bar should scroll away on a small screen.
+const masthead = document.querySelector('header')
+const mainNav = masthead?.querySelector('nav')
+if (mainNav && window.ResizeObserver) {
+  new ResizeObserver(() => {
+    masthead.classList.toggle('expanded-nav', mainNav.offsetHeight > 60)
+  }).observe(mainNav)
 }

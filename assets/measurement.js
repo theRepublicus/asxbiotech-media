@@ -9,8 +9,8 @@
   settings.textContent = 'Analytics settings';
   const panel = document.createElement('section');
   panel.setAttribute('aria-label', 'Optional analytics');
-  panel.style.cssText = 'position:fixed;z-index:10000;bottom:12px;left:12px;max-width:min(400px,calc(100vw - 24px));max-height:70vh;overflow:auto;padding:16px;background:white;color:#071d49;border:1px solid #cbd5ee;border-radius:12px;box-shadow:0 6px 30px #071d4922;font:14px/1.5 Inter,sans-serif;text-align:left';
-  panel.innerHTML = '<b>Help improve ASXBiotech?</b><div style="margin:6px 0 12px">With your permission, Google Analytics uses cookies to measure visits, tool use and community clicks. Change your choice in Analytics settings. <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">How Google uses data</a></div>';
+  panel.className = 'analytics-choice';
+  panel.innerHTML = '<div>Allow Google Analytics cookies to measure visits, tool use and community clicks? <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">How Google uses data</a></div>';
   const parts = location.pathname.split('/').filter(Boolean);
   const context = {page_type:parts[0] || 'home'};
   if (['companies','company-research'].includes(parts[0]) && /^[a-z0-9]{3,5}$/.test(parts[1])) context.ticker = parts[1].toUpperCase();
@@ -46,7 +46,7 @@
   for (const [label,choice] of [['Decline','no'],['Allow analytics','yes']]) {
     const button=document.createElement('button');
     button.textContent=label;
-    button.style.cssText='display:inline-block;border:1px solid #1a5cff;border-radius:6px;background:white;color:#134adc;margin:2px 8px 2px 0;padding:8px 12px;font:inherit;cursor:pointer';
+    button.type='button';
     button.onclick=()=>{
       try { localStorage.setItem(key,choice); } catch {}
       panel.hidden=true;
@@ -54,9 +54,12 @@
     };
     panel.append(button);
   }
-  settings.onclick=()=>{panel.hidden=false;panel.querySelector('button').focus();};
+  settings.onclick=()=>{settings.after(panel);panel.hidden=false;panel.querySelector('button').focus();};
   (document.querySelector('footer .footlinks') || document.body).append(settings);
-  document.body.append(panel);
+  // Keep consent in the reading flow. Never cover a headline or form.
+  const lead = document.querySelector('.front .lead');
+  if (lead) lead.parentElement.after(panel);
+  else document.querySelector('header').after(panel);
   panel.hidden = !!read() || navigator.globalPrivacyControl===true;
   if (read()==='yes' && navigator.globalPrivacyControl!==true) enable();
   window.addEventListener('storage',e=>{if ((e.key===key || !e.key) && active && read()!=='yes') disable();});

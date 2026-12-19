@@ -4,9 +4,12 @@ Canonical source: https://asxbiotech.com.au/clinical-calendar/
 
 ## Clinical calendar
 
-Five ASX scans are scheduled each weekday. Reviewed targets appear after publication and expired windows drop out. [Update schedule](https://asxbiotech.com.au/tools/#updates)
 [Clinical trial results →](https://asxbiotech.com.au/clinical-trial-results/)
+Targets may change · How dates work
+
 Clinical and regulatory targets may change. The filter groups windows by closing month. Early and mid-year estimates use April and August for sorting.
+
+Five ASX scans are scheduled each weekday. Reviewed targets appear after publication and expired windows drop out. [Update schedule](https://asxbiotech.com.au/tools/#updates)
 
 [ATH](https://asxbiotech.com.au/companies/ath/)
 

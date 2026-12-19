@@ -8,7 +8,14 @@ Canonical source: https://asxbiotech.com.au/
 
 [All news →](https://asxbiotech.com.au/news/)
 
-[COH 18 Dec 2026 Anthony Bishop to succeed Dig Howitt as CEO & President](https://asxbiotech.com.au/companies/coh/) [RAC 18 Dec 2026 HARNESS-1 Expands to Four Active Australian Sites](https://asxbiotech.com.au/companies/rac/) [1AD 17 Dec 2026 AdAlta investor webinar presentation](https://asxbiotech.com.au/companies/1ad/)
+[COH](https://asxbiotech.com.au/companies/coh/) 18 Dec 2026
+[Anthony Bishop to succeed Dig Howitt as CEO & President PDF](https://announcements.asx.com.au/asxpdf/20261218/pdf/077zqrm75lxmkl.pdf)
+
+[RAC](https://asxbiotech.com.au/companies/rac/) 18 Dec 2026
+[HARNESS-1 Expands to Four Active Australian Sites PDF](https://announcements.asx.com.au/asxpdf/20261218/pdf/077zxbpj2jy3tx.pdf)
+
+[1AD](https://asxbiotech.com.au/companies/1ad/) 17 Dec 2026
+[AdAlta investor webinar presentation ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179702)
 
 ### Close · 18 Dec 2026
 
