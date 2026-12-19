@@ -10,13 +10,13 @@ Selected public ASX disclosures. Cite the canonical page and original PDF. Filin
 
 Canonical source: https://asxbiotech.com.au/
 
-[RAC / Analysis Racura opens three more Australian sites for its HARNESS-1 lung cancer trial 18 Dec 2026](https://asxbiotech.com.au/news/rac-03180357/)
+[PAR / Analysis PAR to issue convertible notes 18 Dec 2026](https://asxbiotech.com.au/news/par-03180746/)
 
 ### Latest announcements
 
 [All news →](https://asxbiotech.com.au/news/)
 
-[COH 18 Dec 2026 Anthony Bishop to succeed Dig Howitt as CEO & President](https://asxbiotech.com.au/companies/coh/) [1AD 17 Dec 2026 AdAlta investor webinar presentation](https://asxbiotech.com.au/companies/1ad/) [DXB 17 Dec 2026 Dimerix DMX-652 Phase 2 Trial Blinded Analysis Due H2 2027](https://asxbiotech.com.au/companies/dxb/)
+[COH 18 Dec 2026 Anthony Bishop to succeed Dig Howitt as CEO & President](https://asxbiotech.com.au/companies/coh/) [RAC 18 Dec 2026 HARNESS-1 Expands to Four Active Australian Sites](https://asxbiotech.com.au/companies/rac/) [1AD 17 Dec 2026 AdAlta investor webinar presentation](https://asxbiotech.com.au/companies/1ad/)
 
 ### Close · 18 Dec 2026
 
@@ -28908,7 +28908,7 @@ Directors · 19 Dec 2026
 Mr Paul Rennie Chair, CEO [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/PAR/about)
 
 Mr Amos Meltzer Independent Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/PAR/about)
-[Analysis · What would a restructuring vote mean for existing shares? →](https://asxbiotech.com.au/company-research/par/)
+[Analysis · What would a restructuring vote mean for existing shares? →](https://asxbiotech.com.au/company-research/par/) [PAR to issue convertible notes →](https://asxbiotech.com.au/news/par-03180746/)
 
 [All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)
 
@@ -38513,7 +38513,7 @@ Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/PAR/
 ### What moved the cash balance?
 
 Cash stood at A$4.33m on 30 September 2026. Operations used A$13.45m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261030/pdf/07616s8264lg0s.pdf) . Compared with [30 June 2026](https://announcements.asx.com.au/asxpdf/20260730/pdf/0726x0h0vsbj3j.pdf) , cash fell by A$11.04m. That left A$2.41m more cash than operating flows alone explain. Check investing, financing and exchange movements in the cash flow statement.
-[PAR company profile →](https://asxbiotech.com.au/companies/par/)
+[PAR company profile →](https://asxbiotech.com.au/companies/par/) [PAR to issue convertible notes →](https://asxbiotech.com.au/news/par-03180746/)
 
 ---
 
@@ -51745,7 +51745,7 @@ Canonical source: https://asxbiotech.com.au/news/
 
 [Company analysis →](https://asxbiotech.com.au/companies/)
 
-[RAC · 18 December 2026 Racura opens three more Australian sites for its HARNESS-1 lung cancer trial](https://asxbiotech.com.au/news/rac-03180357/)
+[PAR · 18 December 2026 PAR to issue convertible notes](https://asxbiotech.com.au/news/par-03180746/) [RAC · 18 December 2026 Racura opens three more Australian sites for its HARNESS-1 lung cancer trial](https://asxbiotech.com.au/news/rac-03180357/)
 
 ### Sector analysis
 
@@ -51965,6 +51965,37 @@ Neuren received a US Notice of Allowance for a patent on NNZ-2591 in Prader-Will
 [AVR](https://asxbiotech.com.au/companies/avr/) 3 Dec 2026 [Filing](https://announcements.asx.com.au/asxpdf/20261203/pdf/077dxc8jf5fss2.pdf)
 [Annual Meeting CEO Presentation](https://asxbiotech.com.au/companies/avr/)
 Anteris lodged the Vice Chairman and CEO presentation for its annual meeting on 3 December 2026; the cover note gives no figures.
+
+---
+
+# PAR to issue convertible notes
+
+Canonical source: https://asxbiotech.com.au/news/par-03180746/
+
+[News & analysis](https://asxbiotech.com.au/news/) / PAR · Announcement analysis
+
+## PAR to issue convertible notes
+
+AI-assisted · Source checked · 18 December 2026
+
+PARADIGM BIOPHARMACEUTICALS LIMITED is proposing to issue 2,180 convertible notes, with the issue date set for 21/12/2026 [2026-12-18 p. 1](https://announcements.asx.com.au/asxpdf/20261218/pdf/0780wpclqbq7dh.pdf#page=1) · [2026-12-18 p. 2](https://announcements.asx.com.au/asxpdf/20261218/pdf/0780wpclqbq7dh.pdf#page=2)
+
+### What changed
+
+The proposed issue is a new class of securities, with the company seeking quotation on ASX, and is subject to certain conditions, including the Administrators' written consent and a consent, standstill and release deed with Obsidian and creditors [2026-12-18 p. 3](https://announcements.asx.com.au/asxpdf/20261218/pdf/0780wpclqbq7dh.pdf#page=3)
+
+### Why it matters
+
+The issue of convertible notes will allow the company to raise funds for corporate costs, ROW Phase 3 preparation and working capital, ASX reinstatement costs and creditor claims [2026-12-18 p. 5](https://announcements.asx.com.au/asxpdf/20261218/pdf/0780wpclqbq7dh.pdf#page=5)
+
+### What remains unclear
+
+The disclosure does not provide information on the potential impact of the issue on the company's dividend/distribution policy or the terms of the convertible notes [2026-12-18 p. 5](https://announcements.asx.com.au/asxpdf/20261218/pdf/0780wpclqbq7dh.pdf#page=5) · [2026-12-18 p. 6](https://announcements.asx.com.au/asxpdf/20261218/pdf/0780wpclqbq7dh.pdf#page=6)
+
+### What to watch
+
+The company will lodge an Appendix 2A online form with ASX once the final number of securities issued under the disclosure document or PDS is known, and the convertible notes will automatically convert into ordinary shares on the first of reinstatement, trade sale or change of control, subject to shareholder approval [2026-12-18 p. 2](https://announcements.asx.com.au/asxpdf/20261218/pdf/0780wpclqbq7dh.pdf#page=2) · [2026-12-18 p. 6](https://announcements.asx.com.au/asxpdf/20261218/pdf/0780wpclqbq7dh.pdf#page=6)
+[PAR company profile →](https://asxbiotech.com.au/companies/par/)
 
 ---
 

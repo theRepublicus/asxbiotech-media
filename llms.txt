@@ -29,6 +29,7 @@ Use the profile for reported facts and the analysis for interpretation. Check th
 - [Historical mergers and acquisitions](https://asxbiotech.com.au/agents/ma-tracker.md)
 - [ASX biotech share prices](https://asxbiotech.com.au/agents/market-data.md)
 - [Biotech news](https://asxbiotech.com.au/agents/news.md)
+- [PAR to issue convertible notes](https://asxbiotech.com.au/agents/news/par-03180746.md)
 - [Racura opens three more Australian sites for its HARNESS-1 lung cancer trial](https://asxbiotech.com.au/agents/news/rac-03180357.md)
 - [Which ASX biotech trial targets changed in 2026?](https://asxbiotech.com.au/agents/sector/clinical-guidance-changes-2026.md)
 - [Which ASX companies have multiple clinical milestones ahead?](https://asxbiotech.com.au/agents/sector/clinical-outlook.md)

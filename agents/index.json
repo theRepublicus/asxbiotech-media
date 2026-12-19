@@ -3,7 +3,7 @@
     "title": "Australian biotech news and market data",
     "url": "https://asxbiotech.com.au/",
     "markdown": "https://asxbiotech.com.au/agents/index.md",
-    "sha256": "d461f00cd5363b4162c7bad5a87717608feee5842d8766e852fee2699c9cf361",
+    "sha256": "2ef44259663f367a89d0e261567cf4ca0bd356b0cc585d8cf3fc6aa0eb95f0b1",
     "kind": "page",
     "description": "Follow Australian biotech announcements, upcoming trial milestones and sector analysis alongside ASX market data."
   },
@@ -949,7 +949,7 @@
     "title": "PARADIGM BIOPHARMACEUTICALS LIMITED (ASX:PAR)",
     "url": "https://asxbiotech.com.au/companies/par/",
     "markdown": "https://asxbiotech.com.au/agents/companies/par.md",
-    "sha256": "b349edd8f78e9cdaec18fd24335f5517f67bb199c5eb5ece2f9a88a38277a961",
+    "sha256": "37b4fe756cf9e0ad367a648a7a669fd1bef973394cda1ae18a052f6e4d48929f",
     "ticker": "PAR",
     "company": "PARADIGM BIOPHARMACEUTICALS LIMITED",
     "kind": "profile",
@@ -2129,7 +2129,7 @@
     "title": "PAR · What would a restructuring vote mean for existing shares?",
     "url": "https://asxbiotech.com.au/company-research/par/",
     "markdown": "https://asxbiotech.com.au/agents/company-research/par.md",
-    "sha256": "f5e5e55cc938039b174f47806bc1abc510d6058f693816ae6ab8050bca8cf943",
+    "sha256": "1285226a2c42ab08de130d683a34e08d5d8164eb9aafe61d7063bcc9efab1c19",
     "ticker": "PAR",
     "company": "PARADIGM BIOPHARMACEUTICALS LIMITED",
     "kind": "analysis",
@@ -2459,9 +2459,17 @@
     "title": "Biotech news",
     "url": "https://asxbiotech.com.au/news/",
     "markdown": "https://asxbiotech.com.au/agents/news.md",
-    "sha256": "cc6b8cb47d0b5364c4f6f85c9807141be5269c588450198cf0649fc002573713",
+    "sha256": "e03f489934a4e5b479f38ecd28bc041890111c7267982926c18761167edbdb68",
     "kind": "page",
     "description": "Read ASX announcement analysis, sector comparisons and the latest Australian biotech filings."
+  },
+  {
+    "title": "PAR to issue convertible notes",
+    "url": "https://asxbiotech.com.au/news/par-03180746/",
+    "markdown": "https://asxbiotech.com.au/agents/news/par-03180746.md",
+    "sha256": "f44455253b0ff5543cc4c83dff067a13acb67d7bf6b904b369447b70dc1097df",
+    "kind": "news",
+    "description": "PARADIGM BIOPHARMACEUTICALS LIMITED is proposing to issue 2,180 convertible notes, with the issue date set for 21/12/2026"
   },
   {
     "title": "Racura opens three more Australian sites for its HARNESS-1 lung cancer trial",

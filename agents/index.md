@@ -2,13 +2,13 @@
 
 Canonical source: https://asxbiotech.com.au/
 
-[RAC / Analysis Racura opens three more Australian sites for its HARNESS-1 lung cancer trial 18 Dec 2026](https://asxbiotech.com.au/news/rac-03180357/)
+[PAR / Analysis PAR to issue convertible notes 18 Dec 2026](https://asxbiotech.com.au/news/par-03180746/)
 
 ### Latest announcements
 
 [All news →](https://asxbiotech.com.au/news/)
 
-[COH 18 Dec 2026 Anthony Bishop to succeed Dig Howitt as CEO & President](https://asxbiotech.com.au/companies/coh/) [1AD 17 Dec 2026 AdAlta investor webinar presentation](https://asxbiotech.com.au/companies/1ad/) [DXB 17 Dec 2026 Dimerix DMX-652 Phase 2 Trial Blinded Analysis Due H2 2027](https://asxbiotech.com.au/companies/dxb/)
+[COH 18 Dec 2026 Anthony Bishop to succeed Dig Howitt as CEO & President](https://asxbiotech.com.au/companies/coh/) [RAC 18 Dec 2026 HARNESS-1 Expands to Four Active Australian Sites](https://asxbiotech.com.au/companies/rac/) [1AD 17 Dec 2026 AdAlta investor webinar presentation](https://asxbiotech.com.au/companies/1ad/)
 
 ### Close · 18 Dec 2026
 
