@@ -19,7 +19,7 @@
     "title": "ASX biotech capital raises",
     "url": "https://asxbiotech.com.au/capital-raises/",
     "markdown": "https://asxbiotech.com.au/agents/capital-raises.md",
-    "sha256": "241a8b2e366ea0df92de4cb36aa8ae5792629b7ddded012959eb3725a2cc93f3",
+    "sha256": "1521152e4b2a7cf734db5ec9c830eba6acfb21eaed4fb128d1a6124dfb848418",
     "kind": "page",
     "description": "Search IPOs, placements and other financings by ticker or currency. Amounts and prices use the currencies in each filing. Commitments may change before settlement."
   },
@@ -43,9 +43,9 @@
     "title": "ASX biotech clinical trial results",
     "url": "https://asxbiotech.com.au/clinical-trial-results/",
     "markdown": "https://asxbiotech.com.au/agents/clinical-trial-results.md",
-    "sha256": "a381f4d82af044fc774e42a993dbbb9d417b5516ea44a5f84758bae5b0939075",
+    "sha256": "2b81eed5d6fe02eaabfb0bf414de9ada7fbda84405a9b4ba44de73f20d7fe0f0",
     "kind": "page",
-    "description": "Selected issuer reports, with the measured outcome and limits of each comparison. Study designs differ across companies."
+    "description": "Selected trial results, observational studies and follow-ups. Dates show when companies reported the findings. Study designs differ."
   },
   {
     "title": "ASX biotech companies",

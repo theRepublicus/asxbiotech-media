@@ -6,9 +6,9 @@ Canonical source: https://asxbiotech.com.au/capital-raises/
 
 Selected funding announcements are added after review. This is a historical sample. [Update schedule](https://asxbiotech.com.au/tools/#updates)
 
-Search IPOs, placements and other financings by ticker or currency. Amounts and prices use the currencies in each filing. Commitments may change before settlement. [Compare share counts →](https://asxbiotech.com.au/share-inflation/)
+Search IPOs, placements and other financings by ticker or currency. Amounts and prices use the currencies in each filing. Commitments may change before settlement. [Compare share counts →](https://asxbiotech.com.au/share-inflation/) · [Annual issuance proceeds ↓](https://asxbiotech.com.au/capital-raises/#annual-issuance)
 
-287 disclosures from 96 companies. We screened 118 companies for the five years from 19 Dec 2021 to 18 Dec 2026. Selected filings only. A missing entry does not rule out an event.
+294 disclosures from 101 companies. We screened 118 companies for the five years from 19 Dec 2021 to 18 Dec 2026. Selected filings only. A missing entry does not rule out an event.
 
 [NOX](https://asxbiotech.com.au/companies/nox/) Noxopharm
 16 Dec 2026 [ASX PDF · p. 1](https://announcements.asx.com.au/asxpdf/20261216/pdf/077wpw399vkgf0.pdf)
@@ -31,6 +31,17 @@ Placement commitments · AUD gross
 A$0.08 per share
 
 113.75 million shares. Excludes the separate A$900,000 preliminary placement completed in October.
+
+[NX1](https://asxbiotech.com.au/companies/nx1/) NEXALIS THERAPEUTICS LTD
+14 Dec 2026 [ASX PDF · p. 1](https://announcements.asx.com.au/asxpdf/20261214/pdf/077syn8kpq930m.pdf)
+
+R&D tax refund financing · AUD net
+
+#### A$469,359
+
+Debt financing
+
+Nexalis received the advance on 10 December 2026 after a 1% fee on a A$474,100 facility. This is debt financing.
 
 [NUZ](https://asxbiotech.com.au/companies/nuz/) Neurizon Therapeutics
 11 Dec 2026 [ASX PDF · p. 1](https://announcements.asx.com.au/asxpdf/20261211/pdf/077qwdsvmd1c0s.pdf)
@@ -295,6 +306,39 @@ Purchase plan · AUD gross
 A$0.018 per share
 
 Initial subscriptions before the shortfall offer.
+
+[BLS](https://asxbiotech.com.au/companies/bls/) BLS Pharmaceuticals
+31 Aug 2026 [ASX PDF · p. 27](https://announcements.asx.com.au/asxpdf/20260831/pdf/073htftwn12l5j.pdf)
+
+Placement · AUD gross
+
+#### A$110,000
+
+Price not captured
+
+FY2026 placement for BLS Pharmaceuticals (formerly Bioxyne). Excludes A$1,337,420 from option conversions.
+
+[CYV](https://asxbiotech.com.au/companies/cyv/) CERYVYN THERAPEUTICS LIMITED
+31 Aug 2026 [ASX PDF · p. 34](https://announcements.asx.com.au/asxpdf/20260831/pdf/073jsb5lv7bg40.pdf)
+
+Ordinary share issue · AUD net
+
+#### A$41,407,000
+
+Price not captured
+
+Opthea (OPT, now Ceryvyn) reported this restated FY2025 amount after issue costs in Australian dollars. Excludes option exercises.
+
+[CTE](https://asxbiotech.com.au/companies/cte/) Cryosite
+18 Aug 2026 [ASX PDF · p. 44](https://announcements.asx.com.au/asxpdf/20260818/pdf/072wmkgb771rxl.pdf)
+
+Secured loan · AUD gross
+
+#### A$6,650,000
+
+Debt financing
+
+Cryosite financed part of its Auburn warehouse acquisition with an interest-only bank loan in FY2026. The amount is debt financing.
 
 [SPL](https://asxbiotech.com.au/companies/spl/) Starpharma Holdings
 11 Aug 2026 [ASX PDF · p. 1](https://announcements.asx.com.au/asxpdf/20260811/pdf/072mntcpyqzj0r.pdf)
@@ -680,6 +724,17 @@ Combined raising · AUD gross
 A$0.012 per share
 
 Includes listed option exercises and a shortfall placement. Price shown is for the shortfall.
+
+[NX1](https://asxbiotech.com.au/companies/nx1/) NEXALIS THERAPEUTICS LTD
+31 Mar 2026 [ASX PDF · p. 4](https://announcements.asx.com.au/asxpdf/20260331/pdf/06y0rrvdm94h73.pdf)
+
+Two-stage placement · AUD gross
+
+#### A$750,000
+
+Price not captured
+
+Nexalis (formerly InhaleRx) reported A$750,000 across both stages. Excludes the separate A$107,730 entitlement offer in December 2025.
 
 [FRE](https://asxbiotech.com.au/companies/fre/) Firebrick Pharma
 31 Mar 2026 [ASX PDF · p. 1](https://announcements.asx.com.au/asxpdf/20260331/pdf/06xzrrwsjtddqf.pdf)
@@ -1274,6 +1329,17 @@ Shortfall placement · AUD gross
 A$0.001 per share
 
 Shortfall shares placed with eligible investors.
+
+[BLS](https://asxbiotech.com.au/companies/bls/) BLS Pharmaceuticals
+29 Aug 2025 [ASX PDF · p. 24](https://announcements.asx.com.au/asxpdf/20250829/pdf/06nl3f69fjjgmp.pdf)
+
+Placement · AUD gross
+
+#### A$2,890,000
+
+Price not captured
+
+Bioxyne (BXN, now BLS Pharmaceuticals) issued 115.6 million shares in FY2025. Quantities precede the June 2026 consolidation.
 
 [IMU](https://asxbiotech.com.au/companies/imu/) IMUGENE LIMITED
 28 Aug 2025 [ASX PDF · p. 1](https://announcements.asx.com.au/asxpdf/20250828/pdf/06nhwv15n0j1x0.pdf)
@@ -2892,6 +2958,17 @@ A$0.09 per share
 
 New shares issued on completion.
 
+[MYX](https://asxbiotech.com.au/companies/myx/) Mayne Pharma
+23 Mar 2023 [ASX PDF · p. 1](https://announcements.asx.com.au/asxpdf/20230323/pdf/45mywsq29fncg1.pdf)
+
+Convertible notes · USD gross
+
+#### US$27,950,000
+
+US$1000 per note
+
+Mayne issued 27,950 notes on 31 December 2022 at US$1,000 face value each to fund licensing. Amount shows aggregate face value.
+
 [ZLD](https://asxbiotech.com.au/companies/zld/) Zelira Therapeutics
 15 Mar 2023 [ASX PDF · p. 1](https://announcements.asx.com.au/asxpdf/20230315/pdf/45mp31lw83kyj7.pdf)
 
@@ -3166,3 +3243,178 @@ Combined raising · AUD gross
 A$0.135 per share
 
 A$12m placement and A$1,322,500 in purchase plan subscriptions.
+
+### Annual share issuance proceeds
+
+Cash flow statements can include employee plans and option exercises. Keep these annual figures separate from individual raises to avoid counting the same cash twice.
+
+[CGS](https://asxbiotech.com.au/companies/cgs/) Cogstate
+Filed 30 Aug 2022 [ASX PDF · p. 44](https://announcements.asx.com.au/asxpdf/20220830/pdf/45dggwn78d861x.pdf)
+
+USD · Year to 30 Jun 2022
+
+#### US$1,408,267
+
+Share issue proceeds
+
+[CGS](https://asxbiotech.com.au/companies/cgs/) Cogstate
+Filed 22 Aug 2023 [ASX PDF · p. 44](https://announcements.asx.com.au/asxpdf/20230822/pdf/05swfn5zcwcwb0.pdf)
+
+USD · Year to 30 Jun 2023
+
+#### US$184,367
+
+Share issue proceeds
+
+[CGS](https://asxbiotech.com.au/companies/cgs/) Cogstate
+Filed 22 Aug 2024 [ASX PDF · p. 22](https://announcements.asx.com.au/asxpdf/20240822/pdf/066wsdcgvf5zg7.pdf)
+
+USD · Year to 30 Jun 2024
+
+#### US$620,193
+
+Share issue proceeds
+
+[CGS](https://asxbiotech.com.au/companies/cgs/) Cogstate
+Filed 22 Aug 2025 [ASX PDF · p. 39](https://announcements.asx.com.au/asxpdf/20250822/pdf/06n5q0yp7j5rv0.pdf)
+
+USD · Year to 30 Jun 2025
+
+#### US$1,154,547
+
+Share issue proceeds
+
+[CGS](https://asxbiotech.com.au/companies/cgs/) Cogstate
+Filed 18 Aug 2026 [ASX PDF · p. 47](https://announcements.asx.com.au/asxpdf/20260818/pdf/072vvjcvtywvmk.pdf)
+
+USD · Year to 30 Jun 2026
+
+#### US$1,439,409
+
+Share issue proceeds
+
+[M7T](https://asxbiotech.com.au/companies/m7t/) Mach7 Technologies
+Filed 29 Sep 2022 [ASX PDF · p. 61](https://announcements.asx.com.au/asxpdf/20220929/pdf/45fmk5nw1nnxqf.pdf)
+
+AUD · Year to 30 Jun 2022
+
+#### A$957,722
+
+Share issue proceeds
+
+[M7T](https://asxbiotech.com.au/companies/m7t/) Mach7 Technologies
+Filed 17 Oct 2023 [ASX PDF · p. 65](https://announcements.asx.com.au/asxpdf/20231017/pdf/05w4h6pl83zbqw.pdf)
+
+AUD · Year to 30 Jun 2023
+
+#### A$185,241
+
+Share issue proceeds
+
+[M7T](https://asxbiotech.com.au/companies/m7t/) Mach7 Technologies
+Filed 31 Oct 2024 [ASX PDF · p. 64](https://announcements.asx.com.au/asxpdf/20241031/pdf/069v1cmhyttjmg.pdf)
+
+AUD · Year to 30 Jun 2024
+
+#### A$187,483
+
+Option exercises
+
+[M7T](https://asxbiotech.com.au/companies/m7t/) Mach7 Technologies
+Filed 30 Oct 2026 [ASX PDF · p. 65](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760txf9jxlsjw.pdf)
+
+AUD · Year to 30 Jun 2026
+
+#### A$15,833
+
+Option exercises
+
+[NAN](https://asxbiotech.com.au/companies/nan/) Nanosonics
+Filed 23 Aug 2022 [ASX PDF · p. 67](https://announcements.asx.com.au/asxpdf/20220823/pdf/45d46wc7crcl5n.pdf)
+
+AUD · Year to 30 Jun 2022
+
+#### A$316,000
+
+Employee share plans
+
+[NAN](https://asxbiotech.com.au/companies/nan/) Nanosonics
+Filed 22 Aug 2023 [ASX PDF · p. 69](https://announcements.asx.com.au/asxpdf/20230822/pdf/05swc0ppx6z827.pdf)
+
+AUD · Year to 30 Jun 2023
+
+#### A$356,000
+
+Employee share plans
+
+[NAN](https://asxbiotech.com.au/companies/nan/) Nanosonics
+Filed 27 Aug 2024 [ASX PDF · p. 73](https://announcements.asx.com.au/asxpdf/20240827/pdf/0672kz723xxvz4.pdf)
+
+AUD · Year to 30 Jun 2024
+
+#### A$334,000
+
+Employee share plans
+
+[NAN](https://asxbiotech.com.au/companies/nan/) Nanosonics
+Filed 26 Aug 2025 [ASX PDF · p. 67](https://announcements.asx.com.au/asxpdf/20250826/pdf/06nb6x97kv17r5.pdf)
+
+AUD · Year to 30 Jun 2025
+
+#### A$310,000
+
+Employee share plans
+
+[NAN](https://asxbiotech.com.au/companies/nan/) Nanosonics
+Filed 25 Aug 2026 [ASX PDF · p. 67](https://announcements.asx.com.au/asxpdf/20260825/pdf/07352fnd9n2p7s.pdf)
+
+AUD · Year to 30 Jun 2026
+
+#### A$205,000
+
+Option exercises
+
+[RMD](https://asxbiotech.com.au/companies/rmd/) ResMed
+Filed 15 Aug 2022 [ASX PDF · p. 70](https://announcements.asx.com.au/asxpdf/20220815/pdf/45cvlckv9xxqsy.pdf)
+
+USD · Year to 30 Jun 2022
+
+#### US$47,384,000
+
+Common stock issuance, net
+
+[RMD](https://asxbiotech.com.au/companies/rmd/) ResMed
+Filed 14 Aug 2023 [ASX PDF · p. 71](https://announcements.asx.com.au/asxpdf/20230814/pdf/05slqnv4z532qf.pdf)
+
+USD · Year to 30 Jun 2023
+
+#### US$49,142,000
+
+Common stock issuance, net
+
+[RMD](https://asxbiotech.com.au/companies/rmd/) ResMed
+Filed 12 Aug 2024 [ASX PDF · p. 74](https://announcements.asx.com.au/asxpdf/20240812/pdf/066j407pq39tcq.pdf)
+
+USD · Year to 30 Jun 2024
+
+#### US$53,094,000
+
+Common stock issuance, net
+
+[RMD](https://asxbiotech.com.au/companies/rmd/) ResMed
+Filed 11 Aug 2025 [ASX PDF · p. 79](https://announcements.asx.com.au/asxpdf/20250811/pdf/06mqk9k5js9wb3.pdf)
+
+USD · Year to 30 Jun 2025
+
+#### US$74,439,000
+
+Common stock issuance, net
+
+[RMD](https://asxbiotech.com.au/companies/rmd/) ResMed
+Filed 14 Aug 2026 [ASX PDF · p. 83](https://announcements.asx.com.au/asxpdf/20260814/pdf/072r6pv5kkgfys.pdf)
+
+USD · Year to 30 Jun 2026
+
+#### US$74,503,000
+
+Common stock issuance, net

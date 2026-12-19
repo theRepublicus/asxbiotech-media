@@ -6,9 +6,9 @@ Canonical source: https://asxbiotech.com.au/clinical-trial-results/
 
 Selected readouts are added after review. Later analyses may revise these findings. [Update schedule](https://asxbiotech.com.au/tools/#updates)
 
-Selected issuer reports, with the measured outcome and limits of each comparison. Study designs differ across companies. [Upcoming clinical milestones →](https://asxbiotech.com.au/clinical-calendar/)
+Selected trial results, observational studies and follow-ups. Dates show when companies reported the findings. Study designs differ. [Upcoming clinical milestones →](https://asxbiotech.com.au/clinical-calendar/)
 
-92 disclosures from 44 companies. We screened 118 companies for the five years from 19 Dec 2021 to 18 Dec 2026. Selected filings only. A missing entry does not rule out an event.
+99 disclosures from 51 companies. We screened 118 companies for the five years from 19 Dec 2021 to 18 Dec 2026. Selected filings only. A missing entry does not rule out an event.
 
 [CUV](https://asxbiotech.com.au/companies/cuv/) Clinuvel
 16 Dec 2026 [ASX PDF · p. 1](https://announcements.asx.com.au/asxpdf/20261216/pdf/077x0bypw0fgvv.pdf)
@@ -98,6 +98,17 @@ The trial missed its primary efficacy endpoint. The company also reported 50% fe
 
 Limit · The adverse event comparison addresses a separate question from the primary endpoint.
 
+[MYX](https://asxbiotech.com.au/companies/myx/) Mayne Pharma
+9 Oct 2026 [ASX PDF · p. 1](https://announcements.asx.com.au/asxpdf/20261009/pdf/07545zb478g484.pdf)
+
+IMVEXXY · post-marketing observational study
+
+#### Endometrial cancer risk
+
+Mayne reported a pooled hazard ratio of 1.00 for prescribed very-low-dose vaginal oestrogen use (95% CI 0.69–1.45).
+
+Limit · Observational safety analysis across products. The interval does not exclude a change in risk.
+
 [SNT](https://asxbiotech.com.au/companies/snt/) SYNTARA LIMITED
 7 Oct 2026 [ASX PDF · p. 1](https://announcements.asx.com.au/asxpdf/20261007/pdf/075144bspyw4xv.pdf)
 
@@ -164,6 +175,17 @@ Across 411 patients, the study reported deep infection in 0.7% and superficial i
 
 Limit · The study covered 474 defects. The reported percentages use patients as the denominator.
 
+[CYV](https://asxbiotech.com.au/companies/cyv/) CERYVYN THERAPEUTICS LIMITED
+31 Aug 2026 [ASX PDF · p. 14](https://announcements.asx.com.au/asxpdf/20260831/pdf/073jsb5lv7bg40.pdf)
+
+Opthea (OPT) · COAST and ShORe phase 3
+
+#### Wet age-related macular degeneration
+
+Ceryvyn reported that the two 2025 trials failed to demonstrate efficacy for sozinibercept.
+
+Limit · Retrospective summary of two eye trials. It does not assess the later respiratory programme.
+
 [AVH](https://asxbiotech.com.au/companies/avh/) AVITA Medical
 19 Aug 2026 [ASX PDF · p. 1](https://announcements.asx.com.au/asxpdf/20260819/pdf/072x79nv1sm9hr.pdf)
 
@@ -229,6 +251,17 @@ SNT-4728 · Phase II
 In a 41-patient study, Syntara reported reduced inflammation on one side of the putamen after 12 weeks (p = 0.0145). Other predefined regions showed no significant change.
 
 Limit · This preliminary imaging finding alone cannot establish improvement in symptoms or prevention of Parkinson’s disease.
+
+[NX1](https://asxbiotech.com.au/companies/nx1/) NEXALIS THERAPEUTICS LTD
+6 Jul 2026 [ASX PDF · p. 2](https://announcements.asx.com.au/asxpdf/20260706/pdf/071f1f4k30dnm4.pdf)
+
+Nexalis (formerly InhaleRx) · IRX-616a phase 1
+
+#### Safety in healthy volunteers
+
+Nexalis reported no serious adverse events following completion of the trial.
+
+Limit · The formal study report was delayed. Healthy volunteer data cannot establish patient benefit.
 
 [AVE](https://asxbiotech.com.au/companies/ave/) AVECHO BIOTECHNOLOGY LIMITED
 24 Jun 2026 [ASX PDF · p. 1](https://announcements.asx.com.au/asxpdf/20260624/pdf/070ybr28199703.pdf)
@@ -494,6 +527,17 @@ Firebrick reported 40% lower overall cold severity versus saline spray when trea
 
 Limit · This timing subgroup cannot establish the average effect for everyone enrolled.
 
+[FPH](https://asxbiotech.com.au/companies/fph/) Fisher & Paykel Healthcare
+28 May 2025 [ASX PDF · p. 20](https://announcements.asx.com.au/asxpdf/20250528/pdf/06k56fclp51n30.pdf)
+
+Nasal high flow versus noninvasive ventilation
+
+#### Acute respiratory failure
+
+Fisher & Paykel Healthcare cited a randomised trial supporting nasal high flow as an alternative for most causes of acute respiratory failure.
+
+Limit · The issuer summarised an external study. This does not establish superiority or apply to every patient group.
+
 [IMM](https://asxbiotech.com.au/companies/imm/) Immutep
 26 May 2025 [ASX PDF · p. 1](https://announcements.asx.com.au/asxpdf/20250526/pdf/06k2rjy0tfffjy.pdf)
 
@@ -582,6 +626,17 @@ Alterity reported statistically significant slowing of progression on the UMSARS
 
 Limit · The maximum reported effect should not be applied to both doses.
 
+[TRP](https://asxbiotech.com.au/companies/trp/) TISSUE REPAIR LTD
+29 Jan 2025 [ASX PDF · p. 2](https://announcements.asx.com.au/asxpdf/20250129/pdf/06dy44mbbtf1ks.pdf)
+
+TR987 phase 2b · historical readout
+
+#### Complete wound closure
+
+Tissue Repair cited a 20 percentage point absolute improvement in the proportion achieving complete wound closure.
+
+Limit · The 2025 phase 3 programme announcement recaps earlier data. It provides no phase 3 outcome.
+
 [PER](https://asxbiotech.com.au/companies/per/) PERCHERON THERAPEUTICS LIMITED
 18 Dec 2024 [ASX PDF · p. 1](https://announcements.asx.com.au/asxpdf/20241218/pdf/06cshch7x5mcq3.pdf)
 
@@ -647,6 +702,17 @@ EMView diagnostic study
 On unseen data the algorithm achieved 92% sensitivity and 85% specificity for haemorrhage.
 
 Limit · The study enrolled 307 participants, including 277 with suspected acute stroke. Performance may differ in other settings.
+
+[COH](https://asxbiotech.com.au/companies/coh/) Cochlear
+15 Aug 2024 [ASX PDF · p. 12-14](https://announcements.asx.com.au/asxpdf/20240815/pdf/066mmnxwsg85ht.pdf)
+
+Cochlear-sponsored Melbourne follow-up
+
+#### Cognition after cochlear implantation
+
+Investigators reported improved executive function and working memory in older adults after four and a half years of implant use.
+
+Limit · Follow-up study. Changes over time alone cannot establish causality.
 
 [ACW](https://asxbiotech.com.au/companies/acw/) Actinogen Medical
 12 Aug 2024 [ASX PDF · p. 1](https://announcements.asx.com.au/asxpdf/20240812/pdf/066j2h2hy4yks3.pdf)
@@ -944,6 +1010,17 @@ PARA_OA_008 phase 2
 Paradigm reported meeting its primary synovial fluid biomarker endpoint in a 61-person study.
 
 Limit · Biomarker changes alone cannot establish pain relief.
+
+[AFP](https://asxbiotech.com.au/companies/afp/) AFT Pharmaceuticals
+27 Jul 2022 [ASX PDF · p. 2](https://announcements.asx.com.au/asxpdf/20220727/pdf/45c669ny89s9jz.pdf)
+
+Pascomer · facial angiofibromas
+
+#### Two-point investigator assessment response
+
+Neither dose significantly outperformed placebo on the two-point criterion at 26 weeks. The study enrolled 107 participants.
+
+Limit · The one-point analysis favoured both doses but used an exploratory threshold.
 
 [IMU](https://asxbiotech.com.au/companies/imu/) IMUGENE LIMITED
 27 Jun 2022 [ASX PDF · p. 1](https://announcements.asx.com.au/asxpdf/20220627/pdf/45b86j72v78v50.pdf)

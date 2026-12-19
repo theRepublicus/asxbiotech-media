@@ -255,7 +255,15 @@ if (sectorSearch) {
   function filterDisclosures() {
     const term = sectorSearch.value.toLowerCase().trim()
     for (const row of records) row.hidden = !row.textContent.toLowerCase().includes(term)
-    document.getElementById('sector-count').textContent = records.filter(row => !row.hidden).length + ' of ' + records.length + ' filings'
+    const annual = document.getElementById('annual-issuance')
+    const events = records.filter(row => !annual?.contains(row))
+    let message = events.filter(row => !row.hidden).length + ' of ' + events.length + ' disclosures'
+    if (annual) {
+      const matches = annual.querySelectorAll('.sector-event:not([hidden])').length
+      annual.hidden = matches === 0
+      message += ' · ' + matches + ' annual figures'
+    }
+    document.getElementById('sector-count').textContent = message
   }
   sectorSearch.addEventListener('input', filterDisclosures)
   filterDisclosures()
