@@ -13,13 +13,15 @@ As of 20 Dec 2026 · Historical cash scenarios. The ranked comparison uses recon
 
 45 of 118 in quarterly comparison
 
-9 under 12 months, unflagged
+10 under 12 months, unflagged
 
-28 for review
+27 for review
 
 Methodology and review flags
 
 Months of cash = quarter-end cash and equivalents ÷ net quarterly operating outflow × 3. The screen uses unrounded figures. Bars stop at 24 months. Change compares outflow with the immediately preceding quarter. A dash means no comparable quarter.
+
+For a worked example, [compare operating cash outflows across 34 companies](https://asxbiotech.com.au/sector/state-of-asx-biotech-2026-09/) in the June and September 2026 quarters.
 
 Item 8.5 shows the company’s reported quarters of funding. Available funding can include undrawn facilities. Our cash measure excludes these and investments held outside cash equivalents. Deposits, tax receipts, one-off costs and changes in trial spending can materially change the picture.
 
@@ -161,7 +163,7 @@ Appendix 4C filed 30 Oct 2026 · Available funding $4.329m · [Model spending ch
 Disclosures to check
 18 Dec 2026 · [Voluntary Administration Update](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03180638)
 
-[OSS](https://asxbiotech.com.au/companies/oss/#funds) OCEAN SCIENCES LTD Check later filings
+[OSS](https://asxbiotech.com.au/companies/oss/#funds) OCEAN SCIENCES LTD
 
 $0.072m
 
@@ -182,10 +184,6 @@ Appendix 4C filed 30 Oct 2026 · Available funding $0.072m · [Model spending ch
 [30 Sep 2026](https://announcements.asx.com.au/asxpdf/20261030/pdf/076236lmvgmcf0.pdf) · Cash $0.072m · Outflow $0.177m
 
 [30 Jun 2026](https://announcements.asx.com.au/asxpdf/20260731/pdf/072984lflhs7vg.pdf) · Cash $0.253m · Outflow $0.468m
-Disclosures to check
-4 Nov 2026 · [Ocean Sciences secures commitments for $700,000 Placement](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03161914)
-
-2 Nov 2026 · [Trading Halt](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03160982)
 
 [IMU](https://asxbiotech.com.au/companies/imu/#funds) IMUGENE LIMITED
 
