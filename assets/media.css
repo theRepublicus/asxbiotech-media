@@ -588,3 +588,20 @@ header.expanded-nav {position:static}
   .reading h1,.research h1,main > h1 {overflow-wrap:anywhere}
   .reading h1 {text-wrap:pretty}
 }
+
+/* Keep the light wordmark legible in both colour schemes and printed reports. */
+.top .wordmark,.chart-signature {
+  display:block;background:#071d49;border-radius:5px;
+  print-color-adjust:exact;-webkit-print-color-adjust:exact;
+}
+.top .wordmark {width:clamp(126px,40vw,166px);padding:6px 11px;flex:none}
+.top .wordmark img {display:block;width:100%;height:auto}
+.chart-credit {display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.chart-signature {width:98px;height:auto;padding:4px 8px;opacity:.78;margin-left:auto;pointer-events:none}
+.basket-top .chart-signature {margin-top:10px}
+@media(max-width:580px){.top .wordmark{padding:5px 9px;width:min(39vw,145px)}}
+@media print {
+  header {position:static!important}
+  .top nav,.top .search,.top .watch {display:none}
+  .basket-top,#chart {break-inside:avoid}
+}
