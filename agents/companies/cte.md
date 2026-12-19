@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/cte/
 
 ASX · CTE / Clinical trial services
 
-A$1.23 -0.40% Close · 17 Dec 2026
+A$1.23 +0.00% Close · 18 Dec 2026
 
 Market cap
 
@@ -14,11 +14,11 @@ A$60.00m
 
 Volume
 
-1,761
+0
 
 Day range
 
-$1.23 – $1.24
+$1.23 – $1.23
 
 52-week range
 
@@ -38,11 +38,11 @@ Stores and ships clinical trial drugs and cell therapies at controlled temperatu
 
 Previous close
 
-A$1.24
+A$1.23
 
 Open
 
-A$1.24
+A$1.23
 
 Shares on issue
 
