@@ -1,7 +1,7 @@
 (() => {
   'use strict';
   const id = document.currentScript.dataset.stream;
-  if (location.origin !== 'https://asxbiotech.com.au' || !/^G-[A-Z0-9]{6,20}$/.test(id)) return;
+  if (location.origin !== 'https://asxbiotech.com.au' || id !== 'G-3JRJTSN2RE') return;
   const key = 'asxb:analytics:v1';
   const read = () => { try { return localStorage.getItem(key); } catch { return null; } };
   const settings = document.createElement('button');
@@ -17,19 +17,20 @@
   let active = false;
   function tag(){ window.dataLayer.push(arguments); }
   function enable(){
-    if (active) return;
+    if (active || navigator.globalPrivacyControl === true) return;
     active = true;
     window.dataLayer = window.dataLayer || [];
     tag('consent','default',{analytics_storage:'granted',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
     let referrer = '';
     try { referrer = new URL(document.referrer).origin + '/'; } catch {}
-    tag('set',{page_location:location.origin+location.pathname,page_referrer:referrer});
+    tag('set',{...context,allow_google_signals:false,allow_ad_personalization_signals:false,
+      page_location:location.origin+location.pathname,page_referrer:referrer});
     tag('js',new Date());
-    tag('config',id,{...context,send_page_view:true,allow_google_signals:false,
-      allow_ad_personalization_signals:false,page_location:location.origin+location.pathname,page_referrer:referrer});
+    // The container configures GA4 and owns the initial page view.
+    window.dataLayer.push({'gtm.start':Date.now(),event:'gtm.js'});
     const script = document.createElement('script');
     script.async = true;
-    script.src = 'https://www.googletagmanager.com/gtag/js?id='+id;
+    script.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-WJW44PPW';
     document.head.append(script);
   }
   function disable(){
@@ -37,7 +38,7 @@
       tag('consent','update',{analytics_storage:'denied'});
       window['ga-disable-'+id] = true;
     }
-    for (const name of ['_ga','_ga_'+id.slice(2)]) {
+    for (const name of ['_ga','_ga_'+id.slice(2),'_ga_GJKV2P2SFF']) {
       for (const domain of ['', '; domain=asxbiotech.com.au']) document.cookie=name+'=; Max-Age=0; path=/'+domain;
     }
     if (active) location.reload();
