@@ -44,7 +44,7 @@
   window.addEventListener('storage', e => { if (!e.key || e.key === key) read() })
   window.addEventListener('pageshow', e => { if (e.persisted) read() })
 })()
-</script><link rel="stylesheet" href="assets/media.css?v=theme1"><script defer src="assets/media.js"></script><script defer src="/assets/measurement.js" data-stream="G-3JRJTSN2RE"></script><link rel="alternate" type="text/markdown" href="https://asxbiotech.com.au/agents/companies.md"><link rel="help" href="https://asxbiotech.com.au/llms.txt"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "ASX biotech companies", "url": "https://asxbiotech.com.au/companies/", "description": "Find company profiles, filings and individual research on clinical evidence, commercial progress and funding across ASX biotech stocks.", "inLanguage": "en-AU", "isPartOf": {"@type": "WebSite", "name": "ASXBiotech", "url": "https://asxbiotech.com.au/"}, "encoding": {"@type": "MediaObject", "encodingFormat": "text/markdown", "contentUrl": "https://asxbiotech.com.au/agents/companies.md"}}</script><link rel="index" type="application/json" href="https://asxbiotech.com.au/agents/index.json"></head>
+</script><link rel="stylesheet" href="assets/media.css?v=watch1"><script defer src="assets/media.js?v=watch1"></script><script defer src="/assets/measurement.js" data-stream="G-3JRJTSN2RE"></script><link rel="alternate" type="text/markdown" href="https://asxbiotech.com.au/agents/companies.md"><link rel="help" href="https://asxbiotech.com.au/llms.txt"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "ASX biotech companies", "url": "https://asxbiotech.com.au/companies/", "description": "Find company profiles, filings and individual research on clinical evidence, commercial progress and funding across ASX biotech stocks.", "inLanguage": "en-AU", "isPartOf": {"@type": "WebSite", "name": "ASXBiotech", "url": "https://asxbiotech.com.au/"}, "encoding": {"@type": "MediaObject", "encodingFormat": "text/markdown", "contentUrl": "https://asxbiotech.com.au/agents/companies.md"}}</script><link rel="index" type="application/json" href="https://asxbiotech.com.au/agents/index.json"></head>
 <body><a class="skip" href="companies/#main">Skip to content</a><header><div class="wrap top"><a href="./" class="logo wordmark" aria-label="ASXBiotech home"><img class="light-mark" src="assets/asxbiotech-wordmark-black.png" width="2022" height="487" alt="ASXBiotech"><img class="dark-mark" src="assets/asxbiotech-wordmark.png" width="2022" height="487" alt="ASXBiotech"></a>
 <nav aria-label="Main"><a href="news/" aria-current="false">News</a><a href="companies/" aria-current="page">Companies</a><a href="clinical-calendar/" aria-current="false">Calendar</a><a href="tools/" aria-current="false">Research</a></nav>
 <a href="companies/?search=1" class="search right flex" aria-label="Find a company"><svg width="17" height="17" stroke="currentColor" fill="none" stroke-width="2"><circle cx="7" cy="7" r="5.7"/><path d="M11 11L16 16"/></svg><span>Search companies</span></a>
@@ -55,363 +55,601 @@
 </svg></button></div></header>
 <main id="main" tabindex="-1">
 <h1 id="directory">ASX biotech companies</h1><div class="update-note">The directory is scheduled to refresh every six hours. Watchlist changes are saved immediately in this browser. <a class="link" href="tools/#updates">Update schedule</a></div>
+<p id="watch-help" hidden>Tap a star to save a company to <a class="link" href="companies/?saved=1">your watchlist</a> in this browser.</p>
+<p id="watch-error" role="alert" hidden>Couldn’t update your watchlist. Allow site storage in this browser and try again.</p>
 <div class="directory">
 <input type="search" placeholder="Company, ticker or topic" aria-label="Search by company, ticker or topic" id="filter">
-<output id="result-count" aria-live="polite"></output><div class="directory-row labels"><span>Company profile</span><span>Analysis</span></div>
+<output id="result-count" aria-live="polite"></output><div class="directory-row labels"><span>Company profile</span><span>Analysis</span><span>Watchlist</span></div>
 <div class="directory-row" data-code="1AD">
 <a href="companies/1ad/"><span class=tag><img class="symbol light" src="assets/logos/1AD.png" width="24" height="24" alt="" loading="lazy">1AD</span><strong>ADALTA LIMITED</strong></a>
 <a class="question" href="company-research/1ad/">What would move EW-001 from manufacturing to the clinic?</a>
+<button hidden type="button" class="save-company" data-follow="1AD" aria-label="Watch 1AD" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="1AI">
 <a href="companies/1ai/"><span class=tag><img class="symbol light" src="assets/logos/1AI.png" width="24" height="24" alt="" loading="lazy">1AI</span><strong>ALGORAE PHARMACEUTICALS LIMITED</strong></a>
 <a class="question" href="company-research/1ai/">How useful are GapWatch shortage forecasts?</a>
+<button hidden type="button" class="save-company" data-follow="1AI" aria-label="Watch 1AI" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="4DX">
 <a href="companies/4dx/"><span class=tag><img class="symbol light" src="assets/logos/4DX.png" width="24" height="24" alt="" loading="lazy">4DX</span><strong>4DMedical</strong></a>
 <a class="question" href="company-research/4dx/">When does a CT:VQ agreement become recurring revenue?</a>
+<button hidden type="button" class="save-company" data-follow="4DX" aria-label="Watch 4DX" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="ACL">
 <a href="companies/acl/"><span class=tag><img class="symbol light" src="assets/logos/ACL.png" width="24" height="24" alt="" loading="lazy">ACL</span><strong>Australian Clinical Labs</strong></a>
 <a class="question" href="company-research/acl/">How much flexibility does the next bank facility give pathology operations?</a>
+<button hidden type="button" class="save-company" data-follow="ACL" aria-label="Watch ACL" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="ACR">
 <a href="companies/acr/"><span class=tag><img class="symbol light" src="assets/logos/ACR.png" width="24" height="24" alt="" loading="lazy">ACR</span><strong>ACRUX LIMITED</strong></a>
 <a class="question" href="company-research/acr/">What remains before the testosterone spray enters Phase 3?</a>
+<button hidden type="button" class="save-company" data-follow="ACR" aria-label="Watch ACR" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="ACW">
 <a href="companies/acw/"><span class=tag><img class="symbol light" src="assets/logos/ACW.png" width="24" height="24" alt="" loading="lazy">ACW</span><strong>Actinogen Medical</strong></a>
 <a class="question" href="company-research/acw/">What can the Xanamem extension actually show?</a>
+<button hidden type="button" class="save-company" data-follow="ACW" aria-label="Watch ACW" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="ADO">
 <a href="companies/ado/"><span class=tag><img class="symbol light" src="assets/logos/ADO.png" width="24" height="24" alt="" loading="lazy">ADO</span><strong>ANTEOTECH LTD</strong></a>
 <a class="question" href="company-research/ado/">How much of the grant can support operations?</a>
+<button hidden type="button" class="save-company" data-follow="ADO" aria-label="Watch ADO" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="AFP">
 <a href="companies/afp/"><span class=tag><img class="symbol light" src="assets/logos/AFP.png" width="24" height="24" alt="" loading="lazy">AFP</span><strong>AFT Pharmaceuticals</strong></a>
 <a class="question" href="company-research/afp/">What would a US eye drop filing change?</a>
+<button hidden type="button" class="save-company" data-follow="AFP" aria-label="Watch AFP" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="AGN">
 <a href="companies/agn/"><span class=tag><img class="symbol light" src="assets/logos/AGN.png" width="24" height="24" alt="" loading="lazy">AGN</span><strong>ARGENICA THERAPEUTICS LIMITED</strong></a>
 <a class="question" href="company-research/agn/">What would resolve the US hold on Xaranetide?</a>
+<button hidden type="button" class="save-company" data-follow="AGN" aria-label="Watch AGN" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="ALA">
 <a href="companies/ala/"><span class=tag><img class="symbol light" src="assets/logos/ALA.png" width="24" height="24" alt="" loading="lazy">ALA</span><strong>Arovella Therapeutics</strong></a>
 <a class="question" href="company-research/ala/">What does the first ALA-101 dose group establish?</a>
+<button hidden type="button" class="save-company" data-follow="ALA" aria-label="Watch ALA" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="ALC">
 <a href="companies/alc/"><span class=tag><img class="symbol light" src="assets/logos/ALC.png" width="24" height="24" alt="" loading="lazy">ALC</span><strong>Alcidion Group</strong></a>
 <a class="question" href="company-research/alc/">How much of Miya Flow is live in hospitals?</a>
+<button hidden type="button" class="save-company" data-follow="ALC" aria-label="Watch ALC" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="AN1">
 <a href="companies/an1/"><span class=tag><img class="symbol light" src="assets/logos/AN1.png" width="24" height="24" alt="" loading="lazy">AN1</span><strong>ANAGENICS LIMITED</strong></a>
 <a class="question" href="company-research/an1/">What is the haircare IP earn-out worth in cash?</a>
+<button hidden type="button" class="save-company" data-follow="AN1" aria-label="Watch AN1" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="ANN">
 <a href="companies/ann/"><span class=tag><img class="symbol light" src="assets/logos/ANN.png" width="24" height="24" alt="" loading="lazy">ANN</span><strong>Ansell</strong></a>
 <a class="question" href="company-research/ann/">Can industrial sales translate into better earnings?</a>
+<button hidden type="button" class="save-company" data-follow="ANN" aria-label="Watch ANN" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="ANR">
 <a href="companies/anr/"><span class=tag><img class="symbol light" src="assets/logos/ANR.png" width="24" height="24" alt="" loading="lazy">ANR</span><strong>ANATARA LIFESCIENCES LTD</strong></a>
 <a class="question" href="company-research/anr/">What would make the obesity program ready for the next stage?</a>
+<button hidden type="button" class="save-company" data-follow="ANR" aria-label="Watch ANR" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="ARX">
 <a href="companies/arx/"><span class=tag><img class="symbol light" src="assets/logos/ARX.png" width="24" height="24" alt="" loading="lazy">ARX</span><strong>Aroa Biosurgery</strong></a>
 <a class="question" href="company-research/arx/">How does outpatient reimbursement affect Symphony demand?</a>
+<button hidden type="button" class="save-company" data-follow="ARX" aria-label="Watch ARX" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="ATH">
 <a href="companies/ath/"><span class=tag><img class="symbol light" src="assets/logos/ATH.png" width="24" height="24" alt="" loading="lazy">ATH</span><strong>Alterity Therapeutics</strong></a>
 <a class="question" href="company-research/ath/">When does ATH434 Phase 3 spending become committed?</a>
+<button hidden type="button" class="save-company" data-follow="ATH" aria-label="Watch ATH" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="ATX">
 <a href="companies/atx/"><span class=tag><img class="symbol light" src="assets/logos/ATX.png" width="24" height="24" alt="" loading="lazy">ATX</span><strong>Amplia Therapeutics</strong></a>
 <a class="question" href="company-research/atx/">How should investors read the next Narmafotinib combination update?</a>
+<button hidden type="button" class="save-company" data-follow="ATX" aria-label="Watch ATX" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="AVE">
 <a href="companies/ave/"><span class=tag><img class="symbol light" src="assets/logos/AVE.png" width="24" height="24" alt="" loading="lazy">AVE</span><strong>AVECHO BIOTECHNOLOGY LIMITED</strong></a>
 <a class="question" href="company-research/ave/">Are new insomnia study sites bringing in patients?</a>
+<button hidden type="button" class="save-company" data-follow="AVE" aria-label="Watch AVE" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="AVH">
 <a href="companies/avh/"><span class=tag><img class="symbol light" src="assets/logos/AVH.png" width="24" height="24" alt="" loading="lazy">AVH</span><strong>AVITA Medical</strong></a>
 <a class="question" href="company-research/avh/">How repeatable is RECELL cash generation?</a>
+<button hidden type="button" class="save-company" data-follow="AVH" aria-label="Watch AVH" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="AVR">
 <a href="companies/avr/"><span class=tag><img class="symbol light" src="assets/logos/AVR.png" width="24" height="24" alt="" loading="lazy">AVR</span><strong>Anteris Technologies</strong></a>
 <a class="question" href="company-research/avr/">What changes when the Medtronic standstill ends?</a>
+<button hidden type="button" class="save-company" data-follow="AVR" aria-label="Watch AVR" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="AYA">
 <a href="companies/aya/"><span class=tag><img class="symbol light" src="assets/logos/AYA.png" width="24" height="24" alt="" loading="lazy">AYA</span><strong>Artrya</strong></a>
 <a class="question" href="company-research/aya/">How much cash comes from Salix customers?</a>
+<button hidden type="button" class="save-company" data-follow="AYA" aria-label="Watch AYA" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="BB1">
 <a href="companies/bb1/"><span class=tag><img class="symbol light" src="assets/logos/BB1.png" width="24" height="24" alt="" loading="lazy">BB1</span><strong>BlinkLab</strong></a>
 <a class="question" href="company-research/bb1/">What evidence will support the BlinkLab Dx 1 submission?</a>
+<button hidden type="button" class="save-company" data-follow="BB1" aria-label="Watch BB1" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="BDX">
 <a href="companies/bdx/"><span class=tag><img class="symbol light" src="assets/logos/BDX.png" width="24" height="24" alt="" loading="lazy">BDX</span><strong>BCAL DIAGNOSTICS LIMITED</strong></a>
 <a class="question" href="company-research/bdx/">What stands between BREASTESTplus 2 validation and paid tests?</a>
+<button hidden type="button" class="save-company" data-follow="BDX" aria-label="Watch BDX" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="BIT">
 <a href="companies/bit/"><span class=tag><img class="symbol light" src="assets/logos/BIT.png" width="24" height="24" alt="" loading="lazy">BIT</span><strong>BIOTRON LIMITED</strong></a>
 <a class="question" href="company-research/bit/">How could EMA advice change the SedRx study budget?</a>
+<button hidden type="button" class="save-company" data-follow="BIT" aria-label="Watch BIT" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="BLS">
 <a href="companies/bls/"><span class=tag><img class="symbol light" src="assets/logos/BLS.png" width="24" height="24" alt="" loading="lazy">BLS</span><strong>BLS Pharmaceuticals</strong></a>
 <a class="question" href="company-research/bls/">When can the Scottish facility contribute revenue?</a>
+<button hidden type="button" class="save-company" data-follow="BLS" aria-label="Watch BLS" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="BOT">
 <a href="companies/bot/"><span class=tag><img class="symbol dark" src="assets/logos/BOT.png" width="24" height="24" alt="" loading="lazy">BOT</span><strong>Botanix Pharmaceuticals</strong></a>
 <a class="question" href="company-research/bot/">Does Sofdra use continue after the first prescription?</a>
+<button hidden type="button" class="save-company" data-follow="BOT" aria-label="Watch BOT" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="CAN">
 <a href="companies/can/"><span class=tag><img class="symbol light" src="assets/logos/CAN.png" width="24" height="24" alt="" loading="lazy">CAN</span><strong>CANN GROUP LIMITED</strong></a>
 <a class="question" href="company-research/can/">How quickly do Mildura shipments turn into cash?</a>
+<button hidden type="button" class="save-company" data-follow="CAN" aria-label="Watch CAN" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="CGS">
 <a href="companies/cgs/"><span class=tag><img class="symbol light" src="assets/logos/CGS.png" width="24" height="24" alt="" loading="lazy">CGS</span><strong>Cogstate</strong></a>
 <a class="question" href="company-research/cgs/">How much clinical trial work converts to revenue this year?</a>
+<button hidden type="button" class="save-company" data-follow="CGS" aria-label="Watch CGS" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="CHM">
 <a href="companies/chm/"><span class=tag><img class="symbol light" src="assets/logos/CHM.png" width="24" height="24" alt="" loading="lazy">CHM</span><strong>CHIMERIC THERAPEUTICS LIMITED</strong></a>
 <a class="question" href="company-research/chm/">What can follow-up add to the CDH17 results?</a>
+<button hidden type="button" class="save-company" data-follow="CHM" aria-label="Watch CHM" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="CMB">
 <a href="companies/cmb/"><span class=tag><img class="symbol dark" src="assets/logos/CMB.png" width="24" height="24" alt="" loading="lazy">CMB</span><strong>CAMBIUM BIO LIMITED</strong></a>
 <a class="question" href="company-research/cmb/">When will CAMOMILE-2 begin generating evidence?</a>
+<button hidden type="button" class="save-company" data-follow="CMB" aria-label="Watch CMB" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="CMP">
 <a href="companies/cmp/"><span class=tag><img class="symbol light" src="assets/logos/CMP.png" width="24" height="24" alt="" loading="lazy">CMP</span><strong>Compumedics</strong></a>
 <a class="question" href="company-research/cmp/">Which parts of Somfit can support US sales?</a>
+<button hidden type="button" class="save-company" data-follow="CMP" aria-label="Watch CMP" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="COH">
 <a href="companies/coh/"><span class=tag><img class="symbol light" src="assets/logos/COH.png" width="24" height="24" alt="" loading="lazy">COH</span><strong>Cochlear</strong></a>
 <a class="question" href="company-research/coh/">Is cochlear implant growth coming from new users or upgrades?</a>
+<button hidden type="button" class="save-company" data-follow="COH" aria-label="Watch COH" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="COV">
 <a href="companies/cov/"><span class=tag><img class="symbol light" src="assets/logos/COV.png" width="24" height="24" alt="" loading="lazy">COV</span><strong>CLEO DIAGNOSTICS LTD</strong></a>
 <a class="question" href="company-research/cov/">What needs to happen before the ovarian test can launch?</a>
+<button hidden type="button" class="save-company" data-follow="COV" aria-label="Watch COV" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="CSL">
 <a href="companies/csl/"><span class=tag><img class="symbol light" src="assets/logos/CSL.png" width="24" height="24" alt="" loading="lazy">CSL</span><strong>CSL Limited</strong></a>
 <a class="question" href="company-research/csl/">How much of CSL’s earnings change reached operating cash flow?</a>
+<button hidden type="button" class="save-company" data-follow="CSL" aria-label="Watch CSL" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="CTE">
 <a href="companies/cte/"><span class=tag><img class="symbol light" src="assets/logos/CTE.png" width="24" height="24" alt="" loading="lazy">CTE</span><strong>Cryosite</strong></a>
 <a class="question" href="company-research/cte/">Can Auburn earn enough to absorb its fixed costs?</a>
+<button hidden type="button" class="save-company" data-follow="CTE" aria-label="Watch CTE" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="CU6">
 <a href="companies/cu6/"><span class=tag><img class="symbol light" src="assets/logos/CU6.png" width="24" height="24" alt="" loading="lazy">CU6</span><strong>Clarity Pharmaceuticals</strong></a>
 <a class="question" href="company-research/cu6/">Which imaging study will answer the next question?</a>
+<button hidden type="button" class="save-company" data-follow="CU6" aria-label="Watch CU6" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="CUV">
 <a href="companies/cuv/"><span class=tag><img class="symbol light" src="assets/logos/CUV.png" width="24" height="24" alt="" loading="lazy">CUV</span><strong>Clinuvel</strong></a>
 <a class="question" href="company-research/cuv/">How much can SCENESSE sales fund beyond the existing business?</a>
+<button hidden type="button" class="save-company" data-follow="CUV" aria-label="Watch CUV" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="CVB">
 <a href="companies/cvb/"><span class=tag><img class="symbol light" src="assets/logos/CVB.png" width="24" height="24" alt="" loading="lazy">CVB</span><strong>CurveBeam AI</strong></a>
 <a class="question" href="company-research/cvb/">Would a new HiRise indication lift use of existing scanners?</a>
+<button hidden type="button" class="save-company" data-follow="CVB" aria-label="Watch CVB" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="CYC">
 <a href="companies/cyc/"><span class=tag><img class="symbol light" src="assets/logos/CYC.png" width="24" height="24" alt="" loading="lazy">CYC</span><strong>Cyclopharm</strong></a>
 <a class="question" href="company-research/cyc/">How many US Technegas sites generate repeat orders?</a>
+<button hidden type="button" class="save-company" data-follow="CYC" aria-label="Watch CYC" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="CYP">
 <a href="companies/cyp/"><span class=tag><img class="symbol light" src="assets/logos/CYP.png" width="24" height="24" alt="" loading="lazy">CYP</span><strong>CYNATA THERAPEUTICS LIMITED</strong></a>
 <a class="question" href="company-research/cyp/">What would a Cymerus deal leave with shareholders?</a>
+<button hidden type="button" class="save-company" data-follow="CYP" aria-label="Watch CYP" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="CYV">
 <a href="companies/cyv/"><span class=tag><img class="symbol light" src="assets/logos/CYV.png" width="24" height="24" alt="" loading="lazy">CYV</span><strong>CERYVYN THERAPEUTICS LIMITED</strong></a>
 <a class="question" href="company-research/cyv/">What evidence would justify further spending on CYV-101?</a>
+<button hidden type="button" class="save-company" data-follow="CYV" aria-label="Watch CYV" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="DVL">
 <a href="companies/dvl/"><span class=tag><img class="symbol light" src="assets/logos/DVL.png" width="24" height="24" alt="" loading="lazy">DVL</span><strong>DORSAVI LTD</strong></a>
 <a class="question" href="company-research/dvl/">Are distributor agreements creating repeat demand?</a>
+<button hidden type="button" class="save-company" data-follow="DVL" aria-label="Watch DVL" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="DXB">
 <a href="companies/dxb/"><span class=tag><img class="symbol light" src="assets/logos/DXB.png" width="24" height="24" alt="" loading="lazy">DXB</span><strong>Dimerix</strong></a>
 <a class="question" href="company-research/dxb/">Which Dimerix trial is moving towards a readout?</a>
+<button hidden type="button" class="save-company" data-follow="DXB" aria-label="Watch DXB" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="EBR">
 <a href="companies/ebr/"><span class=tag><img class="symbol light" src="assets/logos/EBR.png" width="24" height="24" alt="" loading="lazy">EBR</span><strong>EBR Systems</strong></a>
 <a class="question" href="company-research/ebr/">What would Medicare coverage mean for WiSE CRT?</a>
+<button hidden type="button" class="save-company" data-follow="EBR" aria-label="Watch EBR" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="ECS">
 <a href="companies/ecs/"><span class=tag><img class="symbol light" src="assets/logos/ECS.png" width="24" height="24" alt="" loading="lazy">ECS</span><strong>ECS BOTANICS HOLDINGS LTD</strong></a>
 <a class="question" href="company-research/ecs/">How much UK distribution revenue stays with the company?</a>
+<button hidden type="button" class="save-company" data-follow="ECS" aria-label="Watch ECS" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="EIQ">
 <a href="companies/eiq/"><span class=tag><img class="symbol light" src="assets/logos/EIQ.png" width="24" height="24" alt="" loading="lazy">EIQ</span><strong>Echo IQ</strong></a>
 <a class="question" href="company-research/eiq/">Will EchoSolv change care after a positive scan?</a>
+<button hidden type="button" class="save-company" data-follow="EIQ" aria-label="Watch EIQ" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="EMV">
 <a href="companies/emv/"><span class=tag><img class="symbol light" src="assets/logos/EMV.png" width="24" height="24" alt="" loading="lazy">EMV</span><strong>EMVision Medical Devices</strong></a>
 <a class="question" href="company-research/emv/">Where will the emu scanner evidence apply?</a>
+<button hidden type="button" class="save-company" data-follow="EMV" aria-label="Watch EMV" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="ENP">
 <a href="companies/enp/"><span class=tag><img class="symbol light" src="assets/logos/ENP.png" width="24" height="24" alt="" loading="lazy">ENP</span><strong>ENTROPY NEURODYNAMICS LIMITED</strong></a>
 <a class="question" href="company-research/enp/">What would establish a start date for the UCSF study?</a>
+<button hidden type="button" class="save-company" data-follow="ENP" aria-label="Watch ENP" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="EPI">
 <a href="companies/epi/"><span class=tag><img class="symbol light" src="assets/logos/EPI.png" width="24" height="24" alt="" loading="lazy">EPI</span><strong>Epiminder</strong></a>
 <a class="question" href="company-research/epi/">How much observation remains after DETECT recruitment?</a>
+<button hidden type="button" class="save-company" data-follow="EPI" aria-label="Watch EPI" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="EPN">
 <a href="companies/epn/"><span class=tag><img class="symbol light" src="assets/logos/EPN.png" width="24" height="24" alt="" loading="lazy">EPN</span><strong>EPSILON HEALTHCARE LIMITED</strong></a>
 <a class="question" href="company-research/epn/">Can new dosage forms raise factory utilisation?</a>
+<button hidden type="button" class="save-company" data-follow="EPN" aria-label="Watch EPN" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="EYE">
 <a href="companies/eye/"><span class=tag><img class="symbol light" src="assets/logos/EYE.png" width="24" height="24" alt="" loading="lazy">EYE</span><strong>Nova Eye Medical</strong></a>
 <a class="question" href="company-research/eye/">How much of iTrack growth comes from outside China?</a>
+<button hidden type="button" class="save-company" data-follow="EYE" aria-label="Watch EYE" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="FPH">
 <a href="companies/fph/"><span class=tag><img class="symbol light" src="assets/logos/FPH.png" width="24" height="24" alt="" loading="lazy">FPH</span><strong>Fisher &amp; Paykel Healthcare</strong></a>
 <a class="question" href="company-research/fph/">How does the Karaka settlement affect cash available for investment?</a>
+<button hidden type="button" class="save-company" data-follow="FPH" aria-label="Watch FPH" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="FRE">
 <a href="companies/fre/"><span class=tag><img class="symbol dark" src="assets/logos/FRE.png" width="24" height="24" alt="" loading="lazy">FRE</span><strong>Firebrick Pharma</strong></a>
 <a class="question" href="company-research/fre/">How much of Nasodine spending can product receipts cover?</a>
+<button hidden type="button" class="save-company" data-follow="FRE" aria-label="Watch FRE" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="GSS">
 <a href="companies/gss/"><span class=tag><img class="symbol light" src="assets/logos/GSS.png" width="24" height="24" alt="" loading="lazy">GSS</span><strong>GENETIC SIGNATURES LIMITED</strong></a>
 <a class="question" href="company-research/gss/">What does EasyScreen need to support a standalone business?</a>
+<button hidden type="button" class="save-company" data-follow="GSS" aria-label="Watch GSS" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="HLS">
 <a href="companies/hls/"><span class=tag><img class="symbol light" src="assets/logos/HLS.png" width="24" height="24" alt="" loading="lazy">HLS</span><strong>Healius</strong></a>
 <a class="question" href="company-research/hls/">What will the pathology business retain from an Agilex sale?</a>
+<button hidden type="button" class="save-company" data-follow="HLS" aria-label="Watch HLS" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="HMD">
 <a href="companies/hmd/"><span class=tag><img class="symbol light" src="assets/logos/HMD.png" width="24" height="24" alt="" loading="lazy">HMD</span><strong>HeraMED</strong></a>
 <a class="question" href="company-research/hmd/">Will the Lee Health integration lift use of HeraCARE?</a>
+<button hidden type="button" class="save-company" data-follow="HMD" aria-label="Watch HMD" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="ID1">
 <a href="companies/id1/"><span class=tag><img class="symbol light" src="assets/logos/ID1.png" width="24" height="24" alt="" loading="lazy">ID1</span><strong>Identifai Genetics</strong></a>
 <a class="question" href="company-research/id1/">What makes a Windrose validation sample useful?</a>
+<button hidden type="button" class="save-company" data-follow="ID1" aria-label="Watch ID1" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="IDT">
 <a href="companies/idt/"><span class=tag><img class="symbol light" src="assets/logos/IDT.png" width="24" height="24" alt="" loading="lazy">IDT</span><strong>IDT AUSTRALIA LIMITED</strong></a>
 <a class="question" href="company-research/idt/">Could contract manufacturing hit revenue guidance but miss earnings?</a>
+<button hidden type="button" class="save-company" data-follow="IDT" aria-label="Watch IDT" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="IDX">
 <a href="companies/idx/"><span class=tag><img class="symbol light" src="assets/logos/IDX.png" width="24" height="24" alt="" loading="lazy">IDX</span><strong>Integral Diagnostics</strong></a>
 <a class="question" href="company-research/idx/">How much of the imaging cost program reaches cash flow?</a>
+<button hidden type="button" class="save-company" data-follow="IDX" aria-label="Watch IDX" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="ILA">
 <a href="companies/ila/"><span class=tag><img class="symbol light" src="assets/logos/ILA.png" width="24" height="24" alt="" loading="lazy">ILA</span><strong>Island Pharmaceuticals</strong></a>
 <a class="question" href="company-research/ila/">What would the Marburg survival data establish?</a>
+<button hidden type="button" class="save-company" data-follow="ILA" aria-label="Watch ILA" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="IMC">
 <a href="companies/imc/"><span class=tag><img class="symbol light" src="assets/logos/IMC.png" width="24" height="24" alt="" loading="lazy">IMC</span><strong>Immuron</strong></a>
 <a class="question" href="company-research/imc/">What does the next FDA discussion mean for Travelan?</a>
+<button hidden type="button" class="save-company" data-follow="IMC" aria-label="Watch IMC" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="IMM">
 <a href="companies/imm/"><span class=tag><img class="symbol light" src="assets/logos/IMM.png" width="24" height="24" alt="" loading="lazy">IMM</span><strong>Immutep</strong></a>
 <a class="question" href="company-research/imm/">Which Immutep program does the next clinical update concern?</a>
+<button hidden type="button" class="save-company" data-follow="IMM" aria-label="Watch IMM" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="IMR">
 <a href="companies/imr/"><span class=tag><img class="symbol light" src="assets/logos/IMR.png" width="24" height="24" alt="" loading="lazy">IMR</span><strong>Imricor Medical Systems</strong></a>
 <a class="question" href="company-research/imr/">What remains after the final VISABL-AFL submission module?</a>
+<button hidden type="button" class="save-company" data-follow="IMR" aria-label="Watch IMR" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="IMU">
 <a href="companies/imu/"><span class=tag><img class="symbol light" src="assets/logos/IMU.png" width="24" height="24" alt="" loading="lazy">IMU</span><strong>IMUGENE LIMITED</strong></a>
 <a class="question" href="company-research/imu/">How much follow-up supports the Azer-cel response data?</a>
+<button hidden type="button" class="save-company" data-follow="IMU" aria-label="Watch IMU" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="IVG">
 <a href="companies/ivg/"><span class=tag><img class="symbol light" src="assets/logos/IVG.png" width="24" height="24" alt="" loading="lazy">IVG</span><strong>INVERT GRAPHITE LIMITED</strong></a>
 <a class="question" href="company-research/ivg/">What would turn the Curtin research into a commercial asset?</a>
+<button hidden type="button" class="save-company" data-follow="IVG" aria-label="Watch IVG" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="IVX">
 <a href="companies/ivx/"><span class=tag><img class="symbol light" src="assets/logos/IVX.png" width="24" height="24" alt="" loading="lazy">IVX</span><strong>INVION LIMITED</strong></a>
 <a class="question" href="company-research/ivx/">What can the next INV386 results say about wet AMD?</a>
+<button hidden type="button" class="save-company" data-follow="IVX" aria-label="Watch IVX" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="IXC">
 <a href="companies/ixc/"><span class=tag><img class="symbol light" src="assets/logos/IXC.png" width="24" height="24" alt="" loading="lazy">IXC</span><strong>INVEX THERAPEUTICS LTD</strong></a>
 <a class="question" href="company-research/ixc/">How could a transaction change funding for REVIVE?</a>
+<button hidden type="button" class="save-company" data-follow="IXC" aria-label="Watch IXC" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="LDX">
 <a href="companies/ldx/"><span class=tag><img class="symbol light" src="assets/logos/LDX.png" width="24" height="24" alt="" loading="lazy">LDX</span><strong>Lumos Diagnostics</strong></a>
 <a class="question" href="company-research/ldx/">Which patients could a FebriDx expansion reach?</a>
+<button hidden type="button" class="save-company" data-follow="LDX" aria-label="Watch LDX" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="LGP">
 <a href="companies/lgp/"><span class=tag><img class="symbol light" src="assets/logos/LGP.png" width="24" height="24" alt="" loading="lazy">LGP</span><strong>LITTLE GREEN PHARMA LTD</strong></a>
 <a class="question" href="company-research/lgp/">Are higher production volumes turning into customer payments?</a>
+<button hidden type="button" class="save-company" data-follow="LGP" aria-label="Watch LGP" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="LTP">
 <a href="companies/ltp/"><span class=tag><img class="symbol dark" src="assets/logos/LTP.png" width="24" height="24" alt="" loading="lazy">LTP</span><strong>LTR Pharma</strong></a>
 <a class="question" href="company-research/ltp/">What could change the cost of the SPONTAN Phase 3 program?</a>
+<button hidden type="button" class="save-company" data-follow="LTP" aria-label="Watch LTP" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="M7T">
 <a href="companies/m7t/"><span class=tag><img class="symbol light" src="assets/logos/M7T.png" width="24" height="24" alt="" loading="lazy">M7T</span><strong>Mach7 Technologies</strong></a>
 <a class="question" href="company-research/m7t/">How quickly do Flamingo customers begin paying for modules?</a>
+<button hidden type="button" class="save-company" data-follow="M7T" aria-label="Watch M7T" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="MEM">
 <a href="companies/mem/"><span class=tag><img class="symbol light" src="assets/logos/MEM.png" width="24" height="24" alt="" loading="lazy">MEM</span><strong>MEMPHASYS LIMITED</strong></a>
 <a class="question" href="company-research/mem/">What would a US clearance mean for Felix adoption?</a>
+<button hidden type="button" class="save-company" data-follow="MEM" aria-label="Watch MEM" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="MSB">
 <a href="companies/msb/"><span class=tag><img class="symbol light" src="assets/logos/MSB.png" width="24" height="24" alt="" loading="lazy">MSB</span><strong>Mesoblast</strong></a>
 <a class="question" href="company-research/msb/">Can Ryoncil growth narrow Mesoblast’s funding gap?</a>
+<button hidden type="button" class="save-company" data-follow="MSB" aria-label="Watch MSB" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="MSX">
 <a href="companies/msx/"><span class=tag><img class="symbol light" src="assets/logos/MSX.png" width="24" height="24" alt="" loading="lazy">MSX</span><strong>Miro Sciences</strong></a>
 <a class="question" href="company-research/msx/">When will StemSmart begin producing Crohn’s disease data?</a>
+<button hidden type="button" class="save-company" data-follow="MSX" aria-label="Watch MSX" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="MVP">
 <a href="companies/mvp/"><span class=tag><img class="symbol light" src="assets/logos/MVP.png" width="24" height="24" alt="" loading="lazy">MVP</span><strong>Medical Developments International</strong></a>
 <a class="question" href="company-research/mvp/">Where can a new chief executive change Penthrox economics?</a>
+<button hidden type="button" class="save-company" data-follow="MVP" aria-label="Watch MVP" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="MYX">
 <a href="companies/myx/"><span class=tag><img class="symbol light" src="assets/logos/MYX.png" width="24" height="24" alt="" loading="lazy">MYX</span><strong>Mayne Pharma</strong></a>
 <a class="question" href="company-research/myx/">How could the convertible notes affect existing shareholders?</a>
+<button hidden type="button" class="save-company" data-follow="MYX" aria-label="Watch MYX" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="NAN">
 <a href="companies/nan/"><span class=tag><img class="symbol light" src="assets/logos/NAN.png" width="24" height="24" alt="" loading="lazy">NAN</span><strong>Nanosonics</strong></a>
 <a class="question" href="company-research/nan/">How much can CORIS add to the trophon business?</a>
+<button hidden type="button" class="save-company" data-follow="NAN" aria-label="Watch NAN" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="NC6">
 <a href="companies/nc6/"><span class=tag><img class="symbol light" src="assets/logos/NC6.png" width="24" height="24" alt="" loading="lazy">NC6</span><strong>Nanollose</strong></a>
 <a class="question" href="company-research/nc6/">What would demonstrate that the Nullarbor pilot can scale?</a>
+<button hidden type="button" class="save-company" data-follow="NC6" aria-label="Watch NC6" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="NEU">
 <a href="companies/neu/"><span class=tag><img class="symbol light" src="assets/logos/NEU.png" width="24" height="24" alt="" loading="lazy">NEU</span><strong>Neuren Pharmaceuticals</strong></a>
 <a class="question" href="company-research/neu/">How much of Neuren’s income is repeatable?</a>
+<button hidden type="button" class="save-company" data-follow="NEU" aria-label="Watch NEU" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="NOX">
 <a href="companies/nox/"><span class=tag><img class="symbol light" src="assets/logos/NOX.png" width="24" height="24" alt="" loading="lazy">NOX</span><strong>Noxopharm</strong></a>
 <a class="question" href="company-research/nox/">How much weight can early SOF-SKN signals carry?</a>
+<button hidden type="button" class="save-company" data-follow="NOX" aria-label="Watch NOX" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="NUZ">
 <a href="companies/nuz/"><span class=tag><img class="symbol light" src="assets/logos/NUZ.png" width="24" height="24" alt="" loading="lazy">NUZ</span><strong>Neurizon Therapeutics</strong></a>
 <a class="question" href="company-research/nuz/">What does expanded access add to the NUZ-001 evidence?</a>
+<button hidden type="button" class="save-company" data-follow="NUZ" aria-label="Watch NUZ" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="NX1">
 <a href="companies/nx1/"><span class=tag><img class="symbol light" src="assets/logos/NX1.png" width="24" height="24" alt="" loading="lazy">NX1</span><strong>NEXALIS THERAPEUTICS LTD</strong></a>
 <a class="question" href="company-research/nx1/">What obligations remain after IRX-616a close-out?</a>
+<button hidden type="button" class="save-company" data-follow="NX1" aria-label="Watch NX1" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="NXN">
 <a href="companies/nxn/"><span class=tag><img class="symbol light" src="assets/logos/NXN.png" width="24" height="24" alt="" loading="lazy">NXN</span><strong>NEXSEN LIMITED</strong></a>
 <a class="question" href="company-research/nxn/">What would move StrepSure from preparation to US review?</a>
+<button hidden type="button" class="save-company" data-follow="NXN" aria-label="Watch NXN" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="NYR">
 <a href="companies/nyr/"><span class=tag><img class="symbol light" src="assets/logos/NYR.png" width="24" height="24" alt="" loading="lazy">NYR</span><strong>Nyrada</strong></a>
 <a class="question" href="company-research/nyr/">How does a US filing affect the Xolatryp timetable?</a>
+<button hidden type="button" class="save-company" data-follow="NYR" aria-label="Watch NYR" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="OCC">
 <a href="companies/occ/"><span class=tag><img class="symbol light" src="assets/logos/OCC.png" width="24" height="24" alt="" loading="lazy">OCC</span><strong>Orthocell</strong></a>
 <a class="question" href="company-research/occ/">Which US opportunities could add to Remplir sales?</a>
+<button hidden type="button" class="save-company" data-follow="OCC" aria-label="Watch OCC" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="OIL">
 <a href="companies/oil/"><span class=tag><img class="symbol light" src="assets/logos/OIL.png" width="24" height="24" alt="" loading="lazy">OIL</span><strong>Optiscan Imaging</strong></a>
 <a class="question" href="company-research/oil/">What can InVue reference sites establish before launch?</a>
+<button hidden type="button" class="save-company" data-follow="OIL" aria-label="Watch OIL" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="OSL">
 <a href="companies/osl/"><span class=tag><img class="symbol light" src="assets/logos/OSL.png" width="24" height="24" alt="" loading="lazy">OSL</span><strong>ONCOSIL MEDICAL LTD</strong></a>
 <a class="question" href="company-research/osl/">What would a German study start mean for OncoSil spending?</a>
+<button hidden type="button" class="save-company" data-follow="OSL" aria-label="Watch OSL" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="OSS">
 <a href="companies/oss/"><span class=tag><img class="symbol light" src="assets/logos/OSS.png" width="24" height="24" alt="" loading="lazy">OSS</span><strong>OCEAN SCIENCES LTD</strong></a>
 <a class="question" href="company-research/oss/">How much of seaweed revenue comes from harvesting?</a>
+<button hidden type="button" class="save-company" data-follow="OSS" aria-label="Watch OSS" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="PAB">
 <a href="companies/pab/"><span class=tag><img class="symbol light" src="assets/logos/PAB.png" width="24" height="24" alt="" loading="lazy">PAB</span><strong>PATRYS LIMITED</strong></a>
 <a class="question" href="company-research/pab/">What should readers look for in the RLS-2202 readout?</a>
+<button hidden type="button" class="save-company" data-follow="PAB" aria-label="Watch PAB" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="PAR">
 <a href="companies/par/"><span class=tag><img class="symbol light" src="assets/logos/PAR.png" width="24" height="24" alt="" loading="lazy">PAR</span><strong>PARADIGM BIOPHARMACEUTICALS LIMITED</strong></a>
 <a class="question" href="company-research/par/">What would a restructuring vote mean for existing shares?</a>
+<button hidden type="button" class="save-company" data-follow="PAR" aria-label="Watch PAR" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="PEB">
 <a href="companies/peb/"><span class=tag><img class="symbol light" src="assets/logos/PEB.png" width="24" height="24" alt="" loading="lazy">PEB</span><strong>Pacific Edge</strong></a>
 <a class="question" href="company-research/peb/">When will the LOBSTER data support a Cxbladder claim?</a>
+<button hidden type="button" class="save-company" data-follow="PEB" aria-label="Watch PEB" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="PER">
 <a href="companies/per/"><span class=tag><img class="symbol light" src="assets/logos/PER.png" width="24" height="24" alt="" loading="lazy">PER</span><strong>PERCHERON THERAPEUTICS LIMITED</strong></a>
 <a class="question" href="company-research/per/">What can the Stanford study tell us about HMBD-002?</a>
+<button hidden type="button" class="save-company" data-follow="PER" aria-label="Watch PER" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="PIQ">
 <a href="companies/piq/"><span class=tag><img class="symbol light" src="assets/logos/PIQ.png" width="24" height="24" alt="" loading="lazy">PIQ</span><strong>PROTEOMICS INTERNATIONAL LABORATORIES LTD</strong></a>
 <a class="question" href="company-research/piq/">Will the PromarkerEndo launch translate into paid tests?</a>
+<button hidden type="button" class="save-company" data-follow="PIQ" aria-label="Watch PIQ" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="PKP">
 <a href="companies/pkp/"><span class=tag><img class="symbol light" src="assets/logos/PKP.png" width="24" height="24" alt="" loading="lazy">PKP</span><strong>PEAK PROCESSING LIMITED</strong></a>
 <a class="question" href="company-research/pkp/">Does beverage production growth release or consume cash?</a>
+<button hidden type="button" class="save-company" data-follow="PKP" aria-label="Watch PKP" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="PME">
 <a href="companies/pme/"><span class=tag><img class="symbol light" src="assets/logos/PME.png" width="24" height="24" alt="" loading="lazy">PME</span><strong>Pro Medicus</strong></a>
 <a class="question" href="company-research/pme/">How much of a Visage contract reaches annual revenue?</a>
+<button hidden type="button" class="save-company" data-follow="PME" aria-label="Watch PME" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="PNV">
 <a href="companies/pnv/"><span class=tag><img class="symbol light" src="assets/logos/PNV.png" width="24" height="24" alt="" loading="lazy">PNV</span><strong>PolyNovo</strong></a>
 <a class="question" href="company-research/pnv/">Could UK registration broaden the NovoSorb business?</a>
+<button hidden type="button" class="save-company" data-follow="PNV" aria-label="Watch PNV" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="PTX">
 <a href="companies/ptx/"><span class=tag><img class="symbol light" src="assets/logos/PTX.png" width="24" height="24" alt="" loading="lazy">PTX</span><strong>Prescient Therapeutics</strong></a>
 <a class="question" href="company-research/ptx/">How far can available cash support PTX-100 follow-up?</a>
+<button hidden type="button" class="save-company" data-follow="PTX" aria-label="Watch PTX" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="PYC">
 <a href="companies/pyc/"><span class=tag><img class="symbol light" src="assets/logos/PYC.png" width="24" height="24" alt="" loading="lazy">PYC</span><strong>PYC Therapeutics</strong></a>
 <a class="question" href="company-research/pyc/">Which PYC program is absorbing the next round of spending?</a>
+<button hidden type="button" class="save-company" data-follow="PYC" aria-label="Watch PYC" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="RAC">
 <a href="companies/rac/"><span class=tag><img class="symbol light" src="assets/logos/RAC.png" width="24" height="24" alt="" loading="lazy">RAC</span><strong>Racura Oncology</strong></a>
 <a class="question" href="company-research/rac/">Are HARNESS-1 site openings translating into enrolment?</a>
+<button hidden type="button" class="save-company" data-follow="RAC" aria-label="Watch RAC" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="RAD">
 <a href="companies/rad/"><span class=tag><img class="symbol light" src="assets/logos/RAD.png" width="24" height="24" alt="" loading="lazy">RAD</span><strong>RADIOPHARM THERANOSTICS LIMITED</strong></a>
 <a class="question" href="company-research/rad/">Which Radiopharm milestone moves the clinical timetable?</a>
+<button hidden type="button" class="save-company" data-follow="RAD" aria-label="Watch RAD" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="RCE">
 <a href="companies/rce/"><span class=tag><img class="symbol light" src="assets/logos/RCE.png" width="24" height="24" alt="" loading="lazy">RCE</span><strong>Recce Pharmaceuticals</strong></a>
 <a class="question" href="company-research/rce/">What does a monitoring committee review mean for R327G?</a>
+<button hidden type="button" class="save-company" data-follow="RCE" aria-label="Watch RCE" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="RGT">
 <a href="companies/rgt/"><span class=tag><img class="symbol light" src="assets/logos/RGT.png" width="24" height="24" alt="" loading="lazy">RGT</span><strong>ARGENT BIOPHARMA LIMITED</strong></a>
 <a class="question" href="company-research/rgt/">What would justify moving CimetrA beyond preclinical work?</a>
+<button hidden type="button" class="save-company" data-follow="RGT" aria-label="Watch RGT" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="RHT">
 <a href="companies/rht/"><span class=tag><img class="symbol light" src="assets/logos/RHT.png" width="24" height="24" alt="" loading="lazy">RHT</span><strong>Resonance Health</strong></a>
 <a class="question" href="company-research/rht/">How much of a large imaging contract can be booked this year?</a>
+<button hidden type="button" class="save-company" data-follow="RHT" aria-label="Watch RHT" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="RMD">
 <a href="companies/rmd/"><span class=tag><img class="symbol light" src="assets/logos/RMD.png" width="24" height="24" alt="" loading="lazy">RMD</span><strong>ResMed</strong></a>
 <a class="question" href="company-research/rmd/">Can sleep device growth meet the revenue outlook?</a>
+<button hidden type="button" class="save-company" data-follow="RMD" aria-label="Watch RMD" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="SHL">
 <a href="companies/shl/"><span class=tag><img class="symbol light" src="assets/logos/SHL.png" width="24" height="24" alt="" loading="lazy">SHL</span><strong>Sonic Healthcare</strong></a>
 <a class="question" href="company-research/shl/">How much German pathology growth is organic?</a>
+<button hidden type="button" class="save-company" data-follow="SHL" aria-label="Watch SHL" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="SLD">
 <a href="companies/sld/"><span class=tag><img class="symbol light" src="assets/logos/SLD.png" width="24" height="24" alt="" loading="lazy">SLD</span><strong>Saluda Medical</strong></a>
 <a class="question" href="company-research/sld/">How much liquidity does the Perceptive facility actually provide?</a>
+<button hidden type="button" class="save-company" data-follow="SLD" aria-label="Watch SLD" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="SNT">
 <a href="companies/snt/"><span class=tag><img class="symbol light" src="assets/logos/SNT.png" width="24" height="24" alt="" loading="lazy">SNT</span><strong>SYNTARA LIMITED</strong></a>
 <a class="question" href="company-research/snt/">What remains after the SNT-9465 development decision?</a>
+<button hidden type="button" class="save-company" data-follow="SNT" aria-label="Watch SNT" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="SOM">
 <a href="companies/som/"><span class=tag><img class="symbol light" src="assets/logos/SOM.png" width="24" height="24" alt="" loading="lazy">SOM</span><strong>SomnoMed</strong></a>
 <a class="question" href="company-research/som/">Can Connected Care add revenue per oral appliance?</a>
+<button hidden type="button" class="save-company" data-follow="SOM" aria-label="Watch SOM" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="SPL">
 <a href="companies/spl/"><span class=tag><img class="symbol light" src="assets/logos/SPL.png" width="24" height="24" alt="" loading="lazy">SPL</span><strong>Starpharma Holdings</strong></a>
 <a class="question" href="company-research/spl/">What can early DEP HER2-Lu imaging establish?</a>
+<button hidden type="button" class="save-company" data-follow="SPL" aria-label="Watch SPL" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="TD1">
 <a href="companies/td1/"><span class=tag><img class="symbol light" src="assets/logos/TD1.png" width="24" height="24" alt="" loading="lazy">TD1</span><strong>TALi Digital</strong></a>
 <a class="question" href="company-research/td1/">Will another REPlenish intake generate repeat business?</a>
+<button hidden type="button" class="save-company" data-follow="TD1" aria-label="Watch TD1" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="TLX">
 <a href="companies/tlx/"><span class=tag><img class="symbol light" src="assets/logos/TLX.png" width="24" height="24" alt="" loading="lazy">TLX</span><strong>Telix Pharmaceuticals</strong></a>
 <a class="question" href="company-research/tlx/">What still has to happen for the ITM transaction to close?</a>
+<button hidden type="button" class="save-company" data-follow="TLX" aria-label="Watch TLX" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="TRJ">
 <a href="companies/trj/"><span class=tag><img class="symbol light" src="assets/logos/TRJ.png" width="24" height="24" alt="" loading="lazy">TRJ</span><strong>Trajan Group Holdings</strong></a>
 <a class="question" href="company-research/trj/">How quickly can new components contribute to earnings?</a>
+<button hidden type="button" class="save-company" data-follow="TRJ" aria-label="Watch TRJ" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="TRP">
 <a href="companies/trp/"><span class=tag><img class="symbol light" src="assets/logos/TRP.png" width="24" height="24" alt="" loading="lazy">TRP</span><strong>TISSUE REPAIR LTD</strong></a>
 <a class="question" href="company-research/trp/">Which US pathway applies to the next wound care update?</a>
+<button hidden type="button" class="save-company" data-follow="TRP" aria-label="Watch TRP" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="TTX">
 <a href="companies/ttx/"><span class=tag><img class="symbol light" src="assets/logos/TTX.png" width="24" height="24" alt="" loading="lazy">TTX</span><strong>Tetratherix</strong></a>
 <a class="question" href="company-research/ttx/">What would TegenEOS clearance mean for distribution?</a>
+<button hidden type="button" class="save-company" data-follow="TTX" aria-label="Watch TTX" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="VBS">
 <a href="companies/vbs/"><span class=tag><img class="symbol light" src="assets/logos/VBS.png" width="24" height="24" alt="" loading="lazy">VBS</span><strong>VECTUS BIOSYSTEMS LIMITED</strong></a>
 <a class="question" href="company-research/vbs/">How could FDA feedback change the VB0004 development plan?</a>
+<button hidden type="button" class="save-company" data-follow="VBS" aria-label="Watch VBS" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="VFY">
 <a href="companies/vfy/"><span class=tag><img class="symbol light" src="assets/logos/VFY.png" width="24" height="24" alt="" loading="lazy">VFY</span><strong>Vitrafy Life Sciences</strong></a>
 <a class="question" href="company-research/vfy/">When can the Guardion system begin generating service income?</a>
+<button hidden type="button" class="save-company" data-follow="VFY" aria-label="Watch VFY" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="VLS">
 <a href="companies/vls/"><span class=tag><img class="symbol light" src="assets/logos/VLS.png" width="24" height="24" alt="" loading="lazy">VLS</span><strong>VITA LIFE SCIENCES LIMITED</strong></a>
 <a class="question" href="company-research/vls/">How does the vitamins business compare with management guidance?</a>
+<button hidden type="button" class="save-company" data-follow="VLS" aria-label="Watch VLS" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div><div class="directory-row" data-code="ZLD">
 <a href="companies/zld/"><span class=tag><img class="symbol light" src="assets/logos/ZLD.png" width="24" height="24" alt="" loading="lazy">ZLD</span><strong>Zelira Therapeutics</strong></a>
 <a class="question" href="company-research/zld/">What does the director loan cover before the next HOPE 1 decision?</a>
+<button hidden type="button" class="save-company" data-follow="ZLD" aria-label="Watch ZLD" aria-pressed="false">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg></button>
 </div></div><div id="empty" hidden>No matches. <button class="outline">Clear search</button></div>
-<div id="start-watch" hidden><h2>Your watchlist is empty</h2><p>Open a company and tap <b>Add to watchlist</b>. Saved companies stay in this browser.</p><a class="btn" href="companies/">Browse companies</a></div>
+<div id="start-watch" hidden><h2>Your watchlist is empty</h2><p>Tap a star in the directory to add a company. Saved companies stay in this browser.</p><a class="btn" href="companies/">Browse companies</a></div>
 <footer><div class="footlinks"><button class="link" type="button" id="theme-reset" hidden>Use device theme</button><a href="market-data/">Market data</a><a href="cash-runway/">Cash runway</a><a href="share-inflation/">Share inflation</a><a href="filings/">Filings</a><a href="tools/#updates">Update schedule</a><a class=link href="https://therepublicus.github.io/asxbiotech/community/">Community <svg width="12" height="12" viewBox="0 0 12 12" stroke="currentColor" stroke-width="1.5" fill="none"><path d="M2 10L10 2M3 2H10V9"/></svg></a></div>ASXBiotech &nbsp; · &nbsp; Independent Australian biotech coverage &nbsp; · &nbsp; 19 Dec 2026<br>Helix data revision 6469f6f · General information only. No affiliation with ASX Limited. Prices are dated closes or last-price snapshots and may be stale. Check original disclosures for updates. Company targets may change.<br>Sources include ASX disclosures and Helix research. Filing summaries may use AI assistance. <a class=link href="https://images.unsplash.com/photo-1576086213369-97a306d36557">Illustrative microscopy via Unsplash <svg width="12" height="12" viewBox="0 0 12 12" stroke="currentColor" stroke-width="1.5" fill="none"><path d="M2 10L10 2M3 2H10V9"/></svg></a></footer></main></body></html>

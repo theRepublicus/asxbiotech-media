@@ -6,21 +6,53 @@ if (skip) skip.onclick = event => {
   window.scrollTo(0,0)
 }
 const query=new URLSearchParams(location.search), key='asxbiotech-media-saved'
-let saved=[]
-try {saved=JSON.parse(localStorage.getItem(key)||'[]')}catch{}
-const follow=document.querySelector('[data-follow]')
-if(follow){
- const code=follow.dataset.follow
- function label(){
-   follow.textContent=saved.includes(code)?'★ Watching '+code:'☆ Add to watchlist'
-   follow.setAttribute('aria-pressed',saved.includes(code))
- }
- label()
- follow.onclick=()=>{
-   saved=saved.includes(code)?saved.filter(x=>x!==code):[...saved,code]
-   try{localStorage.setItem(key,JSON.stringify(saved));label()}catch{follow.textContent='Storage unavailable'}
- }
+function readWatchlist() {
+  const values = JSON.parse(localStorage.getItem(key) || '[]')
+  if (!Array.isArray(values)) throw new Error('Invalid watchlist')
+  return values
 }
+let saved = []
+try { saved = readWatchlist() } catch {}
+const follows = document.querySelectorAll('[data-follow]')
+function showFollow(button) {
+  const code = button.dataset.follow
+  const active = saved.includes(code)
+  button.setAttribute('aria-pressed', active)
+  button.title = active ? 'Remove ' + code + ' from watchlist' : 'Add ' + code + ' to watchlist'
+  if (!button.classList.contains('save-company')) {
+    button.textContent = active ? '★ Watching ' + code : '☆ Add to watchlist'
+  }
+}
+for (const button of follows) {
+  button.hidden = false
+  showFollow(button)
+  button.onclick = () => {
+    const code = button.dataset.follow
+    const error = document.querySelector('#watch-error')
+    try {
+      const current = readWatchlist()
+      const next = current.includes(code) ? current.filter(t => t !== code) : [...current, code]
+      localStorage.setItem(key, JSON.stringify(next))
+      saved = next
+    } catch {
+      if (error) {
+        error.hidden = false
+        error.scrollIntoView({block:'nearest'})
+      } else button.textContent = 'Storage unavailable'
+      return
+    }
+    if (error) error.hidden = true
+    showFollow(button)
+    document.dispatchEvent(new Event('watchlistchange'))
+  }
+}
+function refreshWatchlist() {
+  try { saved = readWatchlist() } catch { return }
+  follows.forEach(showFollow)
+  document.dispatchEvent(new Event('watchlistchange'))
+}
+window.addEventListener('storage', e => { if (e.key === key || !e.key) refreshWatchlist() })
+window.addEventListener('pageshow', e => { if (e.persisted) refreshWatchlist() })
 const input=document.querySelector('#filter')
 if (input) {
   const watching = query.has('saved')
@@ -30,15 +62,18 @@ if (input) {
     text:el.textContent.toLowerCase()
   }))
   if (watching) document.querySelector('#directory').textContent = 'My watchlist'
-  const emptyWatch = watching && !rows.some(r => saved.includes(r.el.dataset.code))
-  document.querySelector('#start-watch').hidden = !emptyWatch
-  list.hidden = emptyWatch
+  const help = document.querySelector('#watch-help')
+  help.hidden = false
+  if (watching) help.innerHTML = 'Tap a filled star to remove a company. <a class="link" href="companies/">Browse all companies</a>'
   function rank(row, term) {
     if (!term || row.code === term) return 0
     if (row.code.startsWith(term) || row.name.startsWith(term)) return 1
     return 2
   }
   function filterCompanies() {
+    const emptyWatch = watching && !rows.some(r => saved.includes(r.el.dataset.code))
+    document.querySelector('#start-watch').hidden = !emptyWatch
+    list.hidden = emptyWatch
     const term = input.value.trim().toLowerCase()
     const matches = rows.filter(({el,text}) => {
       el.hidden = !text.includes(term) || (watching && !saved.includes(el.dataset.code))
@@ -58,9 +93,16 @@ if (input) {
   input.oninput = filterCompanies
   filterCompanies()
   if (query.has('search')) input.focus()
-  window.addEventListener('pageshow', e => {
-    if (e.persisted && watching) location.reload()
-    else filterCompanies()
+  if (watching) document.addEventListener('watchlistchange', () => {
+    const focused = document.activeElement
+    const visible = [...list.querySelectorAll('[data-code]:not([hidden]) button')]
+    const index = visible.indexOf(focused)
+    filterCompanies()
+    if (index >= 0) {
+      const remaining = list.querySelectorAll('[data-code]:not([hidden]) button')
+      const target = remaining[Math.min(index, remaining.length - 1)]
+      ;(target || (list.hidden ? document.querySelector('#start-watch a') : input)).focus()
+    }
   })
 }
 const burn=document.querySelector('#burn')
@@ -201,7 +243,7 @@ if (research) {
     empty.querySelector('p').textContent = collection.value === 'saved' && !term && !kind.value
       ? 'Nothing saved here yet. Tap Save on a record to return to it later.'
       : collection.value === 'watch' && !saved.length
-        ? 'Your watchlist is empty. Add a company from its profile first.'
+        ? 'Your watchlist is empty. Star a company in the directory first.'
         : 'No results for these filters.'
     bar.querySelector('output').textContent = count ? Math.min(count,limit)+' of '+count : 'No matches'
   }

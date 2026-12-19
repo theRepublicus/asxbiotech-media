@@ -6,7 +6,11 @@ Canonical source: https://asxbiotech.com.au/companies/
 
 The directory is scheduled to refresh every six hours. Watchlist changes are saved immediately in this browser. [Update schedule](https://asxbiotech.com.au/tools/#updates)
 
-Company profile Analysis
+Tap a star to save a company to [your watchlist](https://asxbiotech.com.au/companies/?saved=1) in this browser.
+
+Couldn’t update your watchlist. Allow site storage in this browser and try again.
+
+Company profile Analysis Watchlist
 
 [1AD ADALTA LIMITED](https://asxbiotech.com.au/companies/1ad/)
 [What would move EW-001 from manufacturing to the clinic?](https://asxbiotech.com.au/company-research/1ad/)
@@ -366,5 +370,5 @@ No matches.
 
 ### Your watchlist is empty
 
-Open a company and tap Add to watchlist . Saved companies stay in this browser.
+Tap a star in the directory to add a company. Saved companies stay in this browser.
 [Browse companies](https://asxbiotech.com.au/companies/)
