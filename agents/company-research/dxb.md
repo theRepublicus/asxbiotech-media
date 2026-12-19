@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/dxb/
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Dimerix · Helix data · Snapshot 19 December 2026
+Dimerix · Helix data · Snapshot 20 December 2026
 
 Track DMX-652 enrolment separately from the DMX-200 Phase 3 program. A recruitment threshold can trigger a review, while the outcome of that review and evidence of efficacy are separate disclosures.
 

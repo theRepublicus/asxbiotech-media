@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/atx/
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Amplia Therapeutics · Helix data · Snapshot 19 December 2026
+Amplia Therapeutics · Helix data · Snapshot 20 December 2026
 
 Check which partner drug and patient group the update covers. Results with one combination cannot establish what Narmafotinib contributes in another without a suitable comparison.
 

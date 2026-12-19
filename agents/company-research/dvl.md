@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/dvl/
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-DORSAVI LTD · Helix data · Snapshot 19 December 2026
+DORSAVI LTD · Helix data · Snapshot 20 December 2026
 
 Compare opening inventory orders with replenishment from the same markets. A first shipment to a new French distributor can lift sales before there is evidence of customer demand.
 

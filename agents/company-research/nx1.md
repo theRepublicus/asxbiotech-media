@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/nx1/
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-NEXALIS THERAPEUTICS LTD · Helix data · Snapshot 19 December 2026
+NEXALIS THERAPEUTICS LTD · Helix data · Snapshot 20 December 2026
 
 Check for final research invoices and any continuing commitments before estimating future spending. Costs recorded during close-out may be a poor guide to the following year.
 

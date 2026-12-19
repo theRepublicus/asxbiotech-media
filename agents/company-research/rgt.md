@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/rgt/
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-ARGENT BIOPHARMA LIMITED · Helix data · Snapshot 19 December 2026
+ARGENT BIOPHARMA LIMITED · Helix data · Snapshot 20 December 2026
 
 Look for a defined indication, supporting data and a budget for the proposed study. A decision to explore clinical development still leaves the cost and timing of patient recruitment open.
 

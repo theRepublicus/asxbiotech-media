@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/myx/
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Mayne Pharma · Helix data · Snapshot 19 December 2026
+Mayne Pharma · Helix data · Snapshot 20 December 2026
 
 Compare the cash required at maturity with the shares that would be issued under the conversion terms. The two outcomes have different implications for liquidity and ownership.
 

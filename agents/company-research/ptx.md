@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/ptx/
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Prescient Therapeutics · Helix data · Snapshot 19 December 2026
+Prescient Therapeutics · Helix data · Snapshot 20 December 2026
 
 Compare the next Appendix 4C research payments with the number of patients still under observation. A lower enrolment rate can reduce near-term spending while extending the trial timetable.
 

@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/nox/
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Noxopharm · Helix data · Snapshot 19 December 2026
+Noxopharm · Helix data · Snapshot 20 December 2026
 
 Look for the number of evaluable patients, the comparator and the duration of improvement. An early change in a skin score can be hard to interpret without a control group.
 

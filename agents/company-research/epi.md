@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/epi/
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Epiminder · Helix data · Snapshot 19 December 2026
+Epiminder · Helix data · Snapshot 20 December 2026
 
 Check the monitoring period for the last participant and how much EEG recording is usable. Reaching the enrolment target alone cannot tell readers when the final analysis will be ready.
 

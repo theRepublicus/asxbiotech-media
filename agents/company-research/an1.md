@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/an1/
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-ANAGENICS LIMITED · Helix data · Snapshot 19 December 2026
+ANAGENICS LIMITED · Helix data · Snapshot 20 December 2026
 
 Separate proceeds received at settlement from payments dependent on later sales or other conditions. The trigger and the collection date determine how much of the sale can fund current commitments.
 

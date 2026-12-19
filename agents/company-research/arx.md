@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/arx/
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Aroa Biosurgery · Helix data · Snapshot 19 December 2026
+Aroa Biosurgery · Helix data · Snapshot 20 December 2026
 
 Compare the payment per procedure with the cost to the provider, then check how often clinicians reorder. Keep Symphony utilisation separate from sales of the Myriad range.
 

@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/idx/
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Integral Diagnostics · Helix data · Snapshot 19 December 2026
+Integral Diagnostics · Helix data · Snapshot 20 December 2026
 
 Separate the annualised savings estimate from savings achieved during the half. Implementation costs and changes in scan volumes can obscure the underlying result.
 

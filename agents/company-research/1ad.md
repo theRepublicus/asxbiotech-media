@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/1ad/
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-ADALTA LIMITED · Helix data · Snapshot 19 December 2026
+ADALTA LIMITED · Helix data · Snapshot 20 December 2026
 
 Look for a release decision on the manufactured material and confirmation that a site can enrol patients. A completed manufacturing analysis alone leaves both questions open.
 

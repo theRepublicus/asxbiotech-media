@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/piq/
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-PROTEOMICS INTERNATIONAL LABORATORIES LTD · Helix data · Snapshot 19 December 2026
+PROTEOMICS INTERNATIONAL LABORATORIES LTD · Helix data · Snapshot 20 December 2026
 
 Look for ordering clinicians, samples processed and the amount collected per test. A launch date establishes availability, while repeat ordering measures adoption.
 
@@ -27,4 +27,6 @@ Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/PIQ/
 ### Operating cash flow
 
 Cash stood at A$1.83m on 30 September 2026. Operations used A$1.61m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261030/pdf/07625c3cw5tlz3.pdf) . That outflow was 87.7% of closing cash. The comparison excludes subsequent funding and changes in spending.
+
+[Compare PIQ’s operating cash outflows with 33 other ASX companies in the June and September 2026 quarters →](https://asxbiotech.com.au/sector/state-of-asx-biotech-2026-09/)
 [PIQ company profile →](https://asxbiotech.com.au/companies/piq/)

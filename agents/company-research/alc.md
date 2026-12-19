@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/alc/
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Alcidion Group · Helix data · Snapshot 19 December 2026
+Alcidion Group · Helix data · Snapshot 20 December 2026
 
 Count hospitals using the system in daily care and compare that number with contracted sites. A gap can push recurring service revenue into later periods even after an agreement is signed.
 

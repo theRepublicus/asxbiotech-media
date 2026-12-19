@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/pyc/
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-PYC Therapeutics · Helix data · Snapshot 19 December 2026
+PYC Therapeutics · Helix data · Snapshot 20 December 2026
 
 Separate PYC-002 filing costs from PYC-003 clinical activity. The combined research bill cannot establish how far either individual program has progressed.
 

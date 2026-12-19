@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/td1/
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-TALi Digital · Helix data · Snapshot 19 December 2026
+TALi Digital · Helix data · Snapshot 20 December 2026
 
 Compare the size of each educator group with renewals and paid participation. A second intake may reflect new customer acquisition even if previous users have yet to return.
 

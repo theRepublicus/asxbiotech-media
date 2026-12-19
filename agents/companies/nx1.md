@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/nx1/
 
 ASX · NX1 / Life sciences
 
-A$0.011 Last price · retrieved 19 Dec 2026
+A$0.011 Last price · retrieved 20 Dec 2026
 
 Market cap
 
@@ -167,7 +167,7 @@ Nexalis said funding would support close-out activities and working capital whil
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261214/pdf/077syn8kpq930m.pdf)
 
-Directors · 19 Dec 2026
+Directors · 20 Dec 2026
 
 Mr Niv Dagan Non Exec. Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/NX1/about)
 

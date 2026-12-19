@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/enp/
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-ENTROPY NEURODYNAMICS LIMITED · Helix data · Snapshot 19 December 2026
+ENTROPY NEURODYNAMICS LIMITED · Helix data · Snapshot 20 December 2026
 
 Look for confirmation of funding, study approval and first enrolment for TRP-8803. A proposed study leaves the timing of both expenditure and results uncertain.
 

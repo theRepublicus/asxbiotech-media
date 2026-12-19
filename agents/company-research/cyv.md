@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/cyv/
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-CERYVYN THERAPEUTICS LIMITED · Helix data · Snapshot 19 December 2026
+CERYVYN THERAPEUTICS LIMITED · Helix data · Snapshot 20 December 2026
 
 Check the scientific decision against the criteria set before the work began. A decision to continue research does not establish benefit in people with LAM.
 

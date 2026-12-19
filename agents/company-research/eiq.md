@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/eiq/
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Echo IQ · Helix data · Snapshot 19 December 2026
+Echo IQ · Helix data · Snapshot 20 December 2026
 
 Look for the share of flagged patients who receive a confirmatory assessment or a treatment referral. Detection accuracy alone cannot show whether a health system acts on the result.
 

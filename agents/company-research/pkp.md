@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/pkp/
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-PEAK PROCESSING LIMITED · Helix data · Snapshot 19 December 2026
+PEAK PROCESSING LIMITED · Helix data · Snapshot 20 December 2026
 
 Compare sales with the amount tied up in stock and customer invoices. Larger production runs can reduce unit costs while increasing the need for working capital.
 
