@@ -15,7 +15,7 @@ Canonical source: https://asxbiotech.com.au/
 [All prices →](https://asxbiotech.com.au/market-data/)
 
 Company Close Day 20 sessions
-[RAC Racura Oncology $1.40 -1.41%](https://asxbiotech.com.au/companies/rac/) [TLX Telix Pharmaceuticals $13.55 +2.11%](https://asxbiotech.com.au/companies/tlx/) [NEU Neuren Pharmaceuticals $22.43 +2.33%](https://asxbiotech.com.au/companies/neu/) [MSB Mesoblast $1.73 +3.28%](https://asxbiotech.com.au/companies/msb/) [CUV Clinuvel $5.28 -2.04%](https://asxbiotech.com.au/companies/cuv/)
+[RAC Racura Oncology $1.40 18 Dec 2026 -1.41%](https://asxbiotech.com.au/companies/rac/) [TLX Telix Pharmaceuticals $13.55 18 Dec 2026 +2.11%](https://asxbiotech.com.au/companies/tlx/) [NEU Neuren Pharmaceuticals $22.43 18 Dec 2026 +2.33%](https://asxbiotech.com.au/companies/neu/) [MSB Mesoblast $1.73 18 Dec 2026 +3.28%](https://asxbiotech.com.au/companies/msb/) [CUV Clinuvel $5.28 18 Dec 2026 -2.04%](https://asxbiotech.com.au/companies/cuv/)
 
 ### Upcoming catalysts
 

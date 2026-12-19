@@ -4,6 +4,8 @@ Canonical source: https://asxbiotech.com.au/guidance-tracker/
 
 ## Management guidance
 
+Five ASX scans are scheduled each weekday. Changes appear after review. [Update schedule](https://asxbiotech.com.au/tools/#updates)
+
 Automated selections may miss context. Check the original wording and later updates.
 
 [PAR](https://asxbiotech.com.au/companies/par/)

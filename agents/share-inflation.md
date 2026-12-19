@@ -6,6 +6,8 @@ Canonical source: https://asxbiotech.com.au/share-inflation/
 
 ## Share inflation
 
+Share count checks are scheduled on weekdays, with a second annual source checked on Mondays. Comparisons use matched reporting dates. [Update schedule](https://asxbiotech.com.au/tools/#updates)
+
 Percentage change in common shares outstanding over the selected period. Select a company to see how its share count affected an unchanged holding.
 
 Ranked 11 / 118

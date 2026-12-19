@@ -373,3 +373,12 @@ footer {margin-top:32px;border-top:1px solid var(--line)}
   .guidance-study tr>:first-child{grid-column:1/-1;background:var(--soft);font-weight:650}
   .guidance-study thead tr>:first-child{display:none}
 }
+
+/* Research schedules and individual quote dates */
+#updates {border-left:3px solid var(--acc);padding-left:18px;margin:24px 0;scroll-margin-top:90px}
+#updates p {margin:6px 0;line-height:1.5}
+#updates p:last-child,.update-note,.resources small,.close-date {color:var(--muted);font-size:13px;font-weight:400}
+.resources small,.close-date {display:block;margin-top:5px}
+.close-date {font-size:11px}
+.update-note {line-height:1.55;margin:8px 0 18px}
+.update-note .link {white-space:nowrap;font-size:inherit}

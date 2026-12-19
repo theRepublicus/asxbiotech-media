@@ -4,6 +4,8 @@ Canonical source: https://asxbiotech.com.au/companies/
 
 ## ASX biotech companies
 
+The directory is scheduled to refresh every six hours. Watchlist changes are saved immediately in this browser. [Update schedule](https://asxbiotech.com.au/tools/#updates)
+
 Company profile Analysis
 
 [1AD ADALTA LIMITED](https://asxbiotech.com.au/companies/1ad/)

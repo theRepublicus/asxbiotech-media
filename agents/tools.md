@@ -4,14 +4,20 @@ Canonical source: https://asxbiotech.com.au/tools/
 
 ## Research
 
+### Update schedule
+
+Site refreshes are scheduled every six hours. The latest data snapshot is dated 19 Dec 2026 .
+
+These are planned checks. Delays and reviews can leave older figures in place. Check each record’s date before using it.
+
 ### Prices and funding
 
-[Market data →](https://asxbiotech.com.au/market-data/) [Cash runway tracker →](https://asxbiotech.com.au/cash-runway/) [Share inflation rankings →](https://asxbiotech.com.au/share-inflation/)
+[Market data Daily review target →](https://asxbiotech.com.au/market-data/) [Cash runway tracker Weekday checks →](https://asxbiotech.com.au/cash-runway/) [Share inflation rankings Weekday checks →](https://asxbiotech.com.au/share-inflation/)
 
 ### Disclosures
 
-[Filing search →](https://asxbiotech.com.au/filings/) [Management guidance →](https://asxbiotech.com.au/guidance-tracker/) [Historical M&A tracker →](https://asxbiotech.com.au/ma-tracker/)
+[Filing search Five scans per weekday →](https://asxbiotech.com.au/filings/) [Clinical calendar Five scans per weekday →](https://asxbiotech.com.au/clinical-calendar/) [Management guidance Five scans per weekday →](https://asxbiotech.com.au/guidance-tracker/)
 
 ### Investment research
 
-[Investor theses →](https://asxbiotech.com.au/investor-theses/)
+[Company directory Every six hours →](https://asxbiotech.com.au/companies/) [Investor theses Sunday review target →](https://asxbiotech.com.au/investor-theses/) [Historical M&A tracker Periodic review →](https://asxbiotech.com.au/ma-tracker/)
