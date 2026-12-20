@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/ann/
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Ansell · Helix data · Snapshot 20 December 2026
+Ansell · Helix data · Snapshot 21 December 2026
 
 Read the industrial segment’s sales growth alongside its margin. A larger contribution from lower-margin products could lift reported revenue while leaving less profit per dollar of sales.
 

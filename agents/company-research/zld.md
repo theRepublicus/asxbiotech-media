@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/zld/
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Zelira Therapeutics · Helix data · Snapshot 20 December 2026
+Zelira Therapeutics · Helix data · Snapshot 21 December 2026
 
 Check repayment terms and the cash required for development work. A short-term funding commitment can bridge an immediate payment without covering the next stage of the program.
 

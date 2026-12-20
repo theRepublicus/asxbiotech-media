@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/bls/
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-BLS Pharmaceuticals · Helix data · Snapshot 20 December 2026
+BLS Pharmaceuticals · Helix data · Snapshot 21 December 2026
 
 Identify which licences are in place and whether customers have booked production. Compare actual batches with the Brisbane operation before attributing group sales growth to Scotland.
 

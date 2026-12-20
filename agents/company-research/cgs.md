@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/cgs/
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Cogstate · Helix data · Snapshot 20 December 2026
+Cogstate · Helix data · Snapshot 21 December 2026
 
 Compare contracted work scheduled for the year with revenue actually recognised. A sponsor who delays a study can move revenue into another year without cancelling the underlying contract.
 

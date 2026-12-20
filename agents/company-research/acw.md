@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/acw/
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Actinogen Medical · Helix data · Snapshot 20 December 2026
+Actinogen Medical · Helix data · Snapshot 21 December 2026
 
 An open-label extension can show how long participants stay on treatment and what adverse events emerge. Without a concurrent control group it cannot settle whether Xanamem changes the course of Alzheimer’s disease.
 

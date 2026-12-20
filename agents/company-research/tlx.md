@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/tlx/
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Telix Pharmaceuticals · Helix data · Snapshot 20 December 2026
+Telix Pharmaceuticals · Helix data · Snapshot 21 December 2026
 
 Check the precise ITM-11 regulatory condition and any other outstanding approvals in the transaction documents. A development affecting the deal should be assessed separately from Illuccix sales.
 

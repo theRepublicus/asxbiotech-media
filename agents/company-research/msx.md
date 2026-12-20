@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/msx/
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Miro Sciences · Helix data · Snapshot 20 December 2026
+Miro Sciences · Helix data · Snapshot 21 December 2026
 
 Check for the first treated participant and the follow-up required to assess response. An Australian site opening provides a starting point for recruitment, with clinical evidence still to come.
 

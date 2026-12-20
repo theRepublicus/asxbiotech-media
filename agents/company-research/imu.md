@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/imu/
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-IMUGENE LIMITED · Helix data · Snapshot 20 December 2026
+IMUGENE LIMITED · Helix data · Snapshot 21 December 2026
 
 Compare the third cohort with earlier cohorts at the same time after treatment. A shorter observation window can make a newly reported response look more durable than the evidence allows.
 

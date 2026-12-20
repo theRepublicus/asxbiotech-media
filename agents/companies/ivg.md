@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/ivg/
 
 ASX · IVG / Life sciences
 
-A$0.025 Last price · retrieved 20 Dec 2026
+A$0.025 Last price · retrieved 21 Dec 2026
 
 Market cap
 
@@ -164,7 +164,7 @@ The company reported that the research collaboration runs to September 2027.
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261021/pdf/075l51gv5fhgnw.pdf)
 
-Directors · 20 Dec 2026
+Directors · 21 Dec 2026
 
 Mr Simon Taylor Non Exec. Chair, Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/IVG/about)
 

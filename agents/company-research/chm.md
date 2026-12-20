@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/chm/
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-CHIMERIC THERAPEUTICS LIMITED · Helix data · Snapshot 20 December 2026
+CHIMERIC THERAPEUTICS LIMITED · Helix data · Snapshot 21 December 2026
 
 Check the number of participants still under observation and time since treatment. A response rate calculated from a smaller group can obscure what happened to the original cohort.
 

@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/nc6/
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Nanollose · Helix data · Snapshot 20 December 2026
+Nanollose · Helix data · Snapshot 21 December 2026
 
 Check output quality, yield and operating time after equipment installation. Delivery of the equipment alone cannot establish the cost of producing fibre at commercial volumes.
 

@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/bb1/
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-BlinkLab · Helix data · Snapshot 20 December 2026
+BlinkLab · Helix data · Snapshot 21 December 2026
 
 Check how the pivotal study classified children against the reference assessment, including inconclusive results. A submission date alone gives no measure of diagnostic accuracy.
 

@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/afp/
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-AFT Pharmaceuticals · Helix data · Snapshot 20 December 2026
+AFT Pharmaceuticals · Helix data · Snapshot 21 December 2026
 
 Follow the antibiotic eye drop from submission through regulatory feedback. The commercial medicines portfolio provides a separate measure of how much development spending the business can support.
 

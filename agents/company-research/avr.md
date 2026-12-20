@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/avr/
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Anteris Technologies · Helix data · Snapshot 20 December 2026
+Anteris Technologies · Helix data · Snapshot 21 December 2026
 
 Expiry may change what a counterparty is permitted to do. Evidence of a transaction would require a separate disclosure, while the DurAVR clinical evidence remains a distinct issue.
 

@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/hmd/
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-HeraMED · Helix data · Snapshot 20 December 2026
+HeraMED · Helix data · Snapshot 21 December 2026
 
 Look for live patient enrolments and billable monitoring after the Epic connection. A technical integration can remove a workflow barrier without generating a fee for every eligible patient.
 

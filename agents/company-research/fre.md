@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/fre/
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Firebrick Pharma · Helix data · Snapshot 20 December 2026
+Firebrick Pharma · Helix data · Snapshot 21 December 2026
 
 Compare collections from customers with payments to suppliers and staff before including the R&D refund. A refund can extend available funding even when repeat orders remain limited.
 

@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/rce/
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Recce Pharmaceuticals · Helix data · Snapshot 20 December 2026
+Recce Pharmaceuticals · Helix data · Snapshot 21 December 2026
 
 Check whether the committee recommends continuing, modifying or stopping the study. A recommendation to continue does not by itself establish that the gel is effective.
 

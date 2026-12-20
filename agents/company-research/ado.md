@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/ado/
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-ANTEOTECH LTD · Helix data · Snapshot 20 December 2026
+ANTEOTECH LTD · Helix data · Snapshot 21 December 2026
 
 Match the ARENA milestone to its payment conditions and any spending requirement. The grant headline can overstate cash available for the separate life sciences supply business.
 

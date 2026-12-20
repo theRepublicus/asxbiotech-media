@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/som/
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-SomnoMed · Helix data · Snapshot 20 December 2026
+SomnoMed · Helix data · Snapshot 21 December 2026
 
 Watch for paid enrolments, continued usage and the share of device users who take up the service. Market validation matters most if it translates into sustained use after onboarding.
 

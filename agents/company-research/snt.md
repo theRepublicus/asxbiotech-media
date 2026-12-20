@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/snt/
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-SYNTARA LIMITED · Helix data · Snapshot 20 December 2026
+SYNTARA LIMITED · Helix data · Snapshot 21 December 2026
 
 Compare the MESSAGE results with the scope of the discontinued work. Publication of study data can still inform the science without implying that company-funded development has restarted.
 
@@ -27,4 +27,6 @@ Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/SNT/
 ### Operating cash flow
 
 Cash stood at A$14.06m on 30 September 2026. Operations generated A$649,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261030/pdf/0761jc4fjg32wz.pdf) . Check customer receipts and working capital movements before treating that inflow as recurring.
+
+Syntara announced a recruitment pause on 10 November 2026. It was the 16 December decision to stop the skin scarring study that superseded the Q1 2027 target for SNT-9465 results. The [comparison of six clinical milestones](https://asxbiotech.com.au/sector/clinical-guidance-changes-2026/) shows how that decision differed from Cambium Bio moving its results target to a later quarter.
 [SNT company profile →](https://asxbiotech.com.au/companies/snt/)

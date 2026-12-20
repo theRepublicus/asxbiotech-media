@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/4dx/
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-4DMedical · Helix data · Snapshot 20 December 2026
+4DMedical · Helix data · Snapshot 21 December 2026
 
 Separate the contract term from the number of scans that attract a fee. A minimum payment would make revenue less sensitive to how quickly clinicians adopt the software.
 

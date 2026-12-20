@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/cyp/
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-CYNATA THERAPEUTICS LIMITED · Helix data · Snapshot 20 December 2026
+CYNATA THERAPEUTICS LIMITED · Helix data · Snapshot 21 December 2026
 
 Look for the upfront payment, obligations retained and rights transferred. A strategic review can lead to several outcomes, each with different implications for ongoing research costs.
 

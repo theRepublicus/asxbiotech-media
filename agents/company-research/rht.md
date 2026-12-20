@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/rht/
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Resonance Health · Helix data · Snapshot 20 December 2026
+Resonance Health · Helix data · Snapshot 21 December 2026
 
 Match the trial schedule with the scans processed and the billing milestones. A multi-period contract can add substantial committed work while contributing little immediate cash.
 

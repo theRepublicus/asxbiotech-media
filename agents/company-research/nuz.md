@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/nuz/
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Neurizon Therapeutics · Helix data · Snapshot 20 December 2026
+Neurizon Therapeutics · Helix data · Snapshot 21 December 2026
 
 Separate observations from expanded access participants from the controlled HEALEY study. Different eligibility criteria and follow-up can make outcomes difficult to compare.
 

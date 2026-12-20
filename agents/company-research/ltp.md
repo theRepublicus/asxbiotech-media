@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/ltp/
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-LTR Pharma · Helix data · Snapshot 20 December 2026
+LTR Pharma · Helix data · Snapshot 21 December 2026
 
 Look for the number and duration of studies proposed after FDA feedback. A change in the evidence required for the US pathway could alter funding needs before recruitment starts.
 

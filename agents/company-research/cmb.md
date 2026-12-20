@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/cmb/
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-CAMBIUM BIO LIMITED · Helix data · Snapshot 20 December 2026
+CAMBIUM BIO LIMITED · Helix data · Snapshot 21 December 2026
 
 First patient entry starts the observation period for that participant. Recruitment across the remaining sites and the required follow-up will determine when the full dry eye dataset can be read.
 

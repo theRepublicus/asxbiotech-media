@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/ath/
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Alterity Therapeutics · Helix data · Snapshot 20 December 2026
+Alterity Therapeutics · Helix data · Snapshot 21 December 2026
 
 Distinguish study preparation from signed site commitments and first enrolment. The latter two give a clearer indication of when the cost of a larger trial may reach the cash flow statement.
 
