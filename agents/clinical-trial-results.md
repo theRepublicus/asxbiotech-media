@@ -461,6 +461,8 @@ Argenica reported meeting the primary safety endpoint with no significant differ
 
 Limit · The safety endpoint does not establish functional recovery.
 
+[What would resolve the US clinical hold?](https://asxbiotech.com.au/company-research/agn/) · Argenica’s 19 November 2026 update on xaranetide.
+
 [NUZ](https://asxbiotech.com.au/companies/nuz/) Neurizon Therapeutics
 20 Aug 2025 [ASX PDF · p. 1](https://announcements.asx.com.au/asxpdf/20250820/pdf/06n2pcbnzyprvd.pdf)
 
