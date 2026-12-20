@@ -27,4 +27,6 @@ Between [2024](https://announcements.asx.com.au/asxpdf/20260220/pdf/06wjh9ptg0z8
 ### Operating cash flow
 
 Cash stood at [US$141.87m](https://stockanalysis.com/quote/asx/TLX/financials/balance-sheet/) on 31 December 2025. Operations used US$17.29m in the [year to that date](https://stockanalysis.com/quote/asx/TLX/financials/cash-flow-statement/) . That outflow was 12.2% of closing cash. The comparison excludes subsequent funding and changes in spending.
+
+The [Telix–ITM deal record](https://asxbiotech.com.au/ma-tracker/#deal-telix-itm-2026) separates the US$1.65 billion upfront price from up to US$700 million in possible later payments. Those payments depend on regulatory and sales milestones. The ITM-11 filing condition concerns whether the deal can close.
 [TLX company profile →](https://asxbiotech.com.au/companies/tlx/)
