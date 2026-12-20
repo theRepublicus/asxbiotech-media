@@ -27,4 +27,6 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250925/pdf/06ppktqtnjn7
 ### What moved the cash balance?
 
 Cash stood at A$107.78m on 30 September 2026. Operations used A$5.88m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261026/pdf/075rh4w2nf0yd9.pdf) . Compared with [30 June 2026](https://announcements.asx.com.au/asxpdf/20260727/pdf/0722n2d14bmv01.pdf) , cash rose by A$99.07m. That left A$104.95m more cash than operating flows alone explain. Check investing, financing and exchange movements in the cash flow statement.
+
+Echo IQ used A$2.73m in operations in the quarter ended 30 June 2026 and A$5.88m in the quarter ended 30 September 2026. [Compare the change in operating cash outflows with 33 other companies](https://asxbiotech.com.au/sector/quarterly-cash-flows/) reporting both quarters.
 [EIQ company profile →](https://asxbiotech.com.au/companies/eiq/)
