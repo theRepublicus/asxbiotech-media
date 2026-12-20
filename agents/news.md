@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/news/
 
 [Company analysis →](https://asxbiotech.com.au/companies/)
 
-[PAR · 18 December 2026 PAR to issue convertible notes](https://asxbiotech.com.au/news/par-03180746/) [RAC · 18 December 2026 Racura opens three more Australian sites for its HARNESS-1 lung cancer trial](https://asxbiotech.com.au/news/rac-03180357/)
+[MVF · 21 December 2026 Monash IVF at 57.5¢: revisiting the 90¢ proposal the board rejected](https://asxbiotech.com.au/news/monash-ivf-90c/) [PAR · 18 December 2026 PAR to issue convertible notes](https://asxbiotech.com.au/news/par-03180746/) [RAC · 18 December 2026 Racura opens three more Australian sites for its HARNESS-1 lung cancer trial](https://asxbiotech.com.au/news/rac-03180357/)
 
 ### Sector analysis
 

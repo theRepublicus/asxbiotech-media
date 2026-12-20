@@ -1,0 +1,6 @@
+event,previous_date,previous_close_AUc,date,close_AUc,change_pct,indicative_price_AUc
+Initial rejection,,,2025-11-24,,,80
+Revised proposal,2026-04-10,66.5,2026-04-13,77.0,15.8,90
+Board rejection,2026-04-17,76.5,2026-04-20,72.0,-5.9,
+Trading update,2026-11-19,75.5,2026-11-20,57.5,-23.8,
+Friday close,,,2026-12-18,57.5,,

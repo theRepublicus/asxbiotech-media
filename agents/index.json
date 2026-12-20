@@ -3,7 +3,7 @@
     "title": "Australian biotech news and market data",
     "url": "https://asxbiotech.com.au/",
     "markdown": "https://asxbiotech.com.au/agents/index.md",
-    "sha256": "48fb2be63a752880e82a5541735dcd2fcb1b8a2473c2a47000cf90b03abcd96c",
+    "sha256": "e7fbac95f7997620eda4755935dc8a49db25a79dc2eb53203a141ffbf704a18f",
     "kind": "page",
     "description": "Follow Australian biotech announcements, upcoming trial milestones and sector analysis alongside ASX market data."
   },
@@ -43,7 +43,7 @@
     "title": "ASX biotech cash runway tracker | Quarterly cash burn",
     "url": "https://asxbiotech.com.au/cash-runway/",
     "markdown": "https://asxbiotech.com.au/agents/cash-runway.md",
-    "sha256": "dcd9b52818155f73b14b6ec3b46a2e19f9019e5c7394bd7f9b107f431d377e5c",
+    "sha256": "76fe2faa3129d70c80bf895757bec8d8793a05a734ce34e5797c7da8ae524ba1",
     "kind": "page",
     "description": "Compare ASX biotech cash balances, operating outflows and estimated months of cash. Screen for under 12 months and verify each Appendix 4C."
   },
@@ -945,7 +945,7 @@
     "title": "OCEAN SCIENCES LTD (ASX:OSS)",
     "url": "https://asxbiotech.com.au/companies/oss/",
     "markdown": "https://asxbiotech.com.au/agents/companies/oss.md",
-    "sha256": "229a51ea2b2edda95052dea7756626d5c5ac04b596ab1a22221b90e2c3c4c809",
+    "sha256": "a1efe4d4cc8f0cc2fe91cdb2ae97ea0a9205d2808da6c1a4b5ddb185e7df7d85",
     "ticker": "OSS",
     "company": "OCEAN SCIENCES LTD",
     "kind": "profile",
@@ -2467,7 +2467,7 @@
     "title": "ASX biotech filing search",
     "url": "https://asxbiotech.com.au/filings/",
     "markdown": "https://asxbiotech.com.au/agents/filings.md",
-    "sha256": "6ea644c2305852c0d3148a30c9939fc5814cb964681de1b2913e2d9a145f3a94",
+    "sha256": "d2a32487081af3a7f6656b8a18071a819d2f28b25aa859d8c6c3ba63a40d22be",
     "kind": "page",
     "description": "Search recent announcements, including capital raises and trading halts. Up to 12 recent disclosures per company from the coverage feed."
   },
@@ -2515,9 +2515,17 @@
     "title": "Biotech news",
     "url": "https://asxbiotech.com.au/news/",
     "markdown": "https://asxbiotech.com.au/agents/news.md",
-    "sha256": "1127dee832aee12d3e1f172b826d553aff24dcbc2c4bd69919339661ecf4929a",
+    "sha256": "51c2891d2500e97d973798c173d071e7fedf93b119018314975869a10b2a7476",
     "kind": "page",
     "description": "Read ASX announcement analysis, sector comparisons and the latest Australian biotech filings."
+  },
+  {
+    "title": "Monash IVF at 57.5¢: revisiting the 90¢ proposal the board rejected",
+    "url": "https://asxbiotech.com.au/news/monash-ivf-90c/",
+    "markdown": "https://asxbiotech.com.au/agents/news/monash-ivf-90c.md",
+    "sha256": "73dd0d0eea83b53cf3ad3678168c831a2c0e591742775110a179cd831098b0b8",
+    "kind": "news",
+    "description": "Monash IVF closed on Friday 18 December at 57.5¢. That is exactly where it closed on 20 November, the day it warned on earnings. The biggest one-day move in this comparison came seven months after the board rejected 90¢ a share."
   },
   {
     "title": "PAR to issue convertible notes",

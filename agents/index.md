@@ -2,7 +2,7 @@
 
 Canonical source: https://asxbiotech.com.au/
 
-[PAR / Analysis PAR to issue convertible notes 18 Dec 2026](https://asxbiotech.com.au/news/par-03180746/)
+[MVF / Analysis Monash IVF at 57.5¢: revisiting the 90¢ proposal the board rejected 21 Dec 2026](https://asxbiotech.com.au/news/monash-ivf-90c/)
 
 ### Latest announcements
 
