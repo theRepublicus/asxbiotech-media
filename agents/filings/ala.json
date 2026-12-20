@@ -4,6 +4,13 @@
   "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20261221/pdf/0782bwc55wy2l9.pdf",
+      "asxPathDate": "2026-12-21",
+      "citedBy": [
+        "https://asxbiotech.com.au/companies/ala/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20261207/pdf/077jxbc3fc8szv.pdf",
       "asxPathDate": "2026-12-07",
       "citedBy": [
@@ -28,13 +35,6 @@
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261104/pdf/0766rkn41ykq22.pdf",
       "asxPathDate": "2026-11-04",
-      "citedBy": [
-        "https://asxbiotech.com.au/companies/ala/"
-      ]
-    },
-    {
-      "url": "https://announcements.asx.com.au/asxpdf/20261029/pdf/075y66fq99gk2n.pdf",
-      "asxPathDate": "2026-10-29",
       "citedBy": [
         "https://asxbiotech.com.au/companies/ala/"
       ]

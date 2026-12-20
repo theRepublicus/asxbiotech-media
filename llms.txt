@@ -36,6 +36,8 @@ Use the profile for reported facts and the analysis for interpretation. Check th
 - [ASX biotech share prices](https://asxbiotech.com.au/agents/market-data.md)
 - [Research methodology](https://asxbiotech.com.au/agents/methodology.md)
 - [Biotech news](https://asxbiotech.com.au/agents/news.md)
+- [Arovella Therapeutics achieves tumour regression in pancreatic cancer model with ALA-105](https://asxbiotech.com.au/agents/news/ala-03181010.md)
+- [Cann raises $250k](https://asxbiotech.com.au/agents/news/can-03181070.md)
 - [Monash IVF at 57.5¢: revisiting the 90¢ proposal the board rejected](https://asxbiotech.com.au/agents/news/monash-ivf-90c.md)
 - [PAR to issue convertible notes](https://asxbiotech.com.au/agents/news/par-03180746.md)
 - [Racura opens three more Australian sites for its HARNESS-1 lung cancer trial](https://asxbiotech.com.au/agents/news/rac-03180357.md)

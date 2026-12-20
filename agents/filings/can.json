@@ -4,6 +4,15 @@
   "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20261221/pdf/0782h573vx3n5c.pdf",
+      "asxPathDate": "2026-12-21",
+      "citedBy": [
+        "https://asxbiotech.com.au/companies/can/",
+        "https://asxbiotech.com.au/company-research/can/",
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20261030/pdf/076134l78vg6tt.pdf",
       "asxPathDate": "2026-10-30",
       "citedBy": [
@@ -62,6 +71,16 @@
     }
   ],
   "disclosures": [
+    {
+      "ticker": "CAN",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20261221/pdf/0782h573vx3n5c.pdf",
+      "pages": "1-3",
+      "asxPathDate": "2026-12-21",
+      "summary": "Conditional convertible notes · AUD gross A$250,000 Price not captured",
+      "detail": "Maximum before costs, not confirmed receipts. A$125,000 due within two business days of signing. Cann can request another A$125,000 on 16–31 January 2027 subject to no continuing default. Both tranches require senior lender consent if applicable and no adverse ASX ruling under Listing Rule 6.1. Unsecured notes mature in 24 months. Simple interest of 10% per year accrues daily and is capitalised. Variable conversion price."
+    },
     {
       "ticker": "CAN",
       "kind": "financing",

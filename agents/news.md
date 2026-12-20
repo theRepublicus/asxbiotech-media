@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/news/
 
 [Company analysis →](https://asxbiotech.com.au/companies/)
 
-[MVF · 21 December 2026 Monash IVF at 57.5¢: revisiting the 90¢ proposal the board rejected](https://asxbiotech.com.au/news/monash-ivf-90c/) [PAR · 18 December 2026 PAR to issue convertible notes](https://asxbiotech.com.au/news/par-03180746/) [RAC · 18 December 2026 Racura opens three more Australian sites for its HARNESS-1 lung cancer trial](https://asxbiotech.com.au/news/rac-03180357/)
+[ALA · 21 December 2026 Arovella Therapeutics achieves tumour regression in pancreatic cancer model with ALA-105](https://asxbiotech.com.au/news/ala-03181010/) [CAN · 21 December 2026 Cann raises $250k](https://asxbiotech.com.au/news/can-03181070/) [MVF · 21 December 2026 Monash IVF at 57.5¢: revisiting the 90¢ proposal the board rejected](https://asxbiotech.com.au/news/monash-ivf-90c/) [PAR · 18 December 2026 PAR to issue convertible notes](https://asxbiotech.com.au/news/par-03180746/) [RAC · 18 December 2026 Racura opens three more Australian sites for its HARNESS-1 lung cancer trial](https://asxbiotech.com.au/news/rac-03180357/)
 
 ### Sector analysis
 
@@ -25,6 +25,9 @@ Canonical source: https://asxbiotech.com.au/news/
 
 [AVE](https://asxbiotech.com.au/companies/ave/) 21 Dec 2026
 [Avecho Closes $5.5m Capital Raise to Accelerate Ph III Trial ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181048)
+
+[CAN](https://asxbiotech.com.au/companies/can/) 21 Dec 2026
+[Cann raises up to $250k via Convertible Notes ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181070)
 
 [ENP](https://asxbiotech.com.au/companies/enp/) 21 Dec 2026
 [R&D Loan Extended and A$1.1 Million Drawdown Received ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181047)
@@ -223,7 +226,3 @@ Actinogen's XanaMIA Alzheimer's trial results were accepted for a podium present
 [CUV](https://asxbiotech.com.au/companies/cuv/) 4 Dec 2026
 [CLINUVEL enters Scheme for Re-domiciliation, Nasdaq listing PDF](https://announcements.asx.com.au/asxpdf/20261204/pdf/077gc5r9zl1qnm.pdf)
 Clinuvel entered a scheme to re-domicile to the British Virgin Islands and list on Nasdaq only, with 1 new share per 10 held, a proposed A$0.50 special dividend, vote expected 2 April 2027.
-
-[NEU](https://asxbiotech.com.au/companies/neu/) 4 Dec 2026
-[US patent allowance for NNZ-2591 in Prader-Willi syndrome PDF](https://announcements.asx.com.au/asxpdf/20261204/pdf/077ghw635nf3qg.pdf)
-Neuren received a US Notice of Allowance for a patent on NNZ-2591 in Prader-Willi syndrome, which will expire in February 2042 once issued.

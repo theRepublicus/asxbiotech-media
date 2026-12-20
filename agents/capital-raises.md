@@ -8,7 +8,18 @@ Selected funding announcements are added after review. This is a historical samp
 
 Search IPOs, placements and other financings by ticker or currency. Amounts and prices use the currencies in each filing. Commitments may change before settlement. [Compare share counts →](https://asxbiotech.com.au/share-inflation/) · [Annual issuance proceeds ↓](https://asxbiotech.com.au/capital-raises/#annual-issuance)
 
-295 disclosures from 101 companies. We screened 118 companies for the five years from 19 Dec 2021 to 18 Dec 2026. Selected filings only. A missing entry does not rule out an event.
+296 disclosures from 101 companies. We screened 118 companies for the five years from 19 Dec 2021 to 18 Dec 2026. Selected filings only. A missing entry does not rule out an event.
+
+[CAN](https://asxbiotech.com.au/companies/can/) CANN GROUP LIMITED
+21 Dec 2026 [ASX PDF · p. 1-3](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782h573vx3n5c.pdf)
+
+Conditional convertible notes · AUD gross
+
+#### A$250,000
+
+Price not captured
+
+Maximum before costs, not confirmed receipts. A$125,000 due within two business days of signing. Cann can request another A$125,000 on 16–31 January 2027 subject to no continuing default. Both tranches require senior lender consent if applicable and no adverse ASX ruling under Listing Rule 6.1. Unsecured notes mature in 24 months. Simple interest of 10% per year accrues daily and is capitalised. Variable conversion price.
 
 [OCC](https://asxbiotech.com.au/companies/occ/) Orthocell
 18 Dec 2026 [ASX PDF · p. 1](https://announcements.asx.com.au/asxpdf/20261218/pdf/07806jctqjfhgs.pdf)

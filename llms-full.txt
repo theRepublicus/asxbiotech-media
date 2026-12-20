@@ -10,7 +10,7 @@ Selected public ASX disclosures. Cite the canonical page and original PDF. Filin
 
 Canonical source: https://asxbiotech.com.au/
 
-[MVF / Analysis Monash IVF at 57.5¢: revisiting the 90¢ proposal the board rejected 21 Dec 2026](https://asxbiotech.com.au/news/monash-ivf-90c/)
+[ALA / Analysis Arovella Therapeutics achieves tumour regression in pancreatic cancer model with ALA-105 21 Dec 2026](https://asxbiotech.com.au/news/ala-03181010/)
 
 ### Latest announcements
 
@@ -22,8 +22,8 @@ Canonical source: https://asxbiotech.com.au/
 [AVE](https://asxbiotech.com.au/companies/ave/) 21 Dec 2026
 [Avecho Closes $5.5m Capital Raise to Accelerate Ph III Trial ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181048)
 
-[ENP](https://asxbiotech.com.au/companies/enp/) 21 Dec 2026
-[R&D Loan Extended and A$1.1 Million Drawdown Received ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181047)
+[CAN](https://asxbiotech.com.au/companies/can/) 21 Dec 2026
+[Cann raises up to $250k via Convertible Notes ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181070)
 
 ### Close · 18 Dec 2026
 
@@ -308,7 +308,18 @@ Selected funding announcements are added after review. This is a historical samp
 
 Search IPOs, placements and other financings by ticker or currency. Amounts and prices use the currencies in each filing. Commitments may change before settlement. [Compare share counts →](https://asxbiotech.com.au/share-inflation/) · [Annual issuance proceeds ↓](https://asxbiotech.com.au/capital-raises/#annual-issuance)
 
-295 disclosures from 101 companies. We screened 118 companies for the five years from 19 Dec 2021 to 18 Dec 2026. Selected filings only. A missing entry does not rule out an event.
+296 disclosures from 101 companies. We screened 118 companies for the five years from 19 Dec 2021 to 18 Dec 2026. Selected filings only. A missing entry does not rule out an event.
+
+[CAN](https://asxbiotech.com.au/companies/can/) CANN GROUP LIMITED
+21 Dec 2026 [ASX PDF · p. 1-3](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782h573vx3n5c.pdf)
+
+Conditional convertible notes · AUD gross
+
+#### A$250,000
+
+Price not captured
+
+Maximum before costs, not confirmed receipts. A$125,000 due within two business days of signing. Cann can request another A$125,000 on 16–31 January 2027 subject to no continuing default. Both tranches require senior lender consent if applicable and no adverse ASX ruling under Listing Rule 6.1. Unsecured notes mature in 24 months. Simple interest of 10% per year accrues daily and is capitalised. Variable conversion price.
 
 [OCC](https://asxbiotech.com.au/companies/occ/) Orthocell
 18 Dec 2026 [ASX PDF · p. 1](https://announcements.asx.com.au/asxpdf/20261218/pdf/07806jctqjfhgs.pdf)
@@ -3747,9 +3758,9 @@ As of 21 Dec 2026 · Historical cash scenarios. The ranked comparison uses recon
 
 45 of 118 in quarterly comparison
 
-10 under 12 months, unflagged
+9 under 12 months, unflagged
 
-27 for review
+28 for review
 
 Methodology and review flags
 
@@ -3825,7 +3836,7 @@ Disclosures to check
 
 27 Oct 2026 · [Trading Halt](https://announcements.asx.com.au/asxpdf/20261027/pdf/075tj1n39h6dmd.pdf)
 
-[CAN](https://asxbiotech.com.au/companies/can/#funds) CANN GROUP LIMITED Funding differs from cash
+[CAN](https://asxbiotech.com.au/companies/can/#funds) CANN GROUP LIMITED Funding differs from cash Check later filings
 
 $0.049m
 
@@ -3846,6 +3857,8 @@ Appendix 4C filed 30 Oct 2026 · Available funding $0.675m · [Model spending ch
 [30 Sep 2026](https://announcements.asx.com.au/asxpdf/20261030/pdf/076134l78vg6tt.pdf) · Cash $0.049m · Outflow $0.733m
 
 [31 Mar 2026](https://announcements.asx.com.au/asxpdf/20260429/pdf/06yzjfsklgzh4z.pdf) · Cash $0.330m · Outflow $1.307m
+Disclosures to check
+21 Dec 2026 · [Cann raises up to $250k via Convertible Notes](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181070)
 
 [BDX](https://asxbiotech.com.au/companies/bdx/#funds) BCAL DIAGNOSTICS LIMITED Funding differs from cash
 
@@ -3897,7 +3910,7 @@ Appendix 4C filed 30 Oct 2026 · Available funding $4.329m · [Model spending ch
 Disclosures to check
 18 Dec 2026 · [Voluntary Administration Update](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03180638)
 
-[OSS](https://asxbiotech.com.au/companies/oss/#funds) OCEAN SCIENCES LTD
+[OSS](https://asxbiotech.com.au/companies/oss/#funds) OCEAN SCIENCES LTD Check later filings
 
 $0.072m
 
@@ -3918,6 +3931,10 @@ Appendix 4C filed 30 Oct 2026 · Available funding $0.072m · [Model spending ch
 [30 Sep 2026](https://announcements.asx.com.au/asxpdf/20261030/pdf/076236lmvgmcf0.pdf) · Cash $0.072m · Outflow $0.177m
 
 [30 Jun 2026](https://announcements.asx.com.au/asxpdf/20260731/pdf/072984lflhs7vg.pdf) · Cash $0.253m · Outflow $0.468m
+Disclosures to check
+4 Nov 2026 · [Ocean Sciences secures commitments for $700,000 Placement](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03161914)
+
+2 Nov 2026 · [Trading Halt](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03160982)
 
 [IMU](https://asxbiotech.com.au/companies/imu/#funds) IMUGENE LIMITED
 
@@ -9341,9 +9358,9 @@ Pipeline and business activities
 
 ALA-101 (CD19 CAR-iNKT), blood cancers Phase 1 [Source](https://announcements.asx.com.au/asxpdf/20261207/pdf/077jxbc3fc8szv.pdf)
 
-ALA-105 (CLDN18.2 CAR-iNKT), solid tumours Preclinical [Source](https://announcements.asx.com.au/asxpdf/20261029/pdf/075y66fq99gk2n.pdf)
-
 ALA-101 in autoimmune disease (plan) Planning [Source](https://announcements.asx.com.au/asxpdf/20261023/pdf/075nyk65qdk1dd.pdf)
+
+ALA-105 (CLDN18.2 CAR-iNKT), solid tumours Preclinical [Source](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782bwc55wy2l9.pdf)
 
 Management guidance history
 
@@ -9396,7 +9413,7 @@ David Williams Non-Executive Chair [Source](https://announcements.asx.com.au/asx
 Mark Diamond Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20261116/pdf/076n9vcrhcg7sf.pdf)
 
 Dr Michael Thurn Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260820/pdf/072zv03q8lwnf8.pdf)
-[Analysis · What does the first ALA-101 dose group establish? →](https://asxbiotech.com.au/company-research/ala/)
+[Analysis · What does the first ALA-101 dose group establish? →](https://asxbiotech.com.au/company-research/ala/) [Arovella Therapeutics achieves tumour regression in pancreatic cancer model with ALA-105 →](https://asxbiotech.com.au/news/ala-03181010/)
 
 [All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/ala/posts/)
 
@@ -13536,7 +13553,7 @@ Volume
 
 $0.0020 – $0.011
 
-[Filings](https://asxbiotech.com.au/companies/can/#announcements) [Watch](https://asxbiotech.com.au/companies/can/#catalysts) [Financials](https://asxbiotech.com.au/companies/can/#financials) [Dilution](https://asxbiotech.com.au/companies/can/#ownership) [Company](https://asxbiotech.com.au/companies/can/#company)
+[Filings](https://asxbiotech.com.au/companies/can/#announcements) [Catalysts](https://asxbiotech.com.au/companies/can/#catalysts) [Financials](https://asxbiotech.com.au/companies/can/#financials) [Dilution](https://asxbiotech.com.au/companies/can/#ownership) [Company](https://asxbiotech.com.au/companies/can/#company)
 
 ### Share price
 
@@ -13564,6 +13581,8 @@ Price source
 
 [All filings](https://www.asx.com.au/markets/company/can)
 
+21 Dec 2026 [Cann raises up to $250k via Convertible Notes](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181070)
+
 18 Nov 2026 [Executive Chairman AGM Presentation](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03167096)
 
 18 Nov 2026 [Chair's Address to Shareholders](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03167094)
@@ -13572,9 +13591,9 @@ Price source
 
 31 Aug 2026 [FY26 Results](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03133371)
 
-31 Aug 2026 [Preliminary Final Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03133369)
-
 Earlier announcements
+
+31 Aug 2026 [Preliminary Final Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03133369)
 
 30 Jul 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260730/pdf/0726xfdqd362h8.pdf)
 
@@ -13588,14 +13607,13 @@ Earlier announcements
 
 16 Mar 2026 [Cann Raises $750k via Convertible Note](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03072402)
 
-27 Feb 2026 [Appendix 4D and Half Year Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03066692)
-
-### What to watch
+### Upcoming catalysts
 
 [Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
-Timing unconfirmed [Cash receipts following September invoicing](https://announcements.asx.com.au/asxpdf/20261030/pdf/076134l78vg6tt.pdf)
-Watch point from 30 Oct 2026. Check later filings for changes.
+31 January 2027 · Company target [Convertible Notes issue](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782h573vx3n5c.pdf)
+
+31 May 2027 · Company target [Shareholder approval](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782h573vx3n5c.pdf)
 
 ### Cash position
 
@@ -13680,6 +13698,11 @@ Management guidance history
 
 Statements reflect their publication dates. Automated matches may include context beyond management guidance.
 
+21 Dec 2026
+The funds raised will provide working capital to assist the Company in achieving its target of becoming EBITDA positive.
+
+[AI-reviewed ASX guidance](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782h573vx3n5c.pdf)
+
 30 Oct 2026
 Cann Group expected the timing of September invoicing to benefit receipts in the December quarter.
 
@@ -13692,7 +13715,7 @@ Mr Peter Kopanidis Director [Source](https://asx.api.markitdigital.com/asx-resea
 Mr Douglas Rathbone Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/CAN/about)
 
 Mr Mike Ryan Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/CAN/about)
-[Analysis · How quickly do Mildura shipments turn into cash? →](https://asxbiotech.com.au/company-research/can/)
+[Analysis · How quickly do Mildura shipments turn into cash? →](https://asxbiotech.com.au/company-research/can/) [Cann raises $250k →](https://asxbiotech.com.au/news/can-03181070/)
 
 [All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)
 
@@ -28497,6 +28520,20 @@ Price source
 
 [All filings](https://www.asx.com.au/markets/company/oss)
 
+4 Nov 2026 [Ocean Sciences secures commitments for $700,000 Placement](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03161914)
+
+2 Nov 2026 [Trading Halt](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03160982)
+
+30 Oct 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261030/pdf/076236lmvgmcf0.pdf)
+
+28 Oct 2026 [R&D PROGRAM TO TARGET RETIRED DATA CENTRE RECYCLING](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03158327)
+
+21 Oct 2026 [First commercial sale of Spinosum seaweed to China](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03155079)
+
+Earlier announcements
+
+20 Oct 2026 [Non-Binding MOU with Australia-Indonesia Centre](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03154501)
+
 31 Aug 2026 [Preliminary Final Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03133633)
 
 11 Aug 2026 [Notice of General Meeting, Proxy Form & Access Letter](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03124070)
@@ -28507,21 +28544,7 @@ Price source
 
 28 May 2026 [Strong seaweed trading results A$3.33M over first 12 months](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03098468)
 
-Earlier announcements
-
 7 May 2026 [Update to Quarterly Activities Report](https://announcements.asx.com.au/asxpdf/20260507/pdf/06zchbky25xnx7.pdf)
-
-7 May 2026 [Testing Agreement Executed for Project Giddy-Up](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03091535)
-
-6 May 2026 [Binding MoU to Progress Development of Makassar Coastal Site](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03090973)
-
-30 Apr 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260430/pdf/06z2kq52jdrpll.pdf)
-
-28 Apr 2026 [Trading Results Rebound as Seasonal Conditions Improve](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03086889)
-
-23 Apr 2026 [Development of Seaweed-based anti-aging supplement](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03085572)
-
-22 Apr 2026 [BPH Global Secures Coastal Site for Seaweed Cultivation](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03085101)
 
 ### What to watch
 
@@ -36127,7 +36150,7 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250822/pdf/06n5v4m6fy33
 ### Operating cash flow
 
 Cash stood at A$11.60m on 30 September 2026. Operations used A$2.73m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261023/pdf/075nyk65qdk1dd.pdf) . That outflow was 23.5% of closing cash. The comparison excludes subsequent funding and changes in spending.
-[ALA company profile →](https://asxbiotech.com.au/companies/ala/)
+[ALA company profile →](https://asxbiotech.com.au/companies/ala/) [Arovella Therapeutics achieves tumour regression in pancreatic cancer model with ALA-105 →](https://asxbiotech.com.au/news/ala-03181010/)
 
 ---
 
@@ -36677,9 +36700,11 @@ Match invoices with subsequent customer receipts and check the movement in trade
 
 GMP medicinal cannabis from Mildura · Commercial production. [Program source](https://announcements.asx.com.au/asxpdf/20261030/pdf/076134l78vg6tt.pdf)
 
-Timing unconfirmed
+Company target · 31 January 2027
 
-Cash receipts following September invoicing. [30 October 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261030/pdf/076134l78vg6tt.pdf)
+Convertible Notes issue. [21 December 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782h573vx3n5c.pdf)
+
+Earlier context · [Cash receipts following September invoicing](https://announcements.asx.com.au/asxpdf/20261030/pdf/076134l78vg6tt.pdf) (30 October 2026).
 
 ### From loss to profit despite lower revenue
 
@@ -36688,7 +36713,7 @@ Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/CAN/
 ### Operating cash flow
 
 Cash stood at A$49,000 on 30 September 2026. Operations used A$733,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261030/pdf/076134l78vg6tt.pdf) . That outflow was 1495.9% of closing cash. The comparison excludes subsequent funding and changes in spending.
-[CAN company profile →](https://asxbiotech.com.au/companies/can/)
+[CAN company profile →](https://asxbiotech.com.au/companies/can/) [Cann raises $250k →](https://asxbiotech.com.au/news/can-03181070/)
 
 ---
 
@@ -39829,6 +39854,12 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 21 Dec 2026 · Other
 
+[CAN](https://asxbiotech.com.au/companies/can/)
+
+### [Cann raises up to $250k via Convertible Notes](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181070)
+
+21 Dec 2026 · Other
+
 [ENP](https://asxbiotech.com.au/companies/enp/)
 
 ### [R&D Loan Extended and A$1.1 Million Drawdown Received](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181047)
@@ -41023,6 +41054,12 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 4 Nov 2026 · Clinical
 
+[OSS](https://asxbiotech.com.au/companies/oss/)
+
+### [Ocean Sciences secures commitments for $700,000 Placement](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03161914)
+
+4 Nov 2026 · Other
+
 [RAD](https://asxbiotech.com.au/companies/rad/)
 
 ### [RAD Alignment with US FDA for Development of RAD101](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03161787)
@@ -41100,6 +41137,12 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 ### [Strongest U.S. Remplir Sales Month Since Launch](https://announcements.asx.com.au/asxpdf/20261102/pdf/0763vcp2zyh7z8.pdf)
 
 2 Nov 2026 · Guidance
+
+[OSS](https://asxbiotech.com.au/companies/oss/)
+
+### [Trading Halt](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03160982)
+
+2 Nov 2026 · Other
 
 [PIQ](https://asxbiotech.com.au/companies/piq/)
 
@@ -41236,6 +41279,12 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 [OSL](https://asxbiotech.com.au/companies/osl/)
 
 ### [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760p4yct1xt44.pdf)
+
+30 Oct 2026 · Other
+
+[OSS](https://asxbiotech.com.au/companies/oss/)
+
+### [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261030/pdf/076236lmvgmcf0.pdf)
 
 30 Oct 2026 · Other
 
@@ -41494,6 +41543,12 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 [NXN](https://asxbiotech.com.au/companies/nxn/)
 
 ### [Quarterly Report - Q1 FY27](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03158124)
+
+28 Oct 2026 · Other
+
+[OSS](https://asxbiotech.com.au/companies/oss/)
+
+### [R&D PROGRAM TO TARGET RETIRED DATA CENTRE RECYCLING](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03158327)
 
 28 Oct 2026 · Other
 
@@ -41863,6 +41918,12 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 21 Oct 2026 · Other
 
+[OSS](https://asxbiotech.com.au/companies/oss/)
+
+### [First commercial sale of Spinosum seaweed to China](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03155079)
+
+21 Oct 2026 · Other
+
 [PIQ](https://asxbiotech.com.au/companies/piq/)
 
 ### [Proteomics International receives $2.0m in R&D tax incentive](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03155075)
@@ -41892,6 +41953,12 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 ### [EBR Submits TGA ARTG Application for WiSE System](https://announcements.asx.com.au/asxpdf/20261020/pdf/075jd4gcpn73kw.pdf)
 
 20 Oct 2026 · Regulatory
+
+[OSS](https://asxbiotech.com.au/companies/oss/)
+
+### [Non-Binding MOU with Australia-Indonesia Centre](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03154501)
+
+20 Oct 2026 · Other
 
 [PER](https://asxbiotech.com.au/companies/per/)
 
@@ -46159,12 +46226,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 7 May 2026 · Other
 
-[OSS](https://asxbiotech.com.au/companies/oss/)
-
-### [Testing Agreement Executed for Project Giddy-Up](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03091535)
-
-7 May 2026 · Other
-
 [PYC](https://asxbiotech.com.au/companies/pyc/)
 
 ### [PKD - Initiation of Multiple Dose Clinical Trial](https://announcements.asx.com.au/asxpdf/20260507/pdf/06zbl2gx1fp0dt.pdf)
@@ -46186,12 +46247,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 [LGP](https://asxbiotech.com.au/companies/lgp/)
 
 ### [Investor webinar invitation - March 2026 Quarterly & 4C](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03090994)
-
-6 May 2026 · Other
-
-[OSS](https://asxbiotech.com.au/companies/oss/)
-
-### [Binding MoU to Progress Development of Makassar Coastal Site](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03090973)
 
 6 May 2026 · Other
 
@@ -46320,12 +46375,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 ### [First Sales of Remplir Achieved in US$75m Canadian Market](https://announcements.asx.com.au/asxpdf/20260430/pdf/06z1h8mtt0ql5z.pdf)
 
 30 Apr 2026 · Guidance
-
-[OSS](https://asxbiotech.com.au/companies/oss/)
-
-### [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260430/pdf/06z2kq52jdrpll.pdf)
-
-30 Apr 2026 · Other
 
 [PER](https://asxbiotech.com.au/companies/per/)
 
@@ -46459,12 +46508,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 28 Apr 2026 · Clinical
 
-[OSS](https://asxbiotech.com.au/companies/oss/)
-
-### [Trading Results Rebound as Seasonal Conditions Improve](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03086889)
-
-28 Apr 2026 · Other
-
 [PYC](https://asxbiotech.com.au/companies/pyc/)
 
 ### [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260428/pdf/06yxn87l39kknx.pdf)
@@ -46531,12 +46574,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 23 Apr 2026 · Other
 
-[OSS](https://asxbiotech.com.au/companies/oss/)
-
-### [Development of Seaweed-based anti-aging supplement](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03085572)
-
-23 Apr 2026 · Other
-
 [TTX](https://asxbiotech.com.au/companies/ttx/)
 
 ### [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260423/pdf/06ys7ffgb967tk.pdf)
@@ -46548,12 +46585,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 ### [Trading update and reduction to FY26 earnings guidance](https://announcements.asx.com.au/asxpdf/20260422/pdf/06yqjm0ttfryc1.pdf)
 
 22 Apr 2026 · Guidance
-
-[OSS](https://asxbiotech.com.au/companies/oss/)
-
-### [BPH Global Secures Coastal Site for Seaweed Cultivation](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03085101)
-
-22 Apr 2026 · Other
 
 [ACL](https://asxbiotech.com.au/companies/acl/)
 
@@ -46776,12 +46807,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 ### [Appendix 4D and Half Year Report](https://announcements.asx.com.au/asxpdf/20260227/pdf/06wwmd6z6013tl.pdf)
 
 27 Feb 2026 · Results
-
-[CAN](https://asxbiotech.com.au/companies/can/)
-
-### [Appendix 4D and Half Year Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03066692)
-
-27 Feb 2026 · Other
 
 [ECS](https://asxbiotech.com.au/companies/ecs/)
 
@@ -47934,6 +47959,12 @@ Canonical source: https://asxbiotech.com.au/guidance-tracker/
 Five ASX scans are scheduled each weekday. Changes appear after review. [Update schedule](https://asxbiotech.com.au/tools/#updates)
 
 Automated selections may miss context. Check the original wording and later updates.
+
+[CAN](https://asxbiotech.com.au/companies/can/)
+
+### [The funds raised will provide working capital to assist the Company in achieving its target of becoming EBITDA positive.](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782h573vx3n5c.pdf)
+
+21 Dec 2026 · AI-reviewed ASX guidance
 
 [PAR](https://asxbiotech.com.au/companies/par/)
 
@@ -52203,7 +52234,7 @@ Canonical source: https://asxbiotech.com.au/news/
 
 [Company analysis →](https://asxbiotech.com.au/companies/)
 
-[MVF · 21 December 2026 Monash IVF at 57.5¢: revisiting the 90¢ proposal the board rejected](https://asxbiotech.com.au/news/monash-ivf-90c/) [PAR · 18 December 2026 PAR to issue convertible notes](https://asxbiotech.com.au/news/par-03180746/) [RAC · 18 December 2026 Racura opens three more Australian sites for its HARNESS-1 lung cancer trial](https://asxbiotech.com.au/news/rac-03180357/)
+[ALA · 21 December 2026 Arovella Therapeutics achieves tumour regression in pancreatic cancer model with ALA-105](https://asxbiotech.com.au/news/ala-03181010/) [CAN · 21 December 2026 Cann raises $250k](https://asxbiotech.com.au/news/can-03181070/) [MVF · 21 December 2026 Monash IVF at 57.5¢: revisiting the 90¢ proposal the board rejected](https://asxbiotech.com.au/news/monash-ivf-90c/) [PAR · 18 December 2026 PAR to issue convertible notes](https://asxbiotech.com.au/news/par-03180746/) [RAC · 18 December 2026 Racura opens three more Australian sites for its HARNESS-1 lung cancer trial](https://asxbiotech.com.au/news/rac-03180357/)
 
 ### Sector analysis
 
@@ -52220,6 +52251,9 @@ Canonical source: https://asxbiotech.com.au/news/
 
 [AVE](https://asxbiotech.com.au/companies/ave/) 21 Dec 2026
 [Avecho Closes $5.5m Capital Raise to Accelerate Ph III Trial ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181048)
+
+[CAN](https://asxbiotech.com.au/companies/can/) 21 Dec 2026
+[Cann raises up to $250k via Convertible Notes ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181070)
 
 [ENP](https://asxbiotech.com.au/companies/enp/) 21 Dec 2026
 [R&D Loan Extended and A$1.1 Million Drawdown Received ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181047)
@@ -52419,9 +52453,87 @@ Actinogen's XanaMIA Alzheimer's trial results were accepted for a podium present
 [CLINUVEL enters Scheme for Re-domiciliation, Nasdaq listing PDF](https://announcements.asx.com.au/asxpdf/20261204/pdf/077gc5r9zl1qnm.pdf)
 Clinuvel entered a scheme to re-domicile to the British Virgin Islands and list on Nasdaq only, with 1 new share per 10 held, a proposed A$0.50 special dividend, vote expected 2 April 2027.
 
-[NEU](https://asxbiotech.com.au/companies/neu/) 4 Dec 2026
-[US patent allowance for NNZ-2591 in Prader-Willi syndrome PDF](https://announcements.asx.com.au/asxpdf/20261204/pdf/077ghw635nf3qg.pdf)
-Neuren received a US Notice of Allowance for a patent on NNZ-2591 in Prader-Willi syndrome, which will expire in February 2042 once issued.
+---
+
+# Arovella Therapeutics achieves tumour regression in pancreatic cancer model with ALA-105
+
+Canonical source: https://asxbiotech.com.au/news/ala-03181010/
+
+[News & analysis](https://asxbiotech.com.au/news/) / ALA · Announcement analysis
+
+## Arovella Therapeutics achieves tumour regression in pancreatic cancer model with ALA-105
+
+By [ASXBiotech](https://asxbiotech.com.au/authors/)
+
+AI-assisted · Source checked · Filing 21 December 2026
+
+Arovella Therapeutics has announced that a single dose of its IL-12-TM-armoured CAR-iNKT cell therapy, ALA-105 , has resulted in substantial regression of established pancreatic tumours in a preclinical study [2026-12-21 p. 1](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782bwc55wy2l9.pdf#page=1)
+
+### ALA share price and disclosures
+
+[2026-12-21 · Arovella Therapeutics achieves tumour regression in pancreatic cancer model with ALA-105](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782bwc55wy2l9.pdf#page=1) · No matching trading session in this chart.
+
+Select a marker or disclosure for the source. Moves compare consecutive traded closes
+and reflect all news that day. The ASX 200, where available, starts at the same price.
+[Historical prices](https://au.finance.yahoo.com/quote/ALA.AX/history/)
+
+### What changed
+
+This result builds on the company's previously reported positive preclinical results in a gastric cancer model, and demonstrates the potential of ALA-105 to target multiple solid tumour types, including pancreatic cancer, which is one of the most challenging cancers to treat [2026-12-21 p. 1](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782bwc55wy2l9.pdf#page=1) · [2026-12-21 p. 3](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782bwc55wy2l9.pdf#page=3)
+
+### Why it matters
+
+The achievement of tumour regression in a pancreatic cancer model with ALA-105 is a significant milestone for Arovella Therapeutics, as it demonstrates the potential of the company's CAR-iNKT cell therapy platform to treat solid tumours, and may provide a new treatment option for patients with pancreatic cancer [2026-12-21 p. 1](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782bwc55wy2l9.pdf#page=1) · [2026-12-21 p. 2](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782bwc55wy2l9.pdf#page=2)
+
+### What remains unclear
+
+While the results are encouraging, they are based on a preclinical study and further testing is needed to confirm the safety and efficacy of ALA-105 in humans [2026-12-21 p. 1](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782bwc55wy2l9.pdf#page=1) · [2026-12-21 p. 4](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782bwc55wy2l9.pdf#page=4)
+
+### What to watch
+
+Arovella Therapeutics plans to progress ALA-105 towards clinical development, with next steps including engagement with the US FDA, optimisation of the CLDN18.2 CAR and IL-12-TM construct, and additional IND-enabling nonclinical studies [2026-12-21 p. 3](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782bwc55wy2l9.pdf#page=3) · [2026-12-21 p. 4](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782bwc55wy2l9.pdf#page=4)
+[ALA company profile →](https://asxbiotech.com.au/companies/ala/)
+
+---
+
+# Cann raises $250k
+
+Canonical source: https://asxbiotech.com.au/news/can-03181070/
+
+[News & analysis](https://asxbiotech.com.au/news/) / CAN · Announcement analysis
+
+## Cann raises $250k
+
+By [ASXBiotech](https://asxbiotech.com.au/authors/)
+
+AI-assisted · Source checked · Filing 21 December 2026
+
+Cann Group Limited has entered into a convertible securities agreement to raise up to $250,000 via convertible notes in two tranches [2026-12-21 p. 1](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782h573vx3n5c.pdf#page=1)
+
+### CAN share price and disclosures
+
+[2026-12-21 · Cann raises $250k](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782h573vx3n5c.pdf#page=1) · No matching trading session in this chart.
+
+Select a marker or disclosure for the source. Moves compare consecutive traded closes
+and reflect all news that day. The ASX 200, where available, starts at the same price.
+[Historical prices](https://au.finance.yahoo.com/quote/CAN.AX/history/)
+
+### What changed
+
+The company previously had to manage its working capital, and this raise will assist in achieving its target of becoming EBITDA positive. The first tranche of $125,000 is to be received within two business days of execution of the CSA, and the second tranche of $125,000 is available at the Company’s election, by notice given after 15 January 2027 and on or before 31 January 2027 [2026-12-21 p. 1](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782h573vx3n5c.pdf#page=1)
+
+### Why it matters
+
+The funds raised will provide working capital to assist the Company in achieving its target of becoming EBITDA positive, which is a significant milestone for the company [2026-12-21 p. 1](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782h573vx3n5c.pdf#page=1)
+
+### What remains unclear
+
+The disclosure does not specify how the funds will be allocated or the expected timeline for achieving EBITDA positivity [2026-12-21 p. 1](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782h573vx3n5c.pdf#page=1)
+
+### What to watch
+
+The company will seek shareholder approval for ratification of the issue of the Notes and options, at a general meeting to be held on or before 31 May 2027 [2026-12-21 p. 1](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782h573vx3n5c.pdf#page=1)
+[CAN company profile →](https://asxbiotech.com.au/companies/can/)
 
 ---
 

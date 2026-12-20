@@ -2,7 +2,7 @@
 
 Canonical source: https://asxbiotech.com.au/
 
-[MVF / Analysis Monash IVF at 57.5¢: revisiting the 90¢ proposal the board rejected 21 Dec 2026](https://asxbiotech.com.au/news/monash-ivf-90c/)
+[ALA / Analysis Arovella Therapeutics achieves tumour regression in pancreatic cancer model with ALA-105 21 Dec 2026](https://asxbiotech.com.au/news/ala-03181010/)
 
 ### Latest announcements
 
@@ -14,8 +14,8 @@ Canonical source: https://asxbiotech.com.au/
 [AVE](https://asxbiotech.com.au/companies/ave/) 21 Dec 2026
 [Avecho Closes $5.5m Capital Raise to Accelerate Ph III Trial ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181048)
 
-[ENP](https://asxbiotech.com.au/companies/enp/) 21 Dec 2026
-[R&D Loan Extended and A$1.1 Million Drawdown Received ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181047)
+[CAN](https://asxbiotech.com.au/companies/can/) 21 Dec 2026
+[Cann raises up to $250k via Convertible Notes ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181070)
 
 ### Close · 18 Dec 2026
 

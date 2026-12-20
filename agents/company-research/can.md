@@ -16,9 +16,11 @@ Match invoices with subsequent customer receipts and check the movement in trade
 
 GMP medicinal cannabis from Mildura · Commercial production. [Program source](https://announcements.asx.com.au/asxpdf/20261030/pdf/076134l78vg6tt.pdf)
 
-Timing unconfirmed
+Company target · 31 January 2027
 
-Cash receipts following September invoicing. [30 October 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261030/pdf/076134l78vg6tt.pdf)
+Convertible Notes issue. [21 December 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782h573vx3n5c.pdf)
+
+Earlier context · [Cash receipts following September invoicing](https://announcements.asx.com.au/asxpdf/20261030/pdf/076134l78vg6tt.pdf) (30 October 2026).
 
 ### From loss to profit despite lower revenue
 
@@ -27,4 +29,4 @@ Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/CAN/
 ### Operating cash flow
 
 Cash stood at A$49,000 on 30 September 2026. Operations used A$733,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261030/pdf/076134l78vg6tt.pdf) . That outflow was 1495.9% of closing cash. The comparison excludes subsequent funding and changes in spending.
-[CAN company profile →](https://asxbiotech.com.au/companies/can/)
+[CAN company profile →](https://asxbiotech.com.au/companies/can/) [Cann raises $250k →](https://asxbiotech.com.au/news/can-03181070/)

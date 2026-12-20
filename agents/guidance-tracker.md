@@ -8,6 +8,12 @@ Five ASX scans are scheduled each weekday. Changes appear after review. [Update 
 
 Automated selections may miss context. Check the original wording and later updates.
 
+[CAN](https://asxbiotech.com.au/companies/can/)
+
+### [The funds raised will provide working capital to assist the Company in achieving its target of becoming EBITDA positive.](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782h573vx3n5c.pdf)
+
+21 Dec 2026 · AI-reviewed ASX guidance
+
 [PAR](https://asxbiotech.com.au/companies/par/)
 
 ### [The purpose(s) for which the entity is issuing the securities To raise funds to be applied towards corporate costs, ROW Phase 3 preparation and working capital, ASX reinstatement costs and creditor claims.](https://announcements.asx.com.au/asxpdf/20261218/pdf/0780wpclqbq7dh.pdf)

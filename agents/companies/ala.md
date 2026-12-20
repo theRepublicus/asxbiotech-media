@@ -187,9 +187,9 @@ Pipeline and business activities
 
 ALA-101 (CD19 CAR-iNKT), blood cancers Phase 1 [Source](https://announcements.asx.com.au/asxpdf/20261207/pdf/077jxbc3fc8szv.pdf)
 
-ALA-105 (CLDN18.2 CAR-iNKT), solid tumours Preclinical [Source](https://announcements.asx.com.au/asxpdf/20261029/pdf/075y66fq99gk2n.pdf)
-
 ALA-101 in autoimmune disease (plan) Planning [Source](https://announcements.asx.com.au/asxpdf/20261023/pdf/075nyk65qdk1dd.pdf)
+
+ALA-105 (CLDN18.2 CAR-iNKT), solid tumours Preclinical [Source](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782bwc55wy2l9.pdf)
 
 Management guidance history
 
@@ -242,6 +242,6 @@ David Williams Non-Executive Chair [Source](https://announcements.asx.com.au/asx
 Mark Diamond Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20261116/pdf/076n9vcrhcg7sf.pdf)
 
 Dr Michael Thurn Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260820/pdf/072zv03q8lwnf8.pdf)
-[Analysis · What does the first ALA-101 dose group establish? →](https://asxbiotech.com.au/company-research/ala/)
+[Analysis · What does the first ALA-101 dose group establish? →](https://asxbiotech.com.au/company-research/ala/) [Arovella Therapeutics achieves tumour regression in pancreatic cancer model with ALA-105 →](https://asxbiotech.com.au/news/ala-03181010/)
 
 [All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/ala/posts/)

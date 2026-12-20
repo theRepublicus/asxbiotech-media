@@ -20,7 +20,7 @@ Volume
 
 $0.0020 – $0.011
 
-[Filings](https://asxbiotech.com.au/companies/can/#announcements) [Watch](https://asxbiotech.com.au/companies/can/#catalysts) [Financials](https://asxbiotech.com.au/companies/can/#financials) [Dilution](https://asxbiotech.com.au/companies/can/#ownership) [Company](https://asxbiotech.com.au/companies/can/#company)
+[Filings](https://asxbiotech.com.au/companies/can/#announcements) [Catalysts](https://asxbiotech.com.au/companies/can/#catalysts) [Financials](https://asxbiotech.com.au/companies/can/#financials) [Dilution](https://asxbiotech.com.au/companies/can/#ownership) [Company](https://asxbiotech.com.au/companies/can/#company)
 
 ### Share price
 
@@ -48,6 +48,8 @@ Price source
 
 [All filings](https://www.asx.com.au/markets/company/can)
 
+21 Dec 2026 [Cann raises up to $250k via Convertible Notes](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181070)
+
 18 Nov 2026 [Executive Chairman AGM Presentation](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03167096)
 
 18 Nov 2026 [Chair's Address to Shareholders](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03167094)
@@ -56,9 +58,9 @@ Price source
 
 31 Aug 2026 [FY26 Results](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03133371)
 
-31 Aug 2026 [Preliminary Final Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03133369)
-
 Earlier announcements
+
+31 Aug 2026 [Preliminary Final Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03133369)
 
 30 Jul 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260730/pdf/0726xfdqd362h8.pdf)
 
@@ -72,14 +74,13 @@ Earlier announcements
 
 16 Mar 2026 [Cann Raises $750k via Convertible Note](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03072402)
 
-27 Feb 2026 [Appendix 4D and Half Year Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03066692)
-
-### What to watch
+### Upcoming catalysts
 
 [Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
-Timing unconfirmed [Cash receipts following September invoicing](https://announcements.asx.com.au/asxpdf/20261030/pdf/076134l78vg6tt.pdf)
-Watch point from 30 Oct 2026. Check later filings for changes.
+31 January 2027 · Company target [Convertible Notes issue](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782h573vx3n5c.pdf)
+
+31 May 2027 · Company target [Shareholder approval](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782h573vx3n5c.pdf)
 
 ### Cash position
 
@@ -164,6 +165,11 @@ Management guidance history
 
 Statements reflect their publication dates. Automated matches may include context beyond management guidance.
 
+21 Dec 2026
+The funds raised will provide working capital to assist the Company in achieving its target of becoming EBITDA positive.
+
+[AI-reviewed ASX guidance](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782h573vx3n5c.pdf)
+
 30 Oct 2026
 Cann Group expected the timing of September invoicing to benefit receipts in the December quarter.
 
@@ -176,6 +182,6 @@ Mr Peter Kopanidis Director [Source](https://asx.api.markitdigital.com/asx-resea
 Mr Douglas Rathbone Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/CAN/about)
 
 Mr Mike Ryan Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/CAN/about)
-[Analysis · How quickly do Mildura shipments turn into cash? →](https://asxbiotech.com.au/company-research/can/)
+[Analysis · How quickly do Mildura shipments turn into cash? →](https://asxbiotech.com.au/company-research/can/) [Cann raises $250k →](https://asxbiotech.com.au/news/can-03181070/)
 
 [All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)
