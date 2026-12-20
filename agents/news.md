@@ -23,6 +23,12 @@ Canonical source: https://asxbiotech.com.au/news/
 [1AD](https://asxbiotech.com.au/companies/1ad/) 21 Dec 2026
 [1st Australian EW-001 manufacturing success ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03180951)
 
+[AVE](https://asxbiotech.com.au/companies/ave/) 21 Dec 2026
+[Avecho Closes $5.5m Capital Raise to Accelerate Ph III Trial ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181048)
+
+[ENP](https://asxbiotech.com.au/companies/enp/) 21 Dec 2026
+[R&D Loan Extended and A$1.1 Million Drawdown Received ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181047)
+
 [COH](https://asxbiotech.com.au/companies/coh/) 18 Dec 2026
 [Anthony Bishop to succeed Dig Howitt as CEO & President PDF](https://announcements.asx.com.au/asxpdf/20261218/pdf/077zqrm75lxmkl.pdf)
 Cochlear has appointed EMEA president Anthony Bishop to succeed Dig Howitt as CEO, president and managing director from 1 July 2027.
@@ -221,9 +227,3 @@ Clinuvel entered a scheme to re-domicile to the British Virgin Islands and list 
 [NEU](https://asxbiotech.com.au/companies/neu/) 4 Dec 2026
 [US patent allowance for NNZ-2591 in Prader-Willi syndrome PDF](https://announcements.asx.com.au/asxpdf/20261204/pdf/077ghw635nf3qg.pdf)
 Neuren received a US Notice of Allowance for a patent on NNZ-2591 in Prader-Willi syndrome, which will expire in February 2042 once issued.
-
-[1AI](https://asxbiotech.com.au/companies/1ai/) 3 Dec 2026
-[Algorae Receives $472,070 R&D Tax Incentive Refund ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03174435)
-
-[AN1](https://asxbiotech.com.au/companies/an1/) 3 Dec 2026
-[Withdrawal of S203D and 249D Notices, Special Dividend, and ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03174481)

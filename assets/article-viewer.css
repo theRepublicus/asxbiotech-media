@@ -103,24 +103,52 @@
   .pxc-zoom input[type=date] { font-size: 16px; }
 }
 #price-chart {scroll-margin-top:90px}
-#mvf-plot {--mono:ui-monospace,monospace;font:14px/1.4 var(--font)}
-#mvf-plot .pxc-co {background:var(--card)}
-#mvf-plot .pxc-note p {font:16px/1.5 var(--font);margin:8px 0}
-#mvf-plot .chart-signature {margin-top:14px}
-#mvf-plot .pxc-table table {width:100%;white-space:normal}
-#mvf-plot .pxc-table th {text-align:left}
-#mvf-plot .pxc-table a {overflow-wrap:anywhere}
+#article-plot {--mono:ui-monospace,monospace;font:14px/1.4 var(--font)}
+#article-plot .pxc-co {background:var(--card)}
+#article-plot .pxc-note p {font:16px/1.5 var(--font);margin:8px 0}
+#article-plot .chart-signature {margin-top:14px}
+#article-plot .pxc-table table {width:100%;white-space:normal}
+#article-plot .pxc-table th {text-align:left}
+#article-plot .pxc-table a {overflow-wrap:anywhere}
 @media print {#price-chart {display:none}}
 #price-chart :is(label,small) {text-transform:none;letter-spacing:normal;color:var(--ink2)}
 #price-chart small {font:14px/1.5 var(--font)}
-#mvf-plot input {width:auto;min-width:0}
-#mvf-plot .pxc-num {stroke:var(--card)}
-#mvf-plot .pxc-co.down b {color:var(--neg)}
-#mvf-plot .pxc-tip {background:#071d49}
-#mvf-plot .pxc-stats {grid-template-columns:repeat(auto-fit,minmax(min(120px,100%),1fr))}
-#mvf-plot .pxc-table td {white-space:normal}
+#article-plot input {width:auto;min-width:0}
+#article-plot .pxc-num {stroke:var(--card)}
+#article-plot .pxc-co.down b {color:var(--neg)}
+#article-plot .pxc-tip {background:#071d49}
+#article-plot .pxc-stats {grid-template-columns:repeat(auto-fit,minmax(min(120px,100%),1fr))}
+#article-plot .pxc-table td {white-space:normal}
 @media (max-width:640px) {
-  #mvf-plot .pxc-tg {flex-wrap:wrap;gap:0 10px}
-  #mvf-plot .pxc-table td:first-child {min-width:0}
-  #mvf-plot .pxc-table td:nth-child(2) {width:90px}
+  #article-plot .pxc-tg {flex-wrap:wrap;gap:0 10px}
+  #article-plot .pxc-table td:first-child {min-width:0}
+  #article-plot .pxc-table td:nth-child(2) {width:90px}
+}
+
+/* Wide chart, readable prose. Preserve the article’s original text measure. */
+@media screen {
+  .reading:has(#article-plot) {max-width:1320px;padding-inline:clamp(12px,2vw,32px)}
+  .reading:has(#article-plot) > :not(#price-chart) {max-width:760px;margin-inline:auto!important}
+  #price-chart {border:0;padding:0;margin:36px auto}
+  #price-chart > small {max-width:78ch}
+}
+#article-plot .pxc {padding:clamp(10px,1.5vw,22px)}
+#article-plot .pxc-bar {gap:14px}
+#article-plot :is(.seg button,.pxc-tg label,.act,.pxc-zoom label,.pxc-zoom input,.pxc-cap) {font-size:14px}
+#article-plot .seg button {padding:9px 17px}
+#article-plot .seg .on {background:var(--acc);color:var(--accink)}
+#article-plot .pxc-co {height:110px;align-content:start;gap:4px;padding:8px 10px;font:600 14px/1.25 var(--font)}
+#article-plot .pxc-co span {-webkit-line-clamp:3}
+#article-plot .pxc-co b {font:600 13px/1.25 var(--font)}
+#article-plot .pxc-co strong {font:600 13px/1.25 var(--font);font-variant-numeric:tabular-nums}
+#article-plot .pxc-co:hover,#article-plot .pxc-co.on {background:var(--accsoft)}
+#article-plot .pxc-ax {font-size:12px}
+#article-plot .pxc-table :is(.pxc-rowbtn,td) {font:500 15px/1.4 var(--font)}
+#article-plot .pxc-table a {font-size:13px}
+#article-plot .pxc-stats span {font-size:14px}
+#article-plot .pxc-stats b {font-size:23px}
+#article-plot .pxc-note h3 {font:650 20px/1.3 var(--display)}
+@media(max-width:800px) {
+  #article-plot .pxc-co {font-size:13px;padding:6px}
+  #article-plot .pxc-co strong {font-size:12px}
 }

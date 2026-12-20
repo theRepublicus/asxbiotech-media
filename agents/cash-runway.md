@@ -667,6 +667,8 @@ Appendix 4C filed 28 Oct 2026 · Available funding $5.275m · [Model spending ch
 
 [31 Mar 2026](https://announcements.asx.com.au/asxpdf/20260429/pdf/06yz6xx7hc5c6y.pdf) · Cash $4.340m · Outflow $0.887m
 Disclosures to check
+21 Dec 2026 · [Avecho Closes $5.5m Capital Raise to Accelerate Ph III Trial](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181048)
+
 17 Dec 2026 · [Trading Halt](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179810)
 
 [MEM](https://asxbiotech.com.au/companies/mem/#funds) MEMPHASYS LIMITED

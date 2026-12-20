@@ -22,7 +22,11 @@ The April proposal has expired.
 
 ### MVF through the takeover talks and earnings warning
 
-Select a marker or a row below the chart for the move and its ASX filing. Prices and volume cover 254 traded sessions
+Select a marker or disclosure for the source. Moves compare consecutive traded closes
+and reflect all news that day. The ASX 200, where available, starts at the same price.
+[Historical prices](https://au.finance.yahoo.com/quote/MVF.AX/history/)
+
+Prices and volume cover 254 traded sessions
 through 18 December 2026. The dashed line shows the [S&P/ASX 200](https://au.finance.yahoo.com/quote/%5EAXJO/history/)
 scaled to MVF’s starting price. [MVF prices](https://au.finance.yahoo.com/quote/MVF.AX/history/)
 exclude dividends. We omit 3 December, when trading halted. Daily moves reflect all market news.

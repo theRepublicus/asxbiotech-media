@@ -14,6 +14,18 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 21 Dec 2026 · Other
 
+[AVE](https://asxbiotech.com.au/companies/ave/)
+
+### [Avecho Closes $5.5m Capital Raise to Accelerate Ph III Trial](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181048)
+
+21 Dec 2026 · Other
+
+[ENP](https://asxbiotech.com.au/companies/enp/)
+
+### [R&D Loan Extended and A$1.1 Million Drawdown Received](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181047)
+
+21 Dec 2026 · Other
+
 [COH](https://asxbiotech.com.au/companies/coh/)
 
 ### [Anthony Bishop to succeed Dig Howitt as CEO & President](https://announcements.asx.com.au/asxpdf/20261218/pdf/077zqrm75lxmkl.pdf)
@@ -5264,12 +5276,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 22 Jul 2026 · Other
 
-[ENP](https://asxbiotech.com.au/companies/enp/)
-
-### [Quarterly Activities Report and Appendix 4C](https://announcements.asx.com.au/asxpdf/20260722/pdf/071y077yhb32gr.pdf)
-
-22 Jul 2026 · Other
-
 [OIL](https://asxbiotech.com.au/companies/oil/)
 
 ### [Optiscan Signs New Research Agreement for Breast Study](https://announcements.asx.com.au/asxpdf/20260722/pdf/071xzm4mvq35vn.pdf)
@@ -6295,12 +6301,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 ### [Pacific Edge Placement Increased to NZ$25.4 Million](https://announcements.asx.com.au/asxpdf/20260513/pdf/06zjn84scrfjkx.pdf)
 
 13 May 2026 · Capital raising
-
-[AVE](https://asxbiotech.com.au/companies/ave/)
-
-### [Expiry of Listed Options](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03093013)
-
-12 May 2026 · Other
 
 [LGP](https://asxbiotech.com.au/companies/lgp/)
 

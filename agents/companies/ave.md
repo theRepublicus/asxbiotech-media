@@ -48,6 +48,8 @@ Price source
 
 [All filings](https://www.asx.com.au/markets/company/ave)
 
+21 Dec 2026 [Avecho Closes $5.5m Capital Raise to Accelerate Ph III Trial](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181048)
+
 17 Dec 2026 [Trading Halt](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179810)
 
 10 Dec 2026 [Recruitment advances in pivotal Phase III insomnia trial](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177273)
@@ -56,9 +58,9 @@ Price source
 
 21 Oct 2026 [Response to ASX Price Query](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03155263)
 
-31 Aug 2026 [Avecho enters final stage of Phase III insomnia trial](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03133071)
-
 Earlier announcements
+
+31 Aug 2026 [Avecho enters final stage of Phase III insomnia trial](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03133071)
 
 26 Aug 2026 [Appendix 4D and Half-year Financial Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03130095)
 
@@ -71,8 +73,6 @@ Earlier announcements
 22 May 2026 [Receipt of Research & Development Tax Incentive](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03096632)
 
 21 May 2026 [Avecho completes treatment for Phase III interim analysis](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03096258)
-
-12 May 2026 [Expiry of Listed Options](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03093013)
 
 ### What to watch
 

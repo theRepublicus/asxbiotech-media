@@ -11,11 +11,11 @@ Canonical source: https://asxbiotech.com.au/
 [1AD](https://asxbiotech.com.au/companies/1ad/) 21 Dec 2026
 [1st Australian EW-001 manufacturing success ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03180951)
 
-[COH](https://asxbiotech.com.au/companies/coh/) 18 Dec 2026
-[Anthony Bishop to succeed Dig Howitt as CEO & President PDF](https://announcements.asx.com.au/asxpdf/20261218/pdf/077zqrm75lxmkl.pdf)
+[AVE](https://asxbiotech.com.au/companies/ave/) 21 Dec 2026
+[Avecho Closes $5.5m Capital Raise to Accelerate Ph III Trial ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181048)
 
-[RAC](https://asxbiotech.com.au/companies/rac/) 18 Dec 2026
-[HARNESS-1 Expands to Four Active Australian Sites PDF](https://announcements.asx.com.au/asxpdf/20261218/pdf/077zxbpj2jy3tx.pdf)
+[ENP](https://asxbiotech.com.au/companies/enp/) 21 Dec 2026
+[R&D Loan Extended and A$1.1 Million Drawdown Received ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181047)
 
 ### Close · 18 Dec 2026
 

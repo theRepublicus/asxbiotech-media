@@ -19,11 +19,11 @@ Canonical source: https://asxbiotech.com.au/
 [1AD](https://asxbiotech.com.au/companies/1ad/) 21 Dec 2026
 [1st Australian EW-001 manufacturing success ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03180951)
 
-[COH](https://asxbiotech.com.au/companies/coh/) 18 Dec 2026
-[Anthony Bishop to succeed Dig Howitt as CEO & President PDF](https://announcements.asx.com.au/asxpdf/20261218/pdf/077zqrm75lxmkl.pdf)
+[AVE](https://asxbiotech.com.au/companies/ave/) 21 Dec 2026
+[Avecho Closes $5.5m Capital Raise to Accelerate Ph III Trial ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181048)
 
-[RAC](https://asxbiotech.com.au/companies/rac/) 18 Dec 2026
-[HARNESS-1 Expands to Four Active Australian Sites PDF](https://announcements.asx.com.au/asxpdf/20261218/pdf/077zxbpj2jy3tx.pdf)
+[ENP](https://asxbiotech.com.au/companies/enp/) 21 Dec 2026
+[R&D Loan Extended and A$1.1 Million Drawdown Received ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181047)
 
 ### Close · 18 Dec 2026
 
@@ -4401,6 +4401,8 @@ Appendix 4C filed 28 Oct 2026 · Available funding $5.275m · [Model spending ch
 
 [31 Mar 2026](https://announcements.asx.com.au/asxpdf/20260429/pdf/06yz6xx7hc5c6y.pdf) · Cash $4.340m · Outflow $0.887m
 Disclosures to check
+21 Dec 2026 · [Avecho Closes $5.5m Capital Raise to Accelerate Ph III Trial](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181048)
+
 17 Dec 2026 · [Trading Halt](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179810)
 
 [MEM](https://asxbiotech.com.au/companies/mem/#funds) MEMPHASYS LIMITED
@@ -11477,6 +11479,8 @@ Price source
 
 [All filings](https://www.asx.com.au/markets/company/ave)
 
+21 Dec 2026 [Avecho Closes $5.5m Capital Raise to Accelerate Ph III Trial](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181048)
+
 17 Dec 2026 [Trading Halt](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179810)
 
 10 Dec 2026 [Recruitment advances in pivotal Phase III insomnia trial](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177273)
@@ -11485,9 +11489,9 @@ Price source
 
 21 Oct 2026 [Response to ASX Price Query](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03155263)
 
-31 Aug 2026 [Avecho enters final stage of Phase III insomnia trial](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03133071)
-
 Earlier announcements
+
+31 Aug 2026 [Avecho enters final stage of Phase III insomnia trial](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03133071)
 
 26 Aug 2026 [Appendix 4D and Half-year Financial Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03130095)
 
@@ -11500,8 +11504,6 @@ Earlier announcements
 22 May 2026 [Receipt of Research & Development Tax Incentive](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03096632)
 
 21 May 2026 [Avecho completes treatment for Phase III interim analysis](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03096258)
-
-12 May 2026 [Expiry of Listed Options](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03093013)
 
 ### What to watch
 
@@ -18696,6 +18698,8 @@ Price source
 
 [All filings](https://www.asx.com.au/markets/company/enp)
 
+21 Dec 2026 [R&D Loan Extended and A$1.1 Million Drawdown Received](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181047)
+
 15 Dec 2026 [$2,000,712 R&D Tax Incentive received](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03178837)
 
 10 Dec 2026 [US patent grant strengthens TRP-8803 protection](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177248)
@@ -18704,9 +18708,9 @@ Price source
 
 7 Oct 2026 [TRP-8803 60-Minute Infusion Achieved in Phase 2 BED Study](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03149341)
 
-14 Sep 2026 [All Patients Improve, 50% Achieve 12-Week BED Remission](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03138986)
-
 Earlier announcements
+
+14 Sep 2026 [All Patients Improve, 50% Achieve 12-Week BED Remission](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03138986)
 
 28 Aug 2026 [Appendix 4E and 2026 Annual Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03132134)
 
@@ -18719,8 +18723,6 @@ Earlier announcements
 4 Aug 2026 [72-Patient Trial Fast-Tracks TRP-8803 Commercialisation](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03121659)
 
 31 Jul 2026 [Trading Halt](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03120378)
-
-22 Jul 2026 [Quarterly Activities Report and Appendix 4C](https://announcements.asx.com.au/asxpdf/20260722/pdf/071y077yhb32gr.pdf)
 
 ### What to watch
 
@@ -39821,6 +39823,18 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 21 Dec 2026 · Other
 
+[AVE](https://asxbiotech.com.au/companies/ave/)
+
+### [Avecho Closes $5.5m Capital Raise to Accelerate Ph III Trial](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181048)
+
+21 Dec 2026 · Other
+
+[ENP](https://asxbiotech.com.au/companies/enp/)
+
+### [R&D Loan Extended and A$1.1 Million Drawdown Received](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181047)
+
+21 Dec 2026 · Other
+
 [COH](https://asxbiotech.com.au/companies/coh/)
 
 ### [Anthony Bishop to succeed Dig Howitt as CEO & President](https://announcements.asx.com.au/asxpdf/20261218/pdf/077zqrm75lxmkl.pdf)
@@ -45071,12 +45085,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 22 Jul 2026 · Other
 
-[ENP](https://asxbiotech.com.au/companies/enp/)
-
-### [Quarterly Activities Report and Appendix 4C](https://announcements.asx.com.au/asxpdf/20260722/pdf/071y077yhb32gr.pdf)
-
-22 Jul 2026 · Other
-
 [OIL](https://asxbiotech.com.au/companies/oil/)
 
 ### [Optiscan Signs New Research Agreement for Breast Study](https://announcements.asx.com.au/asxpdf/20260722/pdf/071xzm4mvq35vn.pdf)
@@ -46102,12 +46110,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 ### [Pacific Edge Placement Increased to NZ$25.4 Million](https://announcements.asx.com.au/asxpdf/20260513/pdf/06zjn84scrfjkx.pdf)
 
 13 May 2026 · Capital raising
-
-[AVE](https://asxbiotech.com.au/companies/ave/)
-
-### [Expiry of Listed Options](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03093013)
-
-12 May 2026 · Other
 
 [LGP](https://asxbiotech.com.au/companies/lgp/)
 
@@ -52216,6 +52218,12 @@ Canonical source: https://asxbiotech.com.au/news/
 [1AD](https://asxbiotech.com.au/companies/1ad/) 21 Dec 2026
 [1st Australian EW-001 manufacturing success ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03180951)
 
+[AVE](https://asxbiotech.com.au/companies/ave/) 21 Dec 2026
+[Avecho Closes $5.5m Capital Raise to Accelerate Ph III Trial ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181048)
+
+[ENP](https://asxbiotech.com.au/companies/enp/) 21 Dec 2026
+[R&D Loan Extended and A$1.1 Million Drawdown Received ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181047)
+
 [COH](https://asxbiotech.com.au/companies/coh/) 18 Dec 2026
 [Anthony Bishop to succeed Dig Howitt as CEO & President PDF](https://announcements.asx.com.au/asxpdf/20261218/pdf/077zqrm75lxmkl.pdf)
 Cochlear has appointed EMEA president Anthony Bishop to succeed Dig Howitt as CEO, president and managing director from 1 July 2027.
@@ -52415,12 +52423,6 @@ Clinuvel entered a scheme to re-domicile to the British Virgin Islands and list 
 [US patent allowance for NNZ-2591 in Prader-Willi syndrome PDF](https://announcements.asx.com.au/asxpdf/20261204/pdf/077ghw635nf3qg.pdf)
 Neuren received a US Notice of Allowance for a patent on NNZ-2591 in Prader-Willi syndrome, which will expire in February 2042 once issued.
 
-[1AI](https://asxbiotech.com.au/companies/1ai/) 3 Dec 2026
-[Algorae Receives $472,070 R&D Tax Incentive Refund ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03174435)
-
-[AN1](https://asxbiotech.com.au/companies/an1/) 3 Dec 2026
-[Withdrawal of S203D and 249D Notices, Special Dividend, and ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03174481)
-
 ---
 
 # Monash IVF at 57.5¢: revisiting the 90¢ proposal the board rejected
@@ -52447,7 +52449,11 @@ The April proposal has expired.
 
 ### MVF through the takeover talks and earnings warning
 
-Select a marker or a row below the chart for the move and its ASX filing. Prices and volume cover 254 traded sessions
+Select a marker or disclosure for the source. Moves compare consecutive traded closes
+and reflect all news that day. The ASX 200, where available, starts at the same price.
+[Historical prices](https://au.finance.yahoo.com/quote/MVF.AX/history/)
+
+Prices and volume cover 254 traded sessions
 through 18 December 2026. The dashed line shows the [S&P/ASX 200](https://au.finance.yahoo.com/quote/%5EAXJO/history/)
 scaled to MVF’s starting price. [MVF prices](https://au.finance.yahoo.com/quote/MVF.AX/history/)
 exclude dividends. We omit 3 December, when trading halted. Daily moves reflect all market news.
@@ -52527,6 +52533,14 @@ AI-assisted · Source checked · Filing 18 December 2026
 
 PARADIGM BIOPHARMACEUTICALS LIMITED is proposing to issue 2,180 convertible notes, with the issue date set for 21/12/2026 [2026-12-18 p. 1](https://announcements.asx.com.au/asxpdf/20261218/pdf/0780wpclqbq7dh.pdf#page=1) · [2026-12-18 p. 2](https://announcements.asx.com.au/asxpdf/20261218/pdf/0780wpclqbq7dh.pdf#page=2)
 
+### PAR share price and disclosures
+
+[2026-12-18 · PAR to issue convertible notes](https://announcements.asx.com.au/asxpdf/20261218/pdf/0780wpclqbq7dh.pdf#page=1) · No matching trading session in this chart.
+
+Select a marker or disclosure for the source. Moves compare consecutive traded closes
+and reflect all news that day. The ASX 200, where available, starts at the same price.
+[Historical prices](https://au.finance.yahoo.com/quote/PAR.AX/history/)
+
 ### What changed
 
 The proposed issue is a new class of securities, with the company seeking quotation on ASX, and is subject to certain conditions, including the Administrators' written consent and a consent, standstill and release deed with Obsidian and creditors [2026-12-18 p. 3](https://announcements.asx.com.au/asxpdf/20261218/pdf/0780wpclqbq7dh.pdf#page=3)
@@ -52559,6 +52573,12 @@ By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 202
 AI-assisted · Source checked · Filing 18 December 2026
 
 Racura Oncology now has four Australian sites open for enrolment in HARNESS-1 . At Monash Health, a candidate for the next dose of RC220 was in final screening when the company reported on 18 December 2026. [2026-12-18 p. 1](https://announcements.asx.com.au/asxpdf/20261218/pdf/077zxbpj2jy3tx.pdf#page=1)
+
+### RAC share price and disclosures
+
+Select a marker or disclosure for the source. Moves compare consecutive traded closes
+and reflect all news that day. The ASX 200, where available, starts at the same price.
+[Historical prices](https://au.finance.yahoo.com/quote/RAC.AX/history/)
 
 ### What changed
 
