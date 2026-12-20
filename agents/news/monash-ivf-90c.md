@@ -20,6 +20,13 @@ As of the morning of 21 December 2026 in Sydney, we found no fresh bid in
 [Monash IVF’s ASX disclosures](https://www.asx.com.au/markets/company/mvf) .
 The April proposal has expired.
 
+### MVF through the takeover talks and earnings warning
+
+Select a marker or a row below the chart for the move and its ASX filing. Prices and volume cover 254 traded sessions
+through 18 December 2026. The dashed line shows the [S&P/ASX 200](https://au.finance.yahoo.com/quote/%5EAXJO/history/)
+scaled to MVF’s starting price. [MVF prices](https://au.finance.yahoo.com/quote/MVF.AX/history/)
+exclude dividends. We omit 3 December, when trading halted. Daily moves reflect all market news.
+
 Figure 1. Australian cents per share. [Download PNG](https://asxbiotech.com.au/assets/mvf-terms.png)
 
 ### What the consortium wanted for the extra 10¢
