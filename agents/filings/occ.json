@@ -4,6 +4,13 @@
   "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20261218/pdf/07806jctqjfhgs.pdf",
+      "asxPathDate": "2026-12-18",
+      "citedBy": [
+        "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20261113/pdf/076kb2njvvk2tv.pdf",
       "asxPathDate": "2026-11-13",
       "citedBy": [
@@ -164,6 +171,16 @@
     }
   ],
   "disclosures": [
+    {
+      "ticker": "OCC",
+      "kind": "financing",
+      "canonical": "https://asxbiotech.com.au/capital-raises/",
+      "source": "https://announcements.asx.com.au/asxpdf/20261218/pdf/07806jctqjfhgs.pdf",
+      "pages": "1",
+      "asxPathDate": "2026-12-18",
+      "summary": "Option exercises · AUD gross A$180,000 A$0.4 per share",
+      "detail": "Orthocell issued 200,000 and 250,000 shares on exercise of two option series. Gross proceeds calculated at A$0.40 per share. Excludes 23,299 shares issued for nil consideration on exercise of performance rights."
+    },
     {
       "ticker": "OCC",
       "kind": "financing",

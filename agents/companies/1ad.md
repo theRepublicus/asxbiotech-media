@@ -48,6 +48,8 @@ Price source
 
 [All filings](https://www.asx.com.au/markets/company/1ad)
 
+21 Dec 2026 [1st Australian EW-001 manufacturing success](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03180951)
+
 17 Dec 2026 [AdAlta investor webinar presentation](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179702)
 
 10 Dec 2026 [EW-001 FDA pre-IND meeting results](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177153)
@@ -56,9 +58,9 @@ Price source
 
 26 Nov 2026 [Critical EW-001 materials received from SHcell](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03170883)
 
-17 Nov 2026 [EW-001 Orphan Drug Designation, pre-IND update](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03166381)
-
 Earlier announcements
+
+17 Nov 2026 [EW-001 Orphan Drug Designation, pre-IND update](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03166381)
 
 12 Nov 2026 [$1.4m additional RDTI refund](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03164830)
 
@@ -71,8 +73,6 @@ Earlier announcements
 1 Oct 2026 [China Representative Office opens](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03146980)
 
 23 Sep 2026 [US FDA grants EW-001 pre-IND meeting](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03142501)
-
-18 Sep 2026 [Oribiotech deal validates AdAlta manufacturing strategy](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03140972)
 
 ### Upcoming catalysts
 

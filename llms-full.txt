@@ -16,14 +16,14 @@ Canonical source: https://asxbiotech.com.au/
 
 [All news →](https://asxbiotech.com.au/news/)
 
+[1AD](https://asxbiotech.com.au/companies/1ad/) 21 Dec 2026
+[1st Australian EW-001 manufacturing success ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03180951)
+
 [COH](https://asxbiotech.com.au/companies/coh/) 18 Dec 2026
 [Anthony Bishop to succeed Dig Howitt as CEO & President PDF](https://announcements.asx.com.au/asxpdf/20261218/pdf/077zqrm75lxmkl.pdf)
 
 [RAC](https://asxbiotech.com.au/companies/rac/) 18 Dec 2026
 [HARNESS-1 Expands to Four Active Australian Sites PDF](https://announcements.asx.com.au/asxpdf/20261218/pdf/077zxbpj2jy3tx.pdf)
-
-[1AD](https://asxbiotech.com.au/companies/1ad/) 17 Dec 2026
-[AdAlta investor webinar presentation ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179702)
 
 ### Close · 18 Dec 2026
 
@@ -308,7 +308,18 @@ Selected funding announcements are added after review. This is a historical samp
 
 Search IPOs, placements and other financings by ticker or currency. Amounts and prices use the currencies in each filing. Commitments may change before settlement. [Compare share counts →](https://asxbiotech.com.au/share-inflation/) · [Annual issuance proceeds ↓](https://asxbiotech.com.au/capital-raises/#annual-issuance)
 
-294 disclosures from 101 companies. We screened 118 companies for the five years from 19 Dec 2021 to 18 Dec 2026. Selected filings only. A missing entry does not rule out an event.
+295 disclosures from 101 companies. We screened 118 companies for the five years from 19 Dec 2021 to 18 Dec 2026. Selected filings only. A missing entry does not rule out an event.
+
+[OCC](https://asxbiotech.com.au/companies/occ/) Orthocell
+18 Dec 2026 [ASX PDF · p. 1](https://announcements.asx.com.au/asxpdf/20261218/pdf/07806jctqjfhgs.pdf)
+
+Option exercises · AUD gross
+
+#### A$180,000
+
+A$0.4 per share
+
+Orthocell issued 200,000 and 250,000 shares on exercise of two option series. Gross proceeds calculated at A$0.40 per share. Excludes 23,299 shares issued for nil consideration on exercise of performance rights.
 
 [NOX](https://asxbiotech.com.au/companies/nox/) Noxopharm
 16 Dec 2026 [ASX PDF · p. 1](https://announcements.asx.com.au/asxpdf/20261216/pdf/077wpw399vkgf0.pdf)
@@ -6961,6 +6972,8 @@ Price source
 
 [All filings](https://www.asx.com.au/markets/company/1ad)
 
+21 Dec 2026 [1st Australian EW-001 manufacturing success](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03180951)
+
 17 Dec 2026 [AdAlta investor webinar presentation](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179702)
 
 10 Dec 2026 [EW-001 FDA pre-IND meeting results](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177153)
@@ -6969,9 +6982,9 @@ Price source
 
 26 Nov 2026 [Critical EW-001 materials received from SHcell](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03170883)
 
-17 Nov 2026 [EW-001 Orphan Drug Designation, pre-IND update](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03166381)
-
 Earlier announcements
+
+17 Nov 2026 [EW-001 Orphan Drug Designation, pre-IND update](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03166381)
 
 12 Nov 2026 [$1.4m additional RDTI refund](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03164830)
 
@@ -6984,8 +6997,6 @@ Earlier announcements
 1 Oct 2026 [China Representative Office opens](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03146980)
 
 23 Sep 2026 [US FDA grants EW-001 pre-IND meeting](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03142501)
-
-18 Sep 2026 [Oribiotech deal validates AdAlta manufacturing strategy](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03140972)
 
 ### Upcoming catalysts
 
@@ -7115,11 +7126,11 @@ A$0.011 Last price · retrieved 21 Dec 2026
 
 Market cap
 
-A$22.30m
+A$21.29m
 
 Volume
 
-1,870
+0
 
 52-week range
 
@@ -8097,7 +8108,7 @@ A$6.16m
 
 Volume
 
-1,411,359
+0
 
 52-week range
 
@@ -8525,11 +8536,11 @@ A$0.015 Last price · retrieved 21 Dec 2026
 
 Market cap
 
-A$45.74m
+A$49.01m
 
 Volume
 
-679,435
+0
 
 52-week range
 
@@ -8977,7 +8988,7 @@ A$9.25m
 
 Volume
 
-5,437
+0
 
 52-week range
 
@@ -9676,7 +9687,7 @@ A$5.96m
 
 Volume
 
-4,997
+0
 
 52-week range
 
@@ -10148,7 +10159,7 @@ A$2.21m
 
 Volume
 
-616,680
+0
 
 52-week range
 
@@ -12636,11 +12647,11 @@ A$0.068 Last price · retrieved 21 Dec 2026
 
 Market cap
 
-A$24.79m
+A$25.16m
 
 Volume
 
-61
+0
 
 52-week range
 
@@ -12832,7 +12843,7 @@ A$5.57m
 
 Volume
 
-2,022
+0
 
 52-week range
 
@@ -13521,7 +13532,7 @@ A$6.64m
 
 Volume
 
-144,514
+0
 
 52-week range
 
@@ -14893,7 +14904,7 @@ A$34.88m
 
 Volume
 
-17,019
+0
 
 52-week range
 
@@ -16797,7 +16808,7 @@ A$4.61m
 
 Volume
 
-50,000
+0
 
 52-week range
 
@@ -16977,11 +16988,11 @@ A$0.010 Last price · retrieved 21 Dec 2026
 
 Market cap
 
-A$13.00m
+A$13.68m
 
 Volume
 
-305,096
+0
 
 52-week range
 
@@ -17965,7 +17976,7 @@ A$6.42m
 
 Volume
 
-309,287
+0
 
 52-week range
 
@@ -18655,7 +18666,7 @@ A$40.86m
 
 Volume
 
-9,196
+0
 
 52-week range
 
@@ -20047,11 +20058,11 @@ A$0.052 Last price · retrieved 21 Dec 2026
 
 Market cap
 
-A$12.04m
+A$11.81m
 
 Volume
 
-154,190
+0
 
 52-week range
 
@@ -20963,11 +20974,11 @@ A$0.047 Last price · retrieved 21 Dec 2026
 
 Market cap
 
-A$21.92m
+A$20.20m
 
 Volume
 
-52,236
+0
 
 52-week range
 
@@ -22702,11 +22713,11 @@ A$0.029 Last price · retrieved 21 Dec 2026
 
 Market cap
 
-A$15.18m
+A$16.30m
 
 Volume
 
-155,839
+0
 
 52-week range
 
@@ -23077,11 +23088,11 @@ A$0.035 Last price · retrieved 21 Dec 2026
 
 Market cap
 
-A$3.74m
+A$3.96m
 
 Volume
 
-15,013
+0
 
 52-week range
 
@@ -23257,11 +23268,11 @@ A$0.080 Last price · retrieved 21 Dec 2026
 
 Market cap
 
-A$7.00m
+A$6.91m
 
 Volume
 
-488,026
+0
 
 52-week range
 
@@ -23693,11 +23704,11 @@ A$0.065 Last price · retrieved 21 Dec 2026
 
 Market cap
 
-A$54.65m
+A$53.82m
 
 Volume
 
-4,781
+0
 
 52-week range
 
@@ -24349,11 +24360,11 @@ A$0.040 Last price · retrieved 21 Dec 2026
 
 Market cap
 
-A$12.07m
+A$12.38m
 
 Volume
 
-2,666
+0
 
 52-week range
 
@@ -27118,11 +27129,11 @@ A$0.011 Last price · retrieved 21 Dec 2026
 
 Market cap
 
-A$2.53m
+A$2.78m
 
 Volume
 
-10,000
+0
 
 52-week range
 
@@ -27304,7 +27315,7 @@ A$21.21m
 
 Volume
 
-153,598
+0
 
 52-week range
 
@@ -28265,11 +28276,11 @@ A$0.515 Last price · retrieved 21 Dec 2026
 
 Market cap
 
-A$19.27m
+A$18.90m
 
 Volume
 
-38,900
+0
 
 52-week range
 
@@ -28454,7 +28465,7 @@ A$2.84m
 
 Volume
 
-640,000
+0
 
 52-week range
 
@@ -28634,11 +28645,11 @@ A$0.018 Last price · retrieved 21 Dec 2026
 
 Market cap
 
-A$13.47m
+A$12.76m
 
 Volume
 
-175,707
+0
 
 52-week range
 
@@ -29305,11 +29316,11 @@ A$0.0035 Last price · retrieved 21 Dec 2026
 
 Market cap
 
-A$5.95m
+A$6.94m
 
 Volume
 
-1,195,140
+0
 
 52-week range
 
@@ -29486,11 +29497,11 @@ A$0.057 Last price · retrieved 21 Dec 2026
 
 Market cap
 
-A$10.51m
+A$9.98m
 
 Volume
 
-188,462
+0
 
 52-week range
 
@@ -29675,7 +29686,7 @@ A$14.76m
 
 Volume
 
-381,308
+0
 
 52-week range
 
@@ -31309,7 +31320,7 @@ A$14.13m
 
 Volume
 
-6,170,227
+0
 
 52-week range
 
@@ -31747,11 +31758,11 @@ A$0.017 Last price · retrieved 21 Dec 2026
 
 Market cap
 
-A$1.77m
+A$2.00m
 
 Volume
 
-650
+0
 
 52-week range
 
@@ -34540,15 +34551,15 @@ Canonical source: https://asxbiotech.com.au/companies/trp/
 
 ASX · TRP / Life sciences
 
-A$0.123 Last price · retrieved 21 Dec 2026
+A$0.122 Last price · retrieved 21 Dec 2026
 
 Market cap
 
-A$6.39m
+A$6.53m
 
 Volume
 
-16,891
+0
 
 52-week range
 
@@ -34973,11 +34984,11 @@ A$0.038 Last price · retrieved 21 Dec 2026
 
 Market cap
 
-A$2.18m
+A$2.36m
 
 Volume
 
-12,000
+0
 
 52-week range
 
@@ -35401,11 +35412,11 @@ A$2.71 Last price · retrieved 21 Dec 2026
 
 Market cap
 
-A$144.01m
+A$145.08m
 
 Volume
 
-2,895
+0
 
 52-week range
 
@@ -39808,6 +39819,12 @@ Five ASX scans are scheduled each weekday. Coverage can lag the exchange. [Updat
 
 Up to 12 recent disclosures per company from the coverage feed. To see how a company’s targets have changed, [compare dated management guidance](https://asxbiotech.com.au/guidance-tracker/) and check the original announcements.
 
+[1AD](https://asxbiotech.com.au/companies/1ad/)
+
+### [1st Australian EW-001 manufacturing success](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03180951)
+
+21 Dec 2026 · Other
+
 [COH](https://asxbiotech.com.au/companies/coh/)
 
 ### [Anthony Bishop to succeed Dig Howitt as CEO & President](https://announcements.asx.com.au/asxpdf/20261218/pdf/077zqrm75lxmkl.pdf)
@@ -42759,12 +42776,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 ### [Telix and ITM Join Forces to Create Radiopharma Powerhouse](https://announcements.asx.com.au/asxpdf/20260921/pdf/0749hvk34sbwq0.pdf)
 
 21 Sep 2026 · Other
-
-[1AD](https://asxbiotech.com.au/companies/1ad/)
-
-### [Oribiotech deal validates AdAlta manufacturing strategy](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03140972)
-
-18 Sep 2026 · Other
 
 [CVB](https://asxbiotech.com.au/companies/cvb/)
 
@@ -52206,6 +52217,9 @@ Canonical source: https://asxbiotech.com.au/news/
 
 [Search filings →](https://asxbiotech.com.au/filings/)
 
+[1AD](https://asxbiotech.com.au/companies/1ad/) 21 Dec 2026
+[1st Australian EW-001 manufacturing success ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03180951)
+
 [COH](https://asxbiotech.com.au/companies/coh/) 18 Dec 2026
 [Anthony Bishop to succeed Dig Howitt as CEO & President PDF](https://announcements.asx.com.au/asxpdf/20261218/pdf/077zqrm75lxmkl.pdf)
 Cochlear has appointed EMEA president Anthony Bishop to succeed Dig Howitt as CEO, president and managing director from 1 July 2027.
@@ -52410,10 +52424,6 @@ Neuren received a US Notice of Allowance for a patent on NNZ-2591 in Prader-Will
 
 [AN1](https://asxbiotech.com.au/companies/an1/) 3 Dec 2026
 [Withdrawal of S203D and 249D Notices, Special Dividend, and ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03174481)
-
-[AVR](https://asxbiotech.com.au/companies/avr/) 3 Dec 2026
-[Annual Meeting CEO Presentation PDF](https://announcements.asx.com.au/asxpdf/20261203/pdf/077dxc8jf5fss2.pdf)
-Anteris lodged the Vice Chairman and CEO presentation for its annual meeting on 3 December 2026; the cover note gives no figures.
 
 ---
 

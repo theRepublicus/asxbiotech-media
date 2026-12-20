@@ -20,6 +20,9 @@ Canonical source: https://asxbiotech.com.au/news/
 
 [Search filings →](https://asxbiotech.com.au/filings/)
 
+[1AD](https://asxbiotech.com.au/companies/1ad/) 21 Dec 2026
+[1st Australian EW-001 manufacturing success ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03180951)
+
 [COH](https://asxbiotech.com.au/companies/coh/) 18 Dec 2026
 [Anthony Bishop to succeed Dig Howitt as CEO & President PDF](https://announcements.asx.com.au/asxpdf/20261218/pdf/077zqrm75lxmkl.pdf)
 Cochlear has appointed EMEA president Anthony Bishop to succeed Dig Howitt as CEO, president and managing director from 1 July 2027.
@@ -224,7 +227,3 @@ Neuren received a US Notice of Allowance for a patent on NNZ-2591 in Prader-Will
 
 [AN1](https://asxbiotech.com.au/companies/an1/) 3 Dec 2026
 [Withdrawal of S203D and 249D Notices, Special Dividend, and ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03174481)
-
-[AVR](https://asxbiotech.com.au/companies/avr/) 3 Dec 2026
-[Annual Meeting CEO Presentation PDF](https://announcements.asx.com.au/asxpdf/20261203/pdf/077dxc8jf5fss2.pdf)
-Anteris lodged the Vice Chairman and CEO presentation for its annual meeting on 3 December 2026; the cover note gives no figures.

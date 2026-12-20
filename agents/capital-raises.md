@@ -8,7 +8,18 @@ Selected funding announcements are added after review. This is a historical samp
 
 Search IPOs, placements and other financings by ticker or currency. Amounts and prices use the currencies in each filing. Commitments may change before settlement. [Compare share counts →](https://asxbiotech.com.au/share-inflation/) · [Annual issuance proceeds ↓](https://asxbiotech.com.au/capital-raises/#annual-issuance)
 
-294 disclosures from 101 companies. We screened 118 companies for the five years from 19 Dec 2021 to 18 Dec 2026. Selected filings only. A missing entry does not rule out an event.
+295 disclosures from 101 companies. We screened 118 companies for the five years from 19 Dec 2021 to 18 Dec 2026. Selected filings only. A missing entry does not rule out an event.
+
+[OCC](https://asxbiotech.com.au/companies/occ/) Orthocell
+18 Dec 2026 [ASX PDF · p. 1](https://announcements.asx.com.au/asxpdf/20261218/pdf/07806jctqjfhgs.pdf)
+
+Option exercises · AUD gross
+
+#### A$180,000
+
+A$0.4 per share
+
+Orthocell issued 200,000 and 250,000 shares on exercise of two option series. Gross proceeds calculated at A$0.40 per share. Excludes 23,299 shares issued for nil consideration on exercise of performance rights.
 
 [NOX](https://asxbiotech.com.au/companies/nox/) Noxopharm
 16 Dec 2026 [ASX PDF · p. 1](https://announcements.asx.com.au/asxpdf/20261216/pdf/077wpw399vkgf0.pdf)

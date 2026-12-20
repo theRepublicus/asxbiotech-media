@@ -6,15 +6,15 @@ Canonical source: https://asxbiotech.com.au/companies/trp/
 
 ASX · TRP / Life sciences
 
-A$0.123 Last price · retrieved 21 Dec 2026
+A$0.122 Last price · retrieved 21 Dec 2026
 
 Market cap
 
-A$6.39m
+A$6.53m
 
 Volume
 
-16,891
+0
 
 52-week range
 

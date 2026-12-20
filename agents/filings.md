@@ -8,6 +8,12 @@ Five ASX scans are scheduled each weekday. Coverage can lag the exchange. [Updat
 
 Up to 12 recent disclosures per company from the coverage feed. To see how a company’s targets have changed, [compare dated management guidance](https://asxbiotech.com.au/guidance-tracker/) and check the original announcements.
 
+[1AD](https://asxbiotech.com.au/companies/1ad/)
+
+### [1st Australian EW-001 manufacturing success](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03180951)
+
+21 Dec 2026 · Other
+
 [COH](https://asxbiotech.com.au/companies/coh/)
 
 ### [Anthony Bishop to succeed Dig Howitt as CEO & President](https://announcements.asx.com.au/asxpdf/20261218/pdf/077zqrm75lxmkl.pdf)
@@ -2959,12 +2965,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 ### [Telix and ITM Join Forces to Create Radiopharma Powerhouse](https://announcements.asx.com.au/asxpdf/20260921/pdf/0749hvk34sbwq0.pdf)
 
 21 Sep 2026 · Other
-
-[1AD](https://asxbiotech.com.au/companies/1ad/)
-
-### [Oribiotech deal validates AdAlta manufacturing strategy](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03140972)
-
-18 Sep 2026 · Other
 
 [CVB](https://asxbiotech.com.au/companies/cvb/)
 
