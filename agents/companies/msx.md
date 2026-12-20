@@ -66,11 +66,9 @@ Q4 2026 · Company guidance [Australian Phase 2 ethics approval](https://announc
 
 Q4 2026 · Company guidance [TGA manufacturing licence for the StemSmart Phase 2 supply](https://announcements.asx.com.au/asxpdf/20261105/pdf/0767yztzfksbry.pdf)
 
-More milestones (5)
+More milestones (4)
 
 Q2 2027 · Company guidance [US IND submission to the FDA](https://announcements.asx.com.au/asxpdf/20261105/pdf/0767yztzfksbry.pdf)
-
-Q2 2027 · Company guidance [US IND submitted to the FDA for the Phase 2](https://announcements.asx.com.au/asxpdf/20261105/pdf/0767yztzfksbry.pdf)
 
 2027 · Company guidance [FDA Fast Track or RMAT designation sought](https://announcements.asx.com.au/asxpdf/20261105/pdf/0767yztzfksbry.pdf)
 

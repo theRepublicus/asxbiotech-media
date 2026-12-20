@@ -287,12 +287,6 @@ First half of 2027 · Company guidance
 
 Q2 2027 · Company guidance
 
-[MSX](https://asxbiotech.com.au/companies/msx/)
-
-### [US IND submitted to the FDA for the Phase 2](https://announcements.asx.com.au/asxpdf/20261105/pdf/0767yztzfksbry.pdf)
-
-Q2 2027 · Company guidance
-
 [NEU](https://asxbiotech.com.au/companies/neu/)
 
 ### [NNZ-2591 IND submission for HIE](https://announcements.asx.com.au/asxpdf/20261102/pdf/0764bcy8pfdtwm.pdf)

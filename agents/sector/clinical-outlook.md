@@ -10,13 +10,13 @@ By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 202
 
 Helix data analysis · Snapshot 20 December 2026
 
-45 of 118 covered issuers have a dated clinical or regulatory milestone. Together they account for 91 entries. The five issuers with the most entries account for 29% of the calendar.
+45 of 118 covered issuers have a dated clinical or regulatory milestone. Together they account for 90 entries. The five issuers with the most entries account for 28% of the calendar.
 
 ### Where the calendar is busiest
 
 22 companies account for more than one entry each. A site opening, first dose and results announcement can be separate steps in the same study.
 
-#### Miro Sciences · 8
+#### Miro Sciences · 7
 
 [By end of CY2026](https://announcements.asx.com.au/asxpdf/20261105/pdf/0767yztzfksbry.pdf) · Australian Phase 2 trial initiated in refractory Crohn's disease
 
@@ -25,8 +25,6 @@ Helix data analysis · Snapshot 20 December 2026
 [Q4 2026](https://announcements.asx.com.au/asxpdf/20261105/pdf/0767yztzfksbry.pdf) · TGA manufacturing licence for the StemSmart Phase 2 supply
 
 [Q2 2027](https://announcements.asx.com.au/asxpdf/20261105/pdf/0767yztzfksbry.pdf) · US IND submission to the FDA
-
-[Q2 2027](https://announcements.asx.com.au/asxpdf/20261105/pdf/0767yztzfksbry.pdf) · US IND submitted to the FDA for the Phase 2
 
 [2027](https://announcements.asx.com.au/asxpdf/20261105/pdf/0767yztzfksbry.pdf) · FDA Fast Track or RMAT designation sought
 
