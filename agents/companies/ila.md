@@ -6,19 +6,19 @@ Canonical source: https://asxbiotech.com.au/companies/ila/
 
 ASX · ILA / Infectious disease
 
-A$0.260 +0.00% Close · 18 Dec 2026
+A$0.280 +7.69% Close · 21 Dec 2026
 
 Market cap
 
-A$82.00m
+A$88.30m
 
 Volume
 
-256,911
+103,418
 
 Day range
 
-$0.255 – $0.265
+$0.270 – $0.305
 
 52-week range
 
@@ -42,7 +42,7 @@ A$0.260
 
 Open
 
-A$0.265
+A$0.270
 
 Shares on issue
 

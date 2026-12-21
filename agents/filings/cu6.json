@@ -4,6 +4,13 @@
   "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20261221/pdf/0782k7gptrvsw6.pdf",
+      "asxPathDate": "2026-12-21",
+      "citedBy": [
+        "https://asxbiotech.com.au/companies/cu6/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20261202/pdf/077cyb0jmc9hrk.pdf",
       "asxPathDate": "2026-12-02",
       "citedBy": [
@@ -108,13 +115,6 @@
     {
       "url": "https://announcements.asx.com.au/asxpdf/20260806/pdf/072h2kvyblks03.pdf",
       "asxPathDate": "2026-08-06",
-      "citedBy": [
-        "https://asxbiotech.com.au/companies/cu6/"
-      ]
-    },
-    {
-      "url": "https://announcements.asx.com.au/asxpdf/20260805/pdf/072frslrhh1b28.pdf",
-      "asxPathDate": "2026-08-05",
       "citedBy": [
         "https://asxbiotech.com.au/companies/cu6/"
       ]

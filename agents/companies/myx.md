@@ -6,23 +6,23 @@ Canonical source: https://asxbiotech.com.au/companies/myx/
 
 ASX · MYX / Women's health
 
-A$6.16 +0.00% Close · 18 Dec 2026
+A$6.20 +0.65% Close · 21 Dec 2026
 
 Market cap
 
-A$504.40m
+A$507.70m
 
 Volume
 
-442,565
+499,253
 
 Day range
 
-$6.15 – $6.17
+$6.18 – $6.21
 
 52-week range
 
-$2.04 – $6.19
+$2.04 – $6.21
 
 [Filings](https://asxbiotech.com.au/companies/myx/#announcements) [Catalysts](https://asxbiotech.com.au/companies/myx/#catalysts) [Financials](https://asxbiotech.com.au/companies/myx/#financials) [Dilution](https://asxbiotech.com.au/companies/myx/#ownership) [Company](https://asxbiotech.com.au/companies/myx/#company)
 
@@ -42,7 +42,7 @@ A$6.16
 
 Open
 
-A$6.16
+A$6.18
 
 Shares on issue
 
@@ -52,17 +52,21 @@ Shares on issue
 
 [All filings](https://www.asx.com.au/markets/company/myx)
 
+21 Dec 2026 [ASIC registration of Mayne Pharma scheme booklet](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181428)
+
+21 Dec 2026 [Court approves convening of scheme meeting](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782txjh11401b.pdf)
+
 17 Nov 2026 [MYX enters Scheme Implementation Deed with Gedeon Richter](https://announcements.asx.com.au/asxpdf/20261117/pdf/076p3c2f8vv7cz.pdf)
 
 6 Nov 2026 [Mayne Pharma to divest International segment for $55.5m](https://announcements.asx.com.au/asxpdf/20261106/pdf/0769dsgny79nbx.pdf)
 
 26 Oct 2026 [Mayne Pharma reports unaudited Q1 FY27 results](https://announcements.asx.com.au/asxpdf/20261026/pdf/075rnwfkwnmchj.pdf)
 
+Earlier announcements
+
 16 Oct 2026 [MYX settles US patent litigation re Imvexxy with Teva USA](https://announcements.asx.com.au/asxpdf/20261016/pdf/075dlkh9h90sj7.pdf)
 
 14 Oct 2026 [Supreme Court Decision in Cosette Proceedings](https://announcements.asx.com.au/asxpdf/20261014/pdf/0759tbjwhnljq5.pdf)
-
-Earlier announcements
 
 14 Oct 2026 [Trading Halt](https://announcements.asx.com.au/asxpdf/20261014/pdf/0758zyddgf29gm.pdf)
 
@@ -73,10 +77,6 @@ Earlier announcements
 27 Aug 2026 [2026 Appendix 4E and Annual Report](https://announcements.asx.com.au/asxpdf/20260827/pdf/0739clm7672t5m.pdf)
 
 31 Jul 2026 [Mayne Pharma reports unaudited Q4 and FY26 results](https://announcements.asx.com.au/asxpdf/20260731/pdf/0728fx3t3rq6xg.pdf)
-
-5 Jun 2026 [Mayne Pharma receives $14.4m for legal costs from Cosette](https://announcements.asx.com.au/asxpdf/20260605/pdf/070c2g1syrvtym.pdf)
-
-22 May 2026 [Court awards MYX $13.27m for legal costs from Cosette](https://announcements.asx.com.au/asxpdf/20260522/pdf/06zvvm192jpm9g.pdf)
 
 ### Upcoming catalysts
 

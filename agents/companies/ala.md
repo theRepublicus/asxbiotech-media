@@ -6,19 +6,19 @@ Canonical source: https://asxbiotech.com.au/companies/ala/
 
 ASX · ALA / Cell therapy
 
-A$0.047 +0.00% Close · 18 Dec 2026
+A$0.049 +4.26% Close · 21 Dec 2026
 
 Market cap
 
-A$56.80m
+A$59.20m
 
 Volume
 
-23,237
+1,238,012
 
 Day range
 
-$0.046 – $0.047
+$0.045 – $0.050
 
 52-week range
 
@@ -42,7 +42,7 @@ A$0.047
 
 Open
 
-A$0.046
+A$0.049
 
 Shares on issue
 

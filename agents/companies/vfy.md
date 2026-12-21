@@ -6,19 +6,19 @@ Canonical source: https://asxbiotech.com.au/companies/vfy/
 
 ASX · VFY / Cryopreservation
 
-A$2.59 +2.78% Close · 18 Dec 2026
+A$2.55 -1.54% Close · 21 Dec 2026
 
 Market cap
 
-A$197.50m
+A$194.40m
 
 Volume
 
-97,491
+52,402
 
 Day range
 
-$2.43 – $2.69
+$2.55 – $2.78
 
 52-week range
 
@@ -38,11 +38,11 @@ Sells freezers and software that cryopreserve blood, cell therapies and animal s
 
 Previous close
 
-A$2.52
+A$2.59
 
 Open
 
-A$2.52
+A$2.70
 
 Shares on issue
 

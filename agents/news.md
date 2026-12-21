@@ -25,6 +25,7 @@ Canonical source: https://asxbiotech.com.au/news/
 
 [ALA](https://asxbiotech.com.au/companies/ala/) 21 Dec 2026
 [Armoured ALA-105 Reduces Pancreatic Tumours in Mice PDF](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782bwc55wy2l9.pdf)
+Arovella reported tumour shrinkage after a single dose of ALA-105 in a mouse model of pancreatic cancer. These are preclinical results.
 
 [AVE](https://asxbiotech.com.au/companies/ave/) 21 Dec 2026
 [Avecho Closes $5.5m Capital Raise to Accelerate Ph III Trial ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181048)
@@ -35,8 +36,30 @@ Canonical source: https://asxbiotech.com.au/news/
 [CAN](https://asxbiotech.com.au/companies/can/) 21 Dec 2026
 [Cann raises up to $250k via Convertible Notes ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181070)
 
+[CU6](https://asxbiotech.com.au/companies/cu6/) 21 Dec 2026
+[Clarity in-licenses a chelator technology for alpha-emitters PDF](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782k7gptrvsw6.pdf)
+Clarity secured an exclusive worldwide licence from UniQuest for a chelator for alpha-emitting radionuclides.
+
 [ENP](https://asxbiotech.com.au/companies/enp/) 21 Dec 2026
 [R&D Loan Extended and A$1.1 Million Drawdown Received ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181047)
+
+[MYX](https://asxbiotech.com.au/companies/myx/) 21 Dec 2026
+[ASIC registration of Mayne Pharma scheme booklet ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181428)
+
+[MYX](https://asxbiotech.com.au/companies/myx/) 21 Dec 2026
+[Court approves convening of scheme meeting PDF](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782txjh11401b.pdf)
+The NSW Supreme Court authorised Mayne Pharma to convene a shareholder vote on the proposed Gedeon Richter acquisition on 3 February 2027.
+
+[PAR](https://asxbiotech.com.au/companies/par/) 21 Dec 2026
+[Deed of Company Arrangement Executed ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181439)
+
+[PME](https://asxbiotech.com.au/companies/pme/) 21 Dec 2026
+[PME signs A$288M, 7-year contract with Advocate Health PDF](https://announcements.asx.com.au/asxpdf/20261221/pdf/07823bfnw6y328.pdf)
+Pro Medicus signed a seven-year A$288 million agreement with Advocate Health for Visage 7 Viewer and Open Archive.
+
+[RAC](https://asxbiotech.com.au/companies/rac/) 21 Dec 2026
+[Korean Sites Drives RC220 CPACS Trial Progress PDF](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782cp2bfyxnlv.pdf)
+Two South Korean participants completed the first combination cycle in the RC220 study. A participant in Hong Kong withdrew during the doxorubicin lead-in.
 
 [COH](https://asxbiotech.com.au/companies/coh/) 18 Dec 2026
 [Anthony Bishop to succeed Dig Howitt as CEO & President PDF](https://announcements.asx.com.au/asxpdf/20261218/pdf/077zqrm75lxmkl.pdf)
@@ -203,24 +226,3 @@ Immutep's final TACTI-003 data in PD-L1 negative head and neck cancer show media
 
 [MEM](https://asxbiotech.com.au/companies/mem/) 9 Dec 2026
 [44 IVF Clinics Buying or Evaluating Felix as Sales Grow ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176786)
-
-[NOX](https://asxbiotech.com.au/companies/nox/) 9 Dec 2026
-[Ethics approval secured for SOF-SKN extension study PDF](https://announcements.asx.com.au/asxpdf/20261209/pdf/077mz257h7dpx9.pdf)
-Noxopharm received St Vincent's Hospital ethics approval for its SOF-SKN extension study in up to 15 cutaneous lupus patients, with first dosing targeted for Q1 CY27 after governance approval.
-
-[PME](https://asxbiotech.com.au/companies/pme/) 9 Dec 2026
-[PME signs 5-year A$83M Open Archive deal with Sutter Health PDF](https://announcements.asx.com.au/asxpdf/20261209/pdf/077n8phrz5kvml.pdf)
-Pro Medicus signed a 5-year, A$83M Visage 7 Open Archive contract with Sutter Health, moving its on-premise implementation to the cloud on a transaction-based licence.
-
-[COV](https://asxbiotech.com.au/companies/cov/) 8 Dec 2026
-[CLEO Receives $3.03 Million FY2026 R&D Tax Incentive Refund ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176182)
-
-[OSL](https://asxbiotech.com.au/companies/osl/) 8 Dec 2026
-[FDA approves OncoSil post approval study in the US ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176237)
-
-[1AI](https://asxbiotech.com.au/companies/1ai/) 7 Dec 2026
-[Algorae launches GapWatch ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03175568)
-
-[PEB](https://asxbiotech.com.au/companies/peb/) 7 Dec 2026
-[Pacific Edge to Join the S&P/NZX 50 Index PDF](https://announcements.asx.com.au/asxpdf/20261207/pdf/077jcnbp7gcf69.pdf)
-Pacific Edge will join the S&P/NZX 50 index effective before the open on 21 December 2026, replacing KMD Brands, per S&P Dow Jones Indices on 4 December 2026.

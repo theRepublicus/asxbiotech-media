@@ -6,19 +6,19 @@ Canonical source: https://asxbiotech.com.au/companies/pnv/
 
 ASX · PNV / Wound care
 
-A$0.870 +2.35% Close · 18 Dec 2026
+A$0.910 +4.60% Close · 21 Dec 2026
 
 Market cap
 
-A$601.00m
+A$628.70m
 
 Volume
 
-1,242,741
+1,536,453
 
 Day range
 
-$0.853 – $0.875
+$0.865 – $0.915
 
 52-week range
 
@@ -38,11 +38,11 @@ Sells NovoSorb synthetic skin scaffolds for severe burns and complex wounds, mos
 
 Previous close
 
-A$0.850
+A$0.870
 
 Open
 
-A$0.860
+A$0.865
 
 Shares on issue
 

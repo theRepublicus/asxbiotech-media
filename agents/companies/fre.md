@@ -6,19 +6,19 @@ Canonical source: https://asxbiotech.com.au/companies/fre/
 
 ASX · FRE / Infection prevention
 
-A$0.028 +0.00% Close · 18 Dec 2026
+A$0.027 -3.57% Close · 21 Dec 2026
 
 Market cap
 
-A$8.60m
+A$8.30m
 
 Volume
 
-2,200
+56,075
 
 Day range
 
-$0.028 – $0.028
+$0.026 – $0.028
 
 52-week range
 

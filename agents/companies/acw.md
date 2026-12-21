@@ -6,19 +6,19 @@ Canonical source: https://asxbiotech.com.au/companies/acw/
 
 ASX · ACW / Neurology
 
-A$0.010 +0.00% Close · 18 Dec 2026
+A$0.011 +10.00% Close · 21 Dec 2026
 
 Market cap
 
-A$38.70m
+A$42.60m
 
 Volume
 
-348,677
+4,949,062
 
 Day range
 
-$0.010 – $0.010
+$0.010 – $0.011
 
 52-week range
 
@@ -42,7 +42,7 @@ A$0.010
 
 Open
 
-A$0.010
+A$0.011
 
 Shares on issue
 

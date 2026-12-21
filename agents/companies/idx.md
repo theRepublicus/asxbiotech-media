@@ -6,19 +6,19 @@ Canonical source: https://asxbiotech.com.au/companies/idx/
 
 ASX · IDX / Diagnostic imaging
 
-A$1.73 +0.88% Close · 18 Dec 2026
+A$1.80 +4.64% Close · 21 Dec 2026
 
 Market cap
 
-A$644.60m
+A$674.50m
 
 Volume
 
-1,077,451
+1,615,904
 
 Day range
 
-$1.69 – $1.74
+$1.73 – $1.82
 
 52-week range
 
@@ -38,11 +38,11 @@ Runs radiology clinics and hospital imaging contracts across Australia and New Z
 
 Previous close
 
-A$1.71
+A$1.73
 
 Open
 
-A$1.70
+A$1.73
 
 Shares on issue
 

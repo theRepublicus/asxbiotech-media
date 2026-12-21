@@ -6,19 +6,19 @@ Canonical source: https://asxbiotech.com.au/companies/rac/
 
 ASX · RAC / Oncology
 
-A$1.40 -1.41% Close · 18 Dec 2026
+A$1.46 +4.29% Close · 21 Dec 2026
 
 Market cap
 
-A$274.20m
+A$286.00m
 
 Volume
 
-73,144
+69,234
 
 Day range
 
-$1.40 – $1.50
+$1.42 – $1.46
 
 52-week range
 
@@ -38,7 +38,7 @@ Formerly Race Oncology · Developing RC220, a reworked leukaemia drug said to sw
 
 Previous close
 
-A$1.42
+A$1.40
 
 Open
 
@@ -52,6 +52,8 @@ Shares on issue
 
 [All filings](https://www.asx.com.au/markets/company/rac)
 
+21 Dec 2026 [Korean Sites Drives RC220 CPACS Trial Progress](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782cp2bfyxnlv.pdf)
+
 18 Dec 2026 [HARNESS-1 Expands to Four Active Australian Sites](https://announcements.asx.com.au/asxpdf/20261218/pdf/077zxbpj2jy3tx.pdf)
 
 17 Dec 2026 [Racura Oncology EMILI Trial Progress Update](https://announcements.asx.com.au/asxpdf/20261217/pdf/077yjvp7wtd91y.pdf)
@@ -60,9 +62,9 @@ Shares on issue
 
 18 Nov 2026 [Sheba Grants Ethics Approval for EMILI AML Trial](https://announcements.asx.com.au/asxpdf/20261118/pdf/076qnpvf83zxw2.pdf)
 
-17 Nov 2026 [Racura Successfully PK Bridges RC110 RC220](https://announcements.asx.com.au/asxpdf/20261117/pdf/076p18d459zbfs.pdf)
-
 Earlier announcements
+
+17 Nov 2026 [Racura Successfully PK Bridges RC110 RC220](https://announcements.asx.com.au/asxpdf/20261117/pdf/076p18d459zbfs.pdf)
 
 22 Oct 2026 [Sept 2026 Quarterly Activities Report and Appendix 4C](https://announcements.asx.com.au/asxpdf/20261022/pdf/075mst8lft9pgf.pdf)
 
@@ -75,8 +77,6 @@ Earlier announcements
 29 Jul 2026 [First HARNESS-1 Patient Safely Treated with RC220](https://announcements.asx.com.au/asxpdf/20260729/pdf/07254z62fccjd1.pdf)
 
 28 Jul 2026 [June 2026 Quarterly Activities Report and Appendix 4C](https://announcements.asx.com.au/asxpdf/20260728/pdf/0723v5jgz19k23.pdf)
-
-3 Jul 2026 [Bellberry Ethics Approval Activates New HARNESS Trial Sites](https://announcements.asx.com.au/asxpdf/20260703/pdf/071bb53sclhw0y.pdf)
 
 ### Upcoming catalysts
 

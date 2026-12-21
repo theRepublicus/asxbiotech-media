@@ -6,19 +6,19 @@ Canonical source: https://asxbiotech.com.au/companies/dxb/
 
 ASX · DXB / Kidney disease
 
-A$0.190 +2.70% Close · 18 Dec 2026
+A$0.185 -2.63% Close · 21 Dec 2026
 
 Market cap
 
-A$114.10m
+A$111.10m
 
 Volume
 
-908,959
+394,076
 
 Day range
 
-$0.185 – $0.195
+$0.185 – $0.190
 
 52-week range
 
@@ -38,11 +38,11 @@ Developing DMX-200, a capsule to slow kidney failure in the rare disease FSGS, l
 
 Previous close
 
-A$0.185
+A$0.190
 
 Open
 
-A$0.185
+A$0.190
 
 Shares on issue
 

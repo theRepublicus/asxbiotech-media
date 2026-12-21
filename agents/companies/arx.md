@@ -6,19 +6,19 @@ Canonical source: https://asxbiotech.com.au/companies/arx/
 
 ASX · ARX / Tissue repair
 
-A$0.505 +1.00% Close · 18 Dec 2026
+A$0.520 +2.97% Close · 21 Dec 2026
 
 Market cap
 
-A$174.70m
+A$179.90m
 
 Volume
 
-4,741
+112,208
 
 Day range
 
-$0.500 – $0.510
+$0.500 – $0.520
 
 52-week range
 
@@ -38,11 +38,11 @@ Makes sheep-tissue wound and soft tissue repair products, sold mainly to US hosp
 
 Previous close
 
-A$0.500
+A$0.505
 
 Open
 
-A$0.510
+A$0.500
 
 Shares on issue
 

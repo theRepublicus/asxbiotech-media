@@ -6,19 +6,19 @@ Canonical source: https://asxbiotech.com.au/companies/nc6/
 
 ASX · NC6 / Biomaterials
 
-A$0.050 +0.00% Close · 18 Dec 2026
+A$0.048 -4.00% Close · 21 Dec 2026
 
 Market cap
 
-A$20.50m
+A$19.70m
 
 Volume
 
-216,126
+14,000
 
 Day range
 
-$0.049 – $0.051
+$0.048 – $0.048
 
 52-week range
 
@@ -42,7 +42,7 @@ A$0.050
 
 Open
 
-A$0.051
+A$0.048
 
 Shares on issue
 

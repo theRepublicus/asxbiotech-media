@@ -6,19 +6,19 @@ Canonical source: https://asxbiotech.com.au/companies/trj/
 
 ASX · TRJ / Lab tools
 
-A$0.270 +3.85% Close · 18 Dec 2026
+A$0.265 -1.85% Close · 21 Dec 2026
 
 Market cap
 
-A$41.30m
+A$40.50m
 
 Volume
 
-16,077
+106,628
 
 Day range
 
-$0.265 – $0.270
+$0.265 – $0.265
 
 52-week range
 
@@ -38,7 +38,7 @@ Makes lab consumables, automation and microsampling devices for chromatography a
 
 Previous close
 
-A$0.260
+A$0.270
 
 Open
 

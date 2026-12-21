@@ -40,6 +40,8 @@ Price source
 
 [All filings](https://www.asx.com.au/markets/company/par)
 
+21 Dec 2026 [Deed of Company Arrangement Executed](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181439)
+
 18 Dec 2026 [Voluntary Administration Update](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03180638)
 
 19 Nov 2026 [Independent Review Supports New iPPS ROW Trial](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03167617)
@@ -48,9 +50,9 @@ Price source
 
 28 Oct 2026 [Convening Period Extended to 27 January 2027](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03158634)
 
-23 Oct 2026 [Extension of Convening Period](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03156082)
-
 Earlier announcements
+
+23 Oct 2026 [Extension of Convening Period](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03156082)
 
 15 Oct 2026 [PPS Shows Significant Pain Benefit in Rest of World Analysis](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03152905)
 
@@ -63,8 +65,6 @@ Earlier announcements
 28 Sep 2026 [Continuation of Voluntary Suspension](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03144589)
 
 24 Sep 2026 [Agreement to Return US$2M to Obsidian](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03143425)
-
-23 Sep 2026 [Phase 3 Interim Result Below Continuation Threshold](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03142814)
 
 ### Upcoming catalysts
 

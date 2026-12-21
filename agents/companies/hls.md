@@ -6,19 +6,19 @@ Canonical source: https://asxbiotech.com.au/companies/hls/
 
 ASX · HLS / Pathology
 
-A$0.655 +3.15% Close · 18 Dec 2026
+A$0.665 +1.53% Close · 21 Dec 2026
 
 Market cap
 
-A$475.60m
+A$482.90m
 
 Volume
 
-3,982,489
+2,017,558
 
 Day range
 
-$0.625 – $0.657
+$0.647 – $0.670
 
 52-week range
 
@@ -38,11 +38,11 @@ Runs community pathology testing across Australia; selling its Agilex clinical t
 
 Previous close
 
-A$0.635
+A$0.655
 
 Open
 
-A$0.630
+A$0.655
 
 Shares on issue
 

@@ -6,15 +6,15 @@ Canonical source: https://asxbiotech.com.au/companies/mvp/
 
 ASX · MVP / Emergency pain relief
 
-A$0.410 +0.00% Close · 18 Dec 2026
+A$0.420 +2.44% Close · 21 Dec 2026
 
 Market cap
 
-A$46.20m
+A$47.30m
 
 Volume
 
-54,819
+17,489
 
 Day range
 
@@ -42,7 +42,7 @@ A$0.410
 
 Open
 
-A$0.420
+A$0.410
 
 Shares on issue
 

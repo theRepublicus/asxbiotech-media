@@ -6,19 +6,19 @@ Canonical source: https://asxbiotech.com.au/companies/epi/
 
 ASX · EPI / Neurology
 
-A$0.290 +0.00% Close · 18 Dec 2026
+A$0.285 -1.72% Close · 21 Dec 2026
 
 Market cap
 
-A$62.80m
+A$61.80m
 
 Volume
 
-0
+10,569
 
 Day range
 
-$0.290 – $0.290
+$0.285 – $0.290
 
 52-week range
 

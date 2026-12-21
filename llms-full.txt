@@ -25,12 +25,12 @@ Canonical source: https://asxbiotech.com.au/
 [BIT](https://asxbiotech.com.au/companies/bit/) 21 Dec 2026
 [Sedarex Milestone 2 Update ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181123)
 
-### Close · 18 Dec 2026
+### Close · 21 Dec 2026
 
 [All prices →](https://asxbiotech.com.au/market-data/)
 
 Company Close Day 20 sessions
-[RAC Racura Oncology $1.40 18 Dec 2026 -1.41%](https://asxbiotech.com.au/companies/rac/) [TLX Telix Pharmaceuticals $13.55 18 Dec 2026 +2.11%](https://asxbiotech.com.au/companies/tlx/) [NEU Neuren Pharmaceuticals $22.43 18 Dec 2026 +2.33%](https://asxbiotech.com.au/companies/neu/) [MSB Mesoblast $1.73 18 Dec 2026 +3.28%](https://asxbiotech.com.au/companies/msb/) [CUV Clinuvel $5.28 18 Dec 2026 -2.04%](https://asxbiotech.com.au/companies/cuv/)
+[RAC Racura Oncology $1.46 21 Dec 2026 +4.29%](https://asxbiotech.com.au/companies/rac/) [TLX Telix Pharmaceuticals $13.66 21 Dec 2026 +0.81%](https://asxbiotech.com.au/companies/tlx/) [NEU Neuren Pharmaceuticals $22.50 21 Dec 2026 +0.31%](https://asxbiotech.com.au/companies/neu/) [MSB Mesoblast $1.78 21 Dec 2026 +2.89%](https://asxbiotech.com.au/companies/msb/) [CUV Clinuvel $5.52 21 Dec 2026 +4.55%](https://asxbiotech.com.au/companies/cuv/)
 
 ### Upcoming catalysts
 
@@ -124,8 +124,8 @@ Canonical source: https://asxbiotech.com.au/biotech-index/
 
 Prices are checked for a common close at each site refresh. The index may lag trading. [Update schedule](https://asxbiotech.com.au/tools/#updates)
 
-Close · 18 Dec 2026 100.00
-+1.67% since 17 Dec 2026
+Close · 21 Dec 2026 102.40
++2.40% since 18 Dec 2026
 
 60 shared sessions · Price index
 
@@ -135,159 +135,159 @@ Pre-launch history is reconstructed using the launch members.
 
 ### What moved the index?
 
-Ranked by index points contributed since 17 Dec 2026. Select a close for its price history.
+Ranked by index points contributed since 18 Dec 2026. Select a close for its price history.
 
 Constituent Base Close Move Points
 
-[EIQ](https://asxbiotech.com.au/companies/eiq/) Echo IQ
-
-A$0.42 [A$0.42](https://finance.yahoo.com/quote/EIQ.AX/history/)
-+13.51% +0.397
-
 [PME](https://asxbiotech.com.au/companies/pme/) Pro Medicus
 
-A$249.26 [A$249.26](https://finance.yahoo.com/quote/PME.AX/history/)
-+11.33% +0.339
-
-[AYA](https://asxbiotech.com.au/companies/aya/) Artrya
-
-A$2.03 [A$2.03](https://finance.yahoo.com/quote/AYA.AX/history/)
-+7.12% +0.222
-
-[CU6](https://asxbiotech.com.au/companies/cu6/) Clarity Pharmaceuticals
-
-A$1.99 [A$1.99](https://finance.yahoo.com/quote/CU6.AX/history/)
-+5.29% +0.168
-
-[IMR](https://asxbiotech.com.au/companies/imr/) Imricor Medical Systems
-
-A$1.1 [A$1.1](https://finance.yahoo.com/quote/IMR.AX/history/)
-+5.26% +0.167
-
-[PEB](https://asxbiotech.com.au/companies/peb/) Pacific Edge
-
-A$0.26 [A$0.26](https://finance.yahoo.com/quote/PEB.AX/history/)
-+4.00% +0.128
-
-[MSB](https://asxbiotech.com.au/companies/msb/) Mesoblast
-
-A$1.73 [A$1.73](https://finance.yahoo.com/quote/MSB.AX/history/)
-+3.28% +0.106
-
-[HLS](https://asxbiotech.com.au/companies/hls/) Healius
-
-A$0.655 [A$0.655](https://finance.yahoo.com/quote/HLS.AX/history/)
-+3.15% +0.102
-
-[PNV](https://asxbiotech.com.au/companies/pnv/) PolyNovo
-
-A$0.87 [A$0.87](https://finance.yahoo.com/quote/PNV.AX/history/)
-+2.35% +0.077
-
-[NEU](https://asxbiotech.com.au/companies/neu/) Neuren Pharmaceuticals
-
-A$22.43 [A$22.43](https://finance.yahoo.com/quote/NEU.AX/history/)
-+2.33% +0.076
-
-[TLX](https://asxbiotech.com.au/companies/tlx/) Telix Pharmaceuticals
-
-A$13.55 [A$13.55](https://finance.yahoo.com/quote/TLX.AX/history/)
-+2.11% +0.069
-
-[NAN](https://asxbiotech.com.au/companies/nan/) Nanosonics
-
-A$3.11 [A$3.11](https://finance.yahoo.com/quote/NAN.AX/history/)
-+1.63% +0.054
+A$249.26 [A$281.67](https://finance.yahoo.com/quote/PME.AX/history/)
++13.00% +0.433
 
 [AFP](https://asxbiotech.com.au/companies/afp/) AFT Pharmaceuticals
 
-A$4.42 [A$4.42](https://finance.yahoo.com/quote/AFP.AX/history/)
-+1.49% +0.049
+A$4.42 [A$4.92](https://finance.yahoo.com/quote/AFP.AX/history/)
++11.31% +0.377
 
-[IDX](https://asxbiotech.com.au/companies/idx/) Integral Diagnostics
+[AYA](https://asxbiotech.com.au/companies/aya/) Artrya
 
-A$1.725 [A$1.725](https://finance.yahoo.com/quote/IDX.AX/history/)
-+0.88% +0.029
-
-[AVH](https://asxbiotech.com.au/companies/avh/) AVITA Medical
-
-A$5.78 [A$5.78](https://finance.yahoo.com/quote/AVH.AX/history/)
-+0.52% +0.017
-
-[CSL](https://asxbiotech.com.au/companies/csl/) CSL Limited
-
-A$196.94 [A$196.94](https://finance.yahoo.com/quote/CSL.AX/history/)
-+0.51% +0.017
-
-[SHL](https://asxbiotech.com.au/companies/shl/) Sonic Healthcare
-
-A$22.81 [A$22.81](https://finance.yahoo.com/quote/SHL.AX/history/)
-+0.44% +0.015
-
-[TTX](https://asxbiotech.com.au/companies/ttx/) Tetratherix
-
-A$4.76 [A$4.76](https://finance.yahoo.com/quote/TTX.AX/history/)
-+0.21% +0.007
-
-[ANN](https://asxbiotech.com.au/companies/ann/) Ansell
-
-A$46.22 [A$46.22](https://finance.yahoo.com/quote/ANN.AX/history/)
-+0.04% +0.001
-
-[CGS](https://asxbiotech.com.au/companies/cgs/) Cogstate
-
-A$3.83 [A$3.83](https://finance.yahoo.com/quote/CGS.AX/history/)
-+0.00% +0.000
-
-[MYX](https://asxbiotech.com.au/companies/myx/) Mayne Pharma
-
-A$6.16 [A$6.16](https://finance.yahoo.com/quote/MYX.AX/history/)
-+0.00% +0.000
-
-[FPH](https://asxbiotech.com.au/companies/fph/) Fisher & Paykel Healthcare
-
-A$40.46 [A$40.46](https://finance.yahoo.com/quote/FPH.AX/history/)
--0.12% -0.004
-
-[COH](https://asxbiotech.com.au/companies/coh/) Cochlear
-
-A$161.5 [A$161.5](https://finance.yahoo.com/quote/COH.AX/history/)
--0.22% -0.007
+A$2.03 [A$2.19](https://finance.yahoo.com/quote/AYA.AX/history/)
++7.88% +0.263
 
 [4DX](https://asxbiotech.com.au/companies/4dx/) 4DMedical
 
-A$2.09 [A$2.09](https://finance.yahoo.com/quote/4DX.AX/history/)
--0.48% -0.016
+A$2.09 [A$2.24](https://finance.yahoo.com/quote/4DX.AX/history/)
++7.18% +0.239
 
-[ACL](https://asxbiotech.com.au/companies/acl/) Australian Clinical Labs
+[PEB](https://asxbiotech.com.au/companies/peb/) Pacific Edge
 
-A$3.56 [A$3.56](https://finance.yahoo.com/quote/ACL.AX/history/)
--0.56% -0.019
+A$0.26 [A$0.275](https://finance.yahoo.com/quote/PEB.AX/history/)
++5.77% +0.192
 
-[RMD](https://asxbiotech.com.au/companies/rmd/) ResMed
+[IDX](https://asxbiotech.com.au/companies/idx/) Integral Diagnostics
 
-A$36.68 [A$36.68](https://finance.yahoo.com/quote/RMD.AX/history/)
--1.24% -0.042
+A$1.725 [A$1.805](https://finance.yahoo.com/quote/IDX.AX/history/)
++4.64% +0.155
 
-[RAC](https://asxbiotech.com.au/companies/rac/) Racura Oncology
+[PNV](https://asxbiotech.com.au/companies/pnv/) PolyNovo
 
-A$1.4 [A$1.4](https://finance.yahoo.com/quote/RAC.AX/history/)
--1.41% -0.048
+A$0.87 [A$0.91](https://finance.yahoo.com/quote/PNV.AX/history/)
++4.60% +0.153
 
 [CUV](https://asxbiotech.com.au/companies/cuv/) Clinuvel
 
-A$5.28 [A$5.28](https://finance.yahoo.com/quote/CUV.AX/history/)
--2.04% -0.069
+A$5.28 [A$5.52](https://finance.yahoo.com/quote/CUV.AX/history/)
++4.55% +0.152
+
+[RAC](https://asxbiotech.com.au/companies/rac/) Racura Oncology
+
+A$1.4 [A$1.46](https://finance.yahoo.com/quote/RAC.AX/history/)
++4.29% +0.143
+
+[TTX](https://asxbiotech.com.au/companies/ttx/) Tetratherix
+
+A$4.76 [A$4.9](https://finance.yahoo.com/quote/TTX.AX/history/)
++2.94% +0.098
+
+[MSB](https://asxbiotech.com.au/companies/msb/) Mesoblast
+
+A$1.73 [A$1.78](https://finance.yahoo.com/quote/MSB.AX/history/)
++2.89% +0.096
+
+[NAN](https://asxbiotech.com.au/companies/nan/) Nanosonics
+
+A$3.11 [A$3.18](https://finance.yahoo.com/quote/NAN.AX/history/)
++2.25% +0.075
+
+[CU6](https://asxbiotech.com.au/companies/cu6/) Clarity Pharmaceuticals
+
+A$1.99 [A$2.03](https://finance.yahoo.com/quote/CU6.AX/history/)
++2.01% +0.067
+
+[CGS](https://asxbiotech.com.au/companies/cgs/) Cogstate
+
+A$3.83 [A$3.9](https://finance.yahoo.com/quote/CGS.AX/history/)
++1.83% +0.061
+
+[HLS](https://asxbiotech.com.au/companies/hls/) Healius
+
+A$0.655 [A$0.665](https://finance.yahoo.com/quote/HLS.AX/history/)
++1.53% +0.051
+
+[EIQ](https://asxbiotech.com.au/companies/eiq/) Echo IQ
+
+A$0.42 [A$0.425](https://finance.yahoo.com/quote/EIQ.AX/history/)
++1.19% +0.040
+
+[RMD](https://asxbiotech.com.au/companies/rmd/) ResMed
+
+A$36.68 [A$37.03](https://finance.yahoo.com/quote/RMD.AX/history/)
++0.95% +0.032
+
+[TLX](https://asxbiotech.com.au/companies/tlx/) Telix Pharmaceuticals
+
+A$13.55 [A$13.66](https://finance.yahoo.com/quote/TLX.AX/history/)
++0.81% +0.027
+
+[MYX](https://asxbiotech.com.au/companies/myx/) Mayne Pharma
+
+A$6.16 [A$6.2](https://finance.yahoo.com/quote/MYX.AX/history/)
++0.65% +0.022
+
+[FPH](https://asxbiotech.com.au/companies/fph/) Fisher & Paykel Healthcare
+
+A$40.46 [A$40.71](https://finance.yahoo.com/quote/FPH.AX/history/)
++0.62% +0.021
+
+[COH](https://asxbiotech.com.au/companies/coh/) Cochlear
+
+A$161.5 [A$162.3](https://finance.yahoo.com/quote/COH.AX/history/)
++0.50% +0.017
+
+[ANN](https://asxbiotech.com.au/companies/ann/) Ansell
+
+A$46.22 [A$46.4](https://finance.yahoo.com/quote/ANN.AX/history/)
++0.39% +0.013
+
+[NEU](https://asxbiotech.com.au/companies/neu/) Neuren Pharmaceuticals
+
+A$22.43 [A$22.5](https://finance.yahoo.com/quote/NEU.AX/history/)
++0.31% +0.010
+
+[ACL](https://asxbiotech.com.au/companies/acl/) Australian Clinical Labs
+
+A$3.56 [A$3.57](https://finance.yahoo.com/quote/ACL.AX/history/)
++0.28% +0.009
+
+[SHL](https://asxbiotech.com.au/companies/shl/) Sonic Healthcare
+
+A$22.81 [A$22.82](https://finance.yahoo.com/quote/SHL.AX/history/)
++0.04% +0.001
+
+[AVH](https://asxbiotech.com.au/companies/avh/) AVITA Medical
+
+A$5.78 [A$5.77](https://finance.yahoo.com/quote/AVH.AX/history/)
+-0.17% -0.006
 
 [AVR](https://asxbiotech.com.au/companies/avr/) Anteris Technologies
 
-A$9.74 [A$9.74](https://finance.yahoo.com/quote/AVR.AX/history/)
--2.21% -0.075
+A$9.74 [A$9.64](https://finance.yahoo.com/quote/AVR.AX/history/)
+-1.03% -0.034
+
+[CSL](https://asxbiotech.com.au/companies/csl/) CSL Limited
+
+A$196.94 [A$194.65](https://finance.yahoo.com/quote/CSL.AX/history/)
+-1.16% -0.039
 
 [PYC](https://asxbiotech.com.au/companies/pyc/) PYC Therapeutics
 
-A$1.665 [A$1.665](https://finance.yahoo.com/quote/PYC.AX/history/)
--3.20% -0.110
+A$1.665 [A$1.605](https://finance.yahoo.com/quote/PYC.AX/history/)
+-3.60% -0.120
+
+[IMR](https://asxbiotech.com.au/companies/imr/) Imricor Medical Systems
+
+A$1.1 [A$1.05](https://finance.yahoo.com/quote/IMR.AX/history/)
+-4.55% -0.152
 
 ### How we calculate the index
 
@@ -7325,19 +7325,19 @@ Canonical source: https://asxbiotech.com.au/companies/4dx/
 
 ASX · 4DX / Lung imaging
 
-A$2.09 -0.48% Close · 18 Dec 2026
+A$2.24 +7.18% Close · 21 Dec 2026
 
 Market cap
 
-A$1,271.60m
+A$1,362.80m
 
 Volume
 
-4,894,783
+5,434,286
 
 Day range
 
-$2.07 – $2.20
+$2.10 – $2.27
 
 52-week range
 
@@ -7357,11 +7357,11 @@ Software turning routine CT scans into lung function maps, sold to US hospitals 
 
 Previous close
 
-A$2.10
+A$2.09
 
 Open
 
-A$2.15
+A$2.10
 
 Shares on issue
 
@@ -7593,19 +7593,19 @@ Canonical source: https://asxbiotech.com.au/companies/acl/
 
 ASX · ACL / Pathology
 
-A$3.56 -0.56% Close · 18 Dec 2026
+A$3.57 +0.28% Close · 21 Dec 2026
 
 Market cap
 
-A$664.00m
+A$665.90m
 
 Volume
 
-325,982
+148,106
 
 Day range
 
-$3.54 – $3.60
+$3.52 – $3.61
 
 52-week range
 
@@ -7625,11 +7625,11 @@ Private pathology provider: 43 labs and 1,273 collection centres testing samples
 
 Previous close
 
-A$3.58
+A$3.56
 
 Open
 
-A$3.60
+A$3.52
 
 Shares on issue
 
@@ -8301,19 +8301,19 @@ Canonical source: https://asxbiotech.com.au/companies/acw/
 
 ASX · ACW / Neurology
 
-A$0.010 +0.00% Close · 18 Dec 2026
+A$0.011 +10.00% Close · 21 Dec 2026
 
 Market cap
 
-A$38.70m
+A$42.60m
 
 Volume
 
-348,677
+4,949,062
 
 Day range
 
-$0.010 – $0.010
+$0.010 – $0.011
 
 52-week range
 
@@ -8337,7 +8337,7 @@ A$0.010
 
 Open
 
-A$0.010
+A$0.011
 
 Shares on issue
 
@@ -8730,23 +8730,23 @@ Canonical source: https://asxbiotech.com.au/companies/afp/
 
 ASX · AFP / Specialty pharma
 
-A$4.42 +1.49% Close · 18 Dec 2026
+A$4.92 +11.31% Close · 21 Dec 2026
 
 Market cap
 
-A$463.50m
+A$516.00m
 
 Volume
 
-2,056
+3,724
 
 Day range
 
-$4.36 – $4.42
+$4.20 – $4.92
 
 52-week range
 
-$2.73 – $4.58
+$2.73 – $4.92
 
 [Filings](https://asxbiotech.com.au/companies/afp/#announcements) [Catalysts](https://asxbiotech.com.au/companies/afp/#catalysts) [Financials](https://asxbiotech.com.au/companies/afp/#financials) [Dilution](https://asxbiotech.com.au/companies/afp/#ownership) [Company](https://asxbiotech.com.au/companies/afp/#company)
 
@@ -8762,11 +8762,11 @@ Sells medicines in Australia and New Zealand and licenses its own painkiller and
 
 Previous close
 
-A$4.36
+A$4.42
 
 Open
 
-A$4.36
+A$4.42
 
 Shares on issue
 
@@ -9179,19 +9179,19 @@ Canonical source: https://asxbiotech.com.au/companies/ala/
 
 ASX · ALA / Cell therapy
 
-A$0.047 +0.00% Close · 18 Dec 2026
+A$0.049 +4.26% Close · 21 Dec 2026
 
 Market cap
 
-A$56.80m
+A$59.20m
 
 Volume
 
-23,237
+1,238,012
 
 Day range
 
-$0.046 – $0.047
+$0.045 – $0.050
 
 52-week range
 
@@ -9215,7 +9215,7 @@ A$0.047
 
 Open
 
-A$0.046
+A$0.049
 
 Shares on issue
 
@@ -9429,19 +9429,19 @@ Canonical source: https://asxbiotech.com.au/companies/alc/
 
 ASX · ALC / Health IT
 
-A$1.18 +2.61% Close · 18 Dec 2026
+A$1.17 -1.27% Close · 21 Dec 2026
 
 Market cap
 
-A$158.30m
+A$156.30m
 
 Volume
 
-74,197
+35,622
 
 Day range
 
-$1.13 – $1.18
+$1.12 – $1.17
 
 52-week range
 
@@ -9461,11 +9461,11 @@ Sells Miya hospital software for patient records, alerts and patient flow to NHS
 
 Previous close
 
-A$1.15
+A$1.18
 
 Open
 
-A$1.15
+A$1.12
 
 Shares on issue
 
@@ -9880,19 +9880,19 @@ Canonical source: https://asxbiotech.com.au/companies/ann/
 
 ASX · ANN / Protective wear
 
-A$46.22 +0.04% Close · 18 Dec 2026
+A$46.40 +0.39% Close · 21 Dec 2026
 
 Market cap
 
-A$6,485.30m
+A$6,510.60m
 
 Volume
 
-597,000
+242,293
 
 Day range
 
-$46.00 – $46.74
+$46.12 – $46.71
 
 52-week range
 
@@ -9912,11 +9912,11 @@ Makes protective gloves and clothing for industrial and healthcare workers in ov
 
 Previous close
 
-A$46.20
+A$46.22
 
 Open
 
-A$46.25
+A$46.50
 
 Shares on issue
 
@@ -10340,19 +10340,19 @@ Canonical source: https://asxbiotech.com.au/companies/arx/
 
 ASX · ARX / Tissue repair
 
-A$0.505 +1.00% Close · 18 Dec 2026
+A$0.520 +2.97% Close · 21 Dec 2026
 
 Market cap
 
-A$174.70m
+A$179.90m
 
 Volume
 
-4,741
+112,208
 
 Day range
 
-$0.500 – $0.510
+$0.500 – $0.520
 
 52-week range
 
@@ -10372,11 +10372,11 @@ Makes sheep-tissue wound and soft tissue repair products, sold mainly to US hosp
 
 Previous close
 
-A$0.500
+A$0.505
 
 Open
 
-A$0.510
+A$0.500
 
 Shares on issue
 
@@ -10621,19 +10621,19 @@ Canonical source: https://asxbiotech.com.au/companies/ath/
 
 ASX · ATH / Neurology
 
-A$0.190 +8.57% Close · 18 Dec 2026
+A$0.175 -7.89% Close · 21 Dec 2026
 
 Market cap
 
-A$43.50m
+A$40.10m
 
 Volume
 
-127,740
+349,234
 
 Day range
 
-$0.180 – $0.190
+$0.172 – $0.185
 
 52-week range
 
@@ -10653,7 +10653,7 @@ Developing ATH434, a twice-daily pill to slow multiple system atrophy, a rare fa
 
 Previous close
 
-A$0.175
+A$0.190
 
 Open
 
@@ -11147,15 +11147,15 @@ Canonical source: https://asxbiotech.com.au/companies/atx/
 
 ASX · ATX / Oncology
 
-A$0.086 +4.24% Close · 18 Dec 2026
+A$0.084 -2.33% Close · 21 Dec 2026
 
 Market cap
 
-A$44.20m
+A$43.20m
 
 Volume
 
-186,644
+291,727
 
 Day range
 
@@ -11179,11 +11179,11 @@ Developing narmafotinib, a daily pill added to chemotherapy for pancreatic cance
 
 Previous close
 
-A$0.083
+A$0.086
 
 Open
 
-A$0.082
+A$0.086
 
 Shares on issue
 
@@ -11646,19 +11646,19 @@ Canonical source: https://asxbiotech.com.au/companies/avh/
 
 ASX · AVH / Wound care
 
-A$5.78 +0.52% Close · 18 Dec 2026
+A$5.77 -0.17% Close · 21 Dec 2026
 
 Market cap
 
-A$927.40m
+A$925.80m
 
 Volume
 
-206,196
+267,199
 
 Day range
 
-$5.69 – $5.78
+$5.69 – $5.79
 
 52-week range
 
@@ -11678,11 +11678,11 @@ Sells RECELL spray-on skin and two wound matrices to US burn centres; US-domicil
 
 Previous close
 
-A$5.75
+A$5.78
 
 Open
 
-A$5.78
+A$5.69
 
 Shares on issue
 
@@ -11914,19 +11914,19 @@ Canonical source: https://asxbiotech.com.au/companies/avr/
 
 ASX · AVR / Cardiology
 
-A$9.74 -2.21% Close · 18 Dec 2026
+A$9.64 -1.03% Close · 21 Dec 2026
 
 Market cap
 
-A$950.40m
+A$940.60m
 
 Volume
 
-33,682
+8,720
 
 Day range
 
-$9.73 – $10.02
+$9.44 – $9.81
 
 52-week range
 
@@ -11946,11 +11946,11 @@ Develops DurAVR, a catheter-delivered heart valve for aortic stenosis, now in a 
 
 Previous close
 
-A$9.96
+A$9.74
 
 Open
 
-A$10.00
+A$9.75
 
 Shares on issue
 
@@ -12146,19 +12146,19 @@ Canonical source: https://asxbiotech.com.au/companies/aya/
 
 ASX · AYA / Cardiology
 
-A$2.03 +7.12% Close · 18 Dec 2026
+A$2.19 +7.88% Close · 21 Dec 2026
 
 Market cap
 
-A$336.40m
+A$362.90m
 
 Volume
 
-1,026,232
+1,651,579
 
 Day range
 
-$1.91 – $2.08
+$2.05 – $2.24
 
 52-week range
 
@@ -12178,11 +12178,11 @@ FDA-cleared AI software that reads heart CT scans for coronary disease, sold to 
 
 Previous close
 
-A$1.90
+A$2.03
 
 Open
 
-A$1.91
+A$2.05
 
 Shares on issue
 
@@ -12420,19 +12420,19 @@ Canonical source: https://asxbiotech.com.au/companies/bb1/
 
 ASX · BB1 / Diagnostics
 
-A$0.490 -3.92% Close · 18 Dec 2026
+A$0.500 +2.04% Close · 21 Dec 2026
 
 Market cap
 
-A$86.40m
+A$88.20m
 
 Volume
 
-133,056
+91,540
 
 Day range
 
-$0.490 – $0.525
+$0.495 – $0.515
 
 52-week range
 
@@ -12452,7 +12452,7 @@ Smartphone eye-blink test to help assess autism in children; US pivotal study fo
 
 Previous close
 
-A$0.510
+A$0.490
 
 Open
 
@@ -13042,19 +13042,19 @@ Canonical source: https://asxbiotech.com.au/companies/bls/
 
 ASX · BLS / Medicinal cannabis
 
-A$0.860 +5.52% Close · 18 Dec 2026
+A$0.795 -7.56% Close · 21 Dec 2026
 
 Market cap
 
-A$203.40m
+A$188.00m
 
 Volume
 
-28,868
+209,706
 
 Day range
 
-$0.815 – $0.860
+$0.785 – $0.860
 
 52-week range
 
@@ -13074,11 +13074,11 @@ Makes medicinal cannabis, MDMA and psilocybin medicines under GMP licences for p
 
 Previous close
 
-A$0.815
+A$0.860
 
 Open
 
-A$0.815
+A$0.860
 
 Shares on issue
 
@@ -13277,15 +13277,15 @@ Canonical source: https://asxbiotech.com.au/companies/bot/
 
 ASX · BOT / Dermatology
 
-A$0.0090 +0.00% Close · 18 Dec 2026
+A$0.010 +11.11% Close · 21 Dec 2026
 
 Market cap
 
-A$24.90m
+A$27.60m
 
 Volume
 
-1,245,383
+1,320,349
 
 Day range
 
@@ -13313,7 +13313,7 @@ A$0.0090
 
 Open
 
-A$0.010
+A$0.0090
 
 Shares on issue
 
@@ -13731,23 +13731,23 @@ Canonical source: https://asxbiotech.com.au/companies/cgs/
 
 ASX · CGS / Clinical trial services
 
-A$3.83 +0.00% Close · 18 Dec 2026
+A$3.90 +1.83% Close · 21 Dec 2026
 
 Market cap
 
-A$661.20m
+A$673.20m
 
 Volume
 
-266,518
+271,275
 
 Day range
 
-$3.76 – $3.90
+$3.83 – $3.99
 
 52-week range
 
-$2.01 – $3.98
+$2.01 – $3.99
 
 [Filings](https://asxbiotech.com.au/companies/cgs/#announcements) [Catalysts](https://asxbiotech.com.au/companies/cgs/#catalysts) [Financials](https://asxbiotech.com.au/companies/cgs/#financials) [Dilution](https://asxbiotech.com.au/companies/cgs/#ownership) [Company](https://asxbiotech.com.au/companies/cgs/#company)
 
@@ -13767,7 +13767,7 @@ A$3.83
 
 Open
 
-A$3.90
+A$3.83
 
 Shares on issue
 
@@ -14356,19 +14356,19 @@ Canonical source: https://asxbiotech.com.au/companies/cmp/
 
 ASX · CMP / Sleep and neurology
 
-A$0.210 +16.67% Close · 18 Dec 2026
+A$0.205 -2.38% Close · 21 Dec 2026
 
 Market cap
 
-A$41.90m
+A$41.00m
 
 Volume
 
-61,436
+1,659
 
 Day range
 
-$0.190 – $0.210
+$0.205 – $0.205
 
 52-week range
 
@@ -14388,11 +14388,11 @@ Makes sleep, EEG, brain imaging and brain blood-flow diagnostic systems sold in 
 
 Previous close
 
-A$0.180
+A$0.210
 
 Open
 
-A$0.190
+A$0.205
 
 Shares on issue
 
@@ -14600,19 +14600,19 @@ Canonical source: https://asxbiotech.com.au/companies/coh/
 
 ASX · COH / Hearing
 
-A$161.50 -0.22% Close · 18 Dec 2026
+A$162.30 +0.50% Close · 21 Dec 2026
 
 Market cap
 
-A$10,561.90m
+A$10,614.20m
 
 Volume
 
-465,617
+184,662
 
 Day range
 
-$159.29 – $161.82
+$161.48 – $164.45
 
 52-week range
 
@@ -14632,11 +14632,11 @@ Makes cochlear implants, sound processors and bone-conduction implants for sever
 
 Previous close
 
-A$161.86
+A$161.50
 
 Open
 
-A$161.42
+A$162.00
 
 Shares on issue
 
@@ -15100,19 +15100,19 @@ Canonical source: https://asxbiotech.com.au/companies/csl/
 
 ASX · CSL / Plasma & vaccines
 
-A$196.94 +0.51% Close · 18 Dec 2026
+A$194.65 -1.16% Close · 21 Dec 2026
 
 Market cap
 
-A$94,316.90m
+A$93,220.20m
 
 Volume
 
-3,884,988
+720,293
 
 Day range
 
-$193.78 – $198.29
+$190.74 – $196.31
 
 52-week range
 
@@ -15132,11 +15132,11 @@ Global maker of medicines from donated blood plasma, plus flu vaccines (Seqirus)
 
 Previous close
 
-A$195.95
+A$196.94
 
 Open
 
-A$198.00
+A$190.74
 
 Shares on issue
 
@@ -15587,19 +15587,19 @@ Canonical source: https://asxbiotech.com.au/companies/cu6/
 
 ASX · CU6 / Oncology
 
-A$1.99 +5.29% Close · 18 Dec 2026
+A$2.03 +2.01% Close · 21 Dec 2026
 
 Market cap
 
-A$742.40m
+A$757.40m
 
 Volume
 
-2,533,937
+2,226,972
 
 Day range
 
-$1.89 – $2.00
+$2.00 – $2.09
 
 52-week range
 
@@ -15619,11 +15619,11 @@ Australian developer of copper-based radioactive drugs to find and treat cancer;
 
 Previous close
 
-A$1.89
+A$1.99
 
 Open
 
-A$1.89
+A$2.00
 
 Shares on issue
 
@@ -15633,6 +15633,8 @@ Shares on issue
 
 [All filings](https://www.asx.com.au/markets/company/cu6)
 
+21 Dec 2026 [Clarity in-licenses a chelator technology for alpha-emitters](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782k7gptrvsw6.pdf)
+
 2 Dec 2026 [SECuRE trial update](https://announcements.asx.com.au/asxpdf/20261202/pdf/077cj88jlrklk0.pdf)
 
 25 Nov 2026 [Chair's Address to Shareholders](https://announcements.asx.com.au/asxpdf/20261125/pdf/0771610vtrnff0.pdf)
@@ -15641,9 +15643,9 @@ Shares on issue
 
 12 Nov 2026 [First FDA Breakthrough Therapy designation in PSMA PET](https://announcements.asx.com.au/asxpdf/20261112/pdf/076j7l21cb6syq.pdf)
 
-11 Nov 2026 [Trading Halt](https://announcements.asx.com.au/asxpdf/20261111/pdf/076gvd866jvpv6.pdf)
-
 Earlier announcements
+
+11 Nov 2026 [Trading Halt](https://announcements.asx.com.au/asxpdf/20261111/pdf/076gvd866jvpv6.pdf)
 
 11 Nov 2026 [Pause in Trading](https://announcements.asx.com.au/asxpdf/20261111/pdf/076gt3rw119rm5.pdf)
 
@@ -15656,8 +15658,6 @@ Earlier announcements
 27 Aug 2026 [Preliminary Final Report](https://announcements.asx.com.au/asxpdf/20260827/pdf/073bcngdky59k8.pdf)
 
 6 Aug 2026 [Bioshares Biotech Summit Presentation](https://announcements.asx.com.au/asxpdf/20260806/pdf/072h2kvyblks03.pdf)
-
-5 Aug 2026 [SECuRE update](https://announcements.asx.com.au/asxpdf/20260805/pdf/072frslrhh1b28.pdf)
 
 ### Upcoming catalysts
 
@@ -15927,19 +15927,19 @@ Canonical source: https://asxbiotech.com.au/companies/cuv/
 
 ASX · CUV / Dermatology
 
-A$5.28 -2.04% Close · 18 Dec 2026
+A$5.52 +4.55% Close · 21 Dec 2026
 
 Market cap
 
-A$266.60m
+A$278.70m
 
 Volume
 
-679,573
+553,148
 
 Day range
 
-$5.24 – $5.62
+$5.20 – $5.61
 
 52-week range
 
@@ -15959,11 +15959,11 @@ Sells SCENESSE, a light-protection implant for rare EPP, in Europe and the US; t
 
 Previous close
 
-A$5.39
+A$5.28
 
 Open
 
-A$5.35
+A$5.20
 
 Shares on issue
 
@@ -16552,19 +16552,19 @@ Canonical source: https://asxbiotech.com.au/companies/cyc/
 
 ASX · CYC / Lung imaging
 
-A$0.400 +6.67% Close · 18 Dec 2026
+A$0.430 +7.50% Close · 21 Dec 2026
 
 Market cap
 
-A$50.30m
+A$54.10m
 
 Volume
 
-83,269
+67,297
 
 Day range
 
-$0.385 – $0.420
+$0.400 – $0.430
 
 52-week range
 
@@ -16584,7 +16584,7 @@ Makes Technegas, an inhaled agent for nuclear medicine lung scans, now being rol
 
 Previous close
 
-A$0.375
+A$0.400
 
 Open
 
@@ -17361,19 +17361,19 @@ Canonical source: https://asxbiotech.com.au/companies/dxb/
 
 ASX · DXB / Kidney disease
 
-A$0.190 +2.70% Close · 18 Dec 2026
+A$0.185 -2.63% Close · 21 Dec 2026
 
 Market cap
 
-A$114.10m
+A$111.10m
 
 Volume
 
-908,959
+394,076
 
 Day range
 
-$0.185 – $0.195
+$0.185 – $0.190
 
 52-week range
 
@@ -17393,11 +17393,11 @@ Developing DMX-200, a capsule to slow kidney failure in the rare disease FSGS, l
 
 Previous close
 
-A$0.185
+A$0.190
 
 Open
 
-A$0.185
+A$0.190
 
 Shares on issue
 
@@ -17645,15 +17645,15 @@ Canonical source: https://asxbiotech.com.au/companies/ebr/
 
 ASX · EBR / Cardiology
 
-A$0.165 +3.12% Close · 18 Dec 2026
+A$0.175 +6.06% Close · 21 Dec 2026
 
 Market cap
 
-A$139.50m
+A$148.00m
 
 Volume
 
-1,071,031
+839,614
 
 Day range
 
@@ -17677,7 +17677,7 @@ Sells WiSE, a leadless heart pacing implant, to US hospitals for heart failure p
 
 Previous close
 
-A$0.160
+A$0.165
 
 Open
 
@@ -18169,19 +18169,19 @@ Canonical source: https://asxbiotech.com.au/companies/eiq/
 
 ASX · EIQ / Cardiology
 
-A$0.420 +13.51% Close · 18 Dec 2026
+A$0.425 +1.19% Close · 21 Dec 2026
 
 Market cap
 
-A$314.90m
+A$318.70m
 
 Volume
 
-8,690,125
+4,154,385
 
 Day range
 
-$0.375 – $0.448
+$0.410 – $0.450
 
 52-week range
 
@@ -18201,11 +18201,11 @@ AI software that helps US hospital cardiologists detect severe aortic stenosis o
 
 Previous close
 
-A$0.370
+A$0.420
 
 Open
 
-A$0.375
+A$0.410
 
 Shares on issue
 
@@ -18425,19 +18425,19 @@ Canonical source: https://asxbiotech.com.au/companies/emv/
 
 ASX · EMV / Brain imaging
 
-A$1.36 +6.64% Close · 18 Dec 2026
+A$1.44 +5.49% Close · 21 Dec 2026
 
 Market cap
 
-A$126.90m
+A$133.90m
 
 Volume
 
-48,761
+157,335
 
 Day range
 
-$1.28 – $1.40
+$1.37 – $1.50
 
 52-week range
 
@@ -18457,11 +18457,11 @@ Developing portable radio-wave brain scanners for hospitals and ambulances to tr
 
 Previous close
 
-A$1.28
+A$1.36
 
 Open
 
-A$1.29
+A$1.40
 
 Shares on issue
 
@@ -18867,19 +18867,19 @@ Canonical source: https://asxbiotech.com.au/companies/epi/
 
 ASX · EPI / Neurology
 
-A$0.290 +0.00% Close · 18 Dec 2026
+A$0.285 -1.72% Close · 21 Dec 2026
 
 Market cap
 
-A$62.80m
+A$61.80m
 
 Volume
 
-0
+10,569
 
 Day range
 
-$0.290 – $0.290
+$0.285 – $0.290
 
 52-week range
 
@@ -19285,15 +19285,15 @@ Canonical source: https://asxbiotech.com.au/companies/eye/
 
 ASX · EYE / Ophthalmology
 
-A$0.155 +3.33% Close · 18 Dec 2026
+A$0.150 -3.23% Close · 21 Dec 2026
 
 Market cap
 
-A$44.20m
+A$42.70m
 
 Volume
 
-107,012
+85,974
 
 Day range
 
@@ -19317,11 +19317,11 @@ Sells a surgical device for glaucoma, mostly to US eye surgeons, growing 26% a y
 
 Previous close
 
-A$0.150
+A$0.155
 
 Open
 
-A$0.150
+A$0.155
 
 Shares on issue
 
@@ -19543,19 +19543,19 @@ Canonical source: https://asxbiotech.com.au/companies/fph/
 
 ASX · FPH / Respiratory care
 
-A$40.46 -0.12% Close · 18 Dec 2026
+A$40.71 +0.62% Close · 21 Dec 2026
 
 Market cap
 
-A$23,801.20m
+A$23,948.30m
 
 Volume
 
-456,888
+233,875
 
 Day range
 
-$39.85 – $40.46
+$40.46 – $40.93
 
 52-week range
 
@@ -19575,11 +19575,11 @@ Makes nasal high flow therapy for hospitals and masks for sleep apnea, sold in o
 
 Previous close
 
-A$40.51
+A$40.46
 
 Open
 
-A$40.36
+A$40.93
 
 Shares on issue
 
@@ -19813,19 +19813,19 @@ Canonical source: https://asxbiotech.com.au/companies/fre/
 
 ASX · FRE / Infection prevention
 
-A$0.028 +0.00% Close · 18 Dec 2026
+A$0.027 -3.57% Close · 21 Dec 2026
 
 Market cap
 
-A$8.60m
+A$8.30m
 
 Volume
 
-2,200
+56,075
 
 Day range
 
-$0.028 – $0.028
+$0.026 – $0.028
 
 52-week range
 
@@ -20267,19 +20267,19 @@ Canonical source: https://asxbiotech.com.au/companies/hls/
 
 ASX · HLS / Pathology
 
-A$0.655 +3.15% Close · 18 Dec 2026
+A$0.665 +1.53% Close · 21 Dec 2026
 
 Market cap
 
-A$475.60m
+A$482.90m
 
 Volume
 
-3,982,489
+2,017,558
 
 Day range
 
-$0.625 – $0.657
+$0.647 – $0.670
 
 52-week range
 
@@ -20299,11 +20299,11 @@ Runs community pathology testing across Australia; selling its Agilex clinical t
 
 Previous close
 
-A$0.635
+A$0.655
 
 Open
 
-A$0.630
+A$0.655
 
 Shares on issue
 
@@ -20618,19 +20618,19 @@ Canonical source: https://asxbiotech.com.au/companies/hmd/
 
 ASX · HMD / Women's health
 
-A$0.035 -7.89% Close · 18 Dec 2026
+A$0.033 -5.71% Close · 21 Dec 2026
 
 Market cap
 
-A$40.60m
+A$38.30m
 
 Volume
 
-825,170
+2,765,241
 
 Day range
 
-$0.035 – $0.038
+$0.033 – $0.039
 
 52-week range
 
@@ -20650,11 +20650,11 @@ Sells software and a home heart monitor that let hospitals look after pregnant w
 
 Previous close
 
-A$0.038
+A$0.035
 
 Open
 
-A$0.038
+A$0.037
 
 Shares on issue
 
@@ -20837,19 +20837,19 @@ Canonical source: https://asxbiotech.com.au/companies/id1/
 
 ASX · ID1 / Diagnostics
 
-A$0.410 +0.00% Close · 18 Dec 2026
+A$0.415 +1.22% Close · 21 Dec 2026
 
 Market cap
 
-A$78.70m
+A$79.70m
 
 Volume
 
-13,250
+11,335
 
 Day range
 
-$0.410 – $0.410
+$0.415 – $0.415
 
 [Filings](https://asxbiotech.com.au/companies/id1/#announcements) [Catalysts](https://asxbiotech.com.au/companies/id1/#catalysts) [Financials](https://asxbiotech.com.au/companies/id1/#financials) [Dilution](https://asxbiotech.com.au/companies/id1/#ownership) [Company](https://asxbiotech.com.au/companies/id1/#company)
 
@@ -20869,7 +20869,7 @@ A$0.410
 
 Open
 
-A$0.410
+A$0.415
 
 Shares on issue
 
@@ -21161,19 +21161,19 @@ Canonical source: https://asxbiotech.com.au/companies/idx/
 
 ASX · IDX / Diagnostic imaging
 
-A$1.73 +0.88% Close · 18 Dec 2026
+A$1.80 +4.64% Close · 21 Dec 2026
 
 Market cap
 
-A$644.60m
+A$674.50m
 
 Volume
 
-1,077,451
+1,615,904
 
 Day range
 
-$1.69 – $1.74
+$1.73 – $1.82
 
 52-week range
 
@@ -21193,11 +21193,11 @@ Runs radiology clinics and hospital imaging contracts across Australia and New Z
 
 Previous close
 
-A$1.71
+A$1.73
 
 Open
 
-A$1.70
+A$1.73
 
 Shares on issue
 
@@ -21403,19 +21403,19 @@ Canonical source: https://asxbiotech.com.au/companies/ila/
 
 ASX · ILA / Infectious disease
 
-A$0.260 +0.00% Close · 18 Dec 2026
+A$0.280 +7.69% Close · 21 Dec 2026
 
 Market cap
 
-A$82.00m
+A$88.30m
 
 Volume
 
-256,911
+103,418
 
 Day range
 
-$0.255 – $0.265
+$0.270 – $0.305
 
 52-week range
 
@@ -21439,7 +21439,7 @@ A$0.260
 
 Open
 
-A$0.265
+A$0.270
 
 Shares on issue
 
@@ -21956,19 +21956,19 @@ Canonical source: https://asxbiotech.com.au/companies/imm/
 
 ASX · IMM / Oncology
 
-A$0.021 +5.00% Close · 18 Dec 2026
+A$0.020 -4.76% Close · 21 Dec 2026
 
 Market cap
 
-A$31.00m
+A$29.50m
 
 Volume
 
-2,022,927
+1,845,706
 
 Day range
 
-$0.020 – $0.022
+$0.020 – $0.023
 
 52-week range
 
@@ -21988,11 +21988,11 @@ Australian developer of efti, an immune-boosting add-on to cancer immunotherapy,
 
 Previous close
 
-A$0.020
+A$0.021
 
 Open
 
-A$0.021
+A$0.022
 
 Shares on issue
 
@@ -22452,19 +22452,19 @@ Canonical source: https://asxbiotech.com.au/companies/imr/
 
 ASX · IMR / Cardiology
 
-A$1.10 +5.26% Close · 18 Dec 2026
+A$1.05 -4.55% Close · 21 Dec 2026
 
 Market cap
 
-A$394.50m
+A$376.60m
 
 Volume
 
-1,186,670
+722,421
 
 Day range
 
-$1.08 – $1.13
+$1.03 – $1.12
 
 52-week range
 
@@ -22484,7 +22484,7 @@ Sells MRI-guided heart catheter systems so hospitals can avoid X-ray radiation; 
 
 Previous close
 
-A$1.04
+A$1.10
 
 Open
 
@@ -23467,15 +23467,15 @@ Canonical source: https://asxbiotech.com.au/companies/ldx/
 
 ASX · LDX / Diagnostics
 
-A$0.067 +4.69% Close · 18 Dec 2026
+A$0.065 -2.99% Close · 21 Dec 2026
 
 Market cap
 
-A$66.20m
+A$64.20m
 
 Volume
 
-344,754
+346,426
 
 Day range
 
@@ -23499,11 +23499,11 @@ Makes FebriDx, a 10-minute fingerstick test that guides antibiotic decisions, so
 
 Previous close
 
-A$0.064
+A$0.067
 
 Open
 
-A$0.065
+A$0.067
 
 Shares on issue
 
@@ -23893,19 +23893,19 @@ Canonical source: https://asxbiotech.com.au/companies/ltp/
 
 ASX · LTP / Men's health
 
-A$0.315 -4.55% Close · 18 Dec 2026
+A$0.310 -1.59% Close · 21 Dec 2026
 
 Market cap
 
-A$58.20m
+A$57.30m
 
 Volume
 
-48,304
+86,643
 
 Day range
 
-$0.310 – $0.330
+$0.310 – $0.315
 
 52-week range
 
@@ -23925,11 +23925,11 @@ Develops a 10-minute vardenafil nasal spray for erectile dysfunction, now compou
 
 Previous close
 
-A$0.330
+A$0.315
 
 Open
 
-A$0.330
+A$0.310
 
 Shares on issue
 
@@ -24123,19 +24123,19 @@ Canonical source: https://asxbiotech.com.au/companies/m7t/
 
 ASX · M7T / Health IT
 
-A$0.255 -1.92% Close · 18 Dec 2026
+A$0.250 -1.96% Close · 21 Dec 2026
 
 Market cap
 
-A$59.90m
+A$58.80m
 
 Volume
 
-14,788
+102,012
 
 Day range
 
-$0.255 – $0.260
+$0.250 – $0.255
 
 52-week range
 
@@ -24155,11 +24155,11 @@ Sells medical imaging archive and viewer software to hospital systems, mostly on
 
 Previous close
 
-A$0.260
+A$0.255
 
 Open
 
-A$0.260
+A$0.255
 
 Shares on issue
 
@@ -24566,19 +24566,19 @@ Canonical source: https://asxbiotech.com.au/companies/msb/
 
 ASX · MSB / Cell therapy
 
-A$1.73 +3.28% Close · 18 Dec 2026
+A$1.78 +2.89% Close · 21 Dec 2026
 
 Market cap
 
-A$2,251.20m
+A$2,316.30m
 
 Volume
 
-3,781,774
+2,286,293
 
 Day range
 
-$1.69 – $1.76
+$1.73 – $1.79
 
 52-week range
 
@@ -24598,11 +24598,11 @@ Sells Ryoncil, a donor stem-cell therapy for US children with transplant complic
 
 Previous close
 
-A$1.68
+A$1.73
 
 Open
 
-A$1.71
+A$1.74
 
 Shares on issue
 
@@ -24888,7 +24888,7 @@ Canonical source: https://asxbiotech.com.au/companies/msx/
 
 ASX · MSX / Cell therapy
 
-A$0.042 +0.00% Close · 18 Dec 2026
+A$0.042 +0.00% Close · 21 Dec 2026
 
 Market cap
 
@@ -24896,11 +24896,11 @@ A$20.50m
 
 Volume
 
-19,886
+752,504
 
 Day range
 
-$0.042 – $0.042
+$0.042 – $0.043
 
 52-week range
 
@@ -24924,7 +24924,7 @@ A$0.042
 
 Open
 
-A$0.042
+A$0.043
 
 Shares on issue
 
@@ -25101,15 +25101,15 @@ Canonical source: https://asxbiotech.com.au/companies/mvp/
 
 ASX · MVP / Emergency pain relief
 
-A$0.410 +0.00% Close · 18 Dec 2026
+A$0.420 +2.44% Close · 21 Dec 2026
 
 Market cap
 
-A$46.20m
+A$47.30m
 
 Volume
 
-54,819
+17,489
 
 Day range
 
@@ -25137,7 +25137,7 @@ A$0.410
 
 Open
 
-A$0.420
+A$0.410
 
 Shares on issue
 
@@ -25351,23 +25351,23 @@ Canonical source: https://asxbiotech.com.au/companies/myx/
 
 ASX · MYX / Women's health
 
-A$6.16 +0.00% Close · 18 Dec 2026
+A$6.20 +0.65% Close · 21 Dec 2026
 
 Market cap
 
-A$504.40m
+A$507.70m
 
 Volume
 
-442,565
+499,253
 
 Day range
 
-$6.15 – $6.17
+$6.18 – $6.21
 
 52-week range
 
-$2.04 – $6.19
+$2.04 – $6.21
 
 [Filings](https://asxbiotech.com.au/companies/myx/#announcements) [Catalysts](https://asxbiotech.com.au/companies/myx/#catalysts) [Financials](https://asxbiotech.com.au/companies/myx/#financials) [Dilution](https://asxbiotech.com.au/companies/myx/#ownership) [Company](https://asxbiotech.com.au/companies/myx/#company)
 
@@ -25387,7 +25387,7 @@ A$6.16
 
 Open
 
-A$6.16
+A$6.18
 
 Shares on issue
 
@@ -25397,17 +25397,21 @@ Shares on issue
 
 [All filings](https://www.asx.com.au/markets/company/myx)
 
+21 Dec 2026 [ASIC registration of Mayne Pharma scheme booklet](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181428)
+
+21 Dec 2026 [Court approves convening of scheme meeting](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782txjh11401b.pdf)
+
 17 Nov 2026 [MYX enters Scheme Implementation Deed with Gedeon Richter](https://announcements.asx.com.au/asxpdf/20261117/pdf/076p3c2f8vv7cz.pdf)
 
 6 Nov 2026 [Mayne Pharma to divest International segment for $55.5m](https://announcements.asx.com.au/asxpdf/20261106/pdf/0769dsgny79nbx.pdf)
 
 26 Oct 2026 [Mayne Pharma reports unaudited Q1 FY27 results](https://announcements.asx.com.au/asxpdf/20261026/pdf/075rnwfkwnmchj.pdf)
 
+Earlier announcements
+
 16 Oct 2026 [MYX settles US patent litigation re Imvexxy with Teva USA](https://announcements.asx.com.au/asxpdf/20261016/pdf/075dlkh9h90sj7.pdf)
 
 14 Oct 2026 [Supreme Court Decision in Cosette Proceedings](https://announcements.asx.com.au/asxpdf/20261014/pdf/0759tbjwhnljq5.pdf)
-
-Earlier announcements
 
 14 Oct 2026 [Trading Halt](https://announcements.asx.com.au/asxpdf/20261014/pdf/0758zyddgf29gm.pdf)
 
@@ -25418,10 +25422,6 @@ Earlier announcements
 27 Aug 2026 [2026 Appendix 4E and Annual Report](https://announcements.asx.com.au/asxpdf/20260827/pdf/0739clm7672t5m.pdf)
 
 31 Jul 2026 [Mayne Pharma reports unaudited Q4 and FY26 results](https://announcements.asx.com.au/asxpdf/20260731/pdf/0728fx3t3rq6xg.pdf)
-
-5 Jun 2026 [Mayne Pharma receives $14.4m for legal costs from Cosette](https://announcements.asx.com.au/asxpdf/20260605/pdf/070c2g1syrvtym.pdf)
-
-22 May 2026 [Court awards MYX $13.27m for legal costs from Cosette](https://announcements.asx.com.au/asxpdf/20260522/pdf/06zvvm192jpm9g.pdf)
 
 ### Upcoming catalysts
 
@@ -25705,19 +25705,19 @@ Canonical source: https://asxbiotech.com.au/companies/nan/
 
 ASX · NAN / Infection prevention
 
-A$3.11 +1.63% Close · 18 Dec 2026
+A$3.18 +2.25% Close · 21 Dec 2026
 
 Market cap
 
-A$931.30m
+A$952.20m
 
 Volume
 
-1,276,589
+321,430
 
 Day range
 
-$3.07 – $3.13
+$3.10 – $3.18
 
 52-week range
 
@@ -25737,11 +25737,11 @@ Sells trophon ultrasound-probe disinfectors to hospitals, mainly in North Americ
 
 Previous close
 
-A$3.06
+A$3.11
 
 Open
 
-A$3.10
+A$3.15
 
 Shares on issue
 
@@ -26100,19 +26100,19 @@ Canonical source: https://asxbiotech.com.au/companies/nc6/
 
 ASX · NC6 / Biomaterials
 
-A$0.050 +0.00% Close · 18 Dec 2026
+A$0.048 -4.00% Close · 21 Dec 2026
 
 Market cap
 
-A$20.50m
+A$19.70m
 
 Volume
 
-216,126
+14,000
 
 Day range
 
-$0.049 – $0.051
+$0.048 – $0.048
 
 52-week range
 
@@ -26136,7 +26136,7 @@ A$0.050
 
 Open
 
-A$0.051
+A$0.048
 
 Shares on issue
 
@@ -26372,19 +26372,19 @@ Canonical source: https://asxbiotech.com.au/companies/neu/
 
 ASX · NEU / Neurology
 
-A$22.43 +2.33% Close · 18 Dec 2026
+A$22.50 +0.31% Close · 21 Dec 2026
 
 Market cap
 
-A$2,843.50m
+A$2,852.40m
 
 Volume
 
-330,258
+173,980
 
 Day range
 
-$22.12 – $22.62
+$21.96 – $22.54
 
 52-week range
 
@@ -26404,11 +26404,11 @@ Earns royalties on Acadia's sales of DAYBUE for Rett syndrome; developing NNZ-25
 
 Previous close
 
-A$21.92
+A$22.43
 
 Open
 
-A$22.27
+A$22.43
 
 Shares on issue
 
@@ -26636,7 +26636,7 @@ Canonical source: https://asxbiotech.com.au/companies/nox/
 
 ASX · NOX / Immunology
 
-A$0.034 +0.00% Close · 18 Dec 2026
+A$0.034 +0.00% Close · 21 Dec 2026
 
 Market cap
 
@@ -26644,7 +26644,7 @@ A$15.10m
 
 Volume
 
-0
+187,116
 
 Day range
 
@@ -26886,23 +26886,23 @@ Canonical source: https://asxbiotech.com.au/companies/nuz/
 
 ASX · NUZ / Neurology
 
-A$0.059 +3.51% Close · 18 Dec 2026
+A$0.053 -10.17% Close · 21 Dec 2026
 
 Market cap
 
-A$51.30m
+A$46.00m
 
 Volume
 
-31,041
+3,405,924
 
 Day range
 
-$0.058 – $0.059
+$0.052 – $0.055
 
 52-week range
 
-$0.053 – $0.108
+$0.052 – $0.105
 
 [Filings](https://asxbiotech.com.au/companies/nuz/#announcements) [Catalysts](https://asxbiotech.com.au/companies/nuz/#catalysts) [Financials](https://asxbiotech.com.au/companies/nuz/#financials) [Dilution](https://asxbiotech.com.au/companies/nuz/#ownership) [Company](https://asxbiotech.com.au/companies/nuz/#company)
 
@@ -26918,11 +26918,11 @@ Developing NUZ-001, an oral once-daily pill for ALS (motor neurone disease), in 
 
 Previous close
 
-A$0.057
+A$0.059
 
 Open
 
-A$0.058
+A$0.055
 
 Shares on issue
 
@@ -27499,19 +27499,19 @@ Canonical source: https://asxbiotech.com.au/companies/nyr/
 
 ASX · NYR / Cardiology
 
-A$0.510 +3.03% Close · 18 Dec 2026
+A$0.480 -5.88% Close · 21 Dec 2026
 
 Market cap
 
-A$132.80m
+A$125.00m
 
 Volume
 
-137,470
+120,277
 
 Day range
 
-$0.485 – $0.510
+$0.480 – $0.510
 
 52-week range
 
@@ -27531,11 +27531,11 @@ Developing Xolatryp, an intravenous drug to limit heart damage after a heart att
 
 Previous close
 
-A$0.495
+A$0.510
 
 Open
 
-A$0.490
+A$0.510
 
 Shares on issue
 
@@ -27781,19 +27781,19 @@ Canonical source: https://asxbiotech.com.au/companies/occ/
 
 ASX · OCC / Tissue repair
 
-A$0.755 +2.72% Close · 18 Dec 2026
+A$0.720 -4.64% Close · 21 Dec 2026
 
 Market cap
 
-A$206.00m
+A$196.50m
 
 Volume
 
-137,450
+101,370
 
 Day range
 
-$0.733 – $0.770
+$0.720 – $0.750
 
 52-week range
 
@@ -27813,7 +27813,7 @@ Makes and sells Remplir collagen nerve wraps to surgeons, mainly in Australia an
 
 Previous close
 
-A$0.735
+A$0.755
 
 Open
 
@@ -28037,19 +28037,19 @@ Canonical source: https://asxbiotech.com.au/companies/oil/
 
 ASX · OIL / Surgical imaging
 
-A$0.115 +0.00% Close · 18 Dec 2026
+A$0.110 -4.35% Close · 21 Dec 2026
 
 Market cap
 
-A$120.20m
+A$115.00m
 
 Volume
 
-4,265
+10,381
 
 Day range
 
-$0.115 – $0.115
+$0.110 – $0.120
 
 52-week range
 
@@ -28073,7 +28073,7 @@ A$0.115
 
 Open
 
-A$0.115
+A$0.120
 
 Shares on issue
 
@@ -28873,6 +28873,8 @@ Price source
 
 [All filings](https://www.asx.com.au/markets/company/par)
 
+21 Dec 2026 [Deed of Company Arrangement Executed](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181439)
+
 18 Dec 2026 [Voluntary Administration Update](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03180638)
 
 19 Nov 2026 [Independent Review Supports New iPPS ROW Trial](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03167617)
@@ -28881,9 +28883,9 @@ Price source
 
 28 Oct 2026 [Convening Period Extended to 27 January 2027](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03158634)
 
-23 Oct 2026 [Extension of Convening Period](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03156082)
-
 Earlier announcements
+
+23 Oct 2026 [Extension of Convening Period](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03156082)
 
 15 Oct 2026 [PPS Shows Significant Pain Benefit in Rest of World Analysis](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03152905)
 
@@ -28896,8 +28898,6 @@ Earlier announcements
 28 Sep 2026 [Continuation of Voluntary Suspension](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03144589)
 
 24 Sep 2026 [Agreement to Return US$2M to Obsidian](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03143425)
-
-23 Sep 2026 [Phase 3 Interim Result Below Continuation Threshold](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03142814)
 
 ### Upcoming catalysts
 
@@ -29021,23 +29021,23 @@ Canonical source: https://asxbiotech.com.au/companies/peb/
 
 ASX · PEB / Diagnostics
 
-A$0.260 +4.00% Close · 18 Dec 2026
+A$0.275 +5.77% Close · 21 Dec 2026
 
 Market cap
 
-A$322.90m
+A$341.50m
 
 Volume
 
-132,356
+234,931
 
 Day range
 
-$0.260 – $0.265
+$0.260 – $0.275
 
 52-week range
 
-$0.130 – $0.265
+$0.140 – $0.275
 
 [Filings](https://asxbiotech.com.au/companies/peb/#announcements) [Catalysts](https://asxbiotech.com.au/companies/peb/#catalysts) [Financials](https://asxbiotech.com.au/companies/peb/#financials) [Dilution](https://asxbiotech.com.au/companies/peb/#ownership) [Company](https://asxbiotech.com.au/companies/peb/#company)
 
@@ -29053,7 +29053,7 @@ Urine genomic tests that help doctors decide who needs a bladder camera exam, so
 
 Previous close
 
-A$0.250
+A$0.260
 
 Open
 
@@ -29908,11 +29908,23 @@ Canonical source: https://asxbiotech.com.au/companies/pme/
 
 ASX · PME / Health IT
 
-A$249.26 +11.33% Close · 18 Dec 2026
+A$281.67 +13.00% Close · 21 Dec 2026
 
 Market cap
 
-A$26,040.20m
+A$29,426.10m
+
+Volume
+
+1,781,301
+
+Day range
+
+$261.72 – $281.69
+
+52-week range
+
+$107.75 – $281.69
 
 [Filings](https://asxbiotech.com.au/companies/pme/#announcements) [Catalysts](https://asxbiotech.com.au/companies/pme/#catalysts) [Financials](https://asxbiotech.com.au/companies/pme/#financials) [Dilution](https://asxbiotech.com.au/companies/pme/#ownership) [Company](https://asxbiotech.com.au/companies/pme/#company)
 
@@ -29926,6 +29938,14 @@ A$26,040.20m
 
 Sells cloud radiology imaging software to US hospital groups under 5 to 10 year contracts that pay per scan
 
+Previous close
+
+A$249.26
+
+Open
+
+A$261.72
+
 Shares on issue
 
 104.47m
@@ -29933,6 +29953,8 @@ Shares on issue
 ### Announcements
 
 [All filings](https://www.asx.com.au/markets/company/pme)
+
+21 Dec 2026 [PME signs A$288M, 7-year contract with Advocate Health](https://announcements.asx.com.au/asxpdf/20261221/pdf/07823bfnw6y328.pdf)
 
 17 Dec 2026 [PME signs A$185M 10-year contract with Northwell Health](https://announcements.asx.com.au/asxpdf/20261217/pdf/077y8c8hhrkx60.pdf)
 
@@ -29942,9 +29964,9 @@ Shares on issue
 
 25 Nov 2026 [PME Receives FDA Clearance for Visage7 AI Mammography](https://announcements.asx.com.au/asxpdf/20261125/pdf/07717b4r741w06.pdf)
 
-20 Nov 2026 [PME signs 10-year deal, A$128M with NYC Health and Hospitals](https://announcements.asx.com.au/asxpdf/20261120/pdf/076tz5gz94wczz.pdf)
-
 Earlier announcements
+
+20 Nov 2026 [PME signs 10-year deal, A$128M with NYC Health and Hospitals](https://announcements.asx.com.au/asxpdf/20261120/pdf/076tz5gz94wczz.pdf)
 
 21 Oct 2026 [PME signs A$43M, 7-year contract with Virtua Health](https://announcements.asx.com.au/asxpdf/20261021/pdf/075kqbn12gk07j.pdf)
 
@@ -29957,8 +29979,6 @@ Earlier announcements
 18 Aug 2026 [CEO Interview FY26 Results](https://announcements.asx.com.au/asxpdf/20260818/pdf/072w5zqx5nxbs5.pdf)
 
 18 Aug 2026 [PME Full Year Results](https://announcements.asx.com.au/asxpdf/20260818/pdf/072w56p5l1yyr7.pdf)
-
-18 Aug 2026 [Preliminary Final Report FY26 (Appendix 4E)](https://announcements.asx.com.au/asxpdf/20260818/pdf/072w54czkllkws.pdf)
 
 ### Upcoming catalysts
 
@@ -30142,19 +30162,19 @@ Canonical source: https://asxbiotech.com.au/companies/pnv/
 
 ASX · PNV / Wound care
 
-A$0.870 +2.35% Close · 18 Dec 2026
+A$0.910 +4.60% Close · 21 Dec 2026
 
 Market cap
 
-A$601.00m
+A$628.70m
 
 Volume
 
-1,242,741
+1,536,453
 
 Day range
 
-$0.853 – $0.875
+$0.865 – $0.915
 
 52-week range
 
@@ -30174,11 +30194,11 @@ Sells NovoSorb synthetic skin scaffolds for severe burns and complex wounds, mos
 
 Previous close
 
-A$0.850
+A$0.870
 
 Open
 
-A$0.860
+A$0.865
 
 Shares on issue
 
@@ -30460,7 +30480,7 @@ Canonical source: https://asxbiotech.com.au/companies/ptx/
 
 ASX · PTX / Oncology
 
-A$0.013 +18.18% Close · 18 Dec 2026
+A$0.013 +0.00% Close · 21 Dec 2026
 
 Market cap
 
@@ -30468,11 +30488,11 @@ A$14.90m
 
 Volume
 
-3,803,938
+1,402,637
 
 Day range
 
-$0.011 – $0.014
+$0.013 – $0.015
 
 52-week range
 
@@ -30492,11 +30512,11 @@ Developing PTX-100 for relapsed skin T-cell lymphoma; first dose review found a 
 
 Previous close
 
-A$0.011
+A$0.013
 
 Open
 
-A$0.011
+A$0.014
 
 Shares on issue
 
@@ -30711,19 +30731,19 @@ Canonical source: https://asxbiotech.com.au/companies/pyc/
 
 ASX · PYC / Rare disease
 
-A$1.67 -3.20% Close · 18 Dec 2026
+A$1.60 -3.60% Close · 21 Dec 2026
 
 Market cap
 
-A$1,639.60m
+A$1,580.50m
 
 Volume
 
-32,994,246
+5,714,066
 
 Day range
 
-$1.67 – $1.77
+$1.54 – $1.67
 
 52-week range
 
@@ -30743,11 +30763,11 @@ Develops RNA drugs for inherited kidney, eye and brain diseases with no treatmen
 
 Previous close
 
-A$1.72
+A$1.67
 
 Open
 
-A$1.71
+A$1.67
 
 Shares on issue
 
@@ -31007,19 +31027,19 @@ Canonical source: https://asxbiotech.com.au/companies/rac/
 
 ASX · RAC / Oncology
 
-A$1.40 -1.41% Close · 18 Dec 2026
+A$1.46 +4.29% Close · 21 Dec 2026
 
 Market cap
 
-A$274.20m
+A$286.00m
 
 Volume
 
-73,144
+69,234
 
 Day range
 
-$1.40 – $1.50
+$1.42 – $1.46
 
 52-week range
 
@@ -31039,7 +31059,7 @@ Formerly Race Oncology · Developing RC220, a reworked leukaemia drug said to sw
 
 Previous close
 
-A$1.42
+A$1.40
 
 Open
 
@@ -31053,6 +31073,8 @@ Shares on issue
 
 [All filings](https://www.asx.com.au/markets/company/rac)
 
+21 Dec 2026 [Korean Sites Drives RC220 CPACS Trial Progress](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782cp2bfyxnlv.pdf)
+
 18 Dec 2026 [HARNESS-1 Expands to Four Active Australian Sites](https://announcements.asx.com.au/asxpdf/20261218/pdf/077zxbpj2jy3tx.pdf)
 
 17 Dec 2026 [Racura Oncology EMILI Trial Progress Update](https://announcements.asx.com.au/asxpdf/20261217/pdf/077yjvp7wtd91y.pdf)
@@ -31061,9 +31083,9 @@ Shares on issue
 
 18 Nov 2026 [Sheba Grants Ethics Approval for EMILI AML Trial](https://announcements.asx.com.au/asxpdf/20261118/pdf/076qnpvf83zxw2.pdf)
 
-17 Nov 2026 [Racura Successfully PK Bridges RC110 RC220](https://announcements.asx.com.au/asxpdf/20261117/pdf/076p18d459zbfs.pdf)
-
 Earlier announcements
+
+17 Nov 2026 [Racura Successfully PK Bridges RC110 RC220](https://announcements.asx.com.au/asxpdf/20261117/pdf/076p18d459zbfs.pdf)
 
 22 Oct 2026 [Sept 2026 Quarterly Activities Report and Appendix 4C](https://announcements.asx.com.au/asxpdf/20261022/pdf/075mst8lft9pgf.pdf)
 
@@ -31076,8 +31098,6 @@ Earlier announcements
 29 Jul 2026 [First HARNESS-1 Patient Safely Treated with RC220](https://announcements.asx.com.au/asxpdf/20260729/pdf/07254z62fccjd1.pdf)
 
 28 Jul 2026 [June 2026 Quarterly Activities Report and Appendix 4C](https://announcements.asx.com.au/asxpdf/20260728/pdf/0723v5jgz19k23.pdf)
-
-3 Jul 2026 [Bellberry Ethics Approval Activates New HARNESS Trial Sites](https://announcements.asx.com.au/asxpdf/20260703/pdf/071bb53sclhw0y.pdf)
 
 ### Upcoming catalysts
 
@@ -31527,19 +31547,19 @@ Canonical source: https://asxbiotech.com.au/companies/rce/
 
 ASX · RCE / Infectious disease
 
-A$0.325 +0.00% Close · 18 Dec 2026
+A$0.340 +4.62% Close · 21 Dec 2026
 
 Market cap
 
-A$99.40m
+A$104.00m
 
 Volume
 
-59,884
+80,627
 
 Day range
 
-$0.325 – $0.340
+$0.330 – $0.350
 
 52-week range
 
@@ -31963,7 +31983,7 @@ Canonical source: https://asxbiotech.com.au/companies/rht/
 
 ASX · RHT / Clinical trial services
 
-A$0.071 -1.39% Close · 18 Dec 2026
+A$0.071 +0.00% Close · 21 Dec 2026
 
 Market cap
 
@@ -31971,7 +31991,7 @@ A$39.80m
 
 Volume
 
-31,885
+296,070
 
 Day range
 
@@ -31995,7 +32015,7 @@ Reads MRI scans for drug trials, runs Australian clinical trials and trial sites
 
 Previous close
 
-A$0.072
+A$0.071
 
 Open
 
@@ -32229,19 +32249,19 @@ Canonical source: https://asxbiotech.com.au/companies/rmd/
 
 ASX · RMD / Sleep and respiratory
 
-A$36.68 -1.24% Close · 18 Dec 2026
+A$37.03 +0.95% Close · 21 Dec 2026
 
 Market cap
 
-A$51,360.30m
+A$51,850.40m
 
 Volume
 
-1,137,524
+927,160
 
 Day range
 
-$36.45 – $36.92
+$37.03 – $37.38
 
 52-week range
 
@@ -32261,11 +32281,11 @@ Sells CPAP machines, masks and cloud software for sleep apnoea and breathing car
 
 Previous close
 
-A$37.14
+A$36.68
 
 Open
 
-A$36.92
+A$37.15
 
 Shares on issue
 
@@ -32462,19 +32482,19 @@ Canonical source: https://asxbiotech.com.au/companies/shl/
 
 ASX · SHL / Pathology
 
-A$22.81 +0.44% Close · 18 Dec 2026
+A$22.82 +0.04% Close · 21 Dec 2026
 
 Market cap
 
-A$11,273.60m
+A$11,278.50m
 
 Volume
 
-3,765,633
+1,192,117
 
 Day range
 
-$22.65 – $22.88
+$22.76 – $22.98
 
 52-week range
 
@@ -32494,11 +32514,11 @@ Runs pathology labs in nine countries and radiology clinics in Australia for doc
 
 Previous close
 
-A$22.71
+A$22.81
 
 Open
 
-A$22.78
+A$22.95
 
 Shares on issue
 
@@ -32743,19 +32763,19 @@ Canonical source: https://asxbiotech.com.au/companies/sld/
 
 ASX · SLD / Neuromodulation
 
-A$0.185 -7.50% Close · 18 Dec 2026
+A$0.180 -2.70% Close · 21 Dec 2026
 
 Market cap
 
-A$47.00m
+A$45.70m
 
 Volume
 
-83,402
+150,175
 
 Day range
 
-$0.185 – $0.198
+$0.175 – $0.190
 
 52-week range
 
@@ -32775,11 +32795,11 @@ Sells Evoke, a self-adjusting spinal cord stimulator implant for chronic back an
 
 Previous close
 
-A$0.200
+A$0.185
 
 Open
 
-A$0.193
+A$0.185
 
 Shares on issue
 
@@ -33182,19 +33202,19 @@ Canonical source: https://asxbiotech.com.au/companies/som/
 
 ASX · SOM / Sleep and respiratory
 
-A$0.357 -10.63% Close · 18 Dec 2026
+A$0.335 -6.29% Close · 21 Dec 2026
 
 Market cap
 
-A$78.60m
+A$73.60m
 
 Volume
 
-33,640
+133,812
 
 Day range
 
-$0.350 – $0.365
+$0.330 – $0.360
 
 52-week range
 
@@ -33214,11 +33234,11 @@ Makes custom mouth splints that treat sleep apnoea, sold through dentists in Eur
 
 Previous close
 
-A$0.400
+A$0.357
 
 Open
 
-A$0.355
+A$0.360
 
 Shares on issue
 
@@ -33440,23 +33460,23 @@ Canonical source: https://asxbiotech.com.au/companies/spl/
 
 ASX · SPL / Oncology
 
-A$0.475 -6.86% Close · 18 Dec 2026
+A$0.470 -1.05% Close · 21 Dec 2026
 
 Market cap
 
-A$229.40m
+A$227.00m
 
 Volume
 
-1,177,142
+357,092
 
 Day range
 
-$0.460 – $0.510
+$0.465 – $0.480
 
 52-week range
 
-$0.320 – $0.875
+$0.330 – $0.875
 
 [Filings](https://asxbiotech.com.au/companies/spl/#announcements) [Catalysts](https://asxbiotech.com.au/companies/spl/#catalysts) [Financials](https://asxbiotech.com.au/companies/spl/#financials) [Dilution](https://asxbiotech.com.au/companies/spl/#ownership) [Company](https://asxbiotech.com.au/companies/spl/#company)
 
@@ -33472,11 +33492,11 @@ Develops dendrimer-based cancer medicines, led by a radiation therapy not yet do
 
 Previous close
 
-A$0.510
+A$0.475
 
 Open
 
-A$0.510
+A$0.480
 
 Shares on issue
 
@@ -33726,7 +33746,7 @@ Canonical source: https://asxbiotech.com.au/companies/td1/
 
 ASX · TD1 / Education software
 
-A$0.067 +0.00% Close · 18 Dec 2026
+A$0.067 +0.00% Close · 21 Dec 2026
 
 Market cap
 
@@ -33734,7 +33754,7 @@ A$9.00m
 
 Volume
 
-0
+339
 
 Day range
 
@@ -33960,19 +33980,19 @@ Canonical source: https://asxbiotech.com.au/companies/tlx/
 
 ASX · TLX / Oncology
 
-A$13.55 +2.11% Close · 18 Dec 2026
+A$13.66 +0.81% Close · 21 Dec 2026
 
 Market cap
 
-A$4,612.70m
+A$4,650.10m
 
 Volume
 
-1,841,575
+1,087,569
 
 Day range
 
-$13.29 – $13.55
+$13.41 – $13.82
 
 52-week range
 
@@ -33992,11 +34012,11 @@ Sells prostate cancer PET scan kits, mainly in the US, and runs radiopharmacies,
 
 Previous close
 
-A$13.27
+A$13.55
 
 Open
 
-A$13.33
+A$13.41
 
 Shares on issue
 
@@ -34318,19 +34338,19 @@ Canonical source: https://asxbiotech.com.au/companies/trj/
 
 ASX · TRJ / Lab tools
 
-A$0.270 +3.85% Close · 18 Dec 2026
+A$0.265 -1.85% Close · 21 Dec 2026
 
 Market cap
 
-A$41.30m
+A$40.50m
 
 Volume
 
-16,077
+106,628
 
 Day range
 
-$0.265 – $0.270
+$0.265 – $0.265
 
 52-week range
 
@@ -34350,7 +34370,7 @@ Makes lab consumables, automation and microsampling devices for chromatography a
 
 Previous close
 
-A$0.260
+A$0.270
 
 Open
 
@@ -34757,19 +34777,19 @@ Canonical source: https://asxbiotech.com.au/companies/ttx/
 
 ASX · TTX / Biomaterials
 
-A$4.76 +0.21% Close · 18 Dec 2026
+A$4.90 +2.94% Close · 21 Dec 2026
 
 Market cap
 
-A$254.80m
+A$262.30m
 
 Volume
 
-10,871
+29,068
 
 Day range
 
-$4.75 – $4.95
+$4.76 – $4.90
 
 52-week range
 
@@ -34789,11 +34809,11 @@ Makes an injectable gel for surgery and drug delivery, licensed and supplied to 
 
 Previous close
 
-A$4.75
+A$4.76
 
 Open
 
-A$4.75
+A$4.77
 
 Shares on issue
 
@@ -35185,19 +35205,19 @@ Canonical source: https://asxbiotech.com.au/companies/vfy/
 
 ASX · VFY / Cryopreservation
 
-A$2.59 +2.78% Close · 18 Dec 2026
+A$2.55 -1.54% Close · 21 Dec 2026
 
 Market cap
 
-A$197.50m
+A$194.40m
 
 Volume
 
-97,491
+52,402
 
 Day range
 
-$2.43 – $2.69
+$2.55 – $2.78
 
 52-week range
 
@@ -35217,11 +35237,11 @@ Sells freezers and software that cryopreserve blood, cell therapies and animal s
 
 Previous close
 
-A$2.52
+A$2.59
 
 Open
 
-A$2.52
+A$2.70
 
 Shares on issue
 
@@ -39876,11 +39896,47 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 21 Dec 2026 · Other
 
+[CU6](https://asxbiotech.com.au/companies/cu6/)
+
+### [Clarity in-licenses a chelator technology for alpha-emitters](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782k7gptrvsw6.pdf)
+
+21 Dec 2026 · Deal
+
 [ENP](https://asxbiotech.com.au/companies/enp/)
 
 ### [R&D Loan Extended and A$1.1 Million Drawdown Received](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181047)
 
 21 Dec 2026 · Other
+
+[MYX](https://asxbiotech.com.au/companies/myx/)
+
+### [ASIC registration of Mayne Pharma scheme booklet](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181428)
+
+21 Dec 2026 · Deal
+
+[MYX](https://asxbiotech.com.au/companies/myx/)
+
+### [Court approves convening of scheme meeting](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782txjh11401b.pdf)
+
+21 Dec 2026 · Deal
+
+[PAR](https://asxbiotech.com.au/companies/par/)
+
+### [Deed of Company Arrangement Executed](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181439)
+
+21 Dec 2026 · Other
+
+[PME](https://asxbiotech.com.au/companies/pme/)
+
+### [PME signs A$288M, 7-year contract with Advocate Health](https://announcements.asx.com.au/asxpdf/20261221/pdf/07823bfnw6y328.pdf)
+
+21 Dec 2026 · Other
+
+[RAC](https://asxbiotech.com.au/companies/rac/)
+
+### [Korean Sites Drives RC220 CPACS Trial Progress](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782cp2bfyxnlv.pdf)
+
+21 Dec 2026 · Clinical
 
 [COH](https://asxbiotech.com.au/companies/coh/)
 
@@ -42720,12 +42776,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 23 Sep 2026 · Other
 
-[PAR](https://asxbiotech.com.au/companies/par/)
-
-### [Phase 3 Interim Result Below Continuation Threshold](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03142814)
-
-23 Sep 2026 · Other
-
 [PTX](https://asxbiotech.com.au/companies/ptx/)
 
 ### [PTX Successfully Completes $6m Raise Via SPP and Placement](https://announcements.asx.com.au/asxpdf/20260923/pdf/074dw8pqfcflww.pdf)
@@ -44268,12 +44318,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 18 Aug 2026 · Results
 
-[PME](https://asxbiotech.com.au/companies/pme/)
-
-### [Preliminary Final Report FY26 (Appendix 4E)](https://announcements.asx.com.au/asxpdf/20260818/pdf/072w54czkllkws.pdf)
-
-18 Aug 2026 · Results
-
 [ACL](https://asxbiotech.com.au/companies/acl/)
 
 ### [FY26 financial results investor presentation](https://announcements.asx.com.au/asxpdf/20260817/pdf/072t65zr65ph87.pdf)
@@ -44495,12 +44539,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 ### [European ADHD Study Delivers Positive Results](https://announcements.asx.com.au/asxpdf/20260805/pdf/072fn74wkd9cqh.pdf)
 
 5 Aug 2026 · Results
-
-[CU6](https://asxbiotech.com.au/companies/cu6/)
-
-### [SECuRE update](https://announcements.asx.com.au/asxpdf/20260805/pdf/072frslrhh1b28.pdf)
-
-5 Aug 2026 · Other
 
 [NEU](https://asxbiotech.com.au/companies/neu/)
 
@@ -45522,12 +45560,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 3 Jul 2026 · Other
 
-[RAC](https://asxbiotech.com.au/companies/rac/)
-
-### [Bellberry Ethics Approval Activates New HARNESS Trial Sites](https://announcements.asx.com.au/asxpdf/20260703/pdf/071bb53sclhw0y.pdf)
-
-3 Jul 2026 · Regulatory
-
 [SNT](https://asxbiotech.com.au/companies/snt/)
 
 ### [Trading Halt](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03111315)
@@ -45774,12 +45806,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 5 Jun 2026 · Deal
 
-[MYX](https://asxbiotech.com.au/companies/myx/)
-
-### [Mayne Pharma receives $14.4m for legal costs from Cosette](https://announcements.asx.com.au/asxpdf/20260605/pdf/070c2g1syrvtym.pdf)
-
-5 Jun 2026 · Other
-
 [BIT](https://asxbiotech.com.au/companies/bit/)
 
 ### [$525K R&D Rebate Received](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03101010)
@@ -45969,12 +45995,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 [AVE](https://asxbiotech.com.au/companies/ave/)
 
 ### [Receipt of Research & Development Tax Incentive](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03096632)
-
-22 May 2026 · Other
-
-[MYX](https://asxbiotech.com.au/companies/myx/)
-
-### [Court awards MYX $13.27m for legal costs from Cosette](https://announcements.asx.com.au/asxpdf/20260522/pdf/06zvvm192jpm9g.pdf)
 
 22 May 2026 · Other
 
@@ -52185,10 +52205,10 @@ We aim to check prices daily. Quotes can lag trading. Check the date beside each
 
 ### Market data
 
-18 Dec 2026
+21 Dec 2026
 
 Company Close Day 20 sessions
-[CSL CSL Limited $196.94 18 Dec 2026 +0.51%](https://asxbiotech.com.au/companies/csl/) [RMD ResMed $36.68 18 Dec 2026 -1.24%](https://asxbiotech.com.au/companies/rmd/) [PME Pro Medicus $249.26 18 Dec 2026 +11.33%](https://asxbiotech.com.au/companies/pme/) [FPH Fisher & Paykel Healthcare $40.46 18 Dec 2026 -0.12%](https://asxbiotech.com.au/companies/fph/) [SHL Sonic Healthcare $22.81 18 Dec 2026 +0.44%](https://asxbiotech.com.au/companies/shl/) [COH Cochlear $161.50 18 Dec 2026 -0.22%](https://asxbiotech.com.au/companies/coh/) [ANN Ansell $46.22 18 Dec 2026 +0.04%](https://asxbiotech.com.au/companies/ann/) [TLX Telix Pharmaceuticals $13.55 18 Dec 2026 +2.11%](https://asxbiotech.com.au/companies/tlx/) [NEU Neuren Pharmaceuticals $22.43 18 Dec 2026 +2.33%](https://asxbiotech.com.au/companies/neu/) [MSB Mesoblast $1.73 18 Dec 2026 +3.28%](https://asxbiotech.com.au/companies/msb/) [PYC PYC Therapeutics $1.67 18 Dec 2026 -3.20%](https://asxbiotech.com.au/companies/pyc/) [4DX 4DMedical $2.09 18 Dec 2026 -0.48%](https://asxbiotech.com.au/companies/4dx/) [AVR Anteris Technologies $9.74 18 Dec 2026 -2.21%](https://asxbiotech.com.au/companies/avr/) [NAN Nanosonics $3.11 18 Dec 2026 +1.63%](https://asxbiotech.com.au/companies/nan/) [AVH AVITA Medical $5.78 18 Dec 2026 +0.52%](https://asxbiotech.com.au/companies/avh/) [CU6 Clarity Pharmaceuticals $1.99 18 Dec 2026 +5.29%](https://asxbiotech.com.au/companies/cu6/) [ACL Australian Clinical Labs $3.56 18 Dec 2026 -0.56%](https://asxbiotech.com.au/companies/acl/) [CGS Cogstate $3.83 18 Dec 2026 +0.00%](https://asxbiotech.com.au/companies/cgs/) [IDX Integral Diagnostics $1.73 18 Dec 2026 +0.88%](https://asxbiotech.com.au/companies/idx/) [PNV PolyNovo $0.870 18 Dec 2026 +2.35%](https://asxbiotech.com.au/companies/pnv/) [MYX Mayne Pharma $6.16 18 Dec 2026 +0.00%](https://asxbiotech.com.au/companies/myx/) [HLS Healius $0.655 18 Dec 2026 +3.15%](https://asxbiotech.com.au/companies/hls/) [AFP AFT Pharmaceuticals $4.42 18 Dec 2026 +1.49%](https://asxbiotech.com.au/companies/afp/) [IMR Imricor Medical Systems $1.10 18 Dec 2026 +5.26%](https://asxbiotech.com.au/companies/imr/) [AYA Artrya $2.03 18 Dec 2026 +7.12%](https://asxbiotech.com.au/companies/aya/) [PEB Pacific Edge $0.260 18 Dec 2026 +4.00%](https://asxbiotech.com.au/companies/peb/) [EIQ Echo IQ $0.420 18 Dec 2026 +13.51%](https://asxbiotech.com.au/companies/eiq/) [RAC Racura Oncology $1.40 18 Dec 2026 -1.41%](https://asxbiotech.com.au/companies/rac/) [CUV Clinuvel $5.28 18 Dec 2026 -2.04%](https://asxbiotech.com.au/companies/cuv/) [TTX Tetratherix $4.76 18 Dec 2026 +0.21%](https://asxbiotech.com.au/companies/ttx/) [SPL Starpharma Holdings $0.475 18 Dec 2026 -6.86%](https://asxbiotech.com.au/companies/spl/) [OCC Orthocell $0.755 18 Dec 2026 +2.72%](https://asxbiotech.com.au/companies/occ/) [BLS BLS Pharmaceuticals $0.860 18 Dec 2026 +5.52%](https://asxbiotech.com.au/companies/bls/) [VFY Vitrafy Life Sciences $2.59 18 Dec 2026 +2.78%](https://asxbiotech.com.au/companies/vfy/) [ARX Aroa Biosurgery $0.505 18 Dec 2026 +1.00%](https://asxbiotech.com.au/companies/arx/) [ALC Alcidion Group $1.18 18 Dec 2026 +2.61%](https://asxbiotech.com.au/companies/alc/) [EBR EBR Systems $0.165 18 Dec 2026 +3.12%](https://asxbiotech.com.au/companies/ebr/) [NYR Nyrada $0.510 18 Dec 2026 +3.03%](https://asxbiotech.com.au/companies/nyr/) [EMV EMVision Medical Devices $1.36 18 Dec 2026 +6.64%](https://asxbiotech.com.au/companies/emv/) [OIL Optiscan Imaging $0.115 18 Dec 2026 +0.00%](https://asxbiotech.com.au/companies/oil/) [DXB Dimerix $0.190 18 Dec 2026 +2.70%](https://asxbiotech.com.au/companies/dxb/) [RCE Recce Pharmaceuticals $0.325 18 Dec 2026 +0.00%](https://asxbiotech.com.au/companies/rce/) [BB1 BlinkLab $0.490 18 Dec 2026 -3.92%](https://asxbiotech.com.au/companies/bb1/) [ILA Island Pharmaceuticals $0.260 18 Dec 2026 +0.00%](https://asxbiotech.com.au/companies/ila/) [ID1 Identifai Genetics $0.410 18 Dec 2026 +0.00%](https://asxbiotech.com.au/companies/id1/) [SOM SomnoMed $0.357 18 Dec 2026 -10.63%](https://asxbiotech.com.au/companies/som/) [LDX Lumos Diagnostics $0.067 18 Dec 2026 +4.69%](https://asxbiotech.com.au/companies/ldx/) [EPI Epiminder $0.290 18 Dec 2026 +0.00%](https://asxbiotech.com.au/companies/epi/) [CTE Cryosite $1.23 18 Dec 2026 +0.00%](https://asxbiotech.com.au/companies/cte/) [M7T Mach7 Technologies $0.255 18 Dec 2026 -1.92%](https://asxbiotech.com.au/companies/m7t/) [LTP LTR Pharma $0.315 18 Dec 2026 -4.55%](https://asxbiotech.com.au/companies/ltp/) [ALA Arovella Therapeutics $0.047 18 Dec 2026 +0.00%](https://asxbiotech.com.au/companies/ala/) [NUZ Neurizon Therapeutics $0.059 18 Dec 2026 +3.51%](https://asxbiotech.com.au/companies/nuz/) [CYC Cyclopharm $0.400 18 Dec 2026 +6.67%](https://asxbiotech.com.au/companies/cyc/) [SLD Saluda Medical $0.185 18 Dec 2026 -7.50%](https://asxbiotech.com.au/companies/sld/) [MVP Medical Developments International $0.410 18 Dec 2026 +0.00%](https://asxbiotech.com.au/companies/mvp/) [ATX Amplia Therapeutics $0.086 18 Dec 2026 +4.24%](https://asxbiotech.com.au/companies/atx/) [EYE Nova Eye Medical $0.155 18 Dec 2026 +3.33%](https://asxbiotech.com.au/companies/eye/) [ATH Alterity Therapeutics $0.190 18 Dec 2026 +8.57%](https://asxbiotech.com.au/companies/ath/) [CMP Compumedics $0.210 18 Dec 2026 +16.67%](https://asxbiotech.com.au/companies/cmp/) [TRJ Trajan Group Holdings $0.270 18 Dec 2026 +3.85%](https://asxbiotech.com.au/companies/trj/) [HMD HeraMED $0.035 18 Dec 2026 -7.89%](https://asxbiotech.com.au/companies/hmd/) [RHT Resonance Health $0.071 18 Dec 2026 -1.39%](https://asxbiotech.com.au/companies/rht/) [ACW Actinogen Medical $0.010 18 Dec 2026 +0.00%](https://asxbiotech.com.au/companies/acw/) [IMM Immutep $0.021 18 Dec 2026 +5.00%](https://asxbiotech.com.au/companies/imm/) [BOT Botanix Pharmaceuticals $0.0090 18 Dec 2026 +0.00%](https://asxbiotech.com.au/companies/bot/) [MSX Miro Sciences $0.042 18 Dec 2026 +0.00%](https://asxbiotech.com.au/companies/msx/) [NC6 Nanollose $0.050 18 Dec 2026 +0.00%](https://asxbiotech.com.au/companies/nc6/) [IMC Immuron $0.050 18 Dec 2026 -9.09%](https://asxbiotech.com.au/companies/imc/) [NOX Noxopharm $0.034 18 Dec 2026 +0.00%](https://asxbiotech.com.au/companies/nox/) [PTX Prescient Therapeutics $0.013 18 Dec 2026 +18.18%](https://asxbiotech.com.au/companies/ptx/) [CVB CurveBeam AI $0.015 18 Dec 2026 +0.00%](https://asxbiotech.com.au/companies/cvb/) [TD1 TALi Digital $0.067 18 Dec 2026 +0.00%](https://asxbiotech.com.au/companies/td1/) [FRE Firebrick Pharma $0.028 18 Dec 2026 +0.00%](https://asxbiotech.com.au/companies/fre/) [ZLD Zelira Therapeutics $0.500 18 Dec 2026 +0.00%](https://asxbiotech.com.au/companies/zld/)
+[CSL CSL Limited $194.65 21 Dec 2026 -1.16%](https://asxbiotech.com.au/companies/csl/) [RMD ResMed $37.03 21 Dec 2026 +0.95%](https://asxbiotech.com.au/companies/rmd/) [PME Pro Medicus $281.67 21 Dec 2026 +13.00%](https://asxbiotech.com.au/companies/pme/) [FPH Fisher & Paykel Healthcare $40.71 21 Dec 2026 +0.62%](https://asxbiotech.com.au/companies/fph/) [SHL Sonic Healthcare $22.82 21 Dec 2026 +0.04%](https://asxbiotech.com.au/companies/shl/) [COH Cochlear $162.30 21 Dec 2026 +0.50%](https://asxbiotech.com.au/companies/coh/) [ANN Ansell $46.40 21 Dec 2026 +0.39%](https://asxbiotech.com.au/companies/ann/) [TLX Telix Pharmaceuticals $13.66 21 Dec 2026 +0.81%](https://asxbiotech.com.au/companies/tlx/) [NEU Neuren Pharmaceuticals $22.50 21 Dec 2026 +0.31%](https://asxbiotech.com.au/companies/neu/) [MSB Mesoblast $1.78 21 Dec 2026 +2.89%](https://asxbiotech.com.au/companies/msb/) [PYC PYC Therapeutics $1.60 21 Dec 2026 -3.60%](https://asxbiotech.com.au/companies/pyc/) [4DX 4DMedical $2.24 21 Dec 2026 +7.18%](https://asxbiotech.com.au/companies/4dx/) [NAN Nanosonics $3.18 21 Dec 2026 +2.25%](https://asxbiotech.com.au/companies/nan/) [AVR Anteris Technologies $9.64 21 Dec 2026 -1.03%](https://asxbiotech.com.au/companies/avr/) [AVH AVITA Medical $5.77 21 Dec 2026 -0.17%](https://asxbiotech.com.au/companies/avh/) [CU6 Clarity Pharmaceuticals $2.03 21 Dec 2026 +2.01%](https://asxbiotech.com.au/companies/cu6/) [IDX Integral Diagnostics $1.80 21 Dec 2026 +4.64%](https://asxbiotech.com.au/companies/idx/) [CGS Cogstate $3.90 21 Dec 2026 +1.83%](https://asxbiotech.com.au/companies/cgs/) [ACL Australian Clinical Labs $3.57 21 Dec 2026 +0.28%](https://asxbiotech.com.au/companies/acl/) [PNV PolyNovo $0.910 21 Dec 2026 +4.60%](https://asxbiotech.com.au/companies/pnv/) [AFP AFT Pharmaceuticals $4.92 21 Dec 2026 +11.31%](https://asxbiotech.com.au/companies/afp/) [MYX Mayne Pharma $6.20 21 Dec 2026 +0.65%](https://asxbiotech.com.au/companies/myx/) [HLS Healius $0.665 21 Dec 2026 +1.53%](https://asxbiotech.com.au/companies/hls/) [IMR Imricor Medical Systems $1.05 21 Dec 2026 -4.55%](https://asxbiotech.com.au/companies/imr/) [AYA Artrya $2.19 21 Dec 2026 +7.88%](https://asxbiotech.com.au/companies/aya/) [PEB Pacific Edge $0.275 21 Dec 2026 +5.77%](https://asxbiotech.com.au/companies/peb/) [EIQ Echo IQ $0.425 21 Dec 2026 +1.19%](https://asxbiotech.com.au/companies/eiq/) [RAC Racura Oncology $1.46 21 Dec 2026 +4.29%](https://asxbiotech.com.au/companies/rac/) [CUV Clinuvel $5.52 21 Dec 2026 +4.55%](https://asxbiotech.com.au/companies/cuv/) [TTX Tetratherix $4.90 21 Dec 2026 +2.94%](https://asxbiotech.com.au/companies/ttx/) [SPL Starpharma Holdings $0.470 21 Dec 2026 -1.05%](https://asxbiotech.com.au/companies/spl/) [OCC Orthocell $0.720 21 Dec 2026 -4.64%](https://asxbiotech.com.au/companies/occ/) [VFY Vitrafy Life Sciences $2.55 21 Dec 2026 -1.54%](https://asxbiotech.com.au/companies/vfy/) [BLS BLS Pharmaceuticals $0.795 21 Dec 2026 -7.56%](https://asxbiotech.com.au/companies/bls/) [ARX Aroa Biosurgery $0.520 21 Dec 2026 +2.97%](https://asxbiotech.com.au/companies/arx/) [ALC Alcidion Group $1.17 21 Dec 2026 -1.27%](https://asxbiotech.com.au/companies/alc/) [EBR EBR Systems $0.175 21 Dec 2026 +6.06%](https://asxbiotech.com.au/companies/ebr/) [EMV EMVision Medical Devices $1.44 21 Dec 2026 +5.49%](https://asxbiotech.com.au/companies/emv/) [NYR Nyrada $0.480 21 Dec 2026 -5.88%](https://asxbiotech.com.au/companies/nyr/) [OIL Optiscan Imaging $0.110 21 Dec 2026 -4.35%](https://asxbiotech.com.au/companies/oil/) [DXB Dimerix $0.185 21 Dec 2026 -2.63%](https://asxbiotech.com.au/companies/dxb/) [RCE Recce Pharmaceuticals $0.340 21 Dec 2026 +4.62%](https://asxbiotech.com.au/companies/rce/) [ILA Island Pharmaceuticals $0.280 21 Dec 2026 +7.69%](https://asxbiotech.com.au/companies/ila/) [BB1 BlinkLab $0.500 21 Dec 2026 +2.04%](https://asxbiotech.com.au/companies/bb1/) [ID1 Identifai Genetics $0.415 21 Dec 2026 +1.22%](https://asxbiotech.com.au/companies/id1/) [SOM SomnoMed $0.335 21 Dec 2026 -6.29%](https://asxbiotech.com.au/companies/som/) [LDX Lumos Diagnostics $0.065 21 Dec 2026 -2.99%](https://asxbiotech.com.au/companies/ldx/) [EPI Epiminder $0.285 21 Dec 2026 -1.72%](https://asxbiotech.com.au/companies/epi/) [CTE Cryosite $1.23 18 Dec 2026 +0.00%](https://asxbiotech.com.au/companies/cte/) [ALA Arovella Therapeutics $0.049 21 Dec 2026 +4.26%](https://asxbiotech.com.au/companies/ala/) [M7T Mach7 Technologies $0.250 21 Dec 2026 -1.96%](https://asxbiotech.com.au/companies/m7t/) [LTP LTR Pharma $0.310 21 Dec 2026 -1.59%](https://asxbiotech.com.au/companies/ltp/) [CYC Cyclopharm $0.430 21 Dec 2026 +7.50%](https://asxbiotech.com.au/companies/cyc/) [MVP Medical Developments International $0.420 21 Dec 2026 +2.44%](https://asxbiotech.com.au/companies/mvp/) [NUZ Neurizon Therapeutics $0.053 21 Dec 2026 -10.17%](https://asxbiotech.com.au/companies/nuz/) [SLD Saluda Medical $0.180 21 Dec 2026 -2.70%](https://asxbiotech.com.au/companies/sld/) [ATX Amplia Therapeutics $0.084 21 Dec 2026 -2.33%](https://asxbiotech.com.au/companies/atx/) [EYE Nova Eye Medical $0.150 21 Dec 2026 -3.23%](https://asxbiotech.com.au/companies/eye/) [ACW Actinogen Medical $0.011 21 Dec 2026 +10.00%](https://asxbiotech.com.au/companies/acw/) [CMP Compumedics $0.205 21 Dec 2026 -2.38%](https://asxbiotech.com.au/companies/cmp/) [TRJ Trajan Group Holdings $0.265 21 Dec 2026 -1.85%](https://asxbiotech.com.au/companies/trj/) [ATH Alterity Therapeutics $0.175 21 Dec 2026 -7.89%](https://asxbiotech.com.au/companies/ath/) [RHT Resonance Health $0.071 21 Dec 2026 +0.00%](https://asxbiotech.com.au/companies/rht/) [HMD HeraMED $0.033 21 Dec 2026 -5.71%](https://asxbiotech.com.au/companies/hmd/) [IMM Immutep $0.020 21 Dec 2026 -4.76%](https://asxbiotech.com.au/companies/imm/) [BOT Botanix Pharmaceuticals $0.010 21 Dec 2026 +11.11%](https://asxbiotech.com.au/companies/bot/) [MSX Miro Sciences $0.042 21 Dec 2026 +0.00%](https://asxbiotech.com.au/companies/msx/) [NC6 Nanollose $0.048 21 Dec 2026 -4.00%](https://asxbiotech.com.au/companies/nc6/) [IMC Immuron $0.050 18 Dec 2026 -9.09%](https://asxbiotech.com.au/companies/imc/) [NOX Noxopharm $0.034 21 Dec 2026 +0.00%](https://asxbiotech.com.au/companies/nox/) [PTX Prescient Therapeutics $0.013 21 Dec 2026 +0.00%](https://asxbiotech.com.au/companies/ptx/) [CVB CurveBeam AI $0.015 18 Dec 2026 +0.00%](https://asxbiotech.com.au/companies/cvb/) [TD1 TALi Digital $0.067 21 Dec 2026 +0.00%](https://asxbiotech.com.au/companies/td1/) [FRE Firebrick Pharma $0.027 21 Dec 2026 -3.57%](https://asxbiotech.com.au/companies/fre/) [ZLD Zelira Therapeutics $0.500 18 Dec 2026 +0.00%](https://asxbiotech.com.au/companies/zld/)
 
 ---
 
@@ -52255,6 +52275,7 @@ Canonical source: https://asxbiotech.com.au/news/
 
 [ALA](https://asxbiotech.com.au/companies/ala/) 21 Dec 2026
 [Armoured ALA-105 Reduces Pancreatic Tumours in Mice PDF](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782bwc55wy2l9.pdf)
+Arovella reported tumour shrinkage after a single dose of ALA-105 in a mouse model of pancreatic cancer. These are preclinical results.
 
 [AVE](https://asxbiotech.com.au/companies/ave/) 21 Dec 2026
 [Avecho Closes $5.5m Capital Raise to Accelerate Ph III Trial ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181048)
@@ -52265,8 +52286,30 @@ Canonical source: https://asxbiotech.com.au/news/
 [CAN](https://asxbiotech.com.au/companies/can/) 21 Dec 2026
 [Cann raises up to $250k via Convertible Notes ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181070)
 
+[CU6](https://asxbiotech.com.au/companies/cu6/) 21 Dec 2026
+[Clarity in-licenses a chelator technology for alpha-emitters PDF](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782k7gptrvsw6.pdf)
+Clarity secured an exclusive worldwide licence from UniQuest for a chelator for alpha-emitting radionuclides.
+
 [ENP](https://asxbiotech.com.au/companies/enp/) 21 Dec 2026
 [R&D Loan Extended and A$1.1 Million Drawdown Received ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181047)
+
+[MYX](https://asxbiotech.com.au/companies/myx/) 21 Dec 2026
+[ASIC registration of Mayne Pharma scheme booklet ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181428)
+
+[MYX](https://asxbiotech.com.au/companies/myx/) 21 Dec 2026
+[Court approves convening of scheme meeting PDF](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782txjh11401b.pdf)
+The NSW Supreme Court authorised Mayne Pharma to convene a shareholder vote on the proposed Gedeon Richter acquisition on 3 February 2027.
+
+[PAR](https://asxbiotech.com.au/companies/par/) 21 Dec 2026
+[Deed of Company Arrangement Executed ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181439)
+
+[PME](https://asxbiotech.com.au/companies/pme/) 21 Dec 2026
+[PME signs A$288M, 7-year contract with Advocate Health PDF](https://announcements.asx.com.au/asxpdf/20261221/pdf/07823bfnw6y328.pdf)
+Pro Medicus signed a seven-year A$288 million agreement with Advocate Health for Visage 7 Viewer and Open Archive.
+
+[RAC](https://asxbiotech.com.au/companies/rac/) 21 Dec 2026
+[Korean Sites Drives RC220 CPACS Trial Progress PDF](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782cp2bfyxnlv.pdf)
+Two South Korean participants completed the first combination cycle in the RC220 study. A participant in Hong Kong withdrew during the doxorubicin lead-in.
 
 [COH](https://asxbiotech.com.au/companies/coh/) 18 Dec 2026
 [Anthony Bishop to succeed Dig Howitt as CEO & President PDF](https://announcements.asx.com.au/asxpdf/20261218/pdf/077zqrm75lxmkl.pdf)
@@ -52434,27 +52477,6 @@ Immutep's final TACTI-003 data in PD-L1 negative head and neck cancer show media
 [MEM](https://asxbiotech.com.au/companies/mem/) 9 Dec 2026
 [44 IVF Clinics Buying or Evaluating Felix as Sales Grow ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176786)
 
-[NOX](https://asxbiotech.com.au/companies/nox/) 9 Dec 2026
-[Ethics approval secured for SOF-SKN extension study PDF](https://announcements.asx.com.au/asxpdf/20261209/pdf/077mz257h7dpx9.pdf)
-Noxopharm received St Vincent's Hospital ethics approval for its SOF-SKN extension study in up to 15 cutaneous lupus patients, with first dosing targeted for Q1 CY27 after governance approval.
-
-[PME](https://asxbiotech.com.au/companies/pme/) 9 Dec 2026
-[PME signs 5-year A$83M Open Archive deal with Sutter Health PDF](https://announcements.asx.com.au/asxpdf/20261209/pdf/077n8phrz5kvml.pdf)
-Pro Medicus signed a 5-year, A$83M Visage 7 Open Archive contract with Sutter Health, moving its on-premise implementation to the cloud on a transaction-based licence.
-
-[COV](https://asxbiotech.com.au/companies/cov/) 8 Dec 2026
-[CLEO Receives $3.03 Million FY2026 R&D Tax Incentive Refund ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176182)
-
-[OSL](https://asxbiotech.com.au/companies/osl/) 8 Dec 2026
-[FDA approves OncoSil post approval study in the US ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176237)
-
-[1AI](https://asxbiotech.com.au/companies/1ai/) 7 Dec 2026
-[Algorae launches GapWatch ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03175568)
-
-[PEB](https://asxbiotech.com.au/companies/peb/) 7 Dec 2026
-[Pacific Edge to Join the S&P/NZX 50 Index PDF](https://announcements.asx.com.au/asxpdf/20261207/pdf/077jcnbp7gcf69.pdf)
-Pacific Edge will join the S&P/NZX 50 index effective before the open on 21 December 2026, replacing KMD Brands, per S&P Dow Jones Indices on 4 December 2026.
-
 ---
 
 # Arovella Therapeutics achieves tumour regression in pancreatic cancer model with ALA-105
@@ -52472,8 +52494,6 @@ AI-assisted · Source checked · Filing 21 December 2026
 Arovella Therapeutics has announced that a single dose of its IL-12-TM-armoured CAR-iNKT cell therapy, ALA-105 , has resulted in substantial regression of established pancreatic tumours in a preclinical study [2026-12-21 p. 1](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782bwc55wy2l9.pdf#page=1)
 
 ### ALA share price and disclosures
-
-[2026-12-21 · Arovella Therapeutics achieves tumour regression in pancreatic cancer model with ALA-105](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782bwc55wy2l9.pdf#page=1) · No matching trading session in this chart.
 
 Select a marker or disclosure for the source. Moves compare consecutive traded closes
 and reflect all news that day. The ASX 200, where available, starts at the same price.

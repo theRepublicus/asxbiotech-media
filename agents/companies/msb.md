@@ -6,19 +6,19 @@ Canonical source: https://asxbiotech.com.au/companies/msb/
 
 ASX · MSB / Cell therapy
 
-A$1.73 +3.28% Close · 18 Dec 2026
+A$1.78 +2.89% Close · 21 Dec 2026
 
 Market cap
 
-A$2,251.20m
+A$2,316.30m
 
 Volume
 
-3,781,774
+2,286,293
 
 Day range
 
-$1.69 – $1.76
+$1.73 – $1.79
 
 52-week range
 
@@ -38,11 +38,11 @@ Sells Ryoncil, a donor stem-cell therapy for US children with transplant complic
 
 Previous close
 
-A$1.68
+A$1.73
 
 Open
 
-A$1.71
+A$1.74
 
 Shares on issue
 

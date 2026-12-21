@@ -6,19 +6,19 @@ Canonical source: https://asxbiotech.com.au/companies/shl/
 
 ASX · SHL / Pathology
 
-A$22.81 +0.44% Close · 18 Dec 2026
+A$22.82 +0.04% Close · 21 Dec 2026
 
 Market cap
 
-A$11,273.60m
+A$11,278.50m
 
 Volume
 
-3,765,633
+1,192,117
 
 Day range
 
-$22.65 – $22.88
+$22.76 – $22.98
 
 52-week range
 
@@ -38,11 +38,11 @@ Runs pathology labs in nine countries and radiology clinics in Australia for doc
 
 Previous close
 
-A$22.71
+A$22.81
 
 Open
 
-A$22.78
+A$22.95
 
 Shares on issue
 

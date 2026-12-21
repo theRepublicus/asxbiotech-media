@@ -6,15 +6,15 @@ Canonical source: https://asxbiotech.com.au/companies/bot/
 
 ASX · BOT / Dermatology
 
-A$0.0090 +0.00% Close · 18 Dec 2026
+A$0.010 +11.11% Close · 21 Dec 2026
 
 Market cap
 
-A$24.90m
+A$27.60m
 
 Volume
 
-1,245,383
+1,320,349
 
 Day range
 
@@ -42,7 +42,7 @@ A$0.0090
 
 Open
 
-A$0.010
+A$0.0090
 
 Shares on issue
 

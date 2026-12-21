@@ -6,11 +6,23 @@ Canonical source: https://asxbiotech.com.au/companies/pme/
 
 ASX · PME / Health IT
 
-A$249.26 +11.33% Close · 18 Dec 2026
+A$281.67 +13.00% Close · 21 Dec 2026
 
 Market cap
 
-A$26,040.20m
+A$29,426.10m
+
+Volume
+
+1,781,301
+
+Day range
+
+$261.72 – $281.69
+
+52-week range
+
+$107.75 – $281.69
 
 [Filings](https://asxbiotech.com.au/companies/pme/#announcements) [Catalysts](https://asxbiotech.com.au/companies/pme/#catalysts) [Financials](https://asxbiotech.com.au/companies/pme/#financials) [Dilution](https://asxbiotech.com.au/companies/pme/#ownership) [Company](https://asxbiotech.com.au/companies/pme/#company)
 
@@ -24,6 +36,14 @@ A$26,040.20m
 
 Sells cloud radiology imaging software to US hospital groups under 5 to 10 year contracts that pay per scan
 
+Previous close
+
+A$249.26
+
+Open
+
+A$261.72
+
 Shares on issue
 
 104.47m
@@ -31,6 +51,8 @@ Shares on issue
 ### Announcements
 
 [All filings](https://www.asx.com.au/markets/company/pme)
+
+21 Dec 2026 [PME signs A$288M, 7-year contract with Advocate Health](https://announcements.asx.com.au/asxpdf/20261221/pdf/07823bfnw6y328.pdf)
 
 17 Dec 2026 [PME signs A$185M 10-year contract with Northwell Health](https://announcements.asx.com.au/asxpdf/20261217/pdf/077y8c8hhrkx60.pdf)
 
@@ -40,9 +62,9 @@ Shares on issue
 
 25 Nov 2026 [PME Receives FDA Clearance for Visage7 AI Mammography](https://announcements.asx.com.au/asxpdf/20261125/pdf/07717b4r741w06.pdf)
 
-20 Nov 2026 [PME signs 10-year deal, A$128M with NYC Health and Hospitals](https://announcements.asx.com.au/asxpdf/20261120/pdf/076tz5gz94wczz.pdf)
-
 Earlier announcements
+
+20 Nov 2026 [PME signs 10-year deal, A$128M with NYC Health and Hospitals](https://announcements.asx.com.au/asxpdf/20261120/pdf/076tz5gz94wczz.pdf)
 
 21 Oct 2026 [PME signs A$43M, 7-year contract with Virtua Health](https://announcements.asx.com.au/asxpdf/20261021/pdf/075kqbn12gk07j.pdf)
 
@@ -55,8 +77,6 @@ Earlier announcements
 18 Aug 2026 [CEO Interview FY26 Results](https://announcements.asx.com.au/asxpdf/20260818/pdf/072w5zqx5nxbs5.pdf)
 
 18 Aug 2026 [PME Full Year Results](https://announcements.asx.com.au/asxpdf/20260818/pdf/072w56p5l1yyr7.pdf)
-
-18 Aug 2026 [Preliminary Final Report FY26 (Appendix 4E)](https://announcements.asx.com.au/asxpdf/20260818/pdf/072w54czkllkws.pdf)
 
 ### Upcoming catalysts
 

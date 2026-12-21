@@ -6,19 +6,19 @@ Canonical source: https://asxbiotech.com.au/companies/cu6/
 
 ASX · CU6 / Oncology
 
-A$1.99 +5.29% Close · 18 Dec 2026
+A$2.03 +2.01% Close · 21 Dec 2026
 
 Market cap
 
-A$742.40m
+A$757.40m
 
 Volume
 
-2,533,937
+2,226,972
 
 Day range
 
-$1.89 – $2.00
+$2.00 – $2.09
 
 52-week range
 
@@ -38,11 +38,11 @@ Australian developer of copper-based radioactive drugs to find and treat cancer;
 
 Previous close
 
-A$1.89
+A$1.99
 
 Open
 
-A$1.89
+A$2.00
 
 Shares on issue
 
@@ -52,6 +52,8 @@ Shares on issue
 
 [All filings](https://www.asx.com.au/markets/company/cu6)
 
+21 Dec 2026 [Clarity in-licenses a chelator technology for alpha-emitters](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782k7gptrvsw6.pdf)
+
 2 Dec 2026 [SECuRE trial update](https://announcements.asx.com.au/asxpdf/20261202/pdf/077cj88jlrklk0.pdf)
 
 25 Nov 2026 [Chair's Address to Shareholders](https://announcements.asx.com.au/asxpdf/20261125/pdf/0771610vtrnff0.pdf)
@@ -60,9 +62,9 @@ Shares on issue
 
 12 Nov 2026 [First FDA Breakthrough Therapy designation in PSMA PET](https://announcements.asx.com.au/asxpdf/20261112/pdf/076j7l21cb6syq.pdf)
 
-11 Nov 2026 [Trading Halt](https://announcements.asx.com.au/asxpdf/20261111/pdf/076gvd866jvpv6.pdf)
-
 Earlier announcements
+
+11 Nov 2026 [Trading Halt](https://announcements.asx.com.au/asxpdf/20261111/pdf/076gvd866jvpv6.pdf)
 
 11 Nov 2026 [Pause in Trading](https://announcements.asx.com.au/asxpdf/20261111/pdf/076gt3rw119rm5.pdf)
 
@@ -75,8 +77,6 @@ Earlier announcements
 27 Aug 2026 [Preliminary Final Report](https://announcements.asx.com.au/asxpdf/20260827/pdf/073bcngdky59k8.pdf)
 
 6 Aug 2026 [Bioshares Biotech Summit Presentation](https://announcements.asx.com.au/asxpdf/20260806/pdf/072h2kvyblks03.pdf)
-
-5 Aug 2026 [SECuRE update](https://announcements.asx.com.au/asxpdf/20260805/pdf/072frslrhh1b28.pdf)
 
 ### Upcoming catalysts
 

@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/ptx/
 
 ASX · PTX / Oncology
 
-A$0.013 +18.18% Close · 18 Dec 2026
+A$0.013 +0.00% Close · 21 Dec 2026
 
 Market cap
 
@@ -14,11 +14,11 @@ A$14.90m
 
 Volume
 
-3,803,938
+1,402,637
 
 Day range
 
-$0.011 – $0.014
+$0.013 – $0.015
 
 52-week range
 
@@ -38,11 +38,11 @@ Developing PTX-100 for relapsed skin T-cell lymphoma; first dose review found a 
 
 Previous close
 
-A$0.011
+A$0.013
 
 Open
 
-A$0.011
+A$0.014
 
 Shares on issue
 

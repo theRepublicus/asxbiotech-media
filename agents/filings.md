@@ -38,11 +38,47 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 21 Dec 2026 · Other
 
+[CU6](https://asxbiotech.com.au/companies/cu6/)
+
+### [Clarity in-licenses a chelator technology for alpha-emitters](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782k7gptrvsw6.pdf)
+
+21 Dec 2026 · Deal
+
 [ENP](https://asxbiotech.com.au/companies/enp/)
 
 ### [R&D Loan Extended and A$1.1 Million Drawdown Received](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181047)
 
 21 Dec 2026 · Other
+
+[MYX](https://asxbiotech.com.au/companies/myx/)
+
+### [ASIC registration of Mayne Pharma scheme booklet](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181428)
+
+21 Dec 2026 · Deal
+
+[MYX](https://asxbiotech.com.au/companies/myx/)
+
+### [Court approves convening of scheme meeting](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782txjh11401b.pdf)
+
+21 Dec 2026 · Deal
+
+[PAR](https://asxbiotech.com.au/companies/par/)
+
+### [Deed of Company Arrangement Executed](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181439)
+
+21 Dec 2026 · Other
+
+[PME](https://asxbiotech.com.au/companies/pme/)
+
+### [PME signs A$288M, 7-year contract with Advocate Health](https://announcements.asx.com.au/asxpdf/20261221/pdf/07823bfnw6y328.pdf)
+
+21 Dec 2026 · Other
+
+[RAC](https://asxbiotech.com.au/companies/rac/)
+
+### [Korean Sites Drives RC220 CPACS Trial Progress](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782cp2bfyxnlv.pdf)
+
+21 Dec 2026 · Clinical
 
 [COH](https://asxbiotech.com.au/companies/coh/)
 
@@ -2882,12 +2918,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 23 Sep 2026 · Other
 
-[PAR](https://asxbiotech.com.au/companies/par/)
-
-### [Phase 3 Interim Result Below Continuation Threshold](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03142814)
-
-23 Sep 2026 · Other
-
 [PTX](https://asxbiotech.com.au/companies/ptx/)
 
 ### [PTX Successfully Completes $6m Raise Via SPP and Placement](https://announcements.asx.com.au/asxpdf/20260923/pdf/074dw8pqfcflww.pdf)
@@ -4430,12 +4460,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 18 Aug 2026 · Results
 
-[PME](https://asxbiotech.com.au/companies/pme/)
-
-### [Preliminary Final Report FY26 (Appendix 4E)](https://announcements.asx.com.au/asxpdf/20260818/pdf/072w54czkllkws.pdf)
-
-18 Aug 2026 · Results
-
 [ACL](https://asxbiotech.com.au/companies/acl/)
 
 ### [FY26 financial results investor presentation](https://announcements.asx.com.au/asxpdf/20260817/pdf/072t65zr65ph87.pdf)
@@ -4657,12 +4681,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 ### [European ADHD Study Delivers Positive Results](https://announcements.asx.com.au/asxpdf/20260805/pdf/072fn74wkd9cqh.pdf)
 
 5 Aug 2026 · Results
-
-[CU6](https://asxbiotech.com.au/companies/cu6/)
-
-### [SECuRE update](https://announcements.asx.com.au/asxpdf/20260805/pdf/072frslrhh1b28.pdf)
-
-5 Aug 2026 · Other
 
 [NEU](https://asxbiotech.com.au/companies/neu/)
 
@@ -5684,12 +5702,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 3 Jul 2026 · Other
 
-[RAC](https://asxbiotech.com.au/companies/rac/)
-
-### [Bellberry Ethics Approval Activates New HARNESS Trial Sites](https://announcements.asx.com.au/asxpdf/20260703/pdf/071bb53sclhw0y.pdf)
-
-3 Jul 2026 · Regulatory
-
 [SNT](https://asxbiotech.com.au/companies/snt/)
 
 ### [Trading Halt](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03111315)
@@ -5936,12 +5948,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 5 Jun 2026 · Deal
 
-[MYX](https://asxbiotech.com.au/companies/myx/)
-
-### [Mayne Pharma receives $14.4m for legal costs from Cosette](https://announcements.asx.com.au/asxpdf/20260605/pdf/070c2g1syrvtym.pdf)
-
-5 Jun 2026 · Other
-
 [BIT](https://asxbiotech.com.au/companies/bit/)
 
 ### [$525K R&D Rebate Received](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03101010)
@@ -6131,12 +6137,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 [AVE](https://asxbiotech.com.au/companies/ave/)
 
 ### [Receipt of Research & Development Tax Incentive](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03096632)
-
-22 May 2026 · Other
-
-[MYX](https://asxbiotech.com.au/companies/myx/)
-
-### [Court awards MYX $13.27m for legal costs from Cosette](https://announcements.asx.com.au/asxpdf/20260522/pdf/06zvvm192jpm9g.pdf)
 
 22 May 2026 · Other
 

@@ -6,19 +6,19 @@ Canonical source: https://asxbiotech.com.au/companies/rce/
 
 ASX · RCE / Infectious disease
 
-A$0.325 +0.00% Close · 18 Dec 2026
+A$0.340 +4.62% Close · 21 Dec 2026
 
 Market cap
 
-A$99.40m
+A$104.00m
 
 Volume
 
-59,884
+80,627
 
 Day range
 
-$0.325 – $0.340
+$0.330 – $0.350
 
 52-week range
 

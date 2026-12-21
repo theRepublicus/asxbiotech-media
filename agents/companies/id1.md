@@ -6,19 +6,19 @@ Canonical source: https://asxbiotech.com.au/companies/id1/
 
 ASX · ID1 / Diagnostics
 
-A$0.410 +0.00% Close · 18 Dec 2026
+A$0.415 +1.22% Close · 21 Dec 2026
 
 Market cap
 
-A$78.70m
+A$79.70m
 
 Volume
 
-13,250
+11,335
 
 Day range
 
-$0.410 – $0.410
+$0.415 – $0.415
 
 [Filings](https://asxbiotech.com.au/companies/id1/#announcements) [Catalysts](https://asxbiotech.com.au/companies/id1/#catalysts) [Financials](https://asxbiotech.com.au/companies/id1/#financials) [Dilution](https://asxbiotech.com.au/companies/id1/#ownership) [Company](https://asxbiotech.com.au/companies/id1/#company)
 
@@ -38,7 +38,7 @@ A$0.410
 
 Open
 
-A$0.410
+A$0.415
 
 Shares on issue
 

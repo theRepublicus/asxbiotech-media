@@ -6,15 +6,15 @@ Canonical source: https://asxbiotech.com.au/companies/ldx/
 
 ASX · LDX / Diagnostics
 
-A$0.067 +4.69% Close · 18 Dec 2026
+A$0.065 -2.99% Close · 21 Dec 2026
 
 Market cap
 
-A$66.20m
+A$64.20m
 
 Volume
 
-344,754
+346,426
 
 Day range
 
@@ -38,11 +38,11 @@ Makes FebriDx, a 10-minute fingerstick test that guides antibiotic decisions, so
 
 Previous close
 
-A$0.064
+A$0.067
 
 Open
 
-A$0.065
+A$0.067
 
 Shares on issue
 

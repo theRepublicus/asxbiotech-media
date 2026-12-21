@@ -6,19 +6,19 @@ Canonical source: https://asxbiotech.com.au/companies/m7t/
 
 ASX · M7T / Health IT
 
-A$0.255 -1.92% Close · 18 Dec 2026
+A$0.250 -1.96% Close · 21 Dec 2026
 
 Market cap
 
-A$59.90m
+A$58.80m
 
 Volume
 
-14,788
+102,012
 
 Day range
 
-$0.255 – $0.260
+$0.250 – $0.255
 
 52-week range
 
@@ -38,11 +38,11 @@ Sells medical imaging archive and viewer software to hospital systems, mostly on
 
 Previous close
 
-A$0.260
+A$0.255
 
 Open
 
-A$0.260
+A$0.255
 
 Shares on issue
 
