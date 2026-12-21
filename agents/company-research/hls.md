@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/hls/
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Healius · Helix data · Snapshot 21 December 2026
+Healius · Helix data · Snapshot 22 December 2026
 
 Start with proceeds actually received and deduct any debt repayment and transaction costs. Future earnings comparisons also need to exclude the contribution of the business sold.
 

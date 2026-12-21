@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/anr/
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-ANATARA LIFESCIENCES LTD · Helix data · Snapshot 21 December 2026
+ANATARA LIFESCIENCES LTD · Helix data · Snapshot 22 December 2026
 
 Check whether the demonstration batch meets specification and how long the material remains stable. Manufacturing progress alone gives no evidence of weight loss in patients.
 

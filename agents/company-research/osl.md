@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/osl/
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-ONCOSIL MEDICAL LTD · Helix data · Snapshot 21 December 2026
+ONCOSIL MEDICAL LTD · Helix data · Snapshot 22 December 2026
 
 Compare the number of sites open with patients actually treated. Site setup costs can precede enrolment, while follow-up obligations may continue well after recruitment ends.
 

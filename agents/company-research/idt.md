@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/idt/
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-IDT AUSTRALIA LIMITED · Helix data · Snapshot 21 December 2026
+IDT AUSTRALIA LIMITED · Helix data · Snapshot 22 December 2026
 
 Compare the mix of development contracts and commercial batches with the EBITDA target. A shift toward lower-margin work can raise revenue without a similar increase in earnings.
 

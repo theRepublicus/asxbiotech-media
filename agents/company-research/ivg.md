@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/ivg/
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-INVERT GRAPHITE LIMITED · Helix data · Snapshot 21 December 2026
+INVERT GRAPHITE LIMITED · Helix data · Snapshot 22 December 2026
 
 Look for ownership of the results, repeatable material specifications and customer qualification. The scheduled end of the research agreement alone does not establish demand for RapidGraphite.
 

@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/tools/
 
 ### Update schedule
 
-Site refreshes are scheduled every six hours. The latest data snapshot is dated 21 Dec 2026 .
+Site refreshes are scheduled every six hours. The latest data snapshot is dated 22 Dec 2026 .
 
 These are planned checks. Delays and reviews can leave older figures in place. Check each record’s date before using it.
 

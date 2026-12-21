@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/osl/
 
 ASX · OSL / Life sciences
 
-A$0.505 Last price · retrieved 21 Dec 2026
+A$0.505 Last price · retrieved 22 Dec 2026
 
 Market cap
 
@@ -170,7 +170,7 @@ OncoSil expected the German study to begin in the first half of 2027.
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261210/pdf/077pfl0z0xdj32.pdf)
 
-Directors · 21 Dec 2026
+Directors · 22 Dec 2026
 
 Dr Thomas George Duthy Non Exec. Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/OSL/about)
 

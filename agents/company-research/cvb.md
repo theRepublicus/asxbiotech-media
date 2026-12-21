@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/cvb/
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-CurveBeam AI · Helix data · Snapshot 21 December 2026
+CurveBeam AI · Helix data · Snapshot 22 December 2026
 
 Watch for the scope of any bone mineral density clearance and the number of sites adopting the feature. More scans per installed unit and sales of new units are distinct routes to growth.
 

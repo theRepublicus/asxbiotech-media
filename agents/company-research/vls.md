@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/vls/
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-VITA LIFE SCIENCES LIMITED · Helix data · Snapshot 21 December 2026
+VITA LIFE SCIENCES LIMITED · Helix data · Snapshot 22 December 2026
 
 Match the period and earnings definition in the outlook to the final accounts. Changes in distributor inventory can cause shipments to diverge from retail demand.
 

@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/occ/
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Orthocell · Helix data · Snapshot 21 December 2026
+Orthocell · Helix data · Snapshot 22 December 2026
 
 Keep SmrtWrap regulatory discussions separate from nerve wrap orders. The tendon product has its own pathway, while repeat Remplir purchases can already be tracked through commercial updates.
 

@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/ivx/
 
 ASX · IVX / Life sciences
 
-A$0.034 Last price · retrieved 21 Dec 2026
+A$0.034 Last price · retrieved 22 Dec 2026
 
 Market cap
 
@@ -163,7 +163,7 @@ Invion said Sangmyung would continue evaluating the program after the initial pr
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261130/pdf/0777krt7yz2bbr.pdf)
 
-Directors · 21 Dec 2026
+Directors · 22 Dec 2026
 
 Mr Thian Chew Chair, CEO [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/IVX/about)
 

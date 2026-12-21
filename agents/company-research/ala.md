@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/ala/
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Arovella Therapeutics · Helix data · Snapshot 21 December 2026
+Arovella Therapeutics · Helix data · Snapshot 22 December 2026
 
 Look for the safety review and the decision on dose escalation alongside the number of patients observed. An early response in a small group says little about how durable that response will be.
 

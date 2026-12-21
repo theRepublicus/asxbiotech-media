@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/oss/
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-OCEAN SCIENCES LTD · Helix data · Snapshot 21 December 2026
+OCEAN SCIENCES LTD · Helix data · Snapshot 22 December 2026
 
 Separate own harvest volumes from third-party trading and compare gross margins. Higher traded volume can lift reported sales without a similar gain in harvest productivity.
 

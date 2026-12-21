@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/spl/
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Starpharma Holdings · Helix data · Snapshot 21 December 2026
+Starpharma Holdings · Helix data · Snapshot 22 December 2026
 
 Check where the signal appears and how consistently it is observed. Imaging can inform distribution of the compound, while tumour response and durability require separate evidence.
 

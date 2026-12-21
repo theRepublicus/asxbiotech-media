@@ -141,7 +141,11 @@ Relative dilution equals 1 − opening shares outstanding ÷ closing shares outs
 
 Disclosures have their own reporting dates. A stake can change through trading, issuance or a change in relevant interests. Nominees may represent multiple investors.
 
-Reported stake changes (25)
+Reported stake changes (26)
+
+Pinnacle Investment Management Group Limited and controlled entities
+7.74% → 6.71% (-1.03 pp) · -7,411,954 shares
+17 Dec 2026 · [Form 604](https://announcements.asx.com.au/asxpdf/20261221/pdf/07833d56rpb011.pdf)
 
 Mitsubishi UFJ Financial Group, Inc.
 5.16% → 6.36% (+1.20 pp) · +8,739,442 shares

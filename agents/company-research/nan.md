@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/nan/
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Nanosonics · Helix data · Snapshot 21 December 2026
+Nanosonics · Helix data · Snapshot 22 December 2026
 
 Track initial CORIS placements separately from repeat consumable orders. The existing trophon base can mask the pace at which a new product builds a recurring revenue stream.
 

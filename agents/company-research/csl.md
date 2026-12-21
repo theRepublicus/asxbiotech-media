@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/csl/
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-CSL Limited · Helix data · Snapshot 21 December 2026
+CSL Limited · Helix data · Snapshot 22 December 2026
 
 Reconcile the annual result with operating cash generation before attributing a change to demand for immunoglobulins. Separate non-cash charges and inventory movements from the economics of plasma collection.
 

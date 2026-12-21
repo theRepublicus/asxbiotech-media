@@ -4,6 +4,13 @@
   "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20261221/pdf/07833d56rpb011.pdf",
+      "asxPathDate": "2026-12-21",
+      "citedBy": [
+        "https://asxbiotech.com.au/companies/hls/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20261210/pdf/077pz9k2p3jms4.pdf",
       "asxPathDate": "2026-12-10",
       "citedBy": [

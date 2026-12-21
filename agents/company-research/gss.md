@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/gss/
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-GENETIC SIGNATURES LIMITED · Helix data · Snapshot 21 December 2026
+GENETIC SIGNATURES LIMITED · Helix data · Snapshot 22 December 2026
 
 Compare recurring test kit revenue with the cost of supporting instruments and sales staff. The volume of tests per customer matters as much as the number of instruments placed.
 

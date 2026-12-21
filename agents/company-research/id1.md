@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/id1/
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Identifai Genetics · Helix data · Snapshot 21 December 2026
+Identifai Genetics · Helix data · Snapshot 22 December 2026
 
 Check the mix of affected and unaffected samples and how many produce an interpretable result. For rare inherited conditions, total sample count can conceal a small number of confirmed cases.
 

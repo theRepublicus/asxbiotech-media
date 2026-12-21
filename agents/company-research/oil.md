@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/oil/
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Optiscan Imaging · Helix data · Snapshot 21 December 2026
+Optiscan Imaging · Helix data · Snapshot 22 December 2026
 
 Check what use is authorised and whether sites pay for the device. Experience in a reference centre may inform training needs without demonstrating broader hospital demand.
 

@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/trp/
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-TISSUE REPAIR LTD · Helix data · Snapshot 21 December 2026
+TISSUE REPAIR LTD · Helix data · Snapshot 22 December 2026
 
 Check the product and indication named in the 510(k) filing against the Phase 3 program. Progress on a device submission does not automatically resolve the clinical study requirements.
 

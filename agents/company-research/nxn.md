@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/nxn/
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-NEXSEN LIMITED · Helix data · Snapshot 21 December 2026
+NEXSEN LIMITED · Helix data · Snapshot 22 December 2026
 
 Look for a filing receipt and the exact patient population covered. The intended screening use determines which validation results matter for a regulatory decision.
 

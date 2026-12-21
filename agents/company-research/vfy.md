@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/vfy/
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Vitrafy Life Sciences · Helix data · Snapshot 21 December 2026
+Vitrafy Life Sciences · Helix data · Snapshot 22 December 2026
 
 Separate the device listing from installed freezers and paying LifeChain users. Hardware placements and continuing software fees should be measured independently.
 
