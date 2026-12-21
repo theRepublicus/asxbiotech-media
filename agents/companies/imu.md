@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/imu/
 
 ASX · IMU / Life sciences
 
-A$0.029 Last price · retrieved 21 Dec 2026
+A$0.026 Last price · retrieved 21 Dec 2026
 
 Market cap
 
@@ -14,7 +14,7 @@ A$16.30m
 
 Volume
 
-0
+5,861,594
 
 52-week range
 

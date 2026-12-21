@@ -14,8 +14,8 @@ Canonical source: https://asxbiotech.com.au/
 [AVE](https://asxbiotech.com.au/companies/ave/) 21 Dec 2026
 [Avecho Closes $5.5m Capital Raise to Accelerate Ph III Trial ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181048)
 
-[CAN](https://asxbiotech.com.au/companies/can/) 21 Dec 2026
-[Cann raises up to $250k via Convertible Notes ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181070)
+[BIT](https://asxbiotech.com.au/companies/bit/) 21 Dec 2026
+[Sedarex Milestone 2 Update ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181123)
 
 ### Close · 18 Dec 2026
 
@@ -32,9 +32,9 @@ Company Close Day 20 sessions
 Bank facility renewal or refinance
 [Source](https://announcements.asx.com.au/asxpdf/20260817/pdf/072t65zr65ph87.pdf)
 
-[ATH](https://asxbiotech.com.au/companies/ath/) By year-end 2026
-Phase 3 trial start-up activities under way
-[Source](https://announcements.asx.com.au/asxpdf/20261030/pdf/07618qz0t18b2g.pdf)
+[ATH](https://asxbiotech.com.au/companies/ath/) By the end of 2026
+Start-up work on the approval-enabling Phase 3
+[Source](https://announcements.asx.com.au/asxpdf/20261120/pdf/076vb0q8tbx3q1.pdf)
 
 [ATX](https://asxbiotech.com.au/companies/atx/) Late 2026
 First patient dosed in the Lilly olomorasib lung trial

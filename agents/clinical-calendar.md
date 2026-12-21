@@ -13,9 +13,9 @@ Five ASX scans are scheduled each weekday. Reviewed targets appear after publica
 
 [ATH](https://asxbiotech.com.au/companies/ath/)
 
-### [Phase 3 trial start-up activities under way](https://announcements.asx.com.au/asxpdf/20261030/pdf/07618qz0t18b2g.pdf)
+### [Start-up work on the approval-enabling Phase 3](https://announcements.asx.com.au/asxpdf/20261120/pdf/076vb0q8tbx3q1.pdf)
 
-By year-end 2026 · Company guidance
+By the end of 2026 · Company guidance
 
 [ATX](https://asxbiotech.com.au/companies/atx/)
 

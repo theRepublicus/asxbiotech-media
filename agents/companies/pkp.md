@@ -14,11 +14,11 @@ A$14.76m
 
 Volume
 
-0
+3,291,734
 
 52-week range
 
-$0.011 – $0.021
+$0.010 – $0.021
 
 [Filings](https://asxbiotech.com.au/companies/pkp/#announcements) [Watch](https://asxbiotech.com.au/companies/pkp/#catalysts) [Financials](https://asxbiotech.com.au/companies/pkp/#financials) [Dilution](https://asxbiotech.com.au/companies/pkp/#ownership) [Company](https://asxbiotech.com.au/companies/pkp/#company)
 

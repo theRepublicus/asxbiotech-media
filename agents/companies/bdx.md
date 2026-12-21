@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/bdx/
 
 ASX · BDX / Life sciences
 
-A$0.068 Last price · retrieved 21 Dec 2026
+A$0.065 Last price · retrieved 21 Dec 2026
 
 Market cap
 
@@ -14,7 +14,7 @@ A$25.16m
 
 Volume
 
-0
+475,119
 
 52-week range
 

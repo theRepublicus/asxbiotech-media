@@ -1,8 +1,8 @@
 /* Helix ASX Biotech design system (harrison.ai-style).
    Visual language: clinical white, deep navy type, electric-blue accent, periwinkle "pixel" squares,
-   uppercase micro-labels and a tight grotesk display face. Follow the device until the reader selects a theme.
+   uppercase micro-labels and a tight grotesk display face.
    Fonts: --display and --font are tokens so a licensed brand face can replace Inter Tight / Inter later. */
-:root, [data-theme='light'] {
+:root {
   --bg: #FFFFFF; --card: #FFFFFF; --soft: #F4F6FB; --hov: #EEF2FA; --line: #E2E7F2; --line2: #CBD4E6;
   --ink: #071D49; --ink2: #23386A; --mut: #5B6B8F;
   --acc: #1A5CFF; --accink: #FFFFFF; --accsoft: #E9EFFF; --px: #8EA4E6; --navy: #071D49;
@@ -11,7 +11,7 @@
   --r: 6px; --rb: 4px;
   --font: 'Inter Variable', Inter, system-ui, -apple-system, 'Segoe UI', sans-serif;
   --display: 'Inter Tight Variable', 'Inter Variable', Inter, system-ui, sans-serif;
-  color-scheme: light;
+  color-scheme: only light;
 }
 @font-face{font-family:'Inter Variable';font-weight:100 900;font-display:swap;src:url(inter.woff2)}
 @font-face{font-family:'Inter Tight Variable';font-weight:100 900;font-display:swap;src:url(inter-tight.woff2)}
@@ -589,47 +589,19 @@ header.expanded-nav {position:static}
   .reading h1 {text-wrap:pretty}
 }
 
-/* The uploaded marks are transparent. Keep the same layout in both themes. */
+/* Masthead and chart signatures */
 .top .wordmark {width:148px;flex:none}
 .wordmark img,.chart-signature img {display:block;width:100%;height:auto}
 .chart-credit {display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
 .chart-signature {display:block;width:86px;opacity:.76;margin-left:auto;pointer-events:none}
 .basket-top .chart-signature {margin-top:10px}
-#theme-toggle {
-  color:var(--ink);width:44px;height:44px;flex:none;border-radius:50%;padding:12px;
-  border:0;background:transparent;cursor:pointer
-}
-#theme-toggle:hover {background:var(--hov);color:var(--acc)}
-#theme-reset {font:inherit}
-#theme-toggle[hidden],#theme-reset[hidden],.wordmark .dark-mark,.chart-signature .dark-mark,#theme-toggle .dark-mark {display:none}
 @media(max-width:1160px){.top{column-gap:16px}}
-@media(max-width:900px){.top{grid-template-columns:1fr auto auto auto}}
 @media(max-width:580px){.top{column-gap:6px}.top .wordmark{width:min(38vw,145px)}}
 @media(max-width:370px){.top .watch span{display:none}.top .watch{font-size:22px}}
 
-@media screen {
-  :root[data-theme="dark"] {
-    color-scheme:dark;
-    --bg:#0b1220;--card:#111d30;--soft:#19283e;--hov:#203450;
-    --line:#2b3d56;--line2:#4a6080;--ink:#edf3ff;--ink2:#d0dff5;--mut:#a6b9d4;
-    --acc:#8eb8ff;--accink:#071d49;--accsoft:#20385b;--px:#9ab9f2;
-    --topbg:var(--card);--topink:var(--ink);--topmut:var(--mut);
-    --pos:#54e4b2;--neg:#ff909e;--amb:#ffc173
-  }
-  [data-theme="dark"] :is(.wordmark,.chart-signature,#theme-toggle) .light-mark {display:none}
-  [data-theme="dark"] :is(.wordmark,.chart-signature) .dark-mark {display:block}
-  [data-theme="dark"] #theme-toggle .dark-mark {display:inline}
-  [data-theme="dark"] :is(.tape small,.band p,.rw-stats,.cash label,.cash button) {color:var(--ink2)}
-  [data-theme="dark"] :is(.btn,#start-watch .btn,.horizons button[aria-pressed=true]) {color:var(--accink)}
-  [data-theme="dark"] .btn:hover {color:white}
-  [data-theme="dark"] .symbol:not(.dark) {background:white;padding:2px}
-  [data-theme="dark"] .symbol.dark {background:#071d49}
-  [data-theme="dark"] :is(input,select,textarea,dialog) {background:var(--soft);color:var(--ink)}
-  [data-theme="dark"] input::placeholder {color:var(--mut)}
-}
 @media print {
   header {position:static!important}
-  .top nav,.top .search,.top .watch,#theme-toggle,#theme-reset,.analytics-choice {display:none}
+  .top nav,.top .search,.top .watch,.analytics-choice {display:none}
   .basket-top,#chart {break-inside:avoid}
 }
 

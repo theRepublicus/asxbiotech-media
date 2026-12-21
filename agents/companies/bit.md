@@ -14,7 +14,7 @@ A$5.57m
 
 Volume
 
-0
+15,361
 
 52-week range
 
@@ -48,6 +48,8 @@ Price source
 
 [All filings](https://www.asx.com.au/markets/company/bit)
 
+21 Dec 2026 [Sedarex Milestone 2 Update](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181123)
+
 9 Nov 2026 [Executive Director CEO Commences - Appendix 3X](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03163526)
 
 28 Oct 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261028/pdf/075wrxljswpl8s.pdf)
@@ -56,9 +58,9 @@ Price source
 
 14 Sep 2026 [Resignation of Managing Director and Appendix 3Z](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03139151)
 
-27 Aug 2026 [Full Year Statutory Accounts and Appendix 4E](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03131455)
-
 Earlier announcements
+
+27 Aug 2026 [Full Year Statutory Accounts and Appendix 4E](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03131455)
 
 21 Jul 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260721/pdf/071x2g8jgk6n20.pdf)
 
@@ -71,8 +73,6 @@ Earlier announcements
 18 Mar 2026 [Hepatitis B Virus Program Update](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03073358)
 
 26 Feb 2026 [Half Yearly Report and Accounts](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03065839)
-
-30 Jan 2026 [Successful Issue of the Entitlement Offer Shortfall](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03054782)
 
 ### What to watch
 

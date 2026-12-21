@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/can/
 
 ASX · CAN / Life sciences
 
-A$0.0040 Last price · retrieved 21 Dec 2026
+A$0.0050 Last price · retrieved 21 Dec 2026
 
 Market cap
 
@@ -14,7 +14,7 @@ A$6.64m
 
 Volume
 
-0
+2,065,914
 
 52-week range
 

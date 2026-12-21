@@ -14,7 +14,7 @@ Volume
 
 52-week range
 
-$0.0030 – $0.400
+$0.0030 – $0.300
 
 [Filings](https://asxbiotech.com.au/companies/chm/#announcements) [Watch](https://asxbiotech.com.au/companies/chm/#catalysts) [Financials](https://asxbiotech.com.au/companies/chm/#financials) [Dilution](https://asxbiotech.com.au/companies/chm/#ownership) [Company](https://asxbiotech.com.au/companies/chm/#company)
 

@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/cov/
 
 ASX · COV / Life sciences
 
-A$0.245 Last price · retrieved 21 Dec 2026
+A$0.230 Last price · retrieved 21 Dec 2026
 
 Market cap
 
@@ -14,7 +14,7 @@ A$34.88m
 
 Volume
 
-0
+58,961
 
 52-week range
 

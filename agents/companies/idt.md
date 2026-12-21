@@ -14,11 +14,11 @@ A$20.20m
 
 Volume
 
-0
+68,110
 
 52-week range
 
-$0.030 – $0.057
+$0.030 – $0.055
 
 [Filings](https://asxbiotech.com.au/companies/idt/#announcements) [Watch](https://asxbiotech.com.au/companies/idt/#catalysts) [Financials](https://asxbiotech.com.au/companies/idt/#financials) [Dilution](https://asxbiotech.com.au/companies/idt/#ownership) [Company](https://asxbiotech.com.au/companies/idt/#company)
 

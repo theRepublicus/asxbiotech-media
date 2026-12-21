@@ -82,7 +82,7 @@ Earlier announcements
 
 [Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
-By year-end 2026 · Company guidance [Phase 3 trial start-up activities under way](https://announcements.asx.com.au/asxpdf/20261030/pdf/07618qz0t18b2g.pdf)
+By the end of 2026 · Company guidance [Start-up work on the approval-enabling Phase 3](https://announcements.asx.com.au/asxpdf/20261120/pdf/076vb0q8tbx3q1.pdf)
 
 ### Cash position
 

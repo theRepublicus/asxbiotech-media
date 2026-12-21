@@ -22,8 +22,8 @@ Canonical source: https://asxbiotech.com.au/
 [AVE](https://asxbiotech.com.au/companies/ave/) 21 Dec 2026
 [Avecho Closes $5.5m Capital Raise to Accelerate Ph III Trial ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181048)
 
-[CAN](https://asxbiotech.com.au/companies/can/) 21 Dec 2026
-[Cann raises up to $250k via Convertible Notes ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181070)
+[BIT](https://asxbiotech.com.au/companies/bit/) 21 Dec 2026
+[Sedarex Milestone 2 Update ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181123)
 
 ### Close · 18 Dec 2026
 
@@ -40,9 +40,9 @@ Company Close Day 20 sessions
 Bank facility renewal or refinance
 [Source](https://announcements.asx.com.au/asxpdf/20260817/pdf/072t65zr65ph87.pdf)
 
-[ATH](https://asxbiotech.com.au/companies/ath/) By year-end 2026
-Phase 3 trial start-up activities under way
-[Source](https://announcements.asx.com.au/asxpdf/20261030/pdf/07618qz0t18b2g.pdf)
+[ATH](https://asxbiotech.com.au/companies/ath/) By the end of 2026
+Start-up work on the approval-enabling Phase 3
+[Source](https://announcements.asx.com.au/asxpdf/20261120/pdf/076vb0q8tbx3q1.pdf)
 
 [ATX](https://asxbiotech.com.au/companies/atx/) Late 2026
 First patient dosed in the Lilly olomorasib lung trial
@@ -3764,9 +3764,9 @@ As of 21 Dec 2026 · Historical cash scenarios. The ranked comparison uses recon
 
 45 of 118 in quarterly comparison
 
-10 under 12 months, unflagged
+9 under 12 months, unflagged
 
-27 for review
+28 for review
 
 Methodology and review flags
 
@@ -3916,7 +3916,7 @@ Appendix 4C filed 30 Oct 2026 · Available funding $4.329m · [Model spending ch
 Disclosures to check
 18 Dec 2026 · [Voluntary Administration Update](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03180638)
 
-[OSS](https://asxbiotech.com.au/companies/oss/#funds) OCEAN SCIENCES LTD
+[OSS](https://asxbiotech.com.au/companies/oss/#funds) OCEAN SCIENCES LTD Check later filings
 
 $0.072m
 
@@ -3937,6 +3937,10 @@ Appendix 4C filed 30 Oct 2026 · Available funding $0.072m · [Model spending ch
 [30 Sep 2026](https://announcements.asx.com.au/asxpdf/20261030/pdf/076236lmvgmcf0.pdf) · Cash $0.072m · Outflow $0.177m
 
 [30 Jun 2026](https://announcements.asx.com.au/asxpdf/20260731/pdf/072984lflhs7vg.pdf) · Cash $0.253m · Outflow $0.468m
+Disclosures to check
+4 Nov 2026 · [Ocean Sciences secures commitments for $700,000 Placement](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03161914)
+
+2 Nov 2026 · [Trading Halt](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03160982)
 
 [IMU](https://asxbiotech.com.au/companies/imu/#funds) IMUGENE LIMITED
 
@@ -4917,9 +4921,9 @@ Five ASX scans are scheduled each weekday. Reviewed targets appear after publica
 
 [ATH](https://asxbiotech.com.au/companies/ath/)
 
-### [Phase 3 trial start-up activities under way](https://announcements.asx.com.au/asxpdf/20261030/pdf/07618qz0t18b2g.pdf)
+### [Start-up work on the approval-enabling Phase 3](https://announcements.asx.com.au/asxpdf/20261120/pdf/076vb0q8tbx3q1.pdf)
 
-By year-end 2026 · Company guidance
+By the end of 2026 · Company guidance
 
 [ATX](https://asxbiotech.com.au/companies/atx/)
 
@@ -6955,7 +6959,7 @@ A$8.03m
 
 Volume
 
-0
+730,000
 
 52-week range
 
@@ -7147,7 +7151,7 @@ A$21.29m
 
 Volume
 
-0
+214,950
 
 52-week range
 
@@ -8125,7 +8129,7 @@ A$6.16m
 
 Volume
 
-0
+1
 
 52-week range
 
@@ -8549,7 +8553,7 @@ Canonical source: https://asxbiotech.com.au/companies/ado/
 
 ASX · ADO / Life sciences
 
-A$0.015 Last price · retrieved 21 Dec 2026
+A$0.014 Last price · retrieved 21 Dec 2026
 
 Market cap
 
@@ -8557,7 +8561,7 @@ A$49.01m
 
 Volume
 
-0
+1,774,637
 
 52-week range
 
@@ -8997,7 +9001,7 @@ Canonical source: https://asxbiotech.com.au/companies/agn/
 
 ASX · AGN / Life sciences
 
-A$0.072 Last price · retrieved 21 Dec 2026
+A$0.070 Last price · retrieved 21 Dec 2026
 
 Market cap
 
@@ -9005,7 +9009,7 @@ A$9.25m
 
 Volume
 
-0
+102,728
 
 52-week range
 
@@ -9225,6 +9229,8 @@ Shares on issue
 
 [All filings](https://www.asx.com.au/markets/company/ala)
 
+21 Dec 2026 [Armoured ALA-105 Reduces Pancreatic Tumours in Mice](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782bwc55wy2l9.pdf)
+
 4 Nov 2026 [Arovella Appoints CEO](https://announcements.asx.com.au/asxpdf/20261104/pdf/0766rkn41ykq22.pdf)
 
 27 Oct 2026 [First Patient Dosed with ALA-101](https://announcements.asx.com.au/asxpdf/20261027/pdf/075tfx1xb20hvn.pdf)
@@ -9233,9 +9239,9 @@ Shares on issue
 
 22 Oct 2026 [Arovella receives R&D tax rebate of $4.03 million](https://announcements.asx.com.au/asxpdf/20261022/pdf/075mhflnpqphl6.pdf)
 
-7 Oct 2026 [Second Clinical Batch Released for Immediate Patient Use](https://announcements.asx.com.au/asxpdf/20261007/pdf/0750xj0jwhdb61.pdf)
-
 Earlier announcements
+
+7 Oct 2026 [Second Clinical Batch Released for Immediate Patient Use](https://announcements.asx.com.au/asxpdf/20261007/pdf/0750xj0jwhdb61.pdf)
 
 1 Oct 2026 [The path to first patient dosing](https://announcements.asx.com.au/asxpdf/20261001/pdf/074tkrj7q4ydh9.pdf)
 
@@ -9248,8 +9254,6 @@ Earlier announcements
 7 May 2026 [Arovella Appoints Acting CEO](https://announcements.asx.com.au/asxpdf/20260507/pdf/06zbf7dtvbxttw.pdf)
 
 4 May 2026 [Board Refresh and CEO Resignation](https://announcements.asx.com.au/asxpdf/20260504/pdf/06z6dj7cbtnf57.pdf)
-
-28 Apr 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260428/pdf/06yyblzll6w4jr.pdf)
 
 ### Upcoming catalysts
 
@@ -9704,7 +9708,7 @@ A$5.96m
 
 Volume
 
-0
+85,000
 
 52-week range
 
@@ -10697,7 +10701,7 @@ Earlier announcements
 
 [Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
-By year-end 2026 · Company guidance [Phase 3 trial start-up activities under way](https://announcements.asx.com.au/asxpdf/20261030/pdf/07618qz0t18b2g.pdf)
+By the end of 2026 · Company guidance [Start-up work on the approval-enabling Phase 3](https://announcements.asx.com.au/asxpdf/20261120/pdf/076vb0q8tbx3q1.pdf)
 
 ### Cash position
 
@@ -11456,7 +11460,7 @@ Canonical source: https://asxbiotech.com.au/companies/ave/
 
 ASX · AVE / Life sciences
 
-A$0.0070 Last price · retrieved 21 Dec 2026
+A$0.0080 Last price · retrieved 21 Dec 2026
 
 Market cap
 
@@ -11464,7 +11468,7 @@ A$27.05m
 
 Volume
 
-0
+6,962,768
 
 52-week range
 
@@ -12660,7 +12664,7 @@ Canonical source: https://asxbiotech.com.au/companies/bdx/
 
 ASX · BDX / Life sciences
 
-A$0.068 Last price · retrieved 21 Dec 2026
+A$0.065 Last price · retrieved 21 Dec 2026
 
 Market cap
 
@@ -12668,7 +12672,7 @@ A$25.16m
 
 Volume
 
-0
+475,119
 
 52-week range
 
@@ -12860,7 +12864,7 @@ A$5.57m
 
 Volume
 
-0
+15,361
 
 52-week range
 
@@ -12894,6 +12898,8 @@ Price source
 
 [All filings](https://www.asx.com.au/markets/company/bit)
 
+21 Dec 2026 [Sedarex Milestone 2 Update](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181123)
+
 9 Nov 2026 [Executive Director CEO Commences - Appendix 3X](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03163526)
 
 28 Oct 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261028/pdf/075wrxljswpl8s.pdf)
@@ -12902,9 +12908,9 @@ Price source
 
 14 Sep 2026 [Resignation of Managing Director and Appendix 3Z](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03139151)
 
-27 Aug 2026 [Full Year Statutory Accounts and Appendix 4E](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03131455)
-
 Earlier announcements
+
+27 Aug 2026 [Full Year Statutory Accounts and Appendix 4E](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03131455)
 
 21 Jul 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260721/pdf/071x2g8jgk6n20.pdf)
 
@@ -12917,8 +12923,6 @@ Earlier announcements
 18 Mar 2026 [Hepatitis B Virus Program Update](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03073358)
 
 26 Feb 2026 [Half Yearly Report and Accounts](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03065839)
-
-30 Jan 2026 [Successful Issue of the Entitlement Offer Shortfall](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03054782)
 
 ### What to watch
 
@@ -13541,7 +13545,7 @@ Canonical source: https://asxbiotech.com.au/companies/can/
 
 ASX · CAN / Life sciences
 
-A$0.0040 Last price · retrieved 21 Dec 2026
+A$0.0050 Last price · retrieved 21 Dec 2026
 
 Market cap
 
@@ -13549,7 +13553,7 @@ A$6.64m
 
 Volume
 
-0
+2,065,914
 
 52-week range
 
@@ -13994,7 +13998,7 @@ Volume
 
 52-week range
 
-$0.0030 – $0.400
+$0.0030 – $0.300
 
 [Filings](https://asxbiotech.com.au/companies/chm/#announcements) [Watch](https://asxbiotech.com.au/companies/chm/#catalysts) [Financials](https://asxbiotech.com.au/companies/chm/#financials) [Dilution](https://asxbiotech.com.au/companies/chm/#ownership) [Company](https://asxbiotech.com.au/companies/chm/#company)
 
@@ -14919,7 +14923,7 @@ Canonical source: https://asxbiotech.com.au/companies/cov/
 
 ASX · COV / Life sciences
 
-A$0.245 Last price · retrieved 21 Dec 2026
+A$0.230 Last price · retrieved 21 Dec 2026
 
 Market cap
 
@@ -14927,7 +14931,7 @@ A$34.88m
 
 Volume
 
-0
+58,961
 
 52-week range
 
@@ -16831,7 +16835,7 @@ A$4.61m
 
 Volume
 
-0
+100,000
 
 52-week range
 
@@ -17015,7 +17019,7 @@ A$13.68m
 
 Volume
 
-0
+12,130
 
 52-week range
 
@@ -17999,7 +18003,7 @@ A$6.42m
 
 Volume
 
-0
+954,133
 
 52-week range
 
@@ -18681,7 +18685,7 @@ Canonical source: https://asxbiotech.com.au/companies/enp/
 
 ASX · ENP / Life sciences
 
-A$0.025 Last price · retrieved 21 Dec 2026
+A$0.026 Last price · retrieved 21 Dec 2026
 
 Market cap
 
@@ -18689,7 +18693,7 @@ A$40.86m
 
 Volume
 
-0
+175,005
 
 52-week range
 
@@ -20085,7 +20089,7 @@ A$11.81m
 
 Volume
 
-0
+571,458
 
 52-week range
 
@@ -21001,11 +21005,11 @@ A$20.20m
 
 Volume
 
-0
+68,110
 
 52-week range
 
-$0.030 – $0.057
+$0.030 – $0.055
 
 [Filings](https://asxbiotech.com.au/companies/idt/#announcements) [Watch](https://asxbiotech.com.au/companies/idt/#catalysts) [Financials](https://asxbiotech.com.au/companies/idt/#financials) [Dilution](https://asxbiotech.com.au/companies/idt/#ownership) [Company](https://asxbiotech.com.au/companies/idt/#company)
 
@@ -22732,7 +22736,7 @@ Canonical source: https://asxbiotech.com.au/companies/imu/
 
 ASX · IMU / Life sciences
 
-A$0.029 Last price · retrieved 21 Dec 2026
+A$0.026 Last price · retrieved 21 Dec 2026
 
 Market cap
 
@@ -22740,7 +22744,7 @@ A$16.30m
 
 Volume
 
-0
+5,861,594
 
 52-week range
 
@@ -23107,7 +23111,7 @@ Canonical source: https://asxbiotech.com.au/companies/ivx/
 
 ASX · IVX / Life sciences
 
-A$0.035 Last price · retrieved 21 Dec 2026
+A$0.034 Last price · retrieved 21 Dec 2026
 
 Market cap
 
@@ -23115,7 +23119,7 @@ A$3.96m
 
 Volume
 
-0
+317,452
 
 52-week range
 
@@ -23295,7 +23299,7 @@ A$6.91m
 
 Volume
 
-0
+1,250
 
 52-week range
 
@@ -23723,7 +23727,7 @@ Canonical source: https://asxbiotech.com.au/companies/lgp/
 
 ASX · LGP / Life sciences
 
-A$0.065 Last price · retrieved 21 Dec 2026
+A$0.064 Last price · retrieved 21 Dec 2026
 
 Market cap
 
@@ -23731,7 +23735,7 @@ A$53.82m
 
 Volume
 
-0
+100,014
 
 52-week range
 
@@ -24387,7 +24391,7 @@ A$12.38m
 
 Volume
 
-0
+250,896
 
 52-week range
 
@@ -27156,7 +27160,7 @@ A$2.78m
 
 Volume
 
-0
+4,073
 
 52-week range
 
@@ -28295,7 +28299,7 @@ Canonical source: https://asxbiotech.com.au/companies/osl/
 
 ASX · OSL / Life sciences
 
-A$0.515 Last price · retrieved 21 Dec 2026
+A$0.505 Last price · retrieved 21 Dec 2026
 
 Market cap
 
@@ -28303,7 +28307,7 @@ A$18.90m
 
 Volume
 
-0
+47,185
 
 52-week range
 
@@ -28480,7 +28484,7 @@ Canonical source: https://asxbiotech.com.au/companies/oss/
 
 ASX · OSS / Life sciences
 
-A$0.010 Last price · retrieved 21 Dec 2026
+A$0.0095 Last price · retrieved 21 Dec 2026
 
 Market cap
 
@@ -28488,11 +28492,11 @@ A$2.84m
 
 Volume
 
-0
+202,514
 
 52-week range
 
-$0.010 – $0.030
+$0.0090 – $0.030
 
 [Filings](https://asxbiotech.com.au/companies/oss/#announcements) [Watch](https://asxbiotech.com.au/companies/oss/#catalysts) [Financials](https://asxbiotech.com.au/companies/oss/#financials) [Dilution](https://asxbiotech.com.au/companies/oss/#ownership) [Company](https://asxbiotech.com.au/companies/oss/#company)
 
@@ -28522,6 +28526,20 @@ Price source
 
 [All filings](https://www.asx.com.au/markets/company/oss)
 
+4 Nov 2026 [Ocean Sciences secures commitments for $700,000 Placement](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03161914)
+
+2 Nov 2026 [Trading Halt](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03160982)
+
+30 Oct 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261030/pdf/076236lmvgmcf0.pdf)
+
+28 Oct 2026 [R&D PROGRAM TO TARGET RETIRED DATA CENTRE RECYCLING](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03158327)
+
+21 Oct 2026 [First commercial sale of Spinosum seaweed to China](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03155079)
+
+Earlier announcements
+
+20 Oct 2026 [Non-Binding MOU with Australia-Indonesia Centre](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03154501)
+
 31 Aug 2026 [Preliminary Final Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03133633)
 
 11 Aug 2026 [Notice of General Meeting, Proxy Form & Access Letter](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03124070)
@@ -28532,21 +28550,7 @@ Price source
 
 28 May 2026 [Strong seaweed trading results A$3.33M over first 12 months](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03098468)
 
-Earlier announcements
-
 7 May 2026 [Update to Quarterly Activities Report](https://announcements.asx.com.au/asxpdf/20260507/pdf/06zchbky25xnx7.pdf)
-
-7 May 2026 [Testing Agreement Executed for Project Giddy-Up](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03091535)
-
-6 May 2026 [Binding MoU to Progress Development of Makassar Coastal Site](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03090973)
-
-30 Apr 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260430/pdf/06z2kq52jdrpll.pdf)
-
-28 Apr 2026 [Trading Results Rebound as Seasonal Conditions Improve](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03086889)
-
-23 Apr 2026 [Development of Seaweed-based anti-aging supplement](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03085572)
-
-22 Apr 2026 [BPH Global Secures Coastal Site for Seaweed Cultivation](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03085101)
 
 ### What to watch
 
@@ -29343,7 +29347,7 @@ A$6.94m
 
 Volume
 
-0
+38,331
 
 52-week range
 
@@ -29516,7 +29520,7 @@ Canonical source: https://asxbiotech.com.au/companies/piq/
 
 ASX · PIQ / Life sciences
 
-A$0.057 Last price · retrieved 21 Dec 2026
+A$0.054 Last price · retrieved 21 Dec 2026
 
 Market cap
 
@@ -29524,11 +29528,11 @@ A$9.98m
 
 Volume
 
-0
+281,930
 
 52-week range
 
-$0.057 – $0.860
+$0.053 – $0.860
 
 [Filings](https://asxbiotech.com.au/companies/piq/#announcements) [Catalysts](https://asxbiotech.com.au/companies/piq/#catalysts) [Financials](https://asxbiotech.com.au/companies/piq/#financials) [Dilution](https://asxbiotech.com.au/companies/piq/#ownership) [Company](https://asxbiotech.com.au/companies/piq/#company)
 
@@ -29709,11 +29713,11 @@ A$14.76m
 
 Volume
 
-0
+3,291,734
 
 52-week range
 
-$0.011 – $0.021
+$0.010 – $0.021
 
 [Filings](https://asxbiotech.com.au/companies/pkp/#announcements) [Watch](https://asxbiotech.com.au/companies/pkp/#catalysts) [Financials](https://asxbiotech.com.au/companies/pkp/#financials) [Dilution](https://asxbiotech.com.au/companies/pkp/#ownership) [Company](https://asxbiotech.com.au/companies/pkp/#company)
 
@@ -31343,7 +31347,7 @@ A$14.13m
 
 Volume
 
-0
+45,572
 
 52-week range
 
@@ -32998,7 +33002,7 @@ A$25.54m
 
 Volume
 
-0
+1,679,246
 
 52-week range
 
@@ -34574,7 +34578,7 @@ Canonical source: https://asxbiotech.com.au/companies/trp/
 
 ASX · TRP / Life sciences
 
-A$0.122 Last price · retrieved 21 Dec 2026
+A$0.110 Last price · retrieved 21 Dec 2026
 
 Market cap
 
@@ -34582,7 +34586,7 @@ A$6.53m
 
 Volume
 
-0
+68,629
 
 52-week range
 
@@ -35011,7 +35015,7 @@ A$2.36m
 
 Volume
 
-0
+70,000
 
 52-week range
 
@@ -35431,7 +35435,7 @@ Canonical source: https://asxbiotech.com.au/companies/vls/
 
 ASX · VLS / Life sciences
 
-A$2.71 Last price · retrieved 21 Dec 2026
+A$2.77 Last price · retrieved 21 Dec 2026
 
 Market cap
 
@@ -35439,7 +35443,7 @@ A$145.08m
 
 Volume
 
-0
+16,678
 
 52-week range
 
@@ -36339,9 +36343,11 @@ Distinguish study preparation from signed site commitments and first enrolment. 
 
 ATH434 · Phase 2. [Program source](https://announcements.asx.com.au/asxpdf/20260707/pdf/071g77f9lz5yb4.pdf)
 
-Company guidance · By year-end 2026
+Company guidance · By the end of 2026
 
-Phase 3 trial start-up activities under way. [30 October 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261030/pdf/07618qz0t18b2g.pdf)
+Start-up work on the approval-enabling Phase 3. [20 November 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261120/pdf/076vb0q8tbx3q1.pdf)
+
+Earlier context · [Phase 3 trial start-up activities under way](https://announcements.asx.com.au/asxpdf/20261030/pdf/07618qz0t18b2g.pdf) (30 October 2026).
 
 ### The loss widened by A$11.25m despite higher revenue
 
@@ -39850,9 +39856,21 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 21 Dec 2026 · Other
 
+[ALA](https://asxbiotech.com.au/companies/ala/)
+
+### [Armoured ALA-105 Reduces Pancreatic Tumours in Mice](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782bwc55wy2l9.pdf)
+
+21 Dec 2026 · Other
+
 [AVE](https://asxbiotech.com.au/companies/ave/)
 
 ### [Avecho Closes $5.5m Capital Raise to Accelerate Ph III Trial](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181048)
+
+21 Dec 2026 · Other
+
+[BIT](https://asxbiotech.com.au/companies/bit/)
+
+### [Sedarex Milestone 2 Update](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181123)
 
 21 Dec 2026 · Other
 
@@ -41056,6 +41074,12 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 4 Nov 2026 · Clinical
 
+[OSS](https://asxbiotech.com.au/companies/oss/)
+
+### [Ocean Sciences secures commitments for $700,000 Placement](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03161914)
+
+4 Nov 2026 · Other
+
 [RAD](https://asxbiotech.com.au/companies/rad/)
 
 ### [RAD Alignment with US FDA for Development of RAD101](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03161787)
@@ -41133,6 +41157,12 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 ### [Strongest U.S. Remplir Sales Month Since Launch](https://announcements.asx.com.au/asxpdf/20261102/pdf/0763vcp2zyh7z8.pdf)
 
 2 Nov 2026 · Guidance
+
+[OSS](https://asxbiotech.com.au/companies/oss/)
+
+### [Trading Halt](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03160982)
+
+2 Nov 2026 · Other
 
 [PIQ](https://asxbiotech.com.au/companies/piq/)
 
@@ -41269,6 +41299,12 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 [OSL](https://asxbiotech.com.au/companies/osl/)
 
 ### [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760p4yct1xt44.pdf)
+
+30 Oct 2026 · Other
+
+[OSS](https://asxbiotech.com.au/companies/oss/)
+
+### [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261030/pdf/076236lmvgmcf0.pdf)
 
 30 Oct 2026 · Other
 
@@ -41527,6 +41563,12 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 [NXN](https://asxbiotech.com.au/companies/nxn/)
 
 ### [Quarterly Report - Q1 FY27](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03158124)
+
+28 Oct 2026 · Other
+
+[OSS](https://asxbiotech.com.au/companies/oss/)
+
+### [R&D PROGRAM TO TARGET RETIRED DATA CENTRE RECYCLING](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03158327)
 
 28 Oct 2026 · Other
 
@@ -41896,6 +41938,12 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 21 Oct 2026 · Other
 
+[OSS](https://asxbiotech.com.au/companies/oss/)
+
+### [First commercial sale of Spinosum seaweed to China](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03155079)
+
+21 Oct 2026 · Other
+
 [PIQ](https://asxbiotech.com.au/companies/piq/)
 
 ### [Proteomics International receives $2.0m in R&D tax incentive](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03155075)
@@ -41925,6 +41973,12 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 ### [EBR Submits TGA ARTG Application for WiSE System](https://announcements.asx.com.au/asxpdf/20261020/pdf/075jd4gcpn73kw.pdf)
 
 20 Oct 2026 · Regulatory
+
+[OSS](https://asxbiotech.com.au/companies/oss/)
+
+### [Non-Binding MOU with Australia-Indonesia Centre](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03154501)
+
+20 Oct 2026 · Other
 
 [PER](https://asxbiotech.com.au/companies/per/)
 
@@ -46192,12 +46246,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 7 May 2026 · Other
 
-[OSS](https://asxbiotech.com.au/companies/oss/)
-
-### [Testing Agreement Executed for Project Giddy-Up](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03091535)
-
-7 May 2026 · Other
-
 [PYC](https://asxbiotech.com.au/companies/pyc/)
 
 ### [PKD - Initiation of Multiple Dose Clinical Trial](https://announcements.asx.com.au/asxpdf/20260507/pdf/06zbl2gx1fp0dt.pdf)
@@ -46219,12 +46267,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 [LGP](https://asxbiotech.com.au/companies/lgp/)
 
 ### [Investor webinar invitation - March 2026 Quarterly & 4C](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03090994)
-
-6 May 2026 · Other
-
-[OSS](https://asxbiotech.com.au/companies/oss/)
-
-### [Binding MoU to Progress Development of Makassar Coastal Site](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03090973)
 
 6 May 2026 · Other
 
@@ -46354,12 +46396,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 30 Apr 2026 · Guidance
 
-[OSS](https://asxbiotech.com.au/companies/oss/)
-
-### [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260430/pdf/06z2kq52jdrpll.pdf)
-
-30 Apr 2026 · Other
-
 [PER](https://asxbiotech.com.au/companies/per/)
 
 ### [Quarterly Activities Report and Appendix 4C](https://announcements.asx.com.au/asxpdf/20260430/pdf/06z1bzpl077ffc.pdf)
@@ -46456,12 +46492,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 29 Apr 2026 · Results
 
-[ALA](https://asxbiotech.com.au/companies/ala/)
-
-### [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260428/pdf/06yyblzll6w4jr.pdf)
-
-28 Apr 2026 · Results
-
 [ATX](https://asxbiotech.com.au/companies/atx/)
 
 ### [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260428/pdf/06yxsgxmxj3c4s.pdf)
@@ -46491,12 +46521,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 ### [Compelling 90% Success Rate for Remplir in Real World Study](https://announcements.asx.com.au/asxpdf/20260428/pdf/06yxmv7t5xk18c.pdf)
 
 28 Apr 2026 · Clinical
-
-[OSS](https://asxbiotech.com.au/companies/oss/)
-
-### [Trading Results Rebound as Seasonal Conditions Improve](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03086889)
-
-28 Apr 2026 · Other
 
 [PYC](https://asxbiotech.com.au/companies/pyc/)
 
@@ -46564,12 +46588,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 23 Apr 2026 · Other
 
-[OSS](https://asxbiotech.com.au/companies/oss/)
-
-### [Development of Seaweed-based anti-aging supplement](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03085572)
-
-23 Apr 2026 · Other
-
 [TTX](https://asxbiotech.com.au/companies/ttx/)
 
 ### [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260423/pdf/06ys7ffgb967tk.pdf)
@@ -46581,12 +46599,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 ### [Trading update and reduction to FY26 earnings guidance](https://announcements.asx.com.au/asxpdf/20260422/pdf/06yqjm0ttfryc1.pdf)
 
 22 Apr 2026 · Guidance
-
-[OSS](https://asxbiotech.com.au/companies/oss/)
-
-### [BPH Global Secures Coastal Site for Seaweed Cultivation](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03085101)
-
-22 Apr 2026 · Other
 
 [ACL](https://asxbiotech.com.au/companies/acl/)
 
@@ -47331,12 +47343,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 ### [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260130/pdf/06vrmrbmn25255.pdf)
 
 30 Jan 2026 · Results
-
-[BIT](https://asxbiotech.com.au/companies/bit/)
-
-### [Successful Issue of the Entitlement Offer Shortfall](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03054782)
-
-30 Jan 2026 · Other
 
 [HMD](https://asxbiotech.com.au/companies/hmd/)
 
@@ -52251,8 +52257,14 @@ Canonical source: https://asxbiotech.com.au/news/
 [1AD](https://asxbiotech.com.au/companies/1ad/) 21 Dec 2026
 [1st Australian EW-001 manufacturing success ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03180951)
 
+[ALA](https://asxbiotech.com.au/companies/ala/) 21 Dec 2026
+[Armoured ALA-105 Reduces Pancreatic Tumours in Mice PDF](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782bwc55wy2l9.pdf)
+
 [AVE](https://asxbiotech.com.au/companies/ave/) 21 Dec 2026
 [Avecho Closes $5.5m Capital Raise to Accelerate Ph III Trial ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181048)
+
+[BIT](https://asxbiotech.com.au/companies/bit/) 21 Dec 2026
+[Sedarex Milestone 2 Update ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181123)
 
 [CAN](https://asxbiotech.com.au/companies/can/) 21 Dec 2026
 [Cann raises up to $250k via Convertible Notes ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181070)
@@ -52446,14 +52458,6 @@ Pro Medicus signed a 5-year, A$83M Visage 7 Open Archive contract with Sutter He
 [PEB](https://asxbiotech.com.au/companies/peb/) 7 Dec 2026
 [Pacific Edge to Join the S&P/NZX 50 Index PDF](https://announcements.asx.com.au/asxpdf/20261207/pdf/077jcnbp7gcf69.pdf)
 Pacific Edge will join the S&P/NZX 50 index effective before the open on 21 December 2026, replacing KMD Brands, per S&P Dow Jones Indices on 4 December 2026.
-
-[ACW](https://asxbiotech.com.au/companies/acw/) 4 Dec 2026
-[ACW accepted for podium presentation at Barcelona ADPD 2027 PDF](https://announcements.asx.com.au/asxpdf/20261204/pdf/077gmgmrvjw5qf.pdf)
-Actinogen's XanaMIA Alzheimer's trial results were accepted for a podium presentation on 20 March 2027 at the AD/PD 2027 conference in Barcelona.
-
-[CUV](https://asxbiotech.com.au/companies/cuv/) 4 Dec 2026
-[CLINUVEL enters Scheme for Re-domiciliation, Nasdaq listing PDF](https://announcements.asx.com.au/asxpdf/20261204/pdf/077gc5r9zl1qnm.pdf)
-Clinuvel entered a scheme to re-domicile to the British Virgin Islands and list on Nasdaq only, with 1 new share per 10 held, a proposed A$0.50 special dividend, vote expected 2 April 2027.
 
 ---
 

@@ -16,9 +16,11 @@ Distinguish study preparation from signed site commitments and first enrolment. 
 
 ATH434 · Phase 2. [Program source](https://announcements.asx.com.au/asxpdf/20260707/pdf/071g77f9lz5yb4.pdf)
 
-Company guidance · By year-end 2026
+Company guidance · By the end of 2026
 
-Phase 3 trial start-up activities under way. [30 October 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261030/pdf/07618qz0t18b2g.pdf)
+Start-up work on the approval-enabling Phase 3. [20 November 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261120/pdf/076vb0q8tbx3q1.pdf)
+
+Earlier context · [Phase 3 trial start-up activities under way](https://announcements.asx.com.au/asxpdf/20261030/pdf/07618qz0t18b2g.pdf) (30 October 2026).
 
 ### The loss widened by A$11.25m despite higher revenue
 

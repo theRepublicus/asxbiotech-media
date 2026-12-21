@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/agn/
 
 ASX · AGN / Life sciences
 
-A$0.072 Last price · retrieved 21 Dec 2026
+A$0.070 Last price · retrieved 21 Dec 2026
 
 Market cap
 
@@ -14,7 +14,7 @@ A$9.25m
 
 Volume
 
-0
+102,728
 
 52-week range
 

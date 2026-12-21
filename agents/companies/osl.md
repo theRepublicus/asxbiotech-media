@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/osl/
 
 ASX · OSL / Life sciences
 
-A$0.515 Last price · retrieved 21 Dec 2026
+A$0.505 Last price · retrieved 21 Dec 2026
 
 Market cap
 
@@ -14,7 +14,7 @@ A$18.90m
 
 Volume
 
-0
+47,185
 
 52-week range
 

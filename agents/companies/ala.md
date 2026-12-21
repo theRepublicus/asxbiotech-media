@@ -52,6 +52,8 @@ Shares on issue
 
 [All filings](https://www.asx.com.au/markets/company/ala)
 
+21 Dec 2026 [Armoured ALA-105 Reduces Pancreatic Tumours in Mice](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782bwc55wy2l9.pdf)
+
 4 Nov 2026 [Arovella Appoints CEO](https://announcements.asx.com.au/asxpdf/20261104/pdf/0766rkn41ykq22.pdf)
 
 27 Oct 2026 [First Patient Dosed with ALA-101](https://announcements.asx.com.au/asxpdf/20261027/pdf/075tfx1xb20hvn.pdf)
@@ -60,9 +62,9 @@ Shares on issue
 
 22 Oct 2026 [Arovella receives R&D tax rebate of $4.03 million](https://announcements.asx.com.au/asxpdf/20261022/pdf/075mhflnpqphl6.pdf)
 
-7 Oct 2026 [Second Clinical Batch Released for Immediate Patient Use](https://announcements.asx.com.au/asxpdf/20261007/pdf/0750xj0jwhdb61.pdf)
-
 Earlier announcements
+
+7 Oct 2026 [Second Clinical Batch Released for Immediate Patient Use](https://announcements.asx.com.au/asxpdf/20261007/pdf/0750xj0jwhdb61.pdf)
 
 1 Oct 2026 [The path to first patient dosing](https://announcements.asx.com.au/asxpdf/20261001/pdf/074tkrj7q4ydh9.pdf)
 
@@ -75,8 +77,6 @@ Earlier announcements
 7 May 2026 [Arovella Appoints Acting CEO](https://announcements.asx.com.au/asxpdf/20260507/pdf/06zbf7dtvbxttw.pdf)
 
 4 May 2026 [Board Refresh and CEO Resignation](https://announcements.asx.com.au/asxpdf/20260504/pdf/06z6dj7cbtnf57.pdf)
-
-28 Apr 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260428/pdf/06yyblzll6w4jr.pdf)
 
 ### Upcoming catalysts
 

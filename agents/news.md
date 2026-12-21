@@ -23,8 +23,14 @@ Canonical source: https://asxbiotech.com.au/news/
 [1AD](https://asxbiotech.com.au/companies/1ad/) 21 Dec 2026
 [1st Australian EW-001 manufacturing success ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03180951)
 
+[ALA](https://asxbiotech.com.au/companies/ala/) 21 Dec 2026
+[Armoured ALA-105 Reduces Pancreatic Tumours in Mice PDF](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782bwc55wy2l9.pdf)
+
 [AVE](https://asxbiotech.com.au/companies/ave/) 21 Dec 2026
 [Avecho Closes $5.5m Capital Raise to Accelerate Ph III Trial ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181048)
+
+[BIT](https://asxbiotech.com.au/companies/bit/) 21 Dec 2026
+[Sedarex Milestone 2 Update ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181123)
 
 [CAN](https://asxbiotech.com.au/companies/can/) 21 Dec 2026
 [Cann raises up to $250k via Convertible Notes ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181070)
@@ -218,11 +224,3 @@ Pro Medicus signed a 5-year, A$83M Visage 7 Open Archive contract with Sutter He
 [PEB](https://asxbiotech.com.au/companies/peb/) 7 Dec 2026
 [Pacific Edge to Join the S&P/NZX 50 Index PDF](https://announcements.asx.com.au/asxpdf/20261207/pdf/077jcnbp7gcf69.pdf)
 Pacific Edge will join the S&P/NZX 50 index effective before the open on 21 December 2026, replacing KMD Brands, per S&P Dow Jones Indices on 4 December 2026.
-
-[ACW](https://asxbiotech.com.au/companies/acw/) 4 Dec 2026
-[ACW accepted for podium presentation at Barcelona ADPD 2027 PDF](https://announcements.asx.com.au/asxpdf/20261204/pdf/077gmgmrvjw5qf.pdf)
-Actinogen's XanaMIA Alzheimer's trial results were accepted for a podium presentation on 20 March 2027 at the AD/PD 2027 conference in Barcelona.
-
-[CUV](https://asxbiotech.com.au/companies/cuv/) 4 Dec 2026
-[CLINUVEL enters Scheme for Re-domiciliation, Nasdaq listing PDF](https://announcements.asx.com.au/asxpdf/20261204/pdf/077gc5r9zl1qnm.pdf)
-Clinuvel entered a scheme to re-domicile to the British Virgin Islands and list on Nasdaq only, with 1 new share per 10 held, a proposed A$0.50 special dividend, vote expected 2 April 2027.
