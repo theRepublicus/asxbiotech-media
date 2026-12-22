@@ -6,19 +6,19 @@ Canonical source: https://asxbiotech.com.au/companies/cyc/
 
 ASX · CYC / Lung imaging
 
-A$0.430 +7.50% Close · 21 Dec 2026
+A$0.390 -9.30% Close · 22 Dec 2026
 
 Market cap
 
-A$54.10m
+A$49.00m
 
 Volume
 
-67,297
+26,515
 
 Day range
 
-$0.400 – $0.430
+$0.390 – $0.425
 
 52-week range
 
@@ -38,11 +38,11 @@ Makes Technegas, an inhaled agent for nuclear medicine lung scans, now being rol
 
 Previous close
 
-A$0.400
+A$0.430
 
 Open
 
-A$0.400
+A$0.425
 
 Shares on issue
 

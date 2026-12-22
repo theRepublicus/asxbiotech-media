@@ -6,19 +6,19 @@ Canonical source: https://asxbiotech.com.au/companies/nuz/
 
 ASX · NUZ / Neurology
 
-A$0.053 -10.17% Close · 21 Dec 2026
+A$0.055 +3.77% Close · 22 Dec 2026
 
 Market cap
 
-A$46.00m
+A$47.80m
 
 Volume
 
-3,405,924
+832,238
 
 Day range
 
-$0.052 – $0.055
+$0.053 – $0.055
 
 52-week range
 
@@ -38,11 +38,11 @@ Developing NUZ-001, an oral once-daily pill for ALS (motor neurone disease), in 
 
 Previous close
 
-A$0.059
+A$0.053
 
 Open
 
-A$0.055
+A$0.053
 
 Shares on issue
 

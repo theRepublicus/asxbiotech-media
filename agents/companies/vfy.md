@@ -6,19 +6,19 @@ Canonical source: https://asxbiotech.com.au/companies/vfy/
 
 ASX · VFY / Cryopreservation
 
-A$2.55 -1.54% Close · 21 Dec 2026
+A$2.90 +13.73% Close · 22 Dec 2026
 
 Market cap
 
-A$194.40m
+A$221.10m
 
 Volume
 
-52,402
+146,125
 
 Day range
 
-$2.55 – $2.78
+$2.85 – $3.25
 
 52-week range
 
@@ -38,11 +38,11 @@ Sells freezers and software that cryopreserve blood, cell therapies and animal s
 
 Previous close
 
-A$2.59
+A$2.55
 
 Open
 
-A$2.70
+A$2.99
 
 Shares on issue
 
@@ -52,6 +52,8 @@ Shares on issue
 
 [All filings](https://www.asx.com.au/markets/company/vfy)
 
+22 Dec 2026 [Vitrafy achieves FDA device listing for Guardion](https://announcements.asx.com.au/asxpdf/20261222/pdf/0783wp1p4r5sqg.pdf)
+
 17 Nov 2026 [2026 Annual General Meeting Addresses & Presentation](https://announcements.asx.com.au/asxpdf/20261117/pdf/076pj4vsgzgx7p.pdf)
 
 28 Oct 2026 [Q1 FY27 Quarterly Activities Report and Appendix 4C](https://announcements.asx.com.au/asxpdf/20261028/pdf/075w2696vdjbq8.pdf)
@@ -60,9 +62,9 @@ Shares on issue
 
 2 Sep 2026 [Vitrafy enters U.S. Cell & Gene Therapy Market](https://announcements.asx.com.au/asxpdf/20260902/pdf/073m6lspst3h90.pdf)
 
-4 Aug 2026 [FY26 Full Year Results Presentation](https://announcements.asx.com.au/asxpdf/20260804/pdf/072d7mjmdcwr49.pdf)
-
 Earlier announcements
+
+4 Aug 2026 [FY26 Full Year Results Presentation](https://announcements.asx.com.au/asxpdf/20260804/pdf/072d7mjmdcwr49.pdf)
 
 4 Aug 2026 [FY26 Appendix 4E and Annual Report](https://announcements.asx.com.au/asxpdf/20260804/pdf/072d7f66vqpz6z.pdf)
 
@@ -75,8 +77,6 @@ Earlier announcements
 12 Jun 2026 [Vitrafy Equity Raising Presentation](https://announcements.asx.com.au/asxpdf/20260612/pdf/070khz7clhfnyh.pdf)
 
 12 Jun 2026 [Vitrafy Placement Completion and SPP Announcement](https://announcements.asx.com.au/asxpdf/20260612/pdf/070khv1963ydm6.pdf)
-
-10 Jun 2026 [Trading Halt](https://announcements.asx.com.au/asxpdf/20260610/pdf/070gr7zmqkfczc.pdf)
 
 ### Upcoming catalysts
 

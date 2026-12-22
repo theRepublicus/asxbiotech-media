@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/ebr/
 
 ASX · EBR / Cardiology
 
-A$0.175 +6.06% Close · 21 Dec 2026
+A$0.175 +0.00% Close · 22 Dec 2026
 
 Market cap
 
@@ -14,11 +14,11 @@ A$148.00m
 
 Volume
 
-839,614
+243,057
 
 Day range
 
-$0.160 – $0.175
+$0.170 – $0.175
 
 52-week range
 
@@ -38,11 +38,11 @@ Sells WiSE, a leadless heart pacing implant, to US hospitals for heart failure p
 
 Previous close
 
-A$0.165
+A$0.175
 
 Open
 
-A$0.165
+A$0.172
 
 Shares on issue
 

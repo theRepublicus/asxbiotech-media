@@ -6,19 +6,19 @@ Canonical source: https://asxbiotech.com.au/companies/coh/
 
 ASX · COH / Hearing
 
-A$162.30 +0.50% Close · 21 Dec 2026
+A$163.54 +0.76% Close · 22 Dec 2026
 
 Market cap
 
-A$10,614.20m
+A$10,695.30m
 
 Volume
 
-184,662
+214,920
 
 Day range
 
-$161.48 – $164.45
+$161.84 – $164.17
 
 52-week range
 
@@ -38,11 +38,11 @@ Makes cochlear implants, sound processors and bone-conduction implants for sever
 
 Previous close
 
-A$161.50
+A$162.30
 
 Open
 
-A$162.00
+A$162.43
 
 Shares on issue
 

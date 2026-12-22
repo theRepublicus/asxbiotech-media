@@ -6,23 +6,23 @@ Canonical source: https://asxbiotech.com.au/companies/epi/
 
 ASX · EPI / Neurology
 
-A$0.285 -1.72% Close · 21 Dec 2026
+A$0.270 -5.26% Close · 22 Dec 2026
 
 Market cap
 
-A$61.80m
+A$58.50m
 
 Volume
 
-10,569
+6,750
 
 Day range
 
-$0.285 – $0.290
+$0.270 – $0.285
 
 52-week range
 
-$0.240 – $1.11
+$0.240 – $1.08
 
 [Filings](https://asxbiotech.com.au/companies/epi/#announcements) [Catalysts](https://asxbiotech.com.au/companies/epi/#catalysts) [Financials](https://asxbiotech.com.au/companies/epi/#financials) [Dilution](https://asxbiotech.com.au/companies/epi/#ownership) [Company](https://asxbiotech.com.au/companies/epi/#company)
 
@@ -38,11 +38,11 @@ Develops Minder, an FDA-authorised under-the-scalp implant recording brain activ
 
 Previous close
 
-A$0.290
+A$0.285
 
 Open
 
-A$0.290
+A$0.285
 
 Shares on issue
 

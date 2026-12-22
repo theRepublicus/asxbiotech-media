@@ -6,19 +6,19 @@ Canonical source: https://asxbiotech.com.au/companies/imr/
 
 ASX · IMR / Cardiology
 
-A$1.05 -4.55% Close · 21 Dec 2026
+A$1.01 -3.81% Close · 22 Dec 2026
 
 Market cap
 
-A$376.60m
+A$362.20m
 
 Volume
 
-722,421
+360,319
 
 Day range
 
-$1.03 – $1.12
+$1.01 – $1.05
 
 52-week range
 
@@ -38,11 +38,11 @@ Sells MRI-guided heart catheter systems so hospitals can avoid X-ray radiation; 
 
 Previous close
 
-A$1.10
+A$1.05
 
 Open
 
-A$1.12
+A$1.05
 
 Shares on issue
 

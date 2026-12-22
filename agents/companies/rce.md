@@ -6,19 +6,19 @@ Canonical source: https://asxbiotech.com.au/companies/rce/
 
 ASX · RCE / Infectious disease
 
-A$0.340 +4.62% Close · 21 Dec 2026
+A$0.350 +2.94% Close · 22 Dec 2026
 
 Market cap
 
-A$104.00m
+A$107.10m
 
 Volume
 
-80,627
+199,919
 
 Day range
 
-$0.330 – $0.350
+$0.330 – $0.365
 
 52-week range
 
@@ -38,7 +38,7 @@ Developing R327G, a topical gel for infected diabetic foot ulcers and resistant 
 
 Previous close
 
-A$0.325
+A$0.340
 
 Open
 

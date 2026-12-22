@@ -22,6 +22,10 @@ These are planned checks. Delays and reviews can leave older figures in place. C
 
 [Company directory Every six hours →](https://asxbiotech.com.au/companies/) [Investor theses Sunday review target →](https://asxbiotech.com.au/investor-theses/) [Capital raises After review →](https://asxbiotech.com.au/capital-raises/) [Historical M&A tracker Periodic review →](https://asxbiotech.com.au/ma-tracker/)
 
+### [Biotech health framework →](https://asxbiotech.com.au/biotech-health/)
+
+Test how long cash lasts through a clinical result, weigh patient evidence and assess pipeline concentration. Methodology pilot with 34 historical cash comparisons.
+
 ### How to read trial updates
 
 Cambium Bio moved two targets to later quarters. Syntara stopped development of SNT-9465.

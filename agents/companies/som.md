@@ -6,23 +6,23 @@ Canonical source: https://asxbiotech.com.au/companies/som/
 
 ASX · SOM / Sleep and respiratory
 
-A$0.335 -6.29% Close · 21 Dec 2026
+A$0.365 +8.96% Close · 22 Dec 2026
 
 Market cap
 
-A$73.60m
+A$80.20m
 
 Volume
 
-133,812
+1,290
 
 Day range
 
-$0.330 – $0.360
+$0.365 – $0.395
 
 52-week range
 
-$0.230 – $0.800
+$0.230 – $0.785
 
 [Filings](https://asxbiotech.com.au/companies/som/#announcements) [Catalysts](https://asxbiotech.com.au/companies/som/#catalysts) [Financials](https://asxbiotech.com.au/companies/som/#financials) [Dilution](https://asxbiotech.com.au/companies/som/#ownership) [Company](https://asxbiotech.com.au/companies/som/#company)
 
@@ -38,11 +38,11 @@ Makes custom mouth splints that treat sleep apnoea, sold through dentists in Eur
 
 Previous close
 
-A$0.357
+A$0.335
 
 Open
 
-A$0.360
+A$0.395
 
 Shares on issue
 

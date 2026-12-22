@@ -6,23 +6,23 @@ Canonical source: https://asxbiotech.com.au/companies/pme/
 
 ASX · PME / Health IT
 
-A$281.67 +13.00% Close · 21 Dec 2026
+A$276.51 -1.83% Close · 22 Dec 2026
 
 Market cap
 
-A$29,426.10m
+A$28,887.00m
 
 Volume
 
-1,781,301
+1,134,951
 
 Day range
 
-$261.72 – $281.69
+$273.92 – $284.16
 
 52-week range
 
-$107.75 – $281.69
+$107.75 – $284.16
 
 [Filings](https://asxbiotech.com.au/companies/pme/#announcements) [Catalysts](https://asxbiotech.com.au/companies/pme/#catalysts) [Financials](https://asxbiotech.com.au/companies/pme/#financials) [Dilution](https://asxbiotech.com.au/companies/pme/#ownership) [Company](https://asxbiotech.com.au/companies/pme/#company)
 
@@ -38,11 +38,11 @@ Sells cloud radiology imaging software to US hospital groups under 5 to 10 year 
 
 Previous close
 
-A$249.26
+A$281.67
 
 Open
 
-A$261.72
+A$280.20
 
 Shares on issue
 

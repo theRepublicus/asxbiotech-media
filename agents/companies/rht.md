@@ -6,19 +6,19 @@ Canonical source: https://asxbiotech.com.au/companies/rht/
 
 ASX · RHT / Clinical trial services
 
-A$0.071 +0.00% Close · 21 Dec 2026
+A$0.073 +2.82% Close · 22 Dec 2026
 
 Market cap
 
-A$39.80m
+A$40.90m
 
 Volume
 
-296,070
+27,957
 
 Day range
 
-$0.070 – $0.071
+$0.073 – $0.073
 
 52-week range
 
@@ -42,7 +42,7 @@ A$0.071
 
 Open
 
-A$0.070
+A$0.073
 
 Shares on issue
 

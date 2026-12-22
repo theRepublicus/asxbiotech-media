@@ -6,15 +6,15 @@ Canonical source: https://asxbiotech.com.au/companies/eye/
 
 ASX · EYE / Ophthalmology
 
-A$0.150 -3.23% Close · 21 Dec 2026
+A$0.155 +3.33% Close · 22 Dec 2026
 
 Market cap
 
-A$42.70m
+A$44.20m
 
 Volume
 
-85,974
+65,338
 
 Day range
 
@@ -38,11 +38,11 @@ Sells a surgical device for glaucoma, mostly to US eye surgeons, growing 26% a y
 
 Previous close
 
-A$0.155
+A$0.150
 
 Open
 
-A$0.155
+A$0.150
 
 Shares on issue
 

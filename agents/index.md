@@ -2,20 +2,20 @@
 
 Canonical source: https://asxbiotech.com.au/
 
-[NUZ / 22 Dec 2026 Neurizon issues 76,566,218 options at a 12 cent exercise price Neurizon Therapeutics issued 76,566,218 options on 22 December 2026. Each has an exercise price of $0.12.](https://asxbiotech.com.au/news/nuz-03181790/)
+[CVB / 22 Dec 2026 CVB issues shares CurveBeam AI has issued 1,542,275 ordinary shares, as approved at the Company’s AGM on 30th November 2026](https://asxbiotech.com.au/news/cvb-03181877/)
 
 ### Latest news
 
 [All news →](https://asxbiotech.com.au/news/)
 
-[OIL · 22 December 2026 Optiscan sends shareholders terms of its $0.10 entitlement offer](https://asxbiotech.com.au/news/oil-03181753/) [ALA · 21 December 2026 Arovella Therapeutics achieves tumour regression in pancreatic cancer model with ALA-105](https://asxbiotech.com.au/news/ala-03181010/) [CAN · 21 December 2026 Cann agrees to raise up to $250,000 in convertible notes](https://asxbiotech.com.au/news/can-03181070/) [MVF · 21 December 2026 Monash IVF at 57.5¢: revisiting the 90¢ proposal the board rejected](https://asxbiotech.com.au/news/monash-ivf-90c/)
+[NUZ · 22 December 2026 Neurizon issues 76,566,218 options at a 12 cent exercise price](https://asxbiotech.com.au/news/nuz-03181790/) [OIL · 22 December 2026 Optiscan sends shareholders terms of its $0.10 entitlement offer](https://asxbiotech.com.au/news/oil-03181753/) [ALA · 21 December 2026 Arovella Therapeutics achieves tumour regression in pancreatic cancer model with ALA-105](https://asxbiotech.com.au/news/ala-03181010/) [CAN · 21 December 2026 Cann agrees to raise up to $250,000 in convertible notes](https://asxbiotech.com.au/news/can-03181070/)
 
-### Close · 21 Dec 2026
+### Close · 22 Dec 2026
 
 [All prices →](https://asxbiotech.com.au/market-data/)
 
 Company Close Day 20 sessions
-[RAC Racura Oncology $1.46 21 Dec 2026 +4.29%](https://asxbiotech.com.au/companies/rac/) [TLX Telix Pharmaceuticals $13.66 21 Dec 2026 +0.81%](https://asxbiotech.com.au/companies/tlx/) [NEU Neuren Pharmaceuticals $22.50 21 Dec 2026 +0.31%](https://asxbiotech.com.au/companies/neu/) [MSB Mesoblast $1.78 21 Dec 2026 +2.89%](https://asxbiotech.com.au/companies/msb/) [CUV Clinuvel $5.52 21 Dec 2026 +4.55%](https://asxbiotech.com.au/companies/cuv/)
+[RAC Racura Oncology $1.52 22 Dec 2026 +4.45%](https://asxbiotech.com.au/companies/rac/) [TLX Telix Pharmaceuticals $13.62 22 Dec 2026 -0.29%](https://asxbiotech.com.au/companies/tlx/) [NEU Neuren Pharmaceuticals $22.36 22 Dec 2026 -0.62%](https://asxbiotech.com.au/companies/neu/) [MSB Mesoblast $1.75 22 Dec 2026 -1.40%](https://asxbiotech.com.au/companies/msb/) [CUV Clinuvel $5.76 22 Dec 2026 +4.35%](https://asxbiotech.com.au/companies/cuv/)
 
 ### Upcoming catalysts
 

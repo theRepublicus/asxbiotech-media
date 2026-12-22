@@ -4,6 +4,13 @@
   "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20261222/pdf/0784473q086pw1.pdf",
+      "asxPathDate": "2026-12-22",
+      "citedBy": [
+        "https://asxbiotech.com.au/companies/eiq/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20261123/pdf/076xj07txygfzj.pdf",
       "asxPathDate": "2026-11-23",
       "citedBy": [

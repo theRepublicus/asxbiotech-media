@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/acw/
 
 ASX · ACW / Neurology
 
-A$0.011 +10.00% Close · 21 Dec 2026
+A$0.011 +0.00% Close · 22 Dec 2026
 
 Market cap
 
@@ -14,7 +14,7 @@ A$42.60m
 
 Volume
 
-4,949,062
+656,872
 
 Day range
 
@@ -38,7 +38,7 @@ Developing Xanamem, a once-daily pill for Alzheimer's disease, after a mixed Pha
 
 Previous close
 
-A$0.010
+A$0.011
 
 Open
 

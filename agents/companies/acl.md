@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/acl/
 
 ASX · ACL / Pathology
 
-A$3.57 +0.28% Close · 21 Dec 2026
+A$3.57 +0.00% Close · 22 Dec 2026
 
 Market cap
 
@@ -14,11 +14,11 @@ A$665.90m
 
 Volume
 
-148,106
+218,981
 
 Day range
 
-$3.52 – $3.61
+$3.51 – $3.59
 
 52-week range
 
@@ -38,11 +38,11 @@ Private pathology provider: 43 labs and 1,273 collection centres testing samples
 
 Previous close
 
-A$3.56
+A$3.57
 
 Open
 
-A$3.52
+A$3.51
 
 Shares on issue
 

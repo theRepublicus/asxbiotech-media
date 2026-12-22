@@ -6,15 +6,15 @@ Canonical source: https://asxbiotech.com.au/companies/eiq/
 
 ASX · EIQ / Cardiology
 
-A$0.425 +1.19% Close · 21 Dec 2026
+A$0.435 +2.35% Close · 22 Dec 2026
 
 Market cap
 
-A$318.70m
+A$326.20m
 
 Volume
 
-4,154,385
+6,784,365
 
 Day range
 
@@ -38,11 +38,11 @@ AI software that helps US hospital cardiologists detect severe aortic stenosis o
 
 Previous close
 
-A$0.420
+A$0.425
 
 Open
 
-A$0.410
+A$0.430
 
 Shares on issue
 
@@ -52,6 +52,8 @@ Shares on issue
 
 [All filings](https://www.asx.com.au/markets/company/eiq)
 
+22 Dec 2026 [Appointment of Chief Executive Officer](https://announcements.asx.com.au/asxpdf/20261222/pdf/0784473q086pw1.pdf)
+
 23 Nov 2026 [Leadership transition and appointment of Interim CEO](https://announcements.asx.com.au/asxpdf/20261123/pdf/076xj07txygfzj.pdf)
 
 19 Nov 2026 [EchoSolv HF regulatory update](https://announcements.asx.com.au/asxpdf/20261119/pdf/076t59sgfhknm0.pdf)
@@ -60,9 +62,9 @@ Shares on issue
 
 19 Nov 2026 [Pause in Trading](https://announcements.asx.com.au/asxpdf/20261119/pdf/076sn6lyhqp479.pdf)
 
-26 Oct 2026 [Quarterly Activities Report & Appendix 4C Cashflow Report](https://announcements.asx.com.au/asxpdf/20261026/pdf/075rh4w2nf0yd9.pdf)
-
 Earlier announcements
+
+26 Oct 2026 [Quarterly Activities Report & Appendix 4C Cashflow Report](https://announcements.asx.com.au/asxpdf/20261026/pdf/075rh4w2nf0yd9.pdf)
 
 12 Oct 2026 [EchoSolv HF FDA 510(k) update](https://announcements.asx.com.au/asxpdf/20261012/pdf/0756g5dcfcg4ym.pdf)
 
@@ -75,8 +77,6 @@ Earlier announcements
 7 Sep 2026 [Pause in Trading](https://announcements.asx.com.au/asxpdf/20260907/pdf/073t0x0xr6196g.pdf)
 
 28 Aug 2026 [Preliminary Final Report](https://announcements.asx.com.au/asxpdf/20260828/pdf/073dpq7hl0ry3j.pdf)
-
-27 Jul 2026 [Quarterly Activities Report & Appendix 4C Cashflow Report](https://announcements.asx.com.au/asxpdf/20260727/pdf/0722n2d14bmv01.pdf)
 
 ### Upcoming catalysts
 

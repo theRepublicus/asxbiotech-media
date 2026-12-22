@@ -6,19 +6,19 @@ Canonical source: https://asxbiotech.com.au/companies/nox/
 
 ASX · NOX / Immunology
 
-A$0.034 +0.00% Close · 21 Dec 2026
+A$0.035 +2.94% Close · 22 Dec 2026
 
 Market cap
 
-A$15.10m
+A$15.50m
 
 Volume
 
-187,116
+101,318
 
 Day range
 
-$0.034 – $0.034
+$0.035 – $0.036
 
 52-week range
 
@@ -42,7 +42,7 @@ A$0.034
 
 Open
 
-A$0.034
+A$0.036
 
 Shares on issue
 

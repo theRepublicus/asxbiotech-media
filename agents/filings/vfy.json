@@ -4,6 +4,13 @@
   "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20261222/pdf/0783wp1p4r5sqg.pdf",
+      "asxPathDate": "2026-12-22",
+      "citedBy": [
+        "https://asxbiotech.com.au/companies/vfy/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20261117/pdf/076pj4vsgzgx7p.pdf",
       "asxPathDate": "2026-11-17",
       "citedBy": [
@@ -89,13 +96,6 @@
       "citedBy": [
         "https://asxbiotech.com.au/companies/vfy/",
         "https://asxbiotech.com.au/capital-raises/"
-      ]
-    },
-    {
-      "url": "https://announcements.asx.com.au/asxpdf/20260610/pdf/070gr7zmqkfczc.pdf",
-      "asxPathDate": "2026-06-10",
-      "citedBy": [
-        "https://asxbiotech.com.au/companies/vfy/"
       ]
     },
     {

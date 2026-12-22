@@ -6,19 +6,19 @@ Canonical source: https://asxbiotech.com.au/companies/id1/
 
 ASX · ID1 / Diagnostics
 
-A$0.415 +1.22% Close · 21 Dec 2026
+A$0.400 -3.61% Close · 22 Dec 2026
 
 Market cap
 
-A$79.70m
+A$76.80m
 
 Volume
 
-11,335
+56,682
 
 Day range
 
-$0.415 – $0.415
+$0.390 – $0.400
 
 [Filings](https://asxbiotech.com.au/companies/id1/#announcements) [Catalysts](https://asxbiotech.com.au/companies/id1/#catalysts) [Financials](https://asxbiotech.com.au/companies/id1/#financials) [Dilution](https://asxbiotech.com.au/companies/id1/#ownership) [Company](https://asxbiotech.com.au/companies/id1/#company)
 
@@ -34,11 +34,11 @@ Developing Windrose, a maternal blood test that screens for inherited genetic co
 
 Previous close
 
-A$0.410
+A$0.415
 
 Open
 
-A$0.415
+A$0.390
 
 Shares on issue
 

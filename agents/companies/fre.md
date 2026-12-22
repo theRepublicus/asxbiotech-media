@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/fre/
 
 ASX · FRE / Infection prevention
 
-A$0.027 -3.57% Close · 21 Dec 2026
+A$0.027 +0.00% Close · 22 Dec 2026
 
 Market cap
 
@@ -14,11 +14,11 @@ A$8.30m
 
 Volume
 
-56,075
+86,095
 
 Day range
 
-$0.026 – $0.028
+$0.027 – $0.029
 
 52-week range
 
@@ -38,7 +38,7 @@ Sells a povidone-iodine nasal antiseptic spray online in the US and Singapore; a
 
 Previous close
 
-A$0.028
+A$0.027
 
 Open
 

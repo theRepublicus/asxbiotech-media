@@ -14,11 +14,23 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 22 Dec 2026 · Other
 
+[EIQ](https://asxbiotech.com.au/companies/eiq/)
+
+### [Appointment of Chief Executive Officer](https://announcements.asx.com.au/asxpdf/20261222/pdf/0784473q086pw1.pdf)
+
+22 Dec 2026 · Board and management
+
 [MEM](https://asxbiotech.com.au/companies/mem/)
 
 ### [Memphasys secures Indian regulatory approval](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181632)
 
 22 Dec 2026 · Other
+
+[VFY](https://asxbiotech.com.au/companies/vfy/)
+
+### [Vitrafy achieves FDA device listing for Guardion](https://announcements.asx.com.au/asxpdf/20261222/pdf/0783wp1p4r5sqg.pdf)
+
+22 Dec 2026 · Regulatory
 
 [1AD](https://asxbiotech.com.au/companies/1ad/)
 
@@ -5198,12 +5210,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 27 Jul 2026 · Other
 
-[EIQ](https://asxbiotech.com.au/companies/eiq/)
-
-### [Quarterly Activities Report & Appendix 4C Cashflow Report](https://announcements.asx.com.au/asxpdf/20260727/pdf/0722n2d14bmv01.pdf)
-
-27 Jul 2026 · Results
-
 [FRE](https://asxbiotech.com.au/companies/fre/)
 
 ### [Investor Update](https://announcements.asx.com.au/asxpdf/20260727/pdf/0722ll0pbnk8by.pdf)
@@ -5965,12 +5971,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 ### [Results of Share Purchase Plan](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03102757)
 
 10 Jun 2026 · Other
-
-[VFY](https://asxbiotech.com.au/companies/vfy/)
-
-### [Trading Halt](https://announcements.asx.com.au/asxpdf/20260610/pdf/070gr7zmqkfczc.pdf)
-
-10 Jun 2026 · Trading halt
 
 [ATH](https://asxbiotech.com.au/companies/ath/)
 

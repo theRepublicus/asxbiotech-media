@@ -6,19 +6,19 @@ Canonical source: https://asxbiotech.com.au/companies/pyc/
 
 ASX · PYC / Rare disease
 
-A$1.60 -3.60% Close · 21 Dec 2026
+A$1.54 -4.05% Close · 22 Dec 2026
 
 Market cap
 
-A$1,580.50m
+A$1,516.50m
 
 Volume
 
-5,714,066
+5,773,653
 
 Day range
 
-$1.54 – $1.67
+$1.50 – $1.66
 
 52-week range
 
@@ -38,11 +38,11 @@ Develops RNA drugs for inherited kidney, eye and brain diseases with no treatmen
 
 Previous close
 
-A$1.67
+A$1.60
 
 Open
 
-A$1.67
+A$1.61
 
 Shares on issue
 

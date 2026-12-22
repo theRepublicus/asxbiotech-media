@@ -6,19 +6,19 @@ Canonical source: https://asxbiotech.com.au/companies/nyr/
 
 ASX · NYR / Cardiology
 
-A$0.480 -5.88% Close · 21 Dec 2026
+A$0.485 +1.04% Close · 22 Dec 2026
 
 Market cap
 
-A$125.00m
+A$126.30m
 
 Volume
 
-120,277
+151,898
 
 Day range
 
-$0.480 – $0.510
+$0.465 – $0.490
 
 52-week range
 
@@ -38,11 +38,11 @@ Developing Xolatryp, an intravenous drug to limit heart damage after a heart att
 
 Previous close
 
-A$0.510
+A$0.480
 
 Open
 
-A$0.510
+A$0.480
 
 Shares on issue
 

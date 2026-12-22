@@ -6,19 +6,19 @@ Canonical source: https://asxbiotech.com.au/companies/atx/
 
 ASX · ATX / Oncology
 
-A$0.084 -2.33% Close · 21 Dec 2026
+A$0.085 +1.19% Close · 22 Dec 2026
 
 Market cap
 
-A$43.20m
+A$43.70m
 
 Volume
 
-291,727
+221,614
 
 Day range
 
-$0.082 – $0.086
+$0.084 – $0.086
 
 52-week range
 
@@ -38,11 +38,11 @@ Developing narmafotinib, a daily pill added to chemotherapy for pancreatic cance
 
 Previous close
 
-A$0.086
+A$0.084
 
 Open
 
-A$0.086
+A$0.084
 
 Shares on issue
 

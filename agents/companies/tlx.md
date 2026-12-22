@@ -6,19 +6,19 @@ Canonical source: https://asxbiotech.com.au/companies/tlx/
 
 ASX · TLX / Oncology
 
-A$13.66 +0.81% Close · 21 Dec 2026
+A$13.62 -0.29% Close · 22 Dec 2026
 
 Market cap
 
-A$4,650.10m
+A$4,636.50m
 
 Volume
 
-1,087,569
+847,894
 
 Day range
 
-$13.41 – $13.82
+$13.52 – $13.85
 
 52-week range
 
@@ -38,11 +38,11 @@ Sells prostate cancer PET scan kits, mainly in the US, and runs radiopharmacies,
 
 Previous close
 
-A$13.55
+A$13.66
 
 Open
 
-A$13.41
+A$13.66
 
 Shares on issue
 
