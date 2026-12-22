@@ -6,15 +6,15 @@ Canonical source: https://asxbiotech.com.au/companies/vbs/
 
 ASX · VBS / Life sciences
 
-A$0.038 Last price · retrieved 22 Dec 2026
+A$0.040 Last price · retrieved 22 Dec 2026
 
 Market cap
 
-A$2.36m
+A$2.56m
 
 Volume
 
-70,000
+120,000
 
 52-week range
 
@@ -34,7 +34,7 @@ Medical research and development. Phase I human trials for anti-fibrotic drug VB
 
 Shares on issue
 
-62.18m
+67.42m
 
 Listed
 

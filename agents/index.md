@@ -8,14 +8,14 @@ Canonical source: https://asxbiotech.com.au/
 
 [All news →](https://asxbiotech.com.au/news/)
 
+[DVL](https://asxbiotech.com.au/companies/dvl/) 22 Dec 2026
+[dorsaVi Cuts RRAM RESET Energy by 50% in Device Testing ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181636)
+
+[MEM](https://asxbiotech.com.au/companies/mem/) 22 Dec 2026
+[Memphasys secures Indian regulatory approval ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181632)
+
 [1AD](https://asxbiotech.com.au/companies/1ad/) 21 Dec 2026
 [1st Australian EW-001 manufacturing success ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03180951)
-
-[AVE](https://asxbiotech.com.au/companies/ave/) 21 Dec 2026
-[Avecho Closes $5.5m Capital Raise to Accelerate Ph III Trial ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181048)
-
-[BIT](https://asxbiotech.com.au/companies/bit/) 21 Dec 2026
-[Sedarex Milestone 2 Update ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181123)
 
 ### Close · 21 Dec 2026
 

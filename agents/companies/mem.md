@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/mem/
 
 ASX · MEM / Life sciences
 
-A$0.040 Last price · retrieved 22 Dec 2026
+A$0.042 Last price · retrieved 22 Dec 2026
 
 Market cap
 
@@ -14,7 +14,7 @@ A$12.38m
 
 Volume
 
-250,896
+471,832
 
 52-week range
 
@@ -48,6 +48,8 @@ Price source
 
 [All filings](https://www.asx.com.au/markets/company/mem)
 
+22 Dec 2026 [Memphasys secures Indian regulatory approval](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181632)
+
 15 Dec 2026 [Memphasys Secures Mexican Felix Distribution Agreement](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03178877)
 
 9 Dec 2026 [44 IVF Clinics Buying or Evaluating Felix as Sales Grow](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176786)
@@ -56,9 +58,9 @@ Price source
 
 9 Nov 2026 [Felix Global Commercial Momentum Extends to New Zealand](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03163462)
 
-13 Oct 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261013/pdf/0757scxnh319yp.pdf)
-
 Earlier announcements
+
+13 Oct 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261013/pdf/0757scxnh319yp.pdf)
 
 29 Sep 2026 [Memphasys receives A$3.5 million from Peters Investments](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03145220)
 
@@ -71,8 +73,6 @@ Earlier announcements
 1 Sep 2026 [EUR526,500 Nordic Agreement Expands Felix European Footprint](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03134067)
 
 31 Aug 2026 [Appendix 4E and 2026 Annual Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03133754)
-
-28 Aug 2026 [Felix Early Thai FDA Approval, Commercial Launch Accelerates](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03131949)
 
 ### Upcoming catalysts
 

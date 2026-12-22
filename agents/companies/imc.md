@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/imc/
 
 ASX · IMC / Gut health
 
-A$0.050 -9.09% Close · 18 Dec 2026
+A$0.050 +0.00% Close · 21 Dec 2026
 
 Market cap
 
@@ -14,11 +14,11 @@ A$16.20m
 
 Volume
 
-367,850
+0
 
 Day range
 
-$0.050 – $0.058
+$0.050 – $0.050
 
 52-week range
 
@@ -38,11 +38,11 @@ Sells Travelan, an antibody tablet that lowers travellers' diarrhoea risk, in Au
 
 Previous close
 
-A$0.055
+A$0.050
 
 Open
 
-A$0.058
+A$0.050
 
 Shares on issue
 

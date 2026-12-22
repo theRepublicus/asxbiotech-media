@@ -20,6 +20,12 @@ Canonical source: https://asxbiotech.com.au/news/
 
 [Search filings →](https://asxbiotech.com.au/filings/)
 
+[DVL](https://asxbiotech.com.au/companies/dvl/) 22 Dec 2026
+[dorsaVi Cuts RRAM RESET Energy by 50% in Device Testing ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181636)
+
+[MEM](https://asxbiotech.com.au/companies/mem/) 22 Dec 2026
+[Memphasys secures Indian regulatory approval ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181632)
+
 [1AD](https://asxbiotech.com.au/companies/1ad/) 21 Dec 2026
 [1st Australian EW-001 manufacturing success ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03180951)
 
@@ -220,9 +226,3 @@ Immutep's final TACTI-003 data in PD-L1 negative head and neck cancer show media
 
 [VBS](https://asxbiotech.com.au/companies/vbs/) 10 Dec 2026
 [Vectus completes Placement ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177334)
-
-[VLS](https://asxbiotech.com.au/companies/vls/) 10 Dec 2026
-[Profit Guidance ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177452)
-
-[MEM](https://asxbiotech.com.au/companies/mem/) 9 Dec 2026
-[44 IVF Clinics Buying or Evaluating Felix as Sales Grow ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176786)

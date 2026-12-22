@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/dvl/
 
 ASX · DVL / Life sciences
 
-A$0.014 Last price · retrieved 22 Dec 2026
+A$0.013 Last price · retrieved 22 Dec 2026
 
 Market cap
 
@@ -14,7 +14,7 @@ A$19.35m
 
 Volume
 
-0
+550,000
 
 52-week range
 
@@ -48,6 +48,8 @@ Price source
 
 [All filings](https://www.asx.com.au/markets/company/dvl)
 
+22 Dec 2026 [dorsaVi Cuts RRAM RESET Energy by 50% in Device Testing](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181636)
+
 19 Nov 2026 [dorsaVi Appoints First French Distributor, Expands in Europe](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03167641)
 
 23 Oct 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261023/pdf/075pbx5k4j8btl.pdf)
@@ -56,9 +58,9 @@ Price source
 
 2 Oct 2026 [Trading Halt](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03147604)
 
-21 Sep 2026 [dorsaVi targets humanoid robotics with neuromorphic IP, RRAM](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03141509)
-
 Earlier announcements
+
+21 Sep 2026 [dorsaVi targets humanoid robotics with neuromorphic IP, RRAM](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03141509)
 
 14 Sep 2026 [dorsaVi Characterises RRAM Energy Efficiency for Physical AI](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03138968)
 
@@ -71,8 +73,6 @@ Earlier announcements
 30 Jul 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260730/pdf/0726qg05v1b9ns.pdf)
 
 28 Jul 2026 [dorsaVi v6.5 Sensor Advances Physical AI Strategy](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03118714)
-
-15 Jul 2026 [dorsaVi Commences Tape-Out of Validation Chip](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03115067)
 
 ### What to watch
 

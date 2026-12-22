@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/cvb/
 
 ASX · CVB / Orthopaedic imaging
 
-A$0.015 +0.00% Close · 18 Dec 2026
+A$0.015 +0.00% Close · 21 Dec 2026
 
 Market cap
 
