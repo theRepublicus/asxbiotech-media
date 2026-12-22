@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/ivg/
 
 ASX · IVG / Life sciences
 
-A$0.025 Last price · retrieved 22 Dec 2026
+A$0.027 Last price · retrieved 22 Dec 2026
 
 Market cap
 
@@ -14,7 +14,7 @@ A$13.40m
 
 Volume
 
-0
+57,385
 
 52-week range
 

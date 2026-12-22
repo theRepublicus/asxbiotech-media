@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/nx1/
 
 ASX · NX1 / Life sciences
 
-A$0.010 Last price · retrieved 22 Dec 2026
+A$0.0070 Last price · retrieved 22 Dec 2026
 
 Market cap
 
@@ -14,7 +14,7 @@ A$2.78m
 
 Volume
 
-800,000
+1,430,728
 
 52-week range
 

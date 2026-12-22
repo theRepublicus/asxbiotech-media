@@ -2,20 +2,13 @@
 
 Canonical source: https://asxbiotech.com.au/
 
-[ALA / Analysis Arovella Therapeutics achieves tumour regression in pancreatic cancer model with ALA-105 21 Dec 2026](https://asxbiotech.com.au/news/ala-03181010/)
+[NUZ / 22 Dec 2026 Neurizon issues 76,566,218 options at a 12 cent exercise price Neurizon Therapeutics issued 76,566,218 options on 22 December 2026. Each has an exercise price of $0.12.](https://asxbiotech.com.au/news/nuz-03181790/)
 
-### Latest announcements
+### Latest news
 
 [All news →](https://asxbiotech.com.au/news/)
 
-[DVL](https://asxbiotech.com.au/companies/dvl/) 22 Dec 2026
-[dorsaVi Cuts RRAM RESET Energy by 50% in Device Testing ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181636)
-
-[MEM](https://asxbiotech.com.au/companies/mem/) 22 Dec 2026
-[Memphasys secures Indian regulatory approval ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181632)
-
-[1AD](https://asxbiotech.com.au/companies/1ad/) 21 Dec 2026
-[1st Australian EW-001 manufacturing success ASX](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03180951)
+[OIL · 22 December 2026 Optiscan sends shareholders terms of its $0.10 entitlement offer](https://asxbiotech.com.au/news/oil-03181753/) [ALA · 21 December 2026 Arovella Therapeutics achieves tumour regression in pancreatic cancer model with ALA-105](https://asxbiotech.com.au/news/ala-03181010/) [CAN · 21 December 2026 Cann agrees to raise up to $250,000 in convertible notes](https://asxbiotech.com.au/news/can-03181070/) [MVF · 21 December 2026 Monash IVF at 57.5¢: revisiting the 90¢ proposal the board rejected](https://asxbiotech.com.au/news/monash-ivf-90c/)
 
 ### Close · 21 Dec 2026
 
@@ -43,12 +36,6 @@ First patient dosed in the Lilly olomorasib lung trial
 [AVH](https://asxbiotech.com.au/companies/avh/) Q4 2026
 Cash-flow breakeven in Q4 2026
 [Source](https://announcements.asx.com.au/asxpdf/20261106/pdf/0769b2p1xrdk35.pdf)
-
-### More analysis
-
-[All news →](https://asxbiotech.com.au/news/)
-
-[CAN · 21 December 2026 Cann raises $250k](https://asxbiotech.com.au/news/can-03181070/) [MVF · 21 December 2026 Monash IVF at 57.5¢: revisiting the 90¢ proposal the board rejected](https://asxbiotech.com.au/news/monash-ivf-90c/) [PAR · 18 December 2026 PAR to issue convertible notes](https://asxbiotech.com.au/news/par-03180746/) [RAC · 18 December 2026 Racura opens three more Australian sites for its HARNESS-1 lung cancer trial](https://asxbiotech.com.au/news/rac-03180357/)
 
 ### Sector analysis
 

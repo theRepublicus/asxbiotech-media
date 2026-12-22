@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/ivx/
 
 ASX · IVX / Life sciences
 
-A$0.034 Last price · retrieved 22 Dec 2026
+A$0.032 Last price · retrieved 22 Dec 2026
 
 Market cap
 
@@ -14,7 +14,7 @@ A$3.85m
 
 Volume
 
-0
+180,000
 
 52-week range
 

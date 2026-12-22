@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/enp/
 
 ASX · ENP / Life sciences
 
-A$0.026 Last price · retrieved 22 Dec 2026
+A$0.025 Last price · retrieved 22 Dec 2026
 
 Market cap
 
@@ -14,7 +14,7 @@ A$42.49m
 
 Volume
 
-378
+484,260
 
 52-week range
 

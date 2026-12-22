@@ -134,7 +134,7 @@ footer {margin-top:32px;border-top:1px solid var(--line)}
  .directory-row a{padding:6px 0}
  .directory-row .question{font-size:14px}
 }
-.directory a:hover,.resources a:hover,.brief:hover {color:var(--acc)}
+.directory a:hover,.resources a:hover {color:var(--acc)}
 .front {gap:38px;grid-template-columns:1.45fr 1fr;margin-bottom:36px}
 .front .lead {justify-content:flex-end;border:0;min-height:355px}
 .front .lead span {font-size:12px;text-transform:uppercase;letter-spacing:.08em}
@@ -144,9 +144,6 @@ footer {margin-top:32px;border-top:1px solid var(--line)}
 .front .row {margin:0}
 .front .head .link {font-size:13px}
 .front .pricegrid {font-variant-numeric:tabular-nums}
-.brief {display:block;padding:15px 0;border-bottom:1px solid var(--line)}
-.brief b {font:550 18px/1.3 var(--display)}
-.brief:last-child {border:0;padding-bottom:0}
 .lower {grid-template-columns:1.2fr 1fr}
 .resources {display:grid;grid-template-columns:repeat(3,1fr);gap:36px;margin:34px 0 80px}
 .resources h2 {border-bottom:2px solid var(--ink);padding-bottom:12px}
@@ -441,7 +438,10 @@ main a:focus-visible {outline: 2px solid var(--acc); outline-offset: 2px}
   background: url(cells.jpg) center 40% / cover;
 }
 .front .lead div > span {color: var(--acc); font: 700 .8125rem/1.4 var(--font); letter-spacing: .045em}
-.front .lead p {color: var(--mut); margin: 0}
+.front .lead p {color:var(--ink2);margin:0;font:400 1rem/1.5 var(--font)}
+.front #more-analysis {border-top:0}
+.front #more-analysis .article-row {padding:12px 0}
+.article-row:is(:hover,:focus-visible) b,.front .lead:is(:hover,:focus-visible) h1 {text-decoration:underline;text-decoration-thickness:.06em}
 .front .lead h1, .reading h1 {
   font: 650 clamp(1.875rem, 3.3vw, 2.75rem)/1.08 var(--serif);
   letter-spacing: -.018em;
@@ -452,7 +452,7 @@ main a:focus-visible {outline: 2px solid var(--acc); outline-offset: 2px}
 .front .head {border-top: 3px solid var(--ink); border-bottom: 1px solid var(--line); padding: 12px 0}
 :is(.stack .head, .resources, .sector-view) h2, .reading h2 {font: 700 1.25rem/1.2 var(--font); letter-spacing: -.02em}
 .reading h2 {font-size: 1.375rem}
-:is(#latest-announcements .brief .filing-title, .stack .row.article-row, .stack.news .row > a) > b {
+.stack .row.article-row > b {
   font: 600 1.3125rem/1.17 var(--serif);
   letter-spacing: -.01em;
 }
@@ -462,7 +462,7 @@ main a:focus-visible {outline: 2px solid var(--acc); outline-offset: 2px}
 @media (max-width: 580px) {
   .front .lead::after {flex-basis: 90px}
   :is(.stack .head, .resources, .sector-view) h2 {font-size: 1.125rem}
-  :is(#latest-announcements .brief .filing-title, .stack .row.article-row, .stack.news .row > a) > b {font-size: 1.1875rem}
+  .stack .row.article-row > b {font-size: 1.1875rem}
   .reading p.intro {font-size: 1.25rem; margin-top: 18px}
   .reading p {font-size: 1.125rem}
 }
@@ -476,13 +476,6 @@ main:focus {outline:none}
 .front .lead h1 .trial-id, .trial-id {
   display:inline-block;max-width:100%;white-space:normal;overflow-wrap:anywhere
 }
-.brief {padding:9px 0 13px}
-.brief .meta,.news .row .meta {display:flex;align-items:center;gap:10px;margin-bottom:3px}
-.brief .meta a,.news .row .meta a {display:inline-flex;align-items:center;min-height:32px}
-.filing-title {display:block;line-height:1.25;color:var(--ink)}
-.filing-title .format {font:650 12px var(--font);color:var(--acc);white-space:nowrap}
-.brief:hover {color:inherit}
-.filing-title:is(:hover,:focus-visible) b {text-decoration:underline;text-decoration-thickness:.06em}
 #result-count {display:block;color:var(--mut);font-size:13px;margin:4px 0 12px}
 .directory input {margin-bottom:4px}
 #empty,#start-watch,.no-records {background:var(--soft);padding:20px;margin:16px 0}
@@ -515,9 +508,7 @@ main:focus {outline:none}
   .front .lead h1 {margin:6px 0 8px}
   .front {gap:18px}
   main {padding-top:14px}
-  .brief .meta a,.news .row .meta a,.filing-title {min-height:44px}
-  .brief {padding:2px 0 10px}
-  .brief .meta {margin:0}
+
   .reading small {margin:0}
   .reading p {margin-bottom:8px}
   .reading h2 {margin-top:20px}
@@ -571,7 +562,6 @@ main .analytics-choice {width:100%}
 header.expanded-nav {position:static}
 .analytics-choice button,.rw-controls button {text-align:center}
 .analytics-choice button {flex-basis:0;flex-grow:1;max-width:170px;min-width:fit-content}
-.filing-title .format {display:inline-flex;align-items:center;gap:3px}
 #filter::placeholder {font-size:14px}
 @media(max-width:740px){
   .top nav {column-gap:6px}

@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/an1/
 
 ASX · AN1 / Life sciences
 
-A$0.0060 Last price · retrieved 22 Dec 2026
+A$0.0040 Last price · retrieved 22 Dec 2026
 
 Market cap
 
@@ -14,7 +14,7 @@ A$5.96m
 
 Volume
 
-0
+734,774
 
 52-week range
 
