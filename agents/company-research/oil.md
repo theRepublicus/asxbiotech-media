@@ -27,4 +27,4 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250829/pdf/06nlj3zg4lc7
 ### Operating cash flow
 
 Cash stood at A$11.09m on 30 September 2026. Operations used A$3.18m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760jjpzy5n036.pdf) . That outflow was 28.7% of closing cash. The comparison excludes subsequent funding and changes in spending.
-[OIL company profile →](https://asxbiotech.com.au/companies/oil/) [Optiscan sends shareholders terms of its $0.10 entitlement offer →](https://asxbiotech.com.au/news/oil-03181753/)
+[OIL company profile →](https://asxbiotech.com.au/companies/oil/) [Optiscan sends terms for partially underwritten offer of up to $10.1 million →](https://asxbiotech.com.au/news/oil-03181753/)

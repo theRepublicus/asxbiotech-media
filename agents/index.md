@@ -2,13 +2,13 @@
 
 Canonical source: https://asxbiotech.com.au/
 
-[CVB / 22 Dec 2026 CVB issues shares CurveBeam AI has issued 1,542,275 ordinary shares, as approved at the Company’s AGM on 30th November 2026](https://asxbiotech.com.au/news/cvb-03181877/)
+[CVB / 22 Dec 2026 CurveBeam AI issues 1,542,275 ordinary shares for director fees and incentives CurveBeam AI has issued 1,542,275 ordinary shares to cover fees for two directors and an incentive for a third. In a cleansing notice dated 22 December 2026, the medical imaging company said it had issued the shares the previous day under approvals given at its annual general meeting.](https://asxbiotech.com.au/news/cvb-03181877/)
 
 ### Latest news
 
 [All news →](https://asxbiotech.com.au/news/)
 
-[NUZ · 22 December 2026 Neurizon issues 76,566,218 options at a 12 cent exercise price](https://asxbiotech.com.au/news/nuz-03181790/) [OIL · 22 December 2026 Optiscan sends shareholders terms of its $0.10 entitlement offer](https://asxbiotech.com.au/news/oil-03181753/) [ALA · 21 December 2026 Arovella Therapeutics achieves tumour regression in pancreatic cancer model with ALA-105](https://asxbiotech.com.au/news/ala-03181010/) [CAN · 21 December 2026 Cann agrees to raise up to $250,000 in convertible notes](https://asxbiotech.com.au/news/can-03181070/)
+[NUZ · 22 December 2026 Neurizon issues 76,566,218 options with a 12 cent exercise price](https://asxbiotech.com.au/news/nuz-03181790/) [OIL · 22 December 2026 Optiscan sends terms for partially underwritten offer of up to $10.1 million](https://asxbiotech.com.au/news/oil-03181753/) [ALA · 21 December 2026 Arovella reports pancreatic tumour shrinkage in mice after one dose of armoured ALA-105](https://asxbiotech.com.au/news/ala-03181010/) [CAN · 21 December 2026 Cann signs conditional note deal for up to $250,000 with optional second tranche](https://asxbiotech.com.au/news/can-03181070/)
 
 ### Close · 22 Dec 2026
 

@@ -27,4 +27,4 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250822/pdf/06n5v4m6fy33
 ### Operating cash flow
 
 Cash stood at A$11.60m on 30 September 2026. Operations used A$2.73m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261023/pdf/075nyk65qdk1dd.pdf) . That outflow was 23.5% of closing cash. The comparison excludes subsequent funding and changes in spending.
-[ALA company profile →](https://asxbiotech.com.au/companies/ala/) [Arovella Therapeutics achieves tumour regression in pancreatic cancer model with ALA-105 →](https://asxbiotech.com.au/news/ala-03181010/)
+[ALA company profile →](https://asxbiotech.com.au/companies/ala/) [Arovella reports pancreatic tumour shrinkage in mice after one dose of armoured ALA-105 →](https://asxbiotech.com.au/news/ala-03181010/)

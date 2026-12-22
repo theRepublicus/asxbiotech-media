@@ -242,6 +242,6 @@ David Williams Non-Executive Chair [Source](https://announcements.asx.com.au/asx
 Mark Diamond Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20261116/pdf/076n9vcrhcg7sf.pdf)
 
 Dr Michael Thurn Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260820/pdf/072zv03q8lwnf8.pdf)
-[Analysis · What does the first ALA-101 dose group establish? →](https://asxbiotech.com.au/company-research/ala/) [Arovella Therapeutics achieves tumour regression in pancreatic cancer model with ALA-105 →](https://asxbiotech.com.au/news/ala-03181010/)
+[Analysis · What does the first ALA-101 dose group establish? →](https://asxbiotech.com.au/company-research/ala/) [Arovella reports pancreatic tumour shrinkage in mice after one dose of armoured ALA-105 →](https://asxbiotech.com.au/news/ala-03181010/)
 
 [All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/ala/posts/)

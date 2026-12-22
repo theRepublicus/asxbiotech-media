@@ -10,13 +10,13 @@ Selected public ASX disclosures. Cite the canonical page and original PDF. Filin
 
 Canonical source: https://asxbiotech.com.au/
 
-[CVB / 22 Dec 2026 CVB issues shares CurveBeam AI has issued 1,542,275 ordinary shares, as approved at the Company’s AGM on 30th November 2026](https://asxbiotech.com.au/news/cvb-03181877/)
+[CVB / 22 Dec 2026 CurveBeam AI issues 1,542,275 ordinary shares for director fees and incentives CurveBeam AI has issued 1,542,275 ordinary shares to cover fees for two directors and an incentive for a third. In a cleansing notice dated 22 December 2026, the medical imaging company said it had issued the shares the previous day under approvals given at its annual general meeting.](https://asxbiotech.com.au/news/cvb-03181877/)
 
 ### Latest news
 
 [All news →](https://asxbiotech.com.au/news/)
 
-[NUZ · 22 December 2026 Neurizon issues 76,566,218 options at a 12 cent exercise price](https://asxbiotech.com.au/news/nuz-03181790/) [OIL · 22 December 2026 Optiscan sends shareholders terms of its $0.10 entitlement offer](https://asxbiotech.com.au/news/oil-03181753/) [ALA · 21 December 2026 Arovella Therapeutics achieves tumour regression in pancreatic cancer model with ALA-105](https://asxbiotech.com.au/news/ala-03181010/) [CAN · 21 December 2026 Cann agrees to raise up to $250,000 in convertible notes](https://asxbiotech.com.au/news/can-03181070/)
+[NUZ · 22 December 2026 Neurizon issues 76,566,218 options with a 12 cent exercise price](https://asxbiotech.com.au/news/nuz-03181790/) [OIL · 22 December 2026 Optiscan sends terms for partially underwritten offer of up to $10.1 million](https://asxbiotech.com.au/news/oil-03181753/) [ALA · 21 December 2026 Arovella reports pancreatic tumour shrinkage in mice after one dose of armoured ALA-105](https://asxbiotech.com.au/news/ala-03181010/) [CAN · 21 December 2026 Cann signs conditional note deal for up to $250,000 with optional second tranche](https://asxbiotech.com.au/news/can-03181070/)
 
 ### Close · 22 Dec 2026
 
@@ -3985,9 +3985,9 @@ As of 22 Dec 2026 · Historical cash scenarios. The ranked comparison uses recon
 
 45 of 118 in quarterly comparison
 
-9 under 12 months, unflagged
+10 under 12 months, unflagged
 
-28 for review
+27 for review
 
 Methodology and review flags
 
@@ -4137,7 +4137,7 @@ Appendix 4C filed 30 Oct 2026 · Available funding $4.329m · [Model spending ch
 Disclosures to check
 18 Dec 2026 · [Voluntary Administration Update](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03180638)
 
-[OSS](https://asxbiotech.com.au/companies/oss/#funds) OCEAN SCIENCES LTD Check later filings
+[OSS](https://asxbiotech.com.au/companies/oss/#funds) OCEAN SCIENCES LTD
 
 $0.072m
 
@@ -4158,10 +4158,6 @@ Appendix 4C filed 30 Oct 2026 · Available funding $0.072m · [Model spending ch
 [30 Sep 2026](https://announcements.asx.com.au/asxpdf/20261030/pdf/076236lmvgmcf0.pdf) · Cash $0.072m · Outflow $0.177m
 
 [30 Jun 2026](https://announcements.asx.com.au/asxpdf/20260731/pdf/072984lflhs7vg.pdf) · Cash $0.253m · Outflow $0.468m
-Disclosures to check
-4 Nov 2026 · [Ocean Sciences secures commitments for $700,000 Placement](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03161914)
-
-2 Nov 2026 · [Trading Halt](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03160982)
 
 [IMU](https://asxbiotech.com.au/companies/imu/#funds) IMUGENE LIMITED
 
@@ -9640,7 +9636,7 @@ David Williams Non-Executive Chair [Source](https://announcements.asx.com.au/asx
 Mark Diamond Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20261116/pdf/076n9vcrhcg7sf.pdf)
 
 Dr Michael Thurn Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260820/pdf/072zv03q8lwnf8.pdf)
-[Analysis · What does the first ALA-101 dose group establish? →](https://asxbiotech.com.au/company-research/ala/) [Arovella Therapeutics achieves tumour regression in pancreatic cancer model with ALA-105 →](https://asxbiotech.com.au/news/ala-03181010/)
+[Analysis · What does the first ALA-101 dose group establish? →](https://asxbiotech.com.au/company-research/ala/) [Arovella reports pancreatic tumour shrinkage in mice after one dose of armoured ALA-105 →](https://asxbiotech.com.au/news/ala-03181010/)
 
 [All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/ala/posts/)
 
@@ -13942,7 +13938,7 @@ Mr Peter Kopanidis Director [Source](https://asx.api.markitdigital.com/asx-resea
 Mr Douglas Rathbone Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/CAN/about)
 
 Mr Mike Ryan Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/CAN/about)
-[Analysis · How quickly do Mildura shipments turn into cash? →](https://asxbiotech.com.au/company-research/can/) [Cann agrees to raise up to $250,000 in convertible notes →](https://asxbiotech.com.au/news/can-03181070/)
+[Analysis · How quickly do Mildura shipments turn into cash? →](https://asxbiotech.com.au/company-research/can/) [Cann signs conditional note deal for up to $250,000 with optional second tranche →](https://asxbiotech.com.au/news/can-03181070/)
 
 [All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)
 
@@ -16763,7 +16759,7 @@ Dr Yu Peng Executive Director and Chief Technology Officer (AI) [Source](https:/
 Patrick Fisher Independent Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260831/pdf/073h2l0hdhyktj.pdf)
 
 Dan Pryor Independent Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20261026/pdf/075s1gp8sw84fs.pdf)
-[Analysis · Would a new HiRise indication lift use of existing scanners? →](https://asxbiotech.com.au/company-research/cvb/) [CVB issues shares →](https://asxbiotech.com.au/news/cvb-03181877/)
+[Analysis · Would a new HiRise indication lift use of existing scanners? →](https://asxbiotech.com.au/company-research/cvb/) [CurveBeam AI issues 1,542,275 ordinary shares for director fees and incentives →](https://asxbiotech.com.au/news/cvb-03181877/)
 
 [All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/cvb/posts/)
 
@@ -27363,7 +27359,7 @@ Marcus Hughes Non-Executive Director [Source](https://announcements.asx.com.au/a
 Dr Katie MacFarlane Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260825/pdf/07364449qmqfb2.pdf)
 
 Dr Ross Murdoch Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20261130/pdf/0777rrtjz5q678.pdf)
-[Analysis · What does expanded access add to the NUZ-001 evidence? →](https://asxbiotech.com.au/company-research/nuz/) [Neurizon issues 76,566,218 options at a 12 cent exercise price →](https://asxbiotech.com.au/news/nuz-03181790/)
+[Analysis · What does expanded access add to the NUZ-001 evidence? →](https://asxbiotech.com.au/company-research/nuz/) [Neurizon issues 76,566,218 options with a 12 cent exercise price →](https://asxbiotech.com.au/news/nuz-03181790/)
 
 [All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/nuz/posts/)
 
@@ -28510,7 +28506,7 @@ Karen Borg Non-Executive Director [Source](https://announcements.asx.com.au/asxp
 Ron Song Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260825/pdf/0735bsk9nqvgbr.pdf)
 
 Russell Low Non-Executive Director (Clermont nominee) [Source](https://announcements.asx.com.au/asxpdf/20261105/pdf/0768dyrkwf65fr.pdf)
-[Analysis · What can InVue reference sites establish before launch? →](https://asxbiotech.com.au/company-research/oil/) [Optiscan sends shareholders terms of its $0.10 entitlement offer →](https://asxbiotech.com.au/news/oil-03181753/)
+[Analysis · What can InVue reference sites establish before launch? →](https://asxbiotech.com.au/company-research/oil/) [Optiscan sends terms for partially underwritten offer of up to $10.1 million →](https://asxbiotech.com.au/news/oil-03181753/)
 
 [All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/oil/posts/)
 
@@ -28751,20 +28747,6 @@ Price source
 
 [All filings](https://www.asx.com.au/markets/company/oss)
 
-4 Nov 2026 [Ocean Sciences secures commitments for $700,000 Placement](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03161914)
-
-2 Nov 2026 [Trading Halt](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03160982)
-
-30 Oct 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261030/pdf/076236lmvgmcf0.pdf)
-
-28 Oct 2026 [R&D PROGRAM TO TARGET RETIRED DATA CENTRE RECYCLING](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03158327)
-
-21 Oct 2026 [First commercial sale of Spinosum seaweed to China](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03155079)
-
-Earlier announcements
-
-20 Oct 2026 [Non-Binding MOU with Australia-Indonesia Centre](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03154501)
-
 31 Aug 2026 [Preliminary Final Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03133633)
 
 11 Aug 2026 [Notice of General Meeting, Proxy Form & Access Letter](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03124070)
@@ -28775,7 +28757,21 @@ Earlier announcements
 
 28 May 2026 [Strong seaweed trading results A$3.33M over first 12 months](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03098468)
 
+Earlier announcements
+
 7 May 2026 [Update to Quarterly Activities Report](https://announcements.asx.com.au/asxpdf/20260507/pdf/06zchbky25xnx7.pdf)
+
+7 May 2026 [Testing Agreement Executed for Project Giddy-Up](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03091535)
+
+6 May 2026 [Binding MoU to Progress Development of Makassar Coastal Site](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03090973)
+
+30 Apr 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260430/pdf/06z2kq52jdrpll.pdf)
+
+28 Apr 2026 [Trading Results Rebound as Seasonal Conditions Improve](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03086889)
+
+23 Apr 2026 [Development of Seaweed-based anti-aging supplement](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03085572)
+
+22 Apr 2026 [BPH Global Secures Coastal Site for Seaweed Cultivation](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03085101)
 
 ### What to watch
 
@@ -29236,7 +29232,7 @@ Directors · 22 Dec 2026
 Mr Paul Rennie Chair, CEO [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/PAR/about)
 
 Mr Amos Meltzer Independent Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/PAR/about)
-[Analysis · What would a restructuring vote mean for existing shares? →](https://asxbiotech.com.au/company-research/par/) [PAR to issue convertible notes →](https://asxbiotech.com.au/news/par-03180746/)
+[Analysis · What would a restructuring vote mean for existing shares? →](https://asxbiotech.com.au/company-research/par/) [Paradigm proposes up to 2,180 convertible notes subject to creditor and other conditions →](https://asxbiotech.com.au/news/par-03180746/)
 
 [All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)
 
@@ -36401,7 +36397,7 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250822/pdf/06n5v4m6fy33
 ### Operating cash flow
 
 Cash stood at A$11.60m on 30 September 2026. Operations used A$2.73m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261023/pdf/075nyk65qdk1dd.pdf) . That outflow was 23.5% of closing cash. The comparison excludes subsequent funding and changes in spending.
-[ALA company profile →](https://asxbiotech.com.au/companies/ala/) [Arovella Therapeutics achieves tumour regression in pancreatic cancer model with ALA-105 →](https://asxbiotech.com.au/news/ala-03181010/)
+[ALA company profile →](https://asxbiotech.com.au/companies/ala/) [Arovella reports pancreatic tumour shrinkage in mice after one dose of armoured ALA-105 →](https://asxbiotech.com.au/news/ala-03181010/)
 
 ---
 
@@ -36966,7 +36962,7 @@ Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/CAN/
 ### Operating cash flow
 
 Cash stood at A$49,000 on 30 September 2026. Operations used A$733,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261030/pdf/076134l78vg6tt.pdf) . That outflow was 1495.9% of closing cash. The comparison excludes subsequent funding and changes in spending.
-[CAN company profile →](https://asxbiotech.com.au/companies/can/) [Cann agrees to raise up to $250,000 in convertible notes →](https://asxbiotech.com.au/news/can-03181070/)
+[CAN company profile →](https://asxbiotech.com.au/companies/can/) [Cann signs conditional note deal for up to $250,000 with optional second tranche →](https://asxbiotech.com.au/news/can-03181070/)
 
 ---
 
@@ -37329,7 +37325,7 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250930/pdf/06pvqkkpgz1h
 ### What moved the cash balance?
 
 Cash stood at A$5.83m on 30 September 2026. Operations used A$1.36m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261021/pdf/075ktxjwl30cgy.pdf) . Compared with [30 June 2026](https://announcements.asx.com.au/asxpdf/20260708/pdf/071hk0pzjwlvn4.pdf) , cash rose by A$4.19m. That left A$5.55m more cash than operating flows alone explain. Check investing, financing and exchange movements in the cash flow statement.
-[CVB company profile →](https://asxbiotech.com.au/companies/cvb/) [CVB issues shares →](https://asxbiotech.com.au/news/cvb-03181877/)
+[CVB company profile →](https://asxbiotech.com.au/companies/cvb/) [CurveBeam AI issues 1,542,275 ordinary shares for director fees and incentives →](https://asxbiotech.com.au/news/cvb-03181877/)
 
 ---
 
@@ -38752,7 +38748,7 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250826/pdf/06nbsr5kvmcy
 ### Operating cash flow
 
 Cash stood at A$11.43m on 30 September 2026. Operations used A$7.90m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261028/pdf/075wkwkcr6tdlb.pdf) . That outflow was 69.1% of closing cash. The comparison excludes subsequent funding and changes in spending.
-[NUZ company profile →](https://asxbiotech.com.au/companies/nuz/) [Neurizon issues 76,566,218 options at a 12 cent exercise price →](https://asxbiotech.com.au/news/nuz-03181790/)
+[NUZ company profile →](https://asxbiotech.com.au/companies/nuz/) [Neurizon issues 76,566,218 options with a 12 cent exercise price →](https://asxbiotech.com.au/news/nuz-03181790/)
 
 ---
 
@@ -38917,7 +38913,7 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250829/pdf/06nlj3zg4lc7
 ### Operating cash flow
 
 Cash stood at A$11.09m on 30 September 2026. Operations used A$3.18m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760jjpzy5n036.pdf) . That outflow was 28.7% of closing cash. The comparison excludes subsequent funding and changes in spending.
-[OIL company profile →](https://asxbiotech.com.au/companies/oil/) [Optiscan sends shareholders terms of its $0.10 entitlement offer →](https://asxbiotech.com.au/news/oil-03181753/)
+[OIL company profile →](https://asxbiotech.com.au/companies/oil/) [Optiscan sends terms for partially underwritten offer of up to $10.1 million →](https://asxbiotech.com.au/news/oil-03181753/)
 
 ---
 
@@ -39049,7 +39045,7 @@ Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/PAR/
 ### What moved the cash balance?
 
 Cash stood at A$4.33m on 30 September 2026. Operations used A$13.45m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261030/pdf/07616s8264lg0s.pdf) . Compared with [30 June 2026](https://announcements.asx.com.au/asxpdf/20260730/pdf/0726x0h0vsbj3j.pdf) , cash fell by A$11.04m. That left A$2.41m more cash than operating flows alone explain. Check investing, financing and exchange movements in the cash flow statement.
-[PAR company profile →](https://asxbiotech.com.au/companies/par/) [PAR to issue convertible notes →](https://asxbiotech.com.au/news/par-03180746/)
+[PAR company profile →](https://asxbiotech.com.au/companies/par/) [Paradigm proposes up to 2,180 convertible notes subject to creditor and other conditions →](https://asxbiotech.com.au/news/par-03180746/)
 
 ---
 
@@ -41379,12 +41375,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 4 Nov 2026 · Clinical
 
-[OSS](https://asxbiotech.com.au/companies/oss/)
-
-### [Ocean Sciences secures commitments for $700,000 Placement](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03161914)
-
-4 Nov 2026 · Other
-
 [RAD](https://asxbiotech.com.au/companies/rad/)
 
 ### [RAD Alignment with US FDA for Development of RAD101](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03161787)
@@ -41462,12 +41452,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 ### [Strongest U.S. Remplir Sales Month Since Launch](https://announcements.asx.com.au/asxpdf/20261102/pdf/0763vcp2zyh7z8.pdf)
 
 2 Nov 2026 · Guidance
-
-[OSS](https://asxbiotech.com.au/companies/oss/)
-
-### [Trading Halt](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03160982)
-
-2 Nov 2026 · Other
 
 [PIQ](https://asxbiotech.com.au/companies/piq/)
 
@@ -41604,12 +41588,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 [OSL](https://asxbiotech.com.au/companies/osl/)
 
 ### [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760p4yct1xt44.pdf)
-
-30 Oct 2026 · Other
-
-[OSS](https://asxbiotech.com.au/companies/oss/)
-
-### [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261030/pdf/076236lmvgmcf0.pdf)
 
 30 Oct 2026 · Other
 
@@ -41868,12 +41846,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 [NXN](https://asxbiotech.com.au/companies/nxn/)
 
 ### [Quarterly Report - Q1 FY27](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03158124)
-
-28 Oct 2026 · Other
-
-[OSS](https://asxbiotech.com.au/companies/oss/)
-
-### [R&D PROGRAM TO TARGET RETIRED DATA CENTRE RECYCLING](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03158327)
 
 28 Oct 2026 · Other
 
@@ -42243,12 +42215,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 21 Oct 2026 · Other
 
-[OSS](https://asxbiotech.com.au/companies/oss/)
-
-### [First commercial sale of Spinosum seaweed to China](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03155079)
-
-21 Oct 2026 · Other
-
 [PIQ](https://asxbiotech.com.au/companies/piq/)
 
 ### [Proteomics International receives $2.0m in R&D tax incentive](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03155075)
@@ -42278,12 +42244,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 ### [EBR Submits TGA ARTG Application for WiSE System](https://announcements.asx.com.au/asxpdf/20261020/pdf/075jd4gcpn73kw.pdf)
 
 20 Oct 2026 · Regulatory
-
-[OSS](https://asxbiotech.com.au/companies/oss/)
-
-### [Non-Binding MOU with Australia-Indonesia Centre](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03154501)
-
-20 Oct 2026 · Other
 
 [PER](https://asxbiotech.com.au/companies/per/)
 
@@ -46491,6 +46451,12 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 7 May 2026 · Other
 
+[OSS](https://asxbiotech.com.au/companies/oss/)
+
+### [Testing Agreement Executed for Project Giddy-Up](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03091535)
+
+7 May 2026 · Other
+
 [PYC](https://asxbiotech.com.au/companies/pyc/)
 
 ### [PKD - Initiation of Multiple Dose Clinical Trial](https://announcements.asx.com.au/asxpdf/20260507/pdf/06zbl2gx1fp0dt.pdf)
@@ -46512,6 +46478,12 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 [LGP](https://asxbiotech.com.au/companies/lgp/)
 
 ### [Investor webinar invitation - March 2026 Quarterly & 4C](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03090994)
+
+6 May 2026 · Other
+
+[OSS](https://asxbiotech.com.au/companies/oss/)
+
+### [Binding MoU to Progress Development of Makassar Coastal Site](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03090973)
 
 6 May 2026 · Other
 
@@ -46641,6 +46613,12 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 30 Apr 2026 · Guidance
 
+[OSS](https://asxbiotech.com.au/companies/oss/)
+
+### [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260430/pdf/06z2kq52jdrpll.pdf)
+
+30 Apr 2026 · Other
+
 [PER](https://asxbiotech.com.au/companies/per/)
 
 ### [Quarterly Activities Report and Appendix 4C](https://announcements.asx.com.au/asxpdf/20260430/pdf/06z1bzpl077ffc.pdf)
@@ -46767,6 +46745,12 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 28 Apr 2026 · Clinical
 
+[OSS](https://asxbiotech.com.au/companies/oss/)
+
+### [Trading Results Rebound as Seasonal Conditions Improve](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03086889)
+
+28 Apr 2026 · Other
+
 [PYC](https://asxbiotech.com.au/companies/pyc/)
 
 ### [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260428/pdf/06yxn87l39kknx.pdf)
@@ -46833,6 +46817,12 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 23 Apr 2026 · Other
 
+[OSS](https://asxbiotech.com.au/companies/oss/)
+
+### [Development of Seaweed-based anti-aging supplement](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03085572)
+
+23 Apr 2026 · Other
+
 [TTX](https://asxbiotech.com.au/companies/ttx/)
 
 ### [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260423/pdf/06ys7ffgb967tk.pdf)
@@ -46844,6 +46834,12 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 ### [Trading update and reduction to FY26 earnings guidance](https://announcements.asx.com.au/asxpdf/20260422/pdf/06yqjm0ttfryc1.pdf)
 
 22 Apr 2026 · Guidance
+
+[OSS](https://asxbiotech.com.au/companies/oss/)
+
+### [BPH Global Secures Coastal Site for Seaweed Cultivation](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03085101)
+
+22 Apr 2026 · Other
 
 [ACL](https://asxbiotech.com.au/companies/acl/)
 
@@ -52487,7 +52483,7 @@ Canonical source: https://asxbiotech.com.au/news/
 
 [Search filings →](https://asxbiotech.com.au/filings/)
 
-[CVB · 22 December 2026 CVB issues shares CurveBeam AI has issued 1,542,275 ordinary shares, as approved at the Company’s AGM on 30th November 2026](https://asxbiotech.com.au/news/cvb-03181877/) [NUZ · 22 December 2026 Neurizon issues 76,566,218 options at a 12 cent exercise price Neurizon Therapeutics issued 76,566,218 options on 22 December 2026. Each has an exercise price of $0.12.](https://asxbiotech.com.au/news/nuz-03181790/) [OIL · 22 December 2026 Optiscan sends shareholders terms of its $0.10 entitlement offer Optiscan Imaging has sent eligible shareholders documents for a partially underwritten offer to raise up to $10.1 million at $0.10 a share.](https://asxbiotech.com.au/news/oil-03181753/) [ALA · 21 December 2026 Arovella Therapeutics achieves tumour regression in pancreatic cancer model with ALA-105 Arovella Therapeutics has announced that a single dose of its IL-12-TM-armoured CAR-iNKT cell therapy, ALA-105 , has resulted in substantial regression of established pancreatic tumours in a preclinical study](https://asxbiotech.com.au/news/ala-03181010/) [CAN · 21 December 2026 Cann agrees to raise up to $250,000 in convertible notes Cann Group has agreed to issue unsecured convertible notes to an existing shareholder. Half of the potential $250,000 raise depends on Cann choosing to request a second tranche.](https://asxbiotech.com.au/news/can-03181070/) [MVF · 21 December 2026 Monash IVF at 57.5¢: revisiting the 90¢ proposal the board rejected Monash IVF closed on Friday 18 December at 57.5¢. That is exactly where it closed on 20 November, the day it warned on earnings. The biggest one-day move in this comparison came seven months after the board rejected 90¢ a share.](https://asxbiotech.com.au/news/monash-ivf-90c/) [PAR · 18 December 2026 PAR to issue convertible notes PARADIGM BIOPHARMACEUTICALS LIMITED is proposing to issue 2,180 convertible notes, with the issue date set for 21/12/2026](https://asxbiotech.com.au/news/par-03180746/) [RAC · 18 December 2026 Racura opens three more Australian sites for its HARNESS-1 lung cancer trial Racura Oncology now has four Australian sites open for enrolment in HARNESS-1 . At Monash Health, a candidate for the next dose of RC220 was in final screening when the company reported on 18 December 2026.](https://asxbiotech.com.au/news/rac-03180357/)
+[CVB · 22 December 2026 CurveBeam AI issues 1,542,275 ordinary shares for director fees and incentives CurveBeam AI has issued 1,542,275 ordinary shares to cover fees for two directors and an incentive for a third. In a cleansing notice dated 22 December 2026, the medical imaging company said it had issued the shares the previous day under approvals given at its annual general meeting.](https://asxbiotech.com.au/news/cvb-03181877/) [NUZ · 22 December 2026 Neurizon issues 76,566,218 options with a 12 cent exercise price Neurizon Therapeutics issued 76,566,218 options on 22 December 2026, with a distribution report showing that 104 holders accounted for 95.77% of the new class. Each option carries an exercise price of 12 cents and expires in June 2028.](https://asxbiotech.com.au/news/nuz-03181790/) [OIL · 22 December 2026 Optiscan sends terms for partially underwritten offer of up to $10.1 million Optiscan Imaging has opened its partially underwritten entitlement offer to eligible shareholders and sent them personalised acceptance forms. The medical device company is seeking up to approximately $10.1 million before costs at an issue price of $0.10 a share.](https://asxbiotech.com.au/news/oil-03181753/) [ALA · 21 December 2026 Arovella reports pancreatic tumour shrinkage in mice after one dose of armoured ALA-105 Arovella Therapeutics said a single intravenous dose of its experimental cell therapy ALA-105 substantially shrank established pancreatic tumours in mice. Researchers at the University of North Carolina at Chapel Hill found that an unarmoured version of the cells did not achieve comparable control of the primary tumours at the same dose.](https://asxbiotech.com.au/news/ala-03181010/) [CAN · 21 December 2026 Cann signs conditional note deal for up to $250,000 with optional second tranche Cann Group has signed a conditional agreement with an existing shareholder to raise up to $250,000 before costs through unsecured convertible notes. The company expects the first $125,000 within two business days of signing. It must elect to draw the balance if it wants the full amount.](https://asxbiotech.com.au/news/can-03181070/) [MVF · 21 December 2026 Monash IVF at 57.5¢: revisiting the 90¢ proposal the board rejected Monash IVF closed on Friday 18 December at 57.5¢. That is exactly where it closed on 20 November, the day it warned on earnings. The biggest one-day move in this comparison came seven months after the board rejected 90¢ a share.](https://asxbiotech.com.au/news/monash-ivf-90c/) [PAR · 18 December 2026 Paradigm proposes up to 2,180 convertible notes subject to creditor and other conditions Paradigm Biopharmaceuticals has proposed issuing up to 2,180 convertible notes at a thousand Australian dollars each, subject to conditions involving its administrators, creditors and Obsidian. The ASX filing dated 18 December 2026 names 21 December as the proposed issue date. It does not confirm completion.](https://asxbiotech.com.au/news/par-03180746/) [RAC · 18 December 2026 Racura opens three more Australian sites for its HARNESS-1 lung cancer trial Racura Oncology has opened three more Australian sites for its HARNESS-1 lung cancer trial, taking the number of active centres to four. The new sites are screening patients. At Monash Health, a patient was in final screening for the next dose of RC220 when Racura reported on 18 December 2026.](https://asxbiotech.com.au/news/rac-03180357/)
 
 ### Sector analysis
 
@@ -52497,19 +52493,19 @@ Canonical source: https://asxbiotech.com.au/news/
 
 ---
 
-# Arovella Therapeutics achieves tumour regression in pancreatic cancer model with ALA-105
+# Arovella reports pancreatic tumour shrinkage in mice after one dose of armoured ALA-105
 
 Canonical source: https://asxbiotech.com.au/news/ala-03181010/
 
 [News & analysis](https://asxbiotech.com.au/news/) / ALA · Announcement analysis
 
-## Arovella Therapeutics achieves tumour regression in pancreatic cancer model with ALA-105
+## Arovella reports pancreatic tumour shrinkage in mice after one dose of armoured ALA-105
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/)
 
 AI-assisted · Source checked · Filing 21 December 2026
 
-Arovella Therapeutics has announced that a single dose of its IL-12-TM-armoured CAR-iNKT cell therapy, ALA-105 , has resulted in substantial regression of established pancreatic tumours in a preclinical study [2026-12-21 p. 1](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782bwc55wy2l9.pdf#page=1)
+Arovella Therapeutics said a single intravenous dose of its experimental cell therapy ALA-105 substantially shrank established pancreatic tumours in mice. Researchers at the University of North Carolina at Chapel Hill found that an unarmoured version of the cells did not achieve comparable control of the primary tumours at the same dose. [2026-12-21 p. 1](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782bwc55wy2l9.pdf#page=1)
 
 ### ALA share price and disclosures
 
@@ -52519,40 +52515,40 @@ and reflect all news that day. The ASX 200, where available, starts at the same 
 
 ### What changed
 
-This result builds on the company's previously reported positive preclinical results in a gastric cancer model, and demonstrates the potential of ALA-105 to target multiple solid tumour types, including pancreatic cancer, which is one of the most challenging cancers to treat [2026-12-21 p. 1](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782bwc55wy2l9.pdf#page=1) · [2026-12-21 p. 3](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782bwc55wy2l9.pdf#page=3)
+The pancreatic study follows earlier gastric cancer findings. Researchers implanted human pancreatic cancer cells carrying the CLDN18.2 target directly into the pancreas of mice. They then compared treatments using CAR-iNKT cells directed at that target. The researchers tested cells with and without the membrane-bound form of interleukin-12 that Arovella calls armouring, alongside control groups. [2026-12-21 p. 1](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782bwc55wy2l9.pdf#page=1)
 
 ### Why it matters
 
-The achievement of tumour regression in a pancreatic cancer model with ALA-105 is a significant milestone for Arovella Therapeutics, as it demonstrates the potential of the company's CAR-iNKT cell therapy platform to treat solid tumours, and may provide a new treatment option for patients with pancreatic cancer [2026-12-21 p. 1](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782bwc55wy2l9.pdf#page=1) · [2026-12-21 p. 2](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782bwc55wy2l9.pdf#page=2)
+The location of the tumours matters to the interpretation of the experiment. Growing them in the pancreas rather than under the skin meant the injected cells had to travel through the bloodstream, reach the organ and enter the tumours. Arovella reported regression after a dose of 4 million armoured cells. Researchers used changes in a light signal to track tumour burden. [2026-12-21 p. 1](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782bwc55wy2l9.pdf#page=1) · [2026-12-21 p. 2](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782bwc55wy2l9.pdf#page=2)
 
 ### What remains unclear
 
-While the results are encouraging, they are based on a preclinical study and further testing is needed to confirm the safety and efficacy of ALA-105 in humans [2026-12-21 p. 1](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782bwc55wy2l9.pdf#page=1) · [2026-12-21 p. 4](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782bwc55wy2l9.pdf#page=4)
+The comparison also showed a difference between local growth and spread. Although the unarmoured cells did little to control the original tumours, Arovella said they prevented metastatic lesions. Control mice developed nodules on nearby organs. The researchers stopped quantifying the imaging signal once it reached saturation. These mouse findings cannot establish the effect of either treatment in patients. [2026-12-21 p. 1](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782bwc55wy2l9.pdf#page=1) · [2026-12-21 p. 2](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782bwc55wy2l9.pdf#page=2)
 
 ### What to watch
 
-Arovella Therapeutics plans to progress ALA-105 towards clinical development, with next steps including engagement with the US FDA, optimisation of the CLDN18.2 CAR and IL-12-TM construct, and additional IND-enabling nonclinical studies [2026-12-21 p. 3](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782bwc55wy2l9.pdf#page=3) · [2026-12-21 p. 4](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782bwc55wy2l9.pdf#page=4)
+Arovella identified manufacturing scale-up and planned discussions with the US Food and Drug Administration in early 2027 as priorities. It also reported a voucher to extend preclinical work on ALA-105 . The next regulatory question is how those discussions shape the path to testing the armoured therapy in people. [2026-12-21 p. 1](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782bwc55wy2l9.pdf#page=1)
 [ALA company profile →](https://asxbiotech.com.au/companies/ala/)
 
 ---
 
-# Cann agrees to raise up to $250,000 in convertible notes
+# Cann signs conditional note deal for up to $250,000 with optional second tranche
 
 Canonical source: https://asxbiotech.com.au/news/can-03181070/
 
 [News & analysis](https://asxbiotech.com.au/news/) / CAN · Announcement analysis
 
-## Cann agrees to raise up to $250,000 in convertible notes
+## Cann signs conditional note deal for up to $250,000 with optional second tranche
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/)
 
 AI-assisted · Source checked · Filing 21 December 2026
 
-Cann Group has agreed to issue unsecured convertible notes to an existing shareholder. Half of the potential $250,000 raise depends on Cann choosing to request a second tranche. [2026-12-21 p. 1](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782h573vx3n5c.pdf#page=1)
+Cann Group has signed a conditional agreement with an existing shareholder to raise up to $250,000 before costs through unsecured convertible notes. The company expects the first $125,000 within two business days of signing. It must elect to draw the balance if it wants the full amount. [2026-12-21 p. 1](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782h573vx3n5c.pdf#page=1) · [2026-12-21 p. 2](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782h573vx3n5c.pdf#page=2)
 
 ### CAN share price and disclosures
 
-[2026-12-21 · Cann agrees to raise up to $250,000 in convertible notes](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782h573vx3n5c.pdf#page=1) · No matching trading session in this chart.
+[2026-12-21 · Cann signs conditional note deal for up to $250,000 with optional second tranche](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782h573vx3n5c.pdf#page=1) · No matching trading session in this chart.
 
 Select a marker or disclosure for the source. Moves compare consecutive traded closes
 and reflect all news that day. The ASX 200, where available, starts at the same price.
@@ -52560,40 +52556,40 @@ and reflect all news that day. The ASX 200, where available, starts at the same 
 
 ### What changed
 
-The first $125,000 is due within two business days of signing. To request the second $125,000, Cann must give notice after 15 January 2027 and on or before 31 January 2027. [2026-12-21 p. 1](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782h573vx3n5c.pdf#page=1)
+The investor, described by Cann as a sophisticated investor, would take up to 10 notes with a face value of $25,000 each. The first tranche comprises five notes. Cann plans to use the money for working capital as it pursues its goal of positive EBITDA. The agreement carries no brokerage, lead manager or commitment fees. [2026-12-21 p. 1](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782h573vx3n5c.pdf#page=1) · [2026-12-21 p. 2](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782h573vx3n5c.pdf#page=2)
 
 ### Why it matters
 
-Cann plans to use the money for working capital as it works towards its goal of positive EBITDA. [2026-12-21 p. 1](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782h573vx3n5c.pdf#page=1)
+The notes carry simple interest of 10% a year, accruing daily. Cann will add that interest to the outstanding balance. On conversion, the accrued interest converts alongside the face value. On redemption, it is payable to the investor. Each note matures 24 months after issue and ranks behind Cann’s senior secured lender but alongside its other unsecured creditors. [2026-12-21 p. 2](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782h573vx3n5c.pdf#page=2)
 
 ### What remains unclear
 
-The headline amount is the maximum before costs. The agreement alone does not establish that Cann has received both tranches. [2026-12-21 p. 1](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782h573vx3n5c.pdf#page=1)
+Both tranches depend on conditions including senior lender consent if required and the absence of an adverse ASX assessment of the terms under Listing Rule 6.1. The second tranche also requires that no default under the first tranche is continuing when it is issued. Separately, the investor is to receive 2,500,000 unquoted options exercisable at $0.007 each. Exercise proceeds remain uncertain. [2026-12-21 p. 1](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782h573vx3n5c.pdf#page=1) · [2026-12-21 p. 2](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782h573vx3n5c.pdf#page=2)
 
 ### What to watch
 
-Cann plans to seek shareholder ratification of the issue of notes and options at a general meeting on or before 31 May 2027. [2026-12-21 p. 1](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782h573vx3n5c.pdf#page=1)
+To access the second $125,000, Cann must give notice after 15 January and by 31 January 2027. The investor must then fund on the later of 31 January and 10 business days after notice, unless the investor agrees to an earlier date. That timing separates the deadline for Cann’s decision from the date the money is due. [2026-12-21 p. 1](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782h573vx3n5c.pdf#page=1) · [2026-12-21 p. 2](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782h573vx3n5c.pdf#page=2)
 [CAN company profile →](https://asxbiotech.com.au/companies/can/)
 
 ---
 
-# CVB issues shares
+# CurveBeam AI issues 1,542,275 ordinary shares for director fees and incentives
 
 Canonical source: https://asxbiotech.com.au/news/cvb-03181877/
 
 [News & analysis](https://asxbiotech.com.au/news/) / CVB · Announcement analysis
 
-## CVB issues shares
+## CurveBeam AI issues 1,542,275 ordinary shares for director fees and incentives
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/)
 
 AI-assisted · Source checked · Filing 22 December 2026
 
-CurveBeam AI has issued 1,542,275 ordinary shares, as approved at the Company’s AGM on 30th November 2026 [2026-12-22 p. 1](https://announcements.asx.com.au/asxpdf/20261222/pdf/0784nzpcqbvd2z.pdf#page=1)
+CurveBeam AI has issued 1,542,275 ordinary shares to cover fees for two directors and an incentive for a third. In a cleansing notice dated 22 December 2026, the medical imaging company said it had issued the shares the previous day under approvals given at its annual general meeting. [2026-12-22 p. 1](https://announcements.asx.com.au/asxpdf/20261222/pdf/0784nzpcqbvd2z.pdf#page=1)
 
 ### CVB share price and disclosures
 
-[2026-12-22 · CVB issues shares](https://announcements.asx.com.au/asxpdf/20261222/pdf/0784nzpcqbvd2z.pdf#page=1) · No matching trading session in this chart.
+[2026-12-22 · CurveBeam AI issues 1,542,275 ordinary shares for director fees and incentives](https://announcements.asx.com.au/asxpdf/20261222/pdf/0784nzpcqbvd2z.pdf#page=1) · No matching trading session in this chart.
 
 Select a marker or disclosure for the source. Moves compare consecutive traded closes
 and reflect all news that day. The ASX 200, where available, starts at the same price.
@@ -52601,19 +52597,19 @@ and reflect all news that day. The ASX 200, where available, starts at the same 
 
 ### What changed
 
-The shares were issued for share based director fees and STIs for FY2026, and do not use any of CurveBeam AI’s available placement capacity under ASX Listing Rule 7.1, with the Company confirming compliance with the Corporations Act [2026-12-22 p. 1](https://announcements.asx.com.au/asxpdf/20261222/pdf/0784nzpcqbvd2z.pdf#page=1)
+Shareholders approved the allocations on 30 November 2026 under item 7 of the meeting agenda. Non-executive chair Rob Lilley received 593,662 ordinary shares for director fees. Another non-executive director, Patrick Fisher, received 400,069 shares for the same purpose. The remaining 548,544 shares went to executive director Dr Yu Peng for short-term incentives relating to the 2026 financial year. [2026-12-22 p. 1](https://announcements.asx.com.au/asxpdf/20261222/pdf/0784nzpcqbvd2z.pdf#page=1)
 
 ### Why it matters
 
-The issuance of new shares increases the total number of shares on issue, which may affect the company's capital structure and potentially impact existing shareholders [2026-12-22 p. 1](https://announcements.asx.com.au/asxpdf/20261222/pdf/0784nzpcqbvd2z.pdf#page=1)
+The distinction between the number of shares outstanding and the capacity to issue more matters here. The new shares rank equally with existing fully paid ordinary shares. CurveBeam AI said the shareholder vote meant the issue used none of its available placement capacity under ASX Listing Rule 7.1. That leaves the capacity available even though the company has issued additional shares. [2026-12-22 p. 1](https://announcements.asx.com.au/asxpdf/20261222/pdf/0784nzpcqbvd2z.pdf#page=1)
 
 ### What remains unclear
 
-The announcement does not provide information on the potential impact of the share issuance on the company's financial position or future plans [2026-12-22 p. 1](https://announcements.asx.com.au/asxpdf/20261222/pdf/0784nzpcqbvd2z.pdf#page=1)
+The allocations show how many shares each director received, but the figures alone cannot tell shareholders the dollar value of the fees and incentives. Nor does the number of shares issued for remuneration tell readers how much money the company could raise through a future placement. [2026-12-22 p. 1](https://announcements.asx.com.au/asxpdf/20261222/pdf/0784nzpcqbvd2z.pdf#page=1)
 
 ### What to watch
 
-The company will need to comply with ongoing disclosure obligations under the Corporations Act and ASX Listing Rules [2026-12-22 p. 1](https://announcements.asx.com.au/asxpdf/20261222/pdf/0784nzpcqbvd2z.pdf#page=1)
+The notice also records how the company issued the shares. CurveBeam AI said it issued them without disclosure to investors under Part 6D.2 of the Corporations Act and reported no excluded information requiring disclosure in the notice. A separate announcement would be needed to establish whether the company subsequently uses its remaining placement capacity. [2026-12-22 p. 1](https://announcements.asx.com.au/asxpdf/20261222/pdf/0784nzpcqbvd2z.pdf#page=1)
 [CVB company profile →](https://asxbiotech.com.au/companies/cvb/)
 
 ---
@@ -52712,19 +52708,19 @@ dividends, tax and costs. The proposed prices are indicative terms, not traded p
 
 ---
 
-# Neurizon issues 76,566,218 options at a 12 cent exercise price
+# Neurizon issues 76,566,218 options with a 12 cent exercise price
 
 Canonical source: https://asxbiotech.com.au/news/nuz-03181790/
 
 [News & analysis](https://asxbiotech.com.au/news/) / NUZ · Announcement analysis
 
-## Neurizon issues 76,566,218 options at a 12 cent exercise price
+## Neurizon issues 76,566,218 options with a 12 cent exercise price
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/)
 
 AI-assisted · Source checked · Filing 22 December 2026
 
-Neurizon Therapeutics issued 76,566,218 options on 22 December 2026. Each has an exercise price of $0.12. [2026-12-22 p. 1](https://announcements.asx.com.au/asxpdf/20261222/pdf/0784f9nyg8gp9g.pdf#page=1)
+Neurizon Therapeutics issued 76,566,218 options on 22 December 2026, with a distribution report showing that 104 holders accounted for 95.77% of the new class. Each option carries an exercise price of 12 cents and expires in June 2028. [2026-12-22 p. 1](https://announcements.asx.com.au/asxpdf/20261222/pdf/0784f9nyg8gp9g.pdf#page=1) · [2026-12-22 p. 5](https://announcements.asx.com.au/asxpdf/20261222/pdf/0784f9nyg8gp9g.pdf#page=5)
 
 ### NUZ share price and disclosures
 
@@ -52734,36 +52730,36 @@ and reflect all news that day. The ASX 200, where available, starts at the same 
 
 ### What changed
 
-The options were issued under the prospectus Neurizon released to the ASX on 16 November 2026. The latest notice reports the distribution of the options and lists the largest holders. [2026-12-22 p. 1](https://announcements.asx.com.au/asxpdf/20261222/pdf/0784f9nyg8gp9g.pdf#page=1)
+The issue follows the prospectus Neurizon released to the ASX on 16 November 2026. In its December announcement, the company said it had lodged an application for quotation of the options with the exchange. It also published a list of the largest optionholders and a breakdown of how many options each size of holding represents. [2026-12-22 p. 1](https://announcements.asx.com.au/asxpdf/20261222/pdf/0784f9nyg8gp9g.pdf#page=1)
 
 ### Why it matters
 
-The distinction for shareholders is between issue and exercise. The 12 cents is the price payable on exercise. Multiplying that price by the number issued would assume every holder exercises in full. [2026-12-22 p. 1](https://announcements.asx.com.au/asxpdf/20261222/pdf/0784f9nyg8gp9g.pdf#page=1)
+The distribution schedule shows why a count of holders alone can give a misleading picture of ownership. Of the 177 holders, 72 held more than 10,000 and up to 100,000 options each. Together that group accounted for just 4.22% of the issue. Those with more than 100,000 options each held 73,329,979 units between them. The separate top 20 report recorded a total of 59,031,785 options, or 77.10% of the class. [2026-12-22 p. 1](https://announcements.asx.com.au/asxpdf/20261222/pdf/0784f9nyg8gp9g.pdf#page=1) · [2026-12-22 p. 4](https://announcements.asx.com.au/asxpdf/20261222/pdf/0784f9nyg8gp9g.pdf#page=4) · [2026-12-22 p. 5](https://announcements.asx.com.au/asxpdf/20261222/pdf/0784f9nyg8gp9g.pdf#page=5)
 
 ### What remains unclear
 
-The issue notice does not establish how many holders will exercise their options or how much cash Neurizon will receive from exercises. [2026-12-22 p. 1](https://announcements.asx.com.au/asxpdf/20261222/pdf/0784f9nyg8gp9g.pdf#page=1)
+Those percentages describe the distribution of the listed options. They do not establish what proportion of Neurizon’s ordinary shares the same holders own. Nor does the issue establish any cash receipts from exercise. Multiplying the whole issue by $0.12 would assume that every option was exercised, a decision the register cannot predict. [2026-12-22 p. 1](https://announcements.asx.com.au/asxpdf/20261222/pdf/0784f9nyg8gp9g.pdf#page=1) · [2026-12-22 p. 5](https://announcements.asx.com.au/asxpdf/20261222/pdf/0784f9nyg8gp9g.pdf#page=5)
 
 ### What to watch
 
-The options expire at 5.00pm Melbourne time on 22 June 2028. Neurizon points readers to its November announcements for further details. [2026-12-22 p. 1](https://announcements.asx.com.au/asxpdf/20261222/pdf/0784f9nyg8gp9g.pdf#page=1)
+The next figure that would clarify the cash impact is the number of options actually exercised. The exercise window ends at 5.00pm Melbourne time on 22 June 2028. Neurizon directs holders to section 4.7 of the prospectus for the remaining terms and conditions, and to its November announcements for further details. [2026-12-22 p. 1](https://announcements.asx.com.au/asxpdf/20261222/pdf/0784f9nyg8gp9g.pdf#page=1)
 [NUZ company profile →](https://asxbiotech.com.au/companies/nuz/)
 
 ---
 
-# Optiscan sends shareholders terms of its $0.10 entitlement offer
+# Optiscan sends terms for partially underwritten offer of up to $10.1 million
 
 Canonical source: https://asxbiotech.com.au/news/oil-03181753/
 
 [News & analysis](https://asxbiotech.com.au/news/) / OIL · Announcement analysis
 
-## Optiscan sends shareholders terms of its $0.10 entitlement offer
+## Optiscan sends terms for partially underwritten offer of up to $10.1 million
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/)
 
 AI-assisted · Source checked · Filing 22 December 2026
 
-Optiscan Imaging has sent eligible shareholders documents for a partially underwritten offer to raise up to $10.1 million at $0.10 a share. [2026-12-22 p. 1](https://announcements.asx.com.au/asxpdf/20261222/pdf/0784b5nt38cw0t.pdf#page=1)
+Optiscan Imaging has opened its partially underwritten entitlement offer to eligible shareholders and sent them personalised acceptance forms. The medical device company is seeking up to approximately $10.1 million before costs at an issue price of $0.10 a share. [2026-12-22 p. 1](https://announcements.asx.com.au/asxpdf/20261222/pdf/0784b5nt38cw0t.pdf#page=1)
 
 ### OIL share price and disclosures
 
@@ -52773,40 +52769,40 @@ and reflect all news that day. The ASX 200, where available, starts at the same 
 
 ### What changed
 
-Optiscan announced the offer on 15 December 2026. Eligible shareholders can apply for one new share for every 10.4 shares they held on the 18 December 2026 record date. The entitlement is non-renounceable. [2026-12-22 p. 1](https://announcements.asx.com.au/asxpdf/20261222/pdf/0784b5nt38cw0t.pdf#page=1)
+The company announced the offer on 15 December 2026. The record date of 18 December determines which holdings count towards an entitlement. Optiscan said the offer is open to shareholders who held shares on that date and have a registered address in Australia, New Zealand, Hong Kong or Singapore. It dispatched the documents on 22 December. [2026-12-22 p. 1](https://announcements.asx.com.au/asxpdf/20261222/pdf/0784b5nt38cw0t.pdf#page=1)
 
 ### Why it matters
 
-Optiscan plans to use the proceeds to roll out its medical devices in the US and expand its digital healthcare business. [2026-12-22 p. 1](https://announcements.asx.com.au/asxpdf/20261222/pdf/0784b5nt38cw0t.pdf#page=1)
+Each eligible shareholder can subscribe for one new fully paid ordinary share for every 10.4 shares held on the record date. Optiscan plans to issue up to 100,539,652 shares. The company says the funding would support the commercial rollout of its medical devices in the United States and its planned shift towards providing digital healthcare solutions. [2026-12-22 p. 1](https://announcements.asx.com.au/asxpdf/20261222/pdf/0784b5nt38cw0t.pdf#page=1)
 
 ### What remains unclear
 
-The stated amount is a maximum before costs. Only part of the offer is underwritten, so the final proceeds depend on participation. [2026-12-22 p. 1](https://announcements.asx.com.au/asxpdf/20261222/pdf/0784b5nt38cw0t.pdf#page=1)
+The offer is non-renounceable, so holders cannot transfer their entitlements to someone else. Optiscan said ineligible shareholders had been sent notices explaining that they would receive no offer of shares. With only partial underwriting, the maximum gross proceeds of approximately $10,053,965 cannot be treated as a confirmed cash receipt. Costs would also affect the amount available to the company. [2026-12-22 p. 1](https://announcements.asx.com.au/asxpdf/20261222/pdf/0784b5nt38cw0t.pdf#page=1)
 
 ### What to watch
 
-Eligible shareholders can access their personalised acceptance form online. The offer closes at 5:00pm AEDT on 22 January 2027 unless extended. [2026-12-22 p. 1](https://announcements.asx.com.au/asxpdf/20261222/pdf/0784b5nt38cw0t.pdf#page=1)
+The personalised form, also available online, gives eligible shareholders their individual entitlement. The offer is scheduled to close at 5:00pm AEDT on Friday, 22 January 2027, unless extended. Optiscan said an extension would also affect when it expects to issue the new shares. The final number issued will show how close the company came to the stated maximum. [2026-12-22 p. 1](https://announcements.asx.com.au/asxpdf/20261222/pdf/0784b5nt38cw0t.pdf#page=1) · [2026-12-22 p. 2](https://announcements.asx.com.au/asxpdf/20261222/pdf/0784b5nt38cw0t.pdf#page=2) · [2026-12-22 p. 3](https://announcements.asx.com.au/asxpdf/20261222/pdf/0784b5nt38cw0t.pdf#page=3)
 [OIL company profile →](https://asxbiotech.com.au/companies/oil/)
 
 ---
 
-# PAR to issue convertible notes
+# Paradigm proposes up to 2,180 convertible notes subject to creditor and other conditions
 
 Canonical source: https://asxbiotech.com.au/news/par-03180746/
 
 [News & analysis](https://asxbiotech.com.au/news/) / PAR · Announcement analysis
 
-## PAR to issue convertible notes
+## Paradigm proposes up to 2,180 convertible notes subject to creditor and other conditions
 
 By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 19 December 2026
 
 AI-assisted · Source checked · Filing 18 December 2026
 
-PARADIGM BIOPHARMACEUTICALS LIMITED is proposing to issue 2,180 convertible notes, with the issue date set for 21/12/2026 [2026-12-18 p. 1](https://announcements.asx.com.au/asxpdf/20261218/pdf/0780wpclqbq7dh.pdf#page=1) · [2026-12-18 p. 2](https://announcements.asx.com.au/asxpdf/20261218/pdf/0780wpclqbq7dh.pdf#page=2)
+Paradigm Biopharmaceuticals has proposed issuing up to 2,180 convertible notes at a thousand Australian dollars each, subject to conditions involving its administrators, creditors and Obsidian. The ASX filing dated 18 December 2026 names 21 December as the proposed issue date. It does not confirm completion. [2026-12-18 p. 1](https://announcements.asx.com.au/asxpdf/20261218/pdf/0780wpclqbq7dh.pdf#page=1) · [2026-12-18 p. 3](https://announcements.asx.com.au/asxpdf/20261218/pdf/0780wpclqbq7dh.pdf#page=3) · [2026-12-18 p. 4](https://announcements.asx.com.au/asxpdf/20261218/pdf/0780wpclqbq7dh.pdf#page=4)
 
 ### PAR share price and disclosures
 
-[2026-12-18 · PAR to issue convertible notes](https://announcements.asx.com.au/asxpdf/20261218/pdf/0780wpclqbq7dh.pdf#page=1) · No matching trading session in this chart.
+[2026-12-18 · Paradigm proposes up to 2,180 convertible notes subject to creditor and other conditions](https://announcements.asx.com.au/asxpdf/20261218/pdf/0780wpclqbq7dh.pdf#page=1) · No matching trading session in this chart.
 
 Select a marker or disclosure for the source. Moves compare consecutive traded closes
 and reflect all news that day. The ASX 200, where available, starts at the same price.
@@ -52814,19 +52810,19 @@ and reflect all news that day. The ASX 200, where available, starts at the same 
 
 ### What changed
 
-The proposed issue is a new class of securities, with the company seeking quotation on ASX, and is subject to certain conditions, including the Administrators' written consent and a consent, standstill and release deed with Obsidian and creditors [2026-12-18 p. 3](https://announcements.asx.com.au/asxpdf/20261218/pdf/0780wpclqbq7dh.pdf#page=3)
+The proposal requires written consent from the administrators or deed administrators on terms excluding their personal liability. It also requires a consent, standstill and release deed with Obsidian. Creditors must resolve that Paradigm enter into a deed of company arrangement and the company must then execute that deed. The filing refers readers to Paradigm’s voluntary administration update for the wider terms. [2026-12-18 p. 3](https://announcements.asx.com.au/asxpdf/20261218/pdf/0780wpclqbq7dh.pdf#page=3) · [2026-12-18 p. 5](https://announcements.asx.com.au/asxpdf/20261218/pdf/0780wpclqbq7dh.pdf#page=5)
 
 ### Why it matters
 
-The issue of convertible notes will allow the company to raise funds for corporate costs, ROW Phase 3 preparation and working capital, ASX reinstatement costs and creditor claims [2026-12-18 p. 5](https://announcements.asx.com.au/asxpdf/20261218/pdf/0780wpclqbq7dh.pdf#page=5)
+The proposed notes have a face value of a thousand Australian dollars each and carry no interest. Paradigm lists a maturity date of 21 December 2027 and describes the notes as redeemable. If converted, the securities would become fully paid ordinary shares in Paradigm. That distinction matters when assessing how the proposal might affect the holdings of existing shareholders. [2026-12-18 p. 4](https://announcements.asx.com.au/asxpdf/20261218/pdf/0780wpclqbq7dh.pdf#page=4)
 
 ### What remains unclear
 
-The disclosure does not provide information on the potential impact of the issue on the company's dividend/distribution policy or the terms of the convertible notes [2026-12-18 p. 5](https://announcements.asx.com.au/asxpdf/20261218/pdf/0780wpclqbq7dh.pdf#page=5) · [2026-12-18 p. 6](https://announcements.asx.com.au/asxpdf/20261218/pdf/0780wpclqbq7dh.pdf#page=6)
+The number of notes in the proposal does not tell shareholders how many ordinary shares could ultimately be issued. Paradigm says the conversion share count depends on the issue price of a future reinstatement capital raising. The face value describes the debt attached to each note and cannot by itself establish the conversion price or the resulting dilution. [2026-12-18 p. 4](https://announcements.asx.com.au/asxpdf/20261218/pdf/0780wpclqbq7dh.pdf#page=4) · [2026-12-18 p. 5](https://announcements.asx.com.au/asxpdf/20261218/pdf/0780wpclqbq7dh.pdf#page=5)
 
 ### What to watch
 
-The company will lodge an Appendix 2A online form with ASX once the final number of securities issued under the disclosure document or PDS is known, and the convertible notes will automatically convert into ordinary shares on the first of reinstatement, trade sale or change of control, subject to shareholder approval [2026-12-18 p. 2](https://announcements.asx.com.au/asxpdf/20261218/pdf/0780wpclqbq7dh.pdf#page=2) · [2026-12-18 p. 6](https://announcements.asx.com.au/asxpdf/20261218/pdf/0780wpclqbq7dh.pdf#page=6)
+The immediate checks are whether the required consents and creditor resolution were obtained, whether Paradigm executed the deed and how many notes were actually issued. The timetable in the proposal alone cannot answer those questions. A price for the reinstatement raising would also be needed to assess the potential ordinary share issue. [2026-12-18 p. 1](https://announcements.asx.com.au/asxpdf/20261218/pdf/0780wpclqbq7dh.pdf#page=1) · [2026-12-18 p. 3](https://announcements.asx.com.au/asxpdf/20261218/pdf/0780wpclqbq7dh.pdf#page=3) · [2026-12-18 p. 5](https://announcements.asx.com.au/asxpdf/20261218/pdf/0780wpclqbq7dh.pdf#page=5)
 [PAR company profile →](https://asxbiotech.com.au/companies/par/)
 
 ---
@@ -52843,7 +52839,7 @@ By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 202
 
 AI-assisted · Source checked · Filing 18 December 2026
 
-Racura Oncology now has four Australian sites open for enrolment in HARNESS-1 . At Monash Health, a candidate for the next dose of RC220 was in final screening when the company reported on 18 December 2026. [2026-12-18 p. 1](https://announcements.asx.com.au/asxpdf/20261218/pdf/077zxbpj2jy3tx.pdf#page=1)
+Racura Oncology has opened three more Australian sites for its HARNESS-1 lung cancer trial, taking the number of active centres to four. The new sites are screening patients. At Monash Health, a patient was in final screening for the next dose of RC220 when Racura reported on 18 December 2026. [2026-12-18 p. 1](https://announcements.asx.com.au/asxpdf/20261218/pdf/077zxbpj2jy3tx.pdf#page=1)
 
 ### RAC share price and disclosures
 
@@ -52853,19 +52849,19 @@ and reflect all news that day. The ASX 200, where available, starts at the same 
 
 ### What changed
 
-In October, Racura reported that the safety committee had cleared the trial to move to the next dose level. At that point the team was pre-screening for the single patient needed for Cohort 2. The December update places a candidate in final screening. [2026-10-12 p. 1](https://announcements.asx.com.au/asxpdf/20261012/pdf/07566mjn9zt0dm.pdf#page=1) · [2026-12-18 p. 1](https://announcements.asx.com.au/asxpdf/20261218/pdf/077zxbpj2jy3tx.pdf#page=1)
+In October, the trial’s Safety Review Committee cleared the study to move beyond the first cohort. Both patients in that group received RC220 at 50 mg/m2 alongside daily osimertinib. Neither experienced a dose-limiting toxicity during the observation period. December’s update places the study at the patient selection step for the higher dose. [2026-10-12 p. 1](https://announcements.asx.com.au/asxpdf/20261012/pdf/07566mjn9zt0dm.pdf#page=1) · [2026-12-18 p. 1](https://announcements.asx.com.au/asxpdf/20261218/pdf/077zxbpj2jy3tx.pdf#page=1) · [2026-12-18 p. 2](https://announcements.asx.com.au/asxpdf/20261218/pdf/077zxbpj2jy3tx.pdf#page=2)
 
 ### Why it matters
 
-Austin Health in Melbourne, Chris O’Brien Lifehouse in Sydney and Mater Brisbane have joined Monash Health. The additional sites give patients in three states access to screening. The trial uses a blood test for circulating tumour DNA to help identify eligible patients. [2026-12-18 p. 1](https://announcements.asx.com.au/asxpdf/20261218/pdf/077zxbpj2jy3tx.pdf#page=1) · [2026-12-18 p. 2](https://announcements.asx.com.au/asxpdf/20261218/pdf/077zxbpj2jy3tx.pdf#page=2)
+Austin Health in Melbourne, Chris O’Brien Lifehouse in Sydney and Mater Brisbane have joined Monash Health, which has recruited since March 2026. The additional centres give the study more places to identify potential participants. During the observational stage, investigators use circulating tumour DNA, a blood marker of cancer activity, to help identify patients who may qualify for treatment. [2026-12-18 p. 1](https://announcements.asx.com.au/asxpdf/20261218/pdf/077zxbpj2jy3tx.pdf#page=1) · [2026-12-18 p. 2](https://announcements.asx.com.au/asxpdf/20261218/pdf/077zxbpj2jy3tx.pdf#page=2)
 
 ### What remains unclear
 
-Screening still leaves eligibility to be confirmed. The announcement gives no new safety results or evidence about whether the combination of RC220 and osimertinib slows the cancer. [2026-12-18 p. 4](https://announcements.asx.com.au/asxpdf/20261218/pdf/077zxbpj2jy3tx.pdf#page=4) · [2026-12-18 p. 5](https://announcements.asx.com.au/asxpdf/20261218/pdf/077zxbpj2jy3tx.pdf#page=5)
+The next cohort is designed for a single patient. If eligibility is confirmed, the patient will receive intravenous RC220 at 100 mg/m2 with osimertinib at 80 mg daily. The screening update does not confirm that the patient has received that dose. The purpose of escalating the dose is to assess safety and select a dose for further study. [2026-12-18 p. 1](https://announcements.asx.com.au/asxpdf/20261218/pdf/077zxbpj2jy3tx.pdf#page=1) · [2026-12-18 p. 2](https://announcements.asx.com.au/asxpdf/20261218/pdf/077zxbpj2jy3tx.pdf#page=2)
 
 ### What to watch
 
-The next question is whether the patient qualifies and receives the higher dose. Separately, Racura scheduled a site initiation visit at GenesisCare St Leonards for early January 2027. The site could become the fifth active Australian centre. [2026-12-18 p. 1](https://announcements.asx.com.au/asxpdf/20261218/pdf/077zxbpj2jy3tx.pdf#page=1) · [2026-12-18 p. 4](https://announcements.asx.com.au/asxpdf/20261218/pdf/077zxbpj2jy3tx.pdf#page=4)
+A separate milestone is the planned site initiation visit at GenesisCare St Leonards in Sydney in early January 2027. The centre has ethics and governance approvals but is outside the active site count. Racura expects between 12 and 40 participants in dose escalation before the planned expansion, which depends on dose selection and a review of safety and pharmacokinetic data. [2026-12-18 p. 1](https://announcements.asx.com.au/asxpdf/20261218/pdf/077zxbpj2jy3tx.pdf#page=1) · [2026-12-18 p. 2](https://announcements.asx.com.au/asxpdf/20261218/pdf/077zxbpj2jy3tx.pdf#page=2)
 
 Related analysis · [How to distinguish HARNESS-1 site openings from patient enrolment](https://asxbiotech.com.au/company-research/rac/)
 [RAC company profile →](https://asxbiotech.com.au/companies/rac/)

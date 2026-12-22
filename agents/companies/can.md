@@ -182,6 +182,6 @@ Mr Peter Kopanidis Director [Source](https://asx.api.markitdigital.com/asx-resea
 Mr Douglas Rathbone Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/CAN/about)
 
 Mr Mike Ryan Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/CAN/about)
-[Analysis · How quickly do Mildura shipments turn into cash? →](https://asxbiotech.com.au/company-research/can/) [Cann agrees to raise up to $250,000 in convertible notes →](https://asxbiotech.com.au/news/can-03181070/)
+[Analysis · How quickly do Mildura shipments turn into cash? →](https://asxbiotech.com.au/company-research/can/) [Cann signs conditional note deal for up to $250,000 with optional second tranche →](https://asxbiotech.com.au/news/can-03181070/)
 
 [All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

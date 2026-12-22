@@ -250,6 +250,6 @@ Karen Borg Non-Executive Director [Source](https://announcements.asx.com.au/asxp
 Ron Song Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260825/pdf/0735bsk9nqvgbr.pdf)
 
 Russell Low Non-Executive Director (Clermont nominee) [Source](https://announcements.asx.com.au/asxpdf/20261105/pdf/0768dyrkwf65fr.pdf)
-[Analysis · What can InVue reference sites establish before launch? →](https://asxbiotech.com.au/company-research/oil/) [Optiscan sends shareholders terms of its $0.10 entitlement offer →](https://asxbiotech.com.au/news/oil-03181753/)
+[Analysis · What can InVue reference sites establish before launch? →](https://asxbiotech.com.au/company-research/oil/) [Optiscan sends terms for partially underwritten offer of up to $10.1 million →](https://asxbiotech.com.au/news/oil-03181753/)
 
 [All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/oil/posts/)

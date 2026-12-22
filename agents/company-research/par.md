@@ -27,4 +27,4 @@ Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/PAR/
 ### What moved the cash balance?
 
 Cash stood at A$4.33m on 30 September 2026. Operations used A$13.45m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261030/pdf/07616s8264lg0s.pdf) . Compared with [30 June 2026](https://announcements.asx.com.au/asxpdf/20260730/pdf/0726x0h0vsbj3j.pdf) , cash fell by A$11.04m. That left A$2.41m more cash than operating flows alone explain. Check investing, financing and exchange movements in the cash flow statement.
-[PAR company profile →](https://asxbiotech.com.au/companies/par/) [PAR to issue convertible notes →](https://asxbiotech.com.au/news/par-03180746/)
+[PAR company profile →](https://asxbiotech.com.au/companies/par/) [Paradigm proposes up to 2,180 convertible notes subject to creditor and other conditions →](https://asxbiotech.com.au/news/par-03180746/)

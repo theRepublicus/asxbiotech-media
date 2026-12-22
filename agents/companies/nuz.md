@@ -254,6 +254,6 @@ Marcus Hughes Non-Executive Director [Source](https://announcements.asx.com.au/a
 Dr Katie MacFarlane Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20260825/pdf/07364449qmqfb2.pdf)
 
 Dr Ross Murdoch Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20261130/pdf/0777rrtjz5q678.pdf)
-[Analysis · What does expanded access add to the NUZ-001 evidence? →](https://asxbiotech.com.au/company-research/nuz/) [Neurizon issues 76,566,218 options at a 12 cent exercise price →](https://asxbiotech.com.au/news/nuz-03181790/)
+[Analysis · What does expanded access add to the NUZ-001 evidence? →](https://asxbiotech.com.au/company-research/nuz/) [Neurizon issues 76,566,218 options with a 12 cent exercise price →](https://asxbiotech.com.au/news/nuz-03181790/)
 
 [All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/nuz/posts/)
