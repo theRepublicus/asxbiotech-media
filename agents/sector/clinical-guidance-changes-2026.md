@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/sector/clinical-guidance-changes-202
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 19 December 2026
 
-Helix data analysis · Data through 18 December 2026
+Data through 18 December 2026
 
 We compared 6 clinical milestones at four ASX companies. Cambium Bio pushed back two targets for the same trial. Two targets held, one window widened and one trial stopped.
 

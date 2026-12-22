@@ -18,4 +18,4 @@ For example, a company can open a trial site before treating a patient. Our [com
 
 ASXBiotech publishes this site. We use Helix to organise company records and source documents. ASXBiotech and [Pylon Partners](https://pylon.partners/) share an operator. See our [disclosures](https://asxbiotech.com.au/disclosures/) for how that affects joint research. We have no affiliation with ASX Limited.
 
-Read [how we credit research](https://asxbiotech.com.au/authors/) or [contact the publication](https://asxbiotech.com.au/contact/) .
+Meet [Jonathan Retsani](https://asxbiotech.com.au/authors/) or [contact the publication](https://asxbiotech.com.au/contact/) .

@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/ldx/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Lumos Diagnostics · Helix data · Snapshot 22 December 2026
+Snapshot 22 December 2026
 
 Check whether discussions with BARDA lead to a defined paediatric study. A new age group would require evidence beyond the population covered by the existing US indication.
 

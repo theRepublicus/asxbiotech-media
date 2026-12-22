@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/ttx/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Tetratherix · Helix data · Snapshot 22 December 2026
+Snapshot 22 December 2026
 
 Check the indications covered and any minimum purchases in the distribution agreement. A regulatory decision can open the market before a sales channel is ready to deliver orders.
 

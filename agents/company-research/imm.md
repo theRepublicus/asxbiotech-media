@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/imm/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Immutep · Helix data · Snapshot 22 December 2026
+Snapshot 22 December 2026
 
 Separate IMP761 development plans from efti results. A decision to advance one molecule does not change the evidence for the other, even when the updates appear in the same announcement.
 

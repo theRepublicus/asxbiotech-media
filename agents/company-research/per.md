@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/per/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-PERCHERON THERAPEUTICS LIMITED · Helix data · Snapshot 22 December 2026
+Snapshot 22 December 2026
 
 Check how many participants receive both treatments and how side effects are attributed. Recruitment into a combination study alone cannot isolate the contribution of HMBD-002.
 

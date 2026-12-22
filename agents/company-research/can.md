@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/can/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-CANN GROUP LIMITED · Helix data · Snapshot 22 December 2026
+Snapshot 22 December 2026
 
 Match invoices with subsequent customer receipts and check the movement in trade receivables. Rising invoice values alongside slow collections would tie up more working capital.
 

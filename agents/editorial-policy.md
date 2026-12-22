@@ -20,4 +20,4 @@ Profiles summarise records. Analysis explains what the evidence suggests and wha
 
 Software extracts filing text and calculates comparisons. AI can select passages, draft summaries and compare claims with those passages. Our automated announcement workflow checks the draft against the source again before release. A story can publish without a person reviewing it.
 
-Automated checks can miss a table, a condition in a footnote or a later amendment. Follow the linked filing to check the context. See [bylines and dates](https://asxbiotech.com.au/authors/) and [how to flag an error](https://asxbiotech.com.au/corrections/) .
+Automated checks can miss a table, a condition in a footnote or a later amendment. Follow the linked filing to check the context. See [how to flag an error](https://asxbiotech.com.au/corrections/) .

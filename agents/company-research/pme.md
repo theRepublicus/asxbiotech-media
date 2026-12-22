@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/pme/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Pro Medicus · Helix data · Snapshot 22 December 2026
+Snapshot 22 December 2026
 
 Check the deployment timetable and minimum commitments for the Beth Israel Lahey agreement. Dividing the headline value by the contract term can misstate revenue during rollout.
 

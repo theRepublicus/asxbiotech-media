@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/pnv/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-PolyNovo · Helix data · Snapshot 22 December 2026
+Snapshot 22 December 2026
 
 Track registration and first orders for MTX separately from BTM volumes. Existing BTM sales can obscure whether an additional product is attracting new customers.
 

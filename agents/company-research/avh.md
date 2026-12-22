@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/avh/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-AVITA Medical · Helix data · Snapshot 22 December 2026
+Snapshot 22 December 2026
 
 Check whether customer receipts cover operating payments across successive quarters. A single quarter can reach breakeven through earlier collections or deferred payments.
 

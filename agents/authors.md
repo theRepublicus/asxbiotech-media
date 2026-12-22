@@ -2,22 +2,37 @@
 
 Canonical source: https://asxbiotech.com.au/authors/
 
-ASXBiotech · 22 December 2026
+Managing Director, ASXBiotech
 
 ## Jonathan Retsani
 
-Managing Director, ASXBiotech
+Jonathan Retsani is a former radiologist who moved into equity research. As Managing Director of ASXBiotech, he covers Australian-listed biotechnology companies, from early clinical trials to capital raisings and takeover offers.
 
-Jonathan Retsani is a former radiologist who moved into equity research. He leads ASXBiotech’s coverage of Australian biotechnology companies.
+His starting point is the clinical question. What did the trial measure, who took part and how much did patients benefit? He then looks at whether the company can fund its next result and how many of its other programmes depend on the same drug.
 
-His research looks at what a clinical trial actually measured, how much cash a company has to reach its next result and what happens to the rest of its pipeline if a drug fails.
+### Latest articles
 
-[Read the latest articles](https://asxbiotech.com.au/news/) · [Explore the biotech health framework](https://asxbiotech.com.au/biotech-health/)
+Ordered by announcement or analysis date.
 
-### Research and publication dates
+[CVB 22 December 2026 CurveBeam AI issues 1,542,275 ordinary shares for director fees and incentives](https://asxbiotech.com.au/news/cvb-03181877/) [NUZ 22 December 2026 Neurizon issues 76,566,218 options with a 12 cent exercise price](https://asxbiotech.com.au/news/nuz-03181790/) [OIL 22 December 2026 Optiscan sends terms for partially underwritten offer of up to $10.1 million](https://asxbiotech.com.au/news/oil-03181753/) [ALA 21 December 2026 Arovella reports pancreatic tumour shrinkage in mice after one dose of armoured ALA-105](https://asxbiotech.com.au/news/ala-03181010/) [CAN 21 December 2026 Cann signs conditional note deal for up to $250,000 with optional second tranche](https://asxbiotech.com.au/news/can-03181070/) [MVF 21 December 2026 Monash IVF at 57.5¢: revisiting the 90¢ proposal the board rejected](https://asxbiotech.com.au/news/monash-ivf-90c/) [PAR 18 December 2026 Paradigm proposes up to 2,180 convertible notes subject to creditor and other conditions](https://asxbiotech.com.au/news/par-03180746/) [RAC 18 December 2026 Racura opens three more Australian sites for its HARNESS-1 lung cancer trial](https://asxbiotech.com.au/news/rac-03180357/)
+[All news and analysis →](https://asxbiotech.com.au/news/)
 
-Published dates refer to first publication in Sydney. Announcement dates refer to company disclosures. See the [editorial policy](https://asxbiotech.com.au/editorial-policy/) for how ASXBiotech prepares and checks coverage.
+### Research focus
 
-### Collaborations
+#### Clinical evidence
 
-Our [disclosures](https://asxbiotech.com.au/disclosures/) explain the roles of Pylon Partners and ASXBiotech. Please [flag an attribution error](https://asxbiotech.com.au/contact/) if a source credit is missing.
+How a trial’s design affects what we can conclude from the result.
+
+[Clinical trial results →](https://asxbiotech.com.au/clinical-trial-results/)
+
+#### Funding and dilution
+
+How much time a company’s cash buys and what a new issue means for existing shareholders.
+
+[Cash runway tracker →](https://asxbiotech.com.au/cash-runway/)
+
+#### Pipeline resilience
+
+Which programmes could continue if the lead candidate fails.
+
+[Biotech health framework →](https://asxbiotech.com.au/biotech-health/)

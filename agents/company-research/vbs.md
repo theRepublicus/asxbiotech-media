@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/vbs/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-VECTUS BIOSYSTEMS LIMITED · Helix data · Snapshot 22 December 2026
+Snapshot 22 December 2026
 
 Look for any additional evidence requested before a clinical filing. That work could change both the preparation budget and the timing of an initial pulmonary fibrosis study.
 

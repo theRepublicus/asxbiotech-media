@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/pab/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-PATRYS LIMITED · Helix data · Snapshot 22 December 2026
+Snapshot 22 December 2026
 
 Check safety and exposure across the reported groups before interpreting any early activity signal. A small Phase 1a study has limited power to establish clinical benefit.
 

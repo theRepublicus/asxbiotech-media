@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/peb/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Pacific Edge · Helix data · Snapshot 22 December 2026
+Snapshot 22 December 2026
 
 Database lock fixes the dataset for analysis. Check the prespecified test threshold and missed cases before judging whether results support the proposed use of Cxbladder Triage.
 

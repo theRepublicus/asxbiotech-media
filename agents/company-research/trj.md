@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/trj/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Trajan Group Holdings · Helix data · Snapshot 22 December 2026
+Snapshot 22 December 2026
 
 Follow product launches through customer qualification and repeat production orders. Development revenue and recurring consumable sales can have very different margins.
 

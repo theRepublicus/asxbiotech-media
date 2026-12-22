@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/cov/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-CLEO DIAGNOSTICS LTD · Helix data · Snapshot 22 December 2026
+Snapshot 22 December 2026
 
 Read the validation results against the intended patient population and then check the submission status. Performance in a selected group may differ from performance in routine referrals.
 

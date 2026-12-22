@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/sld/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Saluda Medical · Helix data · Snapshot 22 December 2026
+Snapshot 22 December 2026
 
 Check the conditions and deadline for drawing the next tranche, together with the interest cost. Undrawn borrowing capacity is conditional and should be kept separate from cash on hand.
 

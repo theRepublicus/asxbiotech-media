@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/sector/state-of-asx-biotech-2026-09/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 19 December 2026
 
-Helix data analysis · As of 19 December 2026
+As of 19 December 2026
 
 Net operating cash outflows fell 6.3% at the five companies with the largest June outflows, taken together. They rose 8.9% across the other 29. The combined increase of 1.2% hides that split.
 
