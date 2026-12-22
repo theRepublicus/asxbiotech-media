@@ -18,7 +18,7 @@ Volume
 
 52-week range
 
-$0.055 – $0.410
+$0.055 – $0.400
 
 [Filings](https://asxbiotech.com.au/companies/trp/#announcements) [Watch](https://asxbiotech.com.au/companies/trp/#catalysts) [Financials](https://asxbiotech.com.au/companies/trp/#financials) [Dilution](https://asxbiotech.com.au/companies/trp/#ownership) [Company](https://asxbiotech.com.au/companies/trp/#company)
 

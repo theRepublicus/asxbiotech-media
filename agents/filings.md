@@ -8,6 +8,18 @@ Five ASX scans are scheduled each weekday. Coverage can lag the exchange. [Updat
 
 Up to 12 recent disclosures per company from the coverage feed. To see how a company’s targets have changed, [compare dated management guidance](https://asxbiotech.com.au/guidance-tracker/) and check the original announcements.
 
+[ECS](https://asxbiotech.com.au/companies/ecs/)
+
+### [ECS announces on-market buy-back](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03182180)
+
+23 Dec 2026 · Other
+
+[ECS](https://asxbiotech.com.au/companies/ecs/)
+
+### [Notification of buy-back - ECS](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03182164)
+
+23 Dec 2026 · Other
+
 [IXC](https://asxbiotech.com.au/companies/ixc/)
 
 ### [Bonus Issue Prospectus](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03182070)
@@ -6992,12 +7004,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 27 Feb 2026 · Other
 
-[ECS](https://asxbiotech.com.au/companies/ecs/)
-
-### [Half Yearly Report and Accounts](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03066517)
-
-27 Feb 2026 · Other
-
 [EPN](https://asxbiotech.com.au/companies/epn/)
 
 ### [Preliminary Final Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03066818)
@@ -7435,12 +7441,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 ### [CSL Statutory Accounts for the Half Year Ended 31 December](https://announcements.asx.com.au/asxpdf/20260211/pdf/06w5hnnghg3wtg.pdf)
 
 11 Feb 2026 · Results
-
-[ECS](https://asxbiotech.com.au/companies/ecs/)
-
-### [ECS Enters German Distribution Partnership with OzSun](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03059088)
-
-11 Feb 2026 · Other
 
 [IVG](https://asxbiotech.com.au/companies/ivg/)
 

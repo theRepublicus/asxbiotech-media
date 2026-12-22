@@ -10333,7 +10333,7 @@ A$45.74m
 
 Volume
 
-0
+1,067,851
 
 52-week range
 
@@ -11952,7 +11952,7 @@ A$2.21m
 
 Volume
 
-0
+200,000
 
 52-week range
 
@@ -18607,7 +18607,7 @@ A$4.61m
 
 Volume
 
-0
+311
 
 52-week range
 
@@ -18783,7 +18783,7 @@ Canonical source: https://asxbiotech.com.au/companies/cyv/
 
 ASX · CYV / Life sciences
 
-A$0.010 Last price · retrieved 23 Dec 2026
+A$0.0090 Last price · retrieved 23 Dec 2026
 
 Market cap
 
@@ -18791,7 +18791,7 @@ A$13.68m
 
 Volume
 
-0
+7,330
 
 52-week range
 
@@ -18949,7 +18949,7 @@ Canonical source: https://asxbiotech.com.au/companies/dvl/
 
 ASX · DVL / Life sciences
 
-A$0.014 Last price · retrieved 23 Dec 2026
+A$0.015 Last price · retrieved 23 Dec 2026
 
 Market cap
 
@@ -18957,7 +18957,7 @@ A$19.35m
 
 Volume
 
-0
+75,000
 
 52-week range
 
@@ -19775,7 +19775,7 @@ A$6.42m
 
 Volume
 
-0
+2,392,843
 
 52-week range
 
@@ -19809,17 +19809,21 @@ Price source
 
 [All filings](https://www.asx.com.au/markets/company/ecs)
 
+23 Dec 2026 [ECS announces on-market buy-back](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03182180)
+
+23 Dec 2026 [Notification of buy-back - ECS](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03182164)
+
 19 Oct 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261019/pdf/075grwrh7clwgt.pdf)
 
 7 Oct 2026 [ECS Launches UK Branded Portfolio with Curaleaf](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03149359)
 
 28 Aug 2026 [ECS FY26 Results](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03131930)
 
+Earlier announcements
+
 28 Aug 2026 [Appendix 4E & Annual Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03131917)
 
 27 Jul 2026 [ECS launches All-In-One Vapes](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03118187)
-
-Earlier announcements
 
 20 Jul 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260720/pdf/071vh17n9q6gvn.pdf)
 
@@ -19830,10 +19834,6 @@ Earlier announcements
 28 Apr 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260428/pdf/06yx8c74p73lvs.pdf)
 
 27 Feb 2026 [H1 FY26 Results-Return to Profitability & Positive Cashflow](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03066518)
-
-27 Feb 2026 [Half Yearly Report and Accounts](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03066517)
-
-11 Feb 2026 [ECS Enters German Distribution Partnership with OzSun](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03059088)
 
 ### What to watch
 
@@ -20465,7 +20465,7 @@ A$40.86m
 
 Volume
 
-0
+35,001
 
 52-week range
 
@@ -21853,7 +21853,7 @@ Canonical source: https://asxbiotech.com.au/companies/gss/
 
 ASX · GSS / Life sciences
 
-A$0.052 Last price · retrieved 23 Dec 2026
+A$0.051 Last price · retrieved 23 Dec 2026
 
 Market cap
 
@@ -21861,7 +21861,7 @@ A$11.81m
 
 Volume
 
-0
+30,000
 
 52-week range
 
@@ -24512,7 +24512,7 @@ Canonical source: https://asxbiotech.com.au/companies/imu/
 
 ASX · IMU / Life sciences
 
-A$0.025 Last price · retrieved 23 Dec 2026
+A$0.026 Last price · retrieved 23 Dec 2026
 
 Market cap
 
@@ -24520,7 +24520,7 @@ A$14.05m
 
 Volume
 
-0
+171,219
 
 52-week range
 
@@ -25513,7 +25513,7 @@ A$56.30m
 
 Volume
 
-0
+14,705
 
 52-week range
 
@@ -26169,7 +26169,7 @@ A$13.62m
 
 Volume
 
-0
+51
 
 52-week range
 
@@ -31125,7 +31125,7 @@ A$6.94m
 
 Volume
 
-0
+175,000
 
 52-week range
 
@@ -33579,7 +33579,7 @@ Canonical source: https://asxbiotech.com.au/companies/rgt/
 
 ASX · RGT / Life sciences
 
-A$0.018 Last price · retrieved 23 Dec 2026
+A$0.017 Last price · retrieved 23 Dec 2026
 
 Market cap
 
@@ -33587,7 +33587,7 @@ A$2.12m
 
 Volume
 
-0
+10
 
 52-week range
 
@@ -34800,7 +34800,7 @@ A$25.54m
 
 Volume
 
-0
+111,748
 
 52-week range
 
@@ -36388,7 +36388,7 @@ Volume
 
 52-week range
 
-$0.055 – $0.410
+$0.055 – $0.400
 
 [Filings](https://asxbiotech.com.au/companies/trp/#announcements) [Watch](https://asxbiotech.com.au/companies/trp/#catalysts) [Financials](https://asxbiotech.com.au/companies/trp/#financials) [Dilution](https://asxbiotech.com.au/companies/trp/#ownership) [Company](https://asxbiotech.com.au/companies/trp/#company)
 
@@ -41647,6 +41647,18 @@ Canonical source: https://asxbiotech.com.au/filings/
 Five ASX scans are scheduled each weekday. Coverage can lag the exchange. [Update schedule](https://asxbiotech.com.au/tools/#updates)
 
 Up to 12 recent disclosures per company from the coverage feed. To see how a company’s targets have changed, [compare dated management guidance](https://asxbiotech.com.au/guidance-tracker/) and check the original announcements.
+
+[ECS](https://asxbiotech.com.au/companies/ecs/)
+
+### [ECS announces on-market buy-back](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03182180)
+
+23 Dec 2026 · Other
+
+[ECS](https://asxbiotech.com.au/companies/ecs/)
+
+### [Notification of buy-back - ECS](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03182164)
+
+23 Dec 2026 · Other
 
 [IXC](https://asxbiotech.com.au/companies/ixc/)
 
@@ -48632,12 +48644,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 27 Feb 2026 · Other
 
-[ECS](https://asxbiotech.com.au/companies/ecs/)
-
-### [Half Yearly Report and Accounts](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03066517)
-
-27 Feb 2026 · Other
-
 [EPN](https://asxbiotech.com.au/companies/epn/)
 
 ### [Preliminary Final Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03066818)
@@ -49075,12 +49081,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 ### [CSL Statutory Accounts for the Half Year Ended 31 December](https://announcements.asx.com.au/asxpdf/20260211/pdf/06w5hnnghg3wtg.pdf)
 
 11 Feb 2026 · Results
-
-[ECS](https://asxbiotech.com.au/companies/ecs/)
-
-### [ECS Enters German Distribution Partnership with OzSun](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03059088)
-
-11 Feb 2026 · Other
 
 [IVG](https://asxbiotech.com.au/companies/ivg/)
 

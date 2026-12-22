@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/gss/
 
 ASX · GSS / Life sciences
 
-A$0.052 Last price · retrieved 23 Dec 2026
+A$0.051 Last price · retrieved 23 Dec 2026
 
 Market cap
 
@@ -14,7 +14,7 @@ A$11.81m
 
 Volume
 
-0
+30,000
 
 52-week range
 

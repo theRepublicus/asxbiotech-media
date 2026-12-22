@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/dvl/
 
 ASX · DVL / Life sciences
 
-A$0.014 Last price · retrieved 23 Dec 2026
+A$0.015 Last price · retrieved 23 Dec 2026
 
 Market cap
 
@@ -14,7 +14,7 @@ A$19.35m
 
 Volume
 
-0
+75,000
 
 52-week range
 

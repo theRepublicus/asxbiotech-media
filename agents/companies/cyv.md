@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/cyv/
 
 ASX · CYV / Life sciences
 
-A$0.010 Last price · retrieved 23 Dec 2026
+A$0.0090 Last price · retrieved 23 Dec 2026
 
 Market cap
 
@@ -14,7 +14,7 @@ A$13.68m
 
 Volume
 
-0
+7,330
 
 52-week range
 

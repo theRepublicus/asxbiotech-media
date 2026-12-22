@@ -14,7 +14,7 @@ A$6.42m
 
 Volume
 
-0
+2,392,843
 
 52-week range
 
@@ -48,17 +48,21 @@ Price source
 
 [All filings](https://www.asx.com.au/markets/company/ecs)
 
+23 Dec 2026 [ECS announces on-market buy-back](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03182180)
+
+23 Dec 2026 [Notification of buy-back - ECS](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03182164)
+
 19 Oct 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261019/pdf/075grwrh7clwgt.pdf)
 
 7 Oct 2026 [ECS Launches UK Branded Portfolio with Curaleaf](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03149359)
 
 28 Aug 2026 [ECS FY26 Results](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03131930)
 
+Earlier announcements
+
 28 Aug 2026 [Appendix 4E & Annual Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03131917)
 
 27 Jul 2026 [ECS launches All-In-One Vapes](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03118187)
-
-Earlier announcements
 
 20 Jul 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260720/pdf/071vh17n9q6gvn.pdf)
 
@@ -69,10 +73,6 @@ Earlier announcements
 28 Apr 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260428/pdf/06yx8c74p73lvs.pdf)
 
 27 Feb 2026 [H1 FY26 Results-Return to Profitability & Positive Cashflow](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03066518)
-
-27 Feb 2026 [Half Yearly Report and Accounts](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03066517)
-
-11 Feb 2026 [ECS Enters German Distribution Partnership with OzSun](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03059088)
 
 ### What to watch
 

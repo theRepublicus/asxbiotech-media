@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/rgt/
 
 ASX · RGT / Life sciences
 
-A$0.018 Last price · retrieved 23 Dec 2026
+A$0.017 Last price · retrieved 23 Dec 2026
 
 Market cap
 
@@ -14,7 +14,7 @@ A$2.12m
 
 Volume
 
-0
+10
 
 52-week range
 
