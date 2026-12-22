@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/ala/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Look for the safety review and the decision on dose escalation alongside the number of patients observed. An early response in a small group says little about how durable that response will be.
 

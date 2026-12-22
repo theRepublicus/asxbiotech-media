@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/coh/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Separate new implant volumes from processor replacements and service revenue. The two streams respond to different factors, including surgery capacity and the age of the installed base.
 

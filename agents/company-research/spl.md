@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/spl/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Check where the signal appears and how consistently it is observed. Imaging can inform distribution of the compound, while tumour response and durability require separate evidence.
 

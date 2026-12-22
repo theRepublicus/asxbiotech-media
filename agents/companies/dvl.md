@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/dvl/
 
 ASX · DVL / Life sciences
 
-A$0.014 Last price · retrieved 22 Dec 2026
+A$0.014 Last price · retrieved 23 Dec 2026
 
 Market cap
 
@@ -14,7 +14,7 @@ A$19.35m
 
 Volume
 
-3,565,486
+0
 
 52-week range
 
@@ -171,7 +171,7 @@ dorsaVi targeted additional opportunities across Europe and Asia after signing i
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261119/pdf/076sbh01886hlq.pdf)
 
-Directors · 22 Dec 2026
+Directors · 23 Dec 2026
 
 Mr Gernot Abl Chair, Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/DVL/about)
 

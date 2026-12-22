@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/rad/
 
 ASX · RAD / Life sciences
 
-A$0.0030 Last price · retrieved 22 Dec 2026
+A$0.0030 Last price · retrieved 23 Dec 2026
 
 Market cap
 
@@ -14,7 +14,7 @@ A$14.13m
 
 Volume
 
-2,964,188
+0
 
 52-week range
 
@@ -48,6 +48,8 @@ Price source
 
 [All filings](https://www.asx.com.au/markets/company/rad)
 
+23 Dec 2026 [Radiopharm Announces A$1.5 M Registered Direct Offering](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03182139)
+
 16 Dec 2026 [DSMC Recommends Cohort 5 for Ph 1 177Lu-RAD202 HEAT Trial](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179562)
 
 4 Nov 2026 [RAD Alignment with US FDA for Development of RAD101](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03161787)
@@ -56,9 +58,9 @@ Price source
 
 26 Oct 2026 [Radiopharm receives $8M advance on FY26 R&D tax incentive](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03157188)
 
-28 Aug 2026 [Appendix 4E and Preliminary Final Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03132475)
-
 Earlier announcements
+
+28 Aug 2026 [Appendix 4E and Preliminary Final Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03132475)
 
 26 Aug 2026 [RAD Doses First Patient in Second Cohort of BetaBart (RV-01)](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03130209)
 
@@ -71,8 +73,6 @@ Earlier announcements
 24 Jul 2026 [Reinstatement to Quotation](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03118085)
 
 24 Jul 2026 [RAD completes A$12.5 M placement and launches A$6 M SPP](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03118081)
-
-24 Jul 2026 [Suspension from Quotation](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03117820)
 
 ### Upcoming catalysts
 
@@ -171,7 +171,7 @@ Radiopharm targeted the first half of 2027 to begin dosing.
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261104/pdf/0766j0y9gh6xgh.pdf)
 
-Directors · 22 Dec 2026
+Directors · 23 Dec 2026
 
 Mr Paul Hopper Executive Chair, Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/RAD/about)
 

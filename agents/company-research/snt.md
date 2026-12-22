@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/snt/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Compare the MESSAGE results with the scope of the discontinued work. Publication of study data can still inform the science without implying that company-funded development has restarted.
 

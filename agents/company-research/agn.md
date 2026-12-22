@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/agn/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 A request for an FDA meeting establishes a route to discuss the hold. Look for the agency’s written requirements and subsequent confirmation that recruitment may resume.
 

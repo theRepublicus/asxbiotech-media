@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/bot/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Compare new prescriptions with paid refills. Evidence on the onset and duration of sweat reduction may help explain patient experience, while refills show whether use persists.
 

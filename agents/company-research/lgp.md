@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/lgp/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Compare quantities sold with inventory and collections in the second half. Growing output ahead of demand can consume cash even when production costs per unit decline.
 

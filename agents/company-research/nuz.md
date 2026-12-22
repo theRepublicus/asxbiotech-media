@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/nuz/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Separate observations from expanded access participants from the controlled HEALEY study. Different eligibility criteria and follow-up can make outcomes difficult to compare.
 

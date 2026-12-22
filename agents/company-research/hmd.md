@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/hmd/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Look for live patient enrolments and billable monitoring after the Epic connection. A technical integration can remove a workflow barrier without generating a fee for every eligible patient.
 

@@ -6,15 +6,15 @@ Canonical source: https://asxbiotech.com.au/companies/vbs/
 
 ASX · VBS / Life sciences
 
-A$0.040 Last price · retrieved 22 Dec 2026
+A$0.040 Last price · retrieved 23 Dec 2026
 
 Market cap
 
-A$2.56m
+A$2.70m
 
 Volume
 
-125,000
+0
 
 52-week range
 
@@ -165,7 +165,7 @@ Vectus previously expected FDA written responses by mid-November 2026. This repo
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261029/pdf/075zh5nkf724m8.pdf)
 
-Directors · 22 Dec 2026
+Directors · 23 Dec 2026
 
 Dr Ronald Shnier Non Exec. Chair, Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/VBS/about)
 

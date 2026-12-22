@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/td1/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Compare the size of each educator group with renewals and paid participation. A second intake may reflect new customer acquisition even if previous users have yet to return.
 

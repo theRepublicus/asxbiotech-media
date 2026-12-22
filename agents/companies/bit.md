@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/bit/
 
 ASX · BIT / Life sciences
 
-A$0.0020 Last price · retrieved 22 Dec 2026
+A$0.0020 Last price · retrieved 23 Dec 2026
 
 Market cap
 
@@ -171,7 +171,7 @@ Biotron identified engagement with the European Medicines Agency and defining pi
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261028/pdf/075wrxljswpl8s.pdf)
 
-Directors · 22 Dec 2026
+Directors · 23 Dec 2026
 
 Dr Paul Alexander Kasian Non Exec. Chair, Independent Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/BIT/about)
 

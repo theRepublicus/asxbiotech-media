@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/rmd/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Separate new device shipments from repeat purchases of masks and accessories. A forecast based on group revenue can hide a slowdown in either source of demand.
 

@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/ann/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Read the industrial segment’s sales growth alongside its margin. A larger contribution from lower-margin products could lift reported revenue while leaving less profit per dollar of sales.
 

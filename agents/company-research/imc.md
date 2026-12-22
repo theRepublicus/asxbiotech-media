@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/imc/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Look for agreement on the study population and endpoint required for the proposed indication. Existing over-the-counter sales answer a separate question about consumer demand.
 

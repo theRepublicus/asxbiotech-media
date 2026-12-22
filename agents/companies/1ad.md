@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/1ad/
 
 ASX · 1AD / Life sciences
 
-A$0.0025 Last price · retrieved 22 Dec 2026
+A$0.0025 Last price · retrieved 23 Dec 2026
 
 Market cap
 
@@ -14,7 +14,7 @@ A$8.03m
 
 Volume
 
-57,910
+0
 
 52-week range
 
@@ -175,7 +175,7 @@ AdAlta expected analytical results from the EW-001 manufacturing transfer run in
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261126/pdf/0772rx3n33syl1.pdf)
 
-Directors · 22 Dec 2026
+Directors · 23 Dec 2026
 
 Dr Paul MacLeman Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/1AD/about)
 

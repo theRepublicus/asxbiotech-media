@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/ila/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Check the study model, comparison group and observation period for Galidesivir. Survival evidence from a non-human study cannot directly establish a treatment effect in patients.
 

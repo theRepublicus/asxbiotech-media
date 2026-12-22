@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/ath/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Distinguish study preparation from signed site commitments and first enrolment. The latter two give a clearer indication of when the cost of a larger trial may reach the cash flow statement.
 

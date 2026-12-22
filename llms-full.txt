@@ -358,15 +358,21 @@ Explore the [cash runway tracker](https://asxbiotech.com.au/cash-runway/) and [c
 
 Canonical source: https://asxbiotech.com.au/biotech-health/leaderboard/
 
-ASXBiotech research · 22 December 2026 · Pilot
+ASXBiotech research · 23 December 2026 · Pilot
 
 ## Biotech health leaderboard
 
-We screened 118 companies. Seventeen have a clinical evidence grade, three have a funding grade and one has a resilience grade. Each grade applies only to the programme and evidence described below.
+Of 118 companies, 35 have eligible therapeutic programmes. 31 have at least one grade. We graded clinical evidence for 30, funding for 5 and resilience for 3. A further 82 businesses fall outside the model. One remains under review.
 
-Companies with the same evidence grade share a tier. Within a tier, tickers appear alphabetically. U means ungraded. A dash places the business outside this model. No overall score or investment recommendation.
+Companies with the same evidence grade share a tier. Within a tier, tickers appear alphabetically. U means evidence is incomplete. A dash means the model does not apply. No overall score or investment recommendation.
 
 [Read the grading rules](https://asxbiotech.com.au/biotech-health/) · [Cash data and filings (CSV)](https://asxbiotech.com.au/assets/biotech-health.csv) · [Trial results](https://asxbiotech.com.au/clinical-trial-results/)
+
+Why are some companies unrated?
+
+We compare pre-commercial drug programmes. Product sales, devices and healthcare services need different benchmarks. Among eligible programmes, a trial opening alone gives no patient outcome. A cash balance needs a dated result and reconciled spending and commitments. To grade resilience we check what could still be funded if the lead candidate failed.
+
+For example, Dimerix has a second clinical asset. The secured financing terms leave open whether that asset could continue after a lead setback. We leave resilience ungraded until that question is resolved.
 
 What the grades mean
 
@@ -386,7 +392,13 @@ Exact agreement must reach 80% on each dimension. The denominator includes every
 
 Second round agreement was 17/19 for evidence (Cohen’s κ 0.82), 3/3 for funding (κ 1.00) and 1/1 for resilience (κ undefined). Funding and resilience samples are too small to establish general reliability. A final check of these four cases included the 21 December creditor update. Only matching grades are shown.
 
-Both reviewers placed 34 issuers in scope and 79 outside it. Five remain unresolved. PAB and TRP had conflicting evidence assessments. We excluded both grades. This is a dated screen and does not automatically incorporate later disclosures.
+On 22 December the screen covered 34 eligible companies, 79 outside the model and five unresolved cases. PAB and TRP had conflicting evidence assessments. The new review uses the first-dose safety committee findings for PAB and classifies TRP as commercial.
+
+23 December follow-up. Three AI agents divided the filing search by topic and cross-checked decisions. This targeted review reused earlier work and is not a fresh blind replication of the whole screen. New grades require two matching assessments, issuer and programme identification, dated page evidence, an observed result or documented financial position, a cross-check of the figures or decision criteria, timing or independence checks, a search for later disclosures and a stated limitation. These checks measure documentation, not predictive accuracy.
+
+For the follow-up, 13 new clinical grades matched after aligning the exact indication and distinguishing a surrogate from clinical benefit. We withheld BIT and CHM clinical grades over formulation and programme changes. For funding, two new grades survived the final review. We withheld Patrys after checking its expected spending rate against the historical average. ALA was withheld after testing two interpretations of its timing. Two new concentration grades matched. DXB was withheld after testing the effect of shared financing. These are adjudicated decisions.
+
+The historical funding screen uses June and September operating cash flows, adjusted for verified receipts. A negative stressed buffer means a shortfall under that scenario. Eligibility for mixed businesses applies only to the named therapeutic programme. Earlier grades remain dated to their original assessment.
 
 118 of 118 companies shown
 
@@ -410,7 +422,9 @@ Resilience U Unrated
 
 Sep cash cover [0.96 mo](https://announcements.asx.com.au/asxpdf/20261026/pdf/075s1rbzvcfvjh.pdf) Higher spend
 
-EW-001 · mesothelioma · China studies The company reported tumour responses in a Chinese study. The planned Australian trial has not independently confirmed those results. [Filing 1](https://announcements.asx.com.au/asxpdf/20261217/pdf/077y40ry24nj07.pdf)
+EW-001 · mesothelioma · China studies The company reported tumour responses in a Chinese study. The planned Australian trial has not independently confirmed those results.
+Resilience check pending. Potential financing cannot be counted as committed.
+[Filing 1](https://announcements.asx.com.au/asxpdf/20261217/pdf/077y40ry24nj07.pdf)
 
 [ATH](https://asxbiotech.com.au/companies/ath/) Alterity Therapeutics Therapeutics
 
@@ -422,7 +436,9 @@ Resilience U Unrated
 
 Sep cash cover [17.27 mo](https://announcements.asx.com.au/asxpdf/20261030/pdf/07618qz0t18b2g.pdf) Higher spend
 
-ATH434 · multiple system atrophy The issuer reported slower clinical progression in Phase II. Treat this as exploratory pending confirmation. Parkinson’s research on ATH434 shares the molecule. [Filing 1](https://announcements.asx.com.au/asxpdf/20250130/pdf/06dz2n0ql4g9dm.pdf)
+ATH434 · multiple system atrophy The issuer reported slower clinical progression in Phase II. Treat this as exploratory pending confirmation. Parkinson’s research on ATH434 shares the molecule.
+Resilience check pending. Confirm current alternate rights and funded work on PBT2 or other assets.
+[Filing 1](https://announcements.asx.com.au/asxpdf/20250130/pdf/06dz2n0ql4g9dm.pdf)
 
 [ATX](https://asxbiotech.com.au/companies/atx/) Amplia Therapeutics Therapeutics
 
@@ -434,7 +450,9 @@ Resilience U Unrated
 
 Sep cash cover [16.12 mo](https://announcements.asx.com.au/asxpdf/20261028/pdf/075w6htjhyc82y.pdf) Higher spend
 
-Narmafotinib · pancreatic cancer · Phase II ACCENT reported responses with chemotherapy. Historical comparisons cannot isolate the drug’s contribution. Multiple combinations depend on narmafotinib. The interim accounts flag material going-concern uncertainty. September cash of A$20.77m plus an October refund of A$4.78m support the early 2027 safety readout under historical spending. The warning caps the grade at F1. [Filing 1](https://announcements.asx.com.au/asxpdf/20261119/pdf/076s7kzhs0xcm7.pdf) · [Filing 2](https://announcements.asx.com.au/asxpdf/20261127/pdf/0774ss8jx9r2pm.pdf)
+Narmafotinib · pancreatic cancer · Phase II ACCENT reported responses with chemotherapy. Historical comparisons cannot isolate the drug’s contribution. Multiple combinations depend on narmafotinib. The interim accounts flag material going-concern uncertainty. September cash of A$20.77m plus an October refund of A$4.78m support the early 2027 safety readout under historical spending. The warning caps the grade at F1.
+Resilience check pending. Reconcile remaining FAK portfolio and funds.
+[Filing 1](https://announcements.asx.com.au/asxpdf/20261119/pdf/076s7kzhs0xcm7.pdf) · [Filing 2](https://announcements.asx.com.au/asxpdf/20261127/pdf/0774ss8jx9r2pm.pdf)
 
 [CMB](https://asxbiotech.com.au/companies/cmb/) CAMBIUM BIO LIMITED Therapeutics
 
@@ -446,9 +464,11 @@ Resilience U Unrated
 
 Sep cash cover No matched pair
 
-Elate Ocular · severe dry eye · Phase I/II The early trial prioritised safety. Day 42 symptom findings were secondary and need confirmation in the target population. [Filing 1](https://announcements.asx.com.au/asxpdf/20261125/pdf/0771bxw9hfljm5.pdf)
+Elate Ocular · severe dry eye · Phase I/II The early trial prioritised safety. Day 42 symptom findings were secondary and need confirmation in the target population.
+Resilience check pending. Confirm the full portfolio and funding commitments.
+[Filing 1](https://announcements.asx.com.au/asxpdf/20261125/pdf/0771bxw9hfljm5.pdf)
 
-[IMU](https://asxbiotech.com.au/companies/imu/) IMUGENE LIMITED Therapeutics
+[CU6](https://asxbiotech.com.au/companies/cu6/) Clarity Pharmaceuticals Therapeutics
 
 Evidence E2 Exploratory
 
@@ -456,9 +476,65 @@ Funding U Unrated
 
 Resilience U Unrated
 
+Sep cash cover No matched pair
+
+⁶⁷Cu-SAR-bisPSMA · metastatic castration-resistant prostate cancer In SECuRE, 5 of 16 evaluable participants at 8 GBq had a complete response or undetectable disease by the reported measures. One participant had two related grade 3 events. Uncontrolled composite outcome. The five did not necessarily all meet RECIST complete response criteria. This assessment excludes diagnostic imaging and the newly added cohorts.
+Resilience check pending. Confirm an independently funded therapeutic alternative beyond the shared SAR platform.
+[Filing 1 · p. 11](https://announcements.asx.com.au/asxpdf/20261125/pdf/0771408z01jdpf.pdf) · [Filing 2 · p. 1–3](https://announcements.asx.com.au/asxpdf/20261202/pdf/077cj88jlrklk0.pdf) · [Filing 3 · p. 1](https://announcements.asx.com.au/asxpdf/20260805/pdf/072frslrhh1b28.pdf)
+
+[ENP](https://asxbiotech.com.au/companies/enp/) ENTROPY NEURODYNAMICS LIMITED Therapeutics
+
+Evidence E2 Exploratory
+
+Funding U Unrated
+
+Resilience U Unrated
+
+Sep cash cover No matched pair
+
+TRP-8803 · binge eating disorder Three of six patients reported no binge-eating episodes for 12 weeks after two infusions. Small uncontrolled cohort. No inference about major depression, oral psilocybin or a shorter infusion.
+Resilience check pending. Verify independent candidate funding.
+[Filing 1](https://announcements.asx.com.au/asxpdf/20261210/pdf/077pdy76y15l1c.pdf) · [Filing 2 · p. 1](https://announcements.asx.com.au/asxpdf/20261019/pdf/075gnrf8v54y22.pdf) · [Filing 3 · p. 1–2](https://announcements.asx.com.au/asxpdf/20260914/pdf/0741rcdxn7mrbm.pdf) · [Filing 4 · p. 1, 6](https://announcements.asx.com.au/asxpdf/20261207/pdf/077k220r18drjb.pdf)
+
+[IMM](https://asxbiotech.com.au/companies/imm/) Immutep Therapeutics
+
+Evidence E2 Exploratory
+
+Funding U Unrated
+
+Resilience U Unrated
+
+Sep cash cover No matched pair
+
+Efti + pembrolizumab · first-line PD-L1-negative head and neck cancer TACTI-003 reported a 35.5% unconfirmed RECIST 1.1 response rate and 32.3% confirmed among 31 evaluable patients of 33 enrolled. The comparison was historical. Grade 3 or worse treatment-related adverse events occurred in 15.2%. The separate TACTI-004 discontinuation and manufacturing differences remain material risks.
+Resilience check pending. No separate budget or reconciliation for the alternative. Shared LAG-3 risk.
+[Filing 1](https://announcements.asx.com.au/asxpdf/20260911/pdf/073zl69kd2xxpc.pdf) · [Filing 2 · p. 1–3](https://announcements.asx.com.au/asxpdf/20261210/pdf/077plk9bs7zxwz.pdf) · [Filing 3 · p. 2, 7](https://announcements.asx.com.au/asxpdf/20261118/pdf/076qswh7sps588.pdf)
+
+[IMU](https://asxbiotech.com.au/companies/imu/) IMUGENE LIMITED Therapeutics
+
+Evidence E2 Exploratory
+
+Funding U Unrated
+
+Resilience R0 Concentrated
+
 Sep cash cover [1.71 mo](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760wfx539bc2r.pdf) Higher spend
 
-Azer-cel · relapsed blood cancers The December update reports objective responses in Phase Ib cohorts. Patient selection and different background treatments limit comparisons. Durable benefit remains uncertain. [Filing 1](https://announcements.asx.com.au/asxpdf/20261214/pdf/077tbmb2g8jnnx.pdf)
+Azer-cel · relapsed blood cancers The December update reports objective responses in Phase Ib cohorts. Patient selection and different background treatments limit comparisons. Durable benefit remains uncertain. The annual portfolio review ceased CF33, onCARlytics and PD1-Vaxx. November AGM explicitly directs every dollar to azer-cel. [Filing 1](https://announcements.asx.com.au/asxpdf/20261214/pdf/077tbmb2g8jnnx.pdf) · [Filing 2 · p. 19](https://announcements.asx.com.au/asxpdf/20260828/pdf/073fc64ydb3qfm.pdf) · [Filing 3 · p. 1](https://announcements.asx.com.au/asxpdf/20261111/pdf/076gk4nk6cxdsd.pdf)
+
+[IVX](https://asxbiotech.com.au/companies/ivx/) INVION LIMITED Therapeutics
+
+Evidence E2 Exploratory
+
+Funding U Unrated
+
+Resilience U Unrated
+
+Sep cash cover No matched pair
+
+INV043 · non-melanoma skin cancer The AGM identifies INV043 as the lead cancer candidate. Invion reported no serious adverse events across 14 patient readouts. Across squamous and basal cell carcinoma lesions, preliminary disease control was 79% with one complete response. This uncontrolled result awaits follow-up and audit. INV386 for wet macular degeneration is separate.
+Resilience check pending. Verify shared Photosoft exposure, programme rights and specific forward costs.
+[Filing 1 · p. 1](https://announcements.asx.com.au/asxpdf/20261130/pdf/0777krt7yz2bbr.pdf) · [Filing 2 · p. 4](https://announcements.asx.com.au/asxpdf/20261125/pdf/0771ljv1nfcxt1.pdf) · [Filing 3 · p. 1–2](https://announcements.asx.com.au/asxpdf/20261019/pdf/075h2nktrk09tt.pdf)
 
 [MSX](https://asxbiotech.com.au/companies/msx/) Miro Sciences Therapeutics
 
@@ -470,7 +546,9 @@ Resilience U Unrated
 
 Sep cash cover No matched pair
 
-StemSmart · luminal Crohn’s disease The issuer reported clinical responses in 14 of 18 patients in a Phase II study. Without a concurrent control, the treatment effect is uncertain. [Filing 1](https://announcements.asx.com.au/asxpdf/20261105/pdf/0767yztzfksbry.pdf)
+StemSmart · luminal Crohn’s disease The issuer reported clinical responses in 14 of 18 patients in a Phase II study. Without a concurrent control, the treatment effect is uncertain.
+Resilience check pending. Reconcile programmes and platform overlap.
+[Filing 1](https://announcements.asx.com.au/asxpdf/20261105/pdf/0767yztzfksbry.pdf)
 
 [NUZ](https://asxbiotech.com.au/companies/nuz/) Neurizon Therapeutics Therapeutics
 
@@ -482,7 +560,9 @@ Resilience U Unrated
 
 Sep cash cover No matched pair
 
-NUZ-001 · ALS · Open-label extension The extension reported a survival signal against matched historical controls. Selection and residual differences could explain part of the effect. The extension and later trial use the same drug. [Filing 1](https://announcements.asx.com.au/asxpdf/20250820/pdf/06n2pcbnzyprvd.pdf)
+NUZ-001 · ALS · Open-label extension The extension reported a survival signal against matched historical controls. Selection and residual differences could explain part of the effect. The extension and later trial use the same drug.
+Resilience check pending. Check full active asset register for unrelated alternatives.
+[Filing 1](https://announcements.asx.com.au/asxpdf/20250820/pdf/06n2pcbnzyprvd.pdf)
 
 [PTX](https://asxbiotech.com.au/companies/ptx/) Prescient Therapeutics Therapeutics
 
@@ -494,7 +574,9 @@ Resilience U Unrated
 
 Sep cash cover No matched pair
 
-PTX-100 · cutaneous T-cell lymphoma · Phase IIa Two of 20 evaluable participants achieved complete responses. The committee found insufficient evidence to select a dose and the company announced a programme review. [Filing 1](https://announcements.asx.com.au/asxpdf/20261125/pdf/07710xpxr852qy.pdf)
+PTX-100 · cutaneous T-cell lymphoma · Phase IIa Two of 20 evaluable participants achieved complete responses. The committee found insufficient evidence to select a dose and the company announced a programme review.
+Resilience check pending. Confirm separate milestone funding for other assets.
+[Filing 1](https://announcements.asx.com.au/asxpdf/20261125/pdf/07710xpxr852qy.pdf)
 
 [SNT](https://asxbiotech.com.au/companies/snt/) SYNTARA LIMITED Therapeutics
 
@@ -506,7 +588,9 @@ Resilience U Unrated
 
 Sep cash cover No matched pair
 
-Amsulostat · myelofibrosis · Phase IIa The open-label combination study reported symptom improvement among evaluable patients. Attrition and the lack of a control limit interpretation. SNT-9465 discontinuation concerns a different candidate. [Filing 1](https://announcements.asx.com.au/asxpdf/20261216/pdf/077x3k8s3tsv4v.pdf) · [Filing 2](https://announcements.asx.com.au/asxpdf/20250930/pdf/06pvq6zn3cwrhb.pdf)
+Amsulostat · myelofibrosis · Phase IIa The open-label combination study reported symptom improvement among evaluable patients. Attrition and the lack of a control limit interpretation. SNT-9465 discontinuation concerns a different candidate.
+Resilience check pending. Confirm prospective programme allocation after stopping SNT-9465.
+[Filing 1](https://announcements.asx.com.au/asxpdf/20261216/pdf/077x3k8s3tsv4v.pdf) · [Filing 2](https://announcements.asx.com.au/asxpdf/20250930/pdf/06pvq6zn3cwrhb.pdf)
 
 [ACW](https://asxbiotech.com.au/companies/acw/) Actinogen Medical Therapeutics
 
@@ -518,7 +602,9 @@ Resilience U Unrated
 
 Sep cash cover No matched pair
 
-Xanamem · Alzheimer’s disease · Phase IIb/III XanaMIA missed its primary endpoint in the overall population. A subgroup cannot replace that comparison. Depression is a separate indication for the same drug. [Filing 1](https://announcements.asx.com.au/asxpdf/20261119/pdf/076s82q9dnvg97.pdf)
+Xanamem · Alzheimer’s disease · Phase IIb/III XanaMIA missed its primary endpoint in the overall population. A subgroup cannot replace that comparison. Depression is a separate indication for the same drug.
+Resilience check pending. Require complete current development budget beyond those indications.
+[Filing 1](https://announcements.asx.com.au/asxpdf/20261119/pdf/076s82q9dnvg97.pdf)
 
 [AGN](https://asxbiotech.com.au/companies/agn/) ARGENICA THERAPEUTICS LIMITED Therapeutics
 
@@ -530,7 +616,9 @@ Resilience U Unrated
 
 Sep cash cover [10.07 mo](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760m6ch08w9c1.pdf) Higher spend
 
-Xaranetide · acute ischaemic stroke Phase II met its safety endpoint. No overall treatment effect on day-three infarct volume was shown. US clinical hold reported in November. [Filing 1](https://announcements.asx.com.au/asxpdf/20250903/pdf/06nrzpyg3y3hj2.pdf) · [Filing 2](https://announcements.asx.com.au/asxpdf/20261119/pdf/076tb2sn23mtrg.pdf)
+Xaranetide · acute ischaemic stroke Phase II met its safety endpoint. No overall treatment effect on day-three infarct volume was shown. US clinical hold reported in November.
+Resilience check pending. No comprehensive funded backup assessment.
+[Filing 1](https://announcements.asx.com.au/asxpdf/20250903/pdf/06nrzpyg3y3hj2.pdf) · [Filing 2](https://announcements.asx.com.au/asxpdf/20261119/pdf/076tb2sn23mtrg.pdf)
 
 [AVE](https://asxbiotech.com.au/companies/ave/) AVECHO BIOTECHNOLOGY LIMITED Therapeutics
 
@@ -542,7 +630,35 @@ Resilience U Unrated
 
 Sep cash cover No matched pair
 
-Insomnia programme · Phase III interim No serious adverse events were reported in the interim review of 244 participants. Treatment allocation remained blinded. Continuation cannot establish a sleep benefit. [Filing 1](https://announcements.asx.com.au/asxpdf/20260624/pdf/070ybr28199703.pdf)
+Insomnia programme · Phase III interim No serious adverse events were reported in the interim review of 244 participants. Treatment allocation remained blinded. Continuation cannot establish a sleep benefit.
+Resilience check pending. Separate funded candidates from other commercial applications.
+[Filing 1](https://announcements.asx.com.au/asxpdf/20260624/pdf/070ybr28199703.pdf)
+
+[DXB](https://asxbiotech.com.au/companies/dxb/) Dimerix Therapeutics
+
+Evidence E1 Human data
+
+Funding U Unrated
+
+Resilience U Unrated
+
+Sep cash cover No matched pair
+
+DMX-200 · FSGS Phase 2a reported no treatment-related serious adverse events. Six of seven assessable patients out of ten enrolled showed lower proteinuria on treatment than placebo. Small crossover study. Proteinuria is a surrogate. The repeated-measures and grouped estimates differ. ACTION3 outcomes remain pending. A change in this marker alone does not establish clinical benefit. DMX-652 has human data, but the secured facility ties both programmes to financing risk. Funding after a DMX-200 setback is unresolved. [Filing 1](https://announcements.asx.com.au/asxpdf/20261125/pdf/0771nw7ftdcfzp.pdf) · [Filing 2 · p. 1–2](https://announcements.asx.com.au/asxpdf/20200729/pdf/44ky0f4thl9dky.pdf) · [Filing 3 · p. 10](https://announcements.asx.com.au/asxpdf/20260112/pdf/06v57yq1yjcd5n.pdf) · [Filing 4 · p. 1–3](https://announcements.asx.com.au/asxpdf/20261016/pdf/075dc4mq0jswsz.pdf) · [Filing 5 · p. 1,2](https://announcements.asx.com.au/asxpdf/20260717/pdf/071sr7jl3zcr5s.pdf) · [Filing 6 · p. 1,3,4,10](https://announcements.asx.com.au/asxpdf/20261029/pdf/075y5h9hgbwnwf.pdf) · [Filing 7 · p. 1](https://announcements.asx.com.au/asxpdf/20261217/pdf/077y55y3y4b1fn.pdf) · [Filing 8 · p. 5,6](https://announcements.asx.com.au/asxpdf/20260904/pdf/073qd912q5ltqs.pdf)
+
+[ILA](https://asxbiotech.com.au/companies/ila/) Island Pharmaceuticals Therapeutics
+
+Evidence E1 Human data
+
+Funding F1 Exposed
+
+Resilience U Unrated
+
+Sep cash cover [4.77 mo](https://announcements.asx.com.au/asxpdf/20261026/pdf/075rzjszykc9dk.pdf) Higher spend
+
+Galidesivir · healthy volunteer safety Two double-blind studies enrolled 126 healthy adults. No related serious adverse events were reported. Only safety and pharmacokinetics. The Marburg dose optimisation study is in animals. No human Marburg efficacy claim. Funding covers the estimated January 2027 animal survival readout at base spend. Includes A$1.36m received from option exercises. Island expects large R&D expenses through the animal studies. Sustained September spending would leave less than six months of cover at the starting date. From 30 September, pro forma cover was 8.54 months at average spend and 5.60 at higher spend. With a three-month delay, the stressed shortfall was 1.40 months.
+Resilience check pending. No funded next independent milestone established.
+[Filing 1 · p. 1](https://announcements.asx.com.au/asxpdf/20261202/pdf/077cjv9qm9j7dk.pdf) · [Filing 2 · p. 12](https://announcements.asx.com.au/asxpdf/20261117/pdf/076pbftw1zccq1.pdf) · [Study · p. 467–474, abstract](https://pubmed.ncbi.nlm.nih.gov/35182042/) · [Filing 4 · p. 12](https://announcements.asx.com.au/asxpdf/20260730/pdf/0726vqz7wtd3gs.pdf) · [Filing 5 · p. 12](https://announcements.asx.com.au/asxpdf/20261026/pdf/075rzjszykc9dk.pdf) · [Filing 6 · p. 38,50](https://announcements.asx.com.au/asxpdf/20260826/pdf/07387smmbmjgh7.pdf) · [Filing 7 · p. 1](https://announcements.asx.com.au/asxpdf/20261204/pdf/077gc10k5bswwz.pdf)
 
 [NOX](https://asxbiotech.com.au/companies/nox/) Noxopharm Therapeutics
 
@@ -554,7 +670,51 @@ Resilience U Unrated
 
 Sep cash cover [0.11 mo](https://announcements.asx.com.au/asxpdf/20261102/pdf/0764ccv2b2nf3p.pdf) Higher spend
 
-SOF-SKN · cutaneous lupus · Phase I Phase I safety observations came from healthy volunteers. They cannot show whether skin symptoms improve in lupus patients. [Filing 1](https://announcements.asx.com.au/asxpdf/20261117/pdf/076nwzwhwmby9g.pdf)
+SOF-SKN · cutaneous lupus · Phase I Phase I safety observations came from healthy volunteers. They cannot show whether skin symptoms improve in lupus patients.
+Resilience check pending. Confirm funding and shared SOF platform risks separately.
+[Filing 1](https://announcements.asx.com.au/asxpdf/20261117/pdf/076nwzwhwmby9g.pdf)
+
+[NX1](https://asxbiotech.com.au/companies/nx1/) NEXALIS THERAPEUTICS LTD Therapeutics
+
+Evidence E1 Human data
+
+Funding U Unrated
+
+Resilience U Unrated
+
+Sep cash cover No matched pair
+
+IRX-616a · healthy volunteer safety Phase I completed with no reported serious adverse events. The December funding release names IRX-616a as one of two lead programmes. Close-out funding does not confirm further trials. No panic disorder benefit or extrapolation to IRX-211.
+Resilience check pending. Check rights and commitments after close-out.
+[Filing 1 · p. 1–2](https://announcements.asx.com.au/asxpdf/20260706/pdf/071f1f4k30dnm4.pdf) · [Filing 2 · p. 1–2](https://announcements.asx.com.au/asxpdf/20261214/pdf/077syn8kpq930m.pdf)
+
+[NYR](https://asxbiotech.com.au/companies/nyr/) Nyrada Therapeutics
+
+Evidence E1 Human data
+
+Funding U Unrated
+
+Resilience U Unrated
+
+Sep cash cover No matched pair
+
+Xolatryp · cardiac reperfusion injury No dose-limiting signal reported in six-hour Phase I dosing. PROTECT-MI safety review raised no concerns for the first eight blinded patients. The Phase IIa review cannot separate placebo and active drug. Clinical efficacy remains unknown.
+Resilience check pending. Confirm development budgets for other compounds.
+[Filing 1](https://announcements.asx.com.au/asxpdf/20261019/pdf/075gw9hvywcy92.pdf) · [Filing 2](https://announcements.asx.com.au/asxpdf/20261130/pdf/0777kv39g678j5.pdf) · [Filing 3 · p. 1](https://announcements.asx.com.au/asxpdf/20250806/pdf/06ml86xg3cbxlk.pdf) · [Filing 4 · p. 1](https://announcements.asx.com.au/asxpdf/20261217/pdf/077y82lnk4c0c7.pdf)
+
+[PAB](https://asxbiotech.com.au/companies/pab/) PATRYS LIMITED Therapeutics
+
+Evidence E1 Human data
+
+Funding U Unrated
+
+Resilience U Unrated
+
+Sep cash cover [5.35 mo](https://announcements.asx.com.au/asxpdf/20261029/pdf/075xypmjckm9f1.pdf) Higher spend
+
+RLS-2202 · IV quetiapine All four initial healthy volunteers completed observation. The safety committee judged tolerability acceptable at the first dose level. No inference on delirium outcomes or final formulation bridging from cohort 1. September cash of A$2.233m covers 6.56 months at average spend. Patrys expected the September rate to continue, giving 5.35 months, below six and short of the March 2027 end of its Q1 results window. A three-month delay leaves a 3.65-month shortfall at that rate. The auditor flagged material uncertainty. We withheld the funding grade pending reconciliation of June’s A$2.64m R&D commitments with subsequent spending. We excluded the anticipated refund and A$50,000 gross issuance pending net cash confirmation.
+Resilience check pending. Confirm retained rights, specific milestone and residual cost funding.
+[Filing 1 · p. 1](https://announcements.asx.com.au/asxpdf/20261217/pdf/077ydk9btnnyx5.pdf) · [Filing 2 · p. 1](https://announcements.asx.com.au/asxpdf/20261022/pdf/075mbzqms2d3q3.pdf) · [Filing 3 · p. 8](https://announcements.asx.com.au/asxpdf/20260722/pdf/071y9mkclv2cx9.pdf) · [Filing 4 · p. 3,8](https://announcements.asx.com.au/asxpdf/20261029/pdf/075xypmjckm9f1.pdf) · [Filing 5 · p. 27–28, 41, 53](https://announcements.asx.com.au/asxpdf/20260928/pdf/074mdjhg41zf7g.pdf) · [Filing 6 · p. 1-4](https://announcements.asx.com.au/asxpdf/20261109/pdf/076dml60xxgkfs.pdf) · [Filing 7 · p. 1-4](https://announcements.asx.com.au/asxpdf/20261222/pdf/0784twhqcc3wjs.pdf)
 
 [PAR](https://asxbiotech.com.au/companies/par/) PARADIGM BIOPHARMACEUTICALS LIMITED Therapeutics
 
@@ -566,7 +726,23 @@ Resilience U Unrated
 
 Sep cash cover [0.96 mo](https://announcements.asx.com.au/asxpdf/20261030/pdf/07616s8264lg0s.pdf) Higher spend
 
-iPPS · knee osteoarthritis Phase III stopped for futility. On 21 December creditors backed the proposal. Despite its title, the announcement says deed execution remained pending. The balance due to Obsidian depended on a conditional placement. [Filing 1](https://announcements.asx.com.au/asxpdf/20261218/pdf/0780mlzs530cmn.pdf) · [Filing 2](https://announcements.asx.com.au/asxpdf/20261221/pdf/0783f49pbd7f6z.pdf)
+iPPS · knee osteoarthritis Phase III stopped for futility. On 21 December creditors backed the proposal. Despite its title, the announcement says deed execution remained pending. The balance due to Obsidian depended on a conditional placement.
+Resilience check pending. Require current funded development plan under restructuring.
+[Filing 1](https://announcements.asx.com.au/asxpdf/20261218/pdf/0780mlzs530cmn.pdf) · [Filing 2](https://announcements.asx.com.au/asxpdf/20261221/pdf/0783f49pbd7f6z.pdf)
+
+[PER](https://asxbiotech.com.au/companies/per/) PERCHERON THERAPEUTICS LIMITED Therapeutics
+
+Evidence E1 Human data
+
+Funding U Unrated
+
+Resilience U Unrated
+
+Sep cash cover No matched pair
+
+HMBD-002 · advanced cancer · Phase I monotherapy The study included 28 patients on monotherapy. Across the study, one dose-limiting hepatitis event resolved with corticosteroids. Combination observations cannot establish monotherapy benefit or predict results with radiation.
+Resilience check pending. Verify retained non-HMBD candidates and budgets.
+[Filing 1 · p. 4](https://announcements.asx.com.au/asxpdf/20261217/pdf/077y7fqc26l486.pdf) · [Filing 2 · p. 2–3](https://announcements.asx.com.au/asxpdf/20251007/pdf/06q66l3k8ldlf2.pdf)
 
 [PYC](https://asxbiotech.com.au/companies/pyc/) PYC Therapeutics Therapeutics
 
@@ -580,6 +756,48 @@ Sep cash cover No matched pair
 
 PYC-003 · polycystic kidney disease · Phase Ia/Ib The single-dose update reported no treatment-related serious adverse events. Kidney benefit remains uncertain. The issuer reports funding for four programmes into 2030 including separate clinical eye assets. A shared delivery-platform failure could still affect multiple assets. R2 assumes only the kidney candidate fails. Treasury holdings are included in the reported A$655m. [Filing 1](https://announcements.asx.com.au/asxpdf/20261029/pdf/075y6h4mgwcjfm.pdf) · [Filing 2](https://announcements.asx.com.au/asxpdf/20261113/pdf/076kcr2vph43lh.pdf)
 
+[RAC](https://asxbiotech.com.au/companies/rac/) Racura Oncology Therapeutics
+
+Evidence E1 Human data
+
+Funding F2 Buffered
+
+Resilience U Unrated
+
+Sep cash cover [26.03 mo](https://announcements.asx.com.au/asxpdf/20261022/pdf/075mst8lft9pgf.pdf) Higher spend
+
+RC220 + osimertinib · HARNESS-1 lung cancer Neither of two initial patients had dose-limiting toxicity at the first dose level. The 23 December review confirms that observation. No efficacy inference. First dose level only. Do not combine with CPACS or transfer to EMILI in leukaemia. Racura expects initial HARNESS-1 efficacy data in 2027. Using December 2027, the later end of that window, funding still covers a three-month delay. Racura says committed activities are funded well into 2028. From 30 September, pro forma cover was 27.98 months at average spend and 26.03 at higher spend. With a three-month delay, the stressed buffer was 8.03 months.
+Resilience check pending. Confirm complete scope of funded preclinical alternatives before R0.
+[Filing 1](https://announcements.asx.com.au/asxpdf/20261118/pdf/076qnpvf83zxw2.pdf) · [Filing 2 · p. 1](https://announcements.asx.com.au/asxpdf/20261012/pdf/07566mjn9zt0dm.pdf) · [Filing 3 · p. 1–5](https://announcements.asx.com.au/asxpdf/20261223/pdf/0785h4n7dqz42p.pdf) · [Filing 4 · p. 11](https://announcements.asx.com.au/asxpdf/20260728/pdf/0723v5jgz19k23.pdf) · [Filing 5 · p. 2,11](https://announcements.asx.com.au/asxpdf/20261022/pdf/075mst8lft9pgf.pdf) · [Filing 6 · p. 36,54-55](https://announcements.asx.com.au/asxpdf/20260825/pdf/0736chks3s8zc4.pdf)
+
+[RAD](https://asxbiotech.com.au/companies/rad/) RADIOPHARM THERANOSTICS LIMITED Therapeutics
+
+Evidence E1 Human data
+
+Funding U Unrated
+
+Resilience U Unrated
+
+Sep cash cover No matched pair
+
+177Lu-RAD202 · HER2-expressing solid tumours HEAT reported no dose-limiting toxicities on escalation to cohort 5. Uptake is not evidence of benefit. Only this therapeutic programme is assessed. Separate licence dispute involves RAD301 and RAD302.
+Resilience check pending. Reconcile licence exposure and independent funding for the next milestone.
+[Filing 1 · p. 1](https://announcements.asx.com.au/asxpdf/20261216/pdf/077xln8xlf0qpg.pdf) · [Filing 2](https://announcements.asx.com.au/asxpdf/20260722/pdf/071xy1fjltfzqx.pdf) · [Filing 3 · p. 1](https://announcements.asx.com.au/asxpdf/20260420/pdf/06yn4gh8j0zh5x.pdf) · [Filing 4 · p. 1](https://announcements.asx.com.au/asxpdf/20261217/pdf/077z4bwpf9mcdn.pdf)
+
+[RCE](https://asxbiotech.com.au/companies/rce/) Recce Pharmaceuticals Therapeutics
+
+Evidence E1 Human data
+
+Funding U Unrated
+
+Resilience U Unrated
+
+Sep cash cover No matched pair
+
+R327G · diabetic foot infection The company reported encouraging blinded tolerability in the Indonesian Phase III DFI study. No treatment attribution while blinded. The pending committee review and mixed skin infection cohort cannot establish comparative DFI efficacy.
+Resilience check pending. Check shared chemistry and independently budgeted alternatives.
+[Filing 1](https://announcements.asx.com.au/asxpdf/20250217/pdf/06fl0w85y6lj8z.pdf) · [Filing 2 · p. 1–2](https://announcements.asx.com.au/asxpdf/20261020/pdf/075jqrrkdmvpb3.pdf) · [Filing 3 · p. 1](https://announcements.asx.com.au/asxpdf/20261203/pdf/077f5xn0lxvzsv.pdf)
+
 [VBS](https://asxbiotech.com.au/companies/vbs/) VECTUS BIOSYSTEMS LIMITED Therapeutics
 
 Evidence E1 Human data
@@ -590,7 +808,9 @@ Resilience U Unrated
 
 Sep cash cover No matched pair
 
-VB0004 · pulmonary fibrosis The company reports Phase Ia safety in healthy volunteers. Clinical benefit in pulmonary fibrosis remains unproven. [Filing 1](https://announcements.asx.com.au/asxpdf/20261029/pdf/075zh5nkf724m8.pdf)
+VB0004 · pulmonary fibrosis The company reports Phase Ia safety in healthy volunteers. Clinical benefit in pulmonary fibrosis remains unproven.
+Resilience check pending. Identify a funded independent milestone and shared liability assessment.
+[Filing 1](https://announcements.asx.com.au/asxpdf/20261029/pdf/075zh5nkf724m8.pdf)
 
 [CYV](https://asxbiotech.com.au/companies/cyv/) CERYVYN THERAPEUTICS LIMITED Therapeutics
 
@@ -598,11 +818,11 @@ Evidence E0 Preclinical
 
 Funding U Unrated
 
-Resilience U Unrated
+Resilience R0 Concentrated
 
 Sep cash cover [34.85 mo](https://announcements.asx.com.au/asxpdf/20261029/pdf/075ygzh61hdwvx.pdf) Higher spend
 
-Inhaled CYV-101 · LAM · Preclinical The first development step is preclinical feasibility. Experience with another route or indication does not establish benefit from the inhaled formulation. [Filing 1](https://announcements.asx.com.au/asxpdf/20261202/pdf/077ccpk6zcytgs.pdf)
+Inhaled CYV-101 · LAM · Preclinical The first development step is preclinical feasibility. Experience with another route or indication does not establish benefit from the inhaled formulation. Annual report explicitly identifies single-asset concentration. The subsequent December plan funds the three-stage CYV-101 LAM programme. Additional programmes remain prospective. [Filing 1](https://announcements.asx.com.au/asxpdf/20261202/pdf/077ccpk6zcytgs.pdf) · [Filing 2 · p. 15](https://announcements.asx.com.au/asxpdf/20260831/pdf/073jsb5lv7bg40.pdf) · [Filing 3 · p. 3](https://announcements.asx.com.au/asxpdf/20261208/pdf/077l51nhlstjdd.pdf)
 
 [ALA](https://asxbiotech.com.au/companies/ala/) Arovella Therapeutics Therapeutics
 
@@ -614,7 +834,9 @@ Resilience U Unrated
 
 Sep cash cover [12.74 mo](https://announcements.asx.com.au/asxpdf/20261023/pdf/075nyk65qdk1dd.pdf) Higher spend
 
-ALA-101 · blood cancers Manufacturing batches support trial supply. They do not establish outcomes in patients. A second indication for ALA-101 shares the same asset. [Filing 1](https://announcements.asx.com.au/asxpdf/20261207/pdf/077jxbc3fc8szv.pdf)
+ALA-101 · SAPPHIRE First patient dosed. Initial data expected early 2027. No observed clinical outcomes disclosed in checked releases. A March readout leaves 8.17 months after stress and delay. June leaves 5.17. “Early 2027” does not resolve which funding tier applies.
+Resilience check pending. Verify milestone budget and platform dependencies.
+[Filing 1 · p. 2-3](https://announcements.asx.com.au/asxpdf/20261207/pdf/077jxbc3fc8szv.pdf) · [Filing 2 · p. 1–2](https://announcements.asx.com.au/asxpdf/20261027/pdf/075tfx1xb20hvn.pdf) · [Filing 3 · p. 10](https://announcements.asx.com.au/asxpdf/20260727/pdf/0722w6x33lgk8k.pdf) · [Filing 4 · p. 1,12](https://announcements.asx.com.au/asxpdf/20261023/pdf/075nyk65qdk1dd.pdf) · [Filing 5 · p. 1](https://announcements.asx.com.au/asxpdf/20261022/pdf/075mhflnpqphl6.pdf) · [Filing 6 · p. 47,50](https://announcements.asx.com.au/asxpdf/20260820/pdf/072zv03q8lwnf8.pdf)
 
 [BIT](https://asxbiotech.com.au/companies/bit/) BIOTRON LIMITED Therapeutics
 
@@ -626,7 +848,9 @@ Resilience U Unrated
 
 Sep cash cover [6.44 mo](https://announcements.asx.com.au/asxpdf/20261028/pdf/075wrxljswpl8s.pdf) Higher spend
 
-SedRx · anaesthesia Regulatory planning alone cannot establish a comparative clinical outcome. [Filing 1](https://announcements.asx.com.au/asxpdf/20261028/pdf/075wrxljswpl8s.pdf)
+SedRx · anaesthesia Before applying the small hip surgery study to SedRx, confirm that the formulation studied matches the current product.
+Resilience check pending. Verify independent budgets and retained rights.
+[Filing 1](https://announcements.asx.com.au/asxpdf/20261028/pdf/075wrxljswpl8s.pdf) · [Filing 2 · p. 2](https://announcements.asx.com.au/asxpdf/20251015/pdf/06qkl1g2l2kvbc.pdf) · [Filing 3 · p. 10–11](https://announcements.asx.com.au/asxpdf/20260319/pdf/06xlqqvqjz85q7.pdf)
 
 [CHM](https://asxbiotech.com.au/companies/chm/) CHIMERIC THERAPEUTICS LIMITED Therapeutics
 
@@ -638,7 +862,9 @@ Resilience U Unrated
 
 Sep cash cover [1.14 mo](https://announcements.asx.com.au/asxpdf/20261029/pdf/075zjdwmbptf4p.pdf) Higher spend
 
-CHM CDH17 · solid tumours Dosing stopped after safety concerns. The November AGM reported creditor negotiations and a need for funding for CDH17 feasibility work. F0 refers to that programme gap. [Filing 1](https://announcements.asx.com.au/asxpdf/20261029/pdf/075zjdwmbptf4p.pdf) · [Filing 2](https://announcements.asx.com.au/asxpdf/20260601/pdf/07054ddw98yjn1.pdf) · [Filing 3](https://announcements.asx.com.au/asxpdf/20261130/pdf/0777r039j10tcd.pdf) · [Filing 4](https://announcements.asx.com.au/asxpdf/20261214/pdf/077t8lq3j1f89d.pdf)
+CHM CDH17 · solid tumours Dosing stopped after safety concerns. The November AGM reported creditor negotiations and a need for funding for CDH17 feasibility work. F0 refers to that programme gap. The stopped trial cannot establish safety for a successor formulation.
+Resilience check pending. Verify retained rights and committed funding after restructuring.
+[Filing 1](https://announcements.asx.com.au/asxpdf/20261029/pdf/075zjdwmbptf4p.pdf) · [Filing 2](https://announcements.asx.com.au/asxpdf/20260601/pdf/07054ddw98yjn1.pdf) · [Filing 3](https://announcements.asx.com.au/asxpdf/20261130/pdf/0777r039j10tcd.pdf) · [Filing 4](https://announcements.asx.com.au/asxpdf/20261214/pdf/077t8lq3j1f89d.pdf)
 
 [CYP](https://asxbiotech.com.au/companies/cyp/) CYNATA THERAPEUTICS LIMITED Therapeutics
 
@@ -650,67 +876,9 @@ Resilience U Unrated
 
 Sep cash cover No matched pair
 
-Cymerus · cell therapy A platform spans several indications. An active lead and a matching readout need confirmation. [Filing 1](https://announcements.asx.com.au/asxpdf/20261027/pdf/075ts9g6hvpq55.pdf)
-
-[DXB](https://asxbiotech.com.au/companies/dxb/) Dimerix Therapeutics
-
-Evidence U Unrated
-
-Funding U Unrated
-
-Resilience U Unrated
-
-Sep cash cover No matched pair
-
-DMX-200 · kidney disease Randomisation in ACTION3 establishes trial progress. A blinded sample review cannot demonstrate treatment benefit. [Filing 1](https://announcements.asx.com.au/asxpdf/20261125/pdf/0771nw7ftdcfzp.pdf)
-
-[ENP](https://asxbiotech.com.au/companies/enp/) ENTROPY NEURODYNAMICS LIMITED Therapeutics
-
-Evidence U Unrated
-
-Funding U Unrated
-
-Resilience U Unrated
-
-Sep cash cover No matched pair
-
-TRP-8803 · depression Evidence in binge eating disorder cannot resolve a depression endpoint. [Filing 1](https://announcements.asx.com.au/asxpdf/20261210/pdf/077pdy76y15l1c.pdf) · [Filing 2](https://announcements.asx.com.au/asxpdf/20261019/pdf/075gnrf8v54y22.pdf)
-
-[ILA](https://asxbiotech.com.au/companies/ila/) Island Pharmaceuticals Therapeutics
-
-Evidence U Unrated
-
-Funding U Unrated
-
-Resilience U Unrated
-
-Sep cash cover [4.77 mo](https://announcements.asx.com.au/asxpdf/20261026/pdf/075rzjszykc9dk.pdf) Higher spend
-
-Galidesivir · Marburg disease Animal dose optimisation cannot establish a benefit in people. Multiple viral indications use the same candidate. [Filing 1](https://announcements.asx.com.au/asxpdf/20261202/pdf/077cjv9qm9j7dk.pdf)
-
-[IMM](https://asxbiotech.com.au/companies/imm/) Immutep Therapeutics
-
-Evidence U Unrated
-
-Funding U Unrated
-
-Resilience U Unrated
-
-Sep cash cover No matched pair
-
-Eftilagimod alfa · oncology Different tumour populations and combination partners prevent pooling these findings into one issuer grade. [Filing 1](https://announcements.asx.com.au/asxpdf/20260911/pdf/073zl69kd2xxpc.pdf) · [Filing 2](https://announcements.asx.com.au/asxpdf/20261210/pdf/077plk9bs7zxwz.pdf)
-
-[IVX](https://asxbiotech.com.au/companies/ivx/) INVION LIMITED Therapeutics
-
-Evidence U Unrated
-
-Funding U Unrated
-
-Resilience U Unrated
-
-Sep cash cover No matched pair
-
-INV386 · wet macular degeneration Early preclinical work concerns this eye indication. Evidence from other uses of the platform cannot establish patient benefit here. [Filing 1](https://announcements.asx.com.au/asxpdf/20261130/pdf/0777krt7yz2bbr.pdf)
+Cymerus platform Strategic review after clinical setbacks. No verified lead indication. The CYP-004 knee trial missed its co-primary endpoints.
+Resilience check pending. Reassess independent resources after strategic review.
+[Filing 1 · p. 1](https://announcements.asx.com.au/asxpdf/20261027/pdf/075ts9g6hvpq55.pdf) · [Filing 2 · p. 1](https://announcements.asx.com.au/asxpdf/20260619/pdf/070sqb8pqzqn8f.pdf)
 
 [IXC](https://asxbiotech.com.au/companies/ixc/) INVEX THERAPEUTICS LTD Therapeutics
 
@@ -722,91 +890,9 @@ Resilience U Unrated
 
 Sep cash cover No matched pair
 
-Nalfurafine · multiple sclerosis A proposed trial cannot establish efficacy for this indication. [Filing 1](https://announcements.asx.com.au/asxpdf/20261026/pdf/075s0fkyzv9wn3.pdf)
-
-[NX1](https://asxbiotech.com.au/companies/nx1/) NEXALIS THERAPEUTICS LTD Therapeutics
-
-Evidence U Unrated
-
-Funding U Unrated
-
-Resilience U Unrated
-
-Sep cash cover No matched pair
-
-IRX-616a · panic disorder The Phase I report concerned tolerability in healthy volunteers. It cannot establish a reduction in panic attacks. The later financing disclosure covers close-out work. Current lead priority needs confirmation. [Filing 1](https://announcements.asx.com.au/asxpdf/20260706/pdf/071f1f4k30dnm4.pdf) · [Filing 2](https://announcements.asx.com.au/asxpdf/20261214/pdf/077syn8kpq930m.pdf)
-
-[NYR](https://asxbiotech.com.au/companies/nyr/) Nyrada Therapeutics
-
-Evidence U Unrated
-
-Funding U Unrated
-
-Resilience U Unrated
-
-Sep cash cover No matched pair
-
-Xolatryp · cardiac injury Completion of Phase I and recruitment in Phase IIa do not quantify patient benefit. [Filing 1](https://announcements.asx.com.au/asxpdf/20261019/pdf/075gw9hvywcy92.pdf) · [Filing 2](https://announcements.asx.com.au/asxpdf/20261130/pdf/0777kv39g678j5.pdf)
-
-[PAB](https://asxbiotech.com.au/companies/pab/) PATRYS LIMITED Therapeutics
-
-Evidence U Unrated
-
-Funding U Unrated
-
-Resilience U Unrated
-
-Sep cash cover [5.35 mo](https://announcements.asx.com.au/asxpdf/20261029/pdf/075xypmjckm9f1.pdf) Higher spend
-
-RLS-2202 · intravenous quetiapine Completion of dosing in healthy volunteers is a milestone. It does not show whether treatment prevents delirium. Reviewers differed on whether interim information justified E1. We withheld the grade. [Filing 1](https://announcements.asx.com.au/asxpdf/20261217/pdf/077ydk9btnnyx5.pdf)
-
-[PER](https://asxbiotech.com.au/companies/per/) PERCHERON THERAPEUTICS LIMITED Therapeutics
-
-Evidence U Unrated
-
-Funding U Unrated
-
-Resilience U Unrated
-
-Sep cash cover No matched pair
-
-HMBD-002 · solid tumours Earlier monotherapy observations cannot establish the benefit of adding radiation. [Filing 1](https://announcements.asx.com.au/asxpdf/20261217/pdf/077y7fqc26l486.pdf) · [Filing 2](https://announcements.asx.com.au/asxpdf/20251007/pdf/06q66l3k8ldlf2.pdf)
-
-[RAC](https://asxbiotech.com.au/companies/rac/) Racura Oncology Therapeutics
-
-Evidence U Unrated
-
-Funding U Unrated
-
-Resilience U Unrated
-
-Sep cash cover [26.03 mo](https://announcements.asx.com.au/asxpdf/20261022/pdf/075mst8lft9pgf.pdf) Higher spend
-
-RC220 · oncology Several trial settings share RC220. Earlier RC110 combination results cannot be assigned directly to this formulation. Site openings do not demonstrate benefit. [Filing 1](https://announcements.asx.com.au/asxpdf/20261118/pdf/076qnpvf83zxw2.pdf)
-
-[RAD](https://asxbiotech.com.au/companies/rad/) RADIOPHARM THERANOSTICS LIMITED Therapeutics
-
-Evidence U Unrated
-
-Funding U Unrated
-
-Resilience U Unrated
-
-Sep cash cover No matched pair
-
-RAD202 · radiotherapy An imaging result from a different candidate does not establish a treatment effect for RAD202. [Filing 1](https://announcements.asx.com.au/asxpdf/20261216/pdf/077xln8xlf0qpg.pdf) · [Filing 2](https://announcements.asx.com.au/asxpdf/20260722/pdf/071xy1fjltfzqx.pdf)
-
-[RCE](https://asxbiotech.com.au/companies/rce/) Recce Pharmaceuticals Therapeutics
-
-Evidence U Unrated
-
-Funding U Unrated
-
-Resilience U Unrated
-
-Sep cash cover No matched pair
-
-R327G · diabetic foot infection The Phase II report includes several infection types. A mixed population cannot establish a specific effect for diabetic foot infection. [Filing 1](https://announcements.asx.com.au/asxpdf/20250217/pdf/06fl0w85y6lj8z.pdf)
+Nalfurafine · multiple sclerosis REVIVE Phase IIa is proposed. Prior use for itching does not establish an outcome in multiple sclerosis. Verify enrolment and patient observations before grading.
+Resilience check pending. No defined next funded Exenatide milestone. Proposed use can change.
+[Filing 1](https://announcements.asx.com.au/asxpdf/20261026/pdf/075s0fkyzv9wn3.pdf) · [Filing 2 · p. 7–10](https://announcements.asx.com.au/asxpdf/20261214/pdf/077tb2tkxlzwgz.pdf) · [Filing 3 · p. 18](https://announcements.asx.com.au/asxpdf/20261223/pdf/0785bdhz38brst.pdf)
 
 [ANR](https://asxbiotech.com.au/companies/anr/) ANATARA LIFESCIENCES LTD Scope unresolved
 
@@ -818,55 +904,7 @@ Resilience U Unrated
 
 Sep cash cover No matched pair
 
-Life sciences Business model or active lead needs confirmation before grading.
-
-[CU6](https://asxbiotech.com.au/companies/cu6/) Clarity Pharmaceuticals Scope unresolved
-
-Evidence U Unrated
-
-Funding U Unrated
-
-Resilience U Unrated
-
-Sep cash cover No matched pair
-
-Oncology Business model or active lead needs confirmation before grading.
-
-[LTP](https://asxbiotech.com.au/companies/ltp/) LTR Pharma Scope unresolved
-
-Evidence U Unrated
-
-Funding U Unrated
-
-Resilience U Unrated
-
-Sep cash cover No matched pair
-
-Men's health Business model or active lead needs confirmation before grading.
-
-[TRP](https://asxbiotech.com.au/companies/trp/) TISSUE REPAIR LTD Scope unresolved
-
-Evidence U Unrated
-
-Funding U Unrated
-
-Resilience U Unrated
-
-Sep cash cover No matched pair
-
-Life sciences Business model or active lead needs confirmation before grading.
-
-[ZLD](https://asxbiotech.com.au/companies/zld/) Zelira Therapeutics Scope unresolved
-
-Evidence U Unrated
-
-Funding U Unrated
-
-Resilience U Unrated
-
-Sep cash cover [0.92 mo](https://announcements.asx.com.au/asxpdf/20261030/pdf/0761d3zznhklz5.pdf) Higher spend
-
-Cannabinoids Business model or active lead needs confirmation before grading.
+Compound AOC The AGM describes a nutraceutical and reports completion of GaRP work. An active lead drug programme remains unclear. [Filing 1 · p. 3](https://announcements.asx.com.au/asxpdf/20261124/pdf/076zh4240yrx4j.pdf)
 
 [1AI](https://asxbiotech.com.au/companies/1ai/) ALGORAE PHARMACEUTICALS LIMITED Outside model
 
@@ -1444,6 +1482,18 @@ Sep cash cover No matched pair
 
 Life sciences Outside the pre-commercial therapeutic comparison.
 
+[LTP](https://asxbiotech.com.au/companies/ltp/) LTR Pharma Outside model
+
+Evidence — Outside model
+
+Funding — Outside model
+
+Resilience — Outside model
+
+Sep cash cover No matched pair
+
+ROXUS Paid US prescriptions place LTR Pharma in commercial rollout. [Filing 1 · p. 1](https://announcements.asx.com.au/asxpdf/20261123/pdf/076xgjbmjqddd9.pdf)
+
 [M7T](https://asxbiotech.com.au/companies/m7t/) Mach7 Technologies Outside model
 
 Evidence — Outside model
@@ -1780,6 +1830,18 @@ Sep cash cover No matched pair
 
 Lab tools Outside the pre-commercial therapeutic comparison.
 
+[TRP](https://asxbiotech.com.au/companies/trp/) TISSUE REPAIR LTD Outside model
+
+Evidence — Outside model
+
+Funding — Outside model
+
+Resilience — Outside model
+
+Sep cash cover No matched pair
+
+TR Pro+ Product sales and a device pathway require a different comparison. [Filing 1 · p. 1–2](https://announcements.asx.com.au/asxpdf/20261029/pdf/075yy2qj2djy0f.pdf)
+
 [TTX](https://asxbiotech.com.au/companies/ttx/) Tetratherix Outside model
 
 Evidence — Outside model
@@ -1815,6 +1877,18 @@ Resilience — Outside model
 Sep cash cover No matched pair
 
 Life sciences Outside the pre-commercial therapeutic comparison.
+
+[ZLD](https://asxbiotech.com.au/companies/zld/) Zelira Therapeutics Outside model
+
+Evidence — Outside model
+
+Funding — Outside model
+
+Resilience — Outside model
+
+Sep cash cover [0.92 mo](https://announcements.asx.com.au/asxpdf/20261030/pdf/0761d3zznhklz5.pdf) Higher spend
+
+HOPE Existing prescription product revenue puts the business beyond the pre-commercial screen. [Filing 1 · p. 4](https://announcements.asx.com.au/asxpdf/20261030/pdf/0761d3zznhklz5.pdf)
 
 ---
 
@@ -5462,7 +5536,7 @@ Canonical source: https://asxbiotech.com.au/cash-runway/
 Quarterly report checks are scheduled on weekdays. Runway changes when a new report qualifies or an older one expires. [Update schedule](https://asxbiotech.com.au/tools/#updates)
 [Capital raises →](https://asxbiotech.com.au/capital-raises/)
 
-As of 22 Dec 2026 · Historical cash scenarios. The ranked comparison uses reconciled AUD quarterly reports only.
+As of 23 Dec 2026 · Historical cash scenarios. The ranked comparison uses reconciled AUD quarterly reports only.
 
 45 of 118 in quarterly comparison
 
@@ -8649,7 +8723,7 @@ Canonical source: https://asxbiotech.com.au/companies/1ad/
 
 ASX · 1AD / Life sciences
 
-A$0.0025 Last price · retrieved 22 Dec 2026
+A$0.0025 Last price · retrieved 23 Dec 2026
 
 Market cap
 
@@ -8657,7 +8731,7 @@ A$8.03m
 
 Volume
 
-57,910
+0
 
 52-week range
 
@@ -8818,7 +8892,7 @@ AdAlta expected analytical results from the EW-001 manufacturing transfer run in
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261126/pdf/0772rx3n33syl1.pdf)
 
-Directors · 22 Dec 2026
+Directors · 23 Dec 2026
 
 Dr Paul MacLeman Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/1AD/about)
 
@@ -8841,15 +8915,15 @@ Canonical source: https://asxbiotech.com.au/companies/1ai/
 
 ASX · 1AI / Life sciences
 
-A$0.010 Last price · retrieved 22 Dec 2026
+A$0.010 Last price · retrieved 23 Dec 2026
 
 Market cap
 
-A$22.30m
+A$20.28m
 
 Volume
 
-102,072
+0
 
 52-week range
 
@@ -9006,7 +9080,7 @@ Algorae expected a screen of 40 drug combinations across four cancer cell lines 
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760kqt0bvyh30.pdf)
 
-Directors · 22 Dec 2026
+Directors · 23 Dec 2026
 
 Mr David Hainsworth Executive Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/1AI/about)
 
@@ -9819,7 +9893,7 @@ Canonical source: https://asxbiotech.com.au/companies/acr/
 
 ASX · ACR / Life sciences
 
-A$0.010 Last price · retrieved 22 Dec 2026
+A$0.010 Last price · retrieved 23 Dec 2026
 
 Market cap
 
@@ -9827,7 +9901,7 @@ A$6.16m
 
 Volume
 
-1
+0
 
 52-week range
 
@@ -9976,7 +10050,7 @@ Acrux said proceeds from selling 19 pre-submission generics would support Phase 
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261215/pdf/077vtl651g2dvf.pdf)
 
-Directors · 22 Dec 2026
+Directors · 23 Dec 2026
 
 Mr Ross Dobinson Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/ACR/about)
 
@@ -10251,7 +10325,7 @@ Canonical source: https://asxbiotech.com.au/companies/ado/
 
 ASX · ADO / Life sciences
 
-A$0.014 Last price · retrieved 22 Dec 2026
+A$0.014 Last price · retrieved 23 Dec 2026
 
 Market cap
 
@@ -10259,7 +10333,7 @@ A$45.74m
 
 Volume
 
-507,238
+0
 
 52-week range
 
@@ -10409,7 +10483,7 @@ AnteoTech reported recurring supply revenue and an extension of its separate ARE
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261029/pdf/075ygxcfsq6v10.pdf)
 
-Directors · 22 Dec 2026
+Directors · 23 Dec 2026
 
 Ms Glenda McLoughlin Chair, Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/ADO/about)
 
@@ -10699,7 +10773,7 @@ Canonical source: https://asxbiotech.com.au/companies/agn/
 
 ASX · AGN / Life sciences
 
-A$0.070 Last price · retrieved 22 Dec 2026
+A$0.070 Last price · retrieved 23 Dec 2026
 
 Market cap
 
@@ -10862,7 +10936,7 @@ Argenica planned to request a Type A meeting after the FDA asked for an addition
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261119/pdf/076tb2sn23mtrg.pdf)
 
-Directors · 22 Dec 2026
+Directors · 23 Dec 2026
 
 Dr Liz Dallimore Managing Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/AGN/about)
 
@@ -11398,15 +11472,15 @@ Canonical source: https://asxbiotech.com.au/companies/an1/
 
 ASX · AN1 / Life sciences
 
-A$0.0040 Last price · retrieved 22 Dec 2026
+A$0.0040 Last price · retrieved 23 Dec 2026
 
 Market cap
 
-A$5.96m
+A$3.98m
 
 Volume
 
-734,774
+0
 
 52-week range
 
@@ -11559,7 +11633,7 @@ Anagenics announced the sale of its haircare technology and said it would contin
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261105/pdf/07686z8kbtrlym.pdf)
 
-Directors · 22 Dec 2026
+Directors · 23 Dec 2026
 
 Mr Sandy Beard Non Exec. Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/AN1/about)
 
@@ -11870,7 +11944,7 @@ Canonical source: https://asxbiotech.com.au/companies/anr/
 
 ASX · ANR / Life sciences
 
-A$0.0070 Last price · retrieved 22 Dec 2026
+A$0.0070 Last price · retrieved 23 Dec 2026
 
 Market cap
 
@@ -11878,7 +11952,7 @@ A$2.21m
 
 Volume
 
-833,320
+0
 
 52-week range
 
@@ -12019,7 +12093,7 @@ Anatara planned to use a demonstration batch for stability testing.
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261013/pdf/07582jfp0yndtg.pdf)
 
-Directors · 22 Dec 2026
+Directors · 23 Dec 2026
 
 Dr David Lionel Brookes Executive Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/ANR/about)
 
@@ -13158,7 +13232,7 @@ Canonical source: https://asxbiotech.com.au/companies/ave/
 
 ASX · AVE / Life sciences
 
-A$0.0080 Last price · retrieved 22 Dec 2026
+A$0.0080 Last price · retrieved 23 Dec 2026
 
 Market cap
 
@@ -13166,7 +13240,7 @@ A$30.91m
 
 Volume
 
-540,570
+0
 
 52-week range
 
@@ -13321,7 +13395,7 @@ Avecho planned to activate eight further trial sites as funding became available
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261210/pdf/077pgpz1hn61q6.pdf)
 
-Directors · 22 Dec 2026
+Directors · 23 Dec 2026
 
 Dr Gregory Collier Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/AVE/about)
 
@@ -14362,7 +14436,7 @@ Canonical source: https://asxbiotech.com.au/companies/bdx/
 
 ASX · BDX / Life sciences
 
-A$0.065 Last price · retrieved 22 Dec 2026
+A$0.065 Last price · retrieved 23 Dec 2026
 
 Market cap
 
@@ -14527,7 +14601,7 @@ BCAL targeted a November 2026 launch. This disclosure does not confirm launch.
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261030/pdf/076190l2gcb5mz.pdf)
 
-Directors · 22 Dec 2026
+Directors · 23 Dec 2026
 
 Ms Jayne Andrea Shaw Executive Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/BDX/about)
 
@@ -14554,7 +14628,7 @@ Canonical source: https://asxbiotech.com.au/companies/bit/
 
 ASX · BIT / Life sciences
 
-A$0.0020 Last price · retrieved 22 Dec 2026
+A$0.0020 Last price · retrieved 23 Dec 2026
 
 Market cap
 
@@ -14719,7 +14793,7 @@ Biotron identified engagement with the European Medicines Agency and defining pi
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261028/pdf/075wrxljswpl8s.pdf)
 
-Directors · 22 Dec 2026
+Directors · 23 Dec 2026
 
 Dr Paul Alexander Kasian Non Exec. Chair, Independent Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/BIT/about)
 
@@ -15243,7 +15317,7 @@ Canonical source: https://asxbiotech.com.au/companies/can/
 
 ASX · CAN / Life sciences
 
-A$0.0050 Last price · retrieved 22 Dec 2026
+A$0.0050 Last price · retrieved 23 Dec 2026
 
 Market cap
 
@@ -15251,7 +15325,7 @@ A$8.30m
 
 Volume
 
-512,337
+0
 
 52-week range
 
@@ -15412,7 +15486,7 @@ Cann Group expected the timing of September invoicing to benefit receipts in the
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261030/pdf/076134l78vg6tt.pdf)
 
-Directors · 22 Dec 2026
+Directors · 23 Dec 2026
 
 Mr Peter Kopanidis Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/CAN/about)
 
@@ -15688,7 +15762,7 @@ Canonical source: https://asxbiotech.com.au/companies/chm/
 
 ASX · CHM / Life sciences
 
-A$0.0030 Last price · retrieved 22 Dec 2026
+A$0.0030 Last price · retrieved 23 Dec 2026
 
 Volume
 
@@ -15845,7 +15919,7 @@ Following a safety review, Chimeric said remaining patients would be followed un
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261029/pdf/075zjdwmbptf4p.pdf)
 
-Directors · 22 Dec 2026
+Directors · 23 Dec 2026
 
 Mr Phillip Hains Non Exec. Chair, Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/CHM/about)
 
@@ -15866,7 +15940,7 @@ Canonical source: https://asxbiotech.com.au/companies/cmb/
 
 ASX · CMB / Life sciences
 
-A$0.320 Last price · retrieved 22 Dec 2026
+A$0.320 Last price · retrieved 23 Dec 2026
 
 Market cap
 
@@ -16027,7 +16101,7 @@ The quarterly report targeted first patient entry by year-end 2026 and topline d
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261028/pdf/075xkc3pzjt97b.pdf)
 
-Directors · 22 Dec 2026
+Directors · 23 Dec 2026
 
 Mr Edmund Waller Executive Chair, Executive Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/CMB/about)
 
@@ -16621,7 +16695,7 @@ Canonical source: https://asxbiotech.com.au/companies/cov/
 
 ASX · COV / Life sciences
 
-A$0.230 Last price · retrieved 22 Dec 2026
+A$0.230 Last price · retrieved 23 Dec 2026
 
 Market cap
 
@@ -16629,7 +16703,7 @@ A$32.75m
 
 Volume
 
-15,200
+0
 
 52-week range
 
@@ -16777,7 +16851,7 @@ CLEO expected an FDA submission and commercial launch in 2027.
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261112/pdf/076j16k8172r1q.pdf)
 
-Directors · 22 Dec 2026
+Directors · 23 Dec 2026
 
 Mr Adrien Wing Chair, Non Exec. Director, Investor Relations [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/COV/about)
 
@@ -17086,7 +17160,7 @@ Canonical source: https://asxbiotech.com.au/companies/cte/
 
 ASX · CTE / Clinical trial services
 
-A$1.23 +0.00% Close · 21 Dec 2026
+A$1.23 +0.00% Close · 22 Dec 2026
 
 Market cap
 
@@ -17927,7 +18001,7 @@ Canonical source: https://asxbiotech.com.au/companies/cvb/
 
 ASX · CVB / Orthopaedic imaging
 
-A$0.015 +0.00% Close · 21 Dec 2026
+A$0.015 +0.00% Close · 22 Dec 2026
 
 Market cap
 
@@ -18525,7 +18599,7 @@ Canonical source: https://asxbiotech.com.au/companies/cyp/
 
 ASX · CYP / Life sciences
 
-A$0.014 Last price · retrieved 22 Dec 2026
+A$0.014 Last price · retrieved 23 Dec 2026
 
 Market cap
 
@@ -18533,7 +18607,7 @@ A$4.61m
 
 Volume
 
-43,428
+0
 
 52-week range
 
@@ -18686,7 +18760,7 @@ Cynata said the board was exploring ways to realise value from Cymerus and acqui
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261027/pdf/075ts9g6hvpq55.pdf)
 
-Directors · 22 Dec 2026
+Directors · 23 Dec 2026
 
 Dr Geoffrey Brooke Non Exec. Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/CYP/about)
 
@@ -18709,7 +18783,7 @@ Canonical source: https://asxbiotech.com.au/companies/cyv/
 
 ASX · CYV / Life sciences
 
-A$0.010 Last price · retrieved 22 Dec 2026
+A$0.010 Last price · retrieved 23 Dec 2026
 
 Market cap
 
@@ -18717,7 +18791,7 @@ A$13.68m
 
 Volume
 
-2,500,281
+0
 
 52-week range
 
@@ -18854,7 +18928,7 @@ Ceryvyn said progression towards human testing depended on evidence at its secon
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261202/pdf/077ccpk6zcytgs.pdf)
 
-Directors · 22 Dec 2026
+Directors · 23 Dec 2026
 
 Dr Jeremy Levin Executive Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/CYV/about)
 
@@ -18875,7 +18949,7 @@ Canonical source: https://asxbiotech.com.au/companies/dvl/
 
 ASX · DVL / Life sciences
 
-A$0.014 Last price · retrieved 22 Dec 2026
+A$0.014 Last price · retrieved 23 Dec 2026
 
 Market cap
 
@@ -18883,7 +18957,7 @@ A$19.35m
 
 Volume
 
-3,565,486
+0
 
 52-week range
 
@@ -19040,7 +19114,7 @@ dorsaVi targeted additional opportunities across Europe and Asia after signing i
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261119/pdf/076sbh01886hlq.pdf)
 
-Directors · 22 Dec 2026
+Directors · 23 Dec 2026
 
 Mr Gernot Abl Chair, Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/DVL/about)
 
@@ -19693,15 +19767,15 @@ Canonical source: https://asxbiotech.com.au/companies/ecs/
 
 ASX · ECS / Life sciences
 
-A$0.0040 Last price · retrieved 22 Dec 2026
+A$0.0040 Last price · retrieved 23 Dec 2026
 
 Market cap
 
-A$4.82m
+A$6.42m
 
 Volume
 
-250,000
+0
 
 52-week range
 
@@ -19850,7 +19924,7 @@ ECS planned to supply Australian-grown flower for local manufacturing by Curalea
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261007/pdf/07510wrpx7836g.pdf)
 
-Directors · 22 Dec 2026
+Directors · 23 Dec 2026
 
 Mr Jeremy King Non Exec. Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/ECS/about)
 
@@ -20383,15 +20457,15 @@ Canonical source: https://asxbiotech.com.au/companies/enp/
 
 ASX · ENP / Life sciences
 
-A$0.025 Last price · retrieved 22 Dec 2026
+A$0.025 Last price · retrieved 23 Dec 2026
 
 Market cap
 
-A$42.49m
+A$40.86m
 
 Volume
 
-484,260
+0
 
 52-week range
 
@@ -20542,7 +20616,7 @@ Entropy described a proposed US trial with UCSF comparing TRP-8803 with escitalo
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261210/pdf/077pdy76y15l1c.pdf)
 
-Directors · 22 Dec 2026
+Directors · 23 Dec 2026
 
 Mr Herwig Janssen Non Exec. Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/ENP/about)
 
@@ -20813,7 +20887,7 @@ Canonical source: https://asxbiotech.com.au/companies/epn/
 
 ASX · EPN / Life sciences
 
-A$0.023 Last price · retrieved 22 Dec 2026
+A$0.023 Last price · retrieved 23 Dec 2026
 
 Market cap
 
@@ -20964,7 +21038,7 @@ Epsilon expected to add dosage forms to its contract development and manufacturi
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261030/pdf/07617993q0dvm8.pdf)
 
-Directors · 22 Dec 2026
+Directors · 23 Dec 2026
 
 Mr Alan Preston Beasley Non Exec. Chair, Deputy Chair, Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/EPN/about)
 
@@ -21779,7 +21853,7 @@ Canonical source: https://asxbiotech.com.au/companies/gss/
 
 ASX · GSS / Life sciences
 
-A$0.052 Last price · retrieved 22 Dec 2026
+A$0.052 Last price · retrieved 23 Dec 2026
 
 Market cap
 
@@ -21944,7 +22018,7 @@ Genetic Signatures reported the end of the proposed Microba transaction and said
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261118/pdf/076qwpgdxx6zbc.pdf)
 
-Directors · 22 Dec 2026
+Directors · 23 Dec 2026
 
 Mr Mike Aicher Executive Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/GSS/about)
 
@@ -22324,7 +22398,7 @@ Canonical source: https://asxbiotech.com.au/companies/hmd/
 
 ASX · HMD / Women's health
 
-A$0.033 -5.71% Close · 21 Dec 2026
+A$0.033 +0.00% Close · 22 Dec 2026
 
 Market cap
 
@@ -22332,11 +22406,11 @@ A$38.30m
 
 Volume
 
-2,765,241
+0
 
 Day range
 
-$0.033 – $0.039
+$0.033 – $0.033
 
 52-week range
 
@@ -22356,11 +22430,11 @@ Sells software and a home heart monitor that let hospitals look after pregnant w
 
 Previous close
 
-A$0.035
+A$0.033
 
 Open
 
-A$0.037
+A$0.033
 
 Shares on issue
 
@@ -22699,7 +22773,7 @@ Canonical source: https://asxbiotech.com.au/companies/idt/
 
 ASX · IDT / Life sciences
 
-A$0.047 Last price · retrieved 22 Dec 2026
+A$0.047 Last price · retrieved 23 Dec 2026
 
 Market cap
 
@@ -22707,7 +22781,7 @@ A$20.20m
 
 Volume
 
-5,000
+0
 
 52-week range
 
@@ -22846,7 +22920,7 @@ IDT forecast FY27 revenue of A$19–20 million and EBITDA of A$1–1.5 million.
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261118/pdf/076qsnrvznjq0z.pdf)
 
-Directors · 22 Dec 2026
+Directors · 23 Dec 2026
 
 Mr Mark Simari Chair, Executive Chair, Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/IDT/about)
 
@@ -23391,7 +23465,7 @@ Canonical source: https://asxbiotech.com.au/companies/imc/
 
 ASX · IMC / Gut health
 
-A$0.050 +0.00% Close · 21 Dec 2026
+A$0.050 +0.00% Close · 22 Dec 2026
 
 Market cap
 
@@ -24438,15 +24512,15 @@ Canonical source: https://asxbiotech.com.au/companies/imu/
 
 ASX · IMU / Life sciences
 
-A$0.025 Last price · retrieved 22 Dec 2026
+A$0.025 Last price · retrieved 23 Dec 2026
 
 Market cap
 
-A$14.62m
+A$14.05m
 
 Volume
 
-6,842,673
+0
 
 52-week range
 
@@ -24603,7 +24677,7 @@ Imugene planned to report additional cohort three data as enrolment continued an
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760wfx539bc2r.pdf)
 
-Directors · 22 Dec 2026
+Directors · 23 Dec 2026
 
 Mr Paul Hopper Executive Chair, Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/IMU/about)
 
@@ -24630,15 +24704,15 @@ Canonical source: https://asxbiotech.com.au/companies/ivg/
 
 ASX · IVG / Life sciences
 
-A$0.027 Last price · retrieved 22 Dec 2026
+A$0.027 Last price · retrieved 23 Dec 2026
 
 Market cap
 
-A$13.40m
+A$14.47m
 
 Volume
 
-57,385
+0
 
 52-week range
 
@@ -24788,7 +24862,7 @@ The company reported that the research collaboration runs to September 2027.
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261021/pdf/075l51gv5fhgnw.pdf)
 
-Directors · 22 Dec 2026
+Directors · 23 Dec 2026
 
 Mr Simon Taylor Non Exec. Chair, Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/IVG/about)
 
@@ -24813,15 +24887,15 @@ Canonical source: https://asxbiotech.com.au/companies/ivx/
 
 ASX · IVX / Life sciences
 
-A$0.032 Last price · retrieved 22 Dec 2026
+A$0.032 Last price · retrieved 23 Dec 2026
 
 Market cap
 
-A$3.85m
+A$3.62m
 
 Volume
 
-180,000
+0
 
 52-week range
 
@@ -24970,7 +25044,7 @@ Invion said Sangmyung would continue evaluating the program after the initial pr
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261130/pdf/0777krt7yz2bbr.pdf)
 
-Directors · 22 Dec 2026
+Directors · 23 Dec 2026
 
 Mr Thian Chew Chair, CEO [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/IVX/about)
 
@@ -24993,15 +25067,15 @@ Canonical source: https://asxbiotech.com.au/companies/ixc/
 
 ASX · IXC / Life sciences
 
-A$0.080 Last price · retrieved 22 Dec 2026
+A$0.080 Last price · retrieved 23 Dec 2026
 
 Market cap
 
-A$6.91m
+A$19.61m
 
 Volume
 
-10,724
+0
 
 52-week range
 
@@ -25021,7 +25095,7 @@ Biopharmaceuticals.
 
 Shares on issue
 
-86.40m
+245.15m
 
 Listed
 
@@ -25035,6 +25109,8 @@ Price source
 
 [All filings](https://www.asx.com.au/markets/company/ixc)
 
+23 Dec 2026 [Bonus Issue Prospectus](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03182070)
+
 14 Dec 2026 [Investor Presentation - Rekover Acquistion](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03178410)
 
 14 Dec 2026 [$9.1 Million Placement Oversubscribed and CEO Appointment](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03178343)
@@ -25043,9 +25119,9 @@ Price source
 
 30 Oct 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261030/pdf/0761bwyylj2b1s.pdf)
 
-26 Oct 2026 [Invex to Acquire Rekover Therapeutics](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03156980)
-
 Earlier announcements
+
+26 Oct 2026 [Invex to Acquire Rekover Therapeutics](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03156980)
 
 22 Oct 2026 [Trading Halt](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03155598)
 
@@ -25152,7 +25228,7 @@ Invex described the planned REVIVE study as part of the proposed Rekover acquisi
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261026/pdf/075s0fkyzv9wn3.pdf)
 
-Directors · 22 Dec 2026
+Directors · 23 Dec 2026
 
 Mr David Wheeler Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/IXC/about)
 
@@ -25429,15 +25505,15 @@ Canonical source: https://asxbiotech.com.au/companies/lgp/
 
 ASX · LGP / Life sciences
 
-A$0.068 Last price · retrieved 22 Dec 2026
+A$0.068 Last price · retrieved 23 Dec 2026
 
 Market cap
 
-A$53.82m
+A$56.30m
 
 Volume
 
-351,341
+0
 
 52-week range
 
@@ -25574,7 +25650,7 @@ Little Green Pharma expected equipment operations to start in the second half of
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261030/pdf/0762694ln536cr.pdf)
 
-Directors · 22 Dec 2026
+Directors · 23 Dec 2026
 
 Mr Brent Dennison Non Exec. Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/LGP/about)
 
@@ -26085,15 +26161,15 @@ Canonical source: https://asxbiotech.com.au/companies/mem/
 
 ASX · MEM / Life sciences
 
-A$0.044 Last price · retrieved 22 Dec 2026
+A$0.044 Last price · retrieved 23 Dec 2026
 
 Market cap
 
-A$12.38m
+A$13.62m
 
 Volume
 
-1,046,123
+0
 
 52-week range
 
@@ -26251,7 +26327,7 @@ Memphasys targeted US clearance in 2027, subject to FDA feedback.
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261209/pdf/077n25gpfmtn5g.pdf)
 
-Directors · 22 Dec 2026
+Directors · 23 Dec 2026
 
 Mr David Tasker Non Exec. Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/MEM/about)
 
@@ -27806,7 +27882,7 @@ Canonical source: https://asxbiotech.com.au/companies/nc6/
 
 ASX · NC6 / Biomaterials
 
-A$0.048 -4.00% Close · 21 Dec 2026
+A$0.048 +0.00% Close · 22 Dec 2026
 
 Market cap
 
@@ -27814,7 +27890,7 @@ A$19.70m
 
 Volume
 
-14,000
+0
 
 Day range
 
@@ -27838,7 +27914,7 @@ Develops tree-free microbial cellulose fibre (Nullarbor) for lyocell textiles; p
 
 Previous close
 
-A$0.050
+A$0.048
 
 Open
 
@@ -28854,15 +28930,15 @@ Canonical source: https://asxbiotech.com.au/companies/nx1/
 
 ASX · NX1 / Life sciences
 
-A$0.0070 Last price · retrieved 22 Dec 2026
+A$0.0070 Last price · retrieved 23 Dec 2026
 
 Market cap
 
-A$2.78m
+A$1.77m
 
 Volume
 
-1,430,728
+0
 
 52-week range
 
@@ -29015,7 +29091,7 @@ Nexalis said funding would support close-out activities and working capital whil
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261214/pdf/077syn8kpq930m.pdf)
 
-Directors · 22 Dec 2026
+Directors · 23 Dec 2026
 
 Mr Niv Dagan Non Exec. Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/NX1/about)
 
@@ -29036,7 +29112,7 @@ Canonical source: https://asxbiotech.com.au/companies/nxn/
 
 ASX · NXN / Life sciences
 
-A$0.105 Last price · retrieved 22 Dec 2026
+A$0.105 Last price · retrieved 23 Dec 2026
 
 Market cap
 
@@ -29180,7 +29256,7 @@ Nexsen moved its US submission target to early 2027.
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261028/pdf/075w529ymrcst6.pdf)
 
-Directors · 22 Dec 2026
+Directors · 23 Dec 2026
 
 Mr Reece O¿Connell Executive Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/NXN/about)
 
@@ -30001,7 +30077,7 @@ Canonical source: https://asxbiotech.com.au/companies/osl/
 
 ASX · OSL / Life sciences
 
-A$0.505 Last price · retrieved 22 Dec 2026
+A$0.505 Last price · retrieved 23 Dec 2026
 
 Market cap
 
@@ -30009,7 +30085,7 @@ A$18.54m
 
 Volume
 
-7,478
+0
 
 52-week range
 
@@ -30165,7 +30241,7 @@ OncoSil expected the German study to begin in the first half of 2027.
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261210/pdf/077pfl0z0xdj32.pdf)
 
-Directors · 22 Dec 2026
+Directors · 23 Dec 2026
 
 Dr Thomas George Duthy Non Exec. Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/OSL/about)
 
@@ -30186,7 +30262,7 @@ Canonical source: https://asxbiotech.com.au/companies/oss/
 
 ASX · OSS / Life sciences
 
-A$0.0095 Last price · retrieved 22 Dec 2026
+A$0.0095 Last price · retrieved 23 Dec 2026
 
 Market cap
 
@@ -30194,7 +30270,7 @@ A$2.70m
 
 Volume
 
-2,011
+0
 
 52-week range
 
@@ -30349,7 +30425,7 @@ Before the name change, BPH Global expected continued strength in harvesting vol
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20260731/pdf/072984lflhs7vg.pdf)
 
-Directors · 22 Dec 2026
+Directors · 23 Dec 2026
 
 Mr Paul Stephenson Chair, Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/OSS/about)
 
@@ -30370,7 +30446,7 @@ Canonical source: https://asxbiotech.com.au/companies/pab/
 
 ASX · PAB / Life sciences
 
-A$0.018 Last price · retrieved 22 Dec 2026
+A$0.018 Last price · retrieved 23 Dec 2026
 
 Market cap
 
@@ -30518,7 +30594,7 @@ Patrys targeted Q1 2027 for topline results from its bridging trial.
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261217/pdf/077ydk9btnnyx5.pdf)
 
-Directors · 22 Dec 2026
+Directors · 23 Dec 2026
 
 Mr Peter Christie Non Exec. Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/PAB/about)
 
@@ -30545,7 +30621,7 @@ Canonical source: https://asxbiotech.com.au/companies/par/
 
 ASX · PAR / Life sciences
 
-A$0.245 Last price · retrieved 22 Dec 2026
+A$0.245 Last price · retrieved 23 Dec 2026
 
 Volume
 
@@ -30708,7 +30784,7 @@ The board proposal envisaged a February 2027 shareholder meeting, conditional on
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261218/pdf/0780mlzs530cmn.pdf)
 
-Directors · 22 Dec 2026
+Directors · 23 Dec 2026
 
 Mr Paul Rennie Chair, CEO [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/PAR/about)
 
@@ -31041,7 +31117,7 @@ Canonical source: https://asxbiotech.com.au/companies/per/
 
 ASX · PER / Life sciences
 
-A$0.0035 Last price · retrieved 22 Dec 2026
+A$0.0035 Last price · retrieved 23 Dec 2026
 
 Market cap
 
@@ -31199,7 +31275,7 @@ The company expected Stanford to begin recruiting in Q1 2027.
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261217/pdf/077y7fqc26l486.pdf)
 
-Directors · 22 Dec 2026
+Directors · 23 Dec 2026
 
 Dr Charmaine Gittleson Non Exec. Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/PER/about)
 
@@ -31222,15 +31298,15 @@ Canonical source: https://asxbiotech.com.au/companies/piq/
 
 ASX · PIQ / Life sciences
 
-A$0.053 Last price · retrieved 22 Dec 2026
+A$0.053 Last price · retrieved 23 Dec 2026
 
 Market cap
 
-A$9.46m
+A$9.28m
 
 Volume
 
-231,037
+0
 
 52-week range
 
@@ -31384,7 +31460,7 @@ Proteomics targeted January to March 2027 for launch.
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261102/pdf/0763znlcnynd0n.pdf)
 
-Directors · 22 Dec 2026
+Directors · 23 Dec 2026
 
 Mr David Morris Managing Director, CEO [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/PIQ/about)
 
@@ -31407,7 +31483,7 @@ Canonical source: https://asxbiotech.com.au/companies/pkp/
 
 ASX · PKP / Life sciences
 
-A$0.011 Last price · retrieved 22 Dec 2026
+A$0.011 Last price · retrieved 23 Dec 2026
 
 Market cap
 
@@ -31415,7 +31491,7 @@ A$14.76m
 
 Volume
 
-601,853
+0
 
 52-week range
 
@@ -31591,7 +31667,7 @@ Peak expected wage support to continue into the second quarter of FY27.
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261030/pdf/0762hlj6hgst6l.pdf)
 
-Directors · 22 Dec 2026
+Directors · 23 Dec 2026
 
 Mr Manik Pujara Non Exec. Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/PKP/about)
 
@@ -33061,7 +33137,7 @@ Canonical source: https://asxbiotech.com.au/companies/rad/
 
 ASX · RAD / Life sciences
 
-A$0.0030 Last price · retrieved 22 Dec 2026
+A$0.0030 Last price · retrieved 23 Dec 2026
 
 Market cap
 
@@ -33069,7 +33145,7 @@ A$14.13m
 
 Volume
 
-2,964,188
+0
 
 52-week range
 
@@ -33103,6 +33179,8 @@ Price source
 
 [All filings](https://www.asx.com.au/markets/company/rad)
 
+23 Dec 2026 [Radiopharm Announces A$1.5 M Registered Direct Offering](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03182139)
+
 16 Dec 2026 [DSMC Recommends Cohort 5 for Ph 1 177Lu-RAD202 HEAT Trial](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179562)
 
 4 Nov 2026 [RAD Alignment with US FDA for Development of RAD101](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03161787)
@@ -33111,9 +33189,9 @@ Price source
 
 26 Oct 2026 [Radiopharm receives $8M advance on FY26 R&D tax incentive](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03157188)
 
-28 Aug 2026 [Appendix 4E and Preliminary Final Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03132475)
-
 Earlier announcements
+
+28 Aug 2026 [Appendix 4E and Preliminary Final Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03132475)
 
 26 Aug 2026 [RAD Doses First Patient in Second Cohort of BetaBart (RV-01)](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03130209)
 
@@ -33126,8 +33204,6 @@ Earlier announcements
 24 Jul 2026 [Reinstatement to Quotation](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03118085)
 
 24 Jul 2026 [RAD completes A$12.5 M placement and launches A$6 M SPP](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03118081)
-
-24 Jul 2026 [Suspension from Quotation](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03117820)
 
 ### Upcoming catalysts
 
@@ -33226,7 +33302,7 @@ Radiopharm targeted the first half of 2027 to begin dosing.
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261104/pdf/0766j0y9gh6xgh.pdf)
 
-Directors · 22 Dec 2026
+Directors · 23 Dec 2026
 
 Mr Paul Hopper Executive Chair, Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/RAD/about)
 
@@ -33503,15 +33579,15 @@ Canonical source: https://asxbiotech.com.au/companies/rgt/
 
 ASX · RGT / Life sciences
 
-A$0.018 Last price · retrieved 22 Dec 2026
+A$0.018 Last price · retrieved 23 Dec 2026
 
 Market cap
 
-A$2.00m
+A$2.12m
 
 Volume
 
-12,359
+0
 
 52-week range
 
@@ -33668,7 +33744,7 @@ Argent said it would use the findings alongside existing clinical data in discus
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261201/pdf/0779c8hq25t400.pdf)
 
-Directors · 22 Dec 2026
+Directors · 23 Dec 2026
 
 Mr Roby Zomer Executive Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/RGT/about)
 
@@ -34716,7 +34792,7 @@ Canonical source: https://asxbiotech.com.au/companies/snt/
 
 ASX · SNT / Life sciences
 
-A$0.013 Last price · retrieved 22 Dec 2026
+A$0.013 Last price · retrieved 23 Dec 2026
 
 Market cap
 
@@ -34724,7 +34800,7 @@ A$25.54m
 
 Volume
 
-42,556
+0
 
 52-week range
 
@@ -34881,7 +34957,7 @@ The MESSAGE study update anticipated preliminary results in H1 2027. A separate 
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261030/pdf/0761jc4fjg32wz.pdf)
 
-Directors · 22 Dec 2026
+Directors · 23 Dec 2026
 
 Dr Kathleen M Metters Chair, Independent Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/SNT/about)
 
@@ -36300,7 +36376,7 @@ Canonical source: https://asxbiotech.com.au/companies/trp/
 
 ASX · TRP / Life sciences
 
-A$0.110 Last price · retrieved 22 Dec 2026
+A$0.110 Last price · retrieved 23 Dec 2026
 
 Market cap
 
@@ -36458,7 +36534,7 @@ Tissue Repair targeted April 2027 for its US FDA 510(k) submission in the Septem
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261029/pdf/075yy2qj2djy0f.pdf)
 
-Directors · 22 Dec 2026
+Directors · 23 Dec 2026
 
 Mr Anthony Charara Director, Investor Relations [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/TRP/about)
 
@@ -36729,15 +36805,15 @@ Canonical source: https://asxbiotech.com.au/companies/vbs/
 
 ASX · VBS / Life sciences
 
-A$0.040 Last price · retrieved 22 Dec 2026
+A$0.040 Last price · retrieved 23 Dec 2026
 
 Market cap
 
-A$2.56m
+A$2.70m
 
 Volume
 
-125,000
+0
 
 52-week range
 
@@ -36888,7 +36964,7 @@ Vectus previously expected FDA written responses by mid-November 2026. This repo
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261029/pdf/075zh5nkf724m8.pdf)
 
-Directors · 22 Dec 2026
+Directors · 23 Dec 2026
 
 Dr Ronald Shnier Non Exec. Chair, Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/VBS/about)
 
@@ -37157,15 +37233,15 @@ Canonical source: https://asxbiotech.com.au/companies/vls/
 
 ASX · VLS / Life sciences
 
-A$2.79 Last price · retrieved 22 Dec 2026
+A$2.79 Last price · retrieved 23 Dec 2026
 
 Market cap
 
-A$148.30m
+A$149.37m
 
 Volume
 
-31,830
+0
 
 52-week range
 
@@ -37298,7 +37374,7 @@ Vita forecast FY2026 sales of A$98.5–100 million and pre-tax profit of A$15.5�
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261210/pdf/077py9wcjrdz6n.pdf)
 
-Directors · 22 Dec 2026
+Directors · 23 Dec 2026
 
 Mr Henry Townsing Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/VLS/about)
 
@@ -37323,7 +37399,7 @@ Canonical source: https://asxbiotech.com.au/companies/zld/
 
 ASX · ZLD / Cannabinoids
 
-A$0.500 +0.00% Close · 21 Dec 2026
+A$0.500 +0.00% Close · 22 Dec 2026
 
 Market cap
 
@@ -37562,7 +37638,7 @@ Canonical source: https://asxbiotech.com.au/company-research/1ad/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Look for a release decision on the manufactured material and confirmation that a site can enrol patients. A completed manufacturing analysis alone leaves both questions open.
 
@@ -37595,7 +37671,7 @@ Canonical source: https://asxbiotech.com.au/company-research/1ai/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Compare a dated prediction with the shortage that followed. The lead time available to buyers and the frequency of false alarms tell more about the product than the number of forecasts published.
 
@@ -37628,7 +37704,7 @@ Canonical source: https://asxbiotech.com.au/company-research/4dx/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Separate the contract term from the number of scans that attract a fee. A minimum payment would make revenue less sensitive to how quickly clinicians adopt the software.
 
@@ -37661,7 +37737,7 @@ Canonical source: https://asxbiotech.com.au/company-research/acl/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Compare the new maturity, unused borrowing capacity and interest cost with cash generated by the labs. Extending a maturity can ease immediate pressure even if servicing the debt becomes more expensive.
 
@@ -37694,7 +37770,7 @@ Canonical source: https://asxbiotech.com.au/company-research/acr/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Look for a final study design and a funded start date for Female Testosterone MDTS. A development plan gives less information about the cost still to come than a confirmed trial size and duration.
 
@@ -37727,7 +37803,7 @@ Canonical source: https://asxbiotech.com.au/company-research/acw/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 An open-label extension can show how long participants stay on treatment and what adverse events emerge. Without a concurrent control group it cannot settle whether Xanamem changes the course of Alzheimer’s disease.
 
@@ -37760,7 +37836,7 @@ Canonical source: https://asxbiotech.com.au/company-research/ado/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Match the ARENA milestone to its payment conditions and any spending requirement. The grant headline can overstate cash available for the separate life sciences supply business.
 
@@ -37793,7 +37869,7 @@ Canonical source: https://asxbiotech.com.au/company-research/afp/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Follow the antibiotic eye drop from submission through regulatory feedback. The commercial medicines portfolio provides a separate measure of how much development spending the business can support.
 
@@ -37826,7 +37902,7 @@ Canonical source: https://asxbiotech.com.au/company-research/agn/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 A request for an FDA meeting establishes a route to discuss the hold. Look for the agency’s written requirements and subsequent confirmation that recruitment may resume.
 
@@ -37859,7 +37935,7 @@ Canonical source: https://asxbiotech.com.au/company-research/ala/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Look for the safety review and the decision on dose escalation alongside the number of patients observed. An early response in a small group says little about how durable that response will be.
 
@@ -37892,7 +37968,7 @@ Canonical source: https://asxbiotech.com.au/company-research/alc/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Count hospitals using the system in daily care and compare that number with contracted sites. A gap can push recurring service revenue into later periods even after an agreement is signed.
 
@@ -37925,7 +38001,7 @@ Canonical source: https://asxbiotech.com.au/company-research/an1/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Separate proceeds received at settlement from payments dependent on later sales or other conditions. The trigger and the collection date determine how much of the sale can fund current commitments.
 
@@ -37958,7 +38034,7 @@ Canonical source: https://asxbiotech.com.au/company-research/ann/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Read the industrial segment’s sales growth alongside its margin. A larger contribution from lower-margin products could lift reported revenue while leaving less profit per dollar of sales.
 
@@ -37991,7 +38067,7 @@ Canonical source: https://asxbiotech.com.au/company-research/anr/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Check whether the demonstration batch meets specification and how long the material remains stable. Manufacturing progress alone gives no evidence of weight loss in patients.
 
@@ -38024,7 +38100,7 @@ Canonical source: https://asxbiotech.com.au/company-research/arx/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Compare the payment per procedure with the cost to the provider, then check how often clinicians reorder. Keep Symphony utilisation separate from sales of the Myriad range.
 
@@ -38057,7 +38133,7 @@ Canonical source: https://asxbiotech.com.au/company-research/ath/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Distinguish study preparation from signed site commitments and first enrolment. The latter two give a clearer indication of when the cost of a larger trial may reach the cash flow statement.
 
@@ -38092,7 +38168,7 @@ Canonical source: https://asxbiotech.com.au/company-research/atx/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Check which partner drug and patient group the update covers. Results with one combination cannot establish what Narmafotinib contributes in another without a suitable comparison.
 
@@ -38125,7 +38201,7 @@ Canonical source: https://asxbiotech.com.au/company-research/ave/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Compare the enrolment added each month with the number of active sites. A higher site count with flat recruitment would point to a slower path to the final study visit.
 
@@ -38158,7 +38234,7 @@ Canonical source: https://asxbiotech.com.au/company-research/avh/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Check whether customer receipts cover operating payments across successive quarters. A single quarter can reach breakeven through earlier collections or deferred payments.
 
@@ -38191,7 +38267,7 @@ Canonical source: https://asxbiotech.com.au/company-research/avr/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Expiry may change what a counterparty is permitted to do. Evidence of a transaction would require a separate disclosure, while the DurAVR clinical evidence remains a distinct issue.
 
@@ -38224,7 +38300,7 @@ Canonical source: https://asxbiotech.com.au/company-research/aya/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Separate any R&D rebate from recurring customer receipts. The rebate may fund further sales work, while paid use of the coronary software is the better measure of commercial adoption.
 
@@ -38257,7 +38333,7 @@ Canonical source: https://asxbiotech.com.au/company-research/bb1/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Check how the pivotal study classified children against the reference assessment, including inconclusive results. A submission date alone gives no measure of diagnostic accuracy.
 
@@ -38290,7 +38366,7 @@ Canonical source: https://asxbiotech.com.au/company-research/bdx/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Follow accreditation, availability to clinicians and actual orders separately. A laboratory can be ready to offer a test well before it receives enough samples to cover its costs.
 
@@ -38323,7 +38399,7 @@ Canonical source: https://asxbiotech.com.au/company-research/bit/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Check whether the proposed endpoint, comparator and follow-up period survive regulatory feedback. A longer observation period could move both the readout and the next funding decision.
 
@@ -38356,7 +38432,7 @@ Canonical source: https://asxbiotech.com.au/company-research/bls/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Identify which licences are in place and whether customers have booked production. Compare actual batches with the Brisbane operation before attributing group sales growth to Scotland.
 
@@ -38389,7 +38465,7 @@ Canonical source: https://asxbiotech.com.au/company-research/bot/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Compare new prescriptions with paid refills. Evidence on the onset and duration of sweat reduction may help explain patient experience, while refills show whether use persists.
 
@@ -38422,7 +38498,7 @@ Canonical source: https://asxbiotech.com.au/company-research/can/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Match invoices with subsequent customer receipts and check the movement in trade receivables. Rising invoice values alongside slow collections would tie up more working capital.
 
@@ -38457,7 +38533,7 @@ Canonical source: https://asxbiotech.com.au/company-research/cgs/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Compare contracted work scheduled for the year with revenue actually recognised. A sponsor who delays a study can move revenue into another year without cancelling the underlying contract.
 
@@ -38490,7 +38566,7 @@ Canonical source: https://asxbiotech.com.au/company-research/chm/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Check the number of participants still under observation and time since treatment. A response rate calculated from a smaller group can obscure what happened to the original cohort.
 
@@ -38523,7 +38599,7 @@ Canonical source: https://asxbiotech.com.au/company-research/cmb/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 First patient entry starts the observation period for that participant. Recruitment across the remaining sites and the required follow-up will determine when the full dry eye dataset can be read.
 
@@ -38556,7 +38632,7 @@ Canonical source: https://asxbiotech.com.au/company-research/cmp/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Check the exact indication and device version covered by each clearance. A new submission can expand the potential use of Somfit without changing what clinicians may order today.
 
@@ -38589,7 +38665,7 @@ Canonical source: https://asxbiotech.com.au/company-research/coh/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Separate new implant volumes from processor replacements and service revenue. The two streams respond to different factors, including surgery capacity and the age of the installed base.
 
@@ -38622,7 +38698,7 @@ Canonical source: https://asxbiotech.com.au/company-research/cov/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Read the validation results against the intended patient population and then check the submission status. Performance in a selected group may differ from performance in routine referrals.
 
@@ -38655,7 +38731,7 @@ Canonical source: https://asxbiotech.com.au/company-research/csl/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Reconcile the annual result with operating cash generation before attributing a change to demand for immunoglobulins. Separate non-cash charges and inventory movements from the economics of plasma collection.
 
@@ -38688,7 +38764,7 @@ Canonical source: https://asxbiotech.com.au/company-research/cte/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Look for the first customer billings and the share of storage capacity in use. A new facility can generate revenue while occupancy is still too low to cover staffing and refrigeration.
 
@@ -38721,7 +38797,7 @@ Canonical source: https://asxbiotech.com.au/company-research/cu6/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Track CLARIFY follow-up separately from AMPLIFY recruitment. A final visit closes a data collection window for one study and says little about how quickly the other is progressing.
 
@@ -38754,7 +38830,7 @@ Canonical source: https://asxbiotech.com.au/company-research/cuv/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Compare operating cash generation with research spending. Early work on VLRX-L has a different evidence base from a marketed treatment and should be assessed on its own results.
 
@@ -38787,7 +38863,7 @@ Canonical source: https://asxbiotech.com.au/company-research/cvb/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Watch for the scope of any bone mineral density clearance and the number of sites adopting the feature. More scans per installed unit and sales of new units are distinct routes to growth.
 
@@ -38820,7 +38896,7 @@ Canonical source: https://asxbiotech.com.au/company-research/cyc/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Separate installations from sites placing recurring orders. The gap measures how much of the installed base still needs to move into routine clinical use.
 
@@ -38853,7 +38929,7 @@ Canonical source: https://asxbiotech.com.au/company-research/cyp/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Look for the upfront payment, obligations retained and rights transferred. A strategic review can lead to several outcomes, each with different implications for ongoing research costs.
 
@@ -38886,7 +38962,7 @@ Canonical source: https://asxbiotech.com.au/company-research/cyv/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Check the scientific decision against the criteria set before the work began. A decision to continue research does not establish benefit in people with LAM.
 
@@ -38919,7 +38995,7 @@ Canonical source: https://asxbiotech.com.au/company-research/dvl/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Compare opening inventory orders with replenishment from the same markets. A first shipment to a new French distributor can lift sales before there is evidence of customer demand.
 
@@ -38952,7 +39028,7 @@ Canonical source: https://asxbiotech.com.au/company-research/dxb/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Track DMX-652 enrolment separately from the DMX-200 Phase 3 program. A recruitment threshold can trigger a review, while the outcome of that review and evidence of efficacy are separate disclosures.
 
@@ -38985,7 +39061,7 @@ Canonical source: https://asxbiotech.com.au/company-research/ebr/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Read the population and site restrictions in any coverage determination. FDA approval establishes a different threshold from reimbursement, and both precede routine hospital purchases.
 
@@ -39018,7 +39094,7 @@ Canonical source: https://asxbiotech.com.au/company-research/ecs/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Check which party pays for manufacturing, inventory and distribution. The same volume of medicinal cannabis can produce different cash returns under different supply terms.
 
@@ -39051,7 +39127,7 @@ Canonical source: https://asxbiotech.com.au/company-research/eiq/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Look for the share of flagged patients who receive a confirmatory assessment or a treatment referral. Detection accuracy alone cannot show whether a health system acts on the result.
 
@@ -39086,7 +39162,7 @@ Canonical source: https://asxbiotech.com.au/company-research/emv/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Compare the patients, operators and setting in the pivotal study with those in first responder work. Accuracy measured in hospital may change when the device is used in the field.
 
@@ -39119,7 +39195,7 @@ Canonical source: https://asxbiotech.com.au/company-research/enp/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Look for confirmation of funding, study approval and first enrolment for TRP-8803. A proposed study leaves the timing of both expenditure and results uncertain.
 
@@ -39152,7 +39228,7 @@ Canonical source: https://asxbiotech.com.au/company-research/epi/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Check the monitoring period for the last participant and how much EEG recording is usable. Reaching the enrolment target alone cannot tell readers when the final analysis will be ready.
 
@@ -39185,7 +39261,7 @@ Canonical source: https://asxbiotech.com.au/company-research/epn/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Look for commercial production orders after qualification of each new dosage form. Capacity expansion raises the sales ceiling, but repeat batches determine how much of that capacity earns revenue.
 
@@ -39218,7 +39294,7 @@ Canonical source: https://asxbiotech.com.au/company-research/eye/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Reconcile the geographic scope and currency of guidance with reported sales. A change in Chinese orders can move the group total even if other markets meet their targets.
 
@@ -39251,7 +39327,7 @@ Canonical source: https://asxbiotech.com.au/company-research/fph/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Separate the land payment from cash generated by hospital and homecare products. The settlement changes available liquidity without measuring demand for respiratory equipment.
 
@@ -39284,7 +39360,7 @@ Canonical source: https://asxbiotech.com.au/company-research/fre/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Compare collections from customers with payments to suppliers and staff before including the R&D refund. A refund can extend available funding even when repeat orders remain limited.
 
@@ -39317,7 +39393,7 @@ Canonical source: https://asxbiotech.com.au/company-research/gss/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Compare recurring test kit revenue with the cost of supporting instruments and sales staff. The volume of tests per customer matters as much as the number of instruments placed.
 
@@ -39350,7 +39426,7 @@ Canonical source: https://asxbiotech.com.au/company-research/hls/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Start with proceeds actually received and deduct any debt repayment and transaction costs. Future earnings comparisons also need to exclude the contribution of the business sold.
 
@@ -39383,7 +39459,7 @@ Canonical source: https://asxbiotech.com.au/company-research/hmd/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Look for live patient enrolments and billable monitoring after the Epic connection. A technical integration can remove a workflow barrier without generating a fee for every eligible patient.
 
@@ -39416,7 +39492,7 @@ Canonical source: https://asxbiotech.com.au/company-research/id1/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Check the mix of affected and unaffected samples and how many produce an interpretable result. For rare inherited conditions, total sample count can conceal a small number of confirmed cases.
 
@@ -39449,7 +39525,7 @@ Canonical source: https://asxbiotech.com.au/company-research/idt/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Compare the mix of development contracts and commercial batches with the EBITDA target. A shift toward lower-margin work can raise revenue without a similar increase in earnings.
 
@@ -39482,7 +39558,7 @@ Canonical source: https://asxbiotech.com.au/company-research/idx/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Separate the annualised savings estimate from savings achieved during the half. Implementation costs and changes in scan volumes can obscure the underlying result.
 
@@ -39515,7 +39591,7 @@ Canonical source: https://asxbiotech.com.au/company-research/ila/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Check the study model, comparison group and observation period for Galidesivir. Survival evidence from a non-human study cannot directly establish a treatment effect in patients.
 
@@ -39548,7 +39624,7 @@ Canonical source: https://asxbiotech.com.au/company-research/imc/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Look for agreement on the study population and endpoint required for the proposed indication. Existing over-the-counter sales answer a separate question about consumer demand.
 
@@ -39581,7 +39657,7 @@ Canonical source: https://asxbiotech.com.au/company-research/imm/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Separate IMP761 development plans from efti results. A decision to advance one molecule does not change the evidence for the other, even when the updates appear in the same announcement.
 
@@ -39614,7 +39690,7 @@ Canonical source: https://asxbiotech.com.au/company-research/imr/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Track whether the regulator accepts the filing for review and requests further evidence. A complete submission and a decision allowing commercial use occur at different stages.
 
@@ -39647,7 +39723,7 @@ Canonical source: https://asxbiotech.com.au/company-research/imu/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Compare the third cohort with earlier cohorts at the same time after treatment. A shorter observation window can make a newly reported response look more durable than the evidence allows.
 
@@ -39680,7 +39756,7 @@ Canonical source: https://asxbiotech.com.au/company-research/ivg/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Look for ownership of the results, repeatable material specifications and customer qualification. The scheduled end of the research agreement alone does not establish demand for RapidGraphite.
 
@@ -39713,7 +39789,7 @@ Canonical source: https://asxbiotech.com.au/company-research/ivx/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Check the model and comparator behind any reported change in eye disease measures. Preclinical results can inform further development without establishing a benefit for patients.
 
@@ -39746,7 +39822,7 @@ Canonical source: https://asxbiotech.com.au/company-research/ixc/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Separate conditions for closing the acquisition from commitments to fund the multiple sclerosis study. Completion of one does not guarantee the resources required for the other.
 
@@ -39779,7 +39855,7 @@ Canonical source: https://asxbiotech.com.au/company-research/ldx/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Check whether discussions with BARDA lead to a defined paediatric study. A new age group would require evidence beyond the population covered by the existing US indication.
 
@@ -39812,7 +39888,7 @@ Canonical source: https://asxbiotech.com.au/company-research/lgp/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Compare quantities sold with inventory and collections in the second half. Growing output ahead of demand can consume cash even when production costs per unit decline.
 
@@ -39845,7 +39921,7 @@ Canonical source: https://asxbiotech.com.au/company-research/ltp/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Look for the number and duration of studies proposed after FDA feedback. A change in the evidence required for the US pathway could alter funding needs before recruitment starts.
 
@@ -39878,7 +39954,7 @@ Canonical source: https://asxbiotech.com.au/company-research/m7t/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Follow the first customer installations through to acceptance and billing. Revenue timing depends on contract terms and deployment, even when the customer has already signed.
 
@@ -39911,7 +39987,7 @@ Canonical source: https://asxbiotech.com.au/company-research/mem/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Check the scope of any clearance and the number of fertility clinics placing repeat orders. Access to the US market would leave the economics of routine use to be demonstrated.
 
@@ -39944,7 +40020,7 @@ Canonical source: https://asxbiotech.com.au/company-research/msb/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Compare the change in annual revenue with the movement in net losses and operating cash. Back pain trial results concern a separate indication and should be evaluated independently of Ryoncil sales.
 
@@ -39979,7 +40055,7 @@ Canonical source: https://asxbiotech.com.au/company-research/msx/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Check for the first treated participant and the follow-up required to assess response. An Australian site opening provides a starting point for recruitment, with clinical evidence still to come.
 
@@ -40012,7 +40088,7 @@ Canonical source: https://asxbiotech.com.au/company-research/mvp/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Compare the volume sold through distributors with the cash retained after production and selling costs. A management appointment alone leaves the commercial trajectory unchanged.
 
@@ -40045,7 +40121,7 @@ Canonical source: https://asxbiotech.com.au/company-research/myx/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Compare the cash required at maturity with the shares that would be issued under the conversion terms. The two outcomes have different implications for liquidity and ownership.
 
@@ -40078,7 +40154,7 @@ Canonical source: https://asxbiotech.com.au/company-research/nan/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Track initial CORIS placements separately from repeat consumable orders. The existing trophon base can mask the pace at which a new product builds a recurring revenue stream.
 
@@ -40111,7 +40187,7 @@ Canonical source: https://asxbiotech.com.au/company-research/nc6/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Check output quality, yield and operating time after equipment installation. Delivery of the equipment alone cannot establish the cost of producing fibre at commercial volumes.
 
@@ -40144,7 +40220,7 @@ Canonical source: https://asxbiotech.com.au/company-research/neu/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Separate recurring DAYBUE royalties from any milestone receipts in the partner accounts. An NNZ-2591 filing would advance a separate program without changing the royalty base for DAYBUE.
 
@@ -40177,7 +40253,7 @@ Canonical source: https://asxbiotech.com.au/company-research/nox/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Look for the number of evaluable patients, the comparator and the duration of improvement. An early change in a skin score can be hard to interpret without a control group.
 
@@ -40210,7 +40286,7 @@ Canonical source: https://asxbiotech.com.au/company-research/nuz/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Separate observations from expanded access participants from the controlled HEALEY study. Different eligibility criteria and follow-up can make outcomes difficult to compare.
 
@@ -40243,7 +40319,7 @@ Canonical source: https://asxbiotech.com.au/company-research/nx1/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Check for final research invoices and any continuing commitments before estimating future spending. Costs recorded during close-out may be a poor guide to the following year.
 
@@ -40276,7 +40352,7 @@ Canonical source: https://asxbiotech.com.au/company-research/nxn/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Look for a filing receipt and the exact patient population covered. The intended screening use determines which validation results matter for a regulatory decision.
 
@@ -40309,7 +40385,7 @@ Canonical source: https://asxbiotech.com.au/company-research/nyr/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Separate submission of the IND from permission to proceed and the first US participant. Each step provides different evidence about when PROTECT-MI might generate additional results.
 
@@ -40342,7 +40418,7 @@ Canonical source: https://asxbiotech.com.au/company-research/occ/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Keep SmrtWrap regulatory discussions separate from nerve wrap orders. The tendon product has its own pathway, while repeat Remplir purchases can already be tracked through commercial updates.
 
@@ -40375,7 +40451,7 @@ Canonical source: https://asxbiotech.com.au/company-research/oil/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Check what use is authorised and whether sites pay for the device. Experience in a reference centre may inform training needs without demonstrating broader hospital demand.
 
@@ -40408,7 +40484,7 @@ Canonical source: https://asxbiotech.com.au/company-research/osl/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Compare the number of sites open with patients actually treated. Site setup costs can precede enrolment, while follow-up obligations may continue well after recruitment ends.
 
@@ -40441,7 +40517,7 @@ Canonical source: https://asxbiotech.com.au/company-research/oss/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Separate own harvest volumes from third-party trading and compare gross margins. Higher traded volume can lift reported sales without a similar gain in harvest productivity.
 
@@ -40474,7 +40550,7 @@ Canonical source: https://asxbiotech.com.au/company-research/pab/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Check safety and exposure across the reported groups before interpreting any early activity signal. A small Phase 1a study has limited power to establish clinical benefit.
 
@@ -40507,7 +40583,7 @@ Canonical source: https://asxbiotech.com.au/company-research/par/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Read the conditions on the board proposal and identify the claims that rank ahead of ordinary equity. Approval of a meeting or proposal alone cannot establish what shareholders retain.
 
@@ -40540,7 +40616,7 @@ Canonical source: https://asxbiotech.com.au/company-research/peb/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Database lock fixes the dataset for analysis. Check the prespecified test threshold and missed cases before judging whether results support the proposed use of Cxbladder Triage.
 
@@ -40573,7 +40649,7 @@ Canonical source: https://asxbiotech.com.au/company-research/per/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Check how many participants receive both treatments and how side effects are attributed. Recruitment into a combination study alone cannot isolate the contribution of HMBD-002.
 
@@ -40606,7 +40682,7 @@ Canonical source: https://asxbiotech.com.au/company-research/piq/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Look for ordering clinicians, samples processed and the amount collected per test. A launch date establishes availability, while repeat ordering measures adoption.
 
@@ -40641,7 +40717,7 @@ Canonical source: https://asxbiotech.com.au/company-research/pkp/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Compare sales with the amount tied up in stock and customer invoices. Larger production runs can reduce unit costs while increasing the need for working capital.
 
@@ -40674,7 +40750,7 @@ Canonical source: https://asxbiotech.com.au/company-research/pme/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Check the deployment timetable and minimum commitments for the Beth Israel Lahey agreement. Dividing the headline value by the contract term can misstate revenue during rollout.
 
@@ -40707,7 +40783,7 @@ Canonical source: https://asxbiotech.com.au/company-research/pnv/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Track registration and first orders for MTX separately from BTM volumes. Existing BTM sales can obscure whether an additional product is attracting new customers.
 
@@ -40740,7 +40816,7 @@ Canonical source: https://asxbiotech.com.au/company-research/ptx/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Compare the next Appendix 4C research payments with the number of patients still under observation. A lower enrolment rate can reduce near-term spending while extending the trial timetable.
 
@@ -40773,7 +40849,7 @@ Canonical source: https://asxbiotech.com.au/company-research/pyc/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Separate PYC-002 filing costs from PYC-003 clinical activity. The combined research bill cannot establish how far either individual program has progressed.
 
@@ -40806,7 +40882,7 @@ Canonical source: https://asxbiotech.com.au/company-research/rac/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 A St Leonards initiation visit prepares a site to recruit. Look for patients screened and treated across active HARNESS-1 sites. EMILI enrolment concerns a different cancer and cannot answer that question.
 
@@ -40839,7 +40915,7 @@ Canonical source: https://asxbiotech.com.au/company-research/rad/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Distinguish RAD101 dosing from the RAD202 HEAT study. The programs are at different stages, so progress in one does not shorten the observation period for the other.
 
@@ -40872,7 +40948,7 @@ Canonical source: https://asxbiotech.com.au/company-research/rce/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Check whether the committee recommends continuing, modifying or stopping the study. A recommendation to continue does not by itself establish that the gel is effective.
 
@@ -40905,7 +40981,7 @@ Canonical source: https://asxbiotech.com.au/company-research/rgt/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Look for a defined indication, supporting data and a budget for the proposed study. A decision to explore clinical development still leaves the cost and timing of patient recruitment open.
 
@@ -40938,7 +41014,7 @@ Canonical source: https://asxbiotech.com.au/company-research/rht/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Match the trial schedule with the scans processed and the billing milestones. A multi-period contract can add substantial committed work while contributing little immediate cash.
 
@@ -40971,7 +41047,7 @@ Canonical source: https://asxbiotech.com.au/company-research/rmd/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Separate new device shipments from repeat purchases of masks and accessories. A forecast based on group revenue can hide a slowdown in either source of demand.
 
@@ -41004,7 +41080,7 @@ Canonical source: https://asxbiotech.com.au/company-research/shl/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Compare revenue on a consistent ownership basis before attributing growth to test volumes. Including LADR for a longer period can change reported sales even with flat activity at existing labs.
 
@@ -41037,7 +41113,7 @@ Canonical source: https://asxbiotech.com.au/company-research/sld/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Check the conditions and deadline for drawing the next tranche, together with the interest cost. Undrawn borrowing capacity is conditional and should be kept separate from cash on hand.
 
@@ -41070,7 +41146,7 @@ Canonical source: https://asxbiotech.com.au/company-research/snt/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Compare the MESSAGE results with the scope of the discontinued work. Publication of study data can still inform the science without implying that company-funded development has restarted.
 
@@ -41105,7 +41181,7 @@ Canonical source: https://asxbiotech.com.au/company-research/som/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Watch for paid enrolments, continued usage and the share of device users who take up the service. Market validation matters most if it translates into sustained use after onboarding.
 
@@ -41138,7 +41214,7 @@ Canonical source: https://asxbiotech.com.au/company-research/spl/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Check where the signal appears and how consistently it is observed. Imaging can inform distribution of the compound, while tumour response and durability require separate evidence.
 
@@ -41171,7 +41247,7 @@ Canonical source: https://asxbiotech.com.au/company-research/td1/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Compare the size of each educator group with renewals and paid participation. A second intake may reflect new customer acquisition even if previous users have yet to return.
 
@@ -41204,7 +41280,7 @@ Canonical source: https://asxbiotech.com.au/company-research/tlx/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Check the precise ITM-11 regulatory condition and any other outstanding approvals in the transaction documents. A development affecting the deal should be assessed separately from Illuccix sales.
 
@@ -41239,7 +41315,7 @@ Canonical source: https://asxbiotech.com.au/company-research/trj/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Follow product launches through customer qualification and repeat production orders. Development revenue and recurring consumable sales can have very different margins.
 
@@ -41272,7 +41348,7 @@ Canonical source: https://asxbiotech.com.au/company-research/trp/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Check the product and indication named in the 510(k) filing against the Phase 3 program. Progress on a device submission does not automatically resolve the clinical study requirements.
 
@@ -41305,7 +41381,7 @@ Canonical source: https://asxbiotech.com.au/company-research/ttx/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Check the indications covered and any minimum purchases in the distribution agreement. A regulatory decision can open the market before a sales channel is ready to deliver orders.
 
@@ -41338,7 +41414,7 @@ Canonical source: https://asxbiotech.com.au/company-research/vbs/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Look for any additional evidence requested before a clinical filing. That work could change both the preparation budget and the timing of an initial pulmonary fibrosis study.
 
@@ -41371,7 +41447,7 @@ Canonical source: https://asxbiotech.com.au/company-research/vfy/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Separate the device listing from installed freezers and paying LifeChain users. Hardware placements and continuing software fees should be measured independently.
 
@@ -41404,7 +41480,7 @@ Canonical source: https://asxbiotech.com.au/company-research/vls/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Match the period and earnings definition in the outlook to the final accounts. Changes in distributor inventory can cause shipments to diverge from retail demand.
 
@@ -41437,7 +41513,7 @@ Canonical source: https://asxbiotech.com.au/company-research/zld/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Check repayment terms and the cash required for development work. A short-term funding commitment can bridge an immediate payment without covering the next stage of the program.
 
@@ -41571,6 +41647,18 @@ Canonical source: https://asxbiotech.com.au/filings/
 Five ASX scans are scheduled each weekday. Coverage can lag the exchange. [Update schedule](https://asxbiotech.com.au/tools/#updates)
 
 Up to 12 recent disclosures per company from the coverage feed. To see how a company’s targets have changed, [compare dated management guidance](https://asxbiotech.com.au/guidance-tracker/) and check the original announcements.
+
+[IXC](https://asxbiotech.com.au/companies/ixc/)
+
+### [Bonus Issue Prospectus](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03182070)
+
+23 Dec 2026 · Other
+
+[RAD](https://asxbiotech.com.au/companies/rad/)
+
+### [Radiopharm Announces A$1.5 M Registered Direct Offering](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03182139)
+
+23 Dec 2026 · Other
 
 [DVL](https://asxbiotech.com.au/companies/dvl/)
 
@@ -46825,12 +46913,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 [RAD](https://asxbiotech.com.au/companies/rad/)
 
 ### [RAD completes A$12.5 M placement and launches A$6 M SPP](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03118081)
-
-24 Jul 2026 · Other
-
-[RAD](https://asxbiotech.com.au/companies/rad/)
-
-### [Suspension from Quotation](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03117820)
 
 24 Jul 2026 · Other
 
@@ -53914,7 +53996,7 @@ We aim to check prices daily. Quotes can lag trading. Check the date beside each
 22 Dec 2026
 
 Company Close Day 20 sessions
-[CSL CSL Limited $196.36 22 Dec 2026 +0.88%](https://asxbiotech.com.au/companies/csl/) [RMD ResMed $37.30 22 Dec 2026 +0.73%](https://asxbiotech.com.au/companies/rmd/) [PME Pro Medicus $276.51 22 Dec 2026 -1.83%](https://asxbiotech.com.au/companies/pme/) [FPH Fisher & Paykel Healthcare $41.01 22 Dec 2026 +0.74%](https://asxbiotech.com.au/companies/fph/) [SHL Sonic Healthcare $22.99 22 Dec 2026 +0.74%](https://asxbiotech.com.au/companies/shl/) [COH Cochlear $163.54 22 Dec 2026 +0.76%](https://asxbiotech.com.au/companies/coh/) [ANN Ansell $46.52 22 Dec 2026 +0.26%](https://asxbiotech.com.au/companies/ann/) [TLX Telix Pharmaceuticals $13.62 22 Dec 2026 -0.29%](https://asxbiotech.com.au/companies/tlx/) [NEU Neuren Pharmaceuticals $22.36 22 Dec 2026 -0.62%](https://asxbiotech.com.au/companies/neu/) [MSB Mesoblast $1.75 22 Dec 2026 -1.40%](https://asxbiotech.com.au/companies/msb/) [PYC PYC Therapeutics $1.54 22 Dec 2026 -4.05%](https://asxbiotech.com.au/companies/pyc/) [4DX 4DMedical $2.15 22 Dec 2026 -4.02%](https://asxbiotech.com.au/companies/4dx/) [NAN Nanosonics $3.17 22 Dec 2026 -0.31%](https://asxbiotech.com.au/companies/nan/) [AVH AVITA Medical $5.82 22 Dec 2026 +0.87%](https://asxbiotech.com.au/companies/avh/) [AVR Anteris Technologies $9.45 22 Dec 2026 -1.97%](https://asxbiotech.com.au/companies/avr/) [CU6 Clarity Pharmaceuticals $2.12 22 Dec 2026 +4.43%](https://asxbiotech.com.au/companies/cu6/) [IDX Integral Diagnostics $1.86 22 Dec 2026 +3.32%](https://asxbiotech.com.au/companies/idx/) [CGS Cogstate $3.96 22 Dec 2026 +1.54%](https://asxbiotech.com.au/companies/cgs/) [ACL Australian Clinical Labs $3.57 22 Dec 2026 +0.00%](https://asxbiotech.com.au/companies/acl/) [PNV PolyNovo $0.920 22 Dec 2026 +1.10%](https://asxbiotech.com.au/companies/pnv/) [AFP AFT Pharmaceuticals $4.91 22 Dec 2026 -0.20%](https://asxbiotech.com.au/companies/afp/) [MYX Mayne Pharma $6.20 22 Dec 2026 +0.00%](https://asxbiotech.com.au/companies/myx/) [HLS Healius $0.665 22 Dec 2026 +0.00%](https://asxbiotech.com.au/companies/hls/) [PEB Pacific Edge $0.295 22 Dec 2026 +7.27%](https://asxbiotech.com.au/companies/peb/) [IMR Imricor Medical Systems $1.01 22 Dec 2026 -3.81%](https://asxbiotech.com.au/companies/imr/) [AYA Artrya $2.14 22 Dec 2026 -2.28%](https://asxbiotech.com.au/companies/aya/) [EIQ Echo IQ $0.435 22 Dec 2026 +2.35%](https://asxbiotech.com.au/companies/eiq/) [RAC Racura Oncology $1.52 22 Dec 2026 +4.45%](https://asxbiotech.com.au/companies/rac/) [CUV Clinuvel $5.76 22 Dec 2026 +4.35%](https://asxbiotech.com.au/companies/cuv/) [TTX Tetratherix $5.01 22 Dec 2026 +2.24%](https://asxbiotech.com.au/companies/ttx/) [SPL Starpharma Holdings $0.465 22 Dec 2026 -1.06%](https://asxbiotech.com.au/companies/spl/) [VFY Vitrafy Life Sciences $2.90 22 Dec 2026 +13.73%](https://asxbiotech.com.au/companies/vfy/) [OCC Orthocell $0.720 22 Dec 2026 +0.00%](https://asxbiotech.com.au/companies/occ/) [BLS BLS Pharmaceuticals $0.815 22 Dec 2026 +2.52%](https://asxbiotech.com.au/companies/bls/) [ARX Aroa Biosurgery $0.515 22 Dec 2026 -0.96%](https://asxbiotech.com.au/companies/arx/) [ALC Alcidion Group $1.16 22 Dec 2026 -0.43%](https://asxbiotech.com.au/companies/alc/) [EBR EBR Systems $0.175 22 Dec 2026 +0.00%](https://asxbiotech.com.au/companies/ebr/) [EMV EMVision Medical Devices $1.47 22 Dec 2026 +1.74%](https://asxbiotech.com.au/companies/emv/) [NYR Nyrada $0.485 22 Dec 2026 +1.04%](https://asxbiotech.com.au/companies/nyr/) [OIL Optiscan Imaging $0.115 22 Dec 2026 +4.55%](https://asxbiotech.com.au/companies/oil/) [DXB Dimerix $0.185 22 Dec 2026 +0.00%](https://asxbiotech.com.au/companies/dxb/) [RCE Recce Pharmaceuticals $0.350 22 Dec 2026 +2.94%](https://asxbiotech.com.au/companies/rce/) [ILA Island Pharmaceuticals $0.300 22 Dec 2026 +7.14%](https://asxbiotech.com.au/companies/ila/) [BB1 BlinkLab $0.505 22 Dec 2026 +1.00%](https://asxbiotech.com.au/companies/bb1/) [SOM SomnoMed $0.365 22 Dec 2026 +8.96%](https://asxbiotech.com.au/companies/som/) [ID1 Identifai Genetics $0.400 22 Dec 2026 -3.61%](https://asxbiotech.com.au/companies/id1/) [LDX Lumos Diagnostics $0.066 22 Dec 2026 +1.54%](https://asxbiotech.com.au/companies/ldx/) [ALA Arovella Therapeutics $0.052 22 Dec 2026 +6.12%](https://asxbiotech.com.au/companies/ala/) [CTE Cryosite $1.23 21 Dec 2026 +0.00%](https://asxbiotech.com.au/companies/cte/) [EPI Epiminder $0.270 22 Dec 2026 -5.26%](https://asxbiotech.com.au/companies/epi/) [LTP LTR Pharma $0.315 22 Dec 2026 +1.61%](https://asxbiotech.com.au/companies/ltp/) [M7T Mach7 Technologies $0.235 22 Dec 2026 -6.00%](https://asxbiotech.com.au/companies/m7t/) [CYC Cyclopharm $0.390 22 Dec 2026 -9.30%](https://asxbiotech.com.au/companies/cyc/) [SLD Saluda Medical $0.190 22 Dec 2026 +5.56%](https://asxbiotech.com.au/companies/sld/) [NUZ Neurizon Therapeutics $0.055 22 Dec 2026 +3.77%](https://asxbiotech.com.au/companies/nuz/) [MVP Medical Developments International $0.415 22 Dec 2026 -1.19%](https://asxbiotech.com.au/companies/mvp/) [EYE Nova Eye Medical $0.155 22 Dec 2026 +3.33%](https://asxbiotech.com.au/companies/eye/) [ATX Amplia Therapeutics $0.085 22 Dec 2026 +1.19%](https://asxbiotech.com.au/companies/atx/) [ACW Actinogen Medical $0.011 22 Dec 2026 +0.00%](https://asxbiotech.com.au/companies/acw/) [RHT Resonance Health $0.073 22 Dec 2026 +2.82%](https://asxbiotech.com.au/companies/rht/) [CMP Compumedics $0.195 22 Dec 2026 -4.88%](https://asxbiotech.com.au/companies/cmp/) [TRJ Trajan Group Holdings $0.255 22 Dec 2026 -3.77%](https://asxbiotech.com.au/companies/trj/) [HMD HeraMED $0.033 21 Dec 2026 -5.71%](https://asxbiotech.com.au/companies/hmd/) [ATH Alterity Therapeutics $0.165 22 Dec 2026 -5.71%](https://asxbiotech.com.au/companies/ath/) [IMM Immutep $0.020 22 Dec 2026 +0.00%](https://asxbiotech.com.au/companies/imm/) [BOT Botanix Pharmaceuticals $0.0090 22 Dec 2026 -10.00%](https://asxbiotech.com.au/companies/bot/) [MSX Miro Sciences $0.041 22 Dec 2026 -2.38%](https://asxbiotech.com.au/companies/msx/) [NC6 Nanollose $0.048 21 Dec 2026 -4.00%](https://asxbiotech.com.au/companies/nc6/) [IMC Immuron $0.050 21 Dec 2026 +0.00%](https://asxbiotech.com.au/companies/imc/) [NOX Noxopharm $0.035 22 Dec 2026 +2.94%](https://asxbiotech.com.au/companies/nox/) [PTX Prescient Therapeutics $0.013 22 Dec 2026 +0.00%](https://asxbiotech.com.au/companies/ptx/) [CVB CurveBeam AI $0.015 21 Dec 2026 +0.00%](https://asxbiotech.com.au/companies/cvb/) [TD1 TALi Digital $0.067 22 Dec 2026 +0.00%](https://asxbiotech.com.au/companies/td1/) [FRE Firebrick Pharma $0.027 22 Dec 2026 +0.00%](https://asxbiotech.com.au/companies/fre/) [ZLD Zelira Therapeutics $0.500 21 Dec 2026 +0.00%](https://asxbiotech.com.au/companies/zld/)
+[CSL CSL Limited $196.36 22 Dec 2026 +0.88%](https://asxbiotech.com.au/companies/csl/) [RMD ResMed $37.30 22 Dec 2026 +0.73%](https://asxbiotech.com.au/companies/rmd/) [PME Pro Medicus $276.51 22 Dec 2026 -1.83%](https://asxbiotech.com.au/companies/pme/) [FPH Fisher & Paykel Healthcare $41.01 22 Dec 2026 +0.74%](https://asxbiotech.com.au/companies/fph/) [SHL Sonic Healthcare $22.99 22 Dec 2026 +0.74%](https://asxbiotech.com.au/companies/shl/) [COH Cochlear $163.54 22 Dec 2026 +0.76%](https://asxbiotech.com.au/companies/coh/) [ANN Ansell $46.52 22 Dec 2026 +0.26%](https://asxbiotech.com.au/companies/ann/) [TLX Telix Pharmaceuticals $13.62 22 Dec 2026 -0.29%](https://asxbiotech.com.au/companies/tlx/) [NEU Neuren Pharmaceuticals $22.36 22 Dec 2026 -0.62%](https://asxbiotech.com.au/companies/neu/) [MSB Mesoblast $1.75 22 Dec 2026 -1.40%](https://asxbiotech.com.au/companies/msb/) [PYC PYC Therapeutics $1.54 22 Dec 2026 -4.05%](https://asxbiotech.com.au/companies/pyc/) [4DX 4DMedical $2.15 22 Dec 2026 -4.02%](https://asxbiotech.com.au/companies/4dx/) [NAN Nanosonics $3.17 22 Dec 2026 -0.31%](https://asxbiotech.com.au/companies/nan/) [AVH AVITA Medical $5.82 22 Dec 2026 +0.87%](https://asxbiotech.com.au/companies/avh/) [AVR Anteris Technologies $9.45 22 Dec 2026 -1.97%](https://asxbiotech.com.au/companies/avr/) [CU6 Clarity Pharmaceuticals $2.12 22 Dec 2026 +4.43%](https://asxbiotech.com.au/companies/cu6/) [IDX Integral Diagnostics $1.86 22 Dec 2026 +3.32%](https://asxbiotech.com.au/companies/idx/) [CGS Cogstate $3.96 22 Dec 2026 +1.54%](https://asxbiotech.com.au/companies/cgs/) [ACL Australian Clinical Labs $3.57 22 Dec 2026 +0.00%](https://asxbiotech.com.au/companies/acl/) [PNV PolyNovo $0.920 22 Dec 2026 +1.10%](https://asxbiotech.com.au/companies/pnv/) [AFP AFT Pharmaceuticals $4.91 22 Dec 2026 -0.20%](https://asxbiotech.com.au/companies/afp/) [MYX Mayne Pharma $6.20 22 Dec 2026 +0.00%](https://asxbiotech.com.au/companies/myx/) [HLS Healius $0.665 22 Dec 2026 +0.00%](https://asxbiotech.com.au/companies/hls/) [PEB Pacific Edge $0.295 22 Dec 2026 +7.27%](https://asxbiotech.com.au/companies/peb/) [IMR Imricor Medical Systems $1.01 22 Dec 2026 -3.81%](https://asxbiotech.com.au/companies/imr/) [AYA Artrya $2.14 22 Dec 2026 -2.28%](https://asxbiotech.com.au/companies/aya/) [EIQ Echo IQ $0.435 22 Dec 2026 +2.35%](https://asxbiotech.com.au/companies/eiq/) [RAC Racura Oncology $1.52 22 Dec 2026 +4.45%](https://asxbiotech.com.au/companies/rac/) [CUV Clinuvel $5.76 22 Dec 2026 +4.35%](https://asxbiotech.com.au/companies/cuv/) [TTX Tetratherix $5.01 22 Dec 2026 +2.24%](https://asxbiotech.com.au/companies/ttx/) [SPL Starpharma Holdings $0.465 22 Dec 2026 -1.06%](https://asxbiotech.com.au/companies/spl/) [VFY Vitrafy Life Sciences $2.90 22 Dec 2026 +13.73%](https://asxbiotech.com.au/companies/vfy/) [OCC Orthocell $0.720 22 Dec 2026 +0.00%](https://asxbiotech.com.au/companies/occ/) [BLS BLS Pharmaceuticals $0.815 22 Dec 2026 +2.52%](https://asxbiotech.com.au/companies/bls/) [ARX Aroa Biosurgery $0.515 22 Dec 2026 -0.96%](https://asxbiotech.com.au/companies/arx/) [ALC Alcidion Group $1.16 22 Dec 2026 -0.43%](https://asxbiotech.com.au/companies/alc/) [EBR EBR Systems $0.175 22 Dec 2026 +0.00%](https://asxbiotech.com.au/companies/ebr/) [EMV EMVision Medical Devices $1.47 22 Dec 2026 +1.74%](https://asxbiotech.com.au/companies/emv/) [NYR Nyrada $0.485 22 Dec 2026 +1.04%](https://asxbiotech.com.au/companies/nyr/) [OIL Optiscan Imaging $0.115 22 Dec 2026 +4.55%](https://asxbiotech.com.au/companies/oil/) [DXB Dimerix $0.185 22 Dec 2026 +0.00%](https://asxbiotech.com.au/companies/dxb/) [RCE Recce Pharmaceuticals $0.350 22 Dec 2026 +2.94%](https://asxbiotech.com.au/companies/rce/) [ILA Island Pharmaceuticals $0.300 22 Dec 2026 +7.14%](https://asxbiotech.com.au/companies/ila/) [BB1 BlinkLab $0.505 22 Dec 2026 +1.00%](https://asxbiotech.com.au/companies/bb1/) [SOM SomnoMed $0.365 22 Dec 2026 +8.96%](https://asxbiotech.com.au/companies/som/) [ID1 Identifai Genetics $0.400 22 Dec 2026 -3.61%](https://asxbiotech.com.au/companies/id1/) [LDX Lumos Diagnostics $0.066 22 Dec 2026 +1.54%](https://asxbiotech.com.au/companies/ldx/) [ALA Arovella Therapeutics $0.052 22 Dec 2026 +6.12%](https://asxbiotech.com.au/companies/ala/) [CTE Cryosite $1.23 22 Dec 2026 +0.00%](https://asxbiotech.com.au/companies/cte/) [EPI Epiminder $0.270 22 Dec 2026 -5.26%](https://asxbiotech.com.au/companies/epi/) [LTP LTR Pharma $0.315 22 Dec 2026 +1.61%](https://asxbiotech.com.au/companies/ltp/) [M7T Mach7 Technologies $0.235 22 Dec 2026 -6.00%](https://asxbiotech.com.au/companies/m7t/) [CYC Cyclopharm $0.390 22 Dec 2026 -9.30%](https://asxbiotech.com.au/companies/cyc/) [SLD Saluda Medical $0.190 22 Dec 2026 +5.56%](https://asxbiotech.com.au/companies/sld/) [NUZ Neurizon Therapeutics $0.055 22 Dec 2026 +3.77%](https://asxbiotech.com.au/companies/nuz/) [MVP Medical Developments International $0.415 22 Dec 2026 -1.19%](https://asxbiotech.com.au/companies/mvp/) [EYE Nova Eye Medical $0.155 22 Dec 2026 +3.33%](https://asxbiotech.com.au/companies/eye/) [ATX Amplia Therapeutics $0.085 22 Dec 2026 +1.19%](https://asxbiotech.com.au/companies/atx/) [ACW Actinogen Medical $0.011 22 Dec 2026 +0.00%](https://asxbiotech.com.au/companies/acw/) [RHT Resonance Health $0.073 22 Dec 2026 +2.82%](https://asxbiotech.com.au/companies/rht/) [CMP Compumedics $0.195 22 Dec 2026 -4.88%](https://asxbiotech.com.au/companies/cmp/) [TRJ Trajan Group Holdings $0.255 22 Dec 2026 -3.77%](https://asxbiotech.com.au/companies/trj/) [HMD HeraMED $0.033 22 Dec 2026 +0.00%](https://asxbiotech.com.au/companies/hmd/) [ATH Alterity Therapeutics $0.165 22 Dec 2026 -5.71%](https://asxbiotech.com.au/companies/ath/) [IMM Immutep $0.020 22 Dec 2026 +0.00%](https://asxbiotech.com.au/companies/imm/) [BOT Botanix Pharmaceuticals $0.0090 22 Dec 2026 -10.00%](https://asxbiotech.com.au/companies/bot/) [MSX Miro Sciences $0.041 22 Dec 2026 -2.38%](https://asxbiotech.com.au/companies/msx/) [NC6 Nanollose $0.048 22 Dec 2026 +0.00%](https://asxbiotech.com.au/companies/nc6/) [IMC Immuron $0.050 22 Dec 2026 +0.00%](https://asxbiotech.com.au/companies/imc/) [NOX Noxopharm $0.035 22 Dec 2026 +2.94%](https://asxbiotech.com.au/companies/nox/) [PTX Prescient Therapeutics $0.013 22 Dec 2026 +0.00%](https://asxbiotech.com.au/companies/ptx/) [CVB CurveBeam AI $0.015 22 Dec 2026 +0.00%](https://asxbiotech.com.au/companies/cvb/) [TD1 TALi Digital $0.067 22 Dec 2026 +0.00%](https://asxbiotech.com.au/companies/td1/) [FRE Firebrick Pharma $0.027 22 Dec 2026 +0.00%](https://asxbiotech.com.au/companies/fre/) [ZLD Zelira Therapeutics $0.500 22 Dec 2026 +0.00%](https://asxbiotech.com.au/companies/zld/)
 
 ---
 
@@ -54422,7 +54504,7 @@ Canonical source: https://asxbiotech.com.au/sector/clinical-outlook/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 45 of 118 covered issuers have a dated clinical or regulatory milestone. Together they account for 90 entries. The five issuers with the most entries account for 28% of the calendar.
 
@@ -54507,7 +54589,7 @@ Canonical source: https://asxbiotech.com.au/sector/quarterly-cash-flows/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Quarterly operating cash outflows increased at 15 of the 34 companies with comparable reports and fell at 19. The median change was -15.0%.
 
@@ -56721,7 +56803,7 @@ Canonical source: https://asxbiotech.com.au/tools/
 
 ### Update schedule
 
-Site refreshes are scheduled every six hours. The latest data snapshot is dated 22 Dec 2026 .
+Site refreshes are scheduled every six hours. The latest data snapshot is dated 23 Dec 2026 .
 
 These are planned checks. Delays and reviews can leave older figures in place. Check each record’s date before using it.
 

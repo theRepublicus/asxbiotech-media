@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/cvb/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Watch for the scope of any bone mineral density clearance and the number of sites adopting the feature. More scans per installed unit and sales of new units are distinct routes to growth.
 

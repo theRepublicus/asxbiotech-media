@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/imc/
 
 ASX · IMC / Gut health
 
-A$0.050 +0.00% Close · 21 Dec 2026
+A$0.050 +0.00% Close · 22 Dec 2026
 
 Market cap
 

@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/pyc/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Separate PYC-002 filing costs from PYC-003 clinical activity. The combined research bill cannot establish how far either individual program has progressed.
 

@@ -8,6 +8,18 @@ Five ASX scans are scheduled each weekday. Coverage can lag the exchange. [Updat
 
 Up to 12 recent disclosures per company from the coverage feed. To see how a company’s targets have changed, [compare dated management guidance](https://asxbiotech.com.au/guidance-tracker/) and check the original announcements.
 
+[IXC](https://asxbiotech.com.au/companies/ixc/)
+
+### [Bonus Issue Prospectus](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03182070)
+
+23 Dec 2026 · Other
+
+[RAD](https://asxbiotech.com.au/companies/rad/)
+
+### [Radiopharm Announces A$1.5 M Registered Direct Offering](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03182139)
+
+23 Dec 2026 · Other
+
 [DVL](https://asxbiotech.com.au/companies/dvl/)
 
 ### [dorsaVi Cuts RRAM RESET Energy by 50% in Device Testing](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181636)
@@ -5261,12 +5273,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 [RAD](https://asxbiotech.com.au/companies/rad/)
 
 ### [RAD completes A$12.5 M placement and launches A$6 M SPP](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03118081)
-
-24 Jul 2026 · Other
-
-[RAD](https://asxbiotech.com.au/companies/rad/)
-
-### [Suspension from Quotation](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03117820)
 
 24 Jul 2026 · Other
 

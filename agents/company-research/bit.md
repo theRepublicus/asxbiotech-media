@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/bit/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Check whether the proposed endpoint, comparator and follow-up period survive regulatory feedback. A longer observation period could move both the readout and the next funding decision.
 

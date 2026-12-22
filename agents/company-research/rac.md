@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/rac/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 A St Leonards initiation visit prepares a site to recruit. Look for patients screened and treated across active HARNESS-1 sites. EMILI enrolment concerns a different cancer and cannot answer that question.
 

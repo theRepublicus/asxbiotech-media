@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/cyp/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Look for the upfront payment, obligations retained and rights transferred. A strategic review can lead to several outcomes, each with different implications for ongoing research costs.
 

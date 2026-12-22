@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/rad/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Distinguish RAD101 dosing from the RAD202 HEAT study. The programs are at different stages, so progress in one does not shorten the observation period for the other.
 

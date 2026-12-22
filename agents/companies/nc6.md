@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/nc6/
 
 ASX · NC6 / Biomaterials
 
-A$0.048 -4.00% Close · 21 Dec 2026
+A$0.048 +0.00% Close · 22 Dec 2026
 
 Market cap
 
@@ -14,7 +14,7 @@ A$19.70m
 
 Volume
 
-14,000
+0
 
 Day range
 
@@ -38,7 +38,7 @@ Develops tree-free microbial cellulose fibre (Nullarbor) for lyocell textiles; p
 
 Previous close
 
-A$0.050
+A$0.048
 
 Open
 

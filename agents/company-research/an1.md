@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/an1/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Separate proceeds received at settlement from payments dependent on later sales or other conditions. The trigger and the collection date determine how much of the sale can fund current commitments.
 

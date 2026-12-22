@@ -6,15 +6,15 @@ Canonical source: https://asxbiotech.com.au/companies/ixc/
 
 ASX · IXC / Life sciences
 
-A$0.080 Last price · retrieved 22 Dec 2026
+A$0.080 Last price · retrieved 23 Dec 2026
 
 Market cap
 
-A$6.91m
+A$19.61m
 
 Volume
 
-10,724
+0
 
 52-week range
 
@@ -34,7 +34,7 @@ Biopharmaceuticals.
 
 Shares on issue
 
-86.40m
+245.15m
 
 Listed
 
@@ -48,6 +48,8 @@ Price source
 
 [All filings](https://www.asx.com.au/markets/company/ixc)
 
+23 Dec 2026 [Bonus Issue Prospectus](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03182070)
+
 14 Dec 2026 [Investor Presentation - Rekover Acquistion](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03178410)
 
 14 Dec 2026 [$9.1 Million Placement Oversubscribed and CEO Appointment](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03178343)
@@ -56,9 +58,9 @@ Price source
 
 30 Oct 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261030/pdf/0761bwyylj2b1s.pdf)
 
-26 Oct 2026 [Invex to Acquire Rekover Therapeutics](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03156980)
-
 Earlier announcements
+
+26 Oct 2026 [Invex to Acquire Rekover Therapeutics](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03156980)
 
 22 Oct 2026 [Trading Halt](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03155598)
 
@@ -165,7 +167,7 @@ Invex described the planned REVIVE study as part of the proposed Rekover acquisi
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261026/pdf/075s0fkyzv9wn3.pdf)
 
-Directors · 22 Dec 2026
+Directors · 23 Dec 2026
 
 Mr David Wheeler Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/IXC/about)
 

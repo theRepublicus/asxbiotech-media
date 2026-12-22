@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/msb/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Compare the change in annual revenue with the movement in net losses and operating cash. Back pain trial results concern a separate indication and should be evaluated independently of Ryoncil sales.
 

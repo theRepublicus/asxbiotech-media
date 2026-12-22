@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/hmd/
 
 ASX · HMD / Women's health
 
-A$0.033 -5.71% Close · 21 Dec 2026
+A$0.033 +0.00% Close · 22 Dec 2026
 
 Market cap
 
@@ -14,11 +14,11 @@ A$38.30m
 
 Volume
 
-2,765,241
+0
 
 Day range
 
-$0.033 – $0.039
+$0.033 – $0.033
 
 52-week range
 
@@ -38,11 +38,11 @@ Sells software and a home heart monitor that let hospitals look after pregnant w
 
 Previous close
 
-A$0.035
+A$0.033
 
 Open
 
-A$0.037
+A$0.033
 
 Shares on issue
 

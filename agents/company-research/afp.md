@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/afp/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Follow the antibiotic eye drop from submission through regulatory feedback. The commercial medicines portfolio provides a separate measure of how much development spending the business can support.
 

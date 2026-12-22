@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/cyc/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
-Snapshot 22 December 2026
+Snapshot 23 December 2026
 
 Separate installations from sites placing recurring orders. The gap measures how much of the installed base still needs to move into routine clinical use.
 
