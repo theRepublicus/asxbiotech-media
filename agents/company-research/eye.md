@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/company-research/eye/
 
 ## EYE · How much of iTrack growth comes from outside China?
 
-By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
 Nova Eye Medical · Helix data · Snapshot 22 December 2026
 

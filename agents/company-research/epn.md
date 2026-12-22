@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/company-research/epn/
 
 ## EPN · Can new dosage forms raise factory utilisation?
 
-By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
 EPSILON HEALTHCARE LIMITED · Helix data · Snapshot 22 December 2026
 

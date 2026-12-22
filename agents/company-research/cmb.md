@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/company-research/cmb/
 
 ## CMB · When will CAMOMILE-2 begin generating evidence?
 
-By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
 CAMBIUM BIO LIMITED · Helix data · Snapshot 22 December 2026
 

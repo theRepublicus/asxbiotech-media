@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/company-research/pme/
 
 ## PME · How much of a Visage contract reaches annual revenue?
 
-By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
 Pro Medicus · Helix data · Snapshot 22 December 2026
 

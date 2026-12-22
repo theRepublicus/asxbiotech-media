@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/company-research/eiq/
 
 ## EIQ · Will EchoSolv change care after a positive scan?
 
-By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
 Echo IQ · Helix data · Snapshot 22 December 2026
 

@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/company-research/imm/
 
 ## IMM · Which Immutep program does the next clinical update concern?
 
-By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
 Immutep · Helix data · Snapshot 22 December 2026
 

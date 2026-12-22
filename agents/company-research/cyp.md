@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/company-research/cyp/
 
 ## CYP · What would a Cymerus deal leave with shareholders?
 
-By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
 CYNATA THERAPEUTICS LIMITED · Helix data · Snapshot 22 December 2026
 

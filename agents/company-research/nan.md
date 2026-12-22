@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/company-research/nan/
 
 ## NAN · How much can CORIS add to the trophon business?
 
-By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
 Nanosonics · Helix data · Snapshot 22 December 2026
 

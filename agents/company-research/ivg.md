@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/company-research/ivg/
 
 ## IVG · What would turn the Curtin research into a commercial asset?
 
-By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
 INVERT GRAPHITE LIMITED · Helix data · Snapshot 22 December 2026
 

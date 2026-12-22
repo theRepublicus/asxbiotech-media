@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/company-research/nx1/
 
 ## NX1 · What obligations remain after IRX-616a close-out?
 
-By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
 NEXALIS THERAPEUTICS LTD · Helix data · Snapshot 22 December 2026
 

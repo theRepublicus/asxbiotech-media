@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/company-research/pyc/
 
 ## PYC · Which PYC program is absorbing the next round of spending?
 
-By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
 PYC Therapeutics · Helix data · Snapshot 22 December 2026
 

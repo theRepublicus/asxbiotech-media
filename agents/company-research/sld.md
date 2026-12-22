@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/company-research/sld/
 
 ## SLD · How much liquidity does the Perceptive facility actually provide?
 
-By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
 Saluda Medical · Helix data · Snapshot 22 December 2026
 

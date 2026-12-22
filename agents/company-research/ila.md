@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/company-research/ila/
 
 ## ILA · What would the Marburg survival data establish?
 
-By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
 Island Pharmaceuticals · Helix data · Snapshot 22 December 2026
 

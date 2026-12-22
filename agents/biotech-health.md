@@ -8,6 +8,8 @@ Methodology pilot · v2.0
 
 ## Biotech health framework
 
+[View the leaderboard and review results →](https://asxbiotech.com.au/biotech-health/leaderboard/)
+
 This pilot tests a method. We have yet to validate company ratings or predictive accuracy. For an ASX-listed drug developer, the first question is whether its cash can carry it through a result that matters. The second is what patients have actually experienced. The third is what could survive if the lead asset failed.
 
 Funding Months of cash beyond the next result

@@ -18,8 +18,9 @@ Use the profile for reported facts and the analysis for interpretation. Check th
 
 - [Australian biotech news and market data](https://asxbiotech.com.au/agents/index.md)
 - [About ASXBiotech](https://asxbiotech.com.au/agents/about.md)
-- [Authors and research credits](https://asxbiotech.com.au/agents/authors.md)
+- [Jonathan Retsani](https://asxbiotech.com.au/agents/authors.md)
 - [Biotech health framework](https://asxbiotech.com.au/agents/biotech-health.md)
+- [Biotech health leaderboard](https://asxbiotech.com.au/agents/biotech-health/leaderboard.md)
 - [ASXBiotech 30 Index](https://asxbiotech.com.au/agents/biotech-index.md)
 - [ASX biotech capital raises](https://asxbiotech.com.au/agents/capital-raises.md)
 - [ASX biotech cash runway tracker | Quarterly cash burn](https://asxbiotech.com.au/agents/cash-runway.md)

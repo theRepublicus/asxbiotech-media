@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/company-research/idt/
 
 ## IDT · Could contract manufacturing hit revenue guidance but miss earnings?
 
-By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
 IDT AUSTRALIA LIMITED · Helix data · Snapshot 22 December 2026
 

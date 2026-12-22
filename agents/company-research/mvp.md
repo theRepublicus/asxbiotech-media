@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/company-research/mvp/
 
 ## MVP · Where can a new chief executive change Penthrox economics?
 
-By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
 Medical Developments International · Helix data · Snapshot 22 December 2026
 

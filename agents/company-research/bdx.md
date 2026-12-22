@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/company-research/bdx/
 
 ## BDX · What stands between BREASTESTplus 2 validation and paid tests?
 
-By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
 BCAL DIAGNOSTICS LIMITED · Helix data · Snapshot 22 December 2026
 

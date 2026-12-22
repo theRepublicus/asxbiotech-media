@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/company-research/pkp/
 
 ## PKP · Does beverage production growth release or consume cash?
 
-By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
 PEAK PROCESSING LIMITED · Helix data · Snapshot 22 December 2026
 

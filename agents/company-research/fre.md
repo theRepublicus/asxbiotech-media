@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/company-research/fre/
 
 ## FRE · How much of Nasodine spending can product receipts cover?
 
-By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
 Firebrick Pharma · Helix data · Snapshot 22 December 2026
 

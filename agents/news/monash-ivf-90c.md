@@ -6,9 +6,9 @@ Canonical source: https://asxbiotech.com.au/news/monash-ivf-90c/
 
 ## Monash IVF at 57.5¢: revisiting the 90¢ proposal the board rejected
 
-By [ASXBiotech](https://asxbiotech.com.au/authors/)
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/)
 
-AI-assisted · Source checked · Evidence checked 21 December 2026
+As of 21 December 2026
 
 Monash IVF closed on Friday 18 December at 57.5¢. That is exactly where it closed on 20 November, the day it warned on earnings. The biggest one-day move in this comparison came seven months after the board rejected 90¢ a share.
 

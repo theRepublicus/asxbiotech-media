@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/company-research/oss/
 
 ## OSS · How much of seaweed revenue comes from harvesting?
 
-By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
 OCEAN SCIENCES LTD · Helix data · Snapshot 22 December 2026
 

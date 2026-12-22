@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/company-research/1ai/
 
 ## 1AI · How useful are GapWatch shortage forecasts?
 
-By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
 ALGORAE PHARMACEUTICALS LIMITED · Helix data · Snapshot 22 December 2026
 

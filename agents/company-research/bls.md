@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/company-research/bls/
 
 ## BLS · When can the Scottish facility contribute revenue?
 
-By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
 BLS Pharmaceuticals · Helix data · Snapshot 22 December 2026
 

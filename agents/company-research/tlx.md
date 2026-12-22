@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/company-research/tlx/
 
 ## TLX · What still has to happen for the ITM transaction to close?
 
-By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
 Telix Pharmaceuticals · Helix data · Snapshot 22 December 2026
 

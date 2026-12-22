@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/company-research/rht/
 
 ## RHT · How much of a large imaging contract can be booked this year?
 
-By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
 Resonance Health · Helix data · Snapshot 22 December 2026
 

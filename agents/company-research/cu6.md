@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/company-research/cu6/
 
 ## CU6 · Which imaging study will answer the next question?
 
-By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
 Clarity Pharmaceuticals · Helix data · Snapshot 22 December 2026
 

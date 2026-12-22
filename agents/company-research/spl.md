@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/company-research/spl/
 
 ## SPL · What can early DEP HER2-Lu imaging establish?
 
-By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
 Starpharma Holdings · Helix data · Snapshot 22 December 2026
 

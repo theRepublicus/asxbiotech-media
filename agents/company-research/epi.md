@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/company-research/epi/
 
 ## EPI · How much observation remains after DETECT recruitment?
 
-By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
 Epiminder · Helix data · Snapshot 22 December 2026
 

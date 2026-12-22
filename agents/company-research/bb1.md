@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/company-research/bb1/
 
 ## BB1 · What evidence will support the BlinkLab Dx 1 submission?
 
-By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
 BlinkLab · Helix data · Snapshot 22 December 2026
 

@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/company-research/myx/
 
 ## MYX · How could the convertible notes affect existing shareholders?
 
-By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
 Mayne Pharma · Helix data · Snapshot 22 December 2026
 

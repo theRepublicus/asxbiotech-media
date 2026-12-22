@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/company-research/pab/
 
 ## PAB · What should readers look for in the RLS-2202 readout?
 
-By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
 PATRYS LIMITED · Helix data · Snapshot 22 December 2026
 

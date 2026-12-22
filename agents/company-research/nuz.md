@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/company-research/nuz/
 
 ## NUZ · What does expanded access add to the NUZ-001 evidence?
 
-By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
 Neurizon Therapeutics · Helix data · Snapshot 22 December 2026
 

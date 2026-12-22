@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/company-research/ath/
 
 ## ATH · When does ATH434 Phase 3 spending become committed?
 
-By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
 Alterity Therapeutics · Helix data · Snapshot 22 December 2026
 

@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/company-research/m7t/
 
 ## M7T · How quickly do Flamingo customers begin paying for modules?
 
-By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
 Mach7 Technologies · Helix data · Snapshot 22 December 2026
 

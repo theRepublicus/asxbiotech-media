@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/company-research/acl/
 
 ## ACL · How much flexibility does the next bank facility give pathology operations?
 
-By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
 Australian Clinical Labs · Helix data · Snapshot 22 December 2026
 

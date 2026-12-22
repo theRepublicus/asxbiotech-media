@@ -1,22 +1,22 @@
-# Authors and research credits
+# Jonathan Retsani
 
 Canonical source: https://asxbiotech.com.au/authors/
 
-ASXBiotech · 19 December 2026
+ASXBiotech · 22 December 2026
 
-## Authors and research credits
+## Jonathan Retsani
 
-How to interpret the ASXBiotech byline, source credits and dates on our research.
+Managing Director, ASXBiotech
 
-### ASXBiotech
+Jonathan Retsani is a former radiologist who moved into equity research. He leads ASXBiotech’s coverage of Australian biotechnology companies.
 
-The ASXBiotech byline identifies the publication responsible for the analysis. It does not imply that a named analyst, clinician or financial adviser reviewed the article. Helix data credits identify the underlying research records.
+His research looks at what a clinical trial actually measured, how much cash a company has to reach its next result and what happens to the rest of its pipeline if a drug fails.
 
-### Source checks and dates
+[Read the latest articles](https://asxbiotech.com.au/news/) · [Explore the biotech health framework](https://asxbiotech.com.au/biotech-health/)
 
-On announcement analysis, “Source checked” refers to automated checks against selected filing passages. See the [editorial policy](https://asxbiotech.com.au/editorial-policy/) for limitations.
+### Research and publication dates
 
-“Published” gives the first publication date in Sydney. A filing date belongs to the company announcement. A data date describes the snapshot behind the analysis. None of those dates establishes a personal review.
+Published dates refer to first publication in Sydney. Announcement dates refer to company disclosures. See the [editorial policy](https://asxbiotech.com.au/editorial-policy/) for how ASXBiotech prepares and checks coverage.
 
 ### Collaborations
 

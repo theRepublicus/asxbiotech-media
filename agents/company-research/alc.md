@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/company-research/alc/
 
 ## ALC · How much of Miya Flow is live in hospitals?
 
-By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
 Alcidion Group · Helix data · Snapshot 22 December 2026
 

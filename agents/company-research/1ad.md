@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/company-research/1ad/
 
 ## 1AD · What would move EW-001 from manufacturing to the clinic?
 
-By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
 ADALTA LIMITED · Helix data · Snapshot 22 December 2026
 

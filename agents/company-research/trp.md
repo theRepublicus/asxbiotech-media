@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/company-research/trp/
 
 ## TRP · Which US pathway applies to the next wound care update?
 
-By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
 TISSUE REPAIR LTD · Helix data · Snapshot 22 December 2026
 

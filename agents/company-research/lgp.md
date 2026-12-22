@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/company-research/lgp/
 
 ## LGP · Are higher production volumes turning into customer payments?
 
-By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
 LITTLE GREEN PHARMA LTD · Helix data · Snapshot 22 December 2026
 

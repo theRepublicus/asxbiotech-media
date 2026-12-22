@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/company-research/acr/
 
 ## ACR · What remains before the testosterone spray enters Phase 3?
 
-By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
 ACRUX LIMITED · Helix data · Snapshot 22 December 2026
 

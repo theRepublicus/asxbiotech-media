@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/company-research/ltp/
 
 ## LTP · What could change the cost of the SPONTAN Phase 3 program?
 
-By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
 LTR Pharma · Helix data · Snapshot 22 December 2026
 

@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/company-research/gss/
 
 ## GSS · What does EasyScreen need to support a standalone business?
 
-By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
 GENETIC SIGNATURES LIMITED · Helix data · Snapshot 22 December 2026
 

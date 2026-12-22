@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/sector/clinical-outlook/
 
 ## Which ASX companies have multiple clinical milestones ahead?
 
-By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
 Helix data analysis · Snapshot 22 December 2026
 

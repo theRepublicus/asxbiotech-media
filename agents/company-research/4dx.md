@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/company-research/4dx/
 
 ## 4DX · When does a CT:VQ agreement become recurring revenue?
 
-By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
 4DMedical · Helix data · Snapshot 22 December 2026
 

@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/company-research/id1/
 
 ## ID1 · What makes a Windrose validation sample useful?
 
-By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
 Identifai Genetics · Helix data · Snapshot 22 December 2026
 

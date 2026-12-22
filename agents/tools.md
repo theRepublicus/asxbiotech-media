@@ -24,6 +24,8 @@ These are planned checks. Delays and reviews can leave older figures in place. C
 
 ### [Biotech health framework →](https://asxbiotech.com.au/biotech-health/)
 
+[View the biotech health leaderboard →](https://asxbiotech.com.au/biotech-health/leaderboard/)
+
 Test how long cash lasts through a clinical result, weigh patient evidence and assess pipeline concentration. Methodology pilot with 34 historical cash comparisons.
 
 ### How to read trial updates

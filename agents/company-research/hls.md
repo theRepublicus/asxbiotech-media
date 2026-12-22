@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/company-research/hls/
 
 ## HLS · What will the pathology business retain from an Agilex sale?
 
-By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
 Healius · Helix data · Snapshot 22 December 2026
 

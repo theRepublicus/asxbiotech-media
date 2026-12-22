@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/company-research/mem/
 
 ## MEM · What would a US clearance mean for Felix adoption?
 
-By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
 MEMPHASYS LIMITED · Helix data · Snapshot 22 December 2026
 

@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/company-research/msx/
 
 ## MSX · When will StemSmart begin producing Crohn’s disease data?
 
-By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
 Miro Sciences · Helix data · Snapshot 22 December 2026
 

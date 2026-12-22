@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/company-research/snt/
 
 ## SNT · What remains after the SNT-9465 development decision?
 
-By [ASXBiotech](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
 SYNTARA LIMITED · Helix data · Snapshot 22 December 2026
 

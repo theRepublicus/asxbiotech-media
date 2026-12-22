@@ -614,3 +614,15 @@ header.expanded-nav {position:static}
 .standards p a {color:var(--acc);font:inherit;text-decoration:underline;text-underline-offset:3px}
 @media(max-width:740px){.publisher-links a{min-height:44px}}
 @media print {.publisher-links{display:none}}
+
+/* Five primary links, including a separate row for narrow touch screens. */
+@media(max-width:1100px){
+ .top {height:auto;display:grid;grid-template-columns:1fr auto auto;gap:0 14px;padding-top:10px}
+ .top nav {grid-column:1/-1;grid-row:2;justify-content:space-between;gap:0}
+ .top nav a {min-height:44px;padding:0;font-size:13px}
+}
+@media(max-width:415px){
+ .top nav {display:grid;grid-template-columns:repeat(6,1fr)}
+ .top nav a {grid-column:span 2}
+ .top nav a:nth-child(n+4){grid-column:span 3}
+}
