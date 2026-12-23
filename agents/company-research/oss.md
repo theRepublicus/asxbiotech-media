@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/oss/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## OSS · How much of seaweed revenue comes from harvesting?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[OSS OCEAN SCIENCES LTD](https://asxbiotech.com.au/companies/oss/) Life sciences [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Separate own harvest volumes from third-party trading and compare gross margins. Higher traded volume can lift reported sales without a similar gain in harvest productivity.
 

@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/sld/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## SLD · How much liquidity does the Perceptive facility actually provide?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[SLD Saluda Medical](https://asxbiotech.com.au/companies/sld/) Neuromodulation [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Check the conditions and deadline for drawing the next tranche, together with the interest cost. Undrawn borrowing capacity is conditional and should be kept separate from cash on hand.
 
@@ -28,3 +30,12 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20251203/pdf/06swvjq8gbdt
 
 Cash stood at US$73.61m on 30 September 2026. Operations used US$42.67m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261029/pdf/075ydqpdgmd860.pdf) . That outflow was 58.0% of closing cash. The comparison excludes subsequent funding and changes in spending.
 [SLD company profile →](https://asxbiotech.com.au/companies/sld/)
+
+### Clinical dates · SLD
+
+Calendar snapshot on 23 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+
+Approved 30 Jun 2026 · [US FDA · CAP24](https://announcements.asx.com.au/asxpdf/20260630/pdf/07154rq663bx4x.pdf#page=1)
+
+Cleared 22 Dec 2025 · [EU CE mark · EVA Sensing Technology](https://announcements.asx.com.au/asxpdf/20251222/pdf/06tmz5hqzw6kb4.pdf#page=1)
+[Decision history and price moves](https://asxbiotech.com.au/clinical-calendar/?issuer=SLD#decisions)

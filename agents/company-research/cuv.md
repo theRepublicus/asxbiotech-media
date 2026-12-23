@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/cuv/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## Clinuvel (ASX:CUV) · How much can SCENESSE sales fund beyond the existing business?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[CUV Clinuvel](https://asxbiotech.com.au/companies/cuv/) Dermatology [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Compare operating cash generation with research spending. Early work on VLRX-L has a different evidence base from a marketed treatment and should be assessed on its own results.
 
@@ -42,3 +44,12 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250828/pdf/06nh4s2v3dst
 
 Cash stood at [A$21.39m](https://stockanalysis.com/quote/asx/CUV/financials/balance-sheet/) on 30 June 2026. Operations generated A$36.91m in the [year to that date](https://stockanalysis.com/quote/asx/CUV/financials/cash-flow-statement/) . Check customer receipts and working capital movements before treating that inflow as recurring.
 [CUV company profile →](https://asxbiotech.com.au/companies/cuv/)
+
+### Clinical dates · CUV
+
+Calendar snapshot on 23 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+
+Early Q1 2027 · Target · [Further preclinical study of the VLRX-L long-acting liquid peptide formulation](https://announcements.asx.com.au/asxpdf/20260812/pdf/072nt54wvhrhn2.pdf)
+
+Approved 13 Jul 2026 · [Health Canada · Scenesse](https://announcements.asx.com.au/asxpdf/20260713/pdf/071mww2rk44jys.pdf#page=1)
+[Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=CUV) · [Decision history and price moves](https://asxbiotech.com.au/clinical-calendar/?issuer=CUV#decisions)

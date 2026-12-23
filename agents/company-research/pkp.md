@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/pkp/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## PKP · Does beverage production growth release or consume cash?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[PKP PEAK PROCESSING LIMITED](https://asxbiotech.com.au/companies/pkp/) Life sciences [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Compare sales with the amount tied up in stock and customer invoices. Larger production runs can reduce unit costs while increasing the need for working capital.
 

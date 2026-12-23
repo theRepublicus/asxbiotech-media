@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/par/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## PAR · What would a restructuring vote mean for existing shares?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[PAR PARADIGM BIOPHARMACEUTICALS LIMITED](https://asxbiotech.com.au/companies/par/) Life sciences [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Read the conditions on the board proposal and identify the claims that rank ahead of ordinary equity. Approval of a meeting or proposal alone cannot establish what shareholders retain.
 

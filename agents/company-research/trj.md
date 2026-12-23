@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/trj/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## TRJ · How quickly can new components contribute to earnings?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[TRJ Trajan Group Holdings](https://asxbiotech.com.au/companies/trj/) Lab tools [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Follow product launches through customer qualification and repeat production orders. Development revenue and recurring consumable sales can have very different margins.
 

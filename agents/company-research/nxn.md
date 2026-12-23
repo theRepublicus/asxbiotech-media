@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/nxn/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## NXN · What would move StrepSure from preparation to US review?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[NXN NEXSEN LIMITED](https://asxbiotech.com.au/companies/nxn/) Life sciences [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Look for a filing receipt and the exact patient population covered. The intended screening use determines which validation results matter for a regulatory decision.
 
@@ -28,3 +30,10 @@ Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/NXN/
 
 Cash stood at [A$4.49m](https://stockanalysis.com/quote/asx/NXN/financials/balance-sheet/) on 30 June 2026. Operations used A$3.34m in the [year to that date](https://stockanalysis.com/quote/asx/NXN/financials/cash-flow-statement/) . That outflow was 74.4% of closing cash. The comparison excludes subsequent funding and changes in spending.
 [NXN company profile →](https://asxbiotech.com.au/companies/nxn/)
+
+### Clinical dates · NXN
+
+Calendar snapshot on 23 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+
+Early 2027 · Target · [StrepSure US FDA submission](https://announcements.asx.com.au/asxpdf/20261028/pdf/075w529ymrcst6.pdf)
+[Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=NXN)

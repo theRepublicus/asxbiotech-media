@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/imc/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## IMC · What does the next FDA discussion mean for Travelan?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[IMC Immuron](https://asxbiotech.com.au/companies/imc/) Gut health [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Look for agreement on the study population and endpoint required for the proposed indication. Existing over-the-counter sales answer a separate question about consumer demand.
 

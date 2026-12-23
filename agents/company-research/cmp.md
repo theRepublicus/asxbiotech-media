@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/cmp/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## CMP · Which parts of Somfit can support US sales?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[CMP Compumedics](https://asxbiotech.com.au/companies/cmp/) Sleep and neurology [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Check the exact indication and device version covered by each clearance. A new submission can expand the potential use of Somfit without changing what clinicians may order today.
 
@@ -28,3 +30,14 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250930/pdf/06pxllvf06y8
 
 Cash stood at [A$6.15m](https://stockanalysis.com/quote/asx/CMP/financials/balance-sheet/) on 30 June 2026. Operations generated A$6.64m in the [year to that date](https://stockanalysis.com/quote/asx/CMP/financials/cash-flow-statement/) . Check customer receipts and working capital movements before treating that inflow as recurring.
 [CMP company profile →](https://asxbiotech.com.au/companies/cmp/)
+
+### Clinical dates · CMP
+
+Calendar snapshot on 23 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+
+December 2026 quarter · Target · [FDA 510(k) submission for a Somfit respiratory-effort channel and central apnoea](https://announcements.asx.com.au/asxpdf/20261111/pdf/076glbfpnrk274.pdf)
+
+Cleared 4 Sep 2025 · [US FDA · Somfit D](https://announcements.asx.com.au/asxpdf/20250904/pdf/06nt6lpxhr5zbr.pdf#page=1)
+
+Cleared 5 Mar 2025 · [US FDA · Falcon HST](https://announcements.asx.com.au/asxpdf/20250305/pdf/06g8g80mxzrjz6.pdf#page=1)
+[Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=CMP) · [Decision history and price moves](https://asxbiotech.com.au/clinical-calendar/?issuer=CMP#decisions)

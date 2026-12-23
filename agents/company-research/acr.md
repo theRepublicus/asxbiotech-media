@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/acr/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## ACR · What remains before the testosterone spray enters Phase 3?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[ACR ACRUX LIMITED](https://asxbiotech.com.au/companies/acr/) Life sciences [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Look for a final study design and a funded start date for Female Testosterone MDTS. A development plan gives less information about the cost still to come than a confirmed trial size and duration.
 

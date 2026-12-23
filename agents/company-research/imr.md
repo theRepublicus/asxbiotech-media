@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/imr/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## IMR · What remains after the final VISABL-AFL submission module?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[IMR Imricor Medical Systems](https://asxbiotech.com.au/companies/imr/) Cardiology [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Track whether the regulator accepts the filing for review and requests further evidence. A complete submission and a decision allowing commercial use occur at different stages.
 
@@ -28,3 +30,16 @@ Between [2024](https://announcements.asx.com.au/asxpdf/20250227/pdf/06g0cmz7329v
 
 Cash stood at [US$19.50m](https://stockanalysis.com/quote/asx/IMR/financials/balance-sheet/) on 31 December 2025. Operations used US$19.08m in the [year to that date](https://stockanalysis.com/quote/asx/IMR/financials/cash-flow-statement/) . That outflow was 97.8% of closing cash. The comparison excludes subsequent funding and changes in spending.
 [IMR company profile →](https://asxbiotech.com.au/companies/imr/)
+
+### Clinical dates · IMR
+
+Calendar snapshot on 23 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+
+Q1 2027 · Target · [VISABL-AFL final PMA module submission](https://announcements.asx.com.au/asxpdf/20261215/pdf/077vgs0fbrp55b.pdf)
+
+Cleared 2 Jul 2026 · [US FDA · NorthStar and Vision-MR Diagnostic Catheter](https://announcements.asx.com.au/asxpdf/20260702/pdf/0718n0vnhfsdqt.pdf#page=1)
+
+Cleared 29 Jan 2026 · [US FDA · NorthStar](https://announcements.asx.com.au/asxpdf/20260129/pdf/06vpb90w51vccl.pdf#page=1)
+
+Cleared 12 Jan 2026 · [US FDA · Vision-MR Diagnostic Catheter](https://announcements.asx.com.au/asxpdf/20260112/pdf/06v584zhzbcc1r.pdf#page=1)
+[Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=IMR) · [Decision history and price moves](https://asxbiotech.com.au/clinical-calendar/?issuer=IMR#decisions)

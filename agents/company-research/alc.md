@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/alc/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## Alcidion Group (ASX:ALC) · How much of Miya Flow is live in hospitals?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[ALC Alcidion Group](https://asxbiotech.com.au/companies/alc/) Health IT [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Count hospitals using the system in daily care and compare that number with contracted sites. A gap can push recurring service revenue into later periods even after an agreement is signed.
 

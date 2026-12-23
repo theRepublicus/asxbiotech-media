@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/ila/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## ILA · What would the Marburg survival data establish?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[ILA Island Pharmaceuticals](https://asxbiotech.com.au/companies/ila/) Infectious disease [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Check the study model, comparison group and observation period for Galidesivir. Survival evidence from a non-human study cannot directly establish a treatment effect in patients.
 
@@ -28,3 +30,14 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250829/pdf/06nk2wrb2yxq
 
 Cash stood at A$7.83m on 30 September 2026. Operations used A$4.93m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261026/pdf/075rzjszykc9dk.pdf) . That outflow was 62.9% of closing cash. The comparison excludes subsequent funding and changes in spending.
 [ILA company profile →](https://asxbiotech.com.au/companies/ila/)
+
+### Clinical dates · ILA
+
+Calendar snapshot on 23 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+
+Mid Jan 2027 · Target · [Topline survival results from the USAMRIID Marburg dose optimisation study](https://announcements.asx.com.au/asxpdf/20261117/pdf/076pbftw1zccq1.pdf)
+
+Mid Feb to end Mar 2027 · Target · [Texas Biomed 12 animal time-of-treatment study dosing begins](https://announcements.asx.com.au/asxpdf/20261117/pdf/076pbftw1zccq1.pdf)
+
+Q4 CY26 to Q2 CY27 · Target · [Prospective human clinical, safety and virological data from the Uganda MEURI framework](https://announcements.asx.com.au/asxpdf/20261117/pdf/076pbftw1zccq1.pdf)
+[Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=ILA)

@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/avr/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## AVR · What changes when the Medtronic standstill ends?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[AVR Anteris Technologies](https://asxbiotech.com.au/companies/avr/) Cardiology [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Expiry may change what a counterparty is permitted to do. Evidence of a transaction would require a separate disclosure, while the DurAVR clinical evidence remains a distinct issue.
 

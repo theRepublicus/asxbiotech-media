@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/rce/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## RCE · What does a monitoring committee review mean for R327G?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[RCE Recce Pharmaceuticals](https://asxbiotech.com.au/companies/rce/) Infectious disease [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Check whether the committee recommends continuing, modifying or stopping the study. A recommendation to continue does not by itself establish that the gel is effective.
 
@@ -28,3 +30,10 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250829/pdf/06nmh8rn1qq1
 
 Cash stood at A$1.04m on 30 September 2026. Operations used A$3.83m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261030/pdf/0761bp8xktr6mh.pdf) . That outflow was 368.3% of closing cash. The comparison excludes subsequent funding and changes in spending.
 [RCE company profile →](https://asxbiotech.com.au/companies/rce/)
+
+### Clinical dates · RCE
+
+Calendar snapshot on 23 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+
+Later in December 2026 · Target · [Independent DMC unblinds 75 patients and gives its recommendation](https://announcements.asx.com.au/asxpdf/20261203/pdf/077f5xn0lxvzsv.pdf)
+[Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=RCE)

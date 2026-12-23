@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/myx/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## MYX · How could the convertible notes affect existing shareholders?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[MYX Mayne Pharma](https://asxbiotech.com.au/companies/myx/) Women's health [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Compare the cash required at maturity with the shares that would be issued under the conversion terms. The two outcomes have different implications for liquidity and ownership.
 

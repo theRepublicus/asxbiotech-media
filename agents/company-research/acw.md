@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/acw/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## ACW · What can the Xanamem extension actually show?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[ACW Actinogen Medical](https://asxbiotech.com.au/companies/acw/) Neurology [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 An open-label extension can show how long participants stay on treatment and what adverse events emerge. Without a concurrent control group it cannot settle whether Xanamem changes the course of Alzheimer’s disease.
 
@@ -28,3 +30,12 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250825/pdf/06n9mr8ms862
 
 Cash stood at A$15.87m on 30 September 2026. Operations used A$6.21m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261019/pdf/075h0zdl7ff222.pdf) . That outflow was 39.1% of closing cash. The comparison excludes subsequent funding and changes in spending.
 [ACW company profile →](https://asxbiotech.com.au/companies/acw/)
+
+### Clinical dates · ACW
+
+Calendar snapshot on 23 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+
+Q1 CY2027 · Target · [Open-label extension data at about 100 participants with 24 weeks of treatment](https://announcements.asx.com.au/asxpdf/20261119/pdf/076s82q9dnvg97.pdf)
+
+Q1 CY2027 · Target · [Series of biopharma partner meetings sharing XanaMIA data](https://announcements.asx.com.au/asxpdf/20261130/pdf/0777bf7q4r1vxz.pdf)
+[Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=ACW)

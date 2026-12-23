@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/enp/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## ENP · What would establish a start date for the UCSF study?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[ENP ENTROPY NEURODYNAMICS LIMITED](https://asxbiotech.com.au/companies/enp/) Life sciences [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Look for confirmation of funding, study approval and first enrolment for TRP-8803. A proposed study leaves the timing of both expenditure and results uncertain.
 

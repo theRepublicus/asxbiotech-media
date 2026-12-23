@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/cyp/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## CYP · What would a Cymerus deal leave with shareholders?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[CYP CYNATA THERAPEUTICS LIMITED](https://asxbiotech.com.au/companies/cyp/) Life sciences [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Look for the upfront payment, obligations retained and rights transferred. A strategic review can lead to several outcomes, each with different implications for ongoing research costs.
 

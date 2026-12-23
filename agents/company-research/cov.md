@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/cov/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## COV · What needs to happen before the ovarian test can launch?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[COV CLEO DIAGNOSTICS LTD](https://asxbiotech.com.au/companies/cov/) Life sciences [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Read the validation results against the intended patient population and then check the submission status. Performance in a selected group may differ from performance in routine referrals.
 

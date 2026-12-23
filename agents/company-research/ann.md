@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/ann/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## ANN · Can industrial sales translate into better earnings?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[ANN Ansell](https://asxbiotech.com.au/companies/ann/) Protective wear [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Read the industrial segment’s sales growth alongside its margin. A larger contribution from lower-margin products could lift reported revenue while leaving less profit per dollar of sales.
 

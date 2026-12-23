@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/sector/clinical-guidance-changes-2026/
 
-[News & analysis](https://asxbiotech.com.au/news/) / Sector analysis
-
 ## Which ASX biotech trial targets changed in 2026?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 19 December 2026
+[Sector analysis](https://asxbiotech.com.au/news/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 19 December 2026
 
 Data through 18 December 2026
+
+### Key takeaways
 
 We compared 6 clinical milestones at four ASX companies. Cambium Bio pushed back two targets for the same trial. Two targets held, one window widened and one trial stopped.
 

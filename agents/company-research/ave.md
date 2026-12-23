@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/ave/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## AVE · Are new insomnia study sites bringing in patients?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[AVE AVECHO BIOTECHNOLOGY LIMITED](https://asxbiotech.com.au/companies/ave/) Life sciences [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Compare the enrolment added each month with the number of active sites. A higher site count with flat recruitment would point to a slower path to the final study visit.
 

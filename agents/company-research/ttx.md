@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/ttx/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## TTX · What would TegenEOS clearance mean for distribution?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[TTX Tetratherix](https://asxbiotech.com.au/companies/ttx/) Biomaterials [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Check the indications covered and any minimum purchases in the distribution agreement. A regulatory decision can open the market before a sales channel is ready to deliver orders.
 
@@ -28,3 +30,14 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20260820/pdf/072z9l1c9h02
 
 Cash stood at A$26.35m on 30 September 2026. Operations used A$4.10m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760dxng1x276f.pdf) . That outflow was 15.6% of closing cash. The comparison excludes subsequent funding and changes in spending.
 [TTX company profile →](https://asxbiotech.com.au/companies/ttx/)
+
+### Clinical dates · TTX
+
+Calendar snapshot on 23 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+
+FY27 · Target · [FDA clearance for TegenEOS and selection of a long-term strategic partner](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760dxng1x276f.pdf)
+
+FY27; no clinical date · Target · [Interim technical reporting with Alcon and FDA pre-submission](https://announcements.asx.com.au/asxpdf/20260916/pdf/0744j2cgswll32.pdf)
+
+FY27 priority · Target · [US market seeding via Henry Schein and expansion into further jurisdictions after FDA…](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760dxng1x276f.pdf)
+[Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=TTX)

@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/imm/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## IMM · Which Immutep program does the next clinical update concern?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[IMM Immutep](https://asxbiotech.com.au/companies/imm/) Oncology [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Separate IMP761 development plans from efti results. A decision to advance one molecule does not change the evidence for the other, even when the updates appear in the same announcement.
 
@@ -28,3 +30,10 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250829/pdf/06nkmgnt0r26
 
 Cash stood at A$48.41m on 30 September 2026. Operations used A$19.13m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261029/pdf/075xwdtf11m6km.pdf) . That outflow was 39.5% of closing cash. The comparison excludes subsequent funding and changes in spending.
 Historical cash figures. Check more recent filings before assessing current liquidity. [IMM company profile →](https://asxbiotech.com.au/companies/imm/)
+
+### Clinical dates · IMM
+
+Calendar snapshot on 23 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+
+H2 CY2027 · Target · [Possible IMP761 Phase II start (for example in rheumatoid arthritis)](https://announcements.asx.com.au/asxpdf/20261127/pdf/0774n44jlqsxpk.pdf)
+[Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=IMM)

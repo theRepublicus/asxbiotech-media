@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/occ/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## OCC · Which US opportunities could add to Remplir sales?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[OCC Orthocell](https://asxbiotech.com.au/companies/occ/) Tissue repair [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Keep SmrtWrap regulatory discussions separate from nerve wrap orders. The tendon product has its own pathway, while repeat Remplir purchases can already be tracked through commercial updates.
 
@@ -28,3 +30,18 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250829/pdf/06nl5f83n7sf
 
 Cash stood at A$5.23m on 30 September 2026. Operations used A$4.47m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261022/pdf/075mjtqvjyzwlt.pdf) . That outflow was 85.5% of closing cash. The comparison excludes subsequent funding and changes in spending.
 [OCC company profile →](https://asxbiotech.com.au/companies/occ/)
+
+### Clinical dates · OCC
+
+Calendar snapshot on 23 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+
+FY27; US regulatory study starts 1H CY27 · Target · [SmrtWrap tendon repair US pre-submission with FDA](https://announcements.asx.com.au/asxpdf/20261106/pdf/0769l3kbr8b75z.pdf)
+
+1H CY27 · Target · [SmrtWrap US regulatory study starts](https://announcements.asx.com.au/asxpdf/20261106/pdf/0769l3kbr8b75z.pdf)
+
+Cleared 3 Nov 2026 · [US FDA · PearlBone](https://announcements.asx.com.au/asxpdf/20261103/pdf/0765hhbx8482xg.pdf#page=1)
+
+Approved 12 May 2025 · [Hong Kong Department of Health · Remplir](https://announcements.asx.com.au/asxpdf/20250512/pdf/06jmtbb67qj0c8.pdf#page=1)
+
+Approved 30 Apr 2025 · [Health Canada · Remplir](https://announcements.asx.com.au/asxpdf/20250430/pdf/06j6g90ymwx998.pdf#page=1)
+[Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=OCC) · [Decision history and price moves](https://asxbiotech.com.au/clinical-calendar/?issuer=OCC#decisions)

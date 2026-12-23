@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/zld/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## ZLD · What does the director loan cover before the next HOPE 1 decision?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[ZLD Zelira Therapeutics](https://asxbiotech.com.au/companies/zld/) Cannabinoids [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Check repayment terms and the cash required for development work. A short-term funding commitment can bridge an immediate payment without covering the next stage of the program.
 

@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/1ai/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## 1AI · How useful are GapWatch shortage forecasts?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[1AI ALGORAE PHARMACEUTICALS LIMITED](https://asxbiotech.com.au/companies/1ai/) Life sciences [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Compare a dated prediction with the shortage that followed. The lead time available to buyers and the frequency of false alarms tell more about the product than the number of forecasts published.
 

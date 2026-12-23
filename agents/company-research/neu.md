@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/neu/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## Neuren Pharmaceuticals (ASX:NEU) · How much of Neuren’s income is repeatable?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[NEU Neuren Pharmaceuticals](https://asxbiotech.com.au/companies/neu/) Neurology [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Separate recurring DAYBUE royalties from any milestone receipts in the partner accounts. An NNZ-2591 filing would advance a separate program without changing the royalty base for DAYBUE.
 
@@ -44,3 +46,14 @@ Between [2024](https://announcements.asx.com.au/asxpdf/20260227/pdf/06wvx8ph5z3c
 
 Cash stood at [A$4.23m](https://stockanalysis.com/quote/asx/NEU/financials/balance-sheet/) on 31 December 2025. Operations generated A$125.42m in the [year to that date](https://stockanalysis.com/quote/asx/NEU/financials/cash-flow-statement/) . Check customer receipts and working capital movements before treating that inflow as recurring.
 [NEU company profile →](https://asxbiotech.com.au/companies/neu/)
+
+### Clinical dates · NEU
+
+Calendar snapshot on 23 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+
+H1 2027 · Target · [NNZ-2591 IND submission for HIE](https://announcements.asx.com.au/asxpdf/20261102/pdf/0764bcy8pfdtwm.pdf)
+
+Approved 25 Aug 2026 · [European Commission · Daybu](https://announcements.asx.com.au/asxpdf/20260825/pdf/073575080d0hmp.pdf#page=1)
+
+Approved 15 Dec 2025 · [US FDA · Daybue Stix](https://announcements.asx.com.au/asxpdf/20251215/pdf/06tbdgbfyrmk4b.pdf#page=1)
+[Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=NEU) · [Decision history and price moves](https://asxbiotech.com.au/clinical-calendar/?issuer=NEU#decisions)

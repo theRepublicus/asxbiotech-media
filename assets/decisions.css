@@ -1,0 +1,54 @@
+.calendar-nav,.decision-tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:14px 0}
+.calendar-nav a{padding:10px 15px;border-radius:24px;color:var(--ink2);font-size:15px;font-weight:650;background:var(--soft)}
+.calendar-nav a[aria-current=true]{background:var(--ink);color:white}
+#upcoming,#decisions{scroll-margin-top:165px}
+.decision-history{margin:26px auto 60px}
+.decision-history p{max-width:78ch;line-height:1.55;color:var(--ink2)}
+.decision-history summary{cursor:pointer;font-weight:600;color:var(--acc)}
+.decision-tools input,.decision-tools select{background:white;border:1px solid var(--line2);color:var(--ink);border-radius:8px;font:inherit;padding:10px;max-width:100%}
+.decision-tools input{flex:1 1 245px}
+.decision-tools output{color:var(--mut);font-size:14px}
+.decision-history table{width:100%;text-align:left;border-collapse:collapse;line-height:1.4}
+.decision-history th,.decision-history td{padding:16px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+.decision-history th{background:var(--soft);font-size:14px;white-space:nowrap}
+.decision-history small{display:block;font-size:14px;color:var(--ink2);margin-top:5px}
+.decision-history td:last-child{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.decision-history th:last-child{text-align:right}
+.decision-history td:first-child{white-space:nowrap}
+.decision-history td:last-child a{text-decoration:underline;text-decoration-color:var(--line2)}
+.decision-badge{display:inline-block;border-radius:18px;padding:4px 10px;font:650 14px/1.35 var(--font)}
+.decision-badge.approved{background:#def5ec;color:#066346}
+.decision-badge.rejected{background:#ffe7e8;color:#a21a31}
+.decision-badge.cleared{background:#e7efff;color:#204ca0}
+.decision-history .rise{color:#066346}
+.decision-history .fall{color:#b11a33}
+.clinical-dates{padding:18px 0;border-top:2px solid var(--ink);margin-top:30px}
+.clinical-dates h2{margin:0 0 8px}
+.clinical-dates small{color:var(--mut)}
+.clinical-dates li{margin-block:12px;line-height:1.5}
+.clinical-dates a{color:#174bb6;text-decoration:underline}
+.decision-tools[hidden],.decision-history[hidden],.decision-history tr[hidden],#upcoming[hidden]{display:none}
+@media(max-width:760px){
+ .calendar-nav{gap:6px;margin:10px 0}
+ .calendar-nav a{font-size:13px;padding:10px}
+ .decision-history table,.decision-history tbody{display:block}
+ .decision-history thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+ .decision-history tr{display:grid;grid-template-columns:1fr auto;gap:12px;padding:18px 0;border-top:1px solid var(--line2)}
+ .decision-history td{padding:0;border:none;overflow-wrap:anywhere}
+ .decision-history td:nth-child(2){text-align:right}
+ .decision-history td:nth-child(3),.decision-history td:last-child{grid-column:1/-1;text-align:left}
+ .decision-history td:last-child:before{content:"Day move · ";font-size:14px}
+}
+#decisions small,.reading .clinical-dates small{font:400 14px/1.48 var(--font);text-transform:none;letter-spacing:normal}
+main #decisions{padding-top:17px}
+#decisions h2{font:700 clamp(22px,3vw,30px)/1.22 var(--serif);margin:0 0 14px}
+#decisions td:nth-child(2){min-width:110px}
+#decisions td:first-child small{font-variant-numeric:tabular-nums}
+#decisions td:last-child b{font-size:17px}
+@media(max-width:740px){
+ #upcoming .calendar-info summary,#upcoming .quarterView summary{padding:6px 0;font-size:14px}
+ #upcoming .calendar-info,#upcoming .quarterView,#upcoming summary{margin:0}
+ #upcoming .calendar-info{display:inline-block}
+ #upcoming .rw-controls{margin:8px 0}
+ #decisions td:first-child{white-space:normal}
+}

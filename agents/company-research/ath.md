@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/ath/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## ATH · When does ATH434 Phase 3 spending become committed?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[ATH Alterity Therapeutics](https://asxbiotech.com.au/companies/ath/) Neurology [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Distinguish study preparation from signed site commitments and first enrolment. The latter two give a clearer indication of when the cost of a larger trial may reach the cash flow statement.
 
@@ -30,3 +32,10 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250829/pdf/06nkqgcm0scf
 
 Cash stood at A$41.31m on 30 September 2026. Operations used A$1.34m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261030/pdf/07618qz0t18b2g.pdf) . Compared with [30 June 2026](https://announcements.asx.com.au/asxpdf/20260730/pdf/0726y1tbbt96pf.pdf) , cash rose by A$3.99m. That left A$5.33m more cash than operating flows alone explain. Check investing, financing and exchange movements in the cash flow statement.
 [ATH company profile →](https://asxbiotech.com.au/companies/ath/)
+
+### Clinical dates · ATH
+
+Calendar snapshot on 23 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+
+By the end of 2026 · Target · [Start-up work on the approval-enabling Phase 3](https://announcements.asx.com.au/asxpdf/20261120/pdf/076vb0q8tbx3q1.pdf)
+[Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=ATH)

@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/trp/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## TRP · Which US pathway applies to the next wound care update?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[TRP TISSUE REPAIR LTD](https://asxbiotech.com.au/companies/trp/) Life sciences [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Check the product and indication named in the 510(k) filing against the Phase 3 program. Progress on a device submission does not automatically resolve the clinical study requirements.
 

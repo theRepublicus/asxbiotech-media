@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/ivg/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## IVG · What would turn the Curtin research into a commercial asset?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[IVG INVERT GRAPHITE LIMITED](https://asxbiotech.com.au/companies/ivg/) Life sciences [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Look for ownership of the results, repeatable material specifications and customer qualification. The scheduled end of the research agreement alone does not establish demand for RapidGraphite.
 

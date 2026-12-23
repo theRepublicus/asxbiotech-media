@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/eiq/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## EIQ · Will EchoSolv change care after a positive scan?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[EIQ Echo IQ](https://asxbiotech.com.au/companies/eiq/) Cardiology [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Look for the share of flagged patients who receive a confirmatory assessment or a treatment referral. Detection accuracy alone cannot show whether a health system acts on the result.
 
@@ -30,3 +32,14 @@ Cash stood at A$107.78m on 30 September 2026. Operations used A$5.88m in the [qu
 
 Echo IQ used A$2.73m in operations in the quarter ended 30 June 2026 and A$5.88m in the quarter ended 30 September 2026. [Compare the change in operating cash outflows with 33 other companies](https://asxbiotech.com.au/sector/quarterly-cash-flows/) reporting both quarters.
 [EIQ company profile →](https://asxbiotech.com.au/companies/eiq/)
+
+### Clinical dates · EIQ
+
+Calendar snapshot on 23 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+
+2027 · Target · [US health outcomes study commences](https://announcements.asx.com.au/asxpdf/20261117/pdf/076pm3hfd64dgd.pdf)
+
+Rejected 19 Nov 2026 · [FDA · EchoSolv HF](https://announcements.asx.com.au/asxpdf/20261119/pdf/076t59sgfhknm0.pdf#page=1)
+
+Rejected 8 Sep 2026 · [FDA · EchoSolv HF](https://announcements.asx.com.au/asxpdf/20260908/pdf/073w1vm96np9kz.pdf#page=1)
+[Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=EIQ) · [Decision history and price moves](https://asxbiotech.com.au/clinical-calendar/?issuer=EIQ#decisions)

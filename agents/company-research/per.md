@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/per/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## PER · What can the Stanford study tell us about HMBD-002 ?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[PER PERCHERON THERAPEUTICS LIMITED](https://asxbiotech.com.au/companies/per/) Life sciences [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Check how many participants receive both treatments and how side effects are attributed. Recruitment into a combination study alone cannot isolate the contribution of HMBD-002.
 
@@ -28,3 +30,10 @@ Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/PER/
 
 Cash stood at A$4.88m on 30 September 2026. Operations used A$572,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261020/pdf/075jqjk0ywhgws.pdf) . That outflow was 11.7% of closing cash. The comparison excludes subsequent funding and changes in spending.
 Historical cash figures. Check more recent filings before assessing current liquidity. [PER company profile →](https://asxbiotech.com.au/companies/per/)
+
+### Clinical dates · PER
+
+Calendar snapshot on 23 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+
+Q1 2027 · Target · [Stanford Phase 1 recruitment start](https://announcements.asx.com.au/asxpdf/20261217/pdf/077y7fqc26l486.pdf)
+[Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=PER)

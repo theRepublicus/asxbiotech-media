@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/td1/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## TD1 · Will another REPlenish intake generate repeat business?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[TD1 TALi Digital](https://asxbiotech.com.au/companies/td1/) Education software [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Compare the size of each educator group with renewals and paid participation. A second intake may reflect new customer acquisition even if previous users have yet to return.
 

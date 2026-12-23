@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/cyc/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## CYC · How many US Technegas sites generate repeat orders?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[CYC Cyclopharm](https://asxbiotech.com.au/companies/cyc/) Lung imaging [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Separate installations from sites placing recurring orders. The gap measures how much of the installed base still needs to move into routine clinical use.
 
@@ -28,3 +30,14 @@ Between [FY24](https://announcements.asx.com.au/asxpdf/20260327/pdf/06xws3prftry
 
 Cash stood at [A$6.63m](https://stockanalysis.com/quote/asx/CYC/financials/balance-sheet/) on 31 December 2025. Operations used A$17.33m in the [year to that date](https://stockanalysis.com/quote/asx/CYC/financials/cash-flow-statement/) . That outflow was 261.5% of closing cash. The comparison excludes subsequent funding and changes in spending.
 [CYC company profile →](https://asxbiotech.com.au/companies/cyc/)
+
+### Clinical dates · CYC
+
+Calendar snapshot on 23 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+
+Approved 22 Dec 2025 · [Colombia · Technegas](https://announcements.asx.com.au/asxpdf/20251222/pdf/06tm5fvmpf0nc5.pdf#page=1)
+
+Approved 2 Oct 2023 · [FDA · Technegas](https://announcements.asx.com.au/asxpdf/20231002/pdf/05vklm75tlzfm4.pdf#page=1)
+
+Rejected 28 Jun 2021 · [FDA · Technegas](https://announcements.asx.com.au/asxpdf/20210628/pdf/44xqs3zph9gtrq.pdf#page=1)
+[Decision history and price moves](https://asxbiotech.com.au/clinical-calendar/?issuer=CYC#decisions)

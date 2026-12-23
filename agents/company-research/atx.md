@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/atx/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## ATX · How should investors read the next Narmafotinib combination update?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[ATX Amplia Therapeutics](https://asxbiotech.com.au/companies/atx/) Oncology [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Check which partner drug and patient group the update covers. Results with one combination cannot establish what Narmafotinib contributes in another without a suitable comparison.
 
@@ -28,3 +30,12 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250530/pdf/06k8qjbkfl11
 
 Cash stood at A$20.77m on 30 September 2026. Operations used A$3.09m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261028/pdf/075w6htjhyc82y.pdf) . That outflow was 14.9% of closing cash. The comparison excludes subsequent funding and changes in spending.
 [ATX company profile →](https://asxbiotech.com.au/companies/atx/)
+
+### Clinical dates · ATX
+
+Calendar snapshot on 23 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+
+Late 2026 · Target · [First patient dosed in the Lilly olomorasib lung trial](https://announcements.asx.com.au/asxpdf/20261127/pdf/0774ss8jx9r2pm.pdf)
+
+Q4 2026 · Target · [Ethics submission for the Lilly olomorasib lung trial](https://announcements.asx.com.au/asxpdf/20261013/pdf/0757lrqbs1p32f.pdf)
+[Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=ATX)

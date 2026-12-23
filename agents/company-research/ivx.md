@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/ivx/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## IVX · What can the next INV386 results say about wet AMD?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[IVX INVION LIMITED](https://asxbiotech.com.au/companies/ivx/) Life sciences [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Check the model and comparator behind any reported change in eye disease measures. Preclinical results can inform further development without establishing a benefit for patients.
 

@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/vfy/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## VFY · When can the Guardion system begin generating service income?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[VFY Vitrafy Life Sciences](https://asxbiotech.com.au/companies/vfy/) Cryopreservation [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Separate the device listing from installed freezers and paying LifeChain users. Hardware placements and continuing software fees should be measured independently.
 
@@ -28,3 +30,10 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20260804/pdf/072d7f66vqpz
 
 Cash stood at A$23.17m on 30 September 2026. Operations used A$4.86m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261028/pdf/075w2696vdjbq8.pdf) . That outflow was 21.0% of closing cash. The comparison excludes subsequent funding and changes in spending.
 [VFY company profile →](https://asxbiotech.com.au/companies/vfy/)
+
+### Clinical dates · VFY
+
+Calendar snapshot on 23 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+
+By end of 1H FY27 · Target · [FDA Class II medical device listing for the Guardion](https://announcements.asx.com.au/asxpdf/20261117/pdf/076pj4vsgzgx7p.pdf)
+[Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=VFY)

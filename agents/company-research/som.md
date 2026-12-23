@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/som/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## SOM · Can Connected Care add revenue per oral appliance?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[SOM SomnoMed](https://asxbiotech.com.au/companies/som/) Sleep and respiratory [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Watch for paid enrolments, continued usage and the share of device users who take up the service. Market validation matters most if it translates into sustained use after onboarding.
 

@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/1ad/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## 1AD · What would move EW-001 from manufacturing to the clinic?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[1AD ADALTA LIMITED](https://asxbiotech.com.au/companies/1ad/) Life sciences [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Look for a release decision on the manufactured material and confirmation that a site can enrol patients. A completed manufacturing analysis alone leaves both questions open.
 

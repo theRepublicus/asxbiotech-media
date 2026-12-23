@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/nc6/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## NC6 · What would demonstrate that the Nullarbor pilot can scale?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[NC6 Nanollose](https://asxbiotech.com.au/companies/nc6/) Biomaterials [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Check output quality, yield and operating time after equipment installation. Delivery of the equipment alone cannot establish the cost of producing fibre at commercial volumes.
 

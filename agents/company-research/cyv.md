@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/cyv/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## CYV · What evidence would justify further spending on CYV-101 ?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[CYV CERYVYN THERAPEUTICS LIMITED](https://asxbiotech.com.au/companies/cyv/) Life sciences [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Check the scientific decision against the criteria set before the work began. A decision to continue research does not establish benefit in people with LAM.
 

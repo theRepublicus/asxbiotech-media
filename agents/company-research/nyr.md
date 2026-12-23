@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/nyr/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## NYR · How does a US filing affect the Xolatryp timetable?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[NYR Nyrada](https://asxbiotech.com.au/companies/nyr/) Cardiology [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Separate submission of the IND from permission to proceed and the first US participant. Each step provides different evidence about when PROTECT-MI might generate additional results.
 
@@ -28,3 +30,12 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250822/pdf/06n64cnm8fmy
 
 Cash stood at A$13.72m on 30 September 2026. Operations used A$1.22m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261019/pdf/075gw9hvywcy92.pdf) . That outflow was 8.9% of closing cash. The comparison excludes subsequent funding and changes in spending.
 [NYR company profile →](https://asxbiotech.com.au/companies/nyr/)
+
+### Clinical dates · NYR
+
+Calendar snapshot on 23 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+
+H1 2027 · Target · [Xolatryp US IND submission](https://announcements.asx.com.au/asxpdf/20261013/pdf/0757kll019sh77.pdf)
+
+H2 2027 · Target · [PROTECT-MI preliminary results](https://announcements.asx.com.au/asxpdf/20261130/pdf/0777kv39g678j5.pdf)
+[Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=NYR)

@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/sector/clinical-outlook/
 
-[News & analysis](https://asxbiotech.com.au/news/) / Sector analysis
-
 ## Which ASX companies have multiple clinical milestones ahead?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[Sector analysis](https://asxbiotech.com.au/news/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 45 of 118 covered issuers have a dated clinical or regulatory milestone. Together they account for 90 entries. The five issuers with the most entries account for 28% of the calendar.
 

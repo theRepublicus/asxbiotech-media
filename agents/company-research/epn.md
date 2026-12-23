@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/epn/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## EPN · Can new dosage forms raise factory utilisation?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[EPN EPSILON HEALTHCARE LIMITED](https://asxbiotech.com.au/companies/epn/) Life sciences [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Look for commercial production orders after qualification of each new dosage form. Capacity expansion raises the sales ceiling, but repeat batches determine how much of that capacity earns revenue.
 

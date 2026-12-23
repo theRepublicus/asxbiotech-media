@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/agn/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## AGN · What would resolve the US hold on Xaranetide?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[AGN ARGENICA THERAPEUTICS LIMITED](https://asxbiotech.com.au/companies/agn/) Life sciences [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 A request for an FDA meeting establishes a route to discuss the hold. Look for the agency’s written requirements and subsequent confirmation that recruitment may resume.
 

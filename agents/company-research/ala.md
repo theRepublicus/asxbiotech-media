@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/ala/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## ALA · What does the first ALA-101 dose group establish?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[ALA Arovella Therapeutics](https://asxbiotech.com.au/companies/ala/) Cell therapy [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Look for the safety review and the decision on dose escalation alongside the number of patients observed. An early response in a small group says little about how durable that response will be.
 
@@ -28,3 +30,10 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250822/pdf/06n5v4m6fy33
 
 Cash stood at A$11.60m on 30 September 2026. Operations used A$2.73m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261023/pdf/075nyk65qdk1dd.pdf) . That outflow was 23.5% of closing cash. The comparison excludes subsequent funding and changes in spending.
 [ALA company profile →](https://asxbiotech.com.au/companies/ala/) [Arovella reports pancreatic tumour shrinkage in mice after one dose of armoured ALA-105 →](https://asxbiotech.com.au/news/ala-03181010/)
+
+### Clinical dates · ALA
+
+Calendar snapshot on 23 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+
+By end Q1 2027 · Target · [ALA-101 first dose level completed and second started](https://announcements.asx.com.au/asxpdf/20261023/pdf/075nyk65qdk1dd.pdf)
+[Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=ALA)

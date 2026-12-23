@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/pnv/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## PNV · Could UK registration broaden the NovoSorb business?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[PNV PolyNovo](https://asxbiotech.com.au/companies/pnv/) Wound care [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Track registration and first orders for MTX separately from BTM volumes. Existing BTM sales can obscure whether an additional product is attracting new customers.
 
@@ -28,3 +30,10 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250825/pdf/06n91qdgw564
 
 Cash stood at [A$35.42m](https://stockanalysis.com/quote/asx/PNV/financials/balance-sheet/) on 30 June 2026. Operations generated A$23.11m in the [year to that date](https://stockanalysis.com/quote/asx/PNV/financials/cash-flow-statement/) . Check customer receipts and working capital movements before treating that inflow as recurring.
 [PNV company profile →](https://asxbiotech.com.au/companies/pnv/)
+
+### Clinical dates · PNV
+
+Calendar snapshot on 23 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+
+Cleared 12 May 2025 · [TGA · NovoSorb MTX](https://announcements.asx.com.au/asxpdf/20250512/pdf/06jnc3y4b4slpg.pdf#page=1)
+[Decision history and price moves](https://asxbiotech.com.au/clinical-calendar/?issuer=PNV#decisions)

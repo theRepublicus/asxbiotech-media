@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/ltp/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## LTP · What could change the cost of the SPONTAN Phase 3 program?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[LTP LTR Pharma](https://asxbiotech.com.au/companies/ltp/) Men's health [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Look for the number and duration of studies proposed after FDA feedback. A change in the evidence required for the US pathway could alter funding needs before recruitment starts.
 
@@ -28,3 +30,14 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250829/pdf/06nk7ww17ywl
 
 Cash stood at A$18.17m on 30 September 2026. Operations used A$1.59m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261028/pdf/075w6ky8x0zh6n.pdf) . That outflow was 8.7% of closing cash. The comparison excludes subsequent funding and changes in spending.
 [LTP company profile →](https://asxbiotech.com.au/companies/ltp/)
+
+### Clinical dates · LTP
+
+Calendar snapshot on 23 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+
+Q1 2027, subject to FDA scheduling · Target · [FDA meeting on the SPONTAN Phase III design and 505(b)(2) pathway](https://announcements.asx.com.au/asxpdf/20261211/pdf/077qp2pvqcktjw.pdf)
+
+First half of 2027 · Target · [First data from the OROFLOW pilot study](https://announcements.asx.com.au/asxpdf/20261211/pdf/077qp2pvqcktjw.pdf)
+
+First half of 2027 · Target · [Start of the investigator-led pulmonary arterial hypertension study](https://announcements.asx.com.au/asxpdf/20261211/pdf/077qp2pvqcktjw.pdf)
+[Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=LTP)

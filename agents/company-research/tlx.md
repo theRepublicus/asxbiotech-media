@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/tlx/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## Telix Pharmaceuticals (ASX:TLX) · What still has to happen for the ITM transaction to close?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[TLX Telix Pharmaceuticals](https://asxbiotech.com.au/companies/tlx/) Oncology [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Check the precise ITM-11 regulatory condition and any other outstanding approvals in the transaction documents. A development affecting the deal should be assessed separately from Illuccix sales.
 
@@ -46,3 +48,20 @@ Cash stood at [US$141.87m](https://stockanalysis.com/quote/asx/TLX/financials/ba
 
 The [Telix–ITM deal record](https://asxbiotech.com.au/ma-tracker/#deal-telix-itm-2026) separates the US$1.65 billion upfront price from up to US$700 million in possible later payments. Those payments depend on regulatory and sales milestones. The ITM-11 filing condition concerns whether the deal can close.
 [TLX company profile →](https://asxbiotech.com.au/companies/tlx/)
+
+### Clinical dates · TLX
+
+Calendar snapshot on 23 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+
+January 2027 · Target · [ITM closing conditional on ITM-11 NDA resubmission or satisfactory progress toward it](https://announcements.asx.com.au/asxpdf/20261201/pdf/0779rxwvfwr8c3.pdf)
+
+First half of CY2027 · Target · [Clarity's AMPLIFY and CLARIFY Phase 3 toplines for its copper PSMA scan](https://announcements.asx.com.au/asxpdf/20261112/pdf/076j7l21cb6syq.pdf)
+
+2027 · Target · [TLX090-Tx Part A data](https://announcements.asx.com.au/asxpdf/20261201/pdf/0779s045gb8y62.pdf)
+
+Approved 14 Sep 2026 · [FDA · Pixclara](https://announcements.asx.com.au/asxpdf/20260914/pdf/0741lpl2r01748.pdf#page=1)
+
+Rejected 28 Aug 2025 · [FDA · Zircaix (TLX250-CDx)](https://announcements.asx.com.au/asxpdf/20250828/pdf/06ngsjsvbfnrmr.pdf#page=1)
+
+Rejected 28 Apr 2025 · [FDA · Pixclara (TLX101-CDx)](https://announcements.asx.com.au/asxpdf/20250428/pdf/06j2m7xxkscg0x.pdf#page=1)
+[Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=TLX) · [Decision history and price moves](https://asxbiotech.com.au/clinical-calendar/?issuer=TLX#decisions)

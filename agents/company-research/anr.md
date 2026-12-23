@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/anr/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## ANR · What would make the obesity program ready for the next stage?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[ANR ANATARA LIFESCIENCES LTD](https://asxbiotech.com.au/companies/anr/) Life sciences [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Check whether the demonstration batch meets specification and how long the material remains stable. Manufacturing progress alone gives no evidence of weight loss in patients.
 

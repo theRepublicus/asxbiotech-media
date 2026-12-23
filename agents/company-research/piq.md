@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/piq/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## PIQ · Will the PromarkerEndo launch translate into paid tests?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[PIQ PROTEOMICS INTERNATIONAL LABORATORIES LTD](https://asxbiotech.com.au/companies/piq/) Life sciences [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Look for ordering clinicians, samples processed and the amount collected per test. A launch date establishes availability, while repeat ordering measures adoption.
 

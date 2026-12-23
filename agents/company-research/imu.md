@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/imu/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## IMU · How much follow-up supports the Azer-cel response data?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[IMU IMUGENE LIMITED](https://asxbiotech.com.au/companies/imu/) Life sciences [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Compare the third cohort with earlier cohorts at the same time after treatment. A shorter observation window can make a newly reported response look more durable than the evidence allows.
 

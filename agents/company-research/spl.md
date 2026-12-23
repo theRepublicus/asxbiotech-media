@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/spl/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## SPL · What can early DEP HER2-Lu imaging establish?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[SPL Starpharma Holdings](https://asxbiotech.com.au/companies/spl/) Oncology [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Check where the signal appears and how consistently it is observed. Imaging can inform distribution of the compound, while tumour response and durability require separate evidence.
 
@@ -28,3 +30,12 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250826/pdf/06nc10jqnws8
 
 Cash stood at A$34.37m on 30 September 2026. Operations used A$5.90m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261022/pdf/075mv851xvnbjm.pdf) . Compared with [30 June 2026](https://announcements.asx.com.au/asxpdf/20260715/pdf/071qkl236hfz6b.pdf) , cash rose by A$23.36m. That left A$29.26m more cash than operating flows alone explain. Check investing, financing and exchange movements in the cash flow statement.
 [SPL company profile →](https://asxbiotech.com.au/companies/spl/)
+
+### Clinical dates · SPL
+
+Calendar snapshot on 23 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+
+H1 2027 · Target · [DEP HER2-Lu initial imaging data](https://announcements.asx.com.au/asxpdf/20261217/pdf/077yh2bw67s820.pdf)
+
+By end 2027 · Target · [DEP HER2-Lu topline data](https://announcements.asx.com.au/asxpdf/20261217/pdf/077yh2bw67s820.pdf)
+[Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=SPL)

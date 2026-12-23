@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/hls/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## HLS · What will the pathology business retain from an Agilex sale?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[HLS Healius](https://asxbiotech.com.au/companies/hls/) Pathology [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Start with proceeds actually received and deduct any debt repayment and transaction costs. Future earnings comparisons also need to exclude the contribution of the business sold.
 

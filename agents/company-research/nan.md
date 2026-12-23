@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/nan/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## NAN · How much can CORIS add to the trophon business?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[NAN Nanosonics](https://asxbiotech.com.au/companies/nan/) Infection prevention [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Track initial CORIS placements separately from repeat consumable orders. The existing trophon base can mask the pace at which a new product builds a recurring revenue stream.
 
@@ -28,3 +30,14 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20260825/pdf/07352fnd9n2p
 
 Cash stood at [A$155.22m](https://stockanalysis.com/quote/asx/NAN/financials/balance-sheet/) on 30 June 2026. Operations generated A$22.55m in the [year to that date](https://stockanalysis.com/quote/asx/NAN/financials/cash-flow-statement/) . Check customer receipts and working capital movements before treating that inflow as recurring.
 [NAN company profile →](https://asxbiotech.com.au/companies/nan/)
+
+### Clinical dates · NAN
+
+Calendar snapshot on 23 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+
+Cleared 11 Nov 2026 · [US FDA · CORIS](https://announcements.asx.com.au/asxpdf/20261111/pdf/076gsr0tylbm8h.pdf#page=1)
+
+Cleared 9 Mar 2026 · [US FDA · CORIS](https://announcements.asx.com.au/asxpdf/20260309/pdf/06x66qtp13vkt2.pdf#page=1)
+
+Cleared 11 Dec 2025 · [TGA / EU / UK · CORIS](https://announcements.asx.com.au/asxpdf/20251211/pdf/06t6fz98gy109s.pdf#page=1)
+[Decision history and price moves](https://asxbiotech.com.au/clinical-calendar/?issuer=NAN#decisions)

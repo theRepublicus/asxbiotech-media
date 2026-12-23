@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/id1/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## ID1 · What makes a Windrose validation sample useful?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[ID1 Identifai Genetics](https://asxbiotech.com.au/companies/id1/) Diagnostics [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Check the mix of affected and unaffected samples and how many produce an interpretable result. For rare inherited conditions, total sample count can conceal a small number of confirmed cases.
 
@@ -28,3 +30,12 @@ Between [FY24](https://announcements.asx.com.au/asxpdf/20261009/pdf/0754kvtnl0l8
 
 Cash stood at [US$669,000](https://stockanalysis.com/quote/asx/ID1/financials/balance-sheet/) on 31 December 2025. Operations used US$2.21m in the [year to that date](https://stockanalysis.com/quote/asx/ID1/financials/cash-flow-statement/) . That outflow was 330.2% of closing cash. The comparison excludes subsequent funding and changes in spending.
 [ID1 company profile →](https://asxbiotech.com.au/companies/id1/)
+
+### Clinical dates · ID1
+
+Calendar snapshot on 23 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+
+Q3 to Q4 2027 · Target · [Sample collection for the US clinical validation study](https://announcements.asx.com.au/asxpdf/20261009/pdf/0754kdq8v160wg.pdf)
+
+Q3 to Q4 2027 · Target · [US clinical validation study (about 600 samples): sample collection complete, interim…](https://announcements.asx.com.au/asxpdf/20261009/pdf/0754kdq8v160wg.pdf)
+[Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=ID1)

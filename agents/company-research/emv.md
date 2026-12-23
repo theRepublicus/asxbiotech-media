@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/emv/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## EMV · Where will the emu scanner evidence apply?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[EMV EMVision Medical Devices](https://asxbiotech.com.au/companies/emv/) Brain imaging [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Compare the patients, operators and setting in the pivotal study with those in first responder work. Accuracy measured in hospital may change when the device is used in the field.
 
@@ -28,3 +30,14 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250828/pdf/06nh6d4xwkbl
 
 Cash stood at A$18.09m on 30 September 2026. Operations generated A$1.01m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261026/pdf/075rp9y45214g6.pdf) . Check customer receipts and working capital movements before treating that inflow as recurring.
 Historical cash figures. Check more recent filings before assessing current liquidity. [EMV company profile →](https://asxbiotech.com.au/companies/emv/)
+
+### Clinical dates · EMV
+
+Calendar snapshot on 23 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+
+Q4 CY26 to Q1 CY27 · Target · [First Responder data collection study and international clinical network established](https://announcements.asx.com.au/asxpdf/20261026/pdf/075rp9y45214g6.pdf)
+
+Q1 CY27 · Target · [emu Regional Benefits Study (CRC-P, with Australian Stroke Alliance) starts in regional…](https://announcements.asx.com.au/asxpdf/20261026/pdf/075rp9y45214g6.pdf)
+
+H1 CY27 · Target · [TBI study protocol and ethics approval, then study activation in H2 CY27](https://announcements.asx.com.au/asxpdf/20261120/pdf/076tw4p7ztz8lv.pdf)
+[Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=EMV)

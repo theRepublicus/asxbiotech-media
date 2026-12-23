@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/pyc/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## PYC · Which PYC program is absorbing the next round of spending?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[PYC PYC Therapeutics](https://asxbiotech.com.au/companies/pyc/) Rare disease [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Separate PYC-002 filing costs from PYC-003 clinical activity. The combined research bill cannot establish how far either individual program has progressed.
 
@@ -28,3 +30,10 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250828/pdf/06nj84k1s43z
 
 Cash stood at A$16.82m on 30 September 2026. Operations used A$14.86m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261029/pdf/075y6h4mgwcjfm.pdf) . That outflow was 88.3% of closing cash. The comparison excludes subsequent funding and changes in spending.
 [PYC company profile →](https://asxbiotech.com.au/companies/pyc/)
+
+### Clinical dates · PYC
+
+Calendar snapshot on 23 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+
+2H 2027 · Target · [PYC-002 US IND submission](https://announcements.asx.com.au/asxpdf/20261029/pdf/075y6h4mgwcjfm.pdf)
+[Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=PYC)

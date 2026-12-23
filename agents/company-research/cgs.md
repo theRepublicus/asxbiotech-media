@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/cgs/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## CGS · How much clinical trial work converts to revenue this year?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[CGS Cogstate](https://asxbiotech.com.au/companies/cgs/) Clinical trial services [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Compare contracted work scheduled for the year with revenue actually recognised. A sponsor who delays a study can move revenue into another year without cancelling the underlying contract.
 

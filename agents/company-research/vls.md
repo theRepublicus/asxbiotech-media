@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/vls/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## VLS · How does the vitamins business compare with management guidance?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[VLS VITA LIFE SCIENCES LIMITED](https://asxbiotech.com.au/companies/vls/) Life sciences [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Match the period and earnings definition in the outlook to the final accounts. Changes in distributor inventory can cause shipments to diverge from retail demand.
 

@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/cte/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## CTE · Can Auburn earn enough to absorb its fixed costs?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[CTE Cryosite](https://asxbiotech.com.au/companies/cte/) Clinical trial services [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Look for the first customer billings and the share of storage capacity in use. A new facility can generate revenue while occupancy is still too low to cover staffing and refrigeration.
 

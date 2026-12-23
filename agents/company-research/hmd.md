@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/hmd/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## HMD · Will the Lee Health integration lift use of HeraCARE?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[HMD HeraMED](https://asxbiotech.com.au/companies/hmd/) Women's health [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Look for live patient enrolments and billable monitoring after the Epic connection. A technical integration can remove a workflow barrier without generating a fee for every eligible patient.
 

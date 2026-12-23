@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/ado/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## ANTEOTECH LTD (ASX:ADO) · How much of the grant can support operations?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[ADO ANTEOTECH LTD](https://asxbiotech.com.au/companies/ado/) Life sciences [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Match the ARENA milestone to its payment conditions and any spending requirement. The grant headline can overstate cash available for the separate life sciences supply business.
 

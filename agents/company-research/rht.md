@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/rht/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## RHT · How much of a large imaging contract can be booked this year?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[RHT Resonance Health](https://asxbiotech.com.au/companies/rht/) Clinical trial services [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Match the trial schedule with the scans processed and the billing milestones. A multi-period contract can add substantial committed work while contributing little immediate cash.
 

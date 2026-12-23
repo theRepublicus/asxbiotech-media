@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/sector/quarterly-cash-flows/
 
-[News & analysis](https://asxbiotech.com.au/news/) / Sector analysis
-
 ## How quarterly operating cash outflows changed across ASX biotech
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[Sector analysis](https://asxbiotech.com.au/news/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Quarterly operating cash outflows increased at 15 of the 34 companies with comparable reports and fell at 19. The median change was -15.0%.
 

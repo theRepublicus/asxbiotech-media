@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/dvl/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## DVL · Are distributor agreements creating repeat demand?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[DVL DORSAVI LTD](https://asxbiotech.com.au/companies/dvl/) Life sciences [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Compare opening inventory orders with replenishment from the same markets. A first shipment to a new French distributor can lift sales before there is evidence of customer demand.
 

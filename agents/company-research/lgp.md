@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/lgp/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## LGP · Are higher production volumes turning into customer payments?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[LGP LITTLE GREEN PHARMA LTD](https://asxbiotech.com.au/companies/lgp/) Life sciences [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Compare quantities sold with inventory and collections in the second half. Growing output ahead of demand can consume cash even when production costs per unit decline.
 

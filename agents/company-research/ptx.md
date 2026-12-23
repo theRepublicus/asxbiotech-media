@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/ptx/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## PTX · How far can available cash support PTX-100 follow-up?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[PTX Prescient Therapeutics](https://asxbiotech.com.au/companies/ptx/) Oncology [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Compare the next Appendix 4C research payments with the number of patients still under observation. A lower enrolment rate can reduce near-term spending while extending the trial timetable.
 

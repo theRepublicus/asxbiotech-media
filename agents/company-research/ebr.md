@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/ebr/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## EBR · What would Medicare coverage mean for WiSE CRT?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[EBR EBR Systems](https://asxbiotech.com.au/companies/ebr/) Cardiology [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Read the population and site restrictions in any coverage determination. FDA approval establishes a different threshold from reimbursement, and both precede routine hospital purchases.
 
@@ -28,3 +30,10 @@ Between [2024](https://announcements.asx.com.au/asxpdf/20250325/pdf/06gz1y89hcqs
 
 Cash stood at [US$5.79m](https://stockanalysis.com/quote/asx/EBR/financials/balance-sheet/) on 31 December 2025. Operations used US$53.19m in the [year to that date](https://stockanalysis.com/quote/asx/EBR/financials/cash-flow-statement/) . That outflow was 918.1% of closing cash. The comparison excludes subsequent funding and changes in spending.
 [EBR company profile →](https://asxbiotech.com.au/companies/ebr/)
+
+### Clinical dates · EBR
+
+Calendar snapshot on 23 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+
+Approved 14 Apr 2025 · [US FDA · WiSE CRT](https://announcements.asx.com.au/asxpdf/20250414/pdf/06hpkks62jyjhb.pdf#page=1)
+[Decision history and price moves](https://asxbiotech.com.au/clinical-calendar/?issuer=EBR#decisions)

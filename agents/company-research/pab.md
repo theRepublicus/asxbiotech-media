@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/pab/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## PAB · What should readers look for in the RLS-2202 readout?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[PAB PATRYS LIMITED](https://asxbiotech.com.au/companies/pab/) Life sciences [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Check safety and exposure across the reported groups before interpreting any early activity signal. A small Phase 1a study has limited power to establish clinical benefit.
 
@@ -28,3 +30,10 @@ Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/PAB/
 
 Cash stood at A$2.23m on 30 September 2026. Operations used A$1.25m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261029/pdf/075xypmjckm9f1.pdf) . Compared with [30 June 2026](https://announcements.asx.com.au/asxpdf/20260722/pdf/071y9mkclv2cx9.pdf) , cash fell by A$1.13m. That left A$125,000 more cash than operating flows alone explain. Check investing, financing and exchange movements in the cash flow statement.
 [PAB company profile →](https://asxbiotech.com.au/companies/pab/)
+
+### Clinical dates · PAB
+
+Calendar snapshot on 23 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+
+Q1 2027 · Target · [RLS-2202 Phase 1a topline results](https://announcements.asx.com.au/asxpdf/20261217/pdf/077ydk9btnnyx5.pdf)
+[Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=PAB)

@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/eye/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## EYE · How much of iTrack growth comes from outside China?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[EYE Nova Eye Medical](https://asxbiotech.com.au/companies/eye/) Ophthalmology [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Reconcile the geographic scope and currency of guidance with reported sales. A change in Chinese orders can move the group total even if other markets meet their targets.
 
@@ -28,3 +30,12 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20260826/pdf/0738drlkgmlh
 
 Cash stood at A$2.11m on 30 September 2026. Operations generated A$515,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261027/pdf/075v36727q0ktw.pdf) . Check customer receipts and working capital movements before treating that inflow as recurring.
 [EYE company profile →](https://asxbiotech.com.au/companies/eye/)
+
+### Clinical dates · EYE
+
+Calendar snapshot on 23 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+
+Cleared 3 Mar 2026 · [EU MDR · iTrack portfolio](https://announcements.asx.com.au/asxpdf/20260303/pdf/06wzt8jhmvyc4g.pdf#page=1)
+
+Approved 30 Sep 2025 · [China NMPA · iTrack Advance](https://announcements.asx.com.au/asxpdf/20250930/pdf/06pw2qtyyxsgb1.pdf#page=1)
+[Decision history and price moves](https://asxbiotech.com.au/clinical-calendar/?issuer=EYE#decisions)

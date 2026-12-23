@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/arx/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## ARX · How does outpatient reimbursement affect Symphony demand?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[ARX Aroa Biosurgery](https://asxbiotech.com.au/companies/arx/) Tissue repair [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Compare the payment per procedure with the cost to the provider, then check how often clinicians reorder. Keep Symphony utilisation separate from sales of the Myriad range.
 
@@ -28,3 +30,10 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250529/pdf/06k6pkwd8f6v
 
 Cash stood at [NZ$21.06m](https://stockanalysis.com/quote/asx/ARX/financials/balance-sheet/) on 31 March 2026. Operations generated NZ$10.55m in the [year to that date](https://stockanalysis.com/quote/asx/ARX/financials/cash-flow-statement/) . Check customer receipts and working capital movements before treating that inflow as recurring.
 [ARX company profile →](https://asxbiotech.com.au/companies/arx/)
+
+### Clinical dates · ARX
+
+Calendar snapshot on 23 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+
+Cleared 9 Dec 2026 · [US FDA · Symphony powder](https://announcements.asx.com.au/asxpdf/20261209/pdf/077n0jc21d6h0r.pdf#page=1)
+[Decision history and price moves](https://asxbiotech.com.au/clinical-calendar/?issuer=ARX#decisions)

@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/idt/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## IDT · Could contract manufacturing hit revenue guidance but miss earnings?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[IDT IDT AUSTRALIA LIMITED](https://asxbiotech.com.au/companies/idt/) Life sciences [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Compare the mix of development contracts and commercial batches with the EBITDA target. A shift toward lower-margin work can raise revenue without a similar increase in earnings.
 

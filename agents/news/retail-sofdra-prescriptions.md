@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/news/retail-sofdra-prescriptions/
 
-[News & analysis](https://asxbiotech.com.au/news/) / BOT · What Retail Is Watching
-
 ## Why more Sofdra prescriptions left Botanix net revenue flat
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 23 December 2026
+[BOT Botanix Pharmaceuticals](https://asxbiotech.com.au/companies/bot/) Dermatology [What Retail Is Watching](https://asxbiotech.com.au/news/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 23 December 2026
 
 As of 23 December 2026
+
+### Key takeaways
 
 Botanix shipped 1,772 more Sofdra prescriptions in the September quarter. Its reported net revenue stayed at $10.1 million. What happened between shipment and revenue?
 
@@ -40,3 +42,14 @@ What Retail Is Watching examines questions raised in investor discussions agains
 
 [Retail Sentiment Tracker and all features](https://asxbiotech.com.au/retail-sentiment/) ·
 [BOT company profile](https://asxbiotech.com.au/companies/bot/)
+
+### Clinical dates · BOT
+
+Calendar snapshot on 23 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+
+Approved 5 Sep 2025 · [South Korean MFDS · ECCLOCK](https://announcements.asx.com.au/asxpdf/20250905/pdf/06nvq796smzftk.pdf#page=1)
+
+Approved 20 Jun 2024 · [FDA · Sofdra (sofpironium)](https://announcements.asx.com.au/asxpdf/20240620/pdf/064rp8m2f7p730.pdf#page=1)
+
+Rejected 26 Sep 2023 · [FDA · Sofpironium bromide gel](https://announcements.asx.com.au/asxpdf/20230926/pdf/05v8xgd9jpcpqy.pdf#page=1)
+[Decision history and price moves](https://asxbiotech.com.au/clinical-calendar/?issuer=BOT#decisions)

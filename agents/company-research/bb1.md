@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/bb1/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## BB1 · What evidence will support the BlinkLab Dx 1 submission?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[BB1 BlinkLab](https://asxbiotech.com.au/companies/bb1/) Diagnostics [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Check how the pivotal study classified children against the reference assessment, including inconclusive results. A submission date alone gives no measure of diagnostic accuracy.
 
@@ -28,3 +30,14 @@ Between [FY25](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?d
 
 Cash stood at A$16.21m on 30 September 2026. Operations used A$1.80m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261029/pdf/075ycfz7bb7wdw.pdf) . That outflow was 11.1% of closing cash. The comparison excludes subsequent funding and changes in spending.
 [BB1 company profile →](https://asxbiotech.com.au/companies/bb1/)
+
+### Clinical dates · BB1
+
+Calendar snapshot on 23 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+
+Q1 CY2027 · Target · [Dx 1 510(k) submission to the FDA](https://announcements.asx.com.au/asxpdf/20261029/pdf/075ycfz7bb7wdw.pdf)
+
+Q1 2027 target, updated 19 November 2026 · Target · [Dx 1 US pivotal study completes](https://announcements.asx.com.au/asxpdf/20261119/pdf/076ss75wfc9yc1.pdf)
+
+Q2 CY2027 · Target · [FDA response on Dx 1 targeted](https://announcements.asx.com.au/asxpdf/20261029/pdf/075ycfz7bb7wdw.pdf)
+[Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=BB1)

@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/idx/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## IDX · How much of the imaging cost program reaches cash flow?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[IDX Integral Diagnostics](https://asxbiotech.com.au/companies/idx/) Diagnostic imaging [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Separate the annualised savings estimate from savings achieved during the half. Implementation costs and changes in scan volumes can obscure the underlying result.
 

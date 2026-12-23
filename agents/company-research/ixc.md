@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/ixc/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## IXC · How could a transaction change funding for REVIVE?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[IXC INVEX THERAPEUTICS LTD](https://asxbiotech.com.au/companies/ixc/) Life sciences [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Separate conditions for closing the acquisition from commitments to fund the multiple sclerosis study. Completion of one does not guarantee the resources required for the other.
 

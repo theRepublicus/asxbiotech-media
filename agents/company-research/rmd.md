@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/rmd/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## RMD · Can sleep device growth meet the revenue outlook?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[RMD ResMed](https://asxbiotech.com.au/companies/rmd/) Sleep and respiratory [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Separate new device shipments from repeat purchases of masks and accessories. A forecast based on group revenue can hide a slowdown in either source of demand.
 

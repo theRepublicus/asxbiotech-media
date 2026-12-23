@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/sector/biotech-monthly-2026-12/
 
-[News & analysis](https://asxbiotech.com.au/news/) / Monthly research
-
 ## ASX biotechs with less September cash cover had higher median share growth in the year to June
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 23 December 2026
+[Monthly research](https://asxbiotech.com.au/news/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 23 December 2026
 
 As of 23 December 2026
+
+### Key takeaways
 
 Of 25 companies with less than a year of cash cover in September, 18 had increased their share count by at least 25% in the year to June 2026. Only two of the 16 companies with longer cover crossed that threshold.
 

@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/msx/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## MSX · When will StemSmart begin producing Crohn’s disease data?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[MSX Miro Sciences](https://asxbiotech.com.au/companies/msx/) Cell therapy [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Check for the first treated participant and the follow-up required to assess response. An Australian site opening provides a starting point for recruitment, with clinical evidence still to come.
 
@@ -28,3 +30,14 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250828/pdf/06nj8ht3bn57
 
 Cash stood at [A$2.63m](https://stockanalysis.com/quote/asx/MSX/financials/balance-sheet/) on 30 June 2026. Operations used A$2.78m in the [year to that date](https://stockanalysis.com/quote/asx/MSX/financials/cash-flow-statement/) . That outflow was 105.6% of closing cash. The comparison excludes subsequent funding and changes in spending.
 [MSX company profile →](https://asxbiotech.com.au/companies/msx/)
+
+### Clinical dates · MSX
+
+Calendar snapshot on 23 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+
+By end of CY2026 · Target · [Australian Phase 2 trial initiated in refractory Crohn's disease](https://announcements.asx.com.au/asxpdf/20261105/pdf/0767yztzfksbry.pdf)
+
+Q4 2026 · Target · [Australian Phase 2 ethics approval](https://announcements.asx.com.au/asxpdf/20261105/pdf/0767yztzfksbry.pdf)
+
+Q4 2026 · Target · [TGA manufacturing licence for the StemSmart Phase 2 supply](https://announcements.asx.com.au/asxpdf/20261105/pdf/0767yztzfksbry.pdf)
+[Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=MSX)

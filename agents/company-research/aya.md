@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/aya/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## AYA · How much cash comes from Salix customers?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[AYA Artrya](https://asxbiotech.com.au/companies/aya/) Cardiology [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Separate any R&D rebate from recurring customer receipts. The rebate may fund further sales work, while paid use of the coronary software is the better measure of commercial adoption.
 
@@ -28,3 +30,12 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20251013/pdf/06qgtqd8cw01
 
 Cash stood at A$37.17m on 30 September 2026. Operations used A$6.82m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261026/pdf/075rmnq9zmhjsb.pdf) . That outflow was 18.4% of closing cash. The comparison excludes subsequent funding and changes in spending.
 [AYA company profile →](https://asxbiotech.com.au/companies/aya/)
+
+### Clinical dates · AYA
+
+Calendar snapshot on 23 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+
+Cleared 21 Aug 2025 · [US FDA · Salix Coronary Plaque](https://announcements.asx.com.au/asxpdf/20250821/pdf/06n43w9qtmk8wv.pdf#page=1)
+
+Cleared 28 Mar 2025 · [US FDA · Salix Coronary Anatomy](https://announcements.asx.com.au/asxpdf/20250328/pdf/06h2zz52dv6pt6.pdf#page=1)
+[Decision history and price moves](https://asxbiotech.com.au/clinical-calendar/?issuer=AYA#decisions)

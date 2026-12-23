@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/coh/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## COH · Is cochlear implant growth coming from new users or upgrades?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[COH Cochlear](https://asxbiotech.com.au/companies/coh/) Hearing [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Separate new implant volumes from processor replacements and service revenue. The two streams respond to different factors, including surgery capacity and the age of the installed base.
 
@@ -28,3 +30,10 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250815/pdf/06mwwc8bndj7
 
 Cash stood at [A$187.70m](https://stockanalysis.com/quote/asx/COH/financials/balance-sheet/) on 30 June 2026. Operations generated A$368.00m in the [year to that date](https://stockanalysis.com/quote/asx/COH/financials/cash-flow-statement/) . Check customer receipts and working capital movements before treating that inflow as recurring.
 [COH company profile →](https://asxbiotech.com.au/companies/coh/)
+
+### Clinical dates · COH
+
+Calendar snapshot on 23 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+
+Approved 8 Jul 2025 · [US FDA · Nucleus Nexa](https://announcements.asx.com.au/asxpdf/20250708/pdf/06lkt6ztkfw1b0.pdf#page=1)
+[Decision history and price moves](https://asxbiotech.com.au/clinical-calendar/?issuer=COH#decisions)

@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/an1/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## AN1 · What is the haircare IP earn-out worth in cash?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[AN1 ANAGENICS LIMITED](https://asxbiotech.com.au/companies/an1/) Life sciences [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Separate proceeds received at settlement from payments dependent on later sales or other conditions. The trigger and the collection date determine how much of the sale can fund current commitments.
 

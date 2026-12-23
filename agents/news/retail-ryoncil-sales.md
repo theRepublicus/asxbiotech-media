@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/news/retail-ryoncil-sales/
 
-[News & analysis](https://asxbiotech.com.au/news/) / MSB · What Retail Is Watching
-
 ## Mesoblast’s Ryoncil sales rose 44% and fell 22%. Both figures are right
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 23 December 2026
+[MSB Mesoblast](https://asxbiotech.com.au/companies/msb/) Cell therapy [What Retail Is Watching](https://asxbiotech.com.au/news/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 23 December 2026
 
 As of 23 December 2026
+
+### Key takeaways
 
 Mesoblast reported US$28 million in September-quarter Ryoncil net revenue. The answer to whether sales grew depends on which quarter you use for comparison.
 
@@ -40,3 +42,16 @@ What Retail Is Watching examines questions raised in investor discussions agains
 
 [Retail Sentiment Tracker and all features](https://asxbiotech.com.au/retail-sentiment/) ·
 [MSB company profile](https://asxbiotech.com.au/companies/msb/)
+
+### Clinical dates · MSB
+
+Calendar snapshot on 23 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+
+Mid-2027 · Target · [Rexlemestrocel-L back pain trial topline results](https://announcements.asx.com.au/asxpdf/20260827/pdf/07396nlwrrhwk1.pdf)
+
+Approved 19 Dec 2024 · [FDA · Ryoncil (remestemcel-L)](https://announcements.asx.com.au/asxpdf/20241219/pdf/06cv72h33w9nx1.pdf#page=1)
+
+Rejected 4 Aug 2023 · [FDA · Remestemcel-L](https://announcements.asx.com.au/asxpdf/20230804/pdf/05sb7mjzh4lq3w.pdf#page=1)
+
+Rejected 2 Oct 2020 · [FDA · Remestemcel-L](https://announcements.asx.com.au/asxpdf/20201002/pdf/44n8xx22956c1c.pdf#page=1)
+[Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=MSB) · [Decision history and price moves](https://asxbiotech.com.au/clinical-calendar/?issuer=MSB#decisions)

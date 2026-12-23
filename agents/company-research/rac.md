@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/rac/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## Racura Oncology (ASX:RAC) · Are HARNESS-1 site openings translating into enrolment?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[RAC Racura Oncology](https://asxbiotech.com.au/companies/rac/) Oncology [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 A St Leonards initiation visit prepares a site to recruit. Look for patients screened and treated across active HARNESS-1 sites. EMILI enrolment concerns a different cancer and cannot answer that question.
 
@@ -44,3 +46,14 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250826/pdf/06ncjlbxppyw
 
 Cash stood at A$30.74m on 30 September 2026. Operations used A$3.54m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261022/pdf/075mst8lft9pgf.pdf) . That outflow was 11.5% of closing cash. The comparison excludes subsequent funding and changes in spending.
 [RAC company profile →](https://asxbiotech.com.au/companies/rac/) [Racura opens three more Australian sites for its HARNESS-1 lung cancer trial →](https://asxbiotech.com.au/news/rac-03180357/) [What South Korea changes for Racura’s CPACS trial →](https://asxbiotech.com.au/news/retail-cpacs-korea/)
+
+### Clinical dates · RAC
+
+Calendar snapshot on 23 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+
+Early January 2027 · Target · [HARNESS-1 · St Leonards initiation visit](https://announcements.asx.com.au/asxpdf/20261218/pdf/077zxbpj2jy3tx.pdf)
+
+Late 2026 or early Q1 2027 · Target · [EMILI · Sheba site initiation](https://announcements.asx.com.au/asxpdf/20261217/pdf/077yjvp7wtd91y.pdf)
+
+Q1 2027 · Target · [EMILI first patient enrolment and treatment](https://announcements.asx.com.au/asxpdf/20261217/pdf/077yjvp7wtd91y.pdf)
+[Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=RAC)

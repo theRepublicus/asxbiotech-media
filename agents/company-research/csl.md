@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/csl/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## CSL Limited (ASX:CSL) · How much of CSL’s earnings change reached operating cash flow?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[CSL CSL Limited](https://asxbiotech.com.au/companies/csl/) Plasma & vaccines [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Reconcile the annual result with operating cash generation before attributing a change to demand for immunoglobulins. Separate non-cash charges and inventory movements from the economics of plasma collection.
 
@@ -42,3 +44,12 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20260818/pdf/072vppn8s55b
 
 Cash stood at [US$1,513.00m](https://stockanalysis.com/quote/asx/CSL/financials/balance-sheet/) on 30 June 2026. Operations generated US$3,512.00m in the [year to that date](https://stockanalysis.com/quote/asx/CSL/financials/cash-flow-statement/) . Check customer receipts and working capital movements before treating that inflow as recurring.
 [CSL company profile →](https://asxbiotech.com.au/companies/csl/)
+
+### Clinical dates · CSL
+
+Calendar snapshot on 23 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+
+Mid-2027 · Target · [Clinical activities using Broadmeadows plasma manufacturing material](https://announcements.asx.com.au/asxpdf/20260729/pdf/07257sm52ttd3q.pdf)
+
+Approved 17 Jun 2025 · [US FDA · Andembry](https://announcements.asx.com.au/asxpdf/20250617/pdf/06kt7l1mycw2m9.pdf#page=1)
+[Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=CSL) · [Decision history and price moves](https://asxbiotech.com.au/clinical-calendar/?issuer=CSL#decisions)

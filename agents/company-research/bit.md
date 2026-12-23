@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/bit/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## BIT · How could EMA advice change the SedRx study budget?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[BIT BIOTRON LIMITED](https://asxbiotech.com.au/companies/bit/) Life sciences [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Check whether the proposed endpoint, comparator and follow-up period survive regulatory feedback. A longer observation period could move both the readout and the next funding decision.
 

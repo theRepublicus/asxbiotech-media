@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/avh/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## AVH · How repeatable is RECELL cash generation?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[AVH AVITA Medical](https://asxbiotech.com.au/companies/avh/) Wound care [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Check whether customer receipts cover operating payments across successive quarters. A single quarter can reach breakeven through earlier collections or deferred payments.
 
@@ -28,3 +30,14 @@ Between [FY24](https://announcements.asx.com.au/asxpdf/20260213/pdf/06w8jf5yqmyc
 
 Cash stood at [US$10.24m](https://stockanalysis.com/stocks/rcel/financials/balance-sheet/) on 31 December 2025. Operations used US$31.20m in the [year to that date](https://stockanalysis.com/stocks/rcel/financials/cash-flow-statement/) . That outflow was 304.5% of closing cash. The comparison excludes subsequent funding and changes in spending.
 [AVH company profile →](https://asxbiotech.com.au/companies/avh/)
+
+### Clinical dates · AVH
+
+Calendar snapshot on 23 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+
+Cleared 30 Apr 2026 · [TGA · RECELL GO](https://announcements.asx.com.au/asxpdf/20260430/pdf/06z0wr80qdhw7k.pdf#page=1)
+
+Cleared 15 Sep 2025 · [EU CE mark · RECELL GO](https://announcements.asx.com.au/asxpdf/20250915/pdf/06p6kwfkl1v5sk.pdf#page=1)
+
+Approved 24 Dec 2024 · [US FDA · RECELL GO mini](https://announcements.asx.com.au/asxpdf/20241224/pdf/06d0hznj9ytply.pdf#page=1)
+[Decision history and price moves](https://asxbiotech.com.au/clinical-calendar/?issuer=AVH#decisions)

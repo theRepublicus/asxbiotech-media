@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/fre/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## FRE · How much of Nasodine spending can product receipts cover?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[FRE Firebrick Pharma](https://asxbiotech.com.au/companies/fre/) Infection prevention [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Compare collections from customers with payments to suppliers and staff before including the R&D refund. A refund can extend available funding even when repeat orders remain limited.
 
@@ -28,3 +30,14 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250829/pdf/06nlmflx6k5j
 
 Cash stood at A$875,000 on 30 September 2026. Operations used A$398,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261023/pdf/075p0450brclhj.pdf) . Compared with [30 June 2026](https://announcements.asx.com.au/asxpdf/20260727/pdf/0722l771z698ft.pdf) , cash fell by A$447,000. That left A$49,000 less cash than operating flows alone explain. Check investing, financing and exchange movements in the cash flow statement.
 [FRE company profile →](https://asxbiotech.com.au/companies/fre/)
+
+### Clinical dates · FRE
+
+Calendar snapshot on 23 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+
+Approved 16 Oct 2026 · [Philippines FDA · Nasodine Nasal Spray](https://announcements.asx.com.au/asxpdf/20261016/pdf/075d74n0qz65rm.pdf#page=1)
+
+Approved 27 Mar 2026 · [Indonesia MoH · Nasodine Nasal Spray](https://announcements.asx.com.au/asxpdf/20260327/pdf/06xw0kvmqfllsx.pdf#page=1)
+
+Rejected 7 Jul 2022 · [TGA · Nasodine Nasal Spray](https://announcements.asx.com.au/asxpdf/20220707/pdf/45bnl0lrgq1p3b.pdf#page=1)
+[Decision history and price moves](https://asxbiotech.com.au/clinical-calendar/?issuer=FRE#decisions)

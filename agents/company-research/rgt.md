@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/rgt/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## RGT · What would justify moving CimetrA beyond preclinical work?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[RGT ARGENT BIOPHARMA LIMITED](https://asxbiotech.com.au/companies/rgt/) Life sciences [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Look for a defined indication, supporting data and a budget for the proposed study. A decision to explore clinical development still leaves the cost and timing of patient recruitment open.
 

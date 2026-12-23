@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/nx1/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## NX1 · What obligations remain after IRX-616a close-out?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[NX1 NEXALIS THERAPEUTICS LTD](https://asxbiotech.com.au/companies/nx1/) Life sciences [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Check for final research invoices and any continuing commitments before estimating future spending. Costs recorded during close-out may be a poor guide to the following year.
 

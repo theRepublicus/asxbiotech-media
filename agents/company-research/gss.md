@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/gss/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## GSS · What does EasyScreen need to support a standalone business?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[GSS GENETIC SIGNATURES LIMITED](https://asxbiotech.com.au/companies/gss/) Life sciences [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Compare recurring test kit revenue with the cost of supporting instruments and sales staff. The volume of tests per customer matters as much as the number of instruments placed.
 

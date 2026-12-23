@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/bot/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## Botanix Pharmaceuticals (ASX:BOT) · Does Sofdra use continue after the first prescription?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[BOT Botanix Pharmaceuticals](https://asxbiotech.com.au/companies/bot/) Dermatology [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Compare new prescriptions with paid refills. Evidence on the onset and duration of sweat reduction may help explain patient experience, while refills show whether use persists.
 
@@ -44,3 +46,14 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250829/pdf/06nmgnc37sdx
 
 Cash stood at A$24.36m on 30 September 2026. Operations used A$9.23m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261027/pdf/075tpcwqc84108.pdf) . Compared with [30 June 2026](https://announcements.asx.com.au/asxpdf/20260727/pdf/0722hxxgfcvbfw.pdf) , cash fell by A$12.27m. That left A$3.05m less cash than operating flows alone explain. Check investing, financing and exchange movements in the cash flow statement.
 [BOT company profile →](https://asxbiotech.com.au/companies/bot/) [Why more Sofdra prescriptions left Botanix net revenue flat →](https://asxbiotech.com.au/news/retail-sofdra-prescriptions/)
+
+### Clinical dates · BOT
+
+Calendar snapshot on 23 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+
+Approved 5 Sep 2025 · [South Korean MFDS · ECCLOCK](https://announcements.asx.com.au/asxpdf/20250905/pdf/06nvq796smzftk.pdf#page=1)
+
+Approved 20 Jun 2024 · [FDA · Sofdra (sofpironium)](https://announcements.asx.com.au/asxpdf/20240620/pdf/064rp8m2f7p730.pdf#page=1)
+
+Rejected 26 Sep 2023 · [FDA · Sofpironium bromide gel](https://announcements.asx.com.au/asxpdf/20230926/pdf/05v8xgd9jpcpqy.pdf#page=1)
+[Decision history and price moves](https://asxbiotech.com.au/clinical-calendar/?issuer=BOT#decisions)

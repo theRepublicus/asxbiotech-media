@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/news/retail-cpacs-korea/
 
-[News & analysis](https://asxbiotech.com.au/news/) / RAC · What Retail Is Watching
-
 ## What South Korea changes for Racura’s CPACS trial
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 23 December 2026
+[RAC Racura Oncology](https://asxbiotech.com.au/companies/rac/) Oncology [What Retail Is Watching](https://asxbiotech.com.au/news/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 23 December 2026
 
 As of 23 December 2026
+
+### Key takeaways
 
 Two patients in South Korea have completed their first combination cycle. How much does that tell us about the pace of recruitment and the prospects for RC220?
 
@@ -42,3 +44,14 @@ What Retail Is Watching examines questions raised in investor discussions agains
 
 [Retail Sentiment Tracker and all features](https://asxbiotech.com.au/retail-sentiment/) ·
 [RAC company profile](https://asxbiotech.com.au/companies/rac/)
+
+### Clinical dates · RAC
+
+Calendar snapshot on 23 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+
+Early January 2027 · Target · [HARNESS-1 · St Leonards initiation visit](https://announcements.asx.com.au/asxpdf/20261218/pdf/077zxbpj2jy3tx.pdf)
+
+Late 2026 or early Q1 2027 · Target · [EMILI · Sheba site initiation](https://announcements.asx.com.au/asxpdf/20261217/pdf/077yjvp7wtd91y.pdf)
+
+Q1 2027 · Target · [EMILI first patient enrolment and treatment](https://announcements.asx.com.au/asxpdf/20261217/pdf/077yjvp7wtd91y.pdf)
+[Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=RAC)

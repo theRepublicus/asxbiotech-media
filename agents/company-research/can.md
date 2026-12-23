@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/can/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## CAN · How quickly do Mildura shipments turn into cash?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[CAN CANN GROUP LIMITED](https://asxbiotech.com.au/companies/can/) Life sciences [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Match invoices with subsequent customer receipts and check the movement in trade receivables. Rising invoice values alongside slow collections would tie up more working capital.
 

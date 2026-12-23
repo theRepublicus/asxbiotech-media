@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/bdx/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## BDX · What stands between BREASTESTplus 2 validation and paid tests?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[BDX BCAL DIAGNOSTICS LIMITED](https://asxbiotech.com.au/companies/bdx/) Life sciences [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Follow accreditation, availability to clinicians and actual orders separately. A laboratory can be ready to offer a test well before it receives enough samples to cover its costs.
 

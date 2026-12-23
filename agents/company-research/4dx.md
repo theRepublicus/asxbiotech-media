@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/4dx/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## 4DX · When does a CT:VQ agreement become recurring revenue?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[4DX 4DMedical](https://asxbiotech.com.au/companies/4dx/) Lung imaging [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Separate the contract term from the number of scans that attract a fee. A minimum payment would make revenue less sensitive to how quickly clinicians adopt the software.
 
@@ -28,3 +30,16 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250829/pdf/06nkpp7r481h
 
 Cash stood at A$242.76m on 30 September 2026. Operations used A$15.17m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261028/pdf/075wjmryq5ykxd.pdf) . Compared with [30 June 2026](https://announcements.asx.com.au/asxpdf/20260731/pdf/0728mtlwfrq57v.pdf) , cash fell by A$35.19m. That left A$20.02m less cash than operating flows alone explain. Check investing, financing and exchange movements in the cash flow statement.
 [4DX company profile →](https://asxbiotech.com.au/companies/4dx/)
+
+### Clinical dates · 4DX
+
+Calendar snapshot on 23 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+
+CY2027 · Target · [CLEAR study readout](https://announcements.asx.com.au/asxpdf/20261028/pdf/075wjmryq5ykxd.pdf)
+
+Approved 26 Jun 2026 · [TGA · CT:VQ](https://announcements.asx.com.au/asxpdf/20260626/pdf/07110l2wl5gfrm.pdf#page=1)
+
+Cleared 20 Apr 2026 · [UKCA · CT:VQ](https://announcements.asx.com.au/asxpdf/20260420/pdf/06ynd0n5d4kcch.pdf#page=1)
+
+Cleared 27 Mar 2026 · [EU CE mark · CT:VQ](https://announcements.asx.com.au/asxpdf/20260327/pdf/06xw717qc23v90.pdf#page=1)
+[Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=4DX) · [Decision history and price moves](https://asxbiotech.com.au/clinical-calendar/?issuer=4DX#decisions)

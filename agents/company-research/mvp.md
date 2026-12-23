@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/mvp/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## MVP · Where can a new chief executive change Penthrox economics?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[MVP Medical Developments International](https://asxbiotech.com.au/companies/mvp/) Emergency pain relief [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Compare the volume sold through distributors with the cash retained after production and selling costs. A management appointment alone leaves the commercial trajectory unchanged.
 

@@ -2,13 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/company-research/bls/
 
-[Companies](https://asxbiotech.com.au/companies/) / Company analysis
-
 ## BLS · When can the Scottish facility contribute revenue?
 
-By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
+[BLS BLS Pharmaceuticals](https://asxbiotech.com.au/companies/bls/) Medicinal cannabis [Company analysis](https://asxbiotech.com.au/companies/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
 Snapshot 23 December 2026
+
+### Key takeaways
 
 Identify which licences are in place and whether customers have booked production. Compare actual batches with the Brisbane operation before attributing group sales growth to Scotland.
 
