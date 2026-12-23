@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/ma-tracker/
 
 Deals are updated after review, with no fixed timetable. [Update schedule](https://asxbiotech.com.au/tools/#updates)
 
-Selected healthcare acquisitions, mergers, asset sales and bids. Outcomes reflect the Helix snapshot dated 11 Dec 2026 . Open a row for dates, deal terms and sources.
+Selected healthcare acquisitions, mergers, asset sales and bids. Deal status as of 11 Dec 2026 . Open a row for dates, deal terms and sources.
 
 50 deals
 

@@ -1,4 +1,4 @@
-/* Helix ASX Biotech design system (harrison.ai-style).
+/* ASXBiotech design system.
    Visual language: clinical white, deep navy type, electric-blue accent, periwinkle "pixel" squares,
    uppercase micro-labels and a tight grotesk display face.
    Fonts: --display and --font are tokens so a licensed brand face can replace Inter Tight / Inter later. */
@@ -77,7 +77,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset
  .rw-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 
-/* Helix light UI and editorial typography, matching app/src/styles.css */
+/* Light UI and editorial typography, matching app/src/styles.css */
 @font-face{font-family:'Source Serif 4 Variable';font-weight:200 900;font-display:swap;src:url(serif.woff2)}
 :root {--serif:'Source Serif 4 Variable','Source Serif 4',Georgia,'Times New Roman',serif}
 body {background:var(--bg);font:14.5px/1.55 var(--font);--muted:var(--mut)}

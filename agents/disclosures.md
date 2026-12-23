@@ -6,11 +6,11 @@ ASXBiotech · 19 December 2026
 
 ## Disclosures and interests
 
-How ASXBiotech relates to Pylon Partners and what to consider when using our research.
+How to interpret our research and potential financial interests.
 
-### Shared operator
+### Related research
 
-ASXBiotech and Pylon Partners share an operator. Pylon describes itself as a [personal investment vehicle](https://pylon.partners/) . For the [joint dilution study](https://pylon.partners/thesis/asx-biotech-dilution/) , ASXBiotech supplied tracker data and Pylon calculated the comparisons. Treat that work as related research.
+ASXBiotech supplied the tracker data for a joint dilution study. An investment business run by the same operator calculated the comparisons.
 
 ### Financial interests
 

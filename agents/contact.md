@@ -10,7 +10,7 @@ Raise a research question, suggest a source or report an error through the publi
 
 ### Research questions and corrections
 
-Open [Helix ASX Biotech discussions](https://therepublicus.github.io/asxbiotech/community/) , sign in and choose Create post . Start the title with “ASXBiotech correction” or “ASXBiotech research question” and include the ticker where relevant.
+Open [ASXBiotech discussions](https://therepublicus.github.io/asxbiotech/community/) , sign in and choose Create post . Start the title with “ASXBiotech correction” or “ASXBiotech research question” and include the ticker where relevant.
 
 Link to the ASXBiotech page and the source you want us to check. Our [corrections guide](https://asxbiotech.com.au/corrections/) lists the details needed to reproduce a calculation.
 

@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/anr/
 
 ASX · ANR / Life sciences
 
-A$0.0070 Last price · retrieved 23 Dec 2026
+A$0.0075 Last price · retrieved 23 Dec 2026
 
 Market cap
 
@@ -14,7 +14,7 @@ A$2.21m
 
 Volume
 
-200,000
+230,000
 
 52-week range
 

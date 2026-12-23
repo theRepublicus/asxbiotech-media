@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/nxn/
 
 ASX · NXN / Life sciences
 
-A$0.105 Last price · retrieved 23 Dec 2026
+A$0.115 Last price · retrieved 23 Dec 2026
 
 Market cap
 
@@ -14,7 +14,7 @@ A$21.21m
 
 Volume
 
-0
+51,015
 
 52-week range
 
