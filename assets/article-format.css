@@ -66,3 +66,7 @@
   .story .story-key{break-inside:avoid;border:1px solid #bba98d}
   .reading.story > h2{break-after:avoid}
 }
+.reading.story .story-points{margin-bottom:6px}
+.reading.story .story-points li+li{margin-top:.65em}
+.reading.story .block-refs{display:block;font:400 13px/1.6 var(--font);letter-spacing:normal;text-transform:none;color:#546980}
+.reading.story .block-refs a{color:#355982}

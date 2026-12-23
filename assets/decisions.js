@@ -64,4 +64,33 @@
   }
   window.addEventListener('hashchange', switchView)
   switchView()
+})();
+
+// Native disclosure remains operable on touch screens and without JavaScript.
+(() => {
+  let active
+  function close() {
+    if (active) active.open = false
+    active = null
+  }
+  function show(box) {
+    if (active !== box) close()
+    active = box
+    box.open = true
+    const tip = box.querySelector('.price-note')
+    const rect = box.getBoundingClientRect()
+    tip.classList.toggle('above', innerHeight - rect.bottom < tip.offsetHeight + 10 && rect.top > tip.offsetHeight)
+  }
+  for (const box of document.querySelectorAll('.quote-info')) {
+    const button = box.querySelector('summary')
+    box.onpointerenter = e => { if (e.pointerType === 'mouse') show(box) }
+    box.onpointerleave = e => {
+      if (e.pointerType === 'mouse' && active === box && !box.contains(document.activeElement)) close()
+    }
+    button.onfocus = () => { if (button.matches(':focus-visible')) show(box) }
+    box.onfocusout = e => { if (active === box && !box.contains(e.relatedTarget)) close() }
+    box.ontoggle = () => { if (box.open) show(box) }
+  }
+  document.addEventListener('pointerdown', e => { if (active && !active.contains(e.target)) close() })
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && active) close() })
 })()
