@@ -9217,7 +9217,7 @@ A$20.28m
 
 Volume
 
-0
+6,000
 
 52-week range
 
@@ -10195,7 +10195,7 @@ A$6.16m
 
 Volume
 
-401,496
+401,497
 
 52-week range
 
@@ -10619,7 +10619,7 @@ Canonical source: https://asxbiotech.com.au/companies/ado/
 
 ASX · ADO / Life sciences
 
-A$0.015 Last price · retrieved 23 Dec 2026
+A$0.014 Last price · retrieved 23 Dec 2026
 
 Market cap
 
@@ -10627,7 +10627,7 @@ A$45.74m
 
 Volume
 
-3,253,789
+3,276,486
 
 52-week range
 
@@ -19085,7 +19085,7 @@ A$13.68m
 
 Volume
 
-394,831
+505,338
 
 52-week range
 
@@ -20751,7 +20751,7 @@ Canonical source: https://asxbiotech.com.au/companies/enp/
 
 ASX · ENP / Life sciences
 
-A$0.026 Last price · retrieved 23 Dec 2026
+A$0.027 Last price · retrieved 23 Dec 2026
 
 Market cap
 
@@ -20759,7 +20759,7 @@ A$40.86m
 
 Volume
 
-657,789
+719,828
 
 52-week range
 
@@ -24806,7 +24806,7 @@ Canonical source: https://asxbiotech.com.au/companies/imu/
 
 ASX · IMU / Life sciences
 
-A$0.025 Last price · retrieved 23 Dec 2026
+A$0.026 Last price · retrieved 23 Dec 2026
 
 Market cap
 
@@ -24814,7 +24814,7 @@ A$14.05m
 
 Volume
 
-2,197,216
+2,369,278
 
 52-week range
 
@@ -25799,7 +25799,7 @@ Canonical source: https://asxbiotech.com.au/companies/lgp/
 
 ASX · LGP / Life sciences
 
-A$0.064 Last price · retrieved 23 Dec 2026
+A$0.063 Last price · retrieved 23 Dec 2026
 
 Market cap
 
@@ -25807,7 +25807,7 @@ A$56.30m
 
 Volume
 
-600,780
+758,665
 
 52-week range
 
@@ -31785,7 +31785,7 @@ A$14.76m
 
 Volume
 
-1,178,488
+1,181,192
 
 52-week range
 
