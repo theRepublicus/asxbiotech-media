@@ -27,4 +27,4 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250826/pdf/06ncjlbxppyw
 ### Operating cash flow
 
 Cash stood at A$30.74m on 30 September 2026. Operations used A$3.54m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261022/pdf/075mst8lft9pgf.pdf) . That outflow was 11.5% of closing cash. The comparison excludes subsequent funding and changes in spending.
-[RAC company profile →](https://asxbiotech.com.au/companies/rac/) [Racura opens three more Australian sites for its HARNESS-1 lung cancer trial →](https://asxbiotech.com.au/news/rac-03180357/)
+[RAC company profile →](https://asxbiotech.com.au/companies/rac/) [Racura opens three more Australian sites for its HARNESS-1 lung cancer trial →](https://asxbiotech.com.au/news/rac-03180357/) [What South Korea changes for Racura’s CPACS trial →](https://asxbiotech.com.au/news/retail-cpacs-korea/)

@@ -27,4 +27,4 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250829/pdf/06nmgnc37sdx
 ### What moved the cash balance?
 
 Cash stood at A$24.36m on 30 September 2026. Operations used A$9.23m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261027/pdf/075tpcwqc84108.pdf) . Compared with [30 June 2026](https://announcements.asx.com.au/asxpdf/20260727/pdf/0722hxxgfcvbfw.pdf) , cash fell by A$12.27m. That left A$3.05m less cash than operating flows alone explain. Check investing, financing and exchange movements in the cash flow statement.
-[BOT company profile →](https://asxbiotech.com.au/companies/bot/)
+[BOT company profile →](https://asxbiotech.com.au/companies/bot/) [Why more Sofdra prescriptions left Botanix net revenue flat →](https://asxbiotech.com.au/news/retail-sofdra-prescriptions/)

@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/ado/
 
 ASX · ADO / Life sciences
 
-A$0.014 Last price · retrieved 23 Dec 2026
+A$0.015 Last price · retrieved 23 Dec 2026
 
 Market cap
 
@@ -14,7 +14,7 @@ A$45.74m
 
 Volume
 
-3,160,762
+3,164,193
 
 52-week range
 

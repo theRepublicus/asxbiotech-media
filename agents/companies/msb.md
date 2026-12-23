@@ -314,6 +314,6 @@ Jane Bell AM Non-Executive Director [Source](https://announcements.asx.com.au/as
 Lyn Cobley AM Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20261201/pdf/077bqgmqx9x7df.pdf)
 
 Jon Voigtman Non-Executive Director [Source](https://announcements.asx.com.au/asxpdf/20261012/pdf/0756yxgjgmxx0r.pdf)
-[Analysis · Can Ryoncil growth narrow Mesoblast’s funding gap? →](https://asxbiotech.com.au/company-research/msb/)
+[Analysis · Can Ryoncil growth narrow Mesoblast’s funding gap? →](https://asxbiotech.com.au/company-research/msb/) [Mesoblast’s Ryoncil sales rose 44% and fell 22%. Both figures are right →](https://asxbiotech.com.au/news/retail-ryoncil-sales/)
 
 [All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/companies/msb/posts/)

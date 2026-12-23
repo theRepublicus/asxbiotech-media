@@ -2,13 +2,13 @@
 
 Canonical source: https://asxbiotech.com.au/
 
-[CVB / 22 Dec 2026 CurveBeam AI issues 1,542,275 ordinary shares for director fees and incentives CurveBeam AI has issued 1,542,275 ordinary shares to cover fees for two directors and an incentive for a third. In a cleansing notice dated 22 December 2026, the medical imaging company said it had issued the shares the previous day under approvals given at its annual general meeting.](https://asxbiotech.com.au/news/cvb-03181877/)
+[RAC / 23 Dec 2026 What South Korea changes for Racura’s CPACS trial Two patients in South Korea have completed their first combination cycle. How much does that tell us about the pace of recruitment and the prospects for RC220?](https://asxbiotech.com.au/news/retail-cpacs-korea/)
 
 ### Latest news
 
 [All news →](https://asxbiotech.com.au/news/)
 
-[NUZ · 22 December 2026 Neurizon issues 76,566,218 options with a 12 cent exercise price](https://asxbiotech.com.au/news/nuz-03181790/) [OIL · 22 December 2026 Optiscan sends terms for partially underwritten offer of up to $10.1 million](https://asxbiotech.com.au/news/oil-03181753/) [ALA · 21 December 2026 Arovella reports pancreatic tumour shrinkage in mice after one dose of armoured ALA-105](https://asxbiotech.com.au/news/ala-03181010/) [CAN · 21 December 2026 Cann signs conditional note deal for up to $250,000 with optional second tranche](https://asxbiotech.com.au/news/can-03181070/)
+[BOT · 23 December 2026 Why more Sofdra prescriptions left Botanix net revenue flat](https://asxbiotech.com.au/news/retail-sofdra-prescriptions/) [MSB · 23 December 2026 Mesoblast’s Ryoncil sales rose 44% and fell 22%. Both figures are right](https://asxbiotech.com.au/news/retail-ryoncil-sales/) [CVB · 22 December 2026 CurveBeam AI issues 1,542,275 ordinary shares for director fees and incentives](https://asxbiotech.com.au/news/cvb-03181877/) [NUZ · 22 December 2026 Neurizon issues 76,566,218 options with a 12 cent exercise price](https://asxbiotech.com.au/news/nuz-03181790/)
 
 ### Close · 22 Dec 2026
 
@@ -36,6 +36,8 @@ First patient dosed in the Lilly olomorasib lung trial
 [AVH](https://asxbiotech.com.au/companies/avh/) Q4 2026
 Cash-flow breakeven in Q4 2026
 [Source](https://announcements.asx.com.au/asxpdf/20261106/pdf/0769b2p1xrdk35.pdf)
+
+[What Retail Is Watching · Retail Sentiment Tracker →](https://asxbiotech.com.au/retail-sentiment/)
 
 ### Sector analysis
 
