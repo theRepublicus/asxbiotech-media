@@ -10458,7 +10458,7 @@ A$45.74m
 
 Volume
 
-3,167,078
+3,168,098
 
 52-week range
 
@@ -21986,7 +21986,7 @@ A$11.81m
 
 Volume
 
-77,146
+77,479
 
 52-week range
 
@@ -22906,7 +22906,7 @@ A$20.20m
 
 Volume
 
-119,439
+166,758
 
 52-week range
 
@@ -24637,7 +24637,7 @@ Canonical source: https://asxbiotech.com.au/companies/imu/
 
 ASX · IMU / Life sciences
 
-A$0.025 Last price · retrieved 23 Dec 2026
+A$0.026 Last price · retrieved 23 Dec 2026
 
 Market cap
 
@@ -24645,7 +24645,7 @@ A$14.05m
 
 Volume
 
-2,025,963
+2,083,535
 
 52-week range
 
@@ -31423,7 +31423,7 @@ Canonical source: https://asxbiotech.com.au/companies/piq/
 
 ASX · PIQ / Life sciences
 
-A$0.054 Last price · retrieved 23 Dec 2026
+A$0.055 Last price · retrieved 23 Dec 2026
 
 Market cap
 
@@ -31431,7 +31431,7 @@ A$9.28m
 
 Volume
 
-131,874
+131,887
 
 52-week range
 

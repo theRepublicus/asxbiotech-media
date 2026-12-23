@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/piq/
 
 ASX · PIQ / Life sciences
 
-A$0.054 Last price · retrieved 23 Dec 2026
+A$0.055 Last price · retrieved 23 Dec 2026
 
 Market cap
 
@@ -14,7 +14,7 @@ A$9.28m
 
 Volume
 
-131,874
+131,887
 
 52-week range
 
