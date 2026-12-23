@@ -8,10 +8,6 @@ ASXBiotech · 19 December 2026
 
 How to interpret our research and potential financial interests.
 
-### Related research
-
-ASXBiotech supplied the tracker data for a joint dilution study. An investment business run by the same operator calculated the comparisons.
-
 ### Financial interests
 
 This page does not list individual securities holdings or provide a complete register of commercial relationships. Silence about an issuer does not establish that the operator or a contributor has no financial interest in it.
