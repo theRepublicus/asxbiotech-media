@@ -24,7 +24,7 @@ $1.45 – $1.53
 
 $1.19 – $3.60
 
-[Filings](https://asxbiotech.com.au/companies/rac/#announcements) [Catalysts](https://asxbiotech.com.au/companies/rac/#catalysts) [Financials](https://asxbiotech.com.au/companies/rac/#financials) [Dilution](https://asxbiotech.com.au/companies/rac/#ownership) [Company](https://asxbiotech.com.au/companies/rac/#company)
+[Research note →](https://asxbiotech.com.au/company-research/rac/#evidence) [Filings](https://asxbiotech.com.au/companies/rac/#announcements) [Catalysts](https://asxbiotech.com.au/companies/rac/#catalysts) [Financials](https://asxbiotech.com.au/companies/rac/#financials) [Dilution](https://asxbiotech.com.au/companies/rac/#ownership) [Company](https://asxbiotech.com.au/companies/rac/#company)
 
 ### Share price
 

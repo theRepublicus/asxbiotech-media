@@ -1,16 +1,30 @@
-# CUV · How much can SCENESSE sales fund beyond the existing business?
+# Clinuvel (ASX:CUV) · How much can SCENESSE sales fund beyond the existing business?
 
 Canonical source: https://asxbiotech.com.au/company-research/cuv/
 
 [Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
-## CUV · How much can SCENESSE sales fund beyond the existing business?
+## Clinuvel (ASX:CUV) · How much can SCENESSE sales fund beyond the existing business?
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
 Snapshot 23 December 2026
 
 Compare operating cash generation with research spending. Early work on VLRX-L has a different evidence base from a marketed treatment and should be assessed on its own results.
+
+ASX:CUV · Reviewed 23 December 2026
+
+### What did the CUV105 vitiligo study show?
+
+Clinuvel compared afamelanotide plus narrowband ultraviolet B treatment with the same light treatment alone. The practical question was how much benefit the drug added. In the 16 December topline release, the company reported no statistically significant difference between the groups on its repigmentation assessments at days 140 and 224.
+
+At day 140, 16.88% of the combination group and 13.95% of the light-only group reached T-VASI50, a reduction of at least half in the total Vitiligo Area Scoring Index. That difference of 2.93 percentage points favoured the combination numerically. By day 224 the order had reversed, at 19.40% versus 23.75%. Those percentages alone cannot establish superiority or equivalence.
+
+#### What to watch
+
+Clinuvel said it expected to announce a programme decision in January 2027 after independent expert review. Separate that development decision from the existing use of SCENESSE in erythropoietic protoporphyria. The populations and treatment objectives differ.
+
+[CUV105 results · 16 Dec 2026 · pp. 1, 2](https://announcements.asx.com.au/asxpdf/20261216/pdf/077x0bypw0fgvv.pdf#page=1)
 
 ### Evidence to follow
 

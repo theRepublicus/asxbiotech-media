@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/cmb/
 
 ASX · CMB / Life sciences
 
-A$0.320 Last price · retrieved 23 Dec 2026
+A$0.350 Last price · retrieved 23 Dec 2026
 
 Market cap
 
@@ -14,7 +14,7 @@ A$14.15m
 
 Volume
 
-0
+3,200
 
 52-week range
 

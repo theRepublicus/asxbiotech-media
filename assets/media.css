@@ -672,3 +672,19 @@ header.expanded-nav {position:static}
 .profile .period-result .up{color:#05704c}
 .profile .period-result .down{color:#b32341}
 .profile .period-result span{margin-left:auto}
+
+.issue-link,.reading .issuer-depth{border-top:3px solid #194cb7;margin:28px 0;padding:20px clamp(14px,3vw,28px);background:#f5f8ff}
+.issue-link h2,.reading .issuer-depth h2{margin:10px 0 14px}
+.issue-link h2 a:hover{text-decoration:underline}
+.reading .issuer-depth h3{font:700 18px var(--display);margin:20px 0 8px}
+.reading .depth-sources{display:grid;gap:10px;padding:15px 0 0;border-top:1px solid #ccd7e9;font:550 14px/1.5 var(--font)}
+.monthly-report figcaption,.monthly-report caption{font:500 14px/1.6 var(--font);text-align:left;color:#35496e;padding:10px 0}
+.monthly-report table{width:100%;font:15px/1.5 var(--font);font-variant-numeric:tabular-nums;border-collapse:collapse}
+.monthly-report :is(th,td){text-align:right;padding:10px 6px;border-bottom:1px solid var(--line);white-space:normal}
+.monthly-report th:first-child{text-align:left}
+.monthly-report thead{background:#edf3ff}
+.monthly-report li{margin-bottom:12px;line-height:1.6}
+@media(max-width:600px){.monthly-report table{font-size:12px}.monthly-report :is(th,td){padding:8px 2px}}
+@media print{.monthly-report figure,.monthly-report table{break-inside:avoid}.reading .issuer-depth{background:white}}
+.monthly-report table td{white-space:nowrap;overflow-wrap:normal}
+.monthly-report th:nth-child(2){min-width:30px}

@@ -24,7 +24,7 @@ $193.50 – $196.94
 
 $90.00 – $210.65
 
-[Filings](https://asxbiotech.com.au/companies/csl/#announcements) [Catalysts](https://asxbiotech.com.au/companies/csl/#catalysts) [Financials](https://asxbiotech.com.au/companies/csl/#financials) [Dilution](https://asxbiotech.com.au/companies/csl/#ownership) [Company](https://asxbiotech.com.au/companies/csl/#company)
+[Research note →](https://asxbiotech.com.au/company-research/csl/#evidence) [Filings](https://asxbiotech.com.au/companies/csl/#announcements) [Catalysts](https://asxbiotech.com.au/companies/csl/#catalysts) [Financials](https://asxbiotech.com.au/companies/csl/#financials) [Dilution](https://asxbiotech.com.au/companies/csl/#ownership) [Company](https://asxbiotech.com.au/companies/csl/#company)
 
 ### Share price
 

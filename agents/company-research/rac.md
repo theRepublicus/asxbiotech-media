@@ -1,16 +1,32 @@
-# RAC · Are HARNESS-1 site openings translating into enrolment?
+# Racura Oncology (ASX:RAC) · Are HARNESS-1 site openings translating into enrolment?
 
 Canonical source: https://asxbiotech.com.au/company-research/rac/
 
 [Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
-## RAC · Are HARNESS-1 site openings translating into enrolment?
+## Racura Oncology (ASX:RAC) · Are HARNESS-1 site openings translating into enrolment?
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
 Snapshot 23 December 2026
 
 A St Leonards initiation visit prepares a site to recruit. Look for patients screened and treated across active HARNESS-1 sites. EMILI enrolment concerns a different cancer and cannot answer that question.
+
+ASX:RAC · Reviewed 23 December 2026
+
+### How many HARNESS-1 patients have actually received RC220?
+
+Racura Oncology reported two people treated at 50 mg/m² in its December review. After the first participant developed colitis outside the safety observation period, the safety committee requested a second patient at that dose. Neither experienced a dose-limiting toxicity. The committee cleared escalation in October. The report does not establish what caused the colitis or whether the treatment slows tumour growth.
+
+The four active Australian hospitals and the two treated patients measure different stages of the trial. The three newly activated centres were screening people for the observational stage, which looks for tumour DNA in blood. Monash Health had a patient in final screening for 100 mg/m². St Leonards had approvals and a visit planned for early January 2027. Counting that centre as open or the Monash patient as dosed would overstate progress.
+
+At 30 September, A$30.735 million in cash divided by A$3.542 million in quarterly operating outflow gave the reported 8.68 quarters of cover. That calculation holds spending constant. It cannot tell us how much of that cash each additional site will use.
+
+#### What to watch
+
+Look for confirmation of the first 100 mg/m² dose and the next safety decision. To assess whether expansion speeds recruitment, compare participants dosed per month after the new sites open with the earlier pace, keeping the separate CPACS trial out of the count.
+
+[Year in review · 23 Dec 2026 · p. 2](https://announcements.asx.com.au/asxpdf/20261223/pdf/0785h4n7dqz42p.pdf#page=2) [Site activation · 18 Dec 2026 · pp. 1–2](https://announcements.asx.com.au/asxpdf/20261218/pdf/077zxbpj2jy3tx.pdf#page=1) [Cash cover · 22 Oct 2026 · p. 11](https://announcements.asx.com.au/asxpdf/20261022/pdf/075mst8lft9pgf.pdf#page=11)
 
 ### Evidence to follow
 

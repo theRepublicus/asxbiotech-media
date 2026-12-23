@@ -1,16 +1,32 @@
-# MSB · Can Ryoncil growth narrow Mesoblast’s funding gap?
+# Mesoblast (ASX:MSB) · Can Ryoncil growth narrow Mesoblast’s funding gap?
 
 Canonical source: https://asxbiotech.com.au/company-research/msb/
 
 [Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
-## MSB · Can Ryoncil growth narrow Mesoblast’s funding gap?
+## Mesoblast (ASX:MSB) · Can Ryoncil growth narrow Mesoblast’s funding gap?
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
 Snapshot 23 December 2026
 
 Compare the change in annual revenue with the movement in net losses and operating cash. Back pain trial results concern a separate indication and should be evaluated independently of Ryoncil sales.
+
+ASX:MSB · Reviewed 23 December 2026
+
+### Why Mesoblast’s cash fell by more than its operating outflow
+
+Mesoblast ended September with US$98.545 million, down from US$102.914 million at the start of the quarter. Operating activities accounted for US$2.128 million of the US$4.369 million decrease, or about 49%. Reading only the operating figure would miss just over half the decline in available cash.
+
+The remainder can be traced through the cash flow statement. Investing used US$1.827 million and financing used US$454,000. A favourable US$40,000 currency effect reduced the combined outflow. These amounts reconcile to the closing balance and explain why a single quarter’s operating spend is a weak basis for estimating how long the balance will last.
+
+Ryoncil generated preliminary quarterly net revenue of US$28 million. The cash statement shows US$35.433 million in customer receipts across the business. Collections can relate to earlier sales and the two figures cover different activities. Subtracting one from the other cannot measure the product’s profit.
+
+#### What to watch
+
+Check whether customer collections continue to cover more of the operating payments as the adult graft-versus-host disease trial recruits. The 23 December manufacturing announcement concerns rexlemestrocel-L, a separate candidate. Its proposed cost reductions cannot yet be counted as realised savings on Ryoncil.
+
+[Revenue and cash flows · 29 Oct 2026 · pp. 1–2, 4–6](https://announcements.asx.com.au/asxpdf/20261029/pdf/075ynddjbpmhwr.pdf#page=1) [Manufacturing plans · 23 Dec 2026 · p. 1](https://announcements.asx.com.au/asxpdf/20261223/pdf/0785sh1vcz8sy7.pdf#page=1)
 
 ### Evidence to follow
 

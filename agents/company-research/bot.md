@@ -1,16 +1,32 @@
-# BOT · Does Sofdra use continue after the first prescription?
+# Botanix Pharmaceuticals (ASX:BOT) · Does Sofdra use continue after the first prescription?
 
 Canonical source: https://asxbiotech.com.au/company-research/bot/
 
 [Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
-## BOT · Does Sofdra use continue after the first prescription?
+## Botanix Pharmaceuticals (ASX:BOT) · Does Sofdra use continue after the first prescription?
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
 Snapshot 23 December 2026
 
 Compare new prescriptions with paid refills. Evidence on the onset and duration of sweat reduction may help explain patient experience, while refills show whether use persists.
+
+ASX:BOT · Reviewed 23 December 2026
+
+### Sofdra refills and the limits of six weeks of treatment data
+
+Botanix’s October model assumed an increase from 5.1 to 6.1 prescription fills per patient per year. One extra fill on a base of 5.1 gives a 19.6% increase in volume at a fixed patient count. That explains the scale of the company’s 20% net sales scenario if revenue per fill holds. Management explicitly described this as a model. It did not report achieving 6.1 fills.
+
+The December analysis offers a reason patients might continue treatment. The two Cardigan trials assigned 353 people to Sofdra and 348 to inactive gel for 42 days. At the end of treatment, 50.7% of 317 assessed Sofdra patients met the threshold of at least 70% less measured sweat. The odds ratio versus inactive gel was 2.22. By day 57, about two weeks after stopping, similar proportions in both groups had moved back towards baseline.
+
+This was an exploratory analysis of pooled trial data. Its denominator of 317 excludes 36 Sofdra participants from that particular assessment. Neither the clinical endpoint nor the 35,130 prescriptions shipped in the September quarter tells us how many first-time customers paid for a second supply.
+
+#### What to watch
+
+Compare the proportion of new patients who refill within the same follow-up period across successive groups. Separating insured and non-covered refills would help show whether changes in out-of-pocket cost coincide with changes in continued use.
+
+[Cardigan analysis · 10 Dec 2026 · pp. 1–2](https://announcements.asx.com.au/asxpdf/20261210/pdf/077pd4lqt54dr2.pdf#page=1) [Shipments and model · 27 Oct 2026 · pp. 1–2](https://announcements.asx.com.au/asxpdf/20261027/pdf/075tpcwqc84108.pdf#page=1)
 
 ### Evidence to follow
 

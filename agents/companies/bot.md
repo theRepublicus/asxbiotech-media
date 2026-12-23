@@ -24,7 +24,7 @@ $0.0090 – $0.0090
 
 $0.0080 – $0.150
 
-[Filings](https://asxbiotech.com.au/companies/bot/#announcements) [Catalysts](https://asxbiotech.com.au/companies/bot/#catalysts) [Financials](https://asxbiotech.com.au/companies/bot/#financials) [Dilution](https://asxbiotech.com.au/companies/bot/#ownership) [Company](https://asxbiotech.com.au/companies/bot/#company)
+[Research note →](https://asxbiotech.com.au/company-research/bot/#evidence) [Filings](https://asxbiotech.com.au/companies/bot/#announcements) [Catalysts](https://asxbiotech.com.au/companies/bot/#catalysts) [Financials](https://asxbiotech.com.au/companies/bot/#financials) [Dilution](https://asxbiotech.com.au/companies/bot/#ownership) [Company](https://asxbiotech.com.au/companies/bot/#company)
 
 ### Share price
 

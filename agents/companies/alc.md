@@ -24,7 +24,7 @@ $1.13 – $1.16
 
 $0.830 – $1.45
 
-[Filings](https://asxbiotech.com.au/companies/alc/#announcements) [Watch](https://asxbiotech.com.au/companies/alc/#catalysts) [Financials](https://asxbiotech.com.au/companies/alc/#financials) [Dilution](https://asxbiotech.com.au/companies/alc/#ownership) [Company](https://asxbiotech.com.au/companies/alc/#company)
+[Research note →](https://asxbiotech.com.au/company-research/alc/#evidence) [Filings](https://asxbiotech.com.au/companies/alc/#announcements) [Watch](https://asxbiotech.com.au/companies/alc/#catalysts) [Financials](https://asxbiotech.com.au/companies/alc/#financials) [Dilution](https://asxbiotech.com.au/companies/alc/#ownership) [Company](https://asxbiotech.com.au/companies/alc/#company)
 
 ### Share price
 

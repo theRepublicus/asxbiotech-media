@@ -4,6 +4,12 @@ Canonical source: https://asxbiotech.com.au/tools/
 
 ## Research
 
+Monthly research · December 2026
+
+### [Cash cover and share growth across 41 ASX biotechs →](https://asxbiotech.com.au/sector/biotech-monthly-2026-12/)
+
+Compare September cash cover with the previous year’s share growth. Explore financing and clinical results through 23 December, or download the charts and data.
+
 ### Update schedule
 
 Site refreshes are scheduled every six hours. The latest data snapshot is dated 23 Dec 2026 .

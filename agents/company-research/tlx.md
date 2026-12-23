@@ -1,16 +1,32 @@
-# TLX · What still has to happen for the ITM transaction to close?
+# Telix Pharmaceuticals (ASX:TLX) · What still has to happen for the ITM transaction to close?
 
 Canonical source: https://asxbiotech.com.au/company-research/tlx/
 
 [Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
-## TLX · What still has to happen for the ITM transaction to close?
+## Telix Pharmaceuticals (ASX:TLX) · What still has to happen for the ITM transaction to close?
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
 Snapshot 23 December 2026
 
 Check the precise ITM-11 regulatory condition and any other outstanding approvals in the transaction documents. A development affecting the deal should be assessed separately from Illuccix sales.
+
+ASX:TLX · Reviewed 23 December 2026
+
+### Which FDA filing matters for Telix’s acquisition of ITM?
+
+Telix shareholders approved three share issues on 1 December. The first covered upfront consideration, the second a regulatory milestone and the third future sales milestones. The poll recorded 99.27% support for the first resolution. The vote authorised issuing the shares. It did not establish that ITM shareholders had received them or that the transaction had closed.
+
+The relevant application concerns ITM-11, a treatment candidate for neuroendocrine tumours. The chair described two routes to meeting the condition. ITM could resubmit the US new drug application, or make significant progress towards resubmission that Telix considers satisfactory. The chief executive reported a Type A meeting with the FDA. A favourable account of that discussion alone cannot establish that the parties have met the condition.
+
+The 16 December resubmission concerned Zircaix, a PET imaging candidate for clear cell renal cell carcinoma. This is a separate biologics application. Telix’s unaudited September-quarter figures also describe its existing operations. Precision Medicine generated US$201 million of US$245 million in group revenue, about 82%, primarily from Illuccix and Gozellix.
+
+#### What to watch
+
+Look for explicit confirmation of the ITM-11 condition and formal completion. At settlement, compare the shares actually issued with the chair’s estimate that ITM holders would own about 23.7% of Telix. Later milestone shares depend on further events.
+
+[Shareholder poll · 1 Dec 2026 · pp. 1, 3](https://announcements.asx.com.au/asxpdf/20261201/pdf/077b1snd230d9r.pdf#page=1) [Closing conditions · 1 Dec 2026 · pp. 3, 8](https://announcements.asx.com.au/asxpdf/20261201/pdf/0779rxwvfwr8c3.pdf#page=3) [Zircaix submission · 16 Dec 2026 · p. 1](https://announcements.asx.com.au/asxpdf/20261216/pdf/077wpd58skt1m5.pdf#page=1) [Quarterly revenue · 21 Oct 2026 · p. 1](https://announcements.asx.com.au/asxpdf/20261021/pdf/075kxcfh7744m1.pdf#page=1)
 
 ### Evidence to follow
 

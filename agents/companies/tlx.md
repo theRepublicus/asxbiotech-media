@@ -24,7 +24,7 @@ $13.52 – $13.85
 
 $8.26 – $18.22
 
-[Filings](https://asxbiotech.com.au/companies/tlx/#announcements) [Catalysts](https://asxbiotech.com.au/companies/tlx/#catalysts) [Financials](https://asxbiotech.com.au/companies/tlx/#financials) [Dilution](https://asxbiotech.com.au/companies/tlx/#ownership) [Company](https://asxbiotech.com.au/companies/tlx/#company)
+[Research note →](https://asxbiotech.com.au/company-research/tlx/#evidence) [Filings](https://asxbiotech.com.au/companies/tlx/#announcements) [Catalysts](https://asxbiotech.com.au/companies/tlx/#catalysts) [Financials](https://asxbiotech.com.au/companies/tlx/#financials) [Dilution](https://asxbiotech.com.au/companies/tlx/#ownership) [Company](https://asxbiotech.com.au/companies/tlx/#company)
 
 ### Share price
 

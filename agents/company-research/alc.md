@@ -1,16 +1,30 @@
-# ALC · How much of Miya Flow is live in hospitals?
+# Alcidion Group (ASX:ALC) · How much of Miya Flow is live in hospitals?
 
 Canonical source: https://asxbiotech.com.au/company-research/alc/
 
 [Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
-## ALC · How much of Miya Flow is live in hospitals?
+## Alcidion Group (ASX:ALC) · How much of Miya Flow is live in hospitals?
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
 Snapshot 23 December 2026
 
 Count hospitals using the system in daily care and compare that number with contracted sites. A gap can push recurring service revenue into later periods even after an agreement is signed.
+
+ASX:ALC · Reviewed 23 December 2026
+
+### What does the Miya Flow contract tell us about hospital adoption?
+
+Northern Care Alliance agreed to replace ExtraMed Flow at Salford Royal Hospital and extend Miya Flow to additional sites across the trust. Alcidion put the initial three-year contract at A$7.5 million. The two optional years sit outside that initial term.
+
+Alcidion expected to recognise about A$4.5 million in FY27. That works out to 60% of the initial contract value, but it includes six months of the existing ExtraMed subscription during implementation. Treating the full A$4.5 million as new Miya Flow sales would overstate the contribution from the rollout.
+
+#### What to watch
+
+Look for the date each hospital begins using Miya Flow and the revenue recognised after the old subscription ends. The A$50 million in FY27 contracted revenue reported at 30 September includes renewals across the group. It cannot tell us how many wards are using the product.
+
+[Northern Care Alliance terms · 30 Sep 2026 · p. 1](https://announcements.asx.com.au/asxpdf/20260930/pdf/074q3vw93t7dbt.pdf#page=1) [FY27 trading update · 29 Oct 2026 · p. 1](https://announcements.asx.com.au/asxpdf/20261029/pdf/075y3j08z9kzlk.pdf#page=1)
 
 ### Evidence to follow
 

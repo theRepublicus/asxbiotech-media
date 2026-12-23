@@ -24,7 +24,7 @@ $5.46 – $5.78
 
 $5.19 – $13.48
 
-[Filings](https://asxbiotech.com.au/companies/cuv/#announcements) [Catalysts](https://asxbiotech.com.au/companies/cuv/#catalysts) [Financials](https://asxbiotech.com.au/companies/cuv/#financials) [Dilution](https://asxbiotech.com.au/companies/cuv/#ownership) [Company](https://asxbiotech.com.au/companies/cuv/#company)
+[Research note →](https://asxbiotech.com.au/company-research/cuv/#evidence) [Filings](https://asxbiotech.com.au/companies/cuv/#announcements) [Catalysts](https://asxbiotech.com.au/companies/cuv/#catalysts) [Financials](https://asxbiotech.com.au/companies/cuv/#financials) [Dilution](https://asxbiotech.com.au/companies/cuv/#ownership) [Company](https://asxbiotech.com.au/companies/cuv/#company)
 
 ### Share price
 

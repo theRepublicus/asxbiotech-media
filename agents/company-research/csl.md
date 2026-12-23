@@ -1,16 +1,30 @@
-# CSL · How much of CSL’s earnings change reached operating cash flow?
+# CSL Limited (ASX:CSL) · How much of CSL’s earnings change reached operating cash flow?
 
 Canonical source: https://asxbiotech.com.au/company-research/csl/
 
 [Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
-## CSL · How much of CSL’s earnings change reached operating cash flow?
+## CSL Limited (ASX:CSL) · How much of CSL’s earnings change reached operating cash flow?
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
 Snapshot 23 December 2026
 
 Reconcile the annual result with operating cash generation before attributing a change to demand for immunoglobulins. Separate non-cash charges and inventory movements from the economics of plasma collection.
+
+ASX:CSL · Reviewed 23 December 2026
+
+### How did CSL report a loss while generating operating cash?
+
+CSL shareholders went from a US$3.002 billion profit in FY25 to a US$2.579 billion loss in FY26. The US$5.581 billion swing dwarfed the US$49 million fall in net operating cash inflow, from US$3.561 billion to US$3.512 billion.
+
+CSL recognised US$7.1 billion of pre-tax impairments during FY26. A write-down reduces the carrying value of an asset without requiring an equivalent cash payment that year. The charge still matters because it reflects a revision to the value management expects to recover. Adding a pre-tax impairment directly to an after-tax loss would mix accounting bases.
+
+#### What to watch
+
+The company’s 1% revenue decline in the results release uses constant exchange rates. The annual comparison on this page uses reported US dollars. For the next period, compare both bases and check how much cash remains after investment before drawing conclusions about dividend capacity.
+
+[FY26 financial statements · 18 Aug 2026 · pp. 93, 96](https://announcements.asx.com.au/asxpdf/20260818/pdf/072vppn8s55bwq.pdf#page=93) [FY26 results · 18 Aug 2026 · pp. 2, 5](https://announcements.asx.com.au/asxpdf/20260818/pdf/072vps0nphgdnj.pdf#page=2)
 
 ### Evidence to follow
 

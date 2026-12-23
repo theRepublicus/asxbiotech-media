@@ -1,16 +1,30 @@
-# ADO · How much of the grant can support operations?
+# ANTEOTECH LTD (ASX:ADO) · How much of the grant can support operations?
 
 Canonical source: https://asxbiotech.com.au/company-research/ado/
 
 [Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
-## ADO · How much of the grant can support operations?
+## ANTEOTECH LTD (ASX:ADO) · How much of the grant can support operations?
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
 Snapshot 23 December 2026
 
 Match the ARENA milestone to its payment conditions and any spending requirement. The grant headline can overstate cash available for the separate life sciences supply business.
+
+ASX:ADO · Reviewed 23 December 2026
+
+### Why did AnteoTech use so little operating cash in September?
+
+For the quarter ended 30 September 2026, AnteoTech reported an unaudited A$28,000 operating cash outflow. The figure includes A$1.906 million of government grants and tax incentives. The company separately identified a research and development tax refund of about A$1.9 million.
+
+Removing the entire grants and incentives line while leaving every other cash movement unchanged gives an outflow of A$1.934 million. This calculation illustrates how one category affects the quarter. It does not estimate future spending. Customer receipts were A$200,134, including A$134,138 from the Serum Institute of India, or about 67% of receipts.
+
+#### What to watch
+
+Compare customer collections across several quarters. Track the ARENA grant separately. The extension of its initial milestone deadline to 13 May 2027 gave the company more time, without establishing a fresh cash receipt.
+
+[Activities and Appendix 4C · 29 Oct 2026 · pp. 2, 11, 15](https://announcements.asx.com.au/asxpdf/20261029/pdf/075ygxcfsq6v10.pdf#page=2)
 
 ### Evidence to follow
 

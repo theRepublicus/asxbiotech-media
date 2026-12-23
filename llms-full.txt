@@ -51,7 +51,7 @@ Cash-flow breakeven in Q4 2026
 
 [Company analysis →](https://asxbiotech.com.au/companies/)
 
-[State of ASX Biotech — September quarter 2026 Net operating cash outflows fell 6.3% at the five companies with the largest June outflows, taken together. They rose 8.9% across the other 29. The combined increase of 1.2% hides that split.](https://asxbiotech.com.au/sector/state-of-asx-biotech-2026-09/) [Which ASX biotech trial targets changed in 2026? We compared 6 clinical milestones at four ASX companies. Cambium Bio pushed back two targets for the same trial. Two targets held, one window widened and one trial stopped.](https://asxbiotech.com.au/sector/clinical-guidance-changes-2026/) [How quarterly operating cash outflows changed across ASX biotech Quarterly operating cash outflows increased at 15 of the 34 companies with comparable reports and fell at 19. The median change was -15.0%.](https://asxbiotech.com.au/sector/quarterly-cash-flows/) [Which ASX companies have multiple clinical milestones ahead? 45 of 118 covered issuers have a dated clinical or regulatory milestone. Together they account for 90 entries. The five issuers with the most entries account for 28% of the calendar.](https://asxbiotech.com.au/sector/clinical-outlook/)
+[ASX biotechs with less September cash cover had higher median share growth in the year to June Of 25 companies with less than a year of cash cover in September, 18 had increased their share count by at least 25% in the year to June 2026. Only two of the 16 companies with longer cover crossed that threshold.](https://asxbiotech.com.au/sector/biotech-monthly-2026-12/) [State of ASX Biotech — September quarter 2026 Net operating cash outflows fell 6.3% at the five companies with the largest June outflows, taken together. They rose 8.9% across the other 29. The combined increase of 1.2% hides that split.](https://asxbiotech.com.au/sector/state-of-asx-biotech-2026-09/) [Which ASX biotech trial targets changed in 2026? We compared 6 clinical milestones at four ASX companies. Cambium Bio pushed back two targets for the same trial. Two targets held, one window widened and one trial stopped.](https://asxbiotech.com.au/sector/clinical-guidance-changes-2026/) [How quarterly operating cash outflows changed across ASX biotech Quarterly operating cash outflows increased at 15 of the 34 companies with comparable reports and fell at 19. The median change was -15.0%.](https://asxbiotech.com.au/sector/quarterly-cash-flows/) [Which ASX companies have multiple clinical milestones ahead? 45 of 118 covered issuers have a dated clinical or regulatory milestone. Together they account for 90 entries. The five issuers with the most entries account for 28% of the calendar.](https://asxbiotech.com.au/sector/clinical-outlook/)
 
 ---
 
@@ -10335,13 +10335,13 @@ A$45.74m
 
 Volume
 
-3,164,340
+3,165,106
 
 52-week range
 
 $0.010 – $0.049
 
-[Filings](https://asxbiotech.com.au/companies/ado/#announcements) [Catalysts](https://asxbiotech.com.au/companies/ado/#catalysts) [Financials](https://asxbiotech.com.au/companies/ado/#financials) [Dilution](https://asxbiotech.com.au/companies/ado/#ownership) [Company](https://asxbiotech.com.au/companies/ado/#company)
+[Research note →](https://asxbiotech.com.au/company-research/ado/#evidence) [Filings](https://asxbiotech.com.au/companies/ado/#announcements) [Catalysts](https://asxbiotech.com.au/companies/ado/#catalysts) [Financials](https://asxbiotech.com.au/companies/ado/#financials) [Dilution](https://asxbiotech.com.au/companies/ado/#ownership) [Company](https://asxbiotech.com.au/companies/ado/#company)
 
 ### Share price
 
@@ -11225,7 +11225,7 @@ $1.13 – $1.16
 
 $0.830 – $1.45
 
-[Filings](https://asxbiotech.com.au/companies/alc/#announcements) [Watch](https://asxbiotech.com.au/companies/alc/#catalysts) [Financials](https://asxbiotech.com.au/companies/alc/#financials) [Dilution](https://asxbiotech.com.au/companies/alc/#ownership) [Company](https://asxbiotech.com.au/companies/alc/#company)
+[Research note →](https://asxbiotech.com.au/company-research/alc/#evidence) [Filings](https://asxbiotech.com.au/companies/alc/#announcements) [Watch](https://asxbiotech.com.au/companies/alc/#catalysts) [Financials](https://asxbiotech.com.au/companies/alc/#financials) [Dilution](https://asxbiotech.com.au/companies/alc/#ownership) [Company](https://asxbiotech.com.au/companies/alc/#company)
 
 ### Share price
 
@@ -15073,7 +15073,7 @@ $0.0090 – $0.0090
 
 $0.0080 – $0.150
 
-[Filings](https://asxbiotech.com.au/companies/bot/#announcements) [Catalysts](https://asxbiotech.com.au/companies/bot/#catalysts) [Financials](https://asxbiotech.com.au/companies/bot/#financials) [Dilution](https://asxbiotech.com.au/companies/bot/#ownership) [Company](https://asxbiotech.com.au/companies/bot/#company)
+[Research note →](https://asxbiotech.com.au/company-research/bot/#evidence) [Filings](https://asxbiotech.com.au/companies/bot/#announcements) [Catalysts](https://asxbiotech.com.au/companies/bot/#catalysts) [Financials](https://asxbiotech.com.au/companies/bot/#financials) [Dilution](https://asxbiotech.com.au/companies/bot/#ownership) [Company](https://asxbiotech.com.au/companies/bot/#company)
 
 ### Share price
 
@@ -15319,7 +15319,7 @@ Canonical source: https://asxbiotech.com.au/companies/can/
 
 ASX · CAN / Life sciences
 
-A$0.0050 Last price · retrieved 23 Dec 2026
+A$0.0040 Last price · retrieved 23 Dec 2026
 
 Market cap
 
@@ -15327,7 +15327,7 @@ A$8.30m
 
 Volume
 
-0
+16,525
 
 52-week range
 
@@ -15942,7 +15942,7 @@ Canonical source: https://asxbiotech.com.au/companies/cmb/
 
 ASX · CMB / Life sciences
 
-A$0.320 Last price · retrieved 23 Dec 2026
+A$0.350 Last price · retrieved 23 Dec 2026
 
 Market cap
 
@@ -15950,7 +15950,7 @@ A$14.15m
 
 Volume
 
-0
+3,200
 
 52-week range
 
@@ -16896,7 +16896,7 @@ $193.50 – $196.94
 
 $90.00 – $210.65
 
-[Filings](https://asxbiotech.com.au/companies/csl/#announcements) [Catalysts](https://asxbiotech.com.au/companies/csl/#catalysts) [Financials](https://asxbiotech.com.au/companies/csl/#financials) [Dilution](https://asxbiotech.com.au/companies/csl/#ownership) [Company](https://asxbiotech.com.au/companies/csl/#company)
+[Research note →](https://asxbiotech.com.au/company-research/csl/#evidence) [Filings](https://asxbiotech.com.au/companies/csl/#announcements) [Catalysts](https://asxbiotech.com.au/companies/csl/#catalysts) [Financials](https://asxbiotech.com.au/companies/csl/#financials) [Dilution](https://asxbiotech.com.au/companies/csl/#ownership) [Company](https://asxbiotech.com.au/companies/csl/#company)
 
 ### Share price
 
@@ -17723,7 +17723,7 @@ $5.46 – $5.78
 
 $5.19 – $13.48
 
-[Filings](https://asxbiotech.com.au/companies/cuv/#announcements) [Catalysts](https://asxbiotech.com.au/companies/cuv/#catalysts) [Financials](https://asxbiotech.com.au/companies/cuv/#financials) [Dilution](https://asxbiotech.com.au/companies/cuv/#ownership) [Company](https://asxbiotech.com.au/companies/cuv/#company)
+[Research note →](https://asxbiotech.com.au/company-research/cuv/#evidence) [Filings](https://asxbiotech.com.au/companies/cuv/#announcements) [Catalysts](https://asxbiotech.com.au/companies/cuv/#catalysts) [Financials](https://asxbiotech.com.au/companies/cuv/#financials) [Dilution](https://asxbiotech.com.au/companies/cuv/#ownership) [Company](https://asxbiotech.com.au/companies/cuv/#company)
 
 ### Share price
 
@@ -18793,7 +18793,7 @@ A$13.68m
 
 Volume
 
-7,330
+394,830
 
 52-week range
 
@@ -19777,7 +19777,7 @@ A$6.42m
 
 Volume
 
-15,101,751
+15,301,751
 
 52-week range
 
@@ -21863,7 +21863,7 @@ A$11.81m
 
 Volume
 
-76,413
+76,777
 
 52-week range
 
@@ -24522,7 +24522,7 @@ A$14.05m
 
 Volume
 
-1,628,347
+1,655,779
 
 52-week range
 
@@ -25507,7 +25507,7 @@ Canonical source: https://asxbiotech.com.au/companies/lgp/
 
 ASX · LGP / Life sciences
 
-A$0.068 Last price · retrieved 23 Dec 2026
+A$0.065 Last price · retrieved 23 Dec 2026
 
 Market cap
 
@@ -25515,7 +25515,7 @@ A$56.30m
 
 Volume
 
-14,705
+17,214
 
 52-week range
 
@@ -26368,7 +26368,7 @@ $1.74 – $1.78
 
 $1.60 – $3.31
 
-[Filings](https://asxbiotech.com.au/companies/msb/#announcements) [Catalysts](https://asxbiotech.com.au/companies/msb/#catalysts) [Financials](https://asxbiotech.com.au/companies/msb/#financials) [Dilution](https://asxbiotech.com.au/companies/msb/#ownership) [Company](https://asxbiotech.com.au/companies/msb/#company)
+[Research note →](https://asxbiotech.com.au/company-research/msb/#evidence) [Filings](https://asxbiotech.com.au/companies/msb/#announcements) [Catalysts](https://asxbiotech.com.au/companies/msb/#catalysts) [Financials](https://asxbiotech.com.au/companies/msb/#financials) [Dilution](https://asxbiotech.com.au/companies/msb/#ownership) [Company](https://asxbiotech.com.au/companies/msb/#company)
 
 ### Share price
 
@@ -28174,7 +28174,7 @@ $22.09 – $22.57
 
 $11.00 – $24.55
 
-[Filings](https://asxbiotech.com.au/companies/neu/#announcements) [Catalysts](https://asxbiotech.com.au/companies/neu/#catalysts) [Financials](https://asxbiotech.com.au/companies/neu/#financials) [Dilution](https://asxbiotech.com.au/companies/neu/#ownership) [Company](https://asxbiotech.com.au/companies/neu/#company)
+[Research note →](https://asxbiotech.com.au/company-research/neu/#evidence) [Filings](https://asxbiotech.com.au/companies/neu/#announcements) [Catalysts](https://asxbiotech.com.au/companies/neu/#catalysts) [Financials](https://asxbiotech.com.au/companies/neu/#financials) [Dilution](https://asxbiotech.com.au/companies/neu/#ownership) [Company](https://asxbiotech.com.au/companies/neu/#company)
 
 ### Share price
 
@@ -32829,7 +32829,7 @@ $1.45 – $1.53
 
 $1.19 – $3.60
 
-[Filings](https://asxbiotech.com.au/companies/rac/#announcements) [Catalysts](https://asxbiotech.com.au/companies/rac/#catalysts) [Financials](https://asxbiotech.com.au/companies/rac/#financials) [Dilution](https://asxbiotech.com.au/companies/rac/#ownership) [Company](https://asxbiotech.com.au/companies/rac/#company)
+[Research note →](https://asxbiotech.com.au/company-research/rac/#evidence) [Filings](https://asxbiotech.com.au/companies/rac/#announcements) [Catalysts](https://asxbiotech.com.au/companies/rac/#catalysts) [Financials](https://asxbiotech.com.au/companies/rac/#financials) [Dilution](https://asxbiotech.com.au/companies/rac/#ownership) [Company](https://asxbiotech.com.au/companies/rac/#company)
 
 ### Share price
 
@@ -33147,7 +33147,7 @@ A$14.13m
 
 Volume
 
-2,273,206
+14,273,206
 
 52-week range
 
@@ -35782,7 +35782,7 @@ $13.52 – $13.85
 
 $8.26 – $18.22
 
-[Filings](https://asxbiotech.com.au/companies/tlx/#announcements) [Catalysts](https://asxbiotech.com.au/companies/tlx/#catalysts) [Financials](https://asxbiotech.com.au/companies/tlx/#financials) [Dilution](https://asxbiotech.com.au/companies/tlx/#ownership) [Company](https://asxbiotech.com.au/companies/tlx/#company)
+[Research note →](https://asxbiotech.com.au/company-research/tlx/#evidence) [Filings](https://asxbiotech.com.au/companies/tlx/#announcements) [Catalysts](https://asxbiotech.com.au/companies/tlx/#catalysts) [Financials](https://asxbiotech.com.au/companies/tlx/#financials) [Dilution](https://asxbiotech.com.au/companies/tlx/#ownership) [Company](https://asxbiotech.com.au/companies/tlx/#company)
 
 ### Share price
 
@@ -37828,19 +37828,33 @@ Cash stood at A$15.87m on 30 September 2026. Operations used A$6.21m in the [qua
 
 ---
 
-# ADO · How much of the grant can support operations?
+# ANTEOTECH LTD (ASX:ADO) · How much of the grant can support operations?
 
 Canonical source: https://asxbiotech.com.au/company-research/ado/
 
 [Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
-## ADO · How much of the grant can support operations?
+## ANTEOTECH LTD (ASX:ADO) · How much of the grant can support operations?
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
 Snapshot 23 December 2026
 
 Match the ARENA milestone to its payment conditions and any spending requirement. The grant headline can overstate cash available for the separate life sciences supply business.
+
+ASX:ADO · Reviewed 23 December 2026
+
+### Why did AnteoTech use so little operating cash in September?
+
+For the quarter ended 30 September 2026, AnteoTech reported an unaudited A$28,000 operating cash outflow. The figure includes A$1.906 million of government grants and tax incentives. The company separately identified a research and development tax refund of about A$1.9 million.
+
+Removing the entire grants and incentives line while leaving every other cash movement unchanged gives an outflow of A$1.934 million. This calculation illustrates how one category affects the quarter. It does not estimate future spending. Customer receipts were A$200,134, including A$134,138 from the Serum Institute of India, or about 67% of receipts.
+
+#### What to watch
+
+Compare customer collections across several quarters. Track the ARENA grant separately. The extension of its initial milestone deadline to 13 May 2027 gave the company more time, without establishing a fresh cash receipt.
+
+[Activities and Appendix 4C · 29 Oct 2026 · pp. 2, 11, 15](https://announcements.asx.com.au/asxpdf/20261029/pdf/075ygxcfsq6v10.pdf#page=2)
 
 ### Evidence to follow
 
@@ -37960,19 +37974,33 @@ Cash stood at A$11.60m on 30 September 2026. Operations used A$2.73m in the [qua
 
 ---
 
-# ALC · How much of Miya Flow is live in hospitals?
+# Alcidion Group (ASX:ALC) · How much of Miya Flow is live in hospitals?
 
 Canonical source: https://asxbiotech.com.au/company-research/alc/
 
 [Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
-## ALC · How much of Miya Flow is live in hospitals?
+## Alcidion Group (ASX:ALC) · How much of Miya Flow is live in hospitals?
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
 Snapshot 23 December 2026
 
 Count hospitals using the system in daily care and compare that number with contracted sites. A gap can push recurring service revenue into later periods even after an agreement is signed.
+
+ASX:ALC · Reviewed 23 December 2026
+
+### What does the Miya Flow contract tell us about hospital adoption?
+
+Northern Care Alliance agreed to replace ExtraMed Flow at Salford Royal Hospital and extend Miya Flow to additional sites across the trust. Alcidion put the initial three-year contract at A$7.5 million. The two optional years sit outside that initial term.
+
+Alcidion expected to recognise about A$4.5 million in FY27. That works out to 60% of the initial contract value, but it includes six months of the existing ExtraMed subscription during implementation. Treating the full A$4.5 million as new Miya Flow sales would overstate the contribution from the rollout.
+
+#### What to watch
+
+Look for the date each hospital begins using Miya Flow and the revenue recognised after the old subscription ends. The A$50 million in FY27 contracted revenue reported at 30 September includes renewals across the group. It cannot tell us how many wards are using the product.
+
+[Northern Care Alliance terms · 30 Sep 2026 · p. 1](https://announcements.asx.com.au/asxpdf/20260930/pdf/074q3vw93t7dbt.pdf#page=1) [FY27 trading update · 29 Oct 2026 · p. 1](https://announcements.asx.com.au/asxpdf/20261029/pdf/075y3j08z9kzlk.pdf#page=1)
 
 ### Evidence to follow
 
@@ -38457,19 +38485,35 @@ Cash stood at A$12.71m on 30 September 2026. Operations generated A$1.96m in the
 
 ---
 
-# BOT · Does Sofdra use continue after the first prescription?
+# Botanix Pharmaceuticals (ASX:BOT) · Does Sofdra use continue after the first prescription?
 
 Canonical source: https://asxbiotech.com.au/company-research/bot/
 
 [Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
-## BOT · Does Sofdra use continue after the first prescription?
+## Botanix Pharmaceuticals (ASX:BOT) · Does Sofdra use continue after the first prescription?
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
 Snapshot 23 December 2026
 
 Compare new prescriptions with paid refills. Evidence on the onset and duration of sweat reduction may help explain patient experience, while refills show whether use persists.
+
+ASX:BOT · Reviewed 23 December 2026
+
+### Sofdra refills and the limits of six weeks of treatment data
+
+Botanix’s October model assumed an increase from 5.1 to 6.1 prescription fills per patient per year. One extra fill on a base of 5.1 gives a 19.6% increase in volume at a fixed patient count. That explains the scale of the company’s 20% net sales scenario if revenue per fill holds. Management explicitly described this as a model. It did not report achieving 6.1 fills.
+
+The December analysis offers a reason patients might continue treatment. The two Cardigan trials assigned 353 people to Sofdra and 348 to inactive gel for 42 days. At the end of treatment, 50.7% of 317 assessed Sofdra patients met the threshold of at least 70% less measured sweat. The odds ratio versus inactive gel was 2.22. By day 57, about two weeks after stopping, similar proportions in both groups had moved back towards baseline.
+
+This was an exploratory analysis of pooled trial data. Its denominator of 317 excludes 36 Sofdra participants from that particular assessment. Neither the clinical endpoint nor the 35,130 prescriptions shipped in the September quarter tells us how many first-time customers paid for a second supply.
+
+#### What to watch
+
+Compare the proportion of new patients who refill within the same follow-up period across successive groups. Separating insured and non-covered refills would help show whether changes in out-of-pocket cost coincide with changes in continued use.
+
+[Cardigan analysis · 10 Dec 2026 · pp. 1–2](https://announcements.asx.com.au/asxpdf/20261210/pdf/077pd4lqt54dr2.pdf#page=1) [Shipments and model · 27 Oct 2026 · pp. 1–2](https://announcements.asx.com.au/asxpdf/20261027/pdf/075tpcwqc84108.pdf#page=1)
 
 ### Evidence to follow
 
@@ -38723,19 +38767,33 @@ Cash stood at A$4.37m on 30 September 2026. Operations used A$3.33m in the [quar
 
 ---
 
-# CSL · How much of CSL’s earnings change reached operating cash flow?
+# CSL Limited (ASX:CSL) · How much of CSL’s earnings change reached operating cash flow?
 
 Canonical source: https://asxbiotech.com.au/company-research/csl/
 
 [Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
-## CSL · How much of CSL’s earnings change reached operating cash flow?
+## CSL Limited (ASX:CSL) · How much of CSL’s earnings change reached operating cash flow?
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
 Snapshot 23 December 2026
 
 Reconcile the annual result with operating cash generation before attributing a change to demand for immunoglobulins. Separate non-cash charges and inventory movements from the economics of plasma collection.
+
+ASX:CSL · Reviewed 23 December 2026
+
+### How did CSL report a loss while generating operating cash?
+
+CSL shareholders went from a US$3.002 billion profit in FY25 to a US$2.579 billion loss in FY26. The US$5.581 billion swing dwarfed the US$49 million fall in net operating cash inflow, from US$3.561 billion to US$3.512 billion.
+
+CSL recognised US$7.1 billion of pre-tax impairments during FY26. A write-down reduces the carrying value of an asset without requiring an equivalent cash payment that year. The charge still matters because it reflects a revision to the value management expects to recover. Adding a pre-tax impairment directly to an after-tax loss would mix accounting bases.
+
+#### What to watch
+
+The company’s 1% revenue decline in the results release uses constant exchange rates. The annual comparison on this page uses reported US dollars. For the next period, compare both bases and check how much cash remains after investment before drawing conclusions about dividend capacity.
+
+[FY26 financial statements · 18 Aug 2026 · pp. 93, 96](https://announcements.asx.com.au/asxpdf/20260818/pdf/072vppn8s55bwq.pdf#page=93) [FY26 results · 18 Aug 2026 · pp. 2, 5](https://announcements.asx.com.au/asxpdf/20260818/pdf/072vps0nphgdnj.pdf#page=2)
 
 ### Evidence to follow
 
@@ -38822,19 +38880,33 @@ Cash stood at A$152.90m on 30 September 2026. Operations used A$23.15m in the [q
 
 ---
 
-# CUV · How much can SCENESSE sales fund beyond the existing business?
+# Clinuvel (ASX:CUV) · How much can SCENESSE sales fund beyond the existing business?
 
 Canonical source: https://asxbiotech.com.au/company-research/cuv/
 
 [Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
-## CUV · How much can SCENESSE sales fund beyond the existing business?
+## Clinuvel (ASX:CUV) · How much can SCENESSE sales fund beyond the existing business?
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
 Snapshot 23 December 2026
 
 Compare operating cash generation with research spending. Early work on VLRX-L has a different evidence base from a marketed treatment and should be assessed on its own results.
+
+ASX:CUV · Reviewed 23 December 2026
+
+### What did the CUV105 vitiligo study show?
+
+Clinuvel compared afamelanotide plus narrowband ultraviolet B treatment with the same light treatment alone. The practical question was how much benefit the drug added. In the 16 December topline release, the company reported no statistically significant difference between the groups on its repigmentation assessments at days 140 and 224.
+
+At day 140, 16.88% of the combination group and 13.95% of the light-only group reached T-VASI50, a reduction of at least half in the total Vitiligo Area Scoring Index. That difference of 2.93 percentage points favoured the combination numerically. By day 224 the order had reversed, at 19.40% versus 23.75%. Those percentages alone cannot establish superiority or equivalence.
+
+#### What to watch
+
+Clinuvel said it expected to announce a programme decision in January 2027 after independent expert review. Separate that development decision from the existing use of SCENESSE in erythropoietic protoporphyria. The populations and treatment objectives differ.
+
+[CUV105 results · 16 Dec 2026 · pp. 1, 2](https://announcements.asx.com.au/asxpdf/20261216/pdf/077x0bypw0fgvv.pdf#page=1)
 
 ### Evidence to follow
 
@@ -40012,19 +40084,35 @@ Cash stood at A$3.46m on 30 September 2026. Operations used A$1.16m in the [quar
 
 ---
 
-# MSB · Can Ryoncil growth narrow Mesoblast’s funding gap?
+# Mesoblast (ASX:MSB) · Can Ryoncil growth narrow Mesoblast’s funding gap?
 
 Canonical source: https://asxbiotech.com.au/company-research/msb/
 
 [Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
-## MSB · Can Ryoncil growth narrow Mesoblast’s funding gap?
+## Mesoblast (ASX:MSB) · Can Ryoncil growth narrow Mesoblast’s funding gap?
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
 Snapshot 23 December 2026
 
 Compare the change in annual revenue with the movement in net losses and operating cash. Back pain trial results concern a separate indication and should be evaluated independently of Ryoncil sales.
+
+ASX:MSB · Reviewed 23 December 2026
+
+### Why Mesoblast’s cash fell by more than its operating outflow
+
+Mesoblast ended September with US$98.545 million, down from US$102.914 million at the start of the quarter. Operating activities accounted for US$2.128 million of the US$4.369 million decrease, or about 49%. Reading only the operating figure would miss just over half the decline in available cash.
+
+The remainder can be traced through the cash flow statement. Investing used US$1.827 million and financing used US$454,000. A favourable US$40,000 currency effect reduced the combined outflow. These amounts reconcile to the closing balance and explain why a single quarter’s operating spend is a weak basis for estimating how long the balance will last.
+
+Ryoncil generated preliminary quarterly net revenue of US$28 million. The cash statement shows US$35.433 million in customer receipts across the business. Collections can relate to earlier sales and the two figures cover different activities. Subtracting one from the other cannot measure the product’s profit.
+
+#### What to watch
+
+Check whether customer collections continue to cover more of the operating payments as the adult graft-versus-host disease trial recruits. The 23 December manufacturing announcement concerns rexlemestrocel-L, a separate candidate. Its proposed cost reductions cannot yet be counted as realised savings on Ryoncil.
+
+[Revenue and cash flows · 29 Oct 2026 · pp. 1–2, 4–6](https://announcements.asx.com.au/asxpdf/20261029/pdf/075ynddjbpmhwr.pdf#page=1) [Manufacturing plans · 23 Dec 2026 · p. 1](https://announcements.asx.com.au/asxpdf/20261223/pdf/0785sh1vcz8sy7.pdf#page=1)
 
 ### Evidence to follow
 
@@ -40212,19 +40300,35 @@ Cash stood at A$758,000 on 30 September 2026. Operations used A$538,000 in the [
 
 ---
 
-# NEU · How much of Neuren’s income is repeatable?
+# Neuren Pharmaceuticals (ASX:NEU) · How much of Neuren’s income is repeatable?
 
 Canonical source: https://asxbiotech.com.au/company-research/neu/
 
 [Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
-## NEU · How much of Neuren’s income is repeatable?
+## Neuren Pharmaceuticals (ASX:NEU) · How much of Neuren’s income is repeatable?
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
 Snapshot 23 December 2026
 
 Separate recurring DAYBUE royalties from any milestone receipts in the partner accounts. An NNZ-2591 filing would advance a separate program without changing the royalty base for DAYBUE.
+
+ASX:NEU · Reviewed 23 December 2026
+
+### How much of Neuren’s trofinetide guidance comes from a single sale milestone?
+
+About 38% of Neuren’s 2026 trofinetide income guidance came from one contractual event. Acadia launched DAYBU in Germany in October. Neuren confirmed receipt of US$35 million in cash on 2 December. Divide that payment by the US$92 million midpoint of the US$91 million to US$93 million guidance range to get 38.0%.
+
+Removing that payment leaves US$56 million to US$58 million, matching the company’s 2026 royalty guidance. The corresponding quarterly distinction matters too. Acadia reported US$140 million in third-quarter DAYBUE net sales and Neuren earned US$16.4 million in royalties. Future royalties depend on partner sales, geography and licence tiers.
+
+The European agreement pays 17% on the first US$150 million of annual net sales. The 20% rate applies only to the portion above US$150 million through US$300 million. The first separate sales milestone is US$15 million if calendar-year sales reach US$120 million. Each sales milestone is payable once.
+
+#### What to watch
+
+Look for European sales disclosed separately from global sales before assessing that threshold. For NNZ-2591 in Pitt Hopkins syndrome, the November update identified a different hurdle. Neuren said the sample size for the design favoured by the FDA was impractical. A workable study design remains a separate clinical question.
+
+[Sales and royalties · 5 Nov 2026 · pp. 1–2](https://announcements.asx.com.au/asxpdf/20261105/pdf/07685f3685z4g6.pdf#page=1) [Cash receipt and licence tiers · 2 Dec 2026 · p. 1](https://announcements.asx.com.au/asxpdf/20261202/pdf/077cgnd2j2mvgl.pdf#page=1) [Pitt Hopkins study design · 27 Nov 2026 · p. 1](https://announcements.asx.com.au/asxpdf/20261127/pdf/07750x69n53v94.pdf#page=1)
 
 ### Evidence to follow
 
@@ -40874,19 +40978,35 @@ Cash stood at A$16.82m on 30 September 2026. Operations used A$14.86m in the [qu
 
 ---
 
-# RAC · Are HARNESS-1 site openings translating into enrolment?
+# Racura Oncology (ASX:RAC) · Are HARNESS-1 site openings translating into enrolment?
 
 Canonical source: https://asxbiotech.com.au/company-research/rac/
 
 [Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
-## RAC · Are HARNESS-1 site openings translating into enrolment?
+## Racura Oncology (ASX:RAC) · Are HARNESS-1 site openings translating into enrolment?
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
 Snapshot 23 December 2026
 
 A St Leonards initiation visit prepares a site to recruit. Look for patients screened and treated across active HARNESS-1 sites. EMILI enrolment concerns a different cancer and cannot answer that question.
+
+ASX:RAC · Reviewed 23 December 2026
+
+### How many HARNESS-1 patients have actually received RC220?
+
+Racura Oncology reported two people treated at 50 mg/m² in its December review. After the first participant developed colitis outside the safety observation period, the safety committee requested a second patient at that dose. Neither experienced a dose-limiting toxicity. The committee cleared escalation in October. The report does not establish what caused the colitis or whether the treatment slows tumour growth.
+
+The four active Australian hospitals and the two treated patients measure different stages of the trial. The three newly activated centres were screening people for the observational stage, which looks for tumour DNA in blood. Monash Health had a patient in final screening for 100 mg/m². St Leonards had approvals and a visit planned for early January 2027. Counting that centre as open or the Monash patient as dosed would overstate progress.
+
+At 30 September, A$30.735 million in cash divided by A$3.542 million in quarterly operating outflow gave the reported 8.68 quarters of cover. That calculation holds spending constant. It cannot tell us how much of that cash each additional site will use.
+
+#### What to watch
+
+Look for confirmation of the first 100 mg/m² dose and the next safety decision. To assess whether expansion speeds recruitment, compare participants dosed per month after the new sites open with the earlier pace, keeping the separate CPACS trial out of the count.
+
+[Year in review · 23 Dec 2026 · p. 2](https://announcements.asx.com.au/asxpdf/20261223/pdf/0785h4n7dqz42p.pdf#page=2) [Site activation · 18 Dec 2026 · pp. 1–2](https://announcements.asx.com.au/asxpdf/20261218/pdf/077zxbpj2jy3tx.pdf#page=1) [Cash cover · 22 Oct 2026 · p. 11](https://announcements.asx.com.au/asxpdf/20261022/pdf/075mst8lft9pgf.pdf#page=11)
 
 ### Evidence to follow
 
@@ -41272,19 +41392,35 @@ Cash stood at A$3.89m on 30 September 2026. Operations used A$314,000 in the [qu
 
 ---
 
-# TLX · What still has to happen for the ITM transaction to close?
+# Telix Pharmaceuticals (ASX:TLX) · What still has to happen for the ITM transaction to close?
 
 Canonical source: https://asxbiotech.com.au/company-research/tlx/
 
 [Companies](https://asxbiotech.com.au/companies/) / Company analysis
 
-## TLX · What still has to happen for the ITM transaction to close?
+## Telix Pharmaceuticals (ASX:TLX) · What still has to happen for the ITM transaction to close?
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 18 December 2026
 
 Snapshot 23 December 2026
 
 Check the precise ITM-11 regulatory condition and any other outstanding approvals in the transaction documents. A development affecting the deal should be assessed separately from Illuccix sales.
+
+ASX:TLX · Reviewed 23 December 2026
+
+### Which FDA filing matters for Telix’s acquisition of ITM?
+
+Telix shareholders approved three share issues on 1 December. The first covered upfront consideration, the second a regulatory milestone and the third future sales milestones. The poll recorded 99.27% support for the first resolution. The vote authorised issuing the shares. It did not establish that ITM shareholders had received them or that the transaction had closed.
+
+The relevant application concerns ITM-11, a treatment candidate for neuroendocrine tumours. The chair described two routes to meeting the condition. ITM could resubmit the US new drug application, or make significant progress towards resubmission that Telix considers satisfactory. The chief executive reported a Type A meeting with the FDA. A favourable account of that discussion alone cannot establish that the parties have met the condition.
+
+The 16 December resubmission concerned Zircaix, a PET imaging candidate for clear cell renal cell carcinoma. This is a separate biologics application. Telix’s unaudited September-quarter figures also describe its existing operations. Precision Medicine generated US$201 million of US$245 million in group revenue, about 82%, primarily from Illuccix and Gozellix.
+
+#### What to watch
+
+Look for explicit confirmation of the ITM-11 condition and formal completion. At settlement, compare the shares actually issued with the chair’s estimate that ITM holders would own about 23.7% of Telix. Later milestone shares depend on further events.
+
+[Shareholder poll · 1 Dec 2026 · pp. 1, 3](https://announcements.asx.com.au/asxpdf/20261201/pdf/077b1snd230d9r.pdf#page=1) [Closing conditions · 1 Dec 2026 · pp. 3, 8](https://announcements.asx.com.au/asxpdf/20261201/pdf/0779rxwvfwr8c3.pdf#page=3) [Zircaix submission · 16 Dec 2026 · p. 1](https://announcements.asx.com.au/asxpdf/20261216/pdf/077wpd58skt1m5.pdf#page=1) [Quarterly revenue · 21 Oct 2026 · p. 1](https://announcements.asx.com.au/asxpdf/20261021/pdf/075kxcfh7744m1.pdf#page=1)
 
 ### Evidence to follow
 
@@ -54052,7 +54188,7 @@ Canonical source: https://asxbiotech.com.au/news/
 
 [Browse companies →](https://asxbiotech.com.au/companies/)
 
-[State of ASX Biotech — September quarter 2026 Net operating cash outflows fell 6.3% at the five companies with the largest June outflows, taken together. They rose 8.9% across the other 29. The combined increase of 1.2% hides that split.](https://asxbiotech.com.au/sector/state-of-asx-biotech-2026-09/) [Which ASX biotech trial targets changed in 2026? We compared 6 clinical milestones at four ASX companies. Cambium Bio pushed back two targets for the same trial. Two targets held, one window widened and one trial stopped.](https://asxbiotech.com.au/sector/clinical-guidance-changes-2026/) [How quarterly operating cash outflows changed across ASX biotech Quarterly operating cash outflows increased at 15 of the 34 companies with comparable reports and fell at 19. The median change was -15.0%.](https://asxbiotech.com.au/sector/quarterly-cash-flows/) [Which ASX companies have multiple clinical milestones ahead? 45 of 118 covered issuers have a dated clinical or regulatory milestone. Together they account for 90 entries. The five issuers with the most entries account for 28% of the calendar.](https://asxbiotech.com.au/sector/clinical-outlook/)
+[ASX biotechs with less September cash cover had higher median share growth in the year to June Of 25 companies with less than a year of cash cover in September, 18 had increased their share count by at least 25% in the year to June 2026. Only two of the 16 companies with longer cover crossed that threshold.](https://asxbiotech.com.au/sector/biotech-monthly-2026-12/) [State of ASX Biotech — September quarter 2026 Net operating cash outflows fell 6.3% at the five companies with the largest June outflows, taken together. They rose 8.9% across the other 29. The combined increase of 1.2% hides that split.](https://asxbiotech.com.au/sector/state-of-asx-biotech-2026-09/) [Which ASX biotech trial targets changed in 2026? We compared 6 clinical milestones at four ASX companies. Cambium Bio pushed back two targets for the same trial. Two targets held, one window widened and one trial stopped.](https://asxbiotech.com.au/sector/clinical-guidance-changes-2026/) [How quarterly operating cash outflows changed across ASX biotech Quarterly operating cash outflows increased at 15 of the 34 companies with comparable reports and fell at 19. The median change was -15.0%.](https://asxbiotech.com.au/sector/quarterly-cash-flows/) [Which ASX companies have multiple clinical milestones ahead? 45 of 118 covered issuers have a dated clinical or regulatory milestone. Together they account for 90 entries. The five issuers with the most entries account for 28% of the calendar.](https://asxbiotech.com.au/sector/clinical-outlook/)
 
 ---
 
@@ -56015,6 +56151,74 @@ This is a historical selection of public HotCopper posts recorded in a dated rev
 Coverage varies by thread and day. A zero counts tags in this sample only. No sample means we lack qualifying observations. Changes in counts can reflect collection gaps. No bullish or bearish score is inferred. Editorial topics come from reader questions and do not count as votes.
 
 Share price changes use two dated closes without dividends or adjustments for corporate actions. A dash means unavailable. The separate [23 December 2026 health review](https://asxbiotech.com.au/biotech-health/leaderboard/) shows evidence, funding and resilience in that order. U means unrated. These later grades and prices are context only. Tags are neither recommendations nor explanations for price changes.
+
+---
+
+# ASX biotechs with less September cash cover had higher median share growth in the year to June
+
+Canonical source: https://asxbiotech.com.au/sector/biotech-monthly-2026-12/
+
+[News & analysis](https://asxbiotech.com.au/news/) / Monthly research
+
+## ASX biotechs with less September cash cover had higher median share growth in the year to June
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) · Published 23 December 2026
+
+As of 23 December 2026
+
+Of 25 companies with less than a year of cash cover in September, 18 had increased their share count by at least 25% in the year to June 2026. Only two of the 16 companies with longer cover crossed that threshold.
+
+December 2026 monthly report · This edition covers selected disclosures through 23 December only. Across 41 issuers with comparable records, the group with shorter cash cover had already expanded its share count much faster. The comparison looks backwards. It cannot tell us which company will raise capital next.
+
+### Share count growth and cash cover
+
+Median share growth in the shorter-cover group was 46.8%, compared with 12.0% in the longer-cover group. For an investor keeping the same number of shares, the median proportional loss of ownership was 31.9% and 10.7% respectively. A change in ownership percentage alone says nothing about the value created with the money raised.
+
+Figure 1. Median share growth was 46.8% below one year of cover and 12.0% at or above it. [Download PNG](https://asxbiotech.com.au/assets/monthly-2026-12-cover.png)
+
+Year to 30 June 2026 · Medians by September cash cover
+
+Cover | N | Share growth | Ownership loss
+
+Under 12 months | 25 | 46.8% | 31.9%
+
+12 months or more | 16 | 12.0% | 10.7%
+
+### Does the threshold change the conclusion?
+
+At a lower threshold of 10% growth, the comparison was 21 of 25 versus nine of 16. At 50%, it was 11 of 25 versus just one of 16. The difference persists across all three thresholds. These are small, selected groups and a single company moves the smaller group’s rate by 6.25 percentage points.
+
+Figure 2. At least 25% share growth occurred in 72% of the shorter-cover group and 12.5% of the longer-cover group. [Download PNG](https://asxbiotech.com.au/assets/monthly-2026-12-thresholds.png)
+
+We also repeated the comparison after excluding the 26 matched companies flagged for review in the cash tracker. Flags include subsequent funding announcements or differences between cash and available funding. Of the 15 remaining companies, all seven with shorter cover and one of eight with longer cover increased shares by at least 25%. With so few companies, a single observation can move the result considerably.
+
+### December financing comes in different forms
+
+From 1 to 23 December, our [capital raises register](https://asxbiotech.com.au/capital-raises/) recorded eight selected funding disclosures. Adding the headline amounts together would mix commitments, maximum facilities and proceeds.
+
+Placement commitments included A$9.1 million for [IXC (14 Dec, p. 1)](https://announcements.asx.com.au/asxpdf/20261214/pdf/077t52ybwbb6y2.pdf) and A$372,000 for [VBS (10 Dec, p. 1)](https://announcements.asx.com.au/asxpdf/20261210/pdf/077pmcrnz1mw49.pdf) .
+
+Share purchase plans raised A$906,500 for [Neurizon (11 Dec, p. 1)](https://announcements.asx.com.au/asxpdf/20261211/pdf/077qwdsvmd1c0s.pdf) and A$393,000 for [Noxopharm (16 Dec, p. 1)](https://announcements.asx.com.au/asxpdf/20261216/pdf/077wpw399vkgf0.pdf) .
+
+[ILA (4 Dec, p. 1)](https://announcements.asx.com.au/asxpdf/20261204/pdf/077gc10k5bswwz.pdf) reported A$1.36 million from option exercises. For [Orthocell (18 Dec, p. 1)](https://announcements.asx.com.au/asxpdf/20261218/pdf/07806jctqjfhgs.pdf) , 450,000 options exercised at 40 cents imply A$180,000 before costs.
+
+[Cann (21 Dec, p. 1-3)](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782h573vx3n5c.pdf) signed conditional convertible notes for up to A$250,000, with the second half optional. [Nexalis (14 Dec, p. 1)](https://announcements.asx.com.au/asxpdf/20261214/pdf/077syn8kpq930m.pdf) received A$469,359 net under a tax refund financing facility. That advance is debt.
+
+### Two clinical readouts, two different comparisons
+
+[Immutep (10 Dec, p. 1)](https://announcements.asx.com.au/asxpdf/20261210/pdf/077plk9bs7zxwz.pdf) reported median overall survival of 17.6 months and an objective response rate of 35.5% with efti plus pembrolizumab in PD-L1 negative head and neck cancer. The comparison against pembrolizumab alone used historical data, limiting what can be attributed to efti.
+
+[Clinuvel (16 Dec, p. 1)](https://announcements.asx.com.au/asxpdf/20261216/pdf/077x0bypw0fgvv.pdf) compared afamelanotide plus narrowband UVB with light therapy alone in vitiligo. Topline analyses found no statistically significant difference in repigmentation at days 140 and 224. That does not establish equivalence. [Compare Clinuvel’s response rates over time.](https://asxbiotech.com.au/company-research/cuv/#evidence) These are the two December entries in the [results register](https://asxbiotech.com.au/clinical-trial-results/) at the cutoff. Neither register is exhaustive.
+
+### Reproduce the comparison
+
+[Download the 118-company input table and source links (CSV)](https://asxbiotech.com.au/assets/monthly-2026-12.csv) . Data frozen 23 December 2026. Blank fields indicate unavailable or ineligible inputs. Of 118 companies, 45 had a qualifying September cash observation and 106 had matched June share counts. Their intersection contains 41 issuers, leaving 77 outside the comparison.
+
+Use the [cash runway](https://asxbiotech.com.au/cash-runway/) inputs from Appendix 4C in thousands of Australian dollars. Multiply September closing cash by three and divide by positive quarterly operating outflow. Split the unrounded values at 12 months. We retain flagged records because this is a historical comparison. Financing after September, unused facilities and changes in spending can materially change current cover.
+
+Use Stock Analysis quarterly shares outstanding at 30 June 2025 and 30 June 2026 from the [share inflation tracker](https://asxbiotech.com.au/share-inflation/) . For each issuer, divide closing shares by opening shares and subtract one. For ownership loss, subtract the inverse ratio from one. Take each median separately. Corporate actions, acquisitions and employee incentives can affect share counts. We did not isolate equity issued for cash or adjust for company stage.
+
+Suggested citation · [ASXBiotech, December 2026 biotech report](https://asxbiotech.com.au/sector/biotech-monthly-2026-12/) , 23 December 2026, figures 1–2.
 
 ---
 
@@ -58383,6 +58587,12 @@ Ranks use unrounded changes. Ties share a rank. Filters keep the original ranks 
 Canonical source: https://asxbiotech.com.au/tools/
 
 ## Research
+
+Monthly research · December 2026
+
+### [Cash cover and share growth across 41 ASX biotechs →](https://asxbiotech.com.au/sector/biotech-monthly-2026-12/)
+
+Compare September cash cover with the previous year’s share growth. Explore financing and clinical results through 23 December, or download the charts and data.
 
 ### Update schedule
 
