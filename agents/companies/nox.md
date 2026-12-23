@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/nox/
 
 ASX · NOX / Immunology
 
-A$0.035 +2.94% Close · 22 Dec 2026
+A$0.035 +0.00% Close · 23 Dec 2026
 
 Market cap
 
@@ -14,11 +14,11 @@ A$15.50m
 
 Volume
 
-101,318
+0
 
 Day range
 
-$0.035 – $0.036
+$0.035 – $0.035
 
 52-week range
 
@@ -38,11 +38,11 @@ Develops SOF-SKN, an RNA-based skin cream for cutaneous lupus, from its Sofra im
 
 Previous close
 
-A$0.034
+A$0.035
 
 Open
 
-A$0.036
+A$0.035
 
 Shares on issue
 

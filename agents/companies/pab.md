@@ -10,7 +10,7 @@ A$0.019 Last price · retrieved 24 Dec 2026
 
 Market cap
 
-A$12.76m
+A$13.51m
 
 Volume
 
@@ -34,7 +34,7 @@ Development of natural human antibody-based therapies for the treatment of life 
 
 Shares on issue
 
-708.85m
+710.93m
 
 Listed
 

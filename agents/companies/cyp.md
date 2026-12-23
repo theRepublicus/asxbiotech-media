@@ -10,7 +10,7 @@ A$0.015 Last price · retrieved 24 Dec 2026
 
 Market cap
 
-A$4.61m
+A$4.94m
 
 Volume
 

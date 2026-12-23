@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/1ai/
 
 ASX · 1AI / Life sciences
 
-A$0.010 Last price · retrieved 24 Dec 2026
+A$0.011 Last price · retrieved 24 Dec 2026
 
 Market cap
 
@@ -14,7 +14,7 @@ A$20.28m
 
 Volume
 
-0
+85,000
 
 52-week range
 

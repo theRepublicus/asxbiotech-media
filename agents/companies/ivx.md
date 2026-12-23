@@ -10,7 +10,7 @@ A$0.034 Last price · retrieved 24 Dec 2026
 
 Market cap
 
-A$3.62m
+A$3.85m
 
 Volume
 
@@ -18,7 +18,7 @@ Volume
 
 52-week range
 
-$0.032 – $0.110
+$0.032 – $0.099
 
 [Filings](https://asxbiotech.com.au/companies/ivx/#announcements) [Watch](https://asxbiotech.com.au/companies/ivx/#catalysts) [Financials](https://asxbiotech.com.au/companies/ivx/#financials) [Dilution](https://asxbiotech.com.au/companies/ivx/#ownership) [Company](https://asxbiotech.com.au/companies/ivx/#company)
 

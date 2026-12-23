@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/cte/
 
 ASX · CTE / Clinical trial services
 
-A$1.23 +0.00% Close · 22 Dec 2026
+A$1.23 +0.00% Close · 23 Dec 2026
 
 Market cap
 

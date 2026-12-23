@@ -6,15 +6,15 @@ Canonical source: https://asxbiotech.com.au/companies/ave/
 
 ASX · AVE / Life sciences
 
-A$0.0070 Last price · retrieved 24 Dec 2026
+A$0.0080 Last price · retrieved 24 Dec 2026
 
 Market cap
 
-A$30.91m
+A$27.05m
 
 Volume
 
-0
+150,000
 
 52-week range
 
