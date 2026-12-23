@@ -10462,7 +10462,7 @@ A$45.74m
 
 Volume
 
-3,252,102
+3,252,262
 
 52-week range
 
@@ -24649,7 +24649,7 @@ A$14.05m
 
 Volume
 
-2,156,655
+2,182,705
 
 52-week range
 
@@ -25634,7 +25634,7 @@ Canonical source: https://asxbiotech.com.au/companies/lgp/
 
 ASX · LGP / Life sciences
 
-A$0.065 Last price · retrieved 23 Dec 2026
+A$0.064 Last price · retrieved 23 Dec 2026
 
 Market cap
 
@@ -25642,7 +25642,7 @@ A$56.30m
 
 Volume
 
-28,160
+63,010
 
 52-week range
 
@@ -33274,7 +33274,7 @@ A$14.13m
 
 Volume
 
-14,273,206
+15,003,364
 
 52-week range
 
