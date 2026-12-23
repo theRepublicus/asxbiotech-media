@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/msx/
 
 ASX · MSX / Cell therapy
 
-A$0.041 -2.38% Close · 22 Dec 2026
+A$0.041 +0.00% Close · 23 Dec 2026
 
 Market cap
 
@@ -14,11 +14,11 @@ A$20.00m
 
 Volume
 
-249,312
+65,019
 
 Day range
 
-$0.041 – $0.042
+$0.041 – $0.041
 
 52-week range
 
@@ -38,11 +38,11 @@ Developing StemSmart, a donor stem cell infusion for Crohn's disease patients wh
 
 Previous close
 
-A$0.042
+A$0.041
 
 Open
 
-A$0.042
+A$0.041
 
 Shares on issue
 

@@ -76,6 +76,8 @@ Appendix 4C filed 2 Nov 2026 · Available funding $5.031m · [Model spending cha
 
 [30 Jun 2026](https://announcements.asx.com.au/asxpdf/20260722/pdf/071y02zc5pmm7c.pdf) · Cash $0.293m · Outflow $0.859m
 Disclosures to check
+23 Dec 2026 · [Security Class Suspension from Quotation](https://announcements.asx.com.au/asxpdf/20261223/pdf/0785jpr01stm74.pdf)
+
 17 Dec 2026 · [Hudson Institute receives $1 million ARC grant](https://announcements.asx.com.au/asxpdf/20261217/pdf/077y4krm6m6328.pdf)
 
 16 Dec 2026 · [Share Purchase Plan Results](https://announcements.asx.com.au/asxpdf/20261216/pdf/077wpw399vkgf0.pdf)

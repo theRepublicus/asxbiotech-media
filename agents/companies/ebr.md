@@ -6,19 +6,19 @@ Canonical source: https://asxbiotech.com.au/companies/ebr/
 
 ASX · EBR / Cardiology
 
-A$0.175 +0.00% Close · 22 Dec 2026
+A$0.195 +11.43% Close · 23 Dec 2026
 
 Market cap
 
-A$148.00m
+A$164.90m
 
 Volume
 
-243,057
+2,263,669
 
 Day range
 
-$0.170 – $0.175
+$0.170 – $0.195
 
 52-week range
 
@@ -42,7 +42,7 @@ A$0.175
 
 Open
 
-A$0.172
+A$0.170
 
 Shares on issue
 
@@ -52,13 +52,15 @@ Shares on issue
 
 [All filings](https://www.asx.com.au/markets/company/ebr)
 
+23 Dec 2026 [FDA Approves WiSE System Labelling Update](https://announcements.asx.com.au/asxpdf/20261223/pdf/0785q8p8h1zv2w.pdf)
+
 20 Nov 2026 [CMS Proposes National Medicare Coverage for WiSE System](https://announcements.asx.com.au/asxpdf/20261120/pdf/076v1395v8w590.pdf)
 
 10 Nov 2026 [Q3 2026 Quarterly Activity Report and Form 10-Q Submission](https://announcements.asx.com.au/asxpdf/20261110/pdf/076f28g39wtmhs.pdf)
 
-20 Oct 2026 [EBR Submits TGA ARTG Application for WiSE System](https://announcements.asx.com.au/asxpdf/20261020/pdf/075jd4gcpn73kw.pdf)
-
 Earlier announcements (9)
+
+20 Oct 2026 [EBR Submits TGA ARTG Application for WiSE System](https://announcements.asx.com.au/asxpdf/20261020/pdf/075jd4gcpn73kw.pdf)
 
 12 Oct 2026 [Q3 2026 Commercial Update](https://announcements.asx.com.au/asxpdf/20261012/pdf/07567q5yvqqjym.pdf)
 
@@ -75,8 +77,6 @@ Earlier announcements (9)
 24 Jul 2026 [Launch of WiSE Coupler Accessory for U.S. Commercial Use](https://announcements.asx.com.au/asxpdf/20260724/pdf/0720lc6wbjt3t0.pdf)
 
 11 Jun 2026 [Retail Entitlement Offer Opens](https://announcements.asx.com.au/asxpdf/20260611/pdf/070jbgwzsl28d6.pdf)
-
-5 Jun 2026 [Successful Completion of Institutional Offer](https://announcements.asx.com.au/asxpdf/20260605/pdf/070bx1d58v370f.pdf)
 
 ### Upcoming catalysts
 

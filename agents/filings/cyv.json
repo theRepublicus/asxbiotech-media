@@ -34,6 +34,20 @@
         "https://asxbiotech.com.au/companies/cyv/",
         "https://asxbiotech.com.au/company-research/cyv/"
       ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260430/pdf/06z1fpdgdh0c78.pdf",
+      "asxPathDate": "2026-04-30",
+      "citedBy": [
+        "https://asxbiotech.com.au/companies/cyv/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260130/pdf/06vrdm0cg109yk.pdf",
+      "asxPathDate": "2026-01-30",
+      "citedBy": [
+        "https://asxbiotech.com.au/companies/cyv/"
+      ]
     }
   ],
   "disclosures": [

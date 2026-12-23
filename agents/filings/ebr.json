@@ -4,6 +4,13 @@
   "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20261223/pdf/0785q8p8h1zv2w.pdf",
+      "asxPathDate": "2026-12-23",
+      "citedBy": [
+        "https://asxbiotech.com.au/companies/ebr/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20261120/pdf/076v1395v8w590.pdf",
       "asxPathDate": "2026-11-20",
       "citedBy": [
@@ -107,7 +114,6 @@
       "url": "https://announcements.asx.com.au/asxpdf/20260605/pdf/070bx1d58v370f.pdf",
       "asxPathDate": "2026-06-05",
       "citedBy": [
-        "https://asxbiotech.com.au/companies/ebr/",
         "https://asxbiotech.com.au/capital-raises/"
       ]
     },

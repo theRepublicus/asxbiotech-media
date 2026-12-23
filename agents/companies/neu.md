@@ -6,19 +6,19 @@ Canonical source: https://asxbiotech.com.au/companies/neu/
 
 ASX · NEU / Neurology
 
-A$22.36 -0.62% Close · 22 Dec 2026
+A$22.67 +1.39% Close · 23 Dec 2026
 
 Market cap
 
-A$2,834.70m
+A$2,874.00m
 
 Volume
 
-217,962
+206,901
 
 Day range
 
-$22.09 – $22.57
+$22.26 – $22.84
 
 52-week range
 
@@ -38,11 +38,11 @@ Earns royalties on Acadia's sales of DAYBUE for Rett syndrome; developing NNZ-25
 
 Previous close
 
-A$22.50
+A$22.36
 
 Open
 
-A$22.23
+A$22.46
 
 Shares on issue
 

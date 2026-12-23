@@ -52,13 +52,15 @@ Shares on issue
 
 [All filings](https://www.asx.com.au/markets/company/nox)
 
+23 Dec 2026 [Security Class Suspension from Quotation](https://announcements.asx.com.au/asxpdf/20261223/pdf/0785jpr01stm74.pdf)
+
 17 Dec 2026 [Hudson Institute receives $1 million ARC grant](https://announcements.asx.com.au/asxpdf/20261217/pdf/077y4krm6m6328.pdf)
 
 16 Dec 2026 [Share Purchase Plan Results](https://announcements.asx.com.au/asxpdf/20261216/pdf/077wpw399vkgf0.pdf)
 
-9 Dec 2026 [Ethics approval secured for SOF-SKN extension study](https://announcements.asx.com.au/asxpdf/20261209/pdf/077mz257h7dpx9.pdf)
-
 Earlier announcements (9)
+
+9 Dec 2026 [Ethics approval secured for SOF-SKN extension study](https://announcements.asx.com.au/asxpdf/20261209/pdf/077mz257h7dpx9.pdf)
 
 27 Nov 2026 [Attaching and Piggyback Options Prospectus](https://announcements.asx.com.au/asxpdf/20261127/pdf/0775y6y2491z5j.pdf)
 
@@ -75,8 +77,6 @@ Earlier announcements (9)
 27 Oct 2026 [Trading Halt](https://announcements.asx.com.au/asxpdf/20261027/pdf/075tj1n39h6dmd.pdf)
 
 1 Sep 2026 [Novel oligonucleotides data presented at Options Conference](https://announcements.asx.com.au/asxpdf/20260901/pdf/073krvzsk4ncgv.pdf)
-
-28 Aug 2026 [Appendix 4E - Preliminary Financial Report](https://announcements.asx.com.au/asxpdf/20260828/pdf/073f41nmbhggd0.pdf)
 
 ### Upcoming catalysts
 

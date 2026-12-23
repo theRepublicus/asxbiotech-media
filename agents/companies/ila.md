@@ -6,19 +6,19 @@ Canonical source: https://asxbiotech.com.au/companies/ila/
 
 ASX · ILA / Infectious disease
 
-A$0.300 +7.14% Close · 22 Dec 2026
+A$0.310 +3.33% Close · 23 Dec 2026
 
 Market cap
 
-A$94.70m
+A$97.80m
 
 Volume
 
-147,658
+165,713
 
 Day range
 
-$0.280 – $0.305
+$0.305 – $0.320
 
 52-week range
 
@@ -38,11 +38,11 @@ Developing galidesivir, an antiviral for Marburg and Ebola outbreaks, targeting 
 
 Previous close
 
-A$0.280
+A$0.300
 
 Open
 
-A$0.280
+A$0.305
 
 Shares on issue
 

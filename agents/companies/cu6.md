@@ -6,19 +6,19 @@ Canonical source: https://asxbiotech.com.au/companies/cu6/
 
 ASX · CU6 / Oncology
 
-A$2.12 +4.43% Close · 22 Dec 2026
+A$2.13 +0.47% Close · 23 Dec 2026
 
 Market cap
 
-A$790.90m
+A$794.70m
 
 Volume
 
-2,253,965
+1,517,924
 
 Day range
 
-$2.03 – $2.16
+$2.05 – $2.17
 
 52-week range
 
@@ -38,11 +38,11 @@ Australian developer of copper-based radioactive drugs to find and treat cancer;
 
 Previous close
 
-A$2.03
+A$2.12
 
 Open
 
-A$2.03
+A$2.14
 
 Shares on issue
 

@@ -10,12 +10,12 @@ Canonical source: https://asxbiotech.com.au/
 
 [BOT · 23 December 2026 Why more Sofdra prescriptions left Botanix net revenue flat](https://asxbiotech.com.au/news/retail-sofdra-prescriptions/) [MSB · 23 December 2026 Mesoblast’s Ryoncil sales rose 44% and fell 22%. Both figures are right](https://asxbiotech.com.au/news/retail-ryoncil-sales/) [CVB · 22 December 2026 CurveBeam AI issues 1,542,275 ordinary shares for director fees and incentives](https://asxbiotech.com.au/news/cvb-03181877/) [NUZ · 22 December 2026 Neurizon issues 76,566,218 options with a 12 cent exercise price](https://asxbiotech.com.au/news/nuz-03181790/) [OIL · 22 December 2026 Optiscan sends terms for partially underwritten offer of up to $10.1 million](https://asxbiotech.com.au/news/oil-03181753/)
 
-### Close · 22 Dec 2026
+### Close · 23 Dec 2026
 
 [All prices →](https://asxbiotech.com.au/market-data/)
 
 Company Close Day 20 sessions
-[RAC Racura Oncology $1.52 22 Dec 2026 +4.45%](https://asxbiotech.com.au/companies/rac/) [TLX Telix Pharmaceuticals $13.62 22 Dec 2026 -0.29%](https://asxbiotech.com.au/companies/tlx/) [NEU Neuren Pharmaceuticals $22.36 22 Dec 2026 -0.62%](https://asxbiotech.com.au/companies/neu/) [MSB Mesoblast $1.75 22 Dec 2026 -1.40%](https://asxbiotech.com.au/companies/msb/) [CUV Clinuvel $5.76 22 Dec 2026 +4.35%](https://asxbiotech.com.au/companies/cuv/)
+[RAC Racura Oncology $1.64 23 Dec 2026 +7.54%](https://asxbiotech.com.au/companies/rac/) [TLX Telix Pharmaceuticals $13.36 23 Dec 2026 -1.91%](https://asxbiotech.com.au/companies/tlx/) [NEU Neuren Pharmaceuticals $22.67 23 Dec 2026 +1.39%](https://asxbiotech.com.au/companies/neu/) [MSB Mesoblast $1.76 23 Dec 2026 +0.28%](https://asxbiotech.com.au/companies/msb/) [CUV Clinuvel $6.06 23 Dec 2026 +5.21%](https://asxbiotech.com.au/companies/cuv/)
 
 ### Upcoming catalysts
 

@@ -32,8 +32,6 @@ Watch for the third participant’s progress and the safety committee’s decisi
 
 ### RAC · Trial recruitment
 
-[2026-12-23 · Six hospitals active](https://announcements.asx.com.au/asxpdf/20261223/pdf/0785h4n7dqz42p.pdf) · No matching trading session in this chart.
-
 Select a marker or disclosure for the source. Moves compare consecutive traded closes
 and reflect all news that day. The ASX 200, where available, starts at the same price.
 [Historical prices](https://au.finance.yahoo.com/quote/RAC.AX/history/)

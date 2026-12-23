@@ -6,19 +6,19 @@ Canonical source: https://asxbiotech.com.au/companies/bb1/
 
 ASX · BB1 / Diagnostics
 
-A$0.505 +1.00% Close · 22 Dec 2026
+A$0.525 +3.96% Close · 23 Dec 2026
 
 Market cap
 
-A$89.00m
+A$92.60m
 
 Volume
 
-58,682
+98,755
 
 Day range
 
-$0.495 – $0.505
+$0.500 – $0.525
 
 52-week range
 
@@ -38,7 +38,7 @@ Smartphone eye-blink test to help assess autism in children; US pivotal study fo
 
 Previous close
 
-A$0.500
+A$0.505
 
 Open
 

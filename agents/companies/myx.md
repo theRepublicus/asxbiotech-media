@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/myx/
 
 ASX · MYX / Women's health
 
-A$6.20 +0.00% Close · 22 Dec 2026
+A$6.20 +0.00% Close · 23 Dec 2026
 
 Market cap
 
@@ -14,11 +14,11 @@ A$507.70m
 
 Volume
 
-332,344
+195,699
 
 Day range
 
-$6.19 – $6.21
+$6.20 – $6.21
 
 52-week range
 
@@ -42,7 +42,7 @@ A$6.20
 
 Open
 
-A$6.20
+A$6.21
 
 Shares on issue
 

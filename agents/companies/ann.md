@@ -6,19 +6,19 @@ Canonical source: https://asxbiotech.com.au/companies/ann/
 
 ASX · ANN / Protective wear
 
-A$46.52 +0.26% Close · 22 Dec 2026
+A$46.86 +0.73% Close · 23 Dec 2026
 
 Market cap
 
-A$6,527.40m
+A$6,575.10m
 
 Volume
 
-333,153
+252,065
 
 Day range
 
-$45.95 – $46.57
+$46.45 – $47.00
 
 52-week range
 
@@ -38,11 +38,11 @@ Makes protective gloves and clothing for industrial and healthcare workers in ov
 
 Previous close
 
-A$46.40
+A$46.52
 
 Open
 
-A$46.50
+A$46.77
 
 Shares on issue
 

@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/fph/
 
 ASX · FPH / Respiratory care
 
-A$41.01 +0.74% Close · 22 Dec 2026
+A$41.01 +0.00% Close · 23 Dec 2026
 
 Market cap
 
@@ -14,11 +14,11 @@ A$24,124.80m
 
 Volume
 
-309,701
+373,349
 
 Day range
 
-$40.57 – $41.04
+$40.74 – $41.15
 
 52-week range
 
@@ -38,11 +38,11 @@ Makes nasal high flow therapy for hospitals and masks for sleep apnea, sold in o
 
 Previous close
 
-A$40.71
+A$41.01
 
 Open
 
-A$40.70
+A$41.05
 
 Shares on issue
 

@@ -6,19 +6,19 @@ Canonical source: https://asxbiotech.com.au/companies/imc/
 
 ASX · IMC / Gut health
 
-A$0.050 +0.00% Close · 22 Dec 2026
+A$0.057 +14.00% Close · 23 Dec 2026
 
 Market cap
 
-A$16.20m
+A$18.40m
 
 Volume
 
-0
+4,956
 
 Day range
 
-$0.050 – $0.050
+$0.057 – $0.057
 
 52-week range
 
@@ -42,7 +42,7 @@ A$0.050
 
 Open
 
-A$0.050
+A$0.057
 
 Shares on issue
 

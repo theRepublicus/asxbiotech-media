@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/ltp/
 
 ASX · LTP / Men's health
 
-A$0.315 +1.61% Close · 22 Dec 2026
+A$0.315 +0.00% Close · 23 Dec 2026
 
 Market cap
 
@@ -14,11 +14,11 @@ A$58.20m
 
 Volume
 
-127,995
+21,515
 
 Day range
 
-$0.310 – $0.325
+$0.315 – $0.320
 
 52-week range
 
@@ -38,11 +38,11 @@ Develops a 10-minute vardenafil nasal spray for erectile dysfunction, now compou
 
 Previous close
 
-A$0.310
+A$0.315
 
 Open
 
-A$0.315
+A$0.320
 
 Shares on issue
 

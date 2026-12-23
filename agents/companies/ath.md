@@ -6,23 +6,23 @@ Canonical source: https://asxbiotech.com.au/companies/ath/
 
 ASX · ATH / Neurology
 
-A$0.165 -5.71% Close · 22 Dec 2026
+A$0.160 -3.03% Close · 23 Dec 2026
 
 Market cap
 
-A$37.80m
+A$36.70m
 
 Volume
 
-248,648
+181,514
 
 Day range
 
-$0.165 – $0.175
+$0.160 – $0.175
 
 52-week range
 
-$0.165 – $0.785
+$0.160 – $0.785
 
 [Filings](https://asxbiotech.com.au/companies/ath/#announcements) [Catalysts](https://asxbiotech.com.au/companies/ath/#catalysts) [Financials](https://asxbiotech.com.au/companies/ath/#financials) [Dilution](https://asxbiotech.com.au/companies/ath/#ownership) [Company](https://asxbiotech.com.au/companies/ath/#company)
 
@@ -38,7 +38,7 @@ Developing ATH434, a twice-daily pill to slow multiple system atrophy, a rare fa
 
 Previous close
 
-A$0.175
+A$0.165
 
 Open
 

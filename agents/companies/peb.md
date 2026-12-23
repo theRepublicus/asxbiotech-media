@@ -6,19 +6,19 @@ Canonical source: https://asxbiotech.com.au/companies/peb/
 
 ASX · PEB / Diagnostics
 
-A$0.295 +7.27% Close · 22 Dec 2026
+A$0.275 -6.78% Close · 23 Dec 2026
 
 Market cap
 
-A$366.40m
+A$341.50m
 
 Volume
 
-38,949
+29,831
 
 Day range
 
-$0.285 – $0.295
+$0.275 – $0.290
 
 52-week range
 
@@ -38,11 +38,11 @@ Urine genomic tests that help doctors decide who needs a bladder camera exam, so
 
 Previous close
 
-A$0.275
+A$0.295
 
 Open
 
-A$0.285
+A$0.290
 
 Shares on issue
 

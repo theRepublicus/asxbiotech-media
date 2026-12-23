@@ -6,19 +6,19 @@ Canonical source: https://asxbiotech.com.au/companies/occ/
 
 ASX · OCC / Tissue repair
 
-A$0.720 +0.00% Close · 22 Dec 2026
+A$0.700 -2.78% Close · 23 Dec 2026
 
 Market cap
 
-A$196.50m
+A$191.00m
 
 Volume
 
-127,543
+120,446
 
 Day range
 
-$0.705 – $0.725
+$0.680 – $0.720
 
 52-week range
 
@@ -42,7 +42,7 @@ A$0.720
 
 Open
 
-A$0.715
+A$0.720
 
 Shares on issue
 
