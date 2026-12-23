@@ -10329,7 +10329,7 @@ A$45.74m
 
 Volume
 
-3,148,491
+3,151,709
 
 52-week range
 
@@ -13236,7 +13236,7 @@ A$30.91m
 
 Volume
 
-178,864
+179,100
 
 52-week range
 
@@ -16691,7 +16691,7 @@ Canonical source: https://asxbiotech.com.au/companies/cov/
 
 ASX · COV / Life sciences
 
-A$0.250 Last price · retrieved 23 Dec 2026
+A$0.230 Last price · retrieved 23 Dec 2026
 
 Market cap
 
@@ -16699,7 +16699,7 @@ A$32.75m
 
 Volume
 
-13,750
+21,694
 
 52-week range
 
@@ -19763,7 +19763,7 @@ Canonical source: https://asxbiotech.com.au/companies/ecs/
 
 ASX · ECS / Life sciences
 
-A$0.0055 Last price · retrieved 23 Dec 2026
+A$0.0050 Last price · retrieved 23 Dec 2026
 
 Market cap
 
@@ -19771,7 +19771,7 @@ A$6.42m
 
 Volume
 
-14,421,819
+14,771,819
 
 52-week range
 
@@ -20461,7 +20461,7 @@ A$40.86m
 
 Volume
 
-404,849
+580,477
 
 52-week range
 
@@ -31487,7 +31487,7 @@ A$14.76m
 
 Volume
 
-605,233
+607,655
 
 52-week range
 
