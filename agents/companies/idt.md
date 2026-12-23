@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/idt/
 
 ASX · IDT / Life sciences
 
-A$0.047 Last price · retrieved 23 Dec 2026
+A$0.050 Last price · retrieved 23 Dec 2026
 
 Market cap
 
@@ -14,7 +14,7 @@ A$20.20m
 
 Volume
 
-167,125
+169,285
 
 52-week range
 
