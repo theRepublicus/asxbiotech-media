@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/cmb/
 
 ASX · CMB / Life sciences
 
-A$0.350 Last price · retrieved 23 Dec 2026
+A$0.350 Last price · retrieved 24 Dec 2026
 
 Market cap
 
@@ -14,7 +14,7 @@ A$14.15m
 
 Volume
 
-3,200
+0
 
 52-week range
 
@@ -169,7 +169,7 @@ The quarterly report targeted first patient entry by year-end 2026 and topline d
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261028/pdf/075xkc3pzjt97b.pdf)
 
-Directors · 23 Dec 2026
+Directors · 24 Dec 2026
 
 Mr Edmund Waller Executive Chair, Executive Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/CMB/about)
 

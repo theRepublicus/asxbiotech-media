@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/piq/
 
 ASX · PIQ / Life sciences
 
-A$0.055 Last price · retrieved 23 Dec 2026
+A$0.055 Last price · retrieved 24 Dec 2026
 
 Market cap
 
@@ -14,7 +14,7 @@ A$9.28m
 
 Volume
 
-177,543
+0
 
 52-week range
 
@@ -170,7 +170,7 @@ Proteomics targeted January to March 2027 for launch.
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261102/pdf/0763znlcnynd0n.pdf)
 
-Directors · 23 Dec 2026
+Directors · 24 Dec 2026
 
 Mr David Morris Managing Director, CEO [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/PIQ/about)
 

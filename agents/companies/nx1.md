@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/nx1/
 
 ASX · NX1 / Life sciences
 
-A$0.0070 Last price · retrieved 23 Dec 2026
+A$0.0070 Last price · retrieved 24 Dec 2026
 
 Market cap
 
@@ -48,31 +48,31 @@ Price source
 
 [All filings](https://www.asx.com.au/markets/company/nx1)
 
+29 Jan 2026 [Dec25 Quarterly Activities Report](https://announcements.asx.com.au/asxpdf/20260129/pdf/06vq3s4w60hkrj.pdf)
+
+29 Jan 2026 [Dec25 Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260129/pdf/06vq3l651jwmyq.pdf)
+
 14 Dec 2026 [PATH CLEARED AND RDTI FORWARD FUNDING SECURED](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03178254)
+
+Earlier announcements (9)
 
 10 Dec 2026 [SETTLEMENT WITH CRO PARTNER FOR IRX-211 AND IRX-616A](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177261)
 
 30 Oct 2026 [Sep26 Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760lzwsg44fyd.pdf)
 
-Earlier announcements (9)
-
-30 Oct 2026 [Sep26 Quarterly Activities Report](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760l94jlh0p8z.pdf)
+30 Oct 2026 [Sep26 Quarterly Activities Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03159838)
 
 1 Sep 2026 [Removal of draft wording in the directors report HY accounts](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03134268)
 
 31 Aug 2026 [Half Yearly Report and Accounts](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03133691)
 
-31 Jul 2026 [Jun26 Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260731/pdf/072901nvfg1vpy.pdf)
+31 Jul 2026 [Jun26 Appendix 4C Cash Flow Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03120659)
 
 31 Jul 2026 [Jun26 Quarterly Activities Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03120654)
 
 6 Jul 2026 [Update on Funding Facility and Clinical Program](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03112058)
 
 28 May 2026 [Reinstatement to Official Quotation](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03098471)
-
-28 May 2026 [Binding Letter of Intent to replace existing $53m facility](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03098470)
-
-26 May 2026 [Suspension from Quotation](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03097579)
 
 ### What to watch
 
@@ -169,7 +169,7 @@ Nexalis said funding would support close-out activities and working capital whil
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261214/pdf/077syn8kpq930m.pdf)
 
-Directors · 23 Dec 2026
+Directors · 24 Dec 2026
 
 Mr Niv Dagan Non Exec. Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/NX1/about)
 

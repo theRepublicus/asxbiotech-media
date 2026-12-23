@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/agn/
 
 ASX · AGN / Life sciences
 
-A$0.070 Last price · retrieved 23 Dec 2026
+A$0.070 Last price · retrieved 24 Dec 2026
 
 Market cap
 
@@ -171,7 +171,7 @@ Argenica planned to request a Type A meeting after the FDA asked for an addition
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261119/pdf/076tb2sn23mtrg.pdf)
 
-Directors · 23 Dec 2026
+Directors · 24 Dec 2026
 
 Dr Liz Dallimore Managing Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/AGN/about)
 

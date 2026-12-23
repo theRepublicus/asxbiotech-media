@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/pyc/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 23 December 2026
+Snapshot 24 December 2026
 
 ### Key takeaways
 
@@ -33,7 +33,7 @@ Cash stood at A$16.82m on 30 September 2026. Operations used A$14.86m in the [qu
 
 ### Clinical dates · PYC
 
-Calendar snapshot on 23 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 24 Dec 2026. Targets may change. Decisions use ASX announcement dates.
 
 2H 2027 · Target · [PYC-002 US IND submission](https://announcements.asx.com.au/asxpdf/20261029/pdf/075y6h4mgwcjfm.pdf)
 [Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=PYC)

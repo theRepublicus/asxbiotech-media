@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/gss/
 
 ASX · GSS / Life sciences
 
-A$0.050 Last price · retrieved 23 Dec 2026
+A$0.050 Last price · retrieved 24 Dec 2026
 
 Market cap
 
@@ -14,7 +14,7 @@ A$11.81m
 
 Volume
 
-78,573
+0
 
 52-week range
 
@@ -173,7 +173,7 @@ Genetic Signatures reported the end of the proposed Microba transaction and said
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261118/pdf/076qwpgdxx6zbc.pdf)
 
-Directors · 23 Dec 2026
+Directors · 24 Dec 2026
 
 Mr Mike Aicher Executive Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/GSS/about)
 

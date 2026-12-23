@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/chm/
 
 ASX · CHM / Life sciences
 
-A$0.0030 Last price · retrieved 23 Dec 2026
+A$0.0030 Last price · retrieved 24 Dec 2026
 
 Volume
 
@@ -165,7 +165,7 @@ Following a safety review, Chimeric said remaining patients would be followed un
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261029/pdf/075zjdwmbptf4p.pdf)
 
-Directors · 23 Dec 2026
+Directors · 24 Dec 2026
 
 Mr Phillip Hains Non Exec. Chair, Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/CHM/about)
 

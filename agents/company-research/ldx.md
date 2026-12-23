@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/ldx/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 23 December 2026
+Snapshot 24 December 2026
 
 ### Key takeaways
 
@@ -33,7 +33,7 @@ Cash stood at US$11.79m on 30 September 2026. Operations used US$4.70m in the [q
 
 ### Clinical dates · LDX
 
-Calendar snapshot on 23 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 24 Dec 2026. Targets may change. Decisions use ASX announcement dates.
 
 By end of calendar 2026 · Target · [Lumos and BARDA discuss the paediatric study parameters with the FDA](https://announcements.asx.com.au/asxpdf/20261027/pdf/075ttj4zx1r83r.pdf)
 

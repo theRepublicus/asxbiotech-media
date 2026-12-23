@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/ebr/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 23 December 2026
+Snapshot 24 December 2026
 
 ### Key takeaways
 
@@ -33,7 +33,7 @@ Cash stood at [US$5.79m](https://stockanalysis.com/quote/asx/EBR/financials/bala
 
 ### Clinical dates · EBR
 
-Calendar snapshot on 23 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 24 Dec 2026. Targets may change. Decisions use ASX announcement dates.
 
 Approved 14 Apr 2025 · [US FDA · WiSE CRT](https://announcements.asx.com.au/asxpdf/20250414/pdf/06hpkks62jyjhb.pdf#page=1)
 [Decision history and price moves](https://asxbiotech.com.au/clinical-calendar/?issuer=EBR#decisions)

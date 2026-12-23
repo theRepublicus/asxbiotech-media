@@ -45,7 +45,7 @@ What Retail Is Watching examines questions raised in investor discussions agains
 
 ### Clinical dates · RAC
 
-Calendar snapshot on 23 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 24 Dec 2026. Targets may change. Decisions use ASX announcement dates.
 
 Early January 2027 · Target · [HARNESS-1 · St Leonards initiation visit](https://announcements.asx.com.au/asxpdf/20261218/pdf/077zxbpj2jy3tx.pdf)
 

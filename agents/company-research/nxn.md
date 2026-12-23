@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/nxn/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 23 December 2026
+Snapshot 24 December 2026
 
 ### Key takeaways
 
@@ -33,7 +33,7 @@ Cash stood at [A$4.49m](https://stockanalysis.com/quote/asx/NXN/financials/balan
 
 ### Clinical dates · NXN
 
-Calendar snapshot on 23 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 24 Dec 2026. Targets may change. Decisions use ASX announcement dates.
 
 Early 2027 · Target · [StrepSure US FDA submission](https://announcements.asx.com.au/asxpdf/20261028/pdf/075w529ymrcst6.pdf)
 [Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=NXN)

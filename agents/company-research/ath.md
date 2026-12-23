@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/ath/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 23 December 2026
+Snapshot 24 December 2026
 
 ### Key takeaways
 
@@ -35,7 +35,7 @@ Cash stood at A$41.31m on 30 September 2026. Operations used A$1.34m in the [qua
 
 ### Clinical dates · ATH
 
-Calendar snapshot on 23 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 24 Dec 2026. Targets may change. Decisions use ASX announcement dates.
 
 By the end of 2026 · Target · [Start-up work on the approval-enabling Phase 3](https://announcements.asx.com.au/asxpdf/20261120/pdf/076vb0q8tbx3q1.pdf)
 [Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=ATH)

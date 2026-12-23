@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/id1/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 23 December 2026
+Snapshot 24 December 2026
 
 ### Key takeaways
 
@@ -33,7 +33,7 @@ Cash stood at [US$669,000](https://stockanalysis.com/quote/asx/ID1/financials/ba
 
 ### Clinical dates · ID1
 
-Calendar snapshot on 23 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 24 Dec 2026. Targets may change. Decisions use ASX announcement dates.
 
 Q3 to Q4 2027 · Target · [Sample collection for the US clinical validation study](https://announcements.asx.com.au/asxpdf/20261009/pdf/0754kdq8v160wg.pdf)
 
