@@ -10331,7 +10331,7 @@ A$45.74m
 
 Volume
 
-3,165,937
+3,166,207
 
 52-week range
 
@@ -13238,7 +13238,7 @@ A$30.91m
 
 Volume
 
-179,100
+294,413
 
 52-week range
 
@@ -20455,7 +20455,7 @@ Canonical source: https://asxbiotech.com.au/companies/enp/
 
 ASX · ENP / Life sciences
 
-A$0.026 Last price · retrieved 23 Dec 2026
+A$0.025 Last price · retrieved 18 Dec 2026
 
 Market cap
 
@@ -20463,7 +20463,7 @@ A$40.86m
 
 Volume
 
-582,789
+9,196
 
 52-week range
 
@@ -20614,7 +20614,7 @@ Entropy described a proposed US trial with UCSF comparing TRP-8803 with escitalo
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261210/pdf/077pdy76y15l1c.pdf)
 
-Directors · 23 Dec 2026
+Directors · 18 Dec 2026
 
 Mr Herwig Janssen Non Exec. Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/ENP/about)
 
@@ -20885,7 +20885,7 @@ Canonical source: https://asxbiotech.com.au/companies/epn/
 
 ASX · EPN / Life sciences
 
-A$0.025 Last price · retrieved 23 Dec 2026
+A$0.023 Last price · retrieved 18 Dec 2026
 
 Market cap
 
@@ -20893,7 +20893,7 @@ A$8.95m
 
 Volume
 
-131,636
+0
 
 52-week range
 
@@ -21036,7 +21036,7 @@ Epsilon expected to add dosage forms to its contract development and manufacturi
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261030/pdf/07617993q0dvm8.pdf)
 
-Directors · 23 Dec 2026
+Directors · 18 Dec 2026
 
 Mr Alan Preston Beasley Non Exec. Chair, Deputy Chair, Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/EPN/about)
 
@@ -21851,19 +21851,19 @@ Canonical source: https://asxbiotech.com.au/companies/gss/
 
 ASX · GSS / Life sciences
 
-A$0.050 Last price · retrieved 23 Dec 2026
+A$0.052 Last price · retrieved 18 Dec 2026
 
 Market cap
 
-A$11.81m
+A$12.04m
 
 Volume
 
-76,947
+154,190
 
 52-week range
 
-$0.050 – $0.250
+$0.051 – $0.250
 
 [Filings](https://asxbiotech.com.au/companies/gss/#announcements) [Watch](https://asxbiotech.com.au/companies/gss/#catalysts) [Financials](https://asxbiotech.com.au/companies/gss/#financials) [Dilution](https://asxbiotech.com.au/companies/gss/#ownership) [Company](https://asxbiotech.com.au/companies/gss/#company)
 
@@ -22016,7 +22016,7 @@ Genetic Signatures reported the end of the proposed Microba transaction and said
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261118/pdf/076qwpgdxx6zbc.pdf)
 
-Directors · 23 Dec 2026
+Directors · 18 Dec 2026
 
 Mr Mike Aicher Executive Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/GSS/about)
 
@@ -22771,19 +22771,19 @@ Canonical source: https://asxbiotech.com.au/companies/idt/
 
 ASX · IDT / Life sciences
 
-A$0.047 Last price · retrieved 23 Dec 2026
+A$0.047 Last price · retrieved 18 Dec 2026
 
 Market cap
 
-A$20.20m
+A$21.92m
 
 Volume
 
-119,439
+52,236
 
 52-week range
 
-$0.030 – $0.055
+$0.030 – $0.057
 
 [Filings](https://asxbiotech.com.au/companies/idt/#announcements) [Watch](https://asxbiotech.com.au/companies/idt/#catalysts) [Financials](https://asxbiotech.com.au/companies/idt/#financials) [Dilution](https://asxbiotech.com.au/companies/idt/#ownership) [Company](https://asxbiotech.com.au/companies/idt/#company)
 
@@ -22918,7 +22918,7 @@ IDT forecast FY27 revenue of A$19–20 million and EBITDA of A$1–1.5 million.
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261118/pdf/076qsnrvznjq0z.pdf)
 
-Directors · 23 Dec 2026
+Directors · 18 Dec 2026
 
 Mr Mark Simari Chair, Executive Chair, Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/IDT/about)
 
@@ -24518,7 +24518,7 @@ A$14.05m
 
 Volume
 
-1,998,009
+2,025,963
 
 52-week range
 
@@ -25511,7 +25511,7 @@ A$56.30m
 
 Volume
 
-17,214
+28,160
 
 52-week range
 
@@ -30452,7 +30452,7 @@ A$12.76m
 
 Volume
 
-50,000
+377,777
 
 52-week range
 
@@ -37231,7 +37231,7 @@ Canonical source: https://asxbiotech.com.au/companies/vls/
 
 ASX · VLS / Life sciences
 
-A$2.79 Last price · retrieved 23 Dec 2026
+A$2.88 Last price · retrieved 23 Dec 2026
 
 Market cap
 
@@ -37239,7 +37239,7 @@ A$149.37m
 
 Volume
 
-0
+310
 
 52-week range
 
