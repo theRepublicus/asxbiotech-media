@@ -112,6 +112,7 @@
       link.href = href
       if (!href.startsWith('companies/')) link.onclick = () => {document.getElementById(href.split('#')[1]).open = true}
       detail.append(link)
+      link.dispatchEvent(new Event("issuer-links",{bubbles:true}))
     }
   }
   function render() {

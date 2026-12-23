@@ -6,16 +6,15 @@ Canonical source: https://asxbiotech.com.au/cash-runway/
 
 ## Cash runway
 
-Quarterly report checks are scheduled on weekdays. Runway changes when a new report qualifies or an older one expires. [Update schedule](https://asxbiotech.com.au/tools/#updates)
 [Capital raises →](https://asxbiotech.com.au/capital-raises/)
 
 As of 23 Dec 2026 · Historical cash scenarios. The ranked comparison uses reconciled AUD quarterly reports only.
 
 45 of 118 in quarterly comparison
 
-10 under 12 months, unflagged
+9 under 12 months, unflagged
 
-27 for review
+28 for review
 
 Methodology and review flags
 
@@ -165,7 +164,7 @@ Appendix 4C filed 30 Oct 2026 · Available funding $4.329m · [Model spending ch
 Disclosures to check
 18 Dec 2026 · [Voluntary Administration Update](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03180638)
 
-[OSS](https://asxbiotech.com.au/companies/oss/#funds) OCEAN SCIENCES LTD
+[OSS](https://asxbiotech.com.au/companies/oss/#funds) OCEAN SCIENCES LTD Check later filings
 
 $0.072m
 
@@ -186,6 +185,10 @@ Appendix 4C filed 30 Oct 2026 · Available funding $0.072m · [Model spending ch
 [30 Sep 2026](https://announcements.asx.com.au/asxpdf/20261030/pdf/076236lmvgmcf0.pdf) · Cash $0.072m · Outflow $0.177m
 
 [30 Jun 2026](https://announcements.asx.com.au/asxpdf/20260731/pdf/072984lflhs7vg.pdf) · Cash $0.253m · Outflow $0.468m
+Disclosures to check
+4 Nov 2026 · [Ocean Sciences secures commitments for $700,000 Placement](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03161914)
+
+2 Nov 2026 · [Trading Halt](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03160982)
 
 [IMU](https://asxbiotech.com.au/companies/imu/#funds) IMUGENE LIMITED
 
@@ -1147,4 +1150,221 @@ Appendix 4C filed 15 Oct 2026 · Available funding $20.599m · [Model spending c
 
 These companies have annual data, older reports or quarterly figures on a different basis. Open a company to check its sources. No net burn means operating cash flow was zero or positive.
 
-[1AI ALGORAE PHARMACEUTICALS LIMITED Quarter ended 30 Sep 2026 · AUD <12 mo](https://asxbiotech.com.au/companies/1ai/#funds) [ACL Australian Clinical Labs Year ended 30 Jun 2026 · AUD No net burn](https://asxbiotech.com.au/companies/acl/#funds) [ACR ACRUX LIMITED Quarter ended 30 Sep 2026 · AUD No net burn](https://asxbiotech.com.au/companies/acr/#funds) [ACW Actinogen Medical Quarter ended 30 Sep 2026 · AUD 7.7 mo](https://asxbiotech.com.au/companies/acw/#funds) [ADO ANTEOTECH LTD Quarter ended 30 Sep 2026 · AUD 1178.2 mo](https://asxbiotech.com.au/companies/ado/#funds) [AFP AFT Pharmaceuticals Year ended 31 Mar 2026 · NZD 12.9 mo](https://asxbiotech.com.au/companies/afp/#funds) [ALC Alcidion Group Quarter ended 30 Jun 2026 · AUD No net burn](https://asxbiotech.com.au/companies/alc/#funds) [ANN Ansell Year ended 30 Jun 2026 · USD No net burn](https://asxbiotech.com.au/companies/ann/#funds) [ANR ANATARA LIFESCIENCES LTD Quarter ended 30 Sep 2026 · AUD No net burn](https://asxbiotech.com.au/companies/anr/#funds) [ARX Aroa Biosurgery Year ended 31 Mar 2026 · NZD No net burn](https://asxbiotech.com.au/companies/arx/#funds) [AVH AVITA Medical Year ended 31 Dec 2025 · USD 3.9 mo](https://asxbiotech.com.au/companies/avh/#funds) [AVR Anteris Technologies Year ended 31 Dec 2025 · USD 1.9 mo](https://asxbiotech.com.au/companies/avr/#funds) [AYA Artrya Quarter ended 30 Sep 2026 · AUD 16.3 mo](https://asxbiotech.com.au/companies/aya/#funds) [BLS BLS Pharmaceuticals Quarter ended 30 Sep 2026 · AUD No net burn](https://asxbiotech.com.au/companies/bls/#funds) [CGS Cogstate Year ended 30 Jun 2026 · USD No net burn](https://asxbiotech.com.au/companies/cgs/#funds) [CMP Compumedics Year ended 30 Jun 2026 · AUD No net burn](https://asxbiotech.com.au/companies/cmp/#funds) [COH Cochlear Year ended 30 Jun 2026 · AUD No net burn](https://asxbiotech.com.au/companies/coh/#funds) [CSL CSL Limited Year ended 30 Jun 2026 · USD No net burn](https://asxbiotech.com.au/companies/csl/#funds) [CTE Cryosite Year ended 30 Jun 2026 · AUD No net burn](https://asxbiotech.com.au/companies/cte/#funds) [CU6 Clarity Pharmaceuticals Quarter ended 30 Sep 2026 · AUD 19.8 mo](https://asxbiotech.com.au/companies/cu6/#funds) [CUV Clinuvel Year ended 30 Jun 2026 · AUD No net burn](https://asxbiotech.com.au/companies/cuv/#funds) [CYC Cyclopharm Year ended 31 Dec 2025 · AUD 4.6 mo](https://asxbiotech.com.au/companies/cyc/#funds) [CYP CYNATA THERAPEUTICS LIMITED Quarter ended 30 Sep 2026 · AUD 0.4 mo](https://asxbiotech.com.au/companies/cyp/#funds) [DXB Dimerix Quarter ended 30 Sep 2026 · AUD No net burn](https://asxbiotech.com.au/companies/dxb/#funds) [EBR EBR Systems Year ended 31 Dec 2025 · USD 1.3 mo](https://asxbiotech.com.au/companies/ebr/#funds) [ECS ECS BOTANICS HOLDINGS LTD Quarter ended 30 Sep 2026 · AUD No net burn](https://asxbiotech.com.au/companies/ecs/#funds) [EMV EMVision Medical Devices Quarter ended 30 Sep 2026 · AUD No net burn](https://asxbiotech.com.au/companies/emv/#funds) [ENP ENTROPY NEURODYNAMICS LIMITED Quarter ended 30 Sep 2026 · AUD 6.0 mo](https://asxbiotech.com.au/companies/enp/#funds) [EPI Epiminder Quarter ended 30 Sep 2026 · AUD 18.7 mo](https://asxbiotech.com.au/companies/epi/#funds) [EPN EPSILON HEALTHCARE LIMITED Quarter ended 30 Sep 2026 · AUD 6.0 mo](https://asxbiotech.com.au/companies/epn/#funds) [EYE Nova Eye Medical Quarter ended 30 Sep 2026 · AUD No net burn](https://asxbiotech.com.au/companies/eye/#funds) [FPH Fisher & Paykel Healthcare Year ended 31 Mar 2026 · NZD No net burn](https://asxbiotech.com.au/companies/fph/#funds) [HLS Healius Year ended 30 Jun 2026 · AUD No net burn](https://asxbiotech.com.au/companies/hls/#funds) [HMD HeraMED Quarter ended 30 Sep 2026 · AUD 8.1 mo](https://asxbiotech.com.au/companies/hmd/#funds) [ID1 Identifai Genetics Year ended 31 Dec 2025 · USD 3.6 mo](https://asxbiotech.com.au/companies/id1/#funds) [IDT IDT AUSTRALIA LIMITED Year ended 30 Jun 2026 · AUD No net burn](https://asxbiotech.com.au/companies/idt/#funds) [IDX Integral Diagnostics Year ended 30 Jun 2026 · AUD No net burn](https://asxbiotech.com.au/companies/idx/#funds) [IMC Immuron Year ended 30 Jun 2026 · AUD 33.2 mo](https://asxbiotech.com.au/companies/imc/#funds) [IMM Immutep Quarter ended 30 Sep 2026 · AUD 7.6 mo](https://asxbiotech.com.au/companies/imm/#funds) [IMR Imricor Medical Systems Year ended 31 Dec 2025 · USD 12.3 mo](https://asxbiotech.com.au/companies/imr/#funds) [IVG INVERT GRAPHITE LIMITED Quarter ended 30 Sep 2026 · AUD 21.1 mo](https://asxbiotech.com.au/companies/ivg/#funds) [IVX INVION LIMITED Quarter ended 30 Sep 2026 · AUD No net burn](https://asxbiotech.com.au/companies/ivx/#funds) [LDX Lumos Diagnostics Quarter ended 30 Sep 2026 · USD 7.5 mo](https://asxbiotech.com.au/companies/ldx/#funds) [LGP LITTLE GREEN PHARMA LTD Quarter ended 30 Sep 2026 · AUD No net burn](https://asxbiotech.com.au/companies/lgp/#funds) [LTP LTR Pharma Quarter ended 30 Sep 2026 · AUD 34.3 mo](https://asxbiotech.com.au/companies/ltp/#funds) [M7T Mach7 Technologies Quarter ended 30 Sep 2026 · AUD No net burn](https://asxbiotech.com.au/companies/m7t/#funds) [MSB Mesoblast Quarter ended 30 Sep 2026 · USD 138.9 mo](https://asxbiotech.com.au/companies/msb/#funds) [MSX Miro Sciences Year ended 30 Jun 2026 · AUD 11.4 mo](https://asxbiotech.com.au/companies/msx/#funds) [MYX Mayne Pharma Year ended 30 Jun 2026 · AUD No net burn](https://asxbiotech.com.au/companies/myx/#funds) [NAN Nanosonics Year ended 30 Jun 2026 · AUD No net burn](https://asxbiotech.com.au/companies/nan/#funds) [NEU Neuren Pharmaceuticals Year ended 31 Dec 2025 · AUD No net burn](https://asxbiotech.com.au/companies/neu/#funds) [NUZ Neurizon Therapeutics Quarter ended 30 Sep 2026 · AUD 4.3 mo](https://asxbiotech.com.au/companies/nuz/#funds) [NXN NEXSEN LIMITED Year ended 30 Jun 2026 · AUD 16.1 mo](https://asxbiotech.com.au/companies/nxn/#funds) [PEB Pacific Edge Year ended 31 Mar 2026 · NZD 2.9 mo](https://asxbiotech.com.au/companies/peb/#funds) [PER PERCHERON THERAPEUTICS LIMITED Quarter ended 30 Sep 2026 · AUD 25.6 mo](https://asxbiotech.com.au/companies/per/#funds) [PME Pro Medicus Year ended 30 Jun 2026 · AUD No net burn](https://asxbiotech.com.au/companies/pme/#funds) [PNV PolyNovo Year ended 30 Jun 2026 · AUD No net burn](https://asxbiotech.com.au/companies/pnv/#funds) [PTX Prescient Therapeutics Quarter ended 30 Sep 2026 · AUD 5.4 mo](https://asxbiotech.com.au/companies/ptx/#funds) [RAD RADIOPHARM THERANOSTICS LIMITED Quarter ended 30 Sep 2026 · AUD 2.1 mo](https://asxbiotech.com.au/companies/rad/#funds) [RCE Recce Pharmaceuticals Quarter ended 30 Sep 2026 · AUD 0.8 mo](https://asxbiotech.com.au/companies/rce/#funds) [RHT Resonance Health Quarter ended 30 Jun 2026 · AUD No net burn](https://asxbiotech.com.au/companies/rht/#funds) [RMD ResMed Year ended 30 Jun 2026 · USD No net burn](https://asxbiotech.com.au/companies/rmd/#funds) [SHL Sonic Healthcare Year ended 30 Jun 2026 · AUD No net burn](https://asxbiotech.com.au/companies/shl/#funds) [SLD Saluda Medical Quarter ended 30 Sep 2026 · USD 5.2 mo](https://asxbiotech.com.au/companies/sld/#funds) [SNT SYNTARA LIMITED Quarter ended 30 Sep 2026 · AUD No net burn](https://asxbiotech.com.au/companies/snt/#funds) [SOM SomnoMed Year ended 30 Jun 2026 · AUD No net burn](https://asxbiotech.com.au/companies/som/#funds) [TLX Telix Pharmaceuticals Year ended 31 Dec 2025 · USD 98.4 mo](https://asxbiotech.com.au/companies/tlx/#funds) [TRJ Trajan Group Holdings Year ended 30 Jun 2026 · AUD No net burn](https://asxbiotech.com.au/companies/trj/#funds) [TRP TISSUE REPAIR LTD Quarter ended 30 Sep 2026 · AUD 748.4 mo](https://asxbiotech.com.au/companies/trp/#funds) [TTX Tetratherix Quarter ended 30 Sep 2026 · AUD 19.3 mo](https://asxbiotech.com.au/companies/ttx/#funds) [VBS VECTUS BIOSYSTEMS LIMITED Quarter ended 30 Sep 2026 · AUD 4.0 mo](https://asxbiotech.com.au/companies/vbs/#funds) [VFY Vitrafy Life Sciences Quarter ended 30 Sep 2026 · AUD 14.3 mo](https://asxbiotech.com.au/companies/vfy/#funds) [VLS VITA LIFE SCIENCES LIMITED Year ended 31 Dec 2025 · AUD No net burn](https://asxbiotech.com.au/companies/vls/#funds)
+[1AI ALGORAE PHARMACEUTICALS LIMITED](https://asxbiotech.com.au/companies/1ai/#funds)
+Quarter ended 30 Sep 2026 · AUD <12 mo
+
+[ACL Australian Clinical Labs](https://asxbiotech.com.au/companies/acl/#funds)
+Year ended 30 Jun 2026 · AUD No net burn
+
+[ACR ACRUX LIMITED](https://asxbiotech.com.au/companies/acr/#funds)
+Quarter ended 30 Sep 2026 · AUD No net burn
+
+[ACW Actinogen Medical](https://asxbiotech.com.au/companies/acw/#funds)
+Quarter ended 30 Sep 2026 · AUD 7.7 mo
+
+[ADO ANTEOTECH LTD](https://asxbiotech.com.au/companies/ado/#funds)
+Quarter ended 30 Sep 2026 · AUD 1178.2 mo
+
+[AFP AFT Pharmaceuticals](https://asxbiotech.com.au/companies/afp/#funds)
+Year ended 31 Mar 2026 · NZD 12.9 mo
+
+[ALC Alcidion Group](https://asxbiotech.com.au/companies/alc/#funds)
+Quarter ended 30 Jun 2026 · AUD No net burn
+
+[ANN Ansell](https://asxbiotech.com.au/companies/ann/#funds)
+Year ended 30 Jun 2026 · USD No net burn
+
+[ANR ANATARA LIFESCIENCES LTD](https://asxbiotech.com.au/companies/anr/#funds)
+Quarter ended 30 Sep 2026 · AUD No net burn
+
+[ARX Aroa Biosurgery](https://asxbiotech.com.au/companies/arx/#funds)
+Year ended 31 Mar 2026 · NZD No net burn
+
+[AVH AVITA Medical](https://asxbiotech.com.au/companies/avh/#funds)
+Year ended 31 Dec 2025 · USD 3.9 mo
+
+[AVR Anteris Technologies](https://asxbiotech.com.au/companies/avr/#funds)
+Year ended 31 Dec 2025 · USD 1.9 mo
+
+[AYA Artrya](https://asxbiotech.com.au/companies/aya/#funds)
+Quarter ended 30 Sep 2026 · AUD 16.3 mo
+
+[BLS BLS Pharmaceuticals](https://asxbiotech.com.au/companies/bls/#funds)
+Quarter ended 30 Sep 2026 · AUD No net burn
+
+[CGS Cogstate](https://asxbiotech.com.au/companies/cgs/#funds)
+Year ended 30 Jun 2026 · USD No net burn
+
+[CMP Compumedics](https://asxbiotech.com.au/companies/cmp/#funds)
+Year ended 30 Jun 2026 · AUD No net burn
+
+[COH Cochlear](https://asxbiotech.com.au/companies/coh/#funds)
+Year ended 30 Jun 2026 · AUD No net burn
+
+[CSL CSL Limited](https://asxbiotech.com.au/companies/csl/#funds)
+Year ended 30 Jun 2026 · USD No net burn
+
+[CTE Cryosite](https://asxbiotech.com.au/companies/cte/#funds)
+Year ended 30 Jun 2026 · AUD No net burn
+
+[CU6 Clarity Pharmaceuticals](https://asxbiotech.com.au/companies/cu6/#funds)
+Quarter ended 30 Sep 2026 · AUD 19.8 mo
+
+[CUV Clinuvel](https://asxbiotech.com.au/companies/cuv/#funds)
+Year ended 30 Jun 2026 · AUD No net burn
+
+[CYC Cyclopharm](https://asxbiotech.com.au/companies/cyc/#funds)
+Year ended 31 Dec 2025 · AUD 4.6 mo
+
+[CYP CYNATA THERAPEUTICS LIMITED](https://asxbiotech.com.au/companies/cyp/#funds)
+Quarter ended 30 Sep 2026 · AUD 0.4 mo
+
+[DXB Dimerix](https://asxbiotech.com.au/companies/dxb/#funds)
+Quarter ended 30 Sep 2026 · AUD No net burn
+
+[EBR EBR Systems](https://asxbiotech.com.au/companies/ebr/#funds)
+Year ended 31 Dec 2025 · USD 1.3 mo
+
+[ECS ECS BOTANICS HOLDINGS LTD](https://asxbiotech.com.au/companies/ecs/#funds)
+Quarter ended 30 Sep 2026 · AUD No net burn
+
+[EMV EMVision Medical Devices](https://asxbiotech.com.au/companies/emv/#funds)
+Quarter ended 30 Sep 2026 · AUD No net burn
+
+[ENP ENTROPY NEURODYNAMICS LIMITED](https://asxbiotech.com.au/companies/enp/#funds)
+Quarter ended 30 Sep 2026 · AUD 6.0 mo
+
+[EPI Epiminder](https://asxbiotech.com.au/companies/epi/#funds)
+Quarter ended 30 Sep 2026 · AUD 18.7 mo
+
+[EPN EPSILON HEALTHCARE LIMITED](https://asxbiotech.com.au/companies/epn/#funds)
+Quarter ended 30 Sep 2026 · AUD 6.0 mo
+
+[EYE Nova Eye Medical](https://asxbiotech.com.au/companies/eye/#funds)
+Quarter ended 30 Sep 2026 · AUD No net burn
+
+[FPH Fisher & Paykel Healthcare](https://asxbiotech.com.au/companies/fph/#funds)
+Year ended 31 Mar 2026 · NZD No net burn
+
+[HLS Healius](https://asxbiotech.com.au/companies/hls/#funds)
+Year ended 30 Jun 2026 · AUD No net burn
+
+[HMD HeraMED](https://asxbiotech.com.au/companies/hmd/#funds)
+Quarter ended 30 Sep 2026 · AUD 8.1 mo
+
+[ID1 Identifai Genetics](https://asxbiotech.com.au/companies/id1/#funds)
+Year ended 31 Dec 2025 · USD 3.6 mo
+
+[IDT IDT AUSTRALIA LIMITED](https://asxbiotech.com.au/companies/idt/#funds)
+Year ended 30 Jun 2026 · AUD No net burn
+
+[IDX Integral Diagnostics](https://asxbiotech.com.au/companies/idx/#funds)
+Year ended 30 Jun 2026 · AUD No net burn
+
+[IMC Immuron](https://asxbiotech.com.au/companies/imc/#funds)
+Year ended 30 Jun 2026 · AUD 33.2 mo
+
+[IMM Immutep](https://asxbiotech.com.au/companies/imm/#funds)
+Quarter ended 30 Sep 2026 · AUD 7.6 mo
+
+[IMR Imricor Medical Systems](https://asxbiotech.com.au/companies/imr/#funds)
+Year ended 31 Dec 2025 · USD 12.3 mo
+
+[IVG INVERT GRAPHITE LIMITED](https://asxbiotech.com.au/companies/ivg/#funds)
+Quarter ended 30 Sep 2026 · AUD 21.1 mo
+
+[IVX INVION LIMITED](https://asxbiotech.com.au/companies/ivx/#funds)
+Quarter ended 30 Sep 2026 · AUD No net burn
+
+[LDX Lumos Diagnostics](https://asxbiotech.com.au/companies/ldx/#funds)
+Quarter ended 30 Sep 2026 · USD 7.5 mo
+
+[LGP LITTLE GREEN PHARMA LTD](https://asxbiotech.com.au/companies/lgp/#funds)
+Quarter ended 30 Sep 2026 · AUD No net burn
+
+[LTP LTR Pharma](https://asxbiotech.com.au/companies/ltp/#funds)
+Quarter ended 30 Sep 2026 · AUD 34.3 mo
+
+[M7T Mach7 Technologies](https://asxbiotech.com.au/companies/m7t/#funds)
+Quarter ended 30 Sep 2026 · AUD No net burn
+
+[MSB Mesoblast](https://asxbiotech.com.au/companies/msb/#funds)
+Quarter ended 30 Sep 2026 · USD 138.9 mo
+
+[MSX Miro Sciences](https://asxbiotech.com.au/companies/msx/#funds)
+Year ended 30 Jun 2026 · AUD 11.4 mo
+
+[MYX Mayne Pharma](https://asxbiotech.com.au/companies/myx/#funds)
+Year ended 30 Jun 2026 · AUD No net burn
+
+[NAN Nanosonics](https://asxbiotech.com.au/companies/nan/#funds)
+Year ended 30 Jun 2026 · AUD No net burn
+
+[NEU Neuren Pharmaceuticals](https://asxbiotech.com.au/companies/neu/#funds)
+Year ended 31 Dec 2025 · AUD No net burn
+
+[NUZ Neurizon Therapeutics](https://asxbiotech.com.au/companies/nuz/#funds)
+Quarter ended 30 Sep 2026 · AUD 4.3 mo
+
+[NXN NEXSEN LIMITED](https://asxbiotech.com.au/companies/nxn/#funds)
+Year ended 30 Jun 2026 · AUD 16.1 mo
+
+[PEB Pacific Edge](https://asxbiotech.com.au/companies/peb/#funds)
+Year ended 31 Mar 2026 · NZD 2.9 mo
+
+[PER PERCHERON THERAPEUTICS LIMITED](https://asxbiotech.com.au/companies/per/#funds)
+Quarter ended 30 Sep 2026 · AUD 25.6 mo
+
+[PME Pro Medicus](https://asxbiotech.com.au/companies/pme/#funds)
+Year ended 30 Jun 2026 · AUD No net burn
+
+[PNV PolyNovo](https://asxbiotech.com.au/companies/pnv/#funds)
+Year ended 30 Jun 2026 · AUD No net burn
+
+[PTX Prescient Therapeutics](https://asxbiotech.com.au/companies/ptx/#funds)
+Quarter ended 30 Sep 2026 · AUD 5.4 mo
+
+[RAD RADIOPHARM THERANOSTICS LIMITED](https://asxbiotech.com.au/companies/rad/#funds)
+Quarter ended 30 Sep 2026 · AUD 2.1 mo
+
+[RCE Recce Pharmaceuticals](https://asxbiotech.com.au/companies/rce/#funds)
+Quarter ended 30 Sep 2026 · AUD 0.8 mo
+
+[RHT Resonance Health](https://asxbiotech.com.au/companies/rht/#funds)
+Quarter ended 30 Jun 2026 · AUD No net burn
+
+[RMD ResMed](https://asxbiotech.com.au/companies/rmd/#funds)
+Year ended 30 Jun 2026 · USD No net burn
+
+[SHL Sonic Healthcare](https://asxbiotech.com.au/companies/shl/#funds)
+Year ended 30 Jun 2026 · AUD No net burn
+
+[SLD Saluda Medical](https://asxbiotech.com.au/companies/sld/#funds)
+Quarter ended 30 Sep 2026 · USD 5.2 mo
+
+[SNT SYNTARA LIMITED](https://asxbiotech.com.au/companies/snt/#funds)
+Quarter ended 30 Sep 2026 · AUD No net burn
+
+[SOM SomnoMed](https://asxbiotech.com.au/companies/som/#funds)
+Year ended 30 Jun 2026 · AUD No net burn
+
+[TLX Telix Pharmaceuticals](https://asxbiotech.com.au/companies/tlx/#funds)
+Year ended 31 Dec 2025 · USD 98.4 mo
+
+[TRJ Trajan Group Holdings](https://asxbiotech.com.au/companies/trj/#funds)
+Year ended 30 Jun 2026 · AUD No net burn
+
+[TRP TISSUE REPAIR LTD](https://asxbiotech.com.au/companies/trp/#funds)
+Quarter ended 30 Sep 2026 · AUD 748.4 mo
+
+[TTX Tetratherix](https://asxbiotech.com.au/companies/ttx/#funds)
+Quarter ended 30 Sep 2026 · AUD 19.3 mo
+
+[VBS VECTUS BIOSYSTEMS LIMITED](https://asxbiotech.com.au/companies/vbs/#funds)
+Quarter ended 30 Sep 2026 · AUD 4.0 mo
+
+[VFY Vitrafy Life Sciences](https://asxbiotech.com.au/companies/vfy/#funds)
+Quarter ended 30 Sep 2026 · AUD 14.3 mo
+
+[VLS VITA LIFE SCIENCES LIMITED](https://asxbiotech.com.au/companies/vls/#funds)
+Year ended 31 Dec 2025 · AUD No net burn

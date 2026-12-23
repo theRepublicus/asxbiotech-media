@@ -4,7 +4,6 @@ Canonical source: https://asxbiotech.com.au/market-data/
 
 ## ASX biotech share prices
 
-We aim to check prices daily. Quotes can lag trading. Check the date beside each close. [Update schedule](https://asxbiotech.com.au/tools/#updates)
 [ASXBiotech 30 Index →](https://asxbiotech.com.au/biotech-index/)
 
 ### Market data

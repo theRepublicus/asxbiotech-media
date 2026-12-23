@@ -30,4 +30,4 @@ For each launch member, divide the latest common close by its launch close. The 
 
 ### Coverage and timing
 
-Samples vary with reporting periods, currencies and available evidence. A missing observation is unknown. Compare the [matched quarterly sample](https://asxbiotech.com.au/sector/quarterly-cash-flows/) with the wider directory and check the [refresh schedule](https://asxbiotech.com.au/tools/#updates) . A site refresh does not change an underlying balance date.
+Samples vary with reporting periods, currencies and available evidence. A missing observation is unknown. Compare the [matched quarterly sample](https://asxbiotech.com.au/sector/quarterly-cash-flows/) with the wider directory. Check each underlying balance date.

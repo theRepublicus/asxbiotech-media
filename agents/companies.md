@@ -4,8 +4,6 @@ Canonical source: https://asxbiotech.com.au/companies/
 
 ## ASX biotech companies
 
-The directory is scheduled to refresh every six hours. Watchlist changes are saved immediately in this browser. [Update schedule](https://asxbiotech.com.au/tools/#updates)
-
 Tap a star to save a company to [your watchlist](https://asxbiotech.com.au/companies/?saved=1) in this browser.
 
 Couldn’t update your watchlist. Allow site storage in this browser and try again.

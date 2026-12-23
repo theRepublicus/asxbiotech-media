@@ -4,8 +4,6 @@ Canonical source: https://asxbiotech.com.au/clinical-trial-results/
 
 ## ASX biotech clinical trial results
 
-Selected readouts are added after review. Later analyses may revise these findings. [Update schedule](https://asxbiotech.com.au/tools/#updates)
-
 Selected trial results, observational studies and follow-ups. Dates show when companies reported the findings. Study designs differ. [Upcoming clinical milestones →](https://asxbiotech.com.au/clinical-calendar/)
 
 99 disclosures from 51 companies. We screened 118 companies for the five years from 19 Dec 2021 to 18 Dec 2026. Selected filings only. A missing entry does not rule out an event.

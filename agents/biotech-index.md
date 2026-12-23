@@ -4,8 +4,6 @@ Canonical source: https://asxbiotech.com.au/biotech-index/
 
 ## ASXBiotech 30 Index
 
-Prices are checked for a common close at each site refresh. The index may lag trading. [Update schedule](https://asxbiotech.com.au/tools/#updates)
-
 Close · 22 Dec 2026 102.93
 +0.52% since 21 Dec 2026
 

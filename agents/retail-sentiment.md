@@ -6,8 +6,6 @@ ASXBiotech research · Historical sample · 19 Nov – 18 Dec 2026
 
 ## Retail Sentiment Tracker
 
-Historical sample of explicit forum tags, updated after a new review. [Update schedule](https://asxbiotech.com.au/tools/#updates)
-
 How did investors label their own HotCopper posts? We found 81 tagged posts across 52 of 118 companies. Each tag describes one post. It cannot establish a consensus.
 
 53 Buy tags
@@ -1434,7 +1432,7 @@ Close change +0.0%
 
 Health Outside model
 
-### How to read this
+Methods and limitations
 
 This is a historical selection of public HotCopper posts recorded in a dated review. Expand the post counts for original links. We count explicit Buy, Hold or Sell tags once per post ID. Users may appear repeatedly. We cannot verify their holdings, incentives or independence. Links may require access or change. No real-time feed or automated reading of comments.
 

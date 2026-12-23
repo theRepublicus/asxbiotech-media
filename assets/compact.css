@@ -1,0 +1,81 @@
+#research-tools{margin:26px 0}
+#research-tools a{padding:13px 0}
+.research-extra{display:flex;flex-wrap:wrap;gap:12px 26px;color:var(--acc);font:600 15px/1.45 var(--font);margin-bottom:32px}
+.research-extra a:hover{text-decoration:underline}
+main .compact-record{position:relative;font-variant-numeric:tabular-nums}
+main .compact-record:hover{background:#f7faff}
+main .with-mark,#leaders .issuer a.with-mark{display:inline-flex;gap:8px;align-items:center;vertical-align:middle;white-space:nowrap}
+main .with-mark img.symbol{margin:0;flex:none;object-fit:contain}
+body main .compact-record button.evidence-trigger{display:inline-grid;place-items:center;vertical-align:middle;margin:0 0 0 4px;width:28px;height:28px;min-height:28px;min-width:28px;padding:0;border:0;border-radius:50%;cursor:pointer;color:#45638d;background:transparent}
+body main button.evidence-trigger:before{content:'i';border:1.4px solid;border-radius:50%;width:15px;height:15px;font:700 12px/15px Georgia;text-align:center;letter-spacing:0}
+body main .compact-record button.evidence-trigger:is(:hover,:focus-visible,[aria-expanded=true]){background:#e1ecff;color:#164cc7}
+.evidence-panel{position:fixed;z-index:9999;box-sizing:border-box;background:#071d49;color:white;box-shadow:0 8px 32px #071d4930;padding:18px;border-radius:12px;width:min(360px,100vw - 16px);max-height:min(440px,70dvh);overflow:auto;overscroll-behavior:contain;font:400 14px/1.5 var(--font);overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+.evidence-panel strong{display:block;margin:2px 28px 8px 0}
+.evidence-panel button{float:right;cursor:pointer;font:22px/26px Arial;color:white;background:transparent;border:0}
+.evidence-panel p{color:#e3edff;margin:6px 0;font:inherit}
+.evidence-panel a{display:block;color:#bdd7ff;text-decoration:underline;text-underline-offset:3px;padding:4px 0}
+.compact-record:is(.sector-event,.rt-row,.boardrow) > div:first-child,.compact-record .rw-grid>div:first-child{font-size:0}
+.compact-record:is(.sector-event,.rt-row,.boardrow) > div:first-child a,.compact-record .rw-grid>div:first-child a{font-size:15px}
+#leaders .compact-record .reason,#leaders .compact-record .issuer small,.compact-record.rt-row>div:first-child :is(br,a:nth-of-type(2)),.compact-record.rt-row details,.compact-record.sector-event>div:first-child :is(small:first-of-type,a:nth-of-type(2)),.compact-record.basket-line small,.compact-record.pricegrid .muted,.compact-record[data-growth] small{display:none}
+#leaders .compact-record .issuer{font-size:0}
+#leaders .compact-record .issuer a{font-size:15px}
+.compact-record.sector-event{grid-template-columns:160px 1fr;align-items:center;gap:16px;padding:12px}
+.compact-record.sector-event>div:first-child small:last-of-type{font-size:13px;margin:2px 0 0}
+.compact-record.sector-event>div:nth-child(2){display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:8px;font-size:0}
+.compact-record.sector-event h3{margin:0;font:600 16px/1.4 var(--font);letter-spacing:0}
+.compact-record.sector-event small{font:500 14px/1.45 var(--font);letter-spacing:0;text-transform:none}
+.compact-record.sector-event>:nth-child(3){display:none}
+.compact-clinical-trial-results .compact-record.sector-event{grid-template-columns:150px 1fr 1.1fr}
+.compact-clinical-trial-results .compact-record.sector-event>:nth-child(3){display:block}
+.compact-clinical-trial-results .sector-event.compact-record p:first-child{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;font-size:14px;margin:0}
+.compact-clinical-trial-results .sector-event.compact-record p:not(:first-child){display:none}
+.compact-record[data-growth] .vol,.compact-share-inflation section[data-end] th.vol,.compact-biotech-index .basket-line>:nth-child(2),.compact-cash-runway .rw-grid>:is(:nth-child(4),:nth-child(5)),.compact-cash-runway #rw-list article>details,.compact-retail-sentiment .rt-row>:last-child{display:none}
+.compact-biotech-index .basket-line{min-width:0;grid-template-columns:minmax(128px,2fr) repeat(3,1fr)}
+.compact-record .rw-grid small{font-size:12px}
+.compact-record.directory-row{padding-right:38px}
+body main .directory-row.compact-record button.evidence-trigger{position:absolute;right:2px;top:calc(50% - 14px)}
+.compact-record.basis-row>a{min-width:0}
+.compact-record.pricegrid>span,.compact-record .metric,.compact-record .infl-change,.compact-record .rw-grid [data-label]{cursor:help}
+@media(min-width:821px){
+ .compact-cash-runway #runway .rw-grid{grid-template-columns:1.4fr repeat(4,1fr)}
+ .compact-retail-sentiment .rt-row{grid-template-columns:1fr 1.5fr 1fr 1fr;align-items:center;padding:12px}
+ body:not(.compact-clinical-calendar) .research article.compact-record{display:grid;grid-template-columns:100px 1fr 24% 76px;align-items:center;gap:14px;padding:12px}
+ body:not(.compact-clinical-calendar) .research article.compact-record .meta{display:contents}
+ body:not(.compact-clinical-calendar) .research article.compact-record .meta button{grid-column:4;grid-row:1}
+ .compact-record .rw-grid>:first-child{grid-column:auto}
+}
+.research article.compact-record h2,.research article.compact-record h2 a.link{font:550 16px/1.45 var(--font);letter-spacing:0;margin:0}
+.research article.compact-record>:is(p,details){display:none}
+@media(max-width:820px){
+ .compact-record.sector-event,.compact-clinical-trial-results .compact-record.sector-event{grid-template-columns:1fr;padding:12px 0;gap:6px}
+ .compact-record.sector-event>div:first-child small:last-of-type{float:right}
+ .compact-record.sector-event>div:nth-child(2){grid-template-columns:1fr;gap:4px}
+ .compact-record.basis-row>a{grid-column:1/-1}
+ .compact-record.pricegrid .close-date{display:block}
+ .compact-biotech-index .basket-line{gap:4px;font-size:13px}
+ .compact-biotech-index .basket-line>:last-child{display:none}
+ .compact-biotech-index .basket-line{grid-template-columns:1.55fr 1fr 1fr}
+ .compact-record .rw-grid small{margin-left:0!important}
+ .compact-retail-sentiment .rt-row{grid-template-columns:1fr 1fr}
+ .compact-retail-sentiment .rt-row>:nth-child(-n+2){grid-column:1/-1}
+}
+main .deal-row small.with-mark,main .rt-feature small.with-mark{white-space:normal;overflow-wrap:anywhere}
+main .deal-row small.with-mark img{width:20px;height:20px}
+#inflation .compact-record td:nth-child(2) a{display:inline-flex;vertical-align:middle;gap:6px}
+#inflation .compact-record small{display:none}
+#inflation .symbol{display:inline-block;width:21px;height:21px}
+#inflation .compact-record td:nth-child(2){white-space:nowrap}
+main .compact-record.pricegrid .close-date{margin:2px 0 0}
+main .compact-record.pricegrid>span{position:relative;padding-right:28px}
+body main .pricegrid.compact-record .evidence-trigger{position:absolute;right:0;top:calc(50% - 14px)}
+.compact-record.sector-event>div:first-child a.with-mark{display:inline-flex}
+main .compact-record .symbol{flex-shrink:0}
+@media(max-width:580px){
+ #inflation section[data-end]{padding:0 5px 12px}
+ .compact-market-data main .row.pricegrid{grid-template-columns:minmax(68px,1fr) 106px 63px;gap:3px;padding:10px 4px;font-size:14px}
+ .compact-market-data main .row.pricegrid .issuer{gap:5px}
+ .compact-market-data .pricegrid .close-date{font-size:11px}
+ #ma-tracker .deal-row{grid-template-columns:minmax(0,1fr) minmax(0,36%)}
+ #ma-tracker .deal-row small{letter-spacing:0;text-transform:none}
+}
+@media(max-width:580px){.compact-market-data main .row.pricegrid>b{white-space:nowrap;font-size:13px}}

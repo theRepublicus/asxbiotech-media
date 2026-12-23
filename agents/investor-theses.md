@@ -4,8 +4,6 @@ Canonical source: https://asxbiotech.com.au/investor-theses/
 
 ## Investor theses
 
-Reviews are planned for Sundays and after material events. Check the review date on each thesis. [Update schedule](https://asxbiotech.com.au/tools/#updates)
-
 Assessments reflect the review date and may have changed.
 
 [MYX](https://asxbiotech.com.au/companies/myx/)

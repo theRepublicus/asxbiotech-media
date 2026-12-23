@@ -4,8 +4,6 @@ Canonical source: https://asxbiotech.com.au/capital-raises/
 
 ## ASX biotech capital raises
 
-Selected funding announcements are added after review. This is a historical sample. [Update schedule](https://asxbiotech.com.au/tools/#updates)
-
 Search IPOs, placements and other financings by ticker or currency. Amounts and prices use the currencies in each filing. Commitments may change before settlement. [Compare share counts →](https://asxbiotech.com.au/share-inflation/) · [Annual issuance proceeds ↓](https://asxbiotech.com.au/capital-raises/#annual-issuance)
 
 296 disclosures from 101 companies. We screened 118 companies for the five years from 19 Dec 2021 to 18 Dec 2026. Selected filings only. A missing entry does not rule out an event.
