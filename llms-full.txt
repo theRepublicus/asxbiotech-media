@@ -10450,7 +10450,7 @@ Canonical source: https://asxbiotech.com.au/companies/ado/
 
 ASX · ADO / Life sciences
 
-A$0.014 Last price · retrieved 23 Dec 2026
+A$0.015 Last price · retrieved 23 Dec 2026
 
 Market cap
 
@@ -10458,7 +10458,7 @@ A$45.74m
 
 Volume
 
-3,253,000
+3,253,394
 
 52-week range
 
@@ -13365,7 +13365,7 @@ A$30.91m
 
 Volume
 
-523,386
+564,473
 
 52-week range
 
@@ -19892,7 +19892,7 @@ Canonical source: https://asxbiotech.com.au/companies/ecs/
 
 ASX · ECS / Life sciences
 
-A$0.0060 Last price · retrieved 23 Dec 2026
+A$0.0050 Last price · retrieved 23 Dec 2026
 
 Market cap
 
@@ -19900,7 +19900,7 @@ A$6.42m
 
 Volume
 
-15,496,619
+15,996,619
 
 52-week range
 
@@ -21986,7 +21986,7 @@ A$11.81m
 
 Volume
 
-78,405
+78,573
 
 52-week range
 
@@ -24645,7 +24645,7 @@ A$14.05m
 
 Volume
 
-2,187,845
+2,197,216
 
 52-week range
 
@@ -25012,7 +25012,7 @@ Canonical source: https://asxbiotech.com.au/companies/ivx/
 
 ASX · IVX / Life sciences
 
-A$0.032 Last price · retrieved 23 Dec 2026
+A$0.034 Last price · retrieved 23 Dec 2026
 
 Market cap
 
@@ -25020,7 +25020,7 @@ A$3.62m
 
 Volume
 
-0
+91,131
 
 52-week range
 
@@ -25638,7 +25638,7 @@ A$56.30m
 
 Volume
 
-63,010
+585,311
 
 52-week range
 
