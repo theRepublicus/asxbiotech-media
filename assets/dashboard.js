@@ -4,13 +4,14 @@
   const one = s => document.querySelector(s)
   const all = s => Array.from(document.querySelectorAll(s))
   const market = one('[data-market]')?.dataset.market
-  let dimension = view === 'biotech-health/leaderboard' ? 'm' : ''
+  let dimension = view === 'biotech-health/leaderboard' ? 'grade' : ''
   const grades = {
     m:['Early or unclear','Human study','Late or regulatory','Commercial'],
     p:['No profitable years','One profitable year','Two profitable years'],
     b:['','One identified','Two or more']
   }
-  const grade = d => grades[dimension] ? dimension.toUpperCase()+d[dimension]+' · '+grades[dimension][d[dimension]]
+  const grade = d => dimension === 'grade' ? 'Grade '+d.grade
+    : grades[dimension] ? d[dimension+'s']+'/5'+' · '+grades[dimension][d[dimension]]
     : d.scope === 'out' ? 'Outside model' : d.scope !== 'in' ? 'Scope pending'
     : dimension ? (d[dimension] < 0 ? 'Unrated' : dimension.toUpperCase()+d[dimension])
     : [d.e,d.f,d.r].some(v => Number(v) >= 0) ? 'At least one grade' : 'Awaiting evidence'
@@ -64,7 +65,7 @@
     const choices = document.createElement('div')
     choices.className = 'dv-modes'
     find('.dv-heading').after(choices)
-    for (const [key, label] of Object.entries({m:'Milestone', p:'Profit history', b:'Breadth', e:'Clinical evidence', f:'Funding', r:'Resilience'})) {
+    for (const [key, label] of Object.entries({grade:'Overall grade', m:'Milestone', p:'Profit history', b:'Breadth', e:'Clinical evidence', f:'Funding', r:'Resilience'})) {
       const button = document.createElement('button')
       button.type = 'button'
       button.textContent = label
@@ -149,7 +150,7 @@
     }
     if (!total) return
     const entries = Array.from(groups)
-    entries.sort(([a,x],[b,y]) => order ? order.indexOf(a)-order.indexOf(b) : timeline ? a.localeCompare(b) : y.length-x.length)
+    entries.sort(([a,x],[b,y]) => dimension==='grade' ? a.localeCompare(b) : grades[dimension] ? Number(b[0])-Number(a[0]) : order ? order.indexOf(a)-order.indexOf(b) : timeline ? a.localeCompare(b) : y.length-x.length)
     if (entries.length > 6) entries.push([timeline ? 'Later' : 'Remaining categories',entries.splice(5).flatMap(pair=>pair[1])])
     bars.replaceChildren()
     svg.replaceChildren()
@@ -162,7 +163,9 @@
     let offset = 0
     entries.forEach(([label,rows],i) => {
       const share = rows.length/total*100
-      const color = Object.hasOwn(fixed,label) ? fixed[label] : timeline ? '#225ce1' :
+      const color = dimension==='grade' ? ['#007550','#225ce1','#6941b8','#a45700','#ac3348']['ABCDE'.indexOf(label.slice(-1))] :
+        grades[dimension] ? ['','#ac3348','#a45700','#6941b8','#225ce1','#007550'][Number(label[0])] :
+        Object.hasOwn(fixed,label) ? fixed[label] : timeline ? '#225ce1' :
         dimension ? ['#225ce1','#098478','#9745b4','#ce4270'][Number(label[1])] || '#225ce1' :
         palette[order ? order.indexOf(label) : i]
       const circle = document.createElementNS(svg.namespaceURI,'circle')

@@ -35,7 +35,7 @@
     "title": "Biotech health framework",
     "url": "https://asxbiotech.com.au/biotech-health/",
     "markdown": "https://asxbiotech.com.au/agents/biotech-health.md",
-    "sha256": "cb48906de5d2eab2f89f6348b74783140aa06bb376240c0a205787665f0bc8ff",
+    "sha256": "12973fc965263ccaaf73a7c50058597110f06d40c7c3e90125efedbf8abd8a04",
     "kind": "page",
     "description": "Test funding through a clinical readout, assess patient evidence and compare pipeline risks. Explore 34 ASX issuers and 68 cash flow filings."
   },
@@ -43,7 +43,7 @@
     "title": "Biotech health leaderboard",
     "url": "https://asxbiotech.com.au/biotech-health/leaderboard/",
     "markdown": "https://asxbiotech.com.au/agents/biotech-health/leaderboard.md",
-    "sha256": "36bc6723f7790984fcbac4fdc9d71bcab2a916714fe8c04ff840d75a95f0a158",
+    "sha256": "7608d187433c20e37dc406ae318f348faa2f539f706449e0f94c561c69d1bddc",
     "kind": "page",
     "description": "Compare evidence for ASX biotech programmes, funding risks and pipeline resilience. See the filings and review limitations for the 118-company screen."
   },

@@ -10,23 +10,33 @@ Sector benchmark · 23 December 2026
 
 [View the leaderboard and review results →](https://asxbiotech.com.au/biotech-health/leaderboard/)
 
-### Three grades for every company
+### One score out of five for each company
 
-Compare companies at a similar development stage. The December screen uses a frozen set of annual results and product records for all 118 issuers. Each company on the leaderboard links to its evidence.
+Overall score = 40% × milestone + 40% × profit history + 20% × portfolio breadth. Each component uses a five-point scale. The weights are editorial choices. Breadth carries less weight because the review distinguishes only one family from two or more.
 
-M · Milestone What stage has the company reached?
+Grade | Overall score
 
-P · Profit history How often did it report a profit?
+A | 4.2 to 5.0
 
-B · Breadth How many distinct lines could we identify?
+B | 3.4 to below 4.2
 
-M0–M3. M0 covers early work and unconfirmed milestones. M1 requires reported human study activity, including diagnostic samples. M2 covers an initiated Phase 3 or combined Phase 2/3 study, a filed marketing application or regulatory clearance. M3 covers commercial deployment, supply contracts, services or sales including partner launches. A proposed trial alone does not qualify. Historical milestones remain visible after a study stops. A commercial launch does not establish profitability.
+C | 2.6 to below 3.4
 
-P0–P2. Count positive reported net results in the last two full years in our records. Exclude interim periods and count break-even as zero positive years for that period. The source currency stays unchanged. Check the date and business model before comparing. One-off income can change this grade and an annual loss does not measure cash runway.
+D | 1.8 to below 2.6
 
-B1–B2. One documented family or two or more distinct products, candidates or business lines. Exclude repeat indications, country launches, upgrades and shelved alternatives. A second line can share technology or funding. B1 can reflect incomplete coverage.
+E | Below 1.8
 
-The grades are separate. For example, a marketed imaging service and a Phase 1 drug developer face different risks. Adding their codes would favour mature businesses regardless of patient outcomes. Two AI reviewers screened company records and revisited ambiguous cases with supporting filings. No independent clinical endorsement or predictive validation is claimed.
+Milestone · 40%. Early or unconfirmed work scores 1/5. A human study including diagnostic samples scores 2/5. An initiated Phase 3 or combined Phase 2/3 trial, filed marketing application or regulatory clearance scores 4/5. Commercial deployment, supply contracts, services or sales including partner launches score 5/5. Proposed studies do not count. A historical milestone remains after a trial stops or fails.
+
+Profit history · 40%. Count positive reported net results over the latest two full years reviewed. Zero, one and two profitable years score 1/5, 3/5 and 5/5 respectively. Exclude interim periods. One-off income can affect this score. Reporting years and currencies vary.
+
+Portfolio breadth · 20%. One documented family scores 1/5. Two or more distinct products, candidates or business lines score 5/5. Repeat indications, territories, upgrades and shelved alternatives do not count separately. Incomplete coverage may understate breadth.
+
+Worked example
+
+A commercial company with no profitable years and two distinct products scores 5 × 40% + 1 × 40% + 5 × 20% = 3.4/5, grade B.
+
+Two AI reviewers checked the underlying classifications. The score favours mature businesses and has no predictive validation. Compare similar companies and check the sources. A high score cannot establish clinical benefit, adequate liquidity or investment value. Cash cover and specialist reviews are separate.
 
 ### Specialist review for drug developers
 
@@ -38,7 +48,7 @@ Evidence What the lead programme has shown in people
 
 Resilience Independent alternatives with resources to proceed
 
-#### The strongest case for a single score
+#### Why the specialist review stays separate
 
 A sortable list makes a fragmented sector accessible. A simple first draft would allocate 40 points to cash cover, 40 to highest phase and 20 to pipeline size. Investors could reproduce it from disclosures and quickly find outliers.
 
@@ -52,7 +62,7 @@ Beacon | 18 months | II | 2 | 65 / 100
 
 Atlas ranks first even if its four programmes use one molecule, its last study missed and its next result is nine months away. Beacon could have a positive controlled result, two unrelated assets and a readout in six months. The arithmetic rewards a company for progressing an unsuccessful programme and for splitting one drug into more indications.
 
-Decision for version 2
+Specialist review only
 
 Publish three separate grades, the underlying figures and explicit warnings. Sort by the question the reader asks. A longer cash runway cannot erase a failed primary endpoint.
 

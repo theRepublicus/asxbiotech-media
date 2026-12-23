@@ -56,3 +56,11 @@
 #leaders .tier3 b{color:#006749}
 #leaders .boardrow.compact-record details.reason{display:block}
 #leaders .boardrow.compact-record .issuer{font-size:14px}
+#leaders .final-score{white-space:nowrap}
+#leaders .letter{display:inline-grid;place-items:center;border-radius:6px;background:var(--grade);color:white;font-size:15px;width:28px;height:28px;margin-left:4px;vertical-align:middle}
+#leaders .grade-A{--grade:#007550}
+#leaders .grade-B{--grade:#225ce1}
+#leaders .grade-C{--grade:#6941b8}
+#leaders .grade-D{--grade:#a45700}
+#leaders .grade-E{--grade:#ac3348}
+@media(min-width:721px){#leaders .boardrow{grid-template-columns:2fr 1fr 1fr 1fr minmax(114px,1.1fr)}}
