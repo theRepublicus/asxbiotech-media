@@ -666,3 +666,9 @@ header.expanded-nav {position:static}
 .rt-stat strong{display:block}
 .rt-feature{grid-column:1/-1}
 }
+
+.profile .period-result{display:flex;align-items:baseline;flex-wrap:wrap;gap:5px 12px;margin-top:14px;font-weight:550;color:var(--ink2);font-variant-numeric:tabular-nums}
+.profile .period-result strong{font:700 21px var(--display)}
+.profile .period-result .up{color:#05704c}
+.profile .period-result .down{color:#b32341}
+.profile .period-result span{margin-left:auto}

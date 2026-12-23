@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/epn/
 
 ASX · EPN / Life sciences
 
-A$0.023 Last price · retrieved 23 Dec 2026
+A$0.025 Last price · retrieved 23 Dec 2026
 
 Market cap
 
@@ -14,7 +14,7 @@ A$8.95m
 
 Volume
 
-0
+131,636
 
 52-week range
 

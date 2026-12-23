@@ -6,8 +6,8 @@
 #leaders .intro{font-size:17px}
 #leaders .controls{display:flex;gap:12px;align-items:end;flex-wrap:wrap;margin:22px 0 15px}
 #leaders label{font-size:13px;font-weight:600;flex:1 1 200px}
-#leaders input,#leaders select,#leaders button{display:block;width:100%;font:inherit;color:inherit;padding:10px;border-radius:6px;border:1px solid #afbdd3;background:white;margin-top:5px;min-height:44px}
-#leaders button{width:auto;cursor:pointer;padding-inline:18px}
+#leaders input,#leaders select,#leaders .controls button{display:block;width:100%;font:inherit;color:inherit;padding:10px;border-radius:6px;border:1px solid #afbdd3;background:white;margin-top:5px;min-height:44px}
+#leaders .controls button{width:auto;cursor:pointer;padding-inline:18px}
 #leaders details{padding:13px 16px;background:#edf3ff;margin:14px 0}
 #leaders summary{cursor:pointer;font-weight:650}
 #leaders .boardrow{display:grid;grid-template-columns:2.2fr 1fr 1fr 1fr 1.1fr;gap:12px;align-items:start;background:white;border-bottom:1px solid #dce3ee;padding:15px}

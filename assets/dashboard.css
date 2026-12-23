@@ -1,0 +1,67 @@
+main .dv {
+  margin:18px 0 24px; padding:20px 24px 14px; grid-column:1/-1;
+  border:1px solid #cedbf0; border-radius:12px;
+  background:linear-gradient(110deg,#f2f6ff,#fff 56%);
+  color:#102950; font:14px/1.4 var(--font); font-variant-numeric:tabular-nums;
+}
+.dv[hidden],.dv [hidden]{display:none}
+.dv-heading,.dv-foot{display:flex;align-items:center;justify-content:space-between;gap:12px}
+main .dv-heading strong{font:700 20px/1.2 var(--display);color:#071d49;letter-spacing:-.02em}
+main .dv .dv-switch{background:white;border:1px solid #b8c9e6;color:#194bc6;border-radius:7px;padding:8px 12px;font:600 13px var(--font);white-space:nowrap;cursor:pointer}
+.dv-layout{display:grid;grid-template-columns:minmax(115px,23%) minmax(0,1fr);align-items:center;gap:4%;margin:14px 0}
+.dv-total{display:grid;place-items:center;position:relative;text-align:center}
+main .dv-total svg{width:100%;max-width:166px;height:auto;margin:0;padding:0;background:none}
+.dv-total>div{position:absolute}
+main .dv-total b{display:block;font:750 clamp(22px,2.2vw,32px)/1.1 var(--display);color:#071d49}
+.dv-total span,.dv-foot{font:500 12px/1.4 var(--font);color:#495f81}
+main .dv-bars button{display:grid;grid-template-columns:minmax(0, min(36%,230px)) minmax(0,1fr) 57px;align-items:center;
+  width:100%;min-height:38px;padding:6px 10px;gap:12px;border:0;border-radius:6px;
+  color:#17315b;background:transparent;font:550 14px/1.35 var(--font);text-align:left;
+  cursor:pointer;white-space:normal;overflow-wrap:anywhere}
+main .dv-bars button:hover,main .dv-bars button[aria-expanded=true],main .dv .dv-switch:hover{background:#e7efff}
+main .dv-bars button b{font:700 14px var(--font);text-align:right;color:#071d49;font-variant-numeric:tabular-nums}
+.dv-track,.dv-track span{display:block;height:11px;border-radius:3px;background:#e6edf7}
+.dv-track span{background:var(--tone)}
+.dv-foot{border-top:1px solid #dbe4f2;padding-top:11px}
+main .dv-foot img{display:block;width:86px;height:auto;margin:0;opacity:.8}
+.dv-detail{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 16px;max-height:185px;overflow:auto;padding:5px}
+main .dv-detail strong{width:100%;font:650 14px var(--font);margin:0 0 5px}
+main .dv-detail a{color:#1648bb;background:white;padding:6px 10px;font:600 13px var(--font);border-radius:6px;border:1px solid #c1d4f5}
+main .dv-detail a:hover{text-decoration:underline}
+@media(max-width:720px){
+  main .dv{padding:14px;margin:14px 0}
+  main .dv-heading strong{font-size:17px}
+  .dv-layout{display:block;margin:10px 0}
+  main .dv-total svg{max-width:110px}
+  main .dv-bars button{padding:6px 2px;grid-template-columns:1fr auto;gap:5px;font-size:13px;min-height:44px}
+  .dv-track{grid-column:1/-1;grid-row:2}
+  .dv-track,.dv-track span{height:8px}
+}
+@media print{
+  main .dv{break-inside:avoid;print-color-adjust:exact}
+  main .dv .dv-switch,.dv-foot span{display:none}
+  .dv-foot img{margin-left:auto}
+}
+.dv-modes{display:flex;gap:6px;flex-wrap:wrap;margin-top:14px}
+.dv-modes button{font:600 13px var(--font);cursor:pointer;border:1px solid #b7c7e3;border-radius:6px;background:white;color:#183968;padding:9px 13px}
+.dv-modes button[aria-pressed=true]{background:#173f9f;border-color:#173f9f;color:white}
+.dv-empty .dv-layout,.dv-empty .dv-switch{display:none}
+.dv-empty .dv-foot{margin-top:12px}
+.dv-time .dv-bars{display:flex;justify-content:center}
+main .dv-time .dv-bars button{display:flex;flex-direction:column-reverse;align-items:stretch;text-align:center;gap:6px;justify-content:end;flex:1;max-width:160px;min-width:0;padding:5px 2px}
+main .dv-time .dv-bars button b{text-align:center}
+.dv-time .dv-track{display:flex;align-items:end;height:117px;background:none;border-radius:0;border-bottom:1px solid #879aba}
+.dv-time .dv-track span{width:60%;max-width:62px;margin:auto auto 0;border-radius:5px 5px 0 0}
+.dv-time .dv-total svg{visibility:hidden}
+.dv-time .dv-total>div{padding:15px 0;border-top:3px solid #225ce1;border-bottom:1px solid #cedbf0;width:100%}
+@media(max-width:720px){
+  .dv-time .dv-total>div{position:static;border:0;display:flex;align-items:center;gap:6px;justify-content:center;padding:4px}
+  main .dv-time .dv-total svg{display:none}
+  main .dv-time .dv-bars button,main .dv-time .dv-bars button b{font-size:12px}
+  .dv-time .dv-bars button>span:first-child{min-height:34px}
+  .dv-modes{display:grid;grid-template-columns:1fr 1fr}
+}
+@media(max-width:415px){
+  main .dv-time .dv-bars button b{font-size:10px}
+  main .dv-time .dv-bars button{font-size:11px;padding-inline:0}
+}

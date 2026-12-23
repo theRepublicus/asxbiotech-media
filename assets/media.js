@@ -230,6 +230,7 @@ if (research) {
       row.hidden = !terms[i].includes(term) || (kind.value && kind.value !== category)
         || (collection.value === 'watch' && !saved.includes(ticker))
         || (collection.value === 'saved' && !marks.has(id))
+      row.toggleAttribute("data-match", !row.hidden)
       if (!row.hidden) {
         count++
         row.hidden = count > limit
