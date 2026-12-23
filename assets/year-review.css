@@ -1,0 +1,24 @@
+.year-review .yr-links,.year-review .k,.year-review figure,.year-review .yr-stats,.year-review table,.year-review small{font-family:Inter,Arial,sans-serif;font-size:15px;line-height:1.5}
+.year-review a{color:#164fc8;text-decoration:underline;text-underline-offset:3px}
+.year-review .k{margin:3rem 0 0;color:#164fc8;font-weight:700}
+.year-review .k+h2{margin-top:.5rem}
+.year-review .yr-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:2rem 0}
+.year-review .num{display:block;font-size:clamp(20px,5vw,36px);font-weight:750}
+.year-review .red{color:#ae2846}
+.year-review .green{color:#00725e}
+.year-review small{display:block;color:#445577}
+.year-review figure,.year-review aside{margin:1.6rem 0;padding:16px;border:1px solid #dbe4f1;border-radius:12px;background:white;color:#102448}
+.year-review aside{background:#f3f7fe}
+.year-review figcaption{font-weight:700;margin-bottom:16px}
+.year-review .yr-bar{display:grid;grid-template-columns:9em 1fr 5em;align-items:center;margin:.6rem 0;gap:6px}
+.year-review .yr-bar i{background:#edf2fa}
+.year-review .yr-bar u{height:14px;display:block}
+.year-review .yr-bar b{text-align:right}
+.year-review .src{display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;font-size:13px;gap:10px;border-top:1px solid #dbe4f1;margin-top:14px;padding-top:10px}
+.year-review .src img{width:95px;height:auto;margin:0 0 0 auto}
+.year-review .yr-scroll{overflow-x:auto;margin:1.5rem 0 .6rem}
+.year-review table{width:100%;min-width:570px;border-collapse:collapse;font-variant-numeric:tabular-nums;margin:0}
+.year-review :is(th,td){padding:10px 6px;border-bottom:1px solid #dbe4f1;text-align:right;white-space:nowrap}
+.year-review :is(th,td):first-child{text-align:left;white-space:normal}
+.year-review th{background:#edf2fa}
+@media(max-width:540px){.year-review figure{padding:10px;font-size:13px}.year-review .yr-bar{grid-template-columns:8em 1fr 4em}.year-review small{font-size:12px}}

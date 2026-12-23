@@ -3,7 +3,7 @@
     "title": "Australian biotech news and market data",
     "url": "https://asxbiotech.com.au/",
     "markdown": "https://asxbiotech.com.au/agents/index.md",
-    "sha256": "cc9724146364f9d8e8f360a4b0cc29583d2b262d8c1668ee53aa45fd98c48f7b",
+    "sha256": "ae3f8694b9920f078b20a7bfac5c4250a08e133bc5028fc71a47c54685e21ef2",
     "kind": "page",
     "description": "Follow Australian biotech announcements, upcoming trial milestones and sector analysis alongside ASX market data."
   },
@@ -2539,7 +2539,7 @@
     "title": "Biotech news",
     "url": "https://asxbiotech.com.au/news/",
     "markdown": "https://asxbiotech.com.au/agents/news.md",
-    "sha256": "c3d9e6035a4a2da88ed19f8e64cbdaeb90c5cb9a19fdef8851f61c2e01fffd0d",
+    "sha256": "56ccfb5ab8ae04a491b62b5d8dfd5644751c908ea3cec88013ea882492d90b04",
     "kind": "page",
     "description": "Read original ASXBiotech coverage of company announcements, clinical milestones, financing and sector trends."
   },
@@ -2678,6 +2678,14 @@
     "sha256": "02df104c6f8b14d15ad50fb97ff355da111af18e4bfbe3c8fbacbe6123867e33",
     "kind": "sector",
     "description": "Net operating cash outflows fell 6.3% at the five companies with the largest June outflows, taken together. They rose 8.9% across the other 29. The combined increase of 1.2% hides that split."
+  },
+  {
+    "title": "State of ASX Biotech 2026 | More stocks halved than rose",
+    "url": "https://asxbiotech.com.au/sector/state-of-asx-biotech-2026/",
+    "markdown": "https://asxbiotech.com.au/agents/sector/state-of-asx-biotech-2026.md",
+    "sha256": "56c9394cb5bfae8fd4a49edb5897125047e93bdc331f44d788fde41c5a09c9be",
+    "kind": "sector",
+    "description": "Of 101 companies tracked from 31 December 2025 to 18 December 2026, 34 saw their share price fall by at least half. Only 32 rose. We look at the biggest winners and losers, the cost of dilution and what to watch in 2027."
   },
   {
     "title": "ASX biotech share inflation rankings",
