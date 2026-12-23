@@ -4,6 +4,13 @@
   "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20261223/pdf/07861tn5qqln79.pdf",
+      "asxPathDate": "2026-12-23",
+      "citedBy": [
+        "https://asxbiotech.com.au/companies/pme/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20261221/pdf/07823bfnw6y328.pdf",
       "asxPathDate": "2026-12-21",
       "citedBy": [
@@ -98,13 +105,6 @@
     },
     {
       "url": "https://announcements.asx.com.au/asxpdf/20260818/pdf/072w5zqx5nxbs5.pdf",
-      "asxPathDate": "2026-08-18",
-      "citedBy": [
-        "https://asxbiotech.com.au/companies/pme/"
-      ]
-    },
-    {
-      "url": "https://announcements.asx.com.au/asxpdf/20260818/pdf/072w56p5l1yyr7.pdf",
       "asxPathDate": "2026-08-18",
       "citedBy": [
         "https://asxbiotech.com.au/companies/pme/"

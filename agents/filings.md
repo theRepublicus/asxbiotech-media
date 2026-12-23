@@ -26,6 +26,12 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 23 Dec 2026 · Other
 
+[PME](https://asxbiotech.com.au/companies/pme/)
+
+### [Sale of 755,000 shares each by founders](https://announcements.asx.com.au/asxpdf/20261223/pdf/07861tn5qqln79.pdf)
+
+23 Dec 2026 · Other
+
 [RAD](https://asxbiotech.com.au/companies/rad/)
 
 ### [Radiopharm Announces A$1.5 M Registered Direct Offering](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03182139)
@@ -4493,12 +4499,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 [PME](https://asxbiotech.com.au/companies/pme/)
 
 ### [CEO Interview FY26 Results](https://announcements.asx.com.au/asxpdf/20260818/pdf/072w5zqx5nxbs5.pdf)
-
-18 Aug 2026 · Results
-
-[PME](https://asxbiotech.com.au/companies/pme/)
-
-### [PME Full Year Results](https://announcements.asx.com.au/asxpdf/20260818/pdf/072w56p5l1yyr7.pdf)
 
 18 Aug 2026 · Results
 

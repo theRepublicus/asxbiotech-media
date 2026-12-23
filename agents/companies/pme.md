@@ -52,6 +52,8 @@ Shares on issue
 
 [All filings](https://www.asx.com.au/markets/company/pme)
 
+23 Dec 2026 [Sale of 755,000 shares each by founders](https://announcements.asx.com.au/asxpdf/20261223/pdf/07861tn5qqln79.pdf)
+
 21 Dec 2026 [PME signs A$288M, 7-year contract with Advocate Health](https://announcements.asx.com.au/asxpdf/20261221/pdf/07823bfnw6y328.pdf)
 
 17 Dec 2026 [PME signs A$185M 10-year contract with Northwell Health](https://announcements.asx.com.au/asxpdf/20261217/pdf/077y8c8hhrkx60.pdf)
@@ -60,9 +62,9 @@ Shares on issue
 
 25 Nov 2026 [PME - AGM 2026 - Presentation](https://announcements.asx.com.au/asxpdf/20261125/pdf/077194jr1yjtlp.pdf)
 
-25 Nov 2026 [PME Receives FDA Clearance for Visage7 AI Mammography](https://announcements.asx.com.au/asxpdf/20261125/pdf/07717b4r741w06.pdf)
-
 Earlier announcements
+
+25 Nov 2026 [PME Receives FDA Clearance for Visage7 AI Mammography](https://announcements.asx.com.au/asxpdf/20261125/pdf/07717b4r741w06.pdf)
 
 20 Nov 2026 [PME signs 10-year deal, A$128M with NYC Health and Hospitals](https://announcements.asx.com.au/asxpdf/20261120/pdf/076tz5gz94wczz.pdf)
 
@@ -75,8 +77,6 @@ Earlier announcements
 18 Aug 2026 [PME FY26 results presentation](https://announcements.asx.com.au/asxpdf/20260818/pdf/072w6n72g1wvfj.pdf)
 
 18 Aug 2026 [CEO Interview FY26 Results](https://announcements.asx.com.au/asxpdf/20260818/pdf/072w5zqx5nxbs5.pdf)
-
-18 Aug 2026 [PME Full Year Results](https://announcements.asx.com.au/asxpdf/20260818/pdf/072w56p5l1yyr7.pdf)
 
 ### Upcoming catalysts
 
