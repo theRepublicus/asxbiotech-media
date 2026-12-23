@@ -58,11 +58,11 @@ Shares on issue
 
 18 Aug 2026 [FY26 Result - Presentation](https://announcements.asx.com.au/asxpdf/20260818/pdf/072vp99h99kr7s.pdf)
 
+Earlier announcements (9)
+
 18 Aug 2026 [FY26 Result - ASX & Media Release](https://announcements.asx.com.au/asxpdf/20260818/pdf/072vlb13j40ckk.pdf)
 
 18 Aug 2026 [Appendix 4E](https://announcements.asx.com.au/asxpdf/20260818/pdf/072vkx8qpr9890.pdf)
-
-Earlier announcements
 
 22 Apr 2026 [Trading update and reduction to FY26 earnings guidance](https://announcements.asx.com.au/asxpdf/20260422/pdf/06yqjm0ttfryc1.pdf)
 
@@ -137,11 +137,13 @@ Period end | Shares outstanding | Your stake
 
 30 Jun 2026 | 65,398,917 | 0.015291%
 
+How dilution works
+
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 
 ### Investor ownership
 
-Disclosures have their own reporting dates. A stake can change through trading, issuance or a change in relevant interests. Nominees may represent multiple investors.
+Nominees may represent multiple investors.
 
 Reported stake changes (14)
 
@@ -203,7 +205,7 @@ Vanguard Group
 
 No matching investor.
 
-Each row compares the prior and new reported percentages. Changes are in percentage points (pp). Form 604 reports voting power. Register comparisons reflect dated snapshots.
+pp = percentage points. Form 604 reports voting power.
 
 Selected registered holders · 25 Jul 2026
 

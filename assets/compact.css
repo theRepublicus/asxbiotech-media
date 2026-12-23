@@ -16,7 +16,7 @@ body main .compact-record button.evidence-trigger:is(:hover,:focus-visible,[aria
 .evidence-panel a{display:block;color:#bdd7ff;text-decoration:underline;text-underline-offset:3px;padding:4px 0}
 .compact-record:is(.sector-event,.rt-row,.boardrow) > div:first-child,.compact-record .rw-grid>div:first-child{font-size:0}
 .compact-record:is(.sector-event,.rt-row,.boardrow) > div:first-child a,.compact-record .rw-grid>div:first-child a{font-size:15px}
-#leaders .compact-record .reason,#leaders .compact-record .issuer small,.compact-record.rt-row>div:first-child :is(br,a:nth-of-type(2)),.compact-record.rt-row details,.compact-record.sector-event>div:first-child :is(small:first-of-type,a:nth-of-type(2)),.compact-record.basket-line small,.compact-record.pricegrid .muted,.compact-record[data-growth] small{display:none}
+#leaders .compact-record .reason,#leaders .compact-record .issuer small,.compact-record.rt-row>div:first-child :is(br,a:nth-of-type(2)),.compact-record.sector-event>div:first-child :is(small:first-of-type,a:nth-of-type(2)),.compact-record.basket-line small,.compact-record.pricegrid .muted,.compact-record[data-growth] small{display:none}
 #leaders .compact-record .issuer{font-size:0}
 #leaders .compact-record .issuer a{font-size:15px}
 .compact-record.sector-event{grid-template-columns:160px 1fr;align-items:center;gap:16px;padding:12px}
@@ -29,7 +29,7 @@ body main .compact-record button.evidence-trigger:is(:hover,:focus-visible,[aria
 .compact-clinical-trial-results .compact-record.sector-event>:nth-child(3){display:block}
 .compact-clinical-trial-results .sector-event.compact-record p:first-child{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;font-size:14px;margin:0}
 .compact-clinical-trial-results .sector-event.compact-record p:not(:first-child){display:none}
-.compact-record[data-growth] .vol,.compact-share-inflation section[data-end] th.vol,.compact-biotech-index .basket-line>:nth-child(2),.compact-cash-runway .rw-grid>:is(:nth-child(4),:nth-child(5)),.compact-cash-runway #rw-list article>details,.compact-retail-sentiment .rt-row>:last-child{display:none}
+.compact-record[data-growth] .vol,.compact-share-inflation section[data-end] th.vol,.compact-biotech-index .basket-line>:nth-child(2),.compact-cash-runway .rw-grid>:is(:nth-child(4),:nth-child(5)),.compact-cash-runway #rw-list article>details,.compact-retail-sentiment .rt-row>:nth-child(5){display:none}
 .compact-biotech-index .basket-line{min-width:0;grid-template-columns:minmax(128px,2fr) repeat(3,1fr)}
 .compact-record .rw-grid small{font-size:12px}
 .compact-record.directory-row{padding-right:38px}
@@ -79,3 +79,24 @@ main .compact-record .symbol{flex-shrink:0}
  #ma-tracker .deal-row small{letter-spacing:0;text-transform:none}
 }
 @media(max-width:580px){.compact-market-data main .row.pricegrid>b{white-space:nowrap;font-size:13px}}
+.index-head{display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:18px 0}
+.index-head b{font:700 36px/1.2 var(--display);margin-right:12px}
+.index-head small{display:block;color:var(--mut)}
+.index-head p{margin:0;font-size:14px;color:var(--mut)}
+.compact-biotech-index #article-plot{min-width:0;margin-bottom:32px}
+.rt .post-context{grid-column:1/-1;min-width:0}
+.rt .post-context summary{color:#1752bd;font-weight:600;margin:0;padding:3px 0;font-size:14px}
+.rt .post-grid{display:grid;grid-template-columns:1.15fr 1fr;gap:20px;padding:16px;background:white;border:1px solid var(--line);border-radius:10px;margin-top:10px}
+.rt .post-grid aside{background:var(--soft);padding:18px;border-radius:8px;align-self:start}
+.rt .post-grid h3{font:650 17px/1.4 var(--font);letter-spacing:0;margin:6px 0}
+.rt .post-grid p{font-size:14px;margin:8px 0;color:var(--ink2)}
+.rt .post-grid aside>b,.rt .post-grid ul+p{color:var(--mut);font-size:13px}
+.rt .post-grid ul{padding:0;list-style:none;margin:8px 0}
+.rt .post-grid li{border-top:1px solid var(--line);display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:10px 0;font-size:14px}
+.rt .post-grid li b{background:var(--soft);border-radius:12px;padding:2px 9px}
+.rt .post-grid .tag-Buy{color:#006849;background:#e1f8ee}
+.rt .post-grid .tag-Sell{color:#a81b37;background:#ffedf1}
+.rt .post-grid a{color:#164fc3;font:600 14px/1.5 var(--font);display:inline-block;margin:4px 12px 0 0}
+.rt .post-grid li a{margin:0 0 0 auto;font-size:13px}
+@media(max-width:800px){.rt .post-grid{grid-template-columns:1fr;padding:10px;gap:10px}}
+.rt .post-grid li a svg{display:inline-block;vertical-align:middle}.rt .post-context{scroll-margin-top:140px}

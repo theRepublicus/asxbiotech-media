@@ -54,11 +54,11 @@ Price source
 
 4 Nov 2026 [RAD Alignment with US FDA for Development of RAD101](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03161787)
 
+Earlier announcements (9)
+
 30 Oct 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261030/pdf/07620p3xf4sxd2.pdf)
 
 26 Oct 2026 [Radiopharm receives $8M advance on FY26 R&D tax incentive](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03157188)
-
-Earlier announcements
 
 28 Aug 2026 [Appendix 4E and Preliminary Final Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03132475)
 
@@ -98,7 +98,7 @@ Quarterly basis · from 30 Sep 2026
 
 2.1 months
 
-Cash ÷ net operating outflow × 3 months. Assumes constant spending from period end and excludes later funding.
+Assumes constant spending and excludes later funding.
 
 ### Share dilution
 
@@ -132,6 +132,8 @@ Period end | Shares outstanding | Your stake
 31 Dec 2025 | 3,544,216,160 | 0.000282%
 
 30 Jun 2026 | 3,544,216,160 | 0.000282%
+
+How dilution works
 
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 

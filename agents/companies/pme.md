@@ -58,11 +58,11 @@ Shares on issue
 
 17 Dec 2026 [PME signs A$185M 10-year contract with Northwell Health](https://announcements.asx.com.au/asxpdf/20261217/pdf/077y8c8hhrkx60.pdf)
 
+Earlier announcements (9)
+
 9 Dec 2026 [PME signs 5-year A$83M Open Archive deal with Sutter Health](https://announcements.asx.com.au/asxpdf/20261209/pdf/077n8phrz5kvml.pdf)
 
 25 Nov 2026 [PME - AGM 2026 - Presentation](https://announcements.asx.com.au/asxpdf/20261125/pdf/077194jr1yjtlp.pdf)
-
-Earlier announcements
 
 25 Nov 2026 [PME Receives FDA Clearance for Visage7 AI Mammography](https://announcements.asx.com.au/asxpdf/20261125/pdf/07717b4r741w06.pdf)
 
@@ -135,11 +135,13 @@ Period end | Shares outstanding | Your stake
 
 30 Jun 2026 | 104,469,963 | 0.009572%
 
+How dilution works
+
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 
 ### Investor ownership
 
-Disclosures have their own reporting dates. A stake can change through trading, issuance or a change in relevant interests. Nominees may represent multiple investors.
+Nominees may represent multiple investors.
 
 Selected registered holders · 14 Aug 2026
 

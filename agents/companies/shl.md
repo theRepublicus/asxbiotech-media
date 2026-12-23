@@ -58,11 +58,11 @@ Shares on issue
 
 20 Aug 2026 [Preliminary Final Report FY2026](https://announcements.asx.com.au/asxpdf/20260820/pdf/072zf1hqfn6sy8.pdf)
 
+Earlier announcements (9)
+
 19 Feb 2026 [CEO Presentation Half Year Results to 31 December 2025](https://announcements.asx.com.au/asxpdf/20260219/pdf/06wh15q4pxtncf.pdf)
 
 19 Feb 2026 [Media Release Half Year Results to 31 December 2025](https://announcements.asx.com.au/asxpdf/20260219/pdf/06wh11cstf01vf.pdf)
-
-Earlier announcements
 
 19 Feb 2026 [Half Yearly Report and Accounts](https://announcements.asx.com.au/asxpdf/20260219/pdf/06wgzj13bpcwy7.pdf)
 
@@ -136,11 +136,13 @@ Period end | Shares outstanding | Your stake
 
 30 Jun 2026 | 494,137,641 | 0.002024%
 
+How dilution works
+
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 
 ### Investor ownership
 
-Disclosures have their own reporting dates. A stake can change through trading, issuance or a change in relevant interests. Nominees may represent multiple investors.
+Nominees may represent multiple investors.
 
 Reported stake changes (7)
 
@@ -174,7 +176,7 @@ State Street Corporation and subsidiaries
 
 No matching investor.
 
-Each row compares the prior and new reported percentages. Changes are in percentage points (pp). Form 604 reports voting power. Register comparisons reflect dated snapshots.
+pp = percentage points. Form 604 reports voting power.
 
 Selected registered holders · 11 Sep 2026
 

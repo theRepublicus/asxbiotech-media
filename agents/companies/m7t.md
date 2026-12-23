@@ -58,11 +58,11 @@ Shares on issue
 
 26 Oct 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261026/pdf/075rqt2nbjc110.pdf)
 
+Earlier announcements (9)
+
 28 Aug 2026 [FY26 Result Presentation](https://announcements.asx.com.au/asxpdf/20260828/pdf/073cnf3gzbd7r5.pdf)
 
 28 Aug 2026 [FY26 Result](https://announcements.asx.com.au/asxpdf/20260828/pdf/073cn4fz0j0rg3.pdf)
-
-Earlier announcements
 
 28 Aug 2026 [Preliminary Final Report and Audited Financial Statements](https://announcements.asx.com.au/asxpdf/20260828/pdf/073cn273fjrd2x.pdf)
 
@@ -135,11 +135,13 @@ Period end | Shares outstanding | Your stake
 
 30 Jun 2026 | 235,009,713 | 0.004255%
 
+How dilution works
+
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 
 ### Investor ownership
 
-Disclosures have their own reporting dates. A stake can change through trading, issuance or a change in relevant interests. Nominees may represent multiple investors.
+Nominees may represent multiple investors.
 
 Reported stake changes (2)
 
@@ -153,7 +155,7 @@ Thorney Technologies Ltd and associated entities (incl. TIGA Trading)
 
 No matching investor.
 
-Each row compares the prior and new reported percentages. Changes are in percentage points (pp). Form 604 reports voting power. Register comparisons reflect dated snapshots.
+pp = percentage points. Form 604 reports voting power.
 
 Selected registered holders · 1 Oct 2026
 

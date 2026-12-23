@@ -58,11 +58,11 @@ Shares on issue
 
 25 Aug 2026 [FY26 Full Year Results Announcement](https://announcements.asx.com.au/asxpdf/20260825/pdf/0735l4kdnbqsqj.pdf)
 
+Earlier announcements (9)
+
 25 Aug 2026 [FY26 Annual Report](https://announcements.asx.com.au/asxpdf/20260825/pdf/0735l08x9hs91r.pdf)
 
 10 Aug 2026 [Preliminary FY26 Results and Appointment of New CFO](https://announcements.asx.com.au/asxpdf/20260810/pdf/072l6v4j2c5mm0.pdf)
-
-Earlier announcements
 
 6 Aug 2026 [Start for New Managing Director and Chief Executive Officer](https://announcements.asx.com.au/asxpdf/20260806/pdf/072gx355q1f5nd.pdf)
 
@@ -135,11 +135,13 @@ Period end | Shares outstanding | Your stake
 
 30 Jun 2026 | 372,488,315 | 0.002685%
 
+How dilution works
+
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 
 ### Investor ownership
 
-Disclosures have their own reporting dates. A stake can change through trading, issuance or a change in relevant interests. Nominees may represent multiple investors.
+Nominees may represent multiple investors.
 
 Reported stake changes (3)
 
@@ -157,7 +159,7 @@ Australian Retirement Trust Pty LTD ATF Australian Retirement Trust
 
 No matching investor.
 
-Each row compares the prior and new reported percentages. Changes are in percentage points (pp). Form 604 reports voting power. Register comparisons reflect dated snapshots.
+pp = percentage points. Form 604 reports voting power.
 
 Selected registered holders · 30 Jul 2026
 

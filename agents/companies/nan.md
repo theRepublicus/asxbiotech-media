@@ -58,11 +58,11 @@ Shares on issue
 
 5 Nov 2025 [Nanosonics to commence $20 million share buy-back program](https://announcements.asx.com.au/asxpdf/20251105/pdf/06rjmm4190tc09.pdf)
 
+Earlier announcements (8)
+
 26 Aug 2025 [Appendix 4E](https://announcements.asx.com.au/asxpdf/20250826/pdf/06nb6f7sqh8gb3.pdf)
 
 6 Aug 2025 [US FDA clearance received for next generation trophon](https://announcements.asx.com.au/asxpdf/20250806/pdf/06ml6psmzk9rqv.pdf)
-
-Earlier announcements
 
 7 Jul 2025 [Nanosonics launches trophon3 and trophon2 Plus software](https://announcements.asx.com.au/asxpdf/20250707/pdf/06ljdx9hm6bf5s.pdf)
 
@@ -133,11 +133,13 @@ Period end | Shares outstanding | Your stake
 
 30 Jun 2026 | 298,910,874 | 0.003345%
 
+How dilution works
+
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 
 ### Investor ownership
 
-Disclosures have their own reporting dates. A stake can change through trading, issuance or a change in relevant interests. Nominees may represent multiple investors.
+Nominees may represent multiple investors.
 
 Reported stake changes (44)
 
@@ -319,7 +321,7 @@ Selector Funds Management Limited
 
 No matching investor.
 
-Each row compares the prior and new reported percentages. Changes are in percentage points (pp). Form 604 reports voting power. Register comparisons reflect dated snapshots.
+pp = percentage points. Form 604 reports voting power.
 
 Selected registered holders · 31 Jul 2026
 

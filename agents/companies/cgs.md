@@ -58,11 +58,11 @@ Shares on issue
 
 18 Aug 2026 [FY26 Financial Results and Operational Update](https://announcements.asx.com.au/asxpdf/20260818/pdf/072vvqt4lj74ny.pdf)
 
+Earlier announcements (9)
+
 18 Aug 2026 [FY26 Appendix 4E](https://announcements.asx.com.au/asxpdf/20260818/pdf/072vv7y6qj467j.pdf)
 
 8 Jul 2026 [Cogstate 4Q26 and FY26 Business Update](https://announcements.asx.com.au/asxpdf/20260708/pdf/071hb6dzn3rw8z.pdf)
-
-Earlier announcements
 
 8 Apr 2026 [Cogstate 3Q26 Business Update](https://announcements.asx.com.au/asxpdf/20260408/pdf/06y7hvf4s7ztb5.pdf)
 
@@ -135,11 +135,13 @@ Period end | Shares outstanding | Your stake
 
 30 Jun 2026 | 169,919,352 | 0.005885%
 
+How dilution works
+
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 
 ### Investor ownership
 
-Disclosures have their own reporting dates. A stake can change through trading, issuance or a change in relevant interests. Nominees may represent multiple investors.
+Nominees may represent multiple investors.
 
 Reported stake changes (2)
 
@@ -153,7 +155,7 @@ Australian Ethical Investment Limited (State Street Australia Ltd as custodian)
 
 No matching investor.
 
-Each row compares the prior and new reported percentages. Changes are in percentage points (pp). Form 604 reports voting power. Register comparisons reflect dated snapshots.
+pp = percentage points. Form 604 reports voting power.
 
 Selected registered holders · 31 Jul 2026
 

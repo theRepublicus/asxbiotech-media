@@ -58,11 +58,11 @@ Shares on issue
 
 5 Oct 2026 [CSL enters exclusive agreement with Alentis Therapeutics](https://announcements.asx.com.au/asxpdf/20261005/pdf/074xvfl9g0h32c.pdf)
 
+Earlier announcements (9)
+
 18 Aug 2026 [CSL Results Presentation for FY2026](https://announcements.asx.com.au/asxpdf/20260818/pdf/072vq7zfyd3zhp.pdf)
 
 18 Aug 2026 [CSL FY2026 Results](https://announcements.asx.com.au/asxpdf/20260818/pdf/072vps0nphgdnj.pdf)
-
-Earlier announcements
 
 18 Aug 2026 [CSL Statutory Accounts for FY2026](https://announcements.asx.com.au/asxpdf/20260818/pdf/072vppn8s55bwq.pdf)
 
@@ -135,11 +135,13 @@ Period end | Shares outstanding | Your stake
 
 30 Jun 2026 | 478,911,979 | 0.002088%
 
+How dilution works
+
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 
 ### Investor ownership
 
-Disclosures have their own reporting dates. A stake can change through trading, issuance or a change in relevant interests. Nominees may represent multiple investors.
+Nominees may represent multiple investors.
 
 Reported stake changes (6)
 
@@ -169,7 +171,7 @@ State Street Corporation and subsidiaries
 
 No matching investor.
 
-Each row compares the prior and new reported percentages. Changes are in percentage points (pp). Form 604 reports voting power. Register comparisons reflect dated snapshots.
+pp = percentage points. Form 604 reports voting power.
 
 Selected registered holders · 31 Jul 2026
 

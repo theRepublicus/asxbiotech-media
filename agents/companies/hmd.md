@@ -58,11 +58,11 @@ Shares on issue
 
 10 Dec 2026 [Trading Halt](https://announcements.asx.com.au/asxpdf/20261210/pdf/077phw9fbll917.pdf)
 
+Earlier announcements (9)
+
 30 Oct 2026 [Quarterly Activities & Cashflow Report](https://announcements.asx.com.au/asxpdf/20261030/pdf/07612d4r6rnfxm.pdf)
 
 16 Sep 2026 [Lee Health Approves Expansion of HeraMED Maternity Program](https://announcements.asx.com.au/asxpdf/20260916/pdf/0744q97f93nt7z.pdf)
-
-Earlier announcements
 
 15 Sep 2026 [Trading Halt](https://announcements.asx.com.au/asxpdf/20260915/pdf/0743djfc7crgxc.pdf)
 
@@ -102,7 +102,7 @@ Quarterly basis · from 30 Sep 2026
 
 8.1 months
 
-Cash ÷ net operating outflow × 3 months. Assumes constant spending from period end and excludes later funding.
+Assumes constant spending and excludes later funding.
 
 ### Share dilution
 
@@ -137,11 +137,13 @@ Period end | Shares outstanding | Your stake
 
 30 Jun 2026 | 1,158,636,602 | 0.000863%
 
+How dilution works
+
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 
 ### Investor ownership
 
-Disclosures have their own reporting dates. A stake can change through trading, issuance or a change in relevant interests. Nominees may represent multiple investors.
+Nominees may represent multiple investors.
 
 Selected registered holders · 18 Feb 2026
 

@@ -58,11 +58,11 @@ Shares on issue
 
 22 Oct 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261022/pdf/075mv851xvnbjm.pdf)
 
+Earlier announcements (9)
+
 20 Oct 2026 [Starpharma secures majority ownership of Petalion](https://announcements.asx.com.au/asxpdf/20261020/pdf/075jjfg6zlzyw9.pdf)
 
 16 Oct 2026 [Trading Halt](https://announcements.asx.com.au/asxpdf/20261016/pdf/075djfcgqv2v8v.pdf)
-
-Earlier announcements
 
 26 Aug 2026 [FY26 Key Financial Results and Annual Report](https://announcements.asx.com.au/asxpdf/20260826/pdf/0737nk6lfgnlpq.pdf)
 
@@ -110,7 +110,7 @@ From 30 Sep 2026 · constant outflow
 
 17.5 months
 
-Cash ÷ net quarterly operating outflow × 3. Excludes financing and other flows. This scenario starts at quarter end.
+Excludes later financing and other cash flows.
 
 ### Share dilution
 
@@ -145,11 +145,13 @@ Period end | Shares outstanding | Your stake
 
 30 Jun 2026 | 420,928,435 | 0.002376%
 
+How dilution works
+
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 
 ### Investor ownership
 
-Disclosures have their own reporting dates. A stake can change through trading, issuance or a change in relevant interests. Nominees may represent multiple investors.
+Nominees may represent multiple investors.
 
 Reported stake changes (4)
 
@@ -171,7 +173,7 @@ UIL Limited and associates
 
 No matching investor.
 
-Each row compares the prior and new reported percentages. Changes are in percentage points (pp). Form 604 reports voting power. Register comparisons reflect dated snapshots.
+pp = percentage points. Form 604 reports voting power.
 
 Selected registered holders · 17 Aug 2026
 

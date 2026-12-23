@@ -58,11 +58,11 @@ Shares on issue
 
 23 Oct 2026 [New Data Supports Biological Rationale for DMX-200 in FSGS](https://announcements.asx.com.au/asxpdf/20261023/pdf/075p807k6vckm6.pdf)
 
+Earlier announcements (9)
+
 16 Oct 2026 [DMX-200 First 100 Patients Complete Phase 3 Trial Treatment](https://announcements.asx.com.au/asxpdf/20261016/pdf/075dc4mq0jswsz.pdf)
 
 5 Oct 2026 [First Patient Reaches Four Years in DMX-200 Clinical Program](https://announcements.asx.com.au/asxpdf/20261005/pdf/074xyqlt95dsxy.pdf)
-
-Earlier announcements
 
 23 Sep 2026 [Dimerix Draws Down A$17M Under Non-Dilutive Funding Facility](https://announcements.asx.com.au/asxpdf/20260923/pdf/074dj7271q1drs.pdf)
 
@@ -139,11 +139,13 @@ Period end | Shares outstanding | Your stake
 
 30 Jun 2026 | 600,396,776 | 0.001666%
 
+How dilution works
+
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 
 ### Investor ownership
 
-Disclosures have their own reporting dates. A stake can change through trading, issuance or a change in relevant interests. Nominees may represent multiple investors.
+Nominees may represent multiple investors.
 
 Reported stake changes (8)
 
@@ -181,7 +183,7 @@ Peter Fletcher Meurs (incl. Skiptan Pty Ltd)
 
 No matching investor.
 
-Each row compares the prior and new reported percentages. Changes are in percentage points (pp). Form 604 reports voting power. Register comparisons reflect dated snapshots.
+pp = percentage points. Form 604 reports voting power.
 
 Selected registered holders · 17 Aug 2026
 

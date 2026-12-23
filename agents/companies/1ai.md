@@ -54,11 +54,11 @@ Price source
 
 30 Oct 2026 [Quarterly Activities Report and Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760kqt0bvyh30.pdf)
 
+Earlier announcements (9)
+
 19 Oct 2026 [Algorae executes Licence & Supply Agreement with Umedica](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03153801)
 
 16 Oct 2026 [Peter Mac partners with Algorae on 3rd AI validation program](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03153194)
-
-Earlier announcements
 
 31 Aug 2026 [Appendix 4E and 2026 Annual Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03133451)
 
@@ -98,7 +98,7 @@ Quarterly basis · from 30 Sep 2026
 
 12.0 months
 
-Cash ÷ net operating outflow × 3 months. Assumes constant spending from period end and excludes later funding.
+Assumes constant spending and excludes later funding.
 
 ### Share dilution
 
@@ -132,6 +132,8 @@ Period end | Shares outstanding | Your stake
 31 Dec 2025 | 1,688,760,721 | 0.000592%
 
 30 Jun 2026 | 2,025,570,988 | 0.000494%
+
+How dilution works
 
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 

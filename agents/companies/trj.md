@@ -58,11 +58,11 @@ Shares on issue
 
 27 Aug 2026 [FY26 Financial Results Presentation](https://announcements.asx.com.au/asxpdf/20260827/pdf/07397zprjqj5nh.pdf)
 
+Earlier announcements (9)
+
 27 Aug 2026 [FY26 Financial Results Release](https://announcements.asx.com.au/asxpdf/20260827/pdf/073970dbxn4z3k.pdf)
 
 27 Aug 2026 [FY26 Appendix 4E and Annual Report](https://announcements.asx.com.au/asxpdf/20260827/pdf/07396w47btvy2h.pdf)
-
-Earlier announcements
 
 27 May 2026 [Trading Update - Operational initiatives, AUD revaluation H2](https://announcements.asx.com.au/asxpdf/20260527/pdf/0700509t3z56rk.pdf)
 
@@ -135,11 +135,13 @@ Period end | Shares outstanding | Your stake
 
 30 Jun 2026 | 152,863,634 | 0.006542%
 
+How dilution works
+
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 
 ### Investor ownership
 
-Disclosures have their own reporting dates. A stake can change through trading, issuance or a change in relevant interests. Nominees may represent multiple investors.
+Nominees may represent multiple investors.
 
 Reported stake changes (1)
 
@@ -149,7 +151,7 @@ Investors Mutual Limited
 
 No matching investor.
 
-Each row compares the prior and new reported percentages. Changes are in percentage points (pp). Form 604 reports voting power. Register comparisons reflect dated snapshots.
+pp = percentage points. Form 604 reports voting power.
 
 Selected registered holders · 24 Jul 2026
 

@@ -58,11 +58,11 @@ Shares on issue
 
 24 Aug 2026 [CYC 1H2026 Results Summary](https://announcements.asx.com.au/asxpdf/20260824/pdf/073390qwy34w7k.pdf)
 
+Earlier announcements (9)
+
 24 Aug 2026 [Half Yearly Report and Accounts](https://announcements.asx.com.au/asxpdf/20260824/pdf/07338ymcb7gyhb.pdf)
 
 29 Jul 2026 [New US Lung Imaging Guidelines Name Technegas as Preferred A](https://announcements.asx.com.au/asxpdf/20260729/pdf/07250m8x8b444h.pdf)
-
-Earlier announcements
 
 15 Jul 2026 [Immediate 11-Site Technegas Rollout at University Hospitals](https://announcements.asx.com.au/asxpdf/20260715/pdf/071qghs58h01bt.pdf)
 
@@ -103,7 +103,7 @@ Annual basis · from 31 Dec 2025
 
 4.6 months
 
-Cash ÷ net operating outflow × 12 months. Assumes constant spending from period end and excludes later funding.
+Assumes constant spending and excludes later funding.
 
 ### Share dilution
 
@@ -138,11 +138,13 @@ Period end | Shares outstanding | Your stake
 
 30 Jun 2026 | 126,065,789 | 0.007932%
 
+How dilution works
+
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 
 ### Investor ownership
 
-Disclosures have their own reporting dates. A stake can change through trading, issuance or a change in relevant interests. Nominees may represent multiple investors.
+Nominees may represent multiple investors.
 
 Reported stake changes (5)
 
@@ -168,7 +170,7 @@ Barings Acceptance Limited
 
 No matching investor.
 
-Each row compares the prior and new reported percentages. Changes are in percentage points (pp). Form 604 reports voting power. Register comparisons reflect dated snapshots.
+pp = percentage points. Form 604 reports voting power.
 
 Selected registered holders · 28 Feb 2026
 

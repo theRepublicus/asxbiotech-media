@@ -8,12 +8,22 @@
     let shown = 0;
     for (const row of rows) {
       row.hidden = (tagged.checked && row.dataset.tagged === '0') ||
-        !row.firstElementChild.textContent.toLowerCase().includes(term);
+        !row.textContent.toLowerCase().includes(term);
       if (!row.hidden) shown++;
     }
     controls.querySelector('output').textContent = shown + ' of ' + rows.length;
   }
   controls.hidden = false;
   controls.addEventListener('input', filter);
+  function openDiscussion() {
+    const target = document.getElementById(location.hash.slice(1).toLowerCase());
+    if (!target?.matches('.post-context')) return;
+    search.value = '';
+    filter();
+    target.open = true;
+    target.parentElement.scrollIntoView({block:'center'});
+  }
   filter();
+  window.addEventListener('hashchange', openDiscussion);
+  openDiscussion();
 })();

@@ -58,11 +58,11 @@ Shares on issue
 
 28 Oct 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261028/pdf/075w6htjhyc82y.pdf)
 
+Earlier announcements (9)
+
 22 Oct 2026 [Amplia Receives R&D Tax Rebate Totalling $4.78 Million](https://announcements.asx.com.au/asxpdf/20261022/pdf/075n3f23qghysr.pdf)
 
 16 Oct 2026 [Response to ASX Price Query](https://announcements.asx.com.au/asxpdf/20261016/pdf/075dzcbpxxql6l.pdf)
-
-Earlier announcements
 
 4 Aug 2026 [Amplia signs Collaboration and Supply Agreement with Lilly](https://announcements.asx.com.au/asxpdf/20260804/pdf/072d74q4sc489n.pdf)
 
@@ -110,7 +110,7 @@ From 30 Sep 2026 · constant outflow
 
 20.2 months
 
-Cash ÷ net quarterly operating outflow × 3. Excludes financing and other flows. This scenario starts at quarter end.
+Excludes later financing and other cash flows.
 
 ### Share dilution
 
@@ -145,11 +145,13 @@ Period end | Shares outstanding | Your stake
 
 30 Sep 2026 | 513,312,014 | 0.001948%
 
+How dilution works
+
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 
 ### Investor ownership
 
-Disclosures have their own reporting dates. A stake can change through trading, issuance or a change in relevant interests. Nominees may represent multiple investors.
+Nominees may represent multiple investors.
 
 Reported stake changes (15)
 
@@ -215,7 +217,7 @@ Blueflag Holdings Pty Ltd (Blueflag Trust)
 
 No matching investor.
 
-Each row compares the prior and new reported percentages. Changes are in percentage points (pp). Form 604 reports voting power. Register comparisons reflect dated snapshots.
+pp = percentage points. Form 604 reports voting power.
 
 Selected registered holders · 7 May 2026
 

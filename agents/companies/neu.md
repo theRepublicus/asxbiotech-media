@@ -58,11 +58,11 @@ Shares on issue
 
 26 Nov 2026 [Trading Halt](https://announcements.asx.com.au/asxpdf/20261126/pdf/07736ffpzz06gr.pdf)
 
+Earlier announcements (9)
+
 26 Nov 2026 [Pause in Trading](https://announcements.asx.com.au/asxpdf/20261126/pdf/077352ztxzg3fy.pdf)
 
 5 Nov 2026 [Q3 2026 DAYBUE net sales up 39%, full year guidance upgraded](https://announcements.asx.com.au/asxpdf/20261105/pdf/07685f3685z4g6.pdf)
-
-Earlier announcements
 
 2 Nov 2026 [FDA grants Orphan Drug Designation for NNZ-2591 to treat HIE](https://announcements.asx.com.au/asxpdf/20261102/pdf/0764bcy8pfdtwm.pdf)
 
@@ -135,11 +135,13 @@ Period end | Shares outstanding | Your stake
 
 30 Jun 2026 | 126,773,976 | 0.007888%
 
+How dilution works
+
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 
 ### Investor ownership
 
-Disclosures have their own reporting dates. A stake can change through trading, issuance or a change in relevant interests. Nominees may represent multiple investors.
+Nominees may represent multiple investors.
 
 Reported stake changes (2)
 
@@ -153,7 +155,7 @@ Milford Asset Management Limited
 
 No matching investor.
 
-Each row compares the prior and new reported percentages. Changes are in percentage points (pp). Form 604 reports voting power. Register comparisons reflect dated snapshots.
+pp = percentage points. Form 604 reports voting power.
 
 Selected registered holders · 16 Mar 2026
 

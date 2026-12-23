@@ -58,11 +58,11 @@ Shares on issue
 
 17 Nov 2026 [MYX enters Scheme Implementation Deed with Gedeon Richter](https://announcements.asx.com.au/asxpdf/20261117/pdf/076p3c2f8vv7cz.pdf)
 
+Earlier announcements (9)
+
 6 Nov 2026 [Mayne Pharma to divest International segment for $55.5m](https://announcements.asx.com.au/asxpdf/20261106/pdf/0769dsgny79nbx.pdf)
 
 26 Oct 2026 [Mayne Pharma reports unaudited Q1 FY27 results](https://announcements.asx.com.au/asxpdf/20261026/pdf/075rnwfkwnmchj.pdf)
-
-Earlier announcements
 
 16 Oct 2026 [MYX settles US patent litigation re Imvexxy with Teva USA](https://announcements.asx.com.au/asxpdf/20261016/pdf/075dlkh9h90sj7.pdf)
 
@@ -137,11 +137,13 @@ Period end | Shares outstanding | Your stake
 
 30 Jun 2026 | 81,245,827 | 0.012308%
 
+How dilution works
+
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 
 ### Investor ownership
 
-Disclosures have their own reporting dates. A stake can change through trading, issuance or a change in relevant interests. Nominees may represent multiple investors.
+Nominees may represent multiple investors.
 
 Reported stake changes (26)
 
@@ -251,7 +253,7 @@ Lazard Asset Management Pacific Co
 
 No matching investor.
 
-Each row compares the prior and new reported percentages. Changes are in percentage points (pp). Form 604 reports voting power. Register comparisons reflect dated snapshots.
+pp = percentage points. Form 604 reports voting power.
 
 Selected registered holders · 21 Aug 2026
 

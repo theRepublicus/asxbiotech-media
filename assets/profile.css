@@ -1,0 +1,23 @@
+.profile .figure{cursor:help;text-decoration:underline dotted #8295b3 1px;text-underline-offset:4px}
+.profile .figure:is(:hover,:focus-visible,[aria-expanded=true]){background:#e9f1ff;border-radius:4px;outline-offset:3px}
+.profile .point.figure{pointer-events:all}
+.profile .point.figure:hover{fill:var(--acc);opacity:1}
+.profile :is(.quote-strip,.share-stats,table,.holder-change,.stake-row,.metrics){font-variant-numeric:tabular-nums}
+.profile :is(.disclosure,.milestone,.pair,.stake-row){padding:10px 0}
+.profile table :is(th,td){padding:10px 8px;font-size:14px}
+.profile thead th{background:#f3f6fc;font:600 13px/1.4 var(--font);color:var(--ink)}
+.profile tbody tr:hover,.profile .holder-change:hover{background:#f8faff}
+.profile .holder-change{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:3px 10px;padding:10px 4px;align-items:center;font-size:14px}
+.profile .holder-change small{grid-column:1/-1;font-size:12px;letter-spacing:0;text-transform:none}
+.profile .stake-change{text-align:right}
+.profile .stake-change span{display:inline}
+.profile.with-evidence .stake-change .prior{display:none}
+.profile .stake-change .stake-diff{color:var(--mut);font-size:13px}
+.profile .method-fold summary{padding:10px 0}
+@media(max-width:600px){
+ .profile table :is(th,td){padding:10px 3px;font-size:12px;overflow-wrap:anywhere}
+ .profile .holder-change .stake-diff{display:block}
+ .profile .holder-change{grid-template-columns:minmax(0,1fr) minmax(0,38%)}
+ .profile .share-stats strong{font-size:21px}
+}
+@media print{.evidence-panel{display:none}.profile.with-evidence .stake-change .prior{display:inline}.profile .figure{text-decoration:none}}

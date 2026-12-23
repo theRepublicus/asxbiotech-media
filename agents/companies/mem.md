@@ -54,11 +54,11 @@ Price source
 
 9 Dec 2026 [44 IVF Clinics Buying or Evaluating Felix as Sales Grow](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176786)
 
+Earlier announcements (9)
+
 18 Nov 2026 [Australian Felix Implementation Phase Success](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03167095)
 
 9 Nov 2026 [Felix Global Commercial Momentum Extends to New Zealand](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03163462)
-
-Earlier announcements
 
 13 Oct 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261013/pdf/0757scxnh319yp.pdf)
 
@@ -104,7 +104,7 @@ From 30 Sep 2026 · constant outflow
 
 9.0 months
 
-Cash ÷ net quarterly operating outflow × 3. Excludes financing and other flows. This scenario starts at quarter end.
+Excludes later financing and other cash flows.
 
 ### Share dilution
 
@@ -138,6 +138,8 @@ Period end | Shares outstanding | Your stake
 31 Dec 2025 | 268,720,140 | 0.003721%
 
 30 Jun 2026 | 308,723,374 | 0.003239%
+
+How dilution works
 
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 

@@ -54,11 +54,11 @@ Price source
 
 30 Oct 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760wfx539bc2r.pdf)
 
+Earlier announcements (9)
+
 19 Oct 2026 [Further Responses in azer-cel Phase 1b Trial](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03153895)
 
 5 Oct 2026 [azer-cel BTKi Cohort Reports new Complete & Partial Response](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03148259)
-
-Earlier announcements
 
 28 Aug 2026 [Appendix 4E and Annual Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03132619)
 
@@ -105,7 +105,7 @@ From 30 Sep 2026 · constant outflow
 
 2.1 months
 
-Cash ÷ net quarterly operating outflow × 3. Excludes financing and other flows. This scenario starts at quarter end.
+Excludes later financing and other cash flows.
 
 ### Share dilution
 
@@ -139,6 +139,8 @@ Period end | Shares outstanding | Your stake
 31 Dec 2025 | 317,113,963 | 0.003153%
 
 30 Jun 2026 | 415,835,038 | 0.002405%
+
+How dilution works
 
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 

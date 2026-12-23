@@ -54,11 +54,11 @@ Price source
 
 16 Nov 2026 [Trading Halt](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03165924)
 
+Earlier announcements (9)
+
 13 Nov 2026 [TOV: GSS - Panel Receives Application](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03165687)
 
 23 Oct 2026 [Addendum to Notice of Annual General Meeting](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03156672)
-
-Earlier announcements
 
 21 Oct 2026 [Update on Commercial Terms for the Proposed Merger with MAP](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03155025)
 
@@ -105,7 +105,7 @@ From 30 Sep 2026 · constant outflow
 
 63.9 months
 
-Cash ÷ net quarterly operating outflow × 3. Excludes financing and other flows. This scenario starts at quarter end.
+Excludes later financing and other cash flows.
 
 ### Share dilution
 
@@ -139,6 +139,8 @@ Period end | Shares outstanding | Your stake
 31 Dec 2025 | 227,138,828 | 0.004403%
 
 30 Jun 2026 | 227,138,828 | 0.004403%
+
+How dilution works
 
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 

@@ -58,11 +58,11 @@ Shares on issue
 
 24 Nov 2026 [Appendix 4D and Half Year Report](https://announcements.asx.com.au/asxpdf/20261124/pdf/076z8ybjc5462d.pdf)
 
+Earlier announcements (9)
+
 5 Oct 2026 [Symphony Significantly Improves DFU Healing](https://announcements.asx.com.au/asxpdf/20261005/pdf/074y2yc8xfsq07.pdf)
 
 26 May 2026 [FY26 Full Year Results Presentation](https://announcements.asx.com.au/asxpdf/20260526/pdf/06zywcxq3z7bf0.pdf)
-
-Earlier announcements
 
 26 May 2026 [FY26 Appendix 4E and Full Year Results](https://announcements.asx.com.au/asxpdf/20260526/pdf/06zyw50hcz1f29.pdf)
 
@@ -136,11 +136,13 @@ Period end | Shares outstanding | Your stake
 
 30 Sep 2026 | 345,902,653 | 0.002891%
 
+How dilution works
+
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 
 ### Investor ownership
 
-Disclosures have their own reporting dates. A stake can change through trading, issuance or a change in relevant interests. Nominees may represent multiple investors.
+Nominees may represent multiple investors.
 
 Reported stake changes (6)
 
@@ -170,7 +172,7 @@ Acorn Capital Limited
 
 No matching investor.
 
-Each row compares the prior and new reported percentages. Changes are in percentage points (pp). Form 604 reports voting power. Register comparisons reflect dated snapshots.
+pp = percentage points. Form 604 reports voting power.
 
 Selected registered holders · 22 May 2026
 

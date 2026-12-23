@@ -58,11 +58,11 @@ Shares on issue
 
 16 Oct 2026 [Nasodine Nasal Spray Approved in the Philippines](https://announcements.asx.com.au/asxpdf/20261016/pdf/075d74n0qz65rm.pdf)
 
+Earlier announcements (9)
+
 12 Oct 2026 [Firebrick Secures $732k in Strategic Investments](https://announcements.asx.com.au/asxpdf/20261012/pdf/07564swt8clfhb.pdf)
 
 29 Sep 2026 [Firebrick announces USA Retail Launch Plan](https://announcements.asx.com.au/asxpdf/20260929/pdf/074mysnpn7nhzs.pdf)
-
-Earlier announcements
 
 23 Sep 2026 [Firebrick receives $293,000 R&D Tax Incentive](https://announcements.asx.com.au/asxpdf/20260923/pdf/074df80dqh6z09.pdf)
 
@@ -108,7 +108,7 @@ From 30 Sep 2026 · constant outflow
 
 6.6 months
 
-Cash ÷ net quarterly operating outflow × 3. Excludes financing and other flows. This scenario starts at quarter end.
+Excludes later financing and other cash flows.
 
 ### Share dilution
 
@@ -141,11 +141,13 @@ Period end | Shares outstanding | Your stake
 
 30 Jun 2026 | 285,198,985 | 0.003506%
 
+How dilution works
+
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 
 ### Investor ownership
 
-Disclosures have their own reporting dates. A stake can change through trading, issuance or a change in relevant interests. Nominees may represent multiple investors.
+Nominees may represent multiple investors.
 
 Reported stake changes (4)
 
@@ -167,7 +169,7 @@ GZ Family Holdings Pty Ltd ATF GZ Family Trust and GZ Super Investments Pty Ltd 
 
 No matching investor.
 
-Each row compares the prior and new reported percentages. Changes are in percentage points (pp). Form 604 reports voting power. Register comparisons reflect dated snapshots.
+pp = percentage points. Form 604 reports voting power.
 
 Selected registered holders · 2 Aug 2026
 

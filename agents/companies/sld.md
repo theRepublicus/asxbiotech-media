@@ -58,11 +58,11 @@ Shares on issue
 
 29 Oct 2026 [Quarterly Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261029/pdf/075ydqpdgmd860.pdf)
 
+Earlier announcements (9)
+
 7 Sep 2026 [CEO Transition](https://announcements.asx.com.au/asxpdf/20260907/pdf/073t5gjzkf7c1k.pdf)
 
 28 Aug 2026 [FY26 Results Presentation](https://announcements.asx.com.au/asxpdf/20260828/pdf/073cp64gdcm4bx.pdf)
-
-Earlier announcements
 
 28 Aug 2026 [FY26 Full Year Results](https://announcements.asx.com.au/asxpdf/20260828/pdf/073cnzgj9jyq27.pdf)
 
@@ -102,7 +102,7 @@ Quarterly basis · from 30 Sep 2026
 
 5.2 months
 
-Cash ÷ net operating outflow × 3 months. Assumes constant spending from period end and excludes later funding.
+Assumes constant spending and excludes later funding.
 
 ### Share dilution
 
@@ -121,11 +121,13 @@ Period end | Shares outstanding | Your stake
 
 30 Jun 2026 | 252,023,810 | 0.003968%
 
+How dilution works
+
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 
 ### Investor ownership
 
-Disclosures have their own reporting dates. A stake can change through trading, issuance or a change in relevant interests. Nominees may represent multiple investors.
+Nominees may represent multiple investors.
 
 Reported stake changes (3)
 
@@ -143,7 +145,7 @@ FMR LLC (Fidelity)
 
 No matching investor.
 
-Each row compares the prior and new reported percentages. Changes are in percentage points (pp). Form 604 reports voting power. Register comparisons reflect dated snapshots.
+pp = percentage points. Form 604 reports voting power.
 
 Selected registered holders · 30 Sep 2026
 

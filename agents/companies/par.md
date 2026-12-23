@@ -46,11 +46,11 @@ Price source
 
 19 Nov 2026 [Independent Review Supports New iPPS ROW Trial](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03167617)
 
+Earlier announcements (9)
+
 30 Oct 2026 [September 2026 Quarterly Activities Report & Appendix 4C](https://announcements.asx.com.au/asxpdf/20261030/pdf/07616s8264lg0s.pdf)
 
 28 Oct 2026 [Convening Period Extended to 27 January 2027](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03158634)
-
-Earlier announcements
 
 23 Oct 2026 [Extension of Convening Period](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03156082)
 
@@ -96,7 +96,7 @@ From 30 Sep 2026 · constant outflow
 
 1.0 months
 
-Cash ÷ net quarterly operating outflow × 3. Excludes financing and other flows. This scenario starts at quarter end.
+Excludes later financing and other cash flows.
 
 ### Share dilution
 
@@ -130,6 +130,8 @@ Period end | Shares outstanding | Your stake
 31 Dec 2025 | 428,519,176 | 0.002334%
 
 30 Jun 2026 | 584,843,595 | 0.00171%
+
+How dilution works
 
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 

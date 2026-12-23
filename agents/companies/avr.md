@@ -58,11 +58,11 @@ Shares on issue
 
 11 Nov 2026 [Results for the Third Quarter of 2026](https://announcements.asx.com.au/asxpdf/20261111/pdf/076gp05vhb3232.pdf)
 
+Earlier announcements (9)
+
 11 Nov 2026 [Quarterly Results Announcement and SEC Form 10-Q](https://announcements.asx.com.au/asxpdf/20261111/pdf/076gmyn2pqyhnf.pdf)
 
 12 Aug 2026 [Results for the Second Quarter of 2026](https://announcements.asx.com.au/asxpdf/20260812/pdf/072np0w92vxv57.pdf)
-
-Earlier announcements
 
 12 Aug 2026 [Quarterly Results Announcement and SEC Form 10-Q](https://announcements.asx.com.au/asxpdf/20260812/pdf/072nmz506zh6nt.pdf)
 
@@ -102,7 +102,7 @@ Annual basis · from 31 Dec 2025
 
 1.9 months
 
-Cash ÷ net operating outflow × 12 months. Assumes constant spending from period end and excludes later funding.
+Assumes constant spending and excludes later funding.
 
 ### Share dilution
 
@@ -133,11 +133,13 @@ Period end | Shares outstanding | Your stake
 
 30 Sep 2026 | 97,493,429 | 0.010257%
 
+How dilution works
+
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 
 ### Investor ownership
 
-Disclosures have their own reporting dates. A stake can change through trading, issuance or a change in relevant interests. Nominees may represent multiple investors.
+Nominees may represent multiple investors.
 
 Reported stake changes (2)
 
@@ -151,7 +153,7 @@ L1 Capital Pty Ltd
 
 No matching investor.
 
-Each row compares the prior and new reported percentages. Changes are in percentage points (pp). Form 604 reports voting power. Register comparisons reflect dated snapshots.
+pp = percentage points. Form 604 reports voting power.
 
 Selected registered holders · 16 Oct 2026
 

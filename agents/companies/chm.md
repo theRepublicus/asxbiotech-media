@@ -46,11 +46,11 @@ Price source
 
 1 Oct 2026 [Suspension from Quotation](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03147109)
 
+Earlier announcements (9)
+
 31 Aug 2026 [Appendix 4E and Preliminary Final Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03133644)
 
 19 Aug 2026 [CHM ceases enrolment in Phase 1 trial and Company update](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03126806)
-
-Earlier announcements
 
 17 Aug 2026 [Trading Halt](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03125779)
 
@@ -97,7 +97,7 @@ From 30 Sep 2026 · constant outflow
 
 2.4 months
 
-Cash ÷ net quarterly operating outflow × 3. Excludes financing and other flows. This scenario starts at quarter end.
+Excludes later financing and other cash flows.
 
 ### Share dilution
 
@@ -131,6 +131,8 @@ Period end | Shares outstanding | Your stake
 31 Dec 2025 | 41,088,029 | 0.024338%
 
 30 Jun 2026 | 54,728,067 | 0.018272%
+
+How dilution works
 
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 

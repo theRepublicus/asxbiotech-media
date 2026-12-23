@@ -76,7 +76,7 @@ Annual basis · from 31 Dec 2025
 
 3.6 months
 
-Cash ÷ net operating outflow × 12 months. Assumes constant spending from period end and excludes later funding.
+Assumes constant spending and excludes later funding.
 
 ### Share dilution
 
@@ -86,7 +86,7 @@ Cash ÷ net operating outflow × 12 months. Assumes constant spending from perio
 
 ### Investor ownership
 
-Disclosures have their own reporting dates. A stake can change through trading, issuance or a change in relevant interests. Nominees may represent multiple investors.
+Nominees may represent multiple investors.
 
 Selected registered holders · 6 Oct 2026
 

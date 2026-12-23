@@ -54,11 +54,11 @@ Price source
 
 31 Jul 2026 [Quarterly Activities Report and Appendix 4C](https://announcements.asx.com.au/asxpdf/20260731/pdf/07287crx3sy2y7.pdf)
 
+Earlier announcements (9)
+
 1 Jun 2026 [Implementation of Merger between LGP and Cannatrek](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03099593)
 
 25 May 2026 [Court Approves the Scheme and Scheme Becomes Effective](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03097292)
-
-Earlier announcements
 
 21 May 2026 [Appendix 4E and 2026 Annual Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03096236)
 
@@ -119,6 +119,8 @@ Period end | Shares outstanding | Your stake
 30 Jun 2026 | 827,978,691 | 0.001208%
 
 30 Sep 2026 | 827,978,691 | 0.001208%
+
+How dilution works
 
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 

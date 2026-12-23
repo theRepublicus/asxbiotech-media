@@ -58,11 +58,11 @@ Shares on issue
 
 28 Oct 2026 [Q1 FY27 Quarterly Activities Report and Appendix 4C](https://announcements.asx.com.au/asxpdf/20261028/pdf/075w2696vdjbq8.pdf)
 
+Earlier announcements (9)
+
 30 Sep 2026 [Vitrafy enters partnership with Versiti Blood Health](https://announcements.asx.com.au/asxpdf/20260930/pdf/074qkvjr55567p.pdf)
 
 2 Sep 2026 [Vitrafy enters U.S. Cell & Gene Therapy Market](https://announcements.asx.com.au/asxpdf/20260902/pdf/073m6lspst3h90.pdf)
-
-Earlier announcements
 
 4 Aug 2026 [FY26 Full Year Results Presentation](https://announcements.asx.com.au/asxpdf/20260804/pdf/072d7mjmdcwr49.pdf)
 
@@ -104,7 +104,7 @@ Quarterly basis · from 30 Sep 2026
 
 14.3 months
 
-Cash ÷ net operating outflow × 3 months. Assumes constant spending from period end and excludes later funding.
+Assumes constant spending and excludes later funding.
 
 ### Share dilution
 
@@ -127,11 +127,13 @@ Period end | Shares outstanding | Your stake
 
 30 Jun 2026 | 75,388,136 | 0.013265%
 
+How dilution works
+
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 
 ### Investor ownership
 
-Disclosures have their own reporting dates. A stake can change through trading, issuance or a change in relevant interests. Nominees may represent multiple investors.
+Nominees may represent multiple investors.
 
 Reported stake changes (1)
 
@@ -141,7 +143,7 @@ Ryder Investment Management Pty Ltd and related entities
 
 No matching investor.
 
-Each row compares the prior and new reported percentages. Changes are in percentage points (pp). Form 604 reports voting power. Register comparisons reflect dated snapshots.
+pp = percentage points. Form 604 reports voting power.
 
 Selected registered holders · 14 Jul 2026
 

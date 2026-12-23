@@ -54,11 +54,11 @@ Price source
 
 1 Sep 2026 [Percheron raises $2.3m to fully fund clinical trial in AML](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03134028)
 
+Earlier announcements (9)
+
 28 Aug 2026 [Trading Halt](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03131993)
 
 28 Aug 2026 [Vanderbilt Health to conduct clinical trial of HMBD-002](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03131838)
-
-Earlier announcements
 
 19 Aug 2026 [Appendix 4E and Annual Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03127103)
 
@@ -98,7 +98,7 @@ Quarterly basis · from 30 Sep 2026
 
 25.6 months
 
-Cash ÷ net operating outflow × 3 months. Assumes constant spending from period end and excludes later funding.
+Assumes constant spending and excludes later funding.
 
 ### Share dilution
 
@@ -132,6 +132,8 @@ Period end | Shares outstanding | Your stake
 31 Dec 2025 | 1,087,437,633 | 0.00092%
 
 30 Jun 2026 | 1,522,412,686 | 0.000657%
+
+How dilution works
 
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 

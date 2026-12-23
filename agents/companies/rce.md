@@ -58,11 +58,11 @@ Shares on issue
 
 30 Oct 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261030/pdf/0761bp8xktr6mh.pdf)
 
+Earlier announcements (9)
+
 22 Oct 2026 [License and Commercialisation Agreement in AUS/NZ for R327G](https://announcements.asx.com.au/asxpdf/20261022/pdf/075mrwjyz854wd.pdf)
 
 20 Oct 2026 [Independent Review of Indonesian Phase 3 R327G Trial Data](https://announcements.asx.com.au/asxpdf/20261020/pdf/075jqrrkdmvpb3.pdf)
-
-Earlier announcements
 
 16 Oct 2026 [Amendments to Debt Facility with Avenue Capital Group](https://announcements.asx.com.au/asxpdf/20261016/pdf/075f12y1h5rkcz.pdf)
 
@@ -102,7 +102,7 @@ Quarterly basis · from 30 Sep 2026
 
 0.8 months
 
-Cash ÷ net operating outflow × 3 months. Assumes constant spending from period end and excludes later funding.
+Assumes constant spending and excludes later funding.
 
 ### Share dilution
 
@@ -137,11 +137,13 @@ Period end | Shares outstanding | Your stake
 
 30 Jun 2026 | 289,183,422 | 0.003458%
 
+How dilution works
+
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 
 ### Investor ownership
 
-Disclosures have their own reporting dates. A stake can change through trading, issuance or a change in relevant interests. Nominees may represent multiple investors.
+Nominees may represent multiple investors.
 
 Selected registered holders · 20 Aug 2026
 

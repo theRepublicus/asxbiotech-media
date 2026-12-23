@@ -54,6 +54,8 @@ Price source
 
 12 Jun 2026 [Guidance](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03103547)
 
+Earlier announcements (2)
+
 28 May 2026 [Results of Meeting](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03098622)
 
 16 Feb 2026 [Preliminary Final Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03060730)
@@ -115,6 +117,8 @@ Period end | Shares outstanding | Your stake
 31 Dec 2025 | 55,495,353 | 0.01802%
 
 30 Jun 2026 | 56,381,357 | 0.017736%
+
+How dilution works
 
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 

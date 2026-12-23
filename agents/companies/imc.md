@@ -58,11 +58,11 @@ Shares on issue
 
 4 Sep 2026 [PROIBS US Distribution Agreement](https://announcements.asx.com.au/asxpdf/20260904/pdf/073qg5b32l692m.pdf)
 
+Earlier announcements (9)
+
 28 Aug 2026 [FY26 Results Presentation](https://announcements.asx.com.au/asxpdf/20260828/pdf/073crsg6tqlcsl.pdf)
 
 28 Aug 2026 [Appendix 4E Preliminary Final Report](https://announcements.asx.com.au/asxpdf/20260828/pdf/073crfp5nwxx2y.pdf)
-
-Earlier announcements
 
 16 Jul 2026 [Immuron FY26 Sales Update](https://announcements.asx.com.au/asxpdf/20260716/pdf/071rx2rgn50dxf.pdf)
 
@@ -103,7 +103,7 @@ Annual basis · from 30 Jun 2026
 
 33.2 months
 
-Cash ÷ net operating outflow × 12 months. Assumes constant spending from period end and excludes later funding.
+Assumes constant spending and excludes later funding.
 
 ### Share dilution
 
@@ -138,11 +138,13 @@ Period end | Shares outstanding | Your stake
 
 30 Jun 2026 | 322,848,081 | 0.003097%
 
+How dilution works
+
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 
 ### Investor ownership
 
-Disclosures have their own reporting dates. A stake can change through trading, issuance or a change in relevant interests. Nominees may represent multiple investors.
+Nominees may represent multiple investors.
 
 Reported stake changes (6)
 
@@ -172,7 +174,7 @@ The Bank of New York Mellon Corporation and BNYMC Group entities
 
 No matching investor.
 
-Each row compares the prior and new reported percentages. Changes are in percentage points (pp). Form 604 reports voting power. Register comparisons reflect dated snapshots.
+pp = percentage points. Form 604 reports voting power.
 
 Selected registered holders · 8 Sep 2026
 

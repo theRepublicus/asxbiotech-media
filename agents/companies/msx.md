@@ -94,7 +94,7 @@ Annual basis · from 30 Jun 2026
 
 11.4 months
 
-Cash ÷ net operating outflow × 12 months. Assumes constant spending from period end and excludes later funding.
+Assumes constant spending and excludes later funding.
 
 ### Share dilution
 
@@ -129,11 +129,13 @@ Period end | Shares outstanding | Your stake
 
 30 Jun 2026 | 389,718,547 | 0.002566%
 
+How dilution works
+
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 
 ### Investor ownership
 
-Disclosures have their own reporting dates. A stake can change through trading, issuance or a change in relevant interests. Nominees may represent multiple investors.
+Nominees may represent multiple investors.
 
 Reported stake changes (1)
 
@@ -143,7 +145,7 @@ Sturm West Pty Ltd <The Callahan Family A/C>
 
 No matching investor.
 
-Each row compares the prior and new reported percentages. Changes are in percentage points (pp). Form 604 reports voting power. Register comparisons reflect dated snapshots.
+pp = percentage points. Form 604 reports voting power.
 
 Selected registered holders · 31 Jul 2026
 

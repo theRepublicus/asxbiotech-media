@@ -7,11 +7,11 @@ Canonical source: https://asxbiotech.com.au/biotech-index/
 Close · 22 Dec 2026 102.93
 +0.52% since 21 Dec 2026
 
-60 shared sessions · Price index
+60 shared sessions · Base 100 on 18 Dec 2026
 
-100 on 18 Dec 2026
+Pre-launch history uses the launch members.
 
-Pre-launch history is reconstructed using the launch members.
+Index closes · 107.96 to 102.93
 
 ### What moved the index?
 

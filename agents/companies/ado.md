@@ -54,11 +54,11 @@ Price source
 
 29 Sep 2026 [$1.9 million R&D Tax Incentive Received](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03145366)
 
+Earlier announcements (9)
+
 16 Sep 2026 [Update to Appendix 4E - Preliminary Final Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03139993)
 
 31 Aug 2026 [Appendix 4E and Unaudited Financial Statements](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03133132)
-
-Earlier announcements
 
 20 Aug 2026 [Anteo S Strategic Collaboration and Sales Agreement Executed](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03127545)
 
@@ -98,7 +98,7 @@ Quarterly basis · from 30 Sep 2026
 
 1178.2 months
 
-Cash ÷ net operating outflow × 3 months. Assumes constant spending from period end and excludes later funding.
+Assumes constant spending and excludes later funding.
 
 ### Share dilution
 
@@ -132,6 +132,8 @@ Period end | Shares outstanding | Your stake
 31 Dec 2025 | 2,806,154,000 | 0.000356%
 
 30 Jun 2026 | 3,259,767,301 | 0.000307%
+
+How dilution works
 
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 

@@ -58,11 +58,11 @@ Shares on issue
 
 17 Dec 2026 [Racura Oncology EMILI Trial Progress Update](https://announcements.asx.com.au/asxpdf/20261217/pdf/077yjvp7wtd91y.pdf)
 
+Earlier announcements (9)
+
 16 Dec 2026 [Racura Board and Management Transition](https://announcements.asx.com.au/asxpdf/20261216/pdf/077wt17xfw9k90.pdf)
 
 18 Nov 2026 [Sheba Grants Ethics Approval for EMILI AML Trial](https://announcements.asx.com.au/asxpdf/20261118/pdf/076qnpvf83zxw2.pdf)
-
-Earlier announcements
 
 17 Nov 2026 [Racura Successfully PK Bridges RC110 RC220](https://announcements.asx.com.au/asxpdf/20261117/pdf/076p18d459zbfs.pdf)
 
@@ -116,7 +116,7 @@ From 30 Sep 2026 · constant outflow
 
 26.0 months
 
-Cash ÷ net quarterly operating outflow × 3. Excludes financing and other flows. This scenario starts at quarter end.
+Excludes later financing and other cash flows.
 
 ### Share dilution
 
@@ -151,11 +151,13 @@ Period end | Shares outstanding | Your stake
 
 30 Jun 2026 | 196,068,940 | 0.0051%
 
+How dilution works
+
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 
 ### Investor ownership
 
-Disclosures have their own reporting dates. A stake can change through trading, issuance or a change in relevant interests. Nominees may represent multiple investors.
+Nominees may represent multiple investors.
 
 Reported stake changes (16)
 
@@ -225,7 +227,7 @@ Dr Daniel Tillett (CEO and director)
 
 No matching investor.
 
-Each row compares the prior and new reported percentages. Changes are in percentage points (pp). Form 604 reports voting power. Register comparisons reflect dated snapshots.
+pp = percentage points. Form 604 reports voting power.
 
 Selected registered holders · 24 Aug 2026
 

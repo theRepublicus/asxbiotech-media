@@ -58,11 +58,11 @@ Shares on issue
 
 28 Aug 2026 [Appendix 4E and 2026 Annual Report](https://announcements.asx.com.au/asxpdf/20260828/pdf/073dydp4jp2tv8.pdf)
 
+Earlier announcements (9)
+
 12 Aug 2026 [Granted New U.S. Composition of Matter Patent for ATH434](https://announcements.asx.com.au/asxpdf/20260812/pdf/072npqzdd3sjsy.pdf)
 
 30 Jul 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260730/pdf/0726y1tbbt96pf.pdf)
-
-Earlier announcements
 
 9 Jul 2026 [ATH Receives A$3.98m R&D Tax Incentive](https://announcements.asx.com.au/asxpdf/20260709/pdf/071khccrmqt8sd.pdf)
 
@@ -108,7 +108,7 @@ From 30 Sep 2026 · constant outflow
 
 92.5 months
 
-Cash ÷ net quarterly operating outflow × 3. Excludes financing and other flows. This scenario starts at quarter end.
+Excludes later financing and other cash flows.
 
 ### Share dilution
 
@@ -143,11 +143,13 @@ Period end | Shares outstanding | Your stake
 
 30 Jun 2026 | 217,508,862 | 0.004598%
 
+How dilution works
+
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 
 ### Investor ownership
 
-Disclosures have their own reporting dates. A stake can change through trading, issuance or a change in relevant interests. Nominees may represent multiple investors.
+Nominees may represent multiple investors.
 
 Reported stake changes (66)
 
@@ -417,7 +419,7 @@ Regal Funds Management Pty Ltd and associates
 
 No matching investor.
 
-Each row compares the prior and new reported percentages. Changes are in percentage points (pp). Form 604 reports voting power. Register comparisons reflect dated snapshots.
+pp = percentage points. Form 604 reports voting power.
 
 Selected registered holders · 21 Aug 2026
 

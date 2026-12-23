@@ -58,11 +58,11 @@ Shares on issue
 
 24 Aug 2026 [Suspension from Official Quotation - Annual Listing Fees](https://announcements.asx.com.au/asxpdf/20260824/pdf/0733yx14891c1p.pdf)
 
+Earlier announcements (9)
+
 30 Jul 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260730/pdf/07270cn9hxft85.pdf)
 
 10 Jul 2026 [Long Term Suspended Entities](https://announcements.asx.com.au/asxpdf/20260710/pdf/071ll17cbg3cpx.pdf)
-
-Earlier announcements
 
 29 Apr 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260429/pdf/06yzx3k5lhpg00.pdf)
 
@@ -108,7 +108,7 @@ From 30 Sep 2026 · constant outflow
 
 2.5 months
 
-Cash ÷ net quarterly operating outflow × 3. Excludes financing and other flows. This scenario starts at quarter end.
+Excludes later financing and other cash flows.
 
 ### Share dilution
 
@@ -143,11 +143,13 @@ Period end | Shares outstanding | Your stake
 
 30 Jun 2025 | 11,897,155 | 0.084054%
 
+How dilution works
+
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 
 ### Investor ownership
 
-Disclosures have their own reporting dates. A stake can change through trading, issuance or a change in relevant interests. Nominees may represent multiple investors.
+Nominees may represent multiple investors.
 
 Selected registered holders · 19 Sep 2025
 

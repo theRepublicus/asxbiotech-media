@@ -58,11 +58,11 @@ Shares on issue
 
 21 Oct 2026 [CVB Quarterly Investor Presentation - Q1 FY27](https://announcements.asx.com.au/asxpdf/20261021/pdf/075ktznm6dgsdm.pdf)
 
+Earlier announcements (9)
+
 21 Oct 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261021/pdf/075ktxjwl30cgy.pdf)
 
 13 Oct 2026 [CVB Achieves NMPA Approval for HiRise in China](https://announcements.asx.com.au/asxpdf/20261013/pdf/0757t4q7zxhxx4.pdf)
-
-Earlier announcements
 
 12 Oct 2026 [Trading Halt](https://announcements.asx.com.au/asxpdf/20261012/pdf/0756hm1s3rh14w.pdf)
 
@@ -109,7 +109,7 @@ From 30 Sep 2026 · constant outflow
 
 12.9 months
 
-Cash ÷ net quarterly operating outflow × 3. Excludes financing and other flows. This scenario starts at quarter end.
+Excludes later financing and other cash flows.
 
 ### Share dilution
 
@@ -136,11 +136,13 @@ Period end | Shares outstanding | Your stake
 
 30 Jun 2026 | 477,734,297 | 0.002093%
 
+How dilution works
+
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 
 ### Investor ownership
 
-Disclosures have their own reporting dates. A stake can change through trading, issuance or a change in relevant interests. Nominees may represent multiple investors.
+Nominees may represent multiple investors.
 
 Reported stake changes (18)
 
@@ -218,7 +220,7 @@ Firetrail Investments Pty Ltd
 
 No matching investor.
 
-Each row compares the prior and new reported percentages. Changes are in percentage points (pp). Form 604 reports voting power. Register comparisons reflect dated snapshots.
+pp = percentage points. Form 604 reports voting power.
 
 Selected registered holders · 13 Aug 2026
 

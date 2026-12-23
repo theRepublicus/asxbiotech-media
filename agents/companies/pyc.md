@@ -58,11 +58,11 @@ Shares on issue
 
 28 Aug 2026 [Appendix 4E](https://announcements.asx.com.au/asxpdf/20260828/pdf/073flgchgh65g5.pdf)
 
+Earlier announcements (9)
+
 29 Jul 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260729/pdf/07252wb1c8zs0y.pdf)
 
 22 Jul 2026 [PKD - Safety Committee Approves Dose Escalation](https://announcements.asx.com.au/asxpdf/20260722/pdf/071xx0lchl9r22.pdf)
-
-Earlier announcements
 
 21 Jul 2026 [ADOA Program Update](https://announcements.asx.com.au/asxpdf/20260721/pdf/071wr461p70670.pdf)
 
@@ -106,7 +106,7 @@ From 30 Sep 2026 · constant outflow
 
 3.4 months
 
-Cash ÷ net quarterly operating outflow × 3. Excludes financing and other flows. This scenario starts at quarter end.
+Excludes later financing and other cash flows.
 
 ### Share dilution
 
@@ -141,11 +141,13 @@ Period end | Shares outstanding | Your stake
 
 30 Jun 2026 | 983,510,448 | 0.001017%
 
+How dilution works
+
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 
 ### Investor ownership
 
-Disclosures have their own reporting dates. A stake can change through trading, issuance or a change in relevant interests. Nominees may represent multiple investors.
+Nominees may represent multiple investors.
 
 Reported stake changes (10)
 
@@ -191,7 +193,7 @@ David Sietsma
 
 No matching investor.
 
-Each row compares the prior and new reported percentages. Changes are in percentage points (pp). Form 604 reports voting power. Register comparisons reflect dated snapshots.
+pp = percentage points. Form 604 reports voting power.
 
 Selected registered holders · 14 Aug 2026
 

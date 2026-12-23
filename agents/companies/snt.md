@@ -54,11 +54,11 @@ Price source
 
 10 Nov 2026 [Syntara Pauses SNT-9465 Phase 1b Recruitment](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03164005)
 
+Earlier announcements (9)
+
 30 Oct 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261030/pdf/0761jc4fjg32wz.pdf)
 
 7 Oct 2026 [Further significant results from SNT-4728 iRBD Phase 2 trial](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03149405)
-
-Earlier announcements
 
 1 Oct 2026 [Syntara expands SNT-9465 skin scarring study](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03147122)
 
@@ -130,6 +130,8 @@ Period end | Shares outstanding | Your stake
 31 Dec 2025 | 1,632,399,195 | 0.000613%
 
 30 Jun 2026 | 1,961,906,275 | 0.00051%
+
+How dilution works
 
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 

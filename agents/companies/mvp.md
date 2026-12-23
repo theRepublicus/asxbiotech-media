@@ -58,11 +58,11 @@ Shares on issue
 
 20 Aug 2026 [MVP Announces FY26 Full Year Results](https://announcements.asx.com.au/asxpdf/20260820/pdf/072z87d447nxgk.pdf)
 
+Earlier announcements (9)
+
 20 Aug 2026 [FY26 Full year Results Investor Presentation](https://announcements.asx.com.au/asxpdf/20260820/pdf/072z831q6rb9yq.pdf)
 
 20 Aug 2026 [FY26 Full Year Results](https://announcements.asx.com.au/asxpdf/20260820/pdf/072z7yqt0gjcly.pdf)
-
-Earlier announcements
 
 24 Jul 2026 [Appendix 4C and Quarterly Activity Report 30 June 2026](https://announcements.asx.com.au/asxpdf/20260724/pdf/07209tjv3lrjmz.pdf)
 
@@ -105,7 +105,7 @@ From 30 Sep 2026 · constant outflow
 
 187.8 months
 
-Cash ÷ net quarterly operating outflow × 3. Excludes financing and other flows. This scenario starts at quarter end.
+Excludes later financing and other cash flows.
 
 ### Share dilution
 
@@ -140,11 +140,13 @@ Period end | Shares outstanding | Your stake
 
 30 Jun 2026 | 112,658,324 | 0.008876%
 
+How dilution works
+
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 
 ### Investor ownership
 
-Disclosures have their own reporting dates. A stake can change through trading, issuance or a change in relevant interests. Nominees may represent multiple investors.
+Nominees may represent multiple investors.
 
 Reported stake changes (6)
 
@@ -174,7 +176,7 @@ Regal Partners Funds Management Pty Limited and associates
 
 No matching investor.
 
-Each row compares the prior and new reported percentages. Changes are in percentage points (pp). Form 604 reports voting power. Register comparisons reflect dated snapshots.
+pp = percentage points. Form 604 reports voting power.
 
 Selected registered holders · 9 Oct 2026
 

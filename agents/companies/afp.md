@@ -58,11 +58,11 @@ Shares on issue
 
 26 Nov 2026 [Half Yearly Report and Accounts](https://announcements.asx.com.au/asxpdf/20261126/pdf/0772k8fg8qshxw.pdf)
 
+Earlier announcements (9)
+
 21 May 2026 [Dividend distribution update](https://announcements.asx.com.au/asxpdf/20260521/pdf/06ztm6cmxqxy41.pdf)
 
 21 May 2026 [FY26 NZX App2](https://announcements.asx.com.au/asxpdf/20260521/pdf/06zt398ndkwd90.pdf)
-
-Earlier announcements
 
 21 May 2026 [FY26 Annual Report](https://announcements.asx.com.au/asxpdf/20260521/pdf/06zt3513wdtfgj.pdf)
 
@@ -106,7 +106,7 @@ Annual basis · from 31 Mar 2026
 
 12.9 months
 
-Cash ÷ net operating outflow × 12 months. Assumes constant spending from period end and excludes later funding.
+Assumes constant spending and excludes later funding.
 
 ### Share dilution
 
@@ -141,11 +141,13 @@ Period end | Shares outstanding | Your stake
 
 30 Sep 2026 | 104,874,660 | 0.009535%
 
+How dilution works
+
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 
 ### Investor ownership
 
-Disclosures have their own reporting dates. A stake can change through trading, issuance or a change in relevant interests. Nominees may represent multiple investors.
+Nominees may represent multiple investors.
 
 Reported stake changes (1)
 
@@ -155,7 +157,7 @@ Accident Compensation Corporation (ACC)
 
 No matching investor.
 
-Each row compares the prior and new reported percentages. Changes are in percentage points (pp). Form 604 reports voting power. Register comparisons reflect dated snapshots.
+pp = percentage points. Form 604 reports voting power.
 
 Selected registered holders · 30 Apr 2026
 

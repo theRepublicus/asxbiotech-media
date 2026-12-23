@@ -58,11 +58,11 @@ Shares on issue
 
 1 Sep 2026 [Security Purchase Plan Prospectus](https://announcements.asx.com.au/asxpdf/20260901/pdf/073l10smb66ccs.pdf)
 
+Earlier announcements (9)
+
 26 Aug 2026 [Appendix 4E and Annual Report](https://announcements.asx.com.au/asxpdf/20260826/pdf/0737lqmxn341n4.pdf)
 
 24 Aug 2026 [TALi Acquires Datasphere and Launches $3.3m Raise](https://announcements.asx.com.au/asxpdf/20260824/pdf/0733n7hn4fbxth.pdf)
-
-Earlier announcements
 
 20 Aug 2026 [Trading Halt](https://announcements.asx.com.au/asxpdf/20260820/pdf/072z9hx2w0ckj0.pdf)
 
@@ -108,7 +108,7 @@ From 30 Sep 2026 · constant outflow
 
 37.2 months
 
-Cash ÷ net quarterly operating outflow × 3. Excludes financing and other flows. This scenario starts at quarter end.
+Excludes later financing and other cash flows.
 
 ### Share dilution
 
@@ -143,11 +143,13 @@ Period end | Shares outstanding | Your stake
 
 30 Jun 2026 | 46,727,478 | 0.021401%
 
+How dilution works
+
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 
 ### Investor ownership
 
-Disclosures have their own reporting dates. A stake can change through trading, issuance or a change in relevant interests. Nominees may represent multiple investors.
+Nominees may represent multiple investors.
 
 Selected registered holders · 24 Jul 2026
 

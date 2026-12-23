@@ -58,11 +58,11 @@ Shares on issue
 
 26 Aug 2026 [ASX Announcement - FY26 Full Year Results](https://announcements.asx.com.au/asxpdf/20260826/pdf/0736v78dnyz5f4.pdf)
 
+Earlier announcements (9)
+
 26 Aug 2026 [FY26 Full Year Results and Appendix 4E](https://announcements.asx.com.au/asxpdf/20260826/pdf/0736v2xd5gp9j4.pdf)
 
 23 Jul 2026 [PolyNovo FY26 Trading Update](https://announcements.asx.com.au/asxpdf/20260723/pdf/071z88872p8bg2.pdf)
-
-Earlier announcements
 
 14 May 2026 [Response to ASX Price Query](https://announcements.asx.com.au/asxpdf/20260514/pdf/06zlm4ypg24yp5.pdf)
 
@@ -136,11 +136,13 @@ Period end | Shares outstanding | Your stake
 
 30 Jun 2026 | 690,842,991 | 0.001448%
 
+How dilution works
+
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 
 ### Investor ownership
 
-Disclosures have their own reporting dates. A stake can change through trading, issuance or a change in relevant interests. Nominees may represent multiple investors.
+Nominees may represent multiple investors.
 
 Reported stake changes (24)
 
@@ -242,7 +244,7 @@ JPMorgan Chase & Co. and its affiliates
 
 No matching investor.
 
-Each row compares the prior and new reported percentages. Changes are in percentage points (pp). Form 604 reports voting power. Register comparisons reflect dated snapshots.
+pp = percentage points. Form 604 reports voting power.
 
 Selected registered holders · 7 Aug 2026
 

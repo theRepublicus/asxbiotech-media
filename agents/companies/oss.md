@@ -54,11 +54,11 @@ Price source
 
 31 Jul 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260731/pdf/072984lflhs7vg.pdf)
 
+Earlier announcements (9)
+
 13 Jul 2026 [Seaweed Trading Results - Direct China Exports Commence](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03114295)
 
 28 May 2026 [Strong seaweed trading results A$3.33M over first 12 months](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03098468)
-
-Earlier announcements
 
 7 May 2026 [Update to Quarterly Activities Report](https://announcements.asx.com.au/asxpdf/20260507/pdf/06zchbky25xnx7.pdf)
 
@@ -103,7 +103,7 @@ From 30 Sep 2026 · constant outflow
 
 1.2 months
 
-Cash ÷ net quarterly operating outflow × 3. Excludes financing and other flows. This scenario starts at quarter end.
+Excludes later financing and other cash flows.
 
 ### Share dilution
 
@@ -137,6 +137,8 @@ Period end | Shares outstanding | Your stake
 31 Dec 2025 | 185,348,465 | 0.005395%
 
 30 Jun 2026 | 235,348,465 | 0.004249%
+
+How dilution works
 
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 

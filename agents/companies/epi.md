@@ -58,11 +58,11 @@ Shares on issue
 
 6 Nov 2026 [CMS Increases Medicare Payment for the Minder System CY 2027](https://announcements.asx.com.au/asxpdf/20261106/pdf/0769mzvpt6rmf6.pdf)
 
+Earlier announcements (9)
+
 30 Oct 2026 [Minder System Cleared for Patients 12 -75 Years of Age](https://announcements.asx.com.au/asxpdf/20261030/pdf/07616hn0ctcnz0.pdf)
 
 30 Oct 2026 [FY27 YTD operational update and AGM materials](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760x8v5p3w96t.pdf)
-
-Earlier announcements
 
 28 Oct 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261028/pdf/075wd5rq530c8b.pdf)
 
@@ -104,7 +104,7 @@ Quarterly basis · from 30 Sep 2026
 
 18.7 months
 
-Cash ÷ net operating outflow × 3 months. Assumes constant spending from period end and excludes later funding.
+Assumes constant spending and excludes later funding.
 
 ### Share dilution
 
@@ -123,11 +123,13 @@ Period end | Shares outstanding | Your stake
 
 30 Jun 2026 | 216,671,652 | 0.004615%
 
+How dilution works
+
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 
 ### Investor ownership
 
-Disclosures have their own reporting dates. A stake can change through trading, issuance or a change in relevant interests. Nominees may represent multiple investors.
+Nominees may represent multiple investors.
 
 Reported stake changes (1)
 
@@ -137,7 +139,7 @@ Mirrabooka Investments Limited
 
 No matching investor.
 
-Each row compares the prior and new reported percentages. Changes are in percentage points (pp). Form 604 reports voting power. Register comparisons reflect dated snapshots.
+pp = percentage points. Form 604 reports voting power.
 
 Selected registered holders · 27 Jul 2026
 

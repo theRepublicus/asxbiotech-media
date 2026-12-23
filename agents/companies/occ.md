@@ -58,11 +58,11 @@ Shares on issue
 
 22 Oct 2026 [Q1 FY27 OCC Investor Presentation](https://announcements.asx.com.au/asxpdf/20261022/pdf/075mk3pph8dq5x.pdf)
 
+Earlier announcements (9)
+
 22 Oct 2026 [Quarterly Activity Report & Appendix 4C](https://announcements.asx.com.au/asxpdf/20261022/pdf/075mjtqvjyzwlt.pdf)
 
 13 Oct 2026 [Remplir Shows Excellent Early Prostatectomy Results](https://announcements.asx.com.au/asxpdf/20261013/pdf/0757r8hz7nrgtn.pdf)
-
-Earlier announcements
 
 21 Sep 2026 [Orthocell Achieves First Remplir Sales in Thailand](https://announcements.asx.com.au/asxpdf/20260921/pdf/0749lphxn3lknj.pdf)
 
@@ -106,7 +106,7 @@ From 30 Sep 2026 · constant outflow
 
 3.5 months
 
-Cash ÷ net quarterly operating outflow × 3. Excludes financing and other flows. This scenario starts at quarter end.
+Excludes later financing and other cash flows.
 
 ### Share dilution
 
@@ -141,11 +141,13 @@ Period end | Shares outstanding | Your stake
 
 30 Jun 2026 | 272,253,637 | 0.003673%
 
+How dilution works
+
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 
 ### Investor ownership
 
-Disclosures have their own reporting dates. A stake can change through trading, issuance or a change in relevant interests. Nominees may represent multiple investors.
+Nominees may represent multiple investors.
 
 Selected registered holders · 25 Aug 2026
 

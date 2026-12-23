@@ -58,11 +58,11 @@ Shares on issue
 
 28 Oct 2026 [Liver Fibrosis Device Webinar Presentation](https://announcements.asx.com.au/asxpdf/20261028/pdf/075wz9cmxj73nb.pdf)
 
+Earlier announcements (9)
+
 27 Oct 2026 [Investor Presentation Liver Fibrosis Device & Capital Raise](https://announcements.asx.com.au/asxpdf/20261027/pdf/075tt541s06xt7.pdf)
 
 27 Oct 2026 [$6.0 Million Placement Oversubscribed](https://announcements.asx.com.au/asxpdf/20261027/pdf/075tt0vdb34l6y.pdf)
-
-Earlier announcements
 
 27 Oct 2026 [Liver Fibrosis Device - EPoC Study Results](https://announcements.asx.com.au/asxpdf/20261027/pdf/075tswlx663qpl.pdf)
 
@@ -137,11 +137,13 @@ Period end | Shares outstanding | Your stake
 
 30 Jun 2026 | 477,120,233 | 0.002096%
 
+How dilution works
+
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 
 ### Investor ownership
 
-Disclosures have their own reporting dates. A stake can change through trading, issuance or a change in relevant interests. Nominees may represent multiple investors.
+Nominees may represent multiple investors.
 
 Reported stake changes (2)
 
@@ -155,7 +157,7 @@ The Design Counsel Pty Ltd and Southam Investments 2003 Pty Ltd (Simon Panton)
 
 No matching investor.
 
-Each row compares the prior and new reported percentages. Changes are in percentage points (pp). Form 604 reports voting power. Register comparisons reflect dated snapshots.
+pp = percentage points. Form 604 reports voting power.
 
 Selected registered holders · 26 Aug 2026
 

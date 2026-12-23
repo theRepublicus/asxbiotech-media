@@ -58,11 +58,11 @@ Shares on issue
 
 28 Oct 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261028/pdf/075w6ky8x0zh6n.pdf)
 
+Earlier announcements (9)
+
 6 Oct 2026 [First ROXUS Prescriptions Fulfilled in the United States](https://announcements.asx.com.au/asxpdf/20261006/pdf/074z5gqjrzc8pt.pdf)
 
 1 Oct 2026 [SPONTAN Phase II Final Results](https://announcements.asx.com.au/asxpdf/20261001/pdf/074srksy3nn88g.pdf)
-
-Earlier announcements
 
 28 Aug 2026 [FY26 Results Announcement](https://announcements.asx.com.au/asxpdf/20260828/pdf/073cg7dzk6q4y0.pdf)
 
@@ -106,7 +106,7 @@ Quarterly basis · from 30 Sep 2026
 
 34.3 months
 
-Cash ÷ net operating outflow × 3 months. Assumes constant spending from period end and excludes later funding.
+Assumes constant spending and excludes later funding.
 
 ### Share dilution
 
@@ -133,11 +133,13 @@ Period end | Shares outstanding | Your stake
 
 30 Jun 2026 | 181,777,585 | 0.005501%
 
+How dilution works
+
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 
 ### Investor ownership
 
-Disclosures have their own reporting dates. A stake can change through trading, issuance or a change in relevant interests. Nominees may represent multiple investors.
+Nominees may represent multiple investors.
 
 Selected registered holders · 28 Aug 2026
 

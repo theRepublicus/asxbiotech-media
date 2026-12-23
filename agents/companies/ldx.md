@@ -58,11 +58,11 @@ Shares on issue
 
 27 Oct 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261027/pdf/075ttj4zx1r83r.pdf)
 
+Earlier announcements (9)
+
 15 Sep 2026 [FebriDx Commercial Traction Continues Across US Accounts](https://announcements.asx.com.au/asxpdf/20260915/pdf/0743f57tmg93n1.pdf)
 
 26 Aug 2026 [FY26 Full Year Results Announcement](https://announcements.asx.com.au/asxpdf/20260826/pdf/0737n8k4zrzgn3.pdf)
-
-Earlier announcements
 
 26 Aug 2026 [FY26 Appendix 4E](https://announcements.asx.com.au/asxpdf/20260826/pdf/0737hl91bm3jd0.pdf)
 
@@ -104,7 +104,7 @@ Quarterly basis · from 30 Sep 2026
 
 7.5 months
 
-Cash ÷ net operating outflow × 3 months. Assumes constant spending from period end and excludes later funding.
+Assumes constant spending and excludes later funding.
 
 ### Share dilution
 
@@ -139,11 +139,13 @@ Period end | Shares outstanding | Your stake
 
 30 Jun 2026 | 944,389,135 | 0.001059%
 
+How dilution works
+
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 
 ### Investor ownership
 
-Disclosures have their own reporting dates. A stake can change through trading, issuance or a change in relevant interests. Nominees may represent multiple investors.
+Nominees may represent multiple investors.
 
 Reported stake changes (2)
 
@@ -157,7 +159,7 @@ Ryder Capital Ltd and related entities
 
 No matching investor.
 
-Each row compares the prior and new reported percentages. Changes are in percentage points (pp). Form 604 reports voting power. Register comparisons reflect dated snapshots.
+pp = percentage points. Form 604 reports voting power.
 
 Selected registered holders · 19 Aug 2026
 

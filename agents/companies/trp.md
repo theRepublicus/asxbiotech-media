@@ -54,11 +54,11 @@ Price source
 
 2 Sep 2026 [TRP to resume direct distribution of TR Pro in ANZ](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03134679)
 
+Earlier announcements (6)
+
 31 Aug 2026 [Appendix 4E and Annual Report 30 June 2026](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03133463)
 
 31 Jul 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260731/pdf/0728frsh1rxmt4.pdf)
-
-Earlier announcements
 
 23 Jul 2026 [Voluntary Delisting](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03117372)
 
@@ -93,7 +93,7 @@ Quarterly basis · from 30 Sep 2026
 
 748.4 months
 
-Cash ÷ net operating outflow × 3 months. Assumes constant spending from period end and excludes later funding.
+Assumes constant spending and excludes later funding.
 
 ### Share dilution
 
@@ -127,6 +127,8 @@ Period end | Shares outstanding | Your stake
 31 Dec 2025 | 60,529,164 | 0.016521%
 
 30 Jun 2026 | 60,464,843 | 0.016539%
+
+How dilution works
 
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 

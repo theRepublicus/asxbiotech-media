@@ -54,11 +54,11 @@ Price source
 
 10 Dec 2026 [US patent grant strengthens TRP-8803 protection](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177248)
 
+Earlier announcements (9)
+
 28 Oct 2026 [Quarterly Activities Report and Appendix 4C](https://announcements.asx.com.au/asxpdf/20261028/pdf/075w5pd3kvncpr.pdf)
 
 7 Oct 2026 [TRP-8803 60-Minute Infusion Achieved in Phase 2 BED Study](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03149341)
-
-Earlier announcements
 
 14 Sep 2026 [All Patients Improve, 50% Achieve 12-Week BED Remission](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03138986)
 
@@ -99,7 +99,7 @@ Quarterly basis · from 30 Sep 2026
 
 6.0 months
 
-Cash ÷ net operating outflow × 3 months. Assumes constant spending from period end and excludes later funding.
+Assumes constant spending and excludes later funding.
 
 ### Share dilution
 
@@ -133,6 +133,8 @@ Period end | Shares outstanding | Your stake
 31 Dec 2025 | 1,609,509,822 | 0.000621%
 
 30 Jun 2026 | 1,631,826,878 | 0.000613%
+
+How dilution works
 
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 

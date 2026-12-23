@@ -54,11 +54,11 @@ Price source
 
 14 Aug 2026 [RapidGraphite Acquisition Now Unconditional](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03125148)
 
+Earlier announcements (9)
+
 12 Aug 2026 [Maiden Mineral Resource Estimate for Kumba Deposit](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03124328)
 
 28 Jul 2026 [Quarterly Activities Report and Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260728/pdf/0723yjp8mv9tjc.pdf)
-
-Earlier announcements
 
 18 Jun 2026 [InVert to Acquire RapidPulse Graphite Processing Technology](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03105356)
 
@@ -98,7 +98,7 @@ Quarterly basis · from 30 Sep 2026
 
 21.1 months
 
-Cash ÷ net operating outflow × 3 months. Assumes constant spending from period end and excludes later funding.
+Assumes constant spending and excludes later funding.
 
 ### Share dilution
 
@@ -132,6 +132,8 @@ Period end | Shares outstanding | Your stake
 31 Dec 2025 | 419,275,200 | 0.002385%
 
 30 Jun 2026 | 419,275,200 | 0.002385%
+
+How dilution works
 
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 

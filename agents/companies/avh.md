@@ -58,11 +58,11 @@ Shares on issue
 
 6 Nov 2026 [AVITA Medical Announces Q3 2026 Financial Results](https://announcements.asx.com.au/asxpdf/20261106/pdf/0769b2p1xrdk35.pdf)
 
+Earlier announcements (9)
+
 19 Aug 2026 [AVITA announces positive PermeaDerm study results](https://announcements.asx.com.au/asxpdf/20260819/pdf/072x79nv1sm9hr.pdf)
 
 7 Aug 2026 [AVITA 10-Q Quarterly Report for Q2 2026](https://announcements.asx.com.au/asxpdf/20260807/pdf/072j0j5fhp3zcf.pdf)
-
-Earlier announcements
 
 7 Aug 2026 [Half Yearly Report](https://announcements.asx.com.au/asxpdf/20260807/pdf/072j0g1bymljf5.pdf)
 
@@ -102,7 +102,7 @@ Annual basis · from 31 Dec 2025
 
 3.9 months
 
-Cash ÷ net operating outflow × 12 months. Assumes constant spending from period end and excludes later funding.
+Assumes constant spending and excludes later funding.
 
 ### Share dilution
 
@@ -157,11 +157,13 @@ Period end | Shares outstanding | Your stake
 
 30 Sep 2026 | 30,962,549 | 0.032297%
 
+How dilution works
+
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 
 ### Investor ownership
 
-Disclosures have their own reporting dates. A stake can change through trading, issuance or a change in relevant interests. Nominees may represent multiple investors.
+Nominees may represent multiple investors.
 
 Selected registered holders · 9 Apr 2026
 

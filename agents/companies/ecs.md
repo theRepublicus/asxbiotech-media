@@ -54,11 +54,11 @@ Price source
 
 19 Oct 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261019/pdf/075grwrh7clwgt.pdf)
 
+Earlier announcements (9)
+
 7 Oct 2026 [ECS Launches UK Branded Portfolio with Curaleaf](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03149359)
 
 28 Aug 2026 [ECS FY26 Results](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03131930)
-
-Earlier announcements
 
 28 Aug 2026 [Appendix 4E & Annual Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03131917)
 
@@ -131,6 +131,8 @@ Period end | Shares outstanding | Your stake
 31 Dec 2025 | 1,596,049,567 | 0.000627%
 
 30 Jun 2026 | 1,596,049,567 | 0.000627%
+
+How dilution works
 
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 

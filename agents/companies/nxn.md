@@ -54,11 +54,11 @@ Price source
 
 25 Sep 2026 [Reinstatement to Quotation](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03143900)
 
+Earlier announcements (9)
+
 25 Sep 2026 [Proposed FlashDx joint venture builds on CE-marked GBS test](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03143899)
 
 24 Sep 2026 [Suspension from Quotation](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03143298)
-
-Earlier announcements
 
 24 Sep 2026 [Clear pathway defined to optimise StrepSure](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03143297)
 
@@ -98,7 +98,7 @@ Annual basis · from 30 Jun 2026
 
 16.1 months
 
-Cash ÷ net operating outflow × 12 months. Assumes constant spending from period end and excludes later funding.
+Assumes constant spending and excludes later funding.
 
 ### Share dilution
 
@@ -116,6 +116,8 @@ Period end | Shares outstanding | Your stake
 31 Dec 2025 | 200,196,200 | 0.004995%
 
 30 Jun 2026 | 200,196,200 | 0.004995%
+
+How dilution works
 
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 

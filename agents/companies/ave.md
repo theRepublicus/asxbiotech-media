@@ -54,11 +54,11 @@ Price source
 
 10 Dec 2026 [Recruitment advances in pivotal Phase III insomnia trial](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177273)
 
+Earlier announcements (9)
+
 28 Oct 2026 [September 2026 Quarterly Activities Report & Appendix 4C](https://announcements.asx.com.au/asxpdf/20261028/pdf/075wly19dj8wyq.pdf)
 
 21 Oct 2026 [Response to ASX Price Query](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03155263)
-
-Earlier announcements
 
 31 Aug 2026 [Avecho enters final stage of Phase III insomnia trial](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03133071)
 
@@ -103,7 +103,7 @@ From 30 Sep 2026 · constant outflow
 
 8.9 months
 
-Cash ÷ net quarterly operating outflow × 3. Excludes financing and other flows. This scenario starts at quarter end.
+Excludes later financing and other cash flows.
 
 ### Share dilution
 
@@ -137,6 +137,8 @@ Period end | Shares outstanding | Your stake
 31 Dec 2025 | 3,673,463,679 | 0.000272%
 
 30 Jun 2026 | 3,863,725,873 | 0.000259%
+
+How dilution works
 
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 

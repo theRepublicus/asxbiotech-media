@@ -54,11 +54,11 @@ Price source
 
 29 Oct 2026 [Appendix 4C and Quarterly Activities Report - September 2026](https://announcements.asx.com.au/asxpdf/20261029/pdf/075ybnvt9gjzh4.pdf)
 
+Earlier announcements (9)
+
 21 Oct 2026 [Funding Agreements Cover Up to 85% of Clinical Trials Costs](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03154979)
 
 19 Oct 2026 [Recruitment Conclusion for Ph 1 NMSC Trial & Advance to Ph 2](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03153958)
-
-Earlier announcements
 
 26 Aug 2026 [Appendix 4E and Annual Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03130701)
 
@@ -131,6 +131,8 @@ Period end | Shares outstanding | Your stake
 31 Dec 2025 | 85,647,255 | 0.011676%
 
 30 Jun 2026 | 109,200,637 | 0.009157%
+
+How dilution works
 
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 

@@ -54,11 +54,11 @@ Price source
 
 29 Oct 2026 [Quarterly Activities & Appendix 4C Cash Flow Reports](https://announcements.asx.com.au/asxpdf/20261029/pdf/075zh5nkf724m8.pdf)
 
+Earlier announcements (9)
+
 30 Sep 2026 [FDA Pre-IND Meeting Request Granted for VB0004](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03145898)
 
 31 Aug 2026 [Preliminary Final Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03132769)
-
-Earlier announcements
 
 28 Jul 2026 [Quarterly Activities & Appendix 4C Cash Flow Reports](https://announcements.asx.com.au/asxpdf/20260728/pdf/0724j1sbls9bqk.pdf)
 
@@ -99,7 +99,7 @@ Quarterly basis · from 30 Sep 2026
 
 4.0 months
 
-Cash ÷ net operating outflow × 3 months. Assumes constant spending from period end and excludes later funding.
+Assumes constant spending and excludes later funding.
 
 ### Share dilution
 
@@ -133,6 +133,8 @@ Period end | Shares outstanding | Your stake
 31 Dec 2025 | 53,340,340 | 0.018748%
 
 30 Jun 2026 | 61,690,348 | 0.01621%
+
+How dilution works
 
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 

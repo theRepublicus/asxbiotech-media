@@ -58,11 +58,11 @@ Shares on issue
 
 24 Aug 2026 [FY26 Full Year Results & Buyback ASX Announcement](https://announcements.asx.com.au/asxpdf/20260824/pdf/0732zv8h3wn1qj.pdf)
 
+Earlier announcements (9)
+
 24 Aug 2026 [Ansell Full Year Statutory Accounts and 2026 Annual Report](https://announcements.asx.com.au/asxpdf/20260824/pdf/0732zs3b90w0c9.pdf)
 
 16 Feb 2026 [Ansell HY FY25 Results Presentation](https://announcements.asx.com.au/asxpdf/20260216/pdf/06wb7prckh9l3m.pdf)
-
-Earlier announcements
 
 16 Feb 2026 [Ansell HY FY26 Results Announcement](https://announcements.asx.com.au/asxpdf/20260216/pdf/06wb7mk157py1z.pdf)
 
@@ -135,11 +135,13 @@ Period end | Shares outstanding | Your stake
 
 30 Jun 2026 | 139,396,868 | 0.007174%
 
+How dilution works
+
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 
 ### Investor ownership
 
-Disclosures have their own reporting dates. A stake can change through trading, issuance or a change in relevant interests. Nominees may represent multiple investors.
+Nominees may represent multiple investors.
 
 Reported stake changes (11)
 
@@ -189,7 +191,7 @@ Allan Gray Australia Pty Ltd and its related bodies corporate
 
 No matching investor.
 
-Each row compares the prior and new reported percentages. Changes are in percentage points (pp). Form 604 reports voting power. Register comparisons reflect dated snapshots.
+pp = percentage points. Form 604 reports voting power.
 
 Selected registered holders · 24 Jul 2026
 

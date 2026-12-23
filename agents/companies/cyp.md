@@ -54,11 +54,11 @@ Price source
 
 30 Oct 2026 [Results of Fully Underwritten Entitlement Offer](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03159810)
 
+Earlier announcements (9)
+
 27 Oct 2026 [September 2026 Quarterly Activity Report & Appendix 4C](https://announcements.asx.com.au/asxpdf/20261027/pdf/075ts9g6hvpq55.pdf)
 
 8 Oct 2026 [Prospectus](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03149946)
-
-Earlier announcements
 
 8 Oct 2026 [Entitlement Offer & Unmarketable Parcel Sale Facility](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03149938)
 
@@ -99,7 +99,7 @@ Quarterly basis · from 30 Sep 2026
 
 0.4 months
 
-Cash ÷ net operating outflow × 3 months. Assumes constant spending from period end and excludes later funding.
+Assumes constant spending and excludes later funding.
 
 ### Share dilution
 
@@ -133,6 +133,8 @@ Period end | Shares outstanding | Your stake
 31 Dec 2025 | 237,454,369 | 0.004211%
 
 30 Jun 2026 | 243,454,369 | 0.004108%
+
+How dilution works
 
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 

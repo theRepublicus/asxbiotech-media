@@ -54,11 +54,11 @@ Price source
 
 21 Jul 2026 [Upgrade to FY26 Guidance](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03116761)
 
+Earlier announcements (4)
+
 28 Apr 2026 [March Quarter Update & Positive FY26 Guidance](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03086937)
 
 18 Feb 2026 [1HFY26 Results Presentation](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03061636)
-
-Earlier announcements
 
 18 Feb 2026 [1HFY26 Results](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03061635)
 
@@ -121,6 +121,8 @@ Period end | Shares outstanding | Your stake
 31 Dec 2025 | 427,425,574 | 0.00234%
 
 30 Jun 2026 | 427,425,574 | 0.00234%
+
+How dilution works
 
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 

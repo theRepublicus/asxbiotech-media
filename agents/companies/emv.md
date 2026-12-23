@@ -58,11 +58,11 @@ Shares on issue
 
 18 Nov 2026 [Emu Regional Benefits CRCP Progress Payment Received](https://announcements.asx.com.au/asxpdf/20261118/pdf/076qlshmh1mhy2.pdf)
 
+Earlier announcements (9)
+
 26 Oct 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261026/pdf/075rp9y45214g6.pdf)
 
 28 Sep 2026 [$4.3m Non-Dilutive R&D Tax Rebate Received](https://announcements.asx.com.au/asxpdf/20260928/pdf/074ld2d80q34fh.pdf)
-
-Earlier announcements
 
 16 Sep 2026 [First Responder Successfully Trialled with MSU](https://announcements.asx.com.au/asxpdf/20260916/pdf/0744lq7byx1ly9.pdf)
 
@@ -143,11 +143,13 @@ Period end | Shares outstanding | Your stake
 
 30 Jun 2026 | 92,955,561 | 0.010758%
 
+How dilution works
+
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 
 ### Investor ownership
 
-Disclosures have their own reporting dates. A stake can change through trading, issuance or a change in relevant interests. Nominees may represent multiple investors.
+Nominees may represent multiple investors.
 
 Selected registered holders · 21 Aug 2026
 

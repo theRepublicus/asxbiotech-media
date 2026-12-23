@@ -58,11 +58,11 @@ Shares on issue
 
 9 Dec 2026 [Ethics approval secured for SOF-SKN extension study](https://announcements.asx.com.au/asxpdf/20261209/pdf/077mz257h7dpx9.pdf)
 
+Earlier announcements (9)
+
 27 Nov 2026 [Attaching and Piggyback Options Prospectus](https://announcements.asx.com.au/asxpdf/20261127/pdf/0775y6y2491z5j.pdf)
 
 12 Nov 2026 [Noxopharm receives $1.4 million R&D tax incentive rebate](https://announcements.asx.com.au/asxpdf/20261112/pdf/076jhxnzccnvgj.pdf)
-
-Earlier announcements
 
 2 Nov 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261102/pdf/0764ccv2b2nf3p.pdf)
 
@@ -106,7 +106,7 @@ From 30 Sep 2026 · constant outflow
 
 0.1 months
 
-Cash ÷ net quarterly operating outflow × 3. Excludes financing and other flows. This scenario starts at quarter end.
+Excludes later financing and other cash flows.
 
 ### Share dilution
 
@@ -141,11 +141,13 @@ Period end | Shares outstanding | Your stake
 
 30 Jun 2026 | 307,237,950 | 0.003255%
 
+How dilution works
+
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 
 ### Investor ownership
 
-Disclosures have their own reporting dates. A stake can change through trading, issuance or a change in relevant interests. Nominees may represent multiple investors.
+Nominees may represent multiple investors.
 
 Selected registered holders · 7 Sep 2026
 

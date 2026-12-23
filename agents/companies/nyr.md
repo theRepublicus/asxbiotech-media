@@ -58,11 +58,11 @@ Shares on issue
 
 30 Nov 2026 [PROTECT-MI Phase IIa Clinical Trial Update No 5](https://announcements.asx.com.au/asxpdf/20261130/pdf/0777kv39g678j5.pdf)
 
+Earlier announcements (9)
+
 19 Oct 2026 [Quarterly Activities Report and Appendix 4C](https://announcements.asx.com.au/asxpdf/20261019/pdf/075gw9hvywcy92.pdf)
 
 13 Oct 2026 [Nyrada Receives Positive FDA Feedback](https://announcements.asx.com.au/asxpdf/20261013/pdf/0757kll019sh77.pdf)
-
-Earlier announcements
 
 12 Oct 2026 [Attaching Options Prospectus](https://announcements.asx.com.au/asxpdf/20261012/pdf/0756b7fcqj63mt.pdf)
 
@@ -108,7 +108,7 @@ From 30 Sep 2026 · constant outflow
 
 33.7 months
 
-Cash ÷ net quarterly operating outflow × 3. Excludes financing and other flows. This scenario starts at quarter end.
+Excludes later financing and other cash flows.
 
 ### Share dilution
 
@@ -143,11 +143,13 @@ Period end | Shares outstanding | Your stake
 
 30 Jun 2026 | 247,092,830 | 0.004047%
 
+How dilution works
+
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 
 ### Investor ownership
 
-Disclosures have their own reporting dates. A stake can change through trading, issuance or a change in relevant interests. Nominees may represent multiple investors.
+Nominees may represent multiple investors.
 
 Reported stake changes (5)
 
@@ -173,7 +175,7 @@ Matt Corp WA Pty Ltd and associates
 
 No matching investor.
 
-Each row compares the prior and new reported percentages. Changes are in percentage points (pp). Form 604 reports voting power. Register comparisons reflect dated snapshots.
+pp = percentage points. Form 604 reports voting power.
 
 Selected registered holders · 1 Aug 2026
 

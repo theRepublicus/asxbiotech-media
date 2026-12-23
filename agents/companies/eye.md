@@ -58,11 +58,11 @@ Shares on issue
 
 26 Aug 2026 [Appendix 4E and Annual Report](https://announcements.asx.com.au/asxpdf/20260826/pdf/0738drlkgmlh3c.pdf)
 
+Earlier announcements (9)
+
 29 Jul 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260729/pdf/0725jp6gg6nnmx.pdf)
 
 5 May 2026 [EYE lifts Sales Guidance](https://announcements.asx.com.au/asxpdf/20260505/pdf/06z7vcdx6n1jf4.pdf)
-
-Earlier announcements
 
 29 Apr 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260429/pdf/06yz5r3wsdsmrh.pdf)
 
@@ -135,11 +135,13 @@ Period end | Shares outstanding | Your stake
 
 30 Jun 2026 | 284,868,284 | 0.00351%
 
+How dilution works
+
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 
 ### Investor ownership
 
-Disclosures have their own reporting dates. A stake can change through trading, issuance or a change in relevant interests. Nominees may represent multiple investors.
+Nominees may represent multiple investors.
 
 Reported stake changes (2)
 
@@ -153,7 +155,7 @@ National Nominees Ltd ACF Australian Ethical Investment Limited
 
 No matching investor.
 
-Each row compares the prior and new reported percentages. Changes are in percentage points (pp). Form 604 reports voting power. Register comparisons reflect dated snapshots.
+pp = percentage points. Form 604 reports voting power.
 
 Selected registered holders · 26 Aug 2026
 

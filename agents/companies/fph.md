@@ -58,11 +58,11 @@ Shares on issue
 
 26 May 2026 [Preliminary Final Report](https://announcements.asx.com.au/asxpdf/20260526/pdf/06zymdlgjkwk32.pdf)
 
+Earlier announcements (7)
+
 23 Feb 2026 [Profit Guidance](https://announcements.asx.com.au/asxpdf/20260223/pdf/06wl8mrfslb68n.pdf)
 
 26 Nov 2025 [Half Yearly Report and Accounts](https://announcements.asx.com.au/asxpdf/20251126/pdf/06shmm5dtglswz.pdf)
-
-Earlier announcements
 
 21 Aug 2025 [FPH provides first half guidance for FY26](https://announcements.asx.com.au/asxpdf/20250821/pdf/06n3r61hh3568v.pdf)
 
@@ -131,11 +131,13 @@ Period end | Shares outstanding | Your stake
 
 30 Sep 2026 | 588,251,793 | 0.0017%
 
+How dilution works
+
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 
 ### Investor ownership
 
-Disclosures have their own reporting dates. A stake can change through trading, issuance or a change in relevant interests. Nominees may represent multiple investors.
+Nominees may represent multiple investors.
 
 Reported stake changes (7)
 
@@ -169,7 +171,7 @@ Mitsubishi UFJ Financial Group, Inc. and related entities (incl. First Sentier I
 
 No matching investor.
 
-Each row compares the prior and new reported percentages. Changes are in percentage points (pp). Form 604 reports voting power. Register comparisons reflect dated snapshots.
+pp = percentage points. Form 604 reports voting power.
 
 Selected registered holders · 31 Mar 2026
 

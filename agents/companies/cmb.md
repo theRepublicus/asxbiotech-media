@@ -56,11 +56,11 @@ Price source
 
 16 Sep 2026 [Cambium Bio Secures A$10.85 Million Funding Package](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03140114)
 
+Earlier announcements (8)
+
 28 Aug 2026 [FY26 Appendix 4E and Annual Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03132566)
 
 30 Jul 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260730/pdf/0726m1nj49prdd.pdf)
-
-Earlier announcements
 
 22 Jul 2026 [Cambium Bio Raises A$1.0 Million via Placement](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03117044)
 
@@ -104,7 +104,7 @@ From 30 Sep 2026 · constant outflow
 
 4.9 months
 
-Cash ÷ net quarterly operating outflow × 3. Excludes financing and other flows. This scenario starts at quarter end.
+Excludes later financing and other cash flows.
 
 ### Share dilution
 
@@ -130,6 +130,8 @@ Period end | Shares outstanding | Your stake
 31 Dec 2025 | 22,968,281 | 0.043538%
 
 30 Jun 2026 | 27,331,918 | 0.036587%
+
+How dilution works
 
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 

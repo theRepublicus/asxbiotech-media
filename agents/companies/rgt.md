@@ -54,11 +54,11 @@ Price source
 
 23 Oct 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261023/pdf/075nsslggxbytq.pdf)
 
+Earlier announcements (9)
+
 1 Oct 2026 [Execution of Loan Facility Agreement](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03146995)
 
 29 Sep 2026 [Argent Signs NLC Licence to Expand Antiviral Portfolio](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03145095)
-
-Earlier announcements
 
 31 Aug 2026 [Appendix 4E and 2026 Annual Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03133617)
 
@@ -105,7 +105,7 @@ From 30 Sep 2026 · constant outflow
 
 0.0 months
 
-Cash ÷ net quarterly operating outflow × 3. Excludes financing and other flows. This scenario starts at quarter end.
+Excludes later financing and other cash flows.
 
 ### Share dilution
 
@@ -139,6 +139,8 @@ Period end | Shares outstanding | Your stake
 31 Dec 2025 | 83,384,867 | 0.011993%
 
 30 Jun 2026 | 111,109,584 | 0.009%
+
+How dilution works
 
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 

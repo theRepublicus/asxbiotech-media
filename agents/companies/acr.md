@@ -54,11 +54,11 @@ Price source
 
 12 Oct 2026 [FDA clears regulatory pathway for Female Testosterone MDTS](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03151043)
 
+Earlier announcements (9)
+
 2 Oct 2026 [Acrux has received $1.977m RDTI rebate for FY26](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03147552)
 
 26 Aug 2026 [FY26 Annual Report and Appendix 4E](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03130306)
-
-Earlier announcements
 
 6 Aug 2026 [Investor Presentation - Female Testosterone for HSDD](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03122490)
 
@@ -131,6 +131,8 @@ Period end | Shares outstanding | Your stake
 31 Dec 2025 | 410,608,528 | 0.002435%
 
 30 Jun 2026 | 522,780,329 | 0.001913%
+
+How dilution works
 
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 

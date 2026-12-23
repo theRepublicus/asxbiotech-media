@@ -54,11 +54,11 @@ Price source
 
 30 Oct 2026 [Quarterly activities and cashflow report](https://announcements.asx.com.au/asxpdf/20261030/pdf/0761xqrrdsnwhn.pdf)
 
+Earlier announcements (9)
+
 21 Oct 2026 [CLEO Screening Test Meets Rigorous Performance Targets](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03155000)
 
 13 Oct 2026 [CLEO Commences Analytical Validation Ahead of FDA Submission](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03151492)
-
-Earlier announcements
 
 30 Sep 2026 [Cleo Files Patents for its Ovarian Cancer Screening Test](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03145844)
 
@@ -104,7 +104,7 @@ From 30 Sep 2026 · constant outflow
 
 3.9 months
 
-Cash ÷ net quarterly operating outflow × 3. Excludes financing and other flows. This scenario starts at quarter end.
+Excludes later financing and other cash flows.
 
 ### Share dilution
 
@@ -130,6 +130,8 @@ Period end | Shares outstanding | Your stake
 31 Dec 2025 | 136,862,085 | 0.007307%
 
 30 Jun 2026 | 137,112,085 | 0.007293%
+
+How dilution works
 
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 

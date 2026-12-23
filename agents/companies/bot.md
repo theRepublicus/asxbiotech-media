@@ -58,11 +58,11 @@ Shares on issue
 
 27 Oct 2026 [Botanix Quarterly Activities Report and Appendix 4C Q1 FY27](https://announcements.asx.com.au/asxpdf/20261027/pdf/075tpcwqc84108.pdf)
 
+Earlier announcements (9)
+
 26 Aug 2026 [Appendix 4E & Annual Report for the Year Ended 30 June 2026](https://announcements.asx.com.au/asxpdf/20260826/pdf/0738j8rhsrj599.pdf)
 
 27 Jul 2026 [Botanix Quarterly Activities Report and Appendix 4C Q4 FY26](https://announcements.asx.com.au/asxpdf/20260727/pdf/0722hxxgfcvbfw.pdf)
-
-Earlier announcements
 
 13 Jul 2026 [Notice of Allowance for US patent on Sofdra drug substance](https://announcements.asx.com.au/asxpdf/20260713/pdf/071n168hyqx25j.pdf)
 
@@ -108,7 +108,7 @@ From 30 Sep 2026 · constant outflow
 
 7.9 months
 
-Cash ÷ net quarterly operating outflow × 3. Excludes financing and other flows. This scenario starts at quarter end.
+Excludes later financing and other cash flows.
 
 ### Share dilution
 
@@ -143,11 +143,13 @@ Period end | Shares outstanding | Your stake
 
 30 Jun 2026 | 2,734,312,800 | 0.000366%
 
+How dilution works
+
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 
 ### Investor ownership
 
-Disclosures have their own reporting dates. A stake can change through trading, issuance or a change in relevant interests. Nominees may represent multiple investors.
+Nominees may represent multiple investors.
 
 Reported stake changes (1)
 
@@ -157,7 +159,7 @@ Chester Asset Management Pty Ltd
 
 No matching investor.
 
-Each row compares the prior and new reported percentages. Changes are in percentage points (pp). Form 604 reports voting power. Register comparisons reflect dated snapshots.
+pp = percentage points. Form 604 reports voting power.
 
 Selected registered holders · 18 Aug 2026
 

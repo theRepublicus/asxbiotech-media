@@ -58,11 +58,11 @@ Shares on issue
 
 2 Oct 2026 [Huntsville Hospital Health System Commercial Agreement](https://announcements.asx.com.au/asxpdf/20261002/pdf/074vgsj3cdfkx5.pdf)
 
+Earlier announcements (9)
+
 1 Sep 2026 [FY26 Financial Results and Operational Update Presentation](https://announcements.asx.com.au/asxpdf/20260901/pdf/073kdlmsp5b45m.pdf)
 
 19 Aug 2026 [Appendix 4E and Annual Report to Shareholders](https://announcements.asx.com.au/asxpdf/20260819/pdf/072xx98g3ndqfg.pdf)
-
-Earlier announcements
 
 29 Jul 2026 [June Quarterly Activities Report and Appendix 4C](https://announcements.asx.com.au/asxpdf/20260729/pdf/07251qzjtx37qd.pdf)
 
@@ -102,7 +102,7 @@ Quarterly basis · from 30 Sep 2026
 
 16.3 months
 
-Cash ÷ net operating outflow × 3 months. Assumes constant spending from period end and excludes later funding.
+Assumes constant spending and excludes later funding.
 
 ### Share dilution
 
@@ -137,11 +137,13 @@ Period end | Shares outstanding | Your stake
 
 30 Jun 2026 | 162,963,615 | 0.006136%
 
+How dilution works
+
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 
 ### Investor ownership
 
-Disclosures have their own reporting dates. A stake can change through trading, issuance or a change in relevant interests. Nominees may represent multiple investors.
+Nominees may represent multiple investors.
 
 Reported stake changes (7)
 
@@ -175,7 +177,7 @@ Regal Partners Funds Management Pty Limited and its associates
 
 No matching investor.
 
-Each row compares the prior and new reported percentages. Changes are in percentage points (pp). Form 604 reports voting power. Register comparisons reflect dated snapshots.
+pp = percentage points. Form 604 reports voting power.
 
 Selected registered holders · 28 Jul 2026
 

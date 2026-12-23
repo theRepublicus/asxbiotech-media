@@ -58,11 +58,11 @@ Shares on issue
 
 13 Nov 2026 [2026 Q3 Form 10-Q](https://announcements.asx.com.au/asxpdf/20261113/pdf/076kd3r2n9jj7n.pdf)
 
+Earlier announcements (9)
+
 13 Nov 2026 [Q3 CY2026 Quarterly Activities Report & Form 10-Q Submission](https://announcements.asx.com.au/asxpdf/20261113/pdf/076kd1g38xsqmf.pdf)
 
 8 Oct 2026 [FDA Completes Review of Third PMA Module](https://announcements.asx.com.au/asxpdf/20261008/pdf/0752mmvpnyvf10.pdf)
-
-Earlier announcements
 
 3 Sep 2026 [FDA Accepts Imricor PMA Manufacturing Module](https://announcements.asx.com.au/asxpdf/20260903/pdf/073nphpbhrm3p8.pdf)
 
@@ -104,7 +104,7 @@ Annual basis · from 31 Dec 2025
 
 12.3 months
 
-Cash ÷ net operating outflow × 12 months. Assumes constant spending from period end and excludes later funding.
+Assumes constant spending and excludes later funding.
 
 ### Share dilution
 
@@ -159,11 +159,13 @@ Period end | Shares outstanding | Your stake
 
 30 Sep 2026 | 358,650,622 | 0.002788%
 
+How dilution works
+
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 
 ### Investor ownership
 
-Disclosures have their own reporting dates. A stake can change through trading, issuance or a change in relevant interests. Nominees may represent multiple investors.
+Nominees may represent multiple investors.
 
 Reported stake changes (1)
 
@@ -173,7 +175,7 @@ Challenger Limited and entities (Greencape Capital)
 
 No matching investor.
 
-Each row compares the prior and new reported percentages. Changes are in percentage points (pp). Form 604 reports voting power. Register comparisons reflect dated snapshots.
+pp = percentage points. Form 604 reports voting power.
 
 Selected registered holders · 9 Dec 2026
 

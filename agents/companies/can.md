@@ -54,11 +54,11 @@ Price source
 
 18 Nov 2026 [Chair's Address to Shareholders](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03167094)
 
+Earlier announcements (9)
+
 30 Oct 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261030/pdf/076134l78vg6tt.pdf)
 
 31 Aug 2026 [FY26 Results](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03133371)
-
-Earlier announcements
 
 31 Aug 2026 [Preliminary Final Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03133369)
 
@@ -104,7 +104,7 @@ From 30 Sep 2026 · constant outflow
 
 0.2 months
 
-Cash ÷ net quarterly operating outflow × 3. Excludes financing and other flows. This scenario starts at quarter end.
+Excludes later financing and other cash flows.
 
 ### Share dilution
 
@@ -138,6 +138,8 @@ Period end | Shares outstanding | Your stake
 31 Dec 2025 | 1,570,812,662 | 0.000637%
 
 30 Jun 2026 | 1,660,593,585 | 0.000602%
+
+How dilution works
 
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 

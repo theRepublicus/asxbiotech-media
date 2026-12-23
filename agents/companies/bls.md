@@ -58,11 +58,11 @@ Shares on issue
 
 15 Oct 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261015/pdf/075bvdptqr35r8.pdf)
 
+Earlier announcements (6)
+
 31 Aug 2026 [BLS FY2027 Guidance](https://announcements.asx.com.au/asxpdf/20260831/pdf/073hv4z359191m.pdf)
 
 31 Aug 2026 [BLS Investor Presentation](https://announcements.asx.com.au/asxpdf/20260831/pdf/073httxbfqghnt.pdf)
-
-Earlier announcements
 
 31 Aug 2026 [BLS FY2026 Results Announcement](https://announcements.asx.com.au/asxpdf/20260831/pdf/073htl85xs0tk0.pdf)
 
@@ -130,11 +130,13 @@ Period end | Shares outstanding | Your stake
 
 30 Jun 2026 | 229,977,671 | 0.004348%
 
+How dilution works
+
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 
 ### Investor ownership
 
-Disclosures have their own reporting dates. A stake can change through trading, issuance or a change in relevant interests. Nominees may represent multiple investors.
+Nominees may represent multiple investors.
 
 Selected registered holders · 20 Aug 2026
 

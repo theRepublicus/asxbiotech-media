@@ -58,11 +58,11 @@ Shares on issue
 
 24 Sep 2026 [FDA Approves New Potency Assay for Commercial Ryoncil](https://announcements.asx.com.au/asxpdf/20260924/pdf/074gg62lll83ft.pdf)
 
+Earlier announcements (9)
+
 27 Aug 2026 [MSB Annual Financial Results and Operational Update](https://announcements.asx.com.au/asxpdf/20260827/pdf/0739c7szlttrdy.pdf)
 
 27 Aug 2026 [Annual Financial Results Presentation](https://announcements.asx.com.au/asxpdf/20260827/pdf/07399j3j8vvjdc.pdf)
-
-Earlier announcements
 
 27 Aug 2026 [Preliminary Final Report including Appendix 4E](https://announcements.asx.com.au/asxpdf/20260827/pdf/07396nlwrrhwk1.pdf)
 
@@ -102,7 +102,7 @@ Quarterly basis · from 30 Sep 2026
 
 138.9 months
 
-Cash ÷ net operating outflow × 3 months. Assumes constant spending from period end and excludes later funding.
+Assumes constant spending and excludes later funding.
 
 ### Share dilution
 
@@ -137,11 +137,13 @@ Period end | Shares outstanding | Your stake
 
 30 Jun 2026 | 1,296,663,444 | 0.000771%
 
+How dilution works
+
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 
 ### Investor ownership
 
-Disclosures have their own reporting dates. A stake can change through trading, issuance or a change in relevant interests. Nominees may represent multiple investors.
+Nominees may represent multiple investors.
 
 Reported stake changes (15)
 
@@ -207,7 +209,7 @@ M&G Plc and subsidiaries
 
 No matching investor.
 
-Each row compares the prior and new reported percentages. Changes are in percentage points (pp). Form 604 reports voting power. Register comparisons reflect dated snapshots.
+pp = percentage points. Form 604 reports voting power.
 
 Selected registered holders · 18 Sep 2026
 

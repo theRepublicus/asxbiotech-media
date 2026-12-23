@@ -103,7 +103,7 @@
         line('Weekly posts '+cells[2].lastChild.textContent)
         line('Health · '+cells[4].lastChild.textContent)
         link('biotech-health/leaderboard/','Health grades')
-        copy(get('ul'))
+        if (get('.post-context')) line('Expand Discussion and research for post dates, tags and sources.')
       }
     } else if (r.matches('[data-months]')) {
       line('Cash ÷ quarterly outflow × 3 · '+text(get('strong'))+' of cover')
@@ -206,7 +206,8 @@
   }
   const specs = [
     ['.pricegrid[data-code]',':scope > span',':scope > :is(span,b,svg)'],
-    ['.basket-line[data-code],.rt-row[data-code],.sector-event',':scope > div',':scope > :not(:first-child)'],
+    ['.rt-row[data-code]',':scope > div',':scope > div:nth-child(n+3)'],
+    ['.basket-line[data-code],.sector-event',':scope > div',':scope > :not(:first-child)'],
     ['#rw-list article[data-months]','.rw-grid div','.rw-grid [data-label]'],
     ['.basis-row',':scope > span',':scope > b'],
     ['tr[data-growth]','td:nth-child(2)','td:nth-child(n+3)'],

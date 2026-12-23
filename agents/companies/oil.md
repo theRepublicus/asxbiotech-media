@@ -58,11 +58,11 @@ Shares on issue
 
 30 Oct 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760jjpzy5n036.pdf)
 
+Earlier announcements (9)
+
 5 Oct 2026 [Optiscan Lodges U.S. FDA 510(k) Submission for InVue](https://announcements.asx.com.au/asxpdf/20261005/pdf/074y0bgxy8r84g.pdf)
 
 1 Oct 2026 [Optiscan Lodges U.S. FDA 510(k) Submission for InForm](https://announcements.asx.com.au/asxpdf/20261001/pdf/074tm7wzwzf6k1.pdf)
-
-Earlier announcements
 
 10 Sep 2026 [Significant Milestone Reached in ACL Digital Pathology Study](https://announcements.asx.com.au/asxpdf/20260910/pdf/073y75t356zz1t.pdf)
 
@@ -108,7 +108,7 @@ From 30 Sep 2026 · constant outflow
 
 10.5 months
 
-Cash ÷ net quarterly operating outflow × 3. Excludes financing and other flows. This scenario starts at quarter end.
+Excludes later financing and other cash flows.
 
 ### Share dilution
 
@@ -143,11 +143,13 @@ Period end | Shares outstanding | Your stake
 
 30 Jun 2026 | 1,044,176,632 | 0.000958%
 
+How dilution works
+
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 
 ### Investor ownership
 
-Disclosures have their own reporting dates. A stake can change through trading, issuance or a change in relevant interests. Nominees may represent multiple investors.
+Nominees may represent multiple investors.
 
 Reported stake changes (4)
 
@@ -169,7 +171,7 @@ Peters Investments Pty Ltd
 
 No matching investor.
 
-Each row compares the prior and new reported percentages. Changes are in percentage points (pp). Form 604 reports voting power. Register comparisons reflect dated snapshots.
+pp = percentage points. Form 604 reports voting power.
 
 Selected registered holders · 3 Aug 2026
 

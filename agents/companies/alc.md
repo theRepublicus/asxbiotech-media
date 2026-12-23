@@ -58,11 +58,11 @@ Shares on issue
 
 27 Oct 2026 [On-Market Share Buy-Back Announcement](https://announcements.asx.com.au/asxpdf/20261027/pdf/075tct448l5fcg.pdf)
 
+Earlier announcements (9)
+
 9 Oct 2026 [Proposed Consolidation of Capital](https://announcements.asx.com.au/asxpdf/20261009/pdf/0753w0rs5d6bpp.pdf)
 
 9 Oct 2026 [2026 Notice of Annual General Meeting](https://announcements.asx.com.au/asxpdf/20261009/pdf/0753vtf8mg701t.pdf)
-
-Earlier announcements
 
 30 Sep 2026 [Northern Care Alliance to implement ALC's Miya Precision](https://announcements.asx.com.au/asxpdf/20260930/pdf/074q3vw93t7dbt.pdf)
 
@@ -138,11 +138,13 @@ Period end | Shares outstanding | Your stake
 
 30 Jun 2026 | 134,355,876 | 0.007443%
 
+How dilution works
+
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 
 ### Investor ownership
 
-Disclosures have their own reporting dates. A stake can change through trading, issuance or a change in relevant interests. Nominees may represent multiple investors.
+Nominees may represent multiple investors.
 
 Reported stake changes (3)
 
@@ -160,7 +162,7 @@ AustralianSuper Pty Ltd
 
 No matching investor.
 
-Each row compares the prior and new reported percentages. Changes are in percentage points (pp). Form 604 reports voting power. Register comparisons reflect dated snapshots.
+pp = percentage points. Form 604 reports voting power.
 
 Selected registered holders · 21 Jul 2026
 

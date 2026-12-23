@@ -58,11 +58,11 @@ Shares on issue
 
 6 Nov 2026 [Medicare Coverage for Triage & Triage Plus Confirmed](https://announcements.asx.com.au/asxpdf/20261106/pdf/0769670qn8td2k.pdf)
 
+Earlier announcements (9)
+
 19 Oct 2026 [Pacific Edge Advances US Commercial Recovery](https://announcements.asx.com.au/asxpdf/20261019/pdf/075gd8nt4g4gy0.pdf)
 
 20 Aug 2026 [Pacific Edge 2026 Annual Shareholders Meeting](https://announcements.asx.com.au/asxpdf/20260820/pdf/072zwq3wykvzr1.pdf)
-
-Earlier announcements
 
 14 Jul 2026 [Q1 27 Pacific Edge APAC Operations Advance Towards Profit](https://announcements.asx.com.au/asxpdf/20260714/pdf/071p0pq89swc6p.pdf)
 
@@ -102,7 +102,7 @@ Annual basis · from 31 Mar 2026
 
 2.9 months
 
-Cash ÷ net operating outflow × 12 months. Assumes constant spending from period end and excludes later funding.
+Assumes constant spending and excludes later funding.
 
 ### Share dilution
 
@@ -137,11 +137,13 @@ Period end | Shares outstanding | Your stake
 
 30 Sep 2026 | 1,241,883,445 | 0.000805%
 
+How dilution works
+
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 
 ### Investor ownership
 
-Disclosures have their own reporting dates. A stake can change through trading, issuance or a change in relevant interests. Nominees may represent multiple investors.
+Nominees may represent multiple investors.
 
 Reported stake changes (14)
 
@@ -203,7 +205,7 @@ FirstCape Group Limited (Harbour Asset Management)
 
 No matching investor.
 
-Each row compares the prior and new reported percentages. Changes are in percentage points (pp). Form 604 reports voting power. Register comparisons reflect dated snapshots.
+pp = percentage points. Form 604 reports voting power.
 
 Selected registered holders · 31 May 2026
 

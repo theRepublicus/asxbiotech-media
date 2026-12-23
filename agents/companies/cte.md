@@ -58,11 +58,11 @@ Shares on issue
 
 13 Jul 2026 [Trading Update - Full Year Results - 30 June 2026](https://announcements.asx.com.au/asxpdf/20260713/pdf/071mw32d4fcmr4.pdf)
 
+Earlier announcements (6)
+
 27 May 2026 [Trading Update - Financial Year-to-Date - 30 April 2026](https://announcements.asx.com.au/asxpdf/20260527/pdf/07004stysf2zs7.pdf)
 
 26 Feb 2026 [Appendix 4D and Half Year Accounts](https://announcements.asx.com.au/asxpdf/20260226/pdf/06wtkyw21sbdt5.pdf)
-
-Earlier announcements
 
 13 Oct 2025 [Trading Update - Q1 FY26](https://announcements.asx.com.au/asxpdf/20251013/pdf/06qg04y21ccp3d.pdf)
 
@@ -129,11 +129,13 @@ Period end | Shares outstanding | Your stake
 
 30 Jun 2026 | 48,809,563 | 0.020488%
 
+How dilution works
+
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 
 ### Investor ownership
 
-Disclosures have their own reporting dates. A stake can change through trading, issuance or a change in relevant interests. Nominees may represent multiple investors.
+Nominees may represent multiple investors.
 
 Selected registered holders · 30 Jun 2026
 

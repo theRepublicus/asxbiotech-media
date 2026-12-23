@@ -58,11 +58,11 @@ Shares on issue
 
 28 Oct 2026 [Quarterly Activity Report and Appendix 4C](https://announcements.asx.com.au/asxpdf/20261028/pdf/075wjmryq5ykxd.pdf)
 
+Earlier announcements (9)
+
 28 Aug 2026 [FY2026 Full year results](https://announcements.asx.com.au/asxpdf/20260828/pdf/073dd6p3xwssk2.pdf)
 
 28 Aug 2026 [Appendix 4E - Preliminary Final Report](https://announcements.asx.com.au/asxpdf/20260828/pdf/073dcf9bctj8xq.pdf)
-
-Earlier announcements
 
 31 Jul 2026 [Quarterly Activity Report and Appendix 4C](https://announcements.asx.com.au/asxpdf/20260731/pdf/0728mtlwfrq57v.pdf)
 
@@ -110,7 +110,7 @@ From 30 Sep 2026 · constant outflow
 
 48.0 months
 
-Cash ÷ net quarterly operating outflow × 3. Excludes financing and other flows. This scenario starts at quarter end.
+Excludes later financing and other cash flows.
 
 ### Share dilution
 
@@ -145,11 +145,13 @@ Period end | Shares outstanding | Your stake
 
 30 Jun 2026 | 597,559,121 | 0.001673%
 
+How dilution works
+
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 
 ### Investor ownership
 
-Disclosures have their own reporting dates. A stake can change through trading, issuance or a change in relevant interests. Nominees may represent multiple investors.
+Nominees may represent multiple investors.
 
 Reported stake changes (3)
 
@@ -167,7 +169,7 @@ Andreas Fouras (CEO and MD)
 
 No matching investor.
 
-Each row compares the prior and new reported percentages. Changes are in percentage points (pp). Form 604 reports voting power. Register comparisons reflect dated snapshots.
+pp = percentage points. Form 604 reports voting power.
 
 Selected registered holders · 10 Sep 2026
 

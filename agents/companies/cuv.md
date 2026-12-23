@@ -58,11 +58,11 @@ Shares on issue
 
 4 Dec 2026 [CLINUVEL enters Scheme for Re-domiciliation, Nasdaq listing](https://announcements.asx.com.au/asxpdf/20261204/pdf/077gc5r9zl1qnm.pdf)
 
+Earlier announcements (9)
+
 1 Dec 2026 [CUV building long-acting injectable manufacturing capacity](https://announcements.asx.com.au/asxpdf/20261201/pdf/0779nwkn87g8pz.pdf)
 
 6 Nov 2026 [Managing Director Address](https://announcements.asx.com.au/asxpdf/20261106/pdf/0769nsnp4wnw4r.pdf)
-
-Earlier announcements
 
 30 Oct 2026 [CLINUVEL files NEURACTHEL Instant dossier](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760csnlyw4m3l.pdf)
 
@@ -135,11 +135,13 @@ Period end | Shares outstanding | Your stake
 
 30 Jun 2026 | 50,427,898 | 0.01983%
 
+How dilution works
+
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 
 ### Investor ownership
 
-Disclosures have their own reporting dates. A stake can change through trading, issuance or a change in relevant interests. Nominees may represent multiple investors.
+Nominees may represent multiple investors.
 
 Reported stake changes (10)
 
@@ -185,7 +187,7 @@ The Bank of New York Mellon Corporation (ADR depositary)
 
 No matching investor.
 
-Each row compares the prior and new reported percentages. Changes are in percentage points (pp). Form 604 reports voting power. Register comparisons reflect dated snapshots.
+pp = percentage points. Form 604 reports voting power.
 
 Selected registered holders · 13 Aug 2026
 

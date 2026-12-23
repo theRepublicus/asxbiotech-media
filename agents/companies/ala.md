@@ -58,11 +58,11 @@ Shares on issue
 
 27 Oct 2026 [First Patient Dosed with ALA-101](https://announcements.asx.com.au/asxpdf/20261027/pdf/075tfx1xb20hvn.pdf)
 
+Earlier announcements (9)
+
 23 Oct 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261023/pdf/075nyk65qdk1dd.pdf)
 
 22 Oct 2026 [Arovella receives R&D tax rebate of $4.03 million](https://announcements.asx.com.au/asxpdf/20261022/pdf/075mhflnpqphl6.pdf)
-
-Earlier announcements
 
 7 Oct 2026 [Second Clinical Batch Released for Immediate Patient Use](https://announcements.asx.com.au/asxpdf/20261007/pdf/0750xj0jwhdb61.pdf)
 
@@ -108,7 +108,7 @@ From 30 Sep 2026 · constant outflow
 
 12.7 months
 
-Cash ÷ net quarterly operating outflow × 3. Excludes financing and other flows. This scenario starts at quarter end.
+Excludes later financing and other cash flows.
 
 ### Share dilution
 
@@ -143,11 +143,13 @@ Period end | Shares outstanding | Your stake
 
 30 Jun 2026 | 1,208,851,853 | 0.000827%
 
+How dilution works
+
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 
 ### Investor ownership
 
-Disclosures have their own reporting dates. A stake can change through trading, issuance or a change in relevant interests. Nominees may represent multiple investors.
+Nominees may represent multiple investors.
 
 Selected registered holders · 11 Aug 2026
 

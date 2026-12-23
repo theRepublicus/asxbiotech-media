@@ -58,11 +58,11 @@ Shares on issue
 
 30 Sep 2026 [FDA Fast Track for BiPASS Pre Biopsy Prostate Imaging](https://announcements.asx.com.au/asxpdf/20260930/pdf/074pt60dg5972n.pdf)
 
+Earlier announcements (9)
+
 21 Sep 2026 [Telix and ITM Join Forces to Create Radiopharma Powerhouse](https://announcements.asx.com.au/asxpdf/20260921/pdf/0749hzt03jy8lj.pdf)
 
 21 Sep 2026 [Telix and ITM Join Forces to Create Radiopharma Powerhouse](https://announcements.asx.com.au/asxpdf/20260921/pdf/0749hvk34sbwq0.pdf)
-
-Earlier announcements
 
 14 Sep 2026 [FDA Approves Telix Brain Cancer Imaging Drug Pixclara](https://announcements.asx.com.au/asxpdf/20260914/pdf/0741lpl2r01748.pdf)
 
@@ -106,7 +106,7 @@ Annual basis · from 31 Dec 2025
 
 98.4 months
 
-Cash ÷ net operating outflow × 12 months. Assumes constant spending from period end and excludes later funding.
+Assumes constant spending and excludes later funding.
 
 ### Share dilution
 
@@ -141,11 +141,13 @@ Period end | Shares outstanding | Your stake
 
 30 Jun 2026 | 339,784,294 | 0.002943%
 
+How dilution works
+
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 
 ### Investor ownership
 
-Disclosures have their own reporting dates. A stake can change through trading, issuance or a change in relevant interests. Nominees may represent multiple investors.
+Nominees may represent multiple investors.
 
 Reported stake changes (24)
 
@@ -247,7 +249,7 @@ FIL Limited (Fidelity International)
 
 No matching investor.
 
-Each row compares the prior and new reported percentages. Changes are in percentage points (pp). Form 604 reports voting power. Register comparisons reflect dated snapshots.
+pp = percentage points. Form 604 reports voting power.
 
 Selected registered holders · 8 Dec 2026
 

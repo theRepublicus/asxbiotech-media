@@ -58,11 +58,11 @@ Shares on issue
 
 20 Oct 2026 [EBR Submits TGA ARTG Application for WiSE System](https://announcements.asx.com.au/asxpdf/20261020/pdf/075jd4gcpn73kw.pdf)
 
+Earlier announcements (9)
+
 12 Oct 2026 [Q3 2026 Commercial Update](https://announcements.asx.com.au/asxpdf/20261012/pdf/07567q5yvqqjym.pdf)
 
 21 Sep 2026 [CMS Finalises Increased Inpatient Reimbursement for WiSE](https://announcements.asx.com.au/asxpdf/20260921/pdf/0749ngjrtp1skg.pdf)
-
-Earlier announcements
 
 7 Sep 2026 [New Manufacturing Facility Achieves ISO Certification](https://announcements.asx.com.au/asxpdf/20260907/pdf/073stx41zrvb7d.pdf)
 
@@ -102,7 +102,7 @@ Annual basis · from 31 Dec 2025
 
 1.3 months
 
-Cash ÷ net operating outflow × 12 months. Assumes constant spending from period end and excludes later funding.
+Assumes constant spending and excludes later funding.
 
 ### Share dilution
 
@@ -157,11 +157,13 @@ Period end | Shares outstanding | Your stake
 
 30 Sep 2026 | 845,460,860 | 0.001183%
 
+How dilution works
+
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 
 ### Investor ownership
 
-Disclosures have their own reporting dates. A stake can change through trading, issuance or a change in relevant interests. Nominees may represent multiple investors.
+Nominees may represent multiple investors.
 
 Reported stake changes (20)
 
@@ -247,7 +249,7 @@ Split Rock Partners, LP
 
 No matching investor.
 
-Each row compares the prior and new reported percentages. Changes are in percentage points (pp). Form 604 reports voting power. Register comparisons reflect dated snapshots.
+pp = percentage points. Form 604 reports voting power.
 
 Selected registered holders · 22 Sep 2026
 

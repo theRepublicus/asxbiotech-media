@@ -58,11 +58,11 @@ Shares on issue
 
 19 Nov 2026 [ACW XanaMIA Alzheimers trial results](https://announcements.asx.com.au/asxpdf/20261119/pdf/076s82q9dnvg97.pdf)
 
+Earlier announcements (9)
+
 17 Nov 2026 [Suspension from Quotation](https://announcements.asx.com.au/asxpdf/20261117/pdf/076pbj1jt797y8.pdf)
 
 13 Nov 2026 [Trading Halt](https://announcements.asx.com.au/asxpdf/20261113/pdf/076kh14dfz7qlb.pdf)
-
-Earlier announcements
 
 9 Nov 2026 [Response to ASX Price Query](https://announcements.asx.com.au/asxpdf/20261109/pdf/076dhff11dwtxp.pdf)
 
@@ -104,7 +104,7 @@ Quarterly basis · from 30 Sep 2026
 
 7.7 months
 
-Cash ÷ net operating outflow × 3 months. Assumes constant spending from period end and excludes later funding.
+Assumes constant spending and excludes later funding.
 
 ### Share dilution
 
@@ -139,11 +139,13 @@ Period end | Shares outstanding | Your stake
 
 30 Jun 2026 | 3,717,091,613 | 0.000269%
 
+How dilution works
+
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 
 ### Investor ownership
 
-Disclosures have their own reporting dates. A stake can change through trading, issuance or a change in relevant interests. Nominees may represent multiple investors.
+Nominees may represent multiple investors.
 
 Selected registered holders · 12 Aug 2026
 

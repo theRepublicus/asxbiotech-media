@@ -58,11 +58,11 @@ Shares on issue
 
 4 Nov 2026 [NHP Surgeries Commence Ahead of Galidesivir Marburg Study](https://announcements.asx.com.au/asxpdf/20261104/pdf/0766ngds58ww9t.pdf)
 
+Earlier announcements (9)
+
 26 Oct 2026 [Quarterly Appendix 4C and Activities Report](https://announcements.asx.com.au/asxpdf/20261026/pdf/075rzjszykc9dk.pdf)
 
 19 Oct 2026 [USAMRIID Marburg study advances towards dosing](https://announcements.asx.com.au/asxpdf/20261019/pdf/075gwj3gsgnv31.pdf)
-
-Earlier announcements
 
 2 Oct 2026 [Galidesivir GMP manufacturing commences](https://announcements.asx.com.au/asxpdf/20261002/pdf/074vqvwzcvkx2n.pdf)
 
@@ -118,7 +118,7 @@ From 30 Sep 2026 · constant outflow
 
 4.8 months
 
-Cash ÷ net quarterly operating outflow × 3. Excludes financing and other flows. This scenario starts at quarter end.
+Excludes later financing and other cash flows.
 
 ### Share dilution
 
@@ -153,11 +153,13 @@ Period end | Shares outstanding | Your stake
 
 30 Jun 2026 | 295,916,682 | 0.003379%
 
+How dilution works
+
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 
 ### Investor ownership
 
-Disclosures have their own reporting dates. A stake can change through trading, issuance or a change in relevant interests. Nominees may represent multiple investors.
+Nominees may represent multiple investors.
 
 Reported stake changes (4)
 
@@ -179,7 +181,7 @@ Jason Carroll (Chairman)
 
 No matching investor.
 
-Each row compares the prior and new reported percentages. Changes are in percentage points (pp). Form 604 reports voting power. Register comparisons reflect dated snapshots.
+pp = percentage points. Form 604 reports voting power.
 
 Selected registered holders · 7 Aug 2026
 

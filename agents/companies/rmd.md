@@ -58,11 +58,11 @@ Shares on issue
 
 30 Oct 2026 [Dividend/Distribution - RMD](https://announcements.asx.com.au/asxpdf/20261030/pdf/07606sgtsbc4pd.pdf)
 
+Earlier announcements (9)
+
 30 Oct 2026 [Resmed Announces Results for the First Quarter of Fiscal 202](https://announcements.asx.com.au/asxpdf/20261030/pdf/07606n7b5sz3t7.pdf)
 
 14 Aug 2026 [Resmed Form 10-K Annual Report](https://announcements.asx.com.au/asxpdf/20260814/pdf/072r6pv5kkgfys.pdf)
-
-Earlier announcements
 
 7 Aug 2026 [Dividend/Distribution - RMD](https://announcements.asx.com.au/asxpdf/20260807/pdf/072j0nfhxk65j2.pdf)
 
@@ -155,11 +155,13 @@ Period end | Shares outstanding | Your stake
 
 30 Sep 2026 | 140,639,154 | 0.00711%
 
+How dilution works
+
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 
 ### Investor ownership
 
-Disclosures have their own reporting dates. A stake can change through trading, issuance or a change in relevant interests. Nominees may represent multiple investors.
+Nominees may represent multiple investors.
 
 Selected registered holders · 22 Sep 2026
 

@@ -58,11 +58,11 @@ Shares on issue
 
 28 Aug 2026 [Investor presentation](https://announcements.asx.com.au/asxpdf/20260828/pdf/073crck21kdxcc.pdf)
 
+Earlier announcements (9)
+
 28 Aug 2026 [Full year results announcement FY26](https://announcements.asx.com.au/asxpdf/20260828/pdf/073cr0wg037r5w.pdf)
 
 28 Aug 2026 [Full Year Statutory Accounts](https://announcements.asx.com.au/asxpdf/20260828/pdf/073cq1hb43450y.pdf)
-
-Earlier announcements
 
 27 Jul 2026 [Executive management update & unaudited FY26 results](https://announcements.asx.com.au/asxpdf/20260727/pdf/07238qk4x0bg7q.pdf)
 
@@ -135,11 +135,13 @@ Period end | Shares outstanding | Your stake
 
 30 Jun 2026 | 219,193,253 | 0.004562%
 
+How dilution works
+
 Relative dilution equals 1 − opening shares outstanding ÷ closing shares outstanding. The example assumes no trades or participation in new issues. Figures use the provider’s historical share basis. Use common shares, not CDI units. Check splits and restructures before comparing periods.
 
 ### Investor ownership
 
-Disclosures have their own reporting dates. A stake can change through trading, issuance or a change in relevant interests. Nominees may represent multiple investors.
+Nominees may represent multiple investors.
 
 Reported stake changes (2)
 
@@ -153,7 +155,7 @@ NAOS Asset Management Limited and NAOS substantial holders (Annexure A)
 
 No matching investor.
 
-Each row compares the prior and new reported percentages. Changes are in percentage points (pp). Form 604 reports voting power. Register comparisons reflect dated snapshots.
+pp = percentage points. Form 604 reports voting power.
 
 Selected registered holders · 2 Aug 2026
 
