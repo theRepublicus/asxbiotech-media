@@ -1,4 +1,4 @@
-# IMUGENE LIMITED (ASX:IMU)
+# Imugene (ASX:IMU) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/imu/
 

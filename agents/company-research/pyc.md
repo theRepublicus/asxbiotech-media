@@ -1,4 +1,4 @@
-# PYC · Which PYC program is absorbing the next round of spending?
+# PYC Therapeutics (ASX:PYC) · PYC-002 and PYC-003 research spending
 
 Canonical source: https://asxbiotech.com.au/company-research/pyc/
 

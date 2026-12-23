@@ -1,4 +1,4 @@
-# RAD · Which Radiopharm milestone moves the clinical timetable?
+# Radiopharm Theranostics (ASX:RAD) · Clinical development milestones
 
 Canonical source: https://asxbiotech.com.au/company-research/rad/
 

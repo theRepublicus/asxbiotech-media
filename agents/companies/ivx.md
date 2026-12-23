@@ -1,4 +1,4 @@
-# INVION LIMITED (ASX:IVX)
+# Invion (ASX:IVX) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/ivx/
 

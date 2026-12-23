@@ -1,4 +1,4 @@
-# Imricor Medical Systems (ASX:IMR)
+# Imricor Medical Systems (ASX:IMR) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/imr/
 

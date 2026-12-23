@@ -1,4 +1,4 @@
-# 4DMedical (ASX:4DX)
+# 4DMedical (ASX:4DX) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/4dx/
 

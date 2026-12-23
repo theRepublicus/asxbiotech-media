@@ -1,4 +1,4 @@
-# Starpharma Holdings (ASX:SPL)
+# Starpharma Holdings (ASX:SPL) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/spl/
 

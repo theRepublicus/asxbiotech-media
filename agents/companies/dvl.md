@@ -1,4 +1,4 @@
-# DORSAVI LTD (ASX:DVL)
+# dorsaVi (ASX:DVL) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/dvl/
 

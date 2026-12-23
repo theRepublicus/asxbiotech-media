@@ -1,4 +1,4 @@
-# OSL · What would a German study start mean for OncoSil spending?
+# OncoSil Medical (ASX:OSL) · German study costs
 
 Canonical source: https://asxbiotech.com.au/company-research/osl/
 

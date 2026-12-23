@@ -1,4 +1,4 @@
-# Fisher & Paykel Healthcare (ASX:FPH)
+# Fisher & Paykel Healthcare (ASX:FPH) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/fph/
 

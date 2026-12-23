@@ -1,4 +1,4 @@
-# Actinogen Medical (ASX:ACW)
+# Actinogen Medical (ASX:ACW) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/acw/
 

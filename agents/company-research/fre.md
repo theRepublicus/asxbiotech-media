@@ -1,4 +1,4 @@
-# FRE · How much of Nasodine spending can product receipts cover?
+# Firebrick Pharma (ASX:FRE) · Nasodine receipts and spending
 
 Canonical source: https://asxbiotech.com.au/company-research/fre/
 

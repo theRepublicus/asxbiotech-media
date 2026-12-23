@@ -1,4 +1,4 @@
-# RMD · Can sleep device growth meet the revenue outlook?
+# ResMed (ASX:RMD) · Sleep device sales and guidance
 
 Canonical source: https://asxbiotech.com.au/company-research/rmd/
 

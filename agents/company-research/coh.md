@@ -1,4 +1,4 @@
-# COH · Is cochlear implant growth coming from new users or upgrades?
+# Cochlear (ASX:COH) · Cochlear implant sales and upgrades
 
 Canonical source: https://asxbiotech.com.au/company-research/coh/
 

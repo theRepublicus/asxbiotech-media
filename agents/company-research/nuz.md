@@ -1,4 +1,4 @@
-# NUZ · What does expanded access add to the NUZ-001 evidence?
+# Neurizon Therapeutics (ASX:NUZ) · NUZ-001 expanded access
 
 Canonical source: https://asxbiotech.com.au/company-research/nuz/
 

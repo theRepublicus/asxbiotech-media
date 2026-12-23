@@ -1,4 +1,4 @@
-# Alterity Therapeutics (ASX:ATH)
+# Alterity Therapeutics (ASX:ATH) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/ath/
 

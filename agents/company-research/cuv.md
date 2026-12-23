@@ -1,4 +1,4 @@
-# Clinuvel (ASX:CUV) · How much can SCENESSE sales fund beyond the existing business?
+# Clinuvel (ASX:CUV) · SCENESSE sales and vitiligo trial results
 
 Canonical source: https://asxbiotech.com.au/company-research/cuv/
 

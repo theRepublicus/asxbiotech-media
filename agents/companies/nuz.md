@@ -1,4 +1,4 @@
-# Neurizon Therapeutics (ASX:NUZ)
+# Neurizon Therapeutics (ASX:NUZ) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/nuz/
 

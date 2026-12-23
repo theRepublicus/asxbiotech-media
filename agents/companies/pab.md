@@ -1,4 +1,4 @@
-# PATRYS LIMITED (ASX:PAB)
+# Patrys (ASX:PAB) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/pab/
 

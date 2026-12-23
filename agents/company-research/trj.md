@@ -1,4 +1,4 @@
-# TRJ · How quickly can new components contribute to earnings?
+# Trajan Group Holdings (ASX:TRJ) · New components and earnings
 
 Canonical source: https://asxbiotech.com.au/company-research/trj/
 

@@ -1,4 +1,4 @@
-# BIOTRON LIMITED (ASX:BIT)
+# Biotron (ASX:BIT) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/bit/
 

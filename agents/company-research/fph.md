@@ -1,4 +1,4 @@
-# FPH · How does the Karaka settlement affect cash available for investment?
+# Fisher & Paykel Healthcare (ASX:FPH) · Karaka settlement and investment capacity
 
 Canonical source: https://asxbiotech.com.au/company-research/fph/
 

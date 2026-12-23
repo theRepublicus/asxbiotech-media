@@ -1,4 +1,4 @@
-# PIQ · Will the PromarkerEndo launch translate into paid tests?
+# Proteomics International Laboratories (ASX:PIQ) · PromarkerEndo launch and test revenue
 
 Canonical source: https://asxbiotech.com.au/company-research/piq/
 

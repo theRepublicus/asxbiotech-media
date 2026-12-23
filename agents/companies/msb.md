@@ -1,4 +1,4 @@
-# Mesoblast (ASX:MSB)
+# Mesoblast (ASX:MSB) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/msb/
 

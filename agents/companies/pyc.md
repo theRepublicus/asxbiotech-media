@@ -1,4 +1,4 @@
-# PYC Therapeutics (ASX:PYC)
+# PYC Therapeutics (ASX:PYC) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/pyc/
 

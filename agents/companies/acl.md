@@ -1,4 +1,4 @@
-# Australian Clinical Labs (ASX:ACL)
+# Australian Clinical Labs (ASX:ACL) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/acl/
 

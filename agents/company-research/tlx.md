@@ -1,4 +1,4 @@
-# Telix Pharmaceuticals (ASX:TLX) · What still has to happen for the ITM transaction to close?
+# Telix Pharmaceuticals (ASX:TLX) · ITM acquisition conditions and FDA filings
 
 Canonical source: https://asxbiotech.com.au/company-research/tlx/
 

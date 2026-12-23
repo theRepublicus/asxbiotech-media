@@ -1,4 +1,4 @@
-# DVL · Are distributor agreements creating repeat demand?
+# dorsaVi (ASX:DVL) · Distributor agreements and repeat sales
 
 Canonical source: https://asxbiotech.com.au/company-research/dvl/
 

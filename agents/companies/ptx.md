@@ -1,4 +1,4 @@
-# Prescient Therapeutics (ASX:PTX)
+# Prescient Therapeutics (ASX:PTX) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/ptx/
 

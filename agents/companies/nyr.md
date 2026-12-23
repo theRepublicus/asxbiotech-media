@@ -1,4 +1,4 @@
-# Nyrada (ASX:NYR)
+# Nyrada (ASX:NYR) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/nyr/
 

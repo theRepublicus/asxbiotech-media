@@ -1,4 +1,4 @@
-# Echo IQ (ASX:EIQ)
+# Echo IQ (ASX:EIQ) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/eiq/
 

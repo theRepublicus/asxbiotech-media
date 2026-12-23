@@ -1,4 +1,4 @@
-# VLS · How does the vitamins business compare with management guidance?
+# Vita Life Sciences (ASX:VLS) · Vitamins sales and earnings guidance
 
 Canonical source: https://asxbiotech.com.au/company-research/vls/
 

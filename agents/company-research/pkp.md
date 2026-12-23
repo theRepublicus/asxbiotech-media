@@ -1,4 +1,4 @@
-# PKP · Does beverage production growth release or consume cash?
+# Peak Processing (ASX:PKP) · Beverage production and cash flow
 
 Canonical source: https://asxbiotech.com.au/company-research/pkp/
 

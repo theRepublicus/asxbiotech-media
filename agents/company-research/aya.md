@@ -1,4 +1,4 @@
-# AYA · How much cash comes from Salix customers?
+# Artrya (ASX:AYA) · Salix customer receipts
 
 Canonical source: https://asxbiotech.com.au/company-research/aya/
 

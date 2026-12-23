@@ -1,4 +1,4 @@
-# CAN · How quickly do Mildura shipments turn into cash?
+# Cann Group (ASX:CAN) · Mildura shipments and cash collections
 
 Canonical source: https://asxbiotech.com.au/company-research/can/
 

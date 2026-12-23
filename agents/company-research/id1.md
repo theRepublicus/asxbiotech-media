@@ -1,4 +1,4 @@
-# ID1 · What makes a Windrose validation sample useful?
+# Identifai Genetics (ASX:ID1) · Windrose validation study
 
 Canonical source: https://asxbiotech.com.au/company-research/id1/
 

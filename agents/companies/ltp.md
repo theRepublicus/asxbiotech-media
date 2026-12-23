@@ -1,4 +1,4 @@
-# LTR Pharma (ASX:LTP)
+# LTR Pharma (ASX:LTP) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/ltp/
 

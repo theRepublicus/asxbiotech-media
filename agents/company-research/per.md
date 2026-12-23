@@ -1,4 +1,4 @@
-# PER · What can the Stanford study tell us about HMBD-002?
+# Percheron Therapeutics (ASX:PER) · Stanford HMBD-002 study
 
 Canonical source: https://asxbiotech.com.au/company-research/per/
 

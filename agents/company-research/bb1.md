@@ -1,4 +1,4 @@
-# BB1 · What evidence will support the BlinkLab Dx 1 submission?
+# BlinkLab (ASX:BB1) · BlinkLab Dx 1 submission evidence
 
 Canonical source: https://asxbiotech.com.au/company-research/bb1/
 

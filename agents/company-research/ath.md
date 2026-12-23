@@ -1,4 +1,4 @@
-# ATH · When does ATH434 Phase 3 spending become committed?
+# Alterity Therapeutics (ASX:ATH) · ATH434 Phase 3 funding
 
 Canonical source: https://asxbiotech.com.au/company-research/ath/
 

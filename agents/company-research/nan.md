@@ -1,4 +1,4 @@
-# NAN · How much can CORIS add to the trophon business?
+# Nanosonics (ASX:NAN) · CORIS and trophon sales
 
 Canonical source: https://asxbiotech.com.au/company-research/nan/
 

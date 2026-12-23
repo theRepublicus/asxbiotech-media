@@ -1,4 +1,4 @@
-# PNV · Could UK registration broaden the NovoSorb business?
+# PolyNovo (ASX:PNV) · NovoSorb UK registration plans
 
 Canonical source: https://asxbiotech.com.au/company-research/pnv/
 

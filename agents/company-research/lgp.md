@@ -1,4 +1,4 @@
-# LGP · Are higher production volumes turning into customer payments?
+# Little Green Pharma (ASX:LGP) · Production and cash receipts
 
 Canonical source: https://asxbiotech.com.au/company-research/lgp/
 

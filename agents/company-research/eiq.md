@@ -1,4 +1,4 @@
-# EIQ · Will EchoSolv change care after a positive scan?
+# Echo IQ (ASX:EIQ) · EchoSolv clinical evidence
 
 Canonical source: https://asxbiotech.com.au/company-research/eiq/
 

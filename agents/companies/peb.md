@@ -1,4 +1,4 @@
-# Pacific Edge (ASX:PEB)
+# Pacific Edge (ASX:PEB) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/peb/
 

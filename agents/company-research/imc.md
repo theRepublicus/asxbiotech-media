@@ -1,4 +1,4 @@
-# IMC · What does the next FDA discussion mean for Travelan?
+# Immuron (ASX:IMC) · Travelan and FDA discussions
 
 Canonical source: https://asxbiotech.com.au/company-research/imc/
 

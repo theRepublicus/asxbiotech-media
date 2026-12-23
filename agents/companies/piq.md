@@ -1,4 +1,4 @@
-# PROTEOMICS INTERNATIONAL LABORATORIES LTD (ASX:PIQ)
+# Proteomics International Laboratories (ASX:PIQ) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/piq/
 

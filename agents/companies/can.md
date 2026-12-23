@@ -1,4 +1,4 @@
-# CANN GROUP LIMITED (ASX:CAN)
+# Cann Group (ASX:CAN) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/can/
 

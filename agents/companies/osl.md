@@ -1,4 +1,4 @@
-# ONCOSIL MEDICAL LTD (ASX:OSL)
+# OncoSil Medical (ASX:OSL) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/osl/
 

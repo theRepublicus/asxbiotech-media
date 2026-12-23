@@ -1,4 +1,4 @@
-# AVECHO BIOTECHNOLOGY LIMITED (ASX:AVE)
+# Avecho Biotechnology (ASX:AVE) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/ave/
 

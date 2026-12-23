@@ -1,4 +1,4 @@
-# SYNTARA LIMITED (ASX:SNT)
+# Syntara (ASX:SNT) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/snt/
 

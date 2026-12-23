@@ -1,4 +1,4 @@
-# Arovella Therapeutics (ASX:ALA)
+# Arovella Therapeutics (ASX:ALA) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/ala/
 

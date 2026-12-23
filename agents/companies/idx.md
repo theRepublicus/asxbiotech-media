@@ -1,4 +1,4 @@
-# Integral Diagnostics (ASX:IDX)
+# Integral Diagnostics (ASX:IDX) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/idx/
 

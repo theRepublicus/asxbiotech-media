@@ -1,4 +1,4 @@
-# Recce Pharmaceuticals (ASX:RCE)
+# Recce Pharmaceuticals (ASX:RCE) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/rce/
 

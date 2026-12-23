@@ -1,4 +1,4 @@
-# SNT · What remains after the SNT-9465 development decision?
+# Syntara (ASX:SNT) · SNT-9465 development decision
 
 Canonical source: https://asxbiotech.com.au/company-research/snt/
 

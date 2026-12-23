@@ -1,4 +1,4 @@
-# Telix Pharmaceuticals (ASX:TLX)
+# Telix Pharmaceuticals (ASX:TLX) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/tlx/
 

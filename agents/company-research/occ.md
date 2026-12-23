@@ -1,4 +1,4 @@
-# OCC · Which US opportunities could add to Remplir sales?
+# Orthocell (ASX:OCC) · Remplir US sales opportunities
 
 Canonical source: https://asxbiotech.com.au/company-research/occ/
 

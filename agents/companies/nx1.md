@@ -1,4 +1,4 @@
-# NEXALIS THERAPEUTICS LTD (ASX:NX1)
+# Nexalis Therapeutics (ASX:NX1) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/nx1/
 

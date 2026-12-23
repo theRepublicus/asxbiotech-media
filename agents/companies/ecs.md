@@ -1,4 +1,4 @@
-# ECS BOTANICS HOLDINGS LTD (ASX:ECS)
+# Ecs Botanics Holdings (ASX:ECS) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/ecs/
 

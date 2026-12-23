@@ -1,4 +1,4 @@
-# NC6 · What would demonstrate that the Nullarbor pilot can scale?
+# Nanollose (ASX:NC6) · Nullarbor pilot production
 
 Canonical source: https://asxbiotech.com.au/company-research/nc6/
 

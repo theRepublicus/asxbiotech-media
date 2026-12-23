@@ -1,4 +1,4 @@
-# ANTEOTECH LTD (ASX:ADO) · How much of the grant can support operations?
+# AnteoTech (ASX:ADO) · ARENA grant and operating cash flow
 
 Canonical source: https://asxbiotech.com.au/company-research/ado/
 

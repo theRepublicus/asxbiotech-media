@@ -1,4 +1,4 @@
-# EPSILON HEALTHCARE LIMITED (ASX:EPN)
+# Epsilon Healthcare (ASX:EPN) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/epn/
 
@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/epn/
 
 ASX · EPN / Life sciences
 
-A$0.023 Last price · retrieved 18 Dec 2026
+A$0.025 Last price · retrieved 23 Dec 2026
 
 Market cap
 
@@ -14,7 +14,7 @@ A$8.95m
 
 Volume
 
-0
+131,636
 
 52-week range
 
@@ -157,7 +157,7 @@ Epsilon expected to add dosage forms to its contract development and manufacturi
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261030/pdf/07617993q0dvm8.pdf)
 
-Directors · 18 Dec 2026
+Directors · 23 Dec 2026
 
 Mr Alan Preston Beasley Non Exec. Chair, Deputy Chair, Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/EPN/about)
 

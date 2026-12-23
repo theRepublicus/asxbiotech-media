@@ -1,4 +1,4 @@
-# ACL · How much flexibility does the next bank facility give pathology operations?
+# Australian Clinical Labs (ASX:ACL) · Pathology funding and bank refinancing
 
 Canonical source: https://asxbiotech.com.au/company-research/acl/
 

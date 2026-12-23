@@ -1,4 +1,4 @@
-# NOX · How much weight can early SOF-SKN signals carry?
+# Noxopharm (ASX:NOX) · SOF-SKN early clinical evidence
 
 Canonical source: https://asxbiotech.com.au/company-research/nox/
 

@@ -1,4 +1,4 @@
-# Racura Oncology (ASX:RAC) · Are HARNESS-1 site openings translating into enrolment?
+# Racura Oncology (ASX:RAC) · RC220 and HARNESS-1 trial recruitment
 
 Canonical source: https://asxbiotech.com.au/company-research/rac/
 

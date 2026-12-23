@@ -1,4 +1,4 @@
-# HLS · What will the pathology business retain from an Agilex sale?
+# Healius (ASX:HLS) · Proposed Agilex sale and pathology
 
 Canonical source: https://asxbiotech.com.au/company-research/hls/
 

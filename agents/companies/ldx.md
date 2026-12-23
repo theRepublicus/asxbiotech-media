@@ -1,4 +1,4 @@
-# Lumos Diagnostics (ASX:LDX)
+# Lumos Diagnostics (ASX:LDX) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/ldx/
 

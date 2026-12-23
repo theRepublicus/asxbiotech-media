@@ -1,4 +1,4 @@
-# Cyclopharm (ASX:CYC)
+# Cyclopharm (ASX:CYC) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/cyc/
 

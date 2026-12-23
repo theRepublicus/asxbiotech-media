@@ -1,4 +1,4 @@
-# PME · How much of a Visage contract reaches annual revenue?
+# Pro Medicus (ASX:PME) · Visage contract revenue recognition
 
 Canonical source: https://asxbiotech.com.au/company-research/pme/
 

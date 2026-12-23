@@ -1,4 +1,4 @@
-# CHM · What can follow-up add to the CDH17 results?
+# Chimeric Therapeutics (ASX:CHM) · CDH17 trial follow-up
 
 Canonical source: https://asxbiotech.com.au/company-research/chm/
 

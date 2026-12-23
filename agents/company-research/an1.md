@@ -1,4 +1,4 @@
-# AN1 · What is the haircare IP earn-out worth in cash?
+# Anagenics (ASX:AN1) · Haircare IP sale and earn-out
 
 Canonical source: https://asxbiotech.com.au/company-research/an1/
 

@@ -1,4 +1,4 @@
-# MYX · How could the convertible notes affect existing shareholders?
+# Mayne Pharma (ASX:MYX) · Convertible notes and dilution
 
 Canonical source: https://asxbiotech.com.au/company-research/myx/
 

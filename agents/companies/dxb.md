@@ -1,4 +1,4 @@
-# Dimerix (ASX:DXB)
+# Dimerix (ASX:DXB) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/dxb/
 

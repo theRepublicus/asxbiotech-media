@@ -1,4 +1,4 @@
-# SomnoMed (ASX:SOM)
+# SomnoMed (ASX:SOM) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/som/
 

@@ -1,4 +1,4 @@
-# Trajan Group Holdings (ASX:TRJ)
+# Trajan Group Holdings (ASX:TRJ) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/trj/
 

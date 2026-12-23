@@ -1,4 +1,4 @@
-# RGT · What would justify moving CimetrA beyond preclinical work?
+# Argent Biopharma (ASX:RGT) · CimetrA preclinical development
 
 Canonical source: https://asxbiotech.com.au/company-research/rgt/
 

@@ -1,4 +1,4 @@
-# Epiminder (ASX:EPI)
+# Epiminder (ASX:EPI) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/epi/
 

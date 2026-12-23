@@ -1,4 +1,4 @@
-# NYR · How does a US filing affect the Xolatryp timetable?
+# Nyrada (ASX:NYR) · Xolatryp US filing plans
 
 Canonical source: https://asxbiotech.com.au/company-research/nyr/
 

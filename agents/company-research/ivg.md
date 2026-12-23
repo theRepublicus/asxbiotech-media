@@ -1,4 +1,4 @@
-# IVG · What would turn the Curtin research into a commercial asset?
+# Invert Graphite (ASX:IVG) · Curtin research and commercialisation
 
 Canonical source: https://asxbiotech.com.au/company-research/ivg/
 

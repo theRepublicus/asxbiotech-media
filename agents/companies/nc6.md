@@ -1,4 +1,4 @@
-# Nanollose (ASX:NC6)
+# Nanollose (ASX:NC6) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/nc6/
 

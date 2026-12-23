@@ -1,4 +1,4 @@
-# Noxopharm (ASX:NOX)
+# Noxopharm (ASX:NOX) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/nox/
 

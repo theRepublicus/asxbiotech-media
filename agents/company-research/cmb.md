@@ -1,4 +1,4 @@
-# CMB · When will CAMOMILE-2 begin generating evidence?
+# Cambium Bio (ASX:CMB) · CAMOMILE-2 study milestones
 
 Canonical source: https://asxbiotech.com.au/company-research/cmb/
 

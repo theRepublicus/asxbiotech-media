@@ -1,4 +1,4 @@
-# Cryosite (ASX:CTE)
+# Cryosite (ASX:CTE) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/cte/
 

@@ -1,4 +1,4 @@
-# EBR Systems (ASX:EBR)
+# EBR Systems (ASX:EBR) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/ebr/
 

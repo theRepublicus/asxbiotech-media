@@ -1,4 +1,4 @@
-# TISSUE REPAIR LTD (ASX:TRP)
+# Tissue Repair (ASX:TRP) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/trp/
 

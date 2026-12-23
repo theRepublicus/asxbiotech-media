@@ -1,4 +1,4 @@
-# CHIMERIC THERAPEUTICS LIMITED (ASX:CHM)
+# Chimeric Therapeutics (ASX:CHM) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/chm/
 

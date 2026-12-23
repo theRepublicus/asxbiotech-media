@@ -1,4 +1,4 @@
-# ACRUX LIMITED (ASX:ACR)
+# Acrux (ASX:ACR) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/acr/
 

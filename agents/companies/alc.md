@@ -1,4 +1,4 @@
-# Alcidion Group (ASX:ALC)
+# Alcidion Group (ASX:ALC) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/alc/
 

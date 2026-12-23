@@ -1,4 +1,4 @@
-# Amplia Therapeutics (ASX:ATX)
+# Amplia Therapeutics (ASX:ATX) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/atx/
 

@@ -688,3 +688,15 @@ header.expanded-nav {position:static}
 @media print{.monthly-report figure,.monthly-report table{break-inside:avoid}.reading .issuer-depth{background:white}}
 .monthly-report table td{white-space:nowrap;overflow-wrap:normal}
 .monthly-report th:nth-child(2){min-width:30px}
+
+.api-guide{max-width:980px;margin:28px auto;line-height:1.65;color:var(--ink2)}
+.api-guide h2{margin:32px 0 14px}
+.api-picker{display:flex;flex-wrap:wrap;align-items:end;gap:14px;padding:20px;background:#edf3ff;border-top:3px solid var(--acc)}
+.api-picker label{display:grid;flex:1 1 260px;min-width:0;gap:6px;font-weight:600}
+.api-picker select{width:100%;min-width:0;padding:11px;background:white;color:var(--ink);font:inherit;border:1px solid #91a7cb;border-radius:5px}
+.api-picker .btn{padding:12px 18px}
+.api-guide pre{overflow:auto;padding:18px;background:var(--ink);color:white}
+.api-item{display:grid;grid-template-columns:29% 1fr;gap:18px;border-top:1px solid var(--line2);padding:16px 0}
+.api-item code{display:block;overflow-wrap:anywhere;font-size:13px}
+.api-item summary{color:#1a48b5;cursor:pointer;font-weight:600;margin-top:6px}
+@media(max-width:680px){.api-item{grid-template-columns:100%;gap:6px}}

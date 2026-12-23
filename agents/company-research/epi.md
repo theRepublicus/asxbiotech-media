@@ -1,4 +1,4 @@
-# EPI · How much observation remains after DETECT recruitment?
+# Epiminder (ASX:EPI) · DETECT recruitment and follow-up
 
 Canonical source: https://asxbiotech.com.au/company-research/epi/
 

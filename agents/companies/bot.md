@@ -1,4 +1,4 @@
-# Botanix Pharmaceuticals (ASX:BOT)
+# Botanix Pharmaceuticals (ASX:BOT) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/bot/
 

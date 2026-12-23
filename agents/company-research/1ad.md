@@ -1,4 +1,4 @@
-# 1AD · What would move EW-001 from manufacturing to the clinic?
+# AdAlta (ASX:1AD) · EW-001 manufacturing and trial readiness
 
 Canonical source: https://asxbiotech.com.au/company-research/1ad/
 

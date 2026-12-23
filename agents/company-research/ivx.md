@@ -1,4 +1,4 @@
-# IVX · What can the next INV386 results say about wet AMD?
+# Invion (ASX:IVX) · INV386 preclinical wet AMD research
 
 Canonical source: https://asxbiotech.com.au/company-research/ivx/
 

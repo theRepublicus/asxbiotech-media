@@ -1,4 +1,4 @@
-# ILA · What would the Marburg survival data establish?
+# Island Pharmaceuticals (ASX:ILA) · Galidesivir Marburg study evidence
 
 Canonical source: https://asxbiotech.com.au/company-research/ila/
 

@@ -1,4 +1,4 @@
-# Ansell (ASX:ANN)
+# Ansell (ASX:ANN) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/ann/
 

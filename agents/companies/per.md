@@ -1,4 +1,4 @@
-# PERCHERON THERAPEUTICS LIMITED (ASX:PER)
+# Percheron Therapeutics (ASX:PER) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/per/
 

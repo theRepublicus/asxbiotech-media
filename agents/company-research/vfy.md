@@ -1,4 +1,4 @@
-# VFY · When can the Guardion system begin generating service income?
+# Vitrafy Life Sciences (ASX:VFY) · Guardion service revenue
 
 Canonical source: https://asxbiotech.com.au/company-research/vfy/
 

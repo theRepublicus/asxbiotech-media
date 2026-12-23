@@ -1,4 +1,4 @@
-# CTE · Can Auburn earn enough to absorb its fixed costs?
+# Cryosite (ASX:CTE) · Auburn site operating costs
 
 Canonical source: https://asxbiotech.com.au/company-research/cte/
 

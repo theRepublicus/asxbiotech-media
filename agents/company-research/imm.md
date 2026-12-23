@@ -1,4 +1,4 @@
-# IMM · Which Immutep program does the next clinical update concern?
+# Immutep (ASX:IMM) · Clinical programme milestones
 
 Canonical source: https://asxbiotech.com.au/company-research/imm/
 

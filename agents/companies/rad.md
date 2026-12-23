@@ -1,4 +1,4 @@
-# RADIOPHARM THERANOSTICS LIMITED (ASX:RAD)
+# Radiopharm Theranostics (ASX:RAD) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/rad/
 

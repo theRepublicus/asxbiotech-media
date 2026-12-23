@@ -1,4 +1,4 @@
-# CGS · How much clinical trial work converts to revenue this year?
+# Cogstate (ASX:CGS) · Clinical trial contracts and revenue
 
 Canonical source: https://asxbiotech.com.au/company-research/cgs/
 

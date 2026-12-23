@@ -1,4 +1,4 @@
-# SHL · How much German pathology growth is organic?
+# Sonic Healthcare (ASX:SHL) · German pathology growth
 
 Canonical source: https://asxbiotech.com.au/company-research/shl/
 

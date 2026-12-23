@@ -1,4 +1,4 @@
-# IDX · How much of the imaging cost program reaches cash flow?
+# Integral Diagnostics (ASX:IDX) · Imaging costs and cash flow
 
 Canonical source: https://asxbiotech.com.au/company-research/idx/
 

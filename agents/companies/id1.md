@@ -1,4 +1,4 @@
-# Identifai Genetics (ASX:ID1)
+# Identifai Genetics (ASX:ID1) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/id1/
 

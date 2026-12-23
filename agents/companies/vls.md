@@ -1,4 +1,4 @@
-# VITA LIFE SCIENCES LIMITED (ASX:VLS)
+# Vita Life Sciences (ASX:VLS) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/vls/
 

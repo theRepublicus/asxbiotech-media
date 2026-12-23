@@ -1,4 +1,4 @@
-# ANAGENICS LIMITED (ASX:AN1)
+# Anagenics (ASX:AN1) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/an1/
 

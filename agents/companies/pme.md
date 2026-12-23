@@ -1,4 +1,4 @@
-# Pro Medicus (ASX:PME)
+# Pro Medicus (ASX:PME) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/pme/
 

@@ -1,4 +1,4 @@
-# INVERT GRAPHITE LIMITED (ASX:IVG)
+# Invert Graphite (ASX:IVG) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/ivg/
 

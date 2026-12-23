@@ -1,4 +1,4 @@
-# Medical Developments International (ASX:MVP)
+# Medical Developments International (ASX:MVP) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/mvp/
 

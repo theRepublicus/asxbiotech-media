@@ -1,4 +1,4 @@
-# CMP · Which parts of Somfit can support US sales?
+# Compumedics (ASX:CMP) · Somfit US sales potential
 
 Canonical source: https://asxbiotech.com.au/company-research/cmp/
 

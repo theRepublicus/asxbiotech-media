@@ -1,4 +1,4 @@
-# ECS · How much UK distribution revenue stays with the company?
+# Ecs Botanics Holdings (ASX:ECS) · UK distribution revenue
 
 Canonical source: https://asxbiotech.com.au/company-research/ecs/
 

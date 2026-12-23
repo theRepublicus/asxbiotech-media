@@ -1,4 +1,4 @@
-# ARX · How does outpatient reimbursement affect Symphony demand?
+# Aroa Biosurgery (ASX:ARX) · Symphony reimbursement and demand
 
 Canonical source: https://asxbiotech.com.au/company-research/arx/
 

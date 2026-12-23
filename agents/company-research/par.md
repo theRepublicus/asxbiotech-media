@@ -1,4 +1,4 @@
-# PAR · What would a restructuring vote mean for existing shares?
+# Paradigm Biopharmaceuticals (ASX:PAR) · Restructuring and shareholder rights
 
 Canonical source: https://asxbiotech.com.au/company-research/par/
 

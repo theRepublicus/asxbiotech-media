@@ -1,4 +1,4 @@
-# ARGENT BIOPHARMA LIMITED (ASX:RGT)
+# Argent Biopharma (ASX:RGT) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/rgt/
 

@@ -1,4 +1,4 @@
-# AGN · What would resolve the US hold on Xaranetide?
+# Argenica Therapeutics (ASX:AGN) · Xaranetide US clinical hold
 
 Canonical source: https://asxbiotech.com.au/company-research/agn/
 

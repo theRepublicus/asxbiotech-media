@@ -1,4 +1,4 @@
-# NXN · What would move StrepSure from preparation to US review?
+# Nexsen (ASX:NXN) · StrepSure US regulatory review pathway
 
 Canonical source: https://asxbiotech.com.au/company-research/nxn/
 

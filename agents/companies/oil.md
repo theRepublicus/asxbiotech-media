@@ -1,4 +1,4 @@
-# Optiscan Imaging (ASX:OIL)
+# Optiscan Imaging (ASX:OIL) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/oil/
 

@@ -1,4 +1,4 @@
-# CERYVYN THERAPEUTICS LIMITED (ASX:CYV)
+# Ceryvyn Therapeutics (ASX:CYV) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/cyv/
 

@@ -1,4 +1,4 @@
-# AVITA Medical (ASX:AVH)
+# AVITA Medical (ASX:AVH) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/avh/
 

@@ -1,4 +1,4 @@
-# BIT · How could EMA advice change the SedRx study budget?
+# Biotron (ASX:BIT) · EMA advice and SedRx study costs
 
 Canonical source: https://asxbiotech.com.au/company-research/bit/
 

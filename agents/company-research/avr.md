@@ -1,4 +1,4 @@
-# AVR · What changes when the Medtronic standstill ends?
+# Anteris Technologies (ASX:AVR) · Medtronic standstill agreement
 
 Canonical source: https://asxbiotech.com.au/company-research/avr/
 

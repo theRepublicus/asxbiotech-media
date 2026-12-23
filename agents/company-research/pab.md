@@ -1,4 +1,4 @@
-# PAB · What should readers look for in the RLS-2202 readout?
+# Patrys (ASX:PAB) · RLS-2202 trial readout
 
 Canonical source: https://asxbiotech.com.au/company-research/pab/
 

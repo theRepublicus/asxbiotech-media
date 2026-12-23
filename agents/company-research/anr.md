@@ -1,4 +1,4 @@
-# ANR · What would make the obesity program ready for the next stage?
+# Anatara Lifesciences (ASX:ANR) · Obesity programme development
 
 Canonical source: https://asxbiotech.com.au/company-research/anr/
 

@@ -1,4 +1,4 @@
-# ACW · What can the Xanamem extension actually show?
+# Actinogen Medical (ASX:ACW) · Xanamem extension study
 
 Canonical source: https://asxbiotech.com.au/company-research/acw/
 

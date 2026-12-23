@@ -1,4 +1,4 @@
-# LDX · Which patients could a FebriDx expansion reach?
+# Lumos Diagnostics (ASX:LDX) · FebriDx patient population
 
 Canonical source: https://asxbiotech.com.au/company-research/ldx/
 

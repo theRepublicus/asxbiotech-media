@@ -1,4 +1,4 @@
-# ANN · Can industrial sales translate into better earnings?
+# Ansell (ASX:ANN) · Industrial sales and earnings
 
 Canonical source: https://asxbiotech.com.au/company-research/ann/
 

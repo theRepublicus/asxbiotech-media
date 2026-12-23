@@ -1,4 +1,4 @@
-# 1AI · How useful are GapWatch shortage forecasts?
+# Algorae Pharmaceuticals (ASX:1AI) · GapWatch medicine shortage forecasts
 
 Canonical source: https://asxbiotech.com.au/company-research/1ai/
 

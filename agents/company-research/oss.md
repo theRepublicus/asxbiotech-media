@@ -1,4 +1,4 @@
-# OSS · How much of seaweed revenue comes from harvesting?
+# Ocean Sciences (ASX:OSS) · Seaweed harvesting and revenue
 
 Canonical source: https://asxbiotech.com.au/company-research/oss/
 

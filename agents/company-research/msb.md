@@ -1,4 +1,4 @@
-# Mesoblast (ASX:MSB) · Can Ryoncil growth narrow Mesoblast’s funding gap?
+# Mesoblast (ASX:MSB) · Ryoncil sales and cash flow
 
 Canonical source: https://asxbiotech.com.au/company-research/msb/
 

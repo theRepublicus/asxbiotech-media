@@ -1,4 +1,4 @@
-# MVP · Where can a new chief executive change Penthrox economics?
+# Medical Developments International (ASX:MVP) · Penthrox commercial outlook
 
 Canonical source: https://asxbiotech.com.au/company-research/mvp/
 

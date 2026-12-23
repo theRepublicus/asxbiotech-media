@@ -1,4 +1,4 @@
-# Tetratherix (ASX:TTX)
+# Tetratherix (ASX:TTX) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/ttx/
 

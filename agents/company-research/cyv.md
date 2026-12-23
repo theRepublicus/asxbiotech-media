@@ -1,4 +1,4 @@
-# CYV · What evidence would justify further spending on CYV-101?
+# Ceryvyn Therapeutics (ASX:CYV) · CYV-101 development costs
 
 Canonical source: https://asxbiotech.com.au/company-research/cyv/
 

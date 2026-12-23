@@ -1,4 +1,4 @@
-# ENP · What would establish a start date for the UCSF study?
+# Entropy Neurodynamics (ASX:ENP) · Proposed UCSF study
 
 Canonical source: https://asxbiotech.com.au/company-research/enp/
 

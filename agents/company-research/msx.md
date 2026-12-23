@@ -1,4 +1,4 @@
-# MSX · When will StemSmart begin producing Crohn’s disease data?
+# Miro Sciences (ASX:MSX) · StemSmart Crohn’s disease study
 
 Canonical source: https://asxbiotech.com.au/company-research/msx/
 

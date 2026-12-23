@@ -1,4 +1,4 @@
-# Alcidion Group (ASX:ALC) · How much of Miya Flow is live in hospitals?
+# Alcidion Group (ASX:ALC) · Miya Flow hospital rollout and contract value
 
 Canonical source: https://asxbiotech.com.au/company-research/alc/
 

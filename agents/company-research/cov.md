@@ -1,4 +1,4 @@
-# COV · What needs to happen before the ovarian test can launch?
+# Cleo Diagnostics (ASX:COV) · Ovarian test launch requirements
 
 Canonical source: https://asxbiotech.com.au/company-research/cov/
 

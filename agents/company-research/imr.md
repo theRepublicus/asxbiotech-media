@@ -1,4 +1,4 @@
-# IMR · What remains after the final VISABL-AFL submission module?
+# Imricor Medical Systems (ASX:IMR) · VISABL-AFL submission process
 
 Canonical source: https://asxbiotech.com.au/company-research/imr/
 

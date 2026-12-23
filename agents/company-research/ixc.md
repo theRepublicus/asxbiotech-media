@@ -1,4 +1,4 @@
-# IXC · How could a transaction change funding for REVIVE?
+# Invex Therapeutics (ASX:IXC) · REVIVE study funding
 
 Canonical source: https://asxbiotech.com.au/company-research/ixc/
 

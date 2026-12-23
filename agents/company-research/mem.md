@@ -1,4 +1,4 @@
-# MEM · What would a US clearance mean for Felix adoption?
+# Memphasys (ASX:MEM) · Felix US clearance pathway
 
 Canonical source: https://asxbiotech.com.au/company-research/mem/
 

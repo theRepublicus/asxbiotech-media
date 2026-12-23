@@ -1,4 +1,4 @@
-# EBR · What would Medicare coverage mean for WiSE CRT?
+# EBR Systems (ASX:EBR) · WiSE CRT Medicare coverage
 
 Canonical source: https://asxbiotech.com.au/company-research/ebr/
 

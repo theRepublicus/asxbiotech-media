@@ -1,4 +1,4 @@
-# ARGENICA THERAPEUTICS LIMITED (ASX:AGN)
+# Argenica Therapeutics (ASX:AGN) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/agn/
 

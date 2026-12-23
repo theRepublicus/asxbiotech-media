@@ -1,4 +1,4 @@
-# CYP · What would a Cymerus deal leave with shareholders?
+# Cynata Therapeutics (ASX:CYP) · Cymerus strategic review
 
 Canonical source: https://asxbiotech.com.au/company-research/cyp/
 

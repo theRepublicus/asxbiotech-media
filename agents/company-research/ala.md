@@ -1,4 +1,4 @@
-# ALA · What does the first ALA-101 dose group establish?
+# Arovella Therapeutics (ASX:ALA) · ALA-101 dose escalation
 
 Canonical source: https://asxbiotech.com.au/company-research/ala/
 

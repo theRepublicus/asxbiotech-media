@@ -1,4 +1,4 @@
-# Mach7 Technologies (ASX:M7T)
+# Mach7 Technologies (ASX:M7T) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/m7t/
 

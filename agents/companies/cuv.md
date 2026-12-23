@@ -1,4 +1,4 @@
-# Clinuvel (ASX:CUV)
+# Clinuvel (ASX:CUV) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/cuv/
 

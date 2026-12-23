@@ -1,4 +1,4 @@
-# EMVision Medical Devices (ASX:EMV)
+# EMVision Medical Devices (ASX:EMV) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/emv/
 

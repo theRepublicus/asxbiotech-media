@@ -1,4 +1,4 @@
-# CAMBIUM BIO LIMITED (ASX:CMB)
+# Cambium Bio (ASX:CMB) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/cmb/
 

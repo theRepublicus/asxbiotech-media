@@ -1,4 +1,4 @@
-# HeraMED (ASX:HMD)
+# HeraMED (ASX:HMD) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/hmd/
 

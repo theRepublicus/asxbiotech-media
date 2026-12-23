@@ -1,4 +1,4 @@
-# BCAL DIAGNOSTICS LIMITED (ASX:BDX)
+# BCAL Diagnostics (ASX:BDX) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/bdx/
 

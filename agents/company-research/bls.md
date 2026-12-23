@@ -1,4 +1,4 @@
-# BLS · When can the Scottish facility contribute revenue?
+# BLS Pharmaceuticals (ASX:BLS) · Scottish facility licensing and revenue
 
 Canonical source: https://asxbiotech.com.au/company-research/bls/
 

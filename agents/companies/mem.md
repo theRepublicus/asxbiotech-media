@@ -1,4 +1,4 @@
-# MEMPHASYS LIMITED (ASX:MEM)
+# Memphasys (ASX:MEM) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/mem/
 

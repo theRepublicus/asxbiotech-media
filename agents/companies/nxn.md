@@ -1,4 +1,4 @@
-# NEXSEN LIMITED (ASX:NXN)
+# Nexsen (ASX:NXN) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/nxn/
 

@@ -1,4 +1,4 @@
-# AFP · What would a US eye drop filing change?
+# AFT Pharmaceuticals (ASX:AFP) · US eye drop filing plans
 
 Canonical source: https://asxbiotech.com.au/company-research/afp/
 

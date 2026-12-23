@@ -1,4 +1,4 @@
-# EPN · Can new dosage forms raise factory utilisation?
+# Epsilon Healthcare (ASX:EPN) · Dosage forms and factory utilisation
 
 Canonical source: https://asxbiotech.com.au/company-research/epn/
 

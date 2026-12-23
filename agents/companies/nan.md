@@ -1,4 +1,4 @@
-# Nanosonics (ASX:NAN)
+# Nanosonics (ASX:NAN) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/nan/
 

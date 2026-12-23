@@ -1,4 +1,4 @@
-# Cogstate (ASX:CGS)
+# Cogstate (ASX:CGS) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/cgs/
 

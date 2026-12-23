@@ -1,4 +1,4 @@
-# ACR · What remains before the testosterone spray enters Phase 3?
+# Acrux (ASX:ACR) · Testosterone spray Phase 3 plans
 
 Canonical source: https://asxbiotech.com.au/company-research/acr/
 

@@ -1,4 +1,4 @@
-# Vitrafy Life Sciences (ASX:VFY)
+# Vitrafy Life Sciences (ASX:VFY) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/vfy/
 

@@ -1,4 +1,4 @@
-# LTP · What could change the cost of the SPONTAN Phase 3 program?
+# LTR Pharma (ASX:LTP) · SPONTAN Phase 3 costs
 
 Canonical source: https://asxbiotech.com.au/company-research/ltp/
 

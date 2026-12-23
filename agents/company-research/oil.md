@@ -1,4 +1,4 @@
-# OIL · What can InVue reference sites establish before launch?
+# Optiscan Imaging (ASX:OIL) · InVue reference sites and launch plans
 
 Canonical source: https://asxbiotech.com.au/company-research/oil/
 

@@ -1,4 +1,4 @@
-# Nova Eye Medical (ASX:EYE)
+# Nova Eye Medical (ASX:EYE) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/eye/
 

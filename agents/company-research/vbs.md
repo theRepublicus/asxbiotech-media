@@ -1,4 +1,4 @@
-# VBS · How could FDA feedback change the VB0004 development plan?
+# Vectus Biosystems (ASX:VBS) · FDA feedback and VB0004 development
 
 Canonical source: https://asxbiotech.com.au/company-research/vbs/
 

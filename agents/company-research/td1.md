@@ -1,4 +1,4 @@
-# TD1 · Will another REPlenish intake generate repeat business?
+# TALi Digital (ASX:TD1) · REPlenish business development
 
 Canonical source: https://asxbiotech.com.au/company-research/td1/
 

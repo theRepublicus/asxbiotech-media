@@ -1,4 +1,4 @@
-# PEB · When will the LOBSTER data support a Cxbladder claim?
+# Pacific Edge (ASX:PEB) · LOBSTER study and Cxbladder validation
 
 Canonical source: https://asxbiotech.com.au/company-research/peb/
 

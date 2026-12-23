@@ -1,4 +1,4 @@
-# Artrya (ASX:AYA)
+# Artrya (ASX:AYA) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/aya/
 

@@ -1,4 +1,4 @@
-# CVB · Would a new HiRise indication lift use of existing scanners?
+# CurveBeam AI (ASX:CVB) · HiRise scanner utilisation
 
 Canonical source: https://asxbiotech.com.au/company-research/cvb/
 

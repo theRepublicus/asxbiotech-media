@@ -1,4 +1,4 @@
-# CYC · How many US Technegas sites generate repeat orders?
+# Cyclopharm (ASX:CYC) · Technegas US locations and repeat orders
 
 Canonical source: https://asxbiotech.com.au/company-research/cyc/
 

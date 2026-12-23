@@ -1,4 +1,4 @@
-# CYNATA THERAPEUTICS LIMITED (ASX:CYP)
+# Cynata Therapeutics (ASX:CYP) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/cyp/
 

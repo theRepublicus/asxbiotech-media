@@ -1,4 +1,4 @@
-# AFT Pharmaceuticals (ASX:AFP)
+# AFT Pharmaceuticals (ASX:AFP) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/afp/
 

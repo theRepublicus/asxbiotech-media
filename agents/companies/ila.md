@@ -1,4 +1,4 @@
-# Island Pharmaceuticals (ASX:ILA)
+# Island Pharmaceuticals (ASX:ILA) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/ila/
 

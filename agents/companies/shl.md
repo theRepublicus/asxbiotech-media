@@ -1,4 +1,4 @@
-# Sonic Healthcare (ASX:SHL)
+# Sonic Healthcare (ASX:SHL) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/shl/
 

@@ -1,4 +1,4 @@
-# IMU · How much follow-up supports the Azer-cel response data?
+# Imugene (ASX:IMU) · Azer-cel response data and follow-up
 
 Canonical source: https://asxbiotech.com.au/company-research/imu/
 

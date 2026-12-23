@@ -1,4 +1,4 @@
-# BDX · What stands between BREASTESTplus 2 validation and paid tests?
+# BCAL Diagnostics (ASX:BDX) · BREASTESTplus 2 validation and sales
 
 Canonical source: https://asxbiotech.com.au/company-research/bdx/
 

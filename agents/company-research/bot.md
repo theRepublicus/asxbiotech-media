@@ -1,4 +1,4 @@
-# Botanix Pharmaceuticals (ASX:BOT) · Does Sofdra use continue after the first prescription?
+# Botanix Pharmaceuticals (ASX:BOT) · Sofdra refills and sweat reduction data
 
 Canonical source: https://asxbiotech.com.au/company-research/bot/
 

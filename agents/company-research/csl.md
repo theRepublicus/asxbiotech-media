@@ -1,4 +1,4 @@
-# CSL Limited (ASX:CSL) · How much of CSL’s earnings change reached operating cash flow?
+# CSL Limited (ASX:CSL) · FY26 earnings, impairments and cash flow
 
 Canonical source: https://asxbiotech.com.au/company-research/csl/
 

@@ -1,4 +1,4 @@
-# 4DX · When does a CT:VQ agreement become recurring revenue?
+# 4DMedical (ASX:4DX) · CT:VQ contracts and recurring revenue
 
 Canonical source: https://asxbiotech.com.au/company-research/4dx/
 

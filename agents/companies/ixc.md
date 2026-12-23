@@ -1,4 +1,4 @@
-# INVEX THERAPEUTICS LTD (ASX:IXC)
+# Invex Therapeutics (ASX:IXC) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/ixc/
 

@@ -1,4 +1,4 @@
-# HMD · Will the Lee Health integration lift use of HeraCARE?
+# HeraMED (ASX:HMD) · Lee Health and HeraCARE adoption
 
 Canonical source: https://asxbiotech.com.au/company-research/hmd/
 

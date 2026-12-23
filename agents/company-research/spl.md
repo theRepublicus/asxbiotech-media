@@ -1,4 +1,4 @@
-# SPL · What can early DEP HER2-Lu imaging establish?
+# Starpharma Holdings (ASX:SPL) · DEP HER2-Lu imaging data
 
 Canonical source: https://asxbiotech.com.au/company-research/spl/
 

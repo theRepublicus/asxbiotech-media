@@ -1,4 +1,4 @@
-# Clarity Pharmaceuticals (ASX:CU6)
+# Clarity Pharmaceuticals (ASX:CU6) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/cu6/
 

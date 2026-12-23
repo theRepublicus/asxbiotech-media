@@ -1,4 +1,4 @@
-# Mayne Pharma (ASX:MYX)
+# Mayne Pharma (ASX:MYX) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/myx/
 

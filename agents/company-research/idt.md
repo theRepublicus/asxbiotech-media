@@ -1,4 +1,4 @@
-# IDT · Could contract manufacturing hit revenue guidance but miss earnings?
+# IDT Australia (ASX:IDT) · Manufacturing revenue and earnings
 
 Canonical source: https://asxbiotech.com.au/company-research/idt/
 

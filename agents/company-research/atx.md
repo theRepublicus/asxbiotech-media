@@ -1,4 +1,4 @@
-# ATX · How should investors read the next Narmafotinib combination update?
+# Amplia Therapeutics (ASX:ATX) · Narmafotinib combination trials
 
 Canonical source: https://asxbiotech.com.au/company-research/atx/
 

@@ -1,4 +1,4 @@
-# Healius (ASX:HLS)
+# Healius (ASX:HLS) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/hls/
 

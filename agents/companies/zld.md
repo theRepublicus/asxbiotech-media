@@ -1,4 +1,4 @@
-# Zelira Therapeutics (ASX:ZLD)
+# Zelira Therapeutics (ASX:ZLD) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/zld/
 

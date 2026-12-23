@@ -1,4 +1,4 @@
-# TALi Digital (ASX:TD1)
+# TALi Digital (ASX:TD1) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/td1/
 

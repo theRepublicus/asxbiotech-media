@@ -1,4 +1,4 @@
-# GSS · What does EasyScreen need to support a standalone business?
+# Genetic Signatures (ASX:GSS) · EasyScreen commercial viability
 
 Canonical source: https://asxbiotech.com.au/company-research/gss/
 

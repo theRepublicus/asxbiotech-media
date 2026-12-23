@@ -1,4 +1,4 @@
-# LITTLE GREEN PHARMA LTD (ASX:LGP)
+# Little Green Pharma (ASX:LGP) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/lgp/
 

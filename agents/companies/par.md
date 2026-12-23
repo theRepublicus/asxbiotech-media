@@ -1,4 +1,4 @@
-# PARADIGM BIOPHARMACEUTICALS LIMITED (ASX:PAR)
+# Paradigm Biopharmaceuticals (ASX:PAR) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/par/
 

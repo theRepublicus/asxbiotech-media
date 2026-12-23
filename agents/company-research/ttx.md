@@ -1,4 +1,4 @@
-# TTX · What would TegenEOS clearance mean for distribution?
+# Tetratherix (ASX:TTX) · TegenEOS clearance and distribution
 
 Canonical source: https://asxbiotech.com.au/company-research/ttx/
 

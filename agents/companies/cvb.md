@@ -1,4 +1,4 @@
-# CurveBeam AI (ASX:CVB)
+# CurveBeam AI (ASX:CVB) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/cvb/
 

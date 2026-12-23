@@ -1,4 +1,4 @@
-# PolyNovo (ASX:PNV)
+# PolyNovo (ASX:PNV) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/pnv/
 

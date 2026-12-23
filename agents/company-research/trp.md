@@ -1,4 +1,4 @@
-# TRP · Which US pathway applies to the next wound care update?
+# Tissue Repair (ASX:TRP) · US wound care regulatory pathway
 
 Canonical source: https://asxbiotech.com.au/company-research/trp/
 

@@ -1,4 +1,4 @@
-# SLD · How much liquidity does the Perceptive facility actually provide?
+# Saluda Medical (ASX:SLD) · Perceptive facility and liquidity
 
 Canonical source: https://asxbiotech.com.au/company-research/sld/
 

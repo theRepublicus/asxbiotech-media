@@ -1,4 +1,4 @@
-# EMV · Where will the emu scanner evidence apply?
+# EMVision Medical Devices (ASX:EMV) · Evidence for the emu brain scanner
 
 Canonical source: https://asxbiotech.com.au/company-research/emv/
 

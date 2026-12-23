@@ -1,4 +1,4 @@
-# PEAK PROCESSING LIMITED (ASX:PKP)
+# Peak Processing (ASX:PKP) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/pkp/
 

@@ -1,4 +1,4 @@
-# CU6 · Which imaging study will answer the next question?
+# Clarity Pharmaceuticals (ASX:CU6) · CLARIFY and AMPLIFY imaging studies
 
 Canonical source: https://asxbiotech.com.au/company-research/cu6/
 

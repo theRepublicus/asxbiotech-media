@@ -1,4 +1,4 @@
-# Cochlear (ASX:COH)
+# Cochlear (ASX:COH) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/coh/
 

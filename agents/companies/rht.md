@@ -1,4 +1,4 @@
-# Resonance Health (ASX:RHT)
+# Resonance Health (ASX:RHT) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/rht/
 

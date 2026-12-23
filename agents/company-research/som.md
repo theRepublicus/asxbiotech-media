@@ -1,4 +1,4 @@
-# SOM · Can Connected Care add revenue per oral appliance?
+# SomnoMed (ASX:SOM) · Connected Care and appliance revenue
 
 Canonical source: https://asxbiotech.com.au/company-research/som/
 

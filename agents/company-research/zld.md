@@ -1,4 +1,4 @@
-# ZLD · What does the director loan cover before the next HOPE 1 decision?
+# Zelira Therapeutics (ASX:ZLD) · Director loan and HOPE 1 funding
 
 Canonical source: https://asxbiotech.com.au/company-research/zld/
 

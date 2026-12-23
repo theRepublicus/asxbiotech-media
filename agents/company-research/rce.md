@@ -1,4 +1,4 @@
-# RCE · What does a monitoring committee review mean for R327G?
+# Recce Pharmaceuticals (ASX:RCE) · R327G trial monitoring
 
 Canonical source: https://asxbiotech.com.au/company-research/rce/
 

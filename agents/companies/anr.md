@@ -1,4 +1,4 @@
-# ANATARA LIFESCIENCES LTD (ASX:ANR)
+# Anatara Lifesciences (ASX:ANR) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/anr/
 

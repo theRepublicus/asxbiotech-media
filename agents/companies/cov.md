@@ -1,4 +1,4 @@
-# CLEO DIAGNOSTICS LTD (ASX:COV)
+# Cleo Diagnostics (ASX:COV) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/cov/
 

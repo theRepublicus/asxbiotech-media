@@ -1,4 +1,4 @@
-# Aroa Biosurgery (ASX:ARX)
+# Aroa Biosurgery (ASX:ARX) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/arx/
 

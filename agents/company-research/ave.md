@@ -1,4 +1,4 @@
-# AVE · Are new insomnia study sites bringing in patients?
+# Avecho Biotechnology (ASX:AVE) · Insomnia study recruitment
 
 Canonical source: https://asxbiotech.com.au/company-research/ave/
 

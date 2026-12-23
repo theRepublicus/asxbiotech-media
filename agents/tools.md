@@ -34,6 +34,10 @@ These are planned checks. Delays and reviews can leave older figures in place. C
 
 Test how long cash lasts through a clinical result, weigh patient evidence and assess pipeline concentration. Methodology pilot with 34 historical cash comparisons.
 
+### [ASX biotech data API →](https://asxbiotech.com.au/api/)
+
+Compare companies using eight downloadable JSON datasets with source links, observation dates and coverage limits.
+
 ### How to read trial updates
 
 Cambium Bio moved two targets to later quarters. Syntara stopped development of SNT-9465.

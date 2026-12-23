@@ -1,4 +1,4 @@
-# ANTEOTECH LTD (ASX:ADO)
+# AnteoTech (ASX:ADO) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/ado/
 
@@ -14,7 +14,7 @@ A$45.74m
 
 Volume
 
-3,166,207
+3,166,242
 
 52-week range
 

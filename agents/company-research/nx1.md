@@ -1,4 +1,4 @@
-# NX1 · What obligations remain after IRX-616a close-out?
+# Nexalis Therapeutics (ASX:NX1) · IRX-616a close-out obligations
 
 Canonical source: https://asxbiotech.com.au/company-research/nx1/
 

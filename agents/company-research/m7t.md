@@ -1,4 +1,4 @@
-# M7T · How quickly do Flamingo customers begin paying for modules?
+# Mach7 Technologies (ASX:M7T) · Flamingo modules and customer payments
 
 Canonical source: https://asxbiotech.com.au/company-research/m7t/
 

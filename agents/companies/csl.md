@@ -1,4 +1,4 @@
-# CSL Limited (ASX:CSL)
+# CSL Limited (ASX:CSL) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/csl/
 

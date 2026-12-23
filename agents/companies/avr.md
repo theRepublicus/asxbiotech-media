@@ -1,4 +1,4 @@
-# Anteris Technologies (ASX:AVR)
+# Anteris Technologies (ASX:AVR) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/avr/
 

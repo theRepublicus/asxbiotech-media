@@ -1,4 +1,4 @@
-# BlinkLab (ASX:BB1)
+# BlinkLab (ASX:BB1) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/bb1/
 

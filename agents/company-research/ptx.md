@@ -1,4 +1,4 @@
-# PTX · How far can available cash support PTX-100 follow-up?
+# Prescient Therapeutics (ASX:PTX) · PTX-100 trial funding
 
 Canonical source: https://asxbiotech.com.au/company-research/ptx/
 

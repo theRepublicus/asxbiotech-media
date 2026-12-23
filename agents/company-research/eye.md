@@ -1,4 +1,4 @@
-# EYE · How much of iTrack growth comes from outside China?
+# Nova Eye Medical (ASX:EYE) · iTrack sales outside China
 
 Canonical source: https://asxbiotech.com.au/company-research/eye/
 

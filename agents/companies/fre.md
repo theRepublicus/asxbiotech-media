@@ -1,4 +1,4 @@
-# Firebrick Pharma (ASX:FRE)
+# Firebrick Pharma (ASX:FRE) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/fre/
 

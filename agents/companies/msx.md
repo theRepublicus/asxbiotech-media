@@ -1,4 +1,4 @@
-# Miro Sciences (ASX:MSX)
+# Miro Sciences (ASX:MSX) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/msx/
 

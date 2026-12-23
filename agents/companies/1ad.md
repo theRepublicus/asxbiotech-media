@@ -1,4 +1,4 @@
-# ADALTA LIMITED (ASX:1AD)
+# AdAlta (ASX:1AD) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/1ad/
 

@@ -1,4 +1,4 @@
-# Neuren Pharmaceuticals (ASX:NEU) · How much of Neuren’s income is repeatable?
+# Neuren Pharmaceuticals (ASX:NEU) · DAYBUE royalties and trofinetide milestones
 
 Canonical source: https://asxbiotech.com.au/company-research/neu/
 

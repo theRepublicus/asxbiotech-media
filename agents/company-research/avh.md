@@ -1,4 +1,4 @@
-# AVH · How repeatable is RECELL cash generation?
+# AVITA Medical (ASX:AVH) · RECELL cash generation
 
 Canonical source: https://asxbiotech.com.au/company-research/avh/
 

@@ -1,4 +1,4 @@
-# RHT · How much of a large imaging contract can be booked this year?
+# Resonance Health (ASX:RHT) · Imaging contracts and revenue
 
 Canonical source: https://asxbiotech.com.au/company-research/rht/
 

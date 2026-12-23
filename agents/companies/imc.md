@@ -1,4 +1,4 @@
-# Immuron (ASX:IMC)
+# Immuron (ASX:IMC) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/imc/
 

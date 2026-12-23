@@ -1,4 +1,4 @@
-# Neuren Pharmaceuticals (ASX:NEU)
+# Neuren Pharmaceuticals (ASX:NEU) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/neu/
 

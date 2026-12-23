@@ -1,4 +1,4 @@
-# DXB · Which Dimerix trial is moving towards a readout?
+# Dimerix (ASX:DXB) · DMX-200 and DMX-652 trial milestones
 
 Canonical source: https://asxbiotech.com.au/company-research/dxb/
 

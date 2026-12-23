@@ -1,4 +1,4 @@
-# ALGORAE PHARMACEUTICALS LIMITED (ASX:1AI)
+# Algorae Pharmaceuticals (ASX:1AI) · Share price and announcements
 
 Canonical source: https://asxbiotech.com.au/companies/1ai/
 
