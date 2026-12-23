@@ -19769,7 +19769,7 @@ Canonical source: https://asxbiotech.com.au/companies/ecs/
 
 ASX · ECS / Life sciences
 
-A$0.0055 Last price · retrieved 23 Dec 2026
+A$0.0050 Last price · retrieved 23 Dec 2026
 
 Market cap
 
@@ -19777,7 +19777,7 @@ A$6.42m
 
 Volume
 
-15,071,819
+15,101,751
 
 52-week range
 
@@ -24522,7 +24522,7 @@ A$14.05m
 
 Volume
 
-1,623,154
+1,628,347
 
 52-week range
 
@@ -34802,7 +34802,7 @@ A$25.54m
 
 Volume
 
-111,748
+550,518
 
 52-week range
 
