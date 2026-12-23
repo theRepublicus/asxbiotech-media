@@ -4,8 +4,14 @@
   const one = s => document.querySelector(s)
   const all = s => Array.from(document.querySelectorAll(s))
   const market = one('[data-market]')?.dataset.market
-  let dimension = ''
-  const grade = d => d.scope === 'out' ? 'Outside model' : d.scope !== 'in' ? 'Scope pending'
+  let dimension = view === 'biotech-health/leaderboard' ? 'm' : ''
+  const grades = {
+    m:['Early or unclear','Human study','Late or regulatory','Commercial'],
+    p:['No profitable years','One profitable year','Two profitable years'],
+    b:['','One identified','Two or more']
+  }
+  const grade = d => grades[dimension] ? dimension.toUpperCase()+d[dimension]+' · '+grades[dimension][d[dimension]]
+    : d.scope === 'out' ? 'Outside model' : d.scope !== 'in' ? 'Scope pending'
     : dimension ? (d[dimension] < 0 ? 'Unrated' : dimension.toUpperCase()+d[dimension])
     : [d.e,d.f,d.r].some(v => Number(v) >= 0) ? 'At least one grade' : 'Awaiting evidence'
   const move = d => !Number.isFinite(Number(d.move)) || (market && market !== d.close)
@@ -31,7 +37,7 @@
     'capital-raises': [...disclosures,'Financing disclosures by type','disclosures',kind],
     'clinical-trial-results': [...disclosures,'Results by reporting year','disclosures',kind],
     'ma-tracker': ['.deal-list','details[data-region]','Reported deal outcomes','deals',d => d.status],
-    'biotech-health/leaderboard': ['.boardrow.head','#grades .boardrow','Health review coverage','companies',grade],
+    'biotech-health/leaderboard': ['.boardrow.head','#grades .boardrow','Grades by measure','companies',grade],
     'retail-sentiment': ['.rt-head','.rt-row[data-tagged]','Selected forum tags','posts',d => d.tags.split(',').filter(Boolean)]
   }
   if (!charts[view]) return
@@ -58,7 +64,7 @@
     const choices = document.createElement('div')
     choices.className = 'dv-modes'
     find('.dv-heading').after(choices)
-    for (const [key, label] of Object.entries({'':'Coverage', e:'Evidence', f:'Funding', r:'Resilience'})) {
+    for (const [key, label] of Object.entries({m:'Milestone', p:'Profit history', b:'Breadth', e:'Clinical evidence', f:'Funding', r:'Resilience'})) {
       const button = document.createElement('button')
       button.type = 'button'
       button.textContent = label

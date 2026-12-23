@@ -4,11 +4,31 @@ Canonical source: https://asxbiotech.com.au/biotech-health/
 
 [← Research](https://asxbiotech.com.au/tools/) · 22 December 2026 · [Download methodology (PDF)](https://asxbiotech.com.au/assets/biotech-health.pdf) · [34 issuers (CSV)](https://asxbiotech.com.au/assets/biotech-health.csv)
 
-Methodology pilot · v2.0
+Sector benchmark · 23 December 2026
 
 ## Biotech health framework
 
 [View the leaderboard and review results →](https://asxbiotech.com.au/biotech-health/leaderboard/)
+
+### Three grades for every company
+
+Compare companies at a similar development stage. The December screen uses a frozen set of annual results and product records for all 118 issuers. Each company on the leaderboard links to its evidence.
+
+M · Milestone What stage has the company reached?
+
+P · Profit history How often did it report a profit?
+
+B · Breadth How many distinct lines could we identify?
+
+M0–M3. M0 covers early work and unconfirmed milestones. M1 requires reported human study activity, including diagnostic samples. M2 covers an initiated Phase 3 or combined Phase 2/3 study, a filed marketing application or regulatory clearance. M3 covers commercial deployment, supply contracts, services or sales including partner launches. A proposed trial alone does not qualify. Historical milestones remain visible after a study stops. A commercial launch does not establish profitability.
+
+P0–P2. Count positive reported net results in the last two full years in our records. Exclude interim periods and count break-even as zero positive years for that period. The source currency stays unchanged. Check the date and business model before comparing. One-off income can change this grade and an annual loss does not measure cash runway.
+
+B1–B2. One documented family or two or more distinct products, candidates or business lines. Exclude repeat indications, country launches, upgrades and shelved alternatives. A second line can share technology or funding. B1 can reflect incomplete coverage.
+
+The grades are separate. For example, a marketed imaging service and a Phase 1 drug developer face different risks. Adding their codes would favour mature businesses regardless of patient outcomes. Two AI reviewers screened company records and revisited ambiguous cases with supporting filings. No independent clinical endorsement or predictive validation is claimed.
+
+### Specialist review for drug developers
 
 This pilot tests a method. We have yet to validate company ratings or predictive accuracy. For an ASX-listed drug developer, the first question is whether its cash can carry it through a result that matters. The second is what patients have actually experienced. The third is what could survive if the lead asset failed.
 

@@ -43,3 +43,16 @@
 #leaders .reason a{display:inline-block;padding:3px}
 #leaders .issuer{font-weight:600}
 @media(max-width:400px){#leaders h1{font-size:28px}#leaders .controls label{flex-basis:100%}}
+#leaders .issuer a{display:flex;align-items:center;gap:8px}
+#leaders .issuer img{object-fit:contain;border-radius:4px}
+#leaders .boardrow details{margin:0;padding:6px 10px;background:var(--soft,#f3f6fb);max-width:none;overflow-wrap:anywhere}
+#leaders .boardrow summary{color:var(--acc);font-weight:550}
+#leaders .reason a{white-space:normal}
+#leaders .special{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:12px 0}
+#leaders .special span{display:block}
+#leaders .tier0 b{color:#596980}
+#leaders .tier1 b{color:#805309}
+#leaders .tier2 b{color:#124fc1}
+#leaders .tier3 b{color:#006749}
+#leaders .boardrow.compact-record details.reason{display:block}
+#leaders .boardrow.compact-record .issuer{font-size:14px}
