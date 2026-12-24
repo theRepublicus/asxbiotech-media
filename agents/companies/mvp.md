@@ -6,19 +6,19 @@ Canonical source: https://asxbiotech.com.au/companies/mvp/
 
 ASX · MVP / Emergency pain relief
 
-A$0.705 +69.88% Close · 23 Dec 2026
+A$0.700 -0.71% Close · 24 Dec 2026
 
 Market cap
 
-A$79.40m
+A$78.90m
 
 Volume
 
-1,552,096
+1,111,912
 
 Day range
 
-$0.415 – $0.720
+$0.697 – $0.705
 
 52-week range
 
@@ -38,11 +38,11 @@ Makes Penthrox, an inhaled non-opioid painkiller for emergencies, and asthma spa
 
 Previous close
 
-A$0.415
+A$0.705
 
 Open
 
-A$0.415
+A$0.705
 
 Shares on issue
 

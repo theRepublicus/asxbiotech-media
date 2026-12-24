@@ -6,19 +6,19 @@ Canonical source: https://asxbiotech.com.au/companies/rac/
 
 ASX · RAC / Oncology
 
-A$1.64 +7.54% Close · 23 Dec 2026
+A$1.69 +3.05% Close · 24 Dec 2026
 
 Market cap
 
-A$321.30m
+A$331.10m
 
 Volume
 
-148,331
+54,765
 
 Day range
 
-$1.53 – $1.69
+$1.62 – $1.70
 
 52-week range
 
@@ -38,11 +38,11 @@ Formerly Race Oncology · Developing RC220, a reworked leukaemia drug said to sw
 
 Previous close
 
-A$1.52
+A$1.64
 
 Open
 
-A$1.53
+A$1.65
 
 Shares on issue
 

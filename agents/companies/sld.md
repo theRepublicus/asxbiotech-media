@@ -6,19 +6,19 @@ Canonical source: https://asxbiotech.com.au/companies/sld/
 
 ASX · SLD / Neuromodulation
 
-A$0.200 +5.26% Close · 23 Dec 2026
+A$0.210 +5.00% Close · 24 Dec 2026
 
 Market cap
 
-A$50.80m
+A$53.40m
 
 Volume
 
-61,301
+917,724
 
 Day range
 
-$0.195 – $0.200
+$0.180 – $0.210
 
 52-week range
 
@@ -38,11 +38,11 @@ Sells Evoke, a self-adjusting spinal cord stimulator implant for chronic back an
 
 Previous close
 
-A$0.190
+A$0.200
 
 Open
 
-A$0.195
+A$0.210
 
 Shares on issue
 

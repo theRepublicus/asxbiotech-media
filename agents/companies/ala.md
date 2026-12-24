@@ -6,15 +6,15 @@ Canonical source: https://asxbiotech.com.au/companies/ala/
 
 ASX · ALA / Cell therapy
 
-A$0.053 +1.92% Close · 23 Dec 2026
+A$0.051 -3.77% Close · 24 Dec 2026
 
 Market cap
 
-A$64.10m
+A$61.70m
 
 Volume
 
-238,430
+51,301
 
 Day range
 
@@ -38,7 +38,7 @@ Developing off-the-shelf donor-cell therapy for lymphoma and leukaemia, now dosi
 
 Previous close
 
-A$0.052
+A$0.053
 
 Open
 
@@ -52,13 +52,15 @@ Shares on issue
 
 [All filings](https://www.asx.com.au/markets/company/ala)
 
+24 Dec 2026 [Changes to Board Composition](https://announcements.asx.com.au/asxpdf/20261224/pdf/07876qc66m4w7z.pdf)
+
 21 Dec 2026 [Armoured ALA-105 Reduces Pancreatic Tumours in Mice](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782bwc55wy2l9.pdf)
 
 4 Nov 2026 [Arovella Appoints CEO](https://announcements.asx.com.au/asxpdf/20261104/pdf/0766rkn41ykq22.pdf)
 
-27 Oct 2026 [First Patient Dosed with ALA-101](https://announcements.asx.com.au/asxpdf/20261027/pdf/075tfx1xb20hvn.pdf)
-
 Earlier announcements (9)
+
+27 Oct 2026 [First Patient Dosed with ALA-101](https://announcements.asx.com.au/asxpdf/20261027/pdf/075tfx1xb20hvn.pdf)
 
 23 Oct 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261023/pdf/075nyk65qdk1dd.pdf)
 
@@ -75,8 +77,6 @@ Earlier announcements (9)
 27 Jul 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260727/pdf/0722w6x33lgk8k.pdf)
 
 7 May 2026 [Arovella Appoints Acting CEO](https://announcements.asx.com.au/asxpdf/20260507/pdf/06zbf7dtvbxttw.pdf)
-
-4 May 2026 [Board Refresh and CEO Resignation](https://announcements.asx.com.au/asxpdf/20260504/pdf/06z6dj7cbtnf57.pdf)
 
 ### Upcoming catalysts
 

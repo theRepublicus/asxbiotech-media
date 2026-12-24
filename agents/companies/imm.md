@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/imm/
 
 ASX · IMM / Oncology
 
-A$0.020 +0.00% Close · 23 Dec 2026
+A$0.020 +0.00% Close · 24 Dec 2026
 
 Market cap
 
@@ -14,7 +14,7 @@ A$29.50m
 
 Volume
 
-929,567
+771,500
 
 Day range
 
@@ -42,7 +42,7 @@ A$0.020
 
 Open
 
-A$0.019
+A$0.020
 
 Shares on issue
 

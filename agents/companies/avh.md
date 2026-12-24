@@ -6,23 +6,23 @@ Canonical source: https://asxbiotech.com.au/companies/avh/
 
 ASX · AVH / Wound care
 
-A$5.83 +0.17% Close · 23 Dec 2026
+A$5.89 +1.03% Close · 24 Dec 2026
 
 Market cap
 
-A$935.40m
+A$945.00m
 
 Volume
 
-154,583
+109,166
 
 Day range
 
-$5.80 – $5.85
+$5.85 – $5.91
 
 52-week range
 
-$1.00 – $5.85
+$1.00 – $5.91
 
 [Filings](https://asxbiotech.com.au/companies/avh/#announcements) [Catalysts](https://asxbiotech.com.au/companies/avh/#catalysts) [Financials](https://asxbiotech.com.au/companies/avh/#financials) [Dilution](https://asxbiotech.com.au/companies/avh/#ownership) [Company](https://asxbiotech.com.au/companies/avh/#company)
 
@@ -38,11 +38,11 @@ Sells RECELL spray-on skin and two wound matrices to US burn centres; US-domicil
 
 Previous close
 
-A$5.82
+A$5.83
 
 Open
 
-A$5.82
+A$5.86
 
 Shares on issue
 

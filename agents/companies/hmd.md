@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/hmd/
 
 ASX · HMD / Women's health
 
-A$0.033 +0.00% Close · 23 Dec 2026
+A$0.033 +0.00% Close · 24 Dec 2026
 
 Market cap
 

@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/cyc/
 
 ASX · CYC / Lung imaging
 
-A$0.390 +0.00% Close · 23 Dec 2026
+A$0.390 +0.00% Close · 24 Dec 2026
 
 Market cap
 

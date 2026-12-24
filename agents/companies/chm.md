@@ -160,6 +160,11 @@ Management guidance history
 
 Statements reflect their publication dates. Automated matches may include context beyond management guidance.
 
+24 Dec 2026
+The Board’s priorities remain to complete the remaining creditor settlements, finalise the audited FY2026 financial statements and pursue a recapitalisation.
+
+[AI-reviewed ASX guidance](https://announcements.asx.com.au/asxpdf/20261224/pdf/0787b2pg67bxp3.pdf)
+
 29 Oct 2026
 Following a safety review, Chimeric said remaining patients would be followed under the protocol.
 

@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/afp/
 
 ASX · AFP / Specialty pharma
 
-A$4.92 +0.20% Close · 23 Dec 2026
+A$4.92 +0.00% Close · 24 Dec 2026
 
 Market cap
 
@@ -14,11 +14,11 @@ A$516.00m
 
 Volume
 
-411
+0
 
 Day range
 
-$4.91 – $4.92
+$4.92 – $4.92
 
 52-week range
 
@@ -38,11 +38,11 @@ Sells medicines in Australia and New Zealand and licenses its own painkiller and
 
 Previous close
 
-A$4.91
+A$4.92
 
 Open
 
-A$4.91
+A$4.92
 
 Shares on issue
 

@@ -6,19 +6,19 @@ Canonical source: https://asxbiotech.com.au/companies/nan/
 
 ASX · NAN / Infection prevention
 
-A$3.16 -0.32% Close · 23 Dec 2026
+A$3.12 -1.27% Close · 24 Dec 2026
 
 Market cap
 
-A$946.20m
+A$934.30m
 
 Volume
 
-388,599
+73,719
 
 Day range
 
-$3.10 – $3.18
+$3.12 – $3.17
 
 52-week range
 
@@ -38,7 +38,7 @@ Sells trophon ultrasound-probe disinfectors to hospitals, mainly in North Americ
 
 Previous close
 
-A$3.17
+A$3.16
 
 Open
 

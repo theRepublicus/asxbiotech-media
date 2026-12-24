@@ -6,19 +6,19 @@ Canonical source: https://asxbiotech.com.au/companies/spl/
 
 ASX · SPL / Oncology
 
-A$0.470 +1.08% Close · 23 Dec 2026
+A$0.460 -2.13% Close · 24 Dec 2026
 
 Market cap
 
-A$227.00m
+A$222.10m
 
 Volume
 
-71,850
+32,513
 
 Day range
 
-$0.465 – $0.470
+$0.455 – $0.465
 
 52-week range
 
@@ -38,7 +38,7 @@ Develops dendrimer-based cancer medicines, led by a radiation therapy not yet do
 
 Previous close
 
-A$0.465
+A$0.470
 
 Open
 

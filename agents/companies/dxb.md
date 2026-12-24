@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/dxb/
 
 ASX · DXB / Kidney disease
 
-A$0.185 +0.00% Close · 23 Dec 2026
+A$0.185 +0.00% Close · 24 Dec 2026
 
 Market cap
 
@@ -14,11 +14,11 @@ A$111.10m
 
 Volume
 
-270,841
+47,441
 
 Day range
 
-$0.180 – $0.187
+$0.185 – $0.187
 
 52-week range
 

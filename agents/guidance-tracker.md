@@ -6,6 +6,18 @@ Canonical source: https://asxbiotech.com.au/guidance-tracker/
 
 Automated selections may miss context. Check the original wording and later updates.
 
+[CHM](https://asxbiotech.com.au/companies/chm/)
+
+### [The Board’s priorities remain to complete the remaining creditor settlements, finalise the audited FY2026 financial statements and pursue a recapitalisation.](https://announcements.asx.com.au/asxpdf/20261224/pdf/0787b2pg67bxp3.pdf)
+
+24 Dec 2026 · AI-reviewed ASX guidance
+
+[EBR](https://asxbiotech.com.au/companies/ebr/)
+
+### [EBR reported an FDA request for more information on its Santa Clara facility and now anticipates possible approval in Q1 2027, subject to review.](https://announcements.asx.com.au/asxpdf/20261224/pdf/07873bm9kq0z1w.pdf)
+
+24 Dec 2026 · Automated filing match
+
 [CAN](https://asxbiotech.com.au/companies/can/)
 
 ### [The funds raised will provide working capital to assist the Company in achieving its target of becoming EBITDA positive.](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782h573vx3n5c.pdf)
@@ -1623,12 +1635,6 @@ Automated selections may miss context. Check the original wording and later upda
 [DXB](https://asxbiotech.com.au/companies/dxb/)
 
 ### [A blinded statistical review confirmed the ACTION3 Phase 3 study of DMX-200 in FSGS remains over 90% powered for its proteinuria endpoint, with the last adult patient expected to finish dosing in March 2028.](https://announcements.asx.com.au/asxpdf/20260730/pdf/0726lpmgwvw12x.pdf)
-
-30 Jul 2026 · Automated filing match
-
-[EBR](https://asxbiotech.com.au/companies/ebr/)
-
-### [EBR expects Q2 2026 revenue of US$2.50 million to US$2.60 million, based on preliminary unaudited results.](https://announcements.asx.com.au/asxpdf/20260730/pdf/0726vlmccs4k20.pdf)
 
 30 Jul 2026 · Automated filing match
 

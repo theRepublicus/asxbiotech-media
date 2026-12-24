@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/cmp/
 
 ASX · CMP / Sleep and neurology
 
-A$0.215 +10.26% Close · 23 Dec 2026
+A$0.215 +0.00% Close · 24 Dec 2026
 
 Market cap
 
@@ -14,11 +14,11 @@ A$42.90m
 
 Volume
 
-51,000
+0
 
 Day range
 
-$0.195 – $0.215
+$0.215 – $0.215
 
 52-week range
 
@@ -38,11 +38,11 @@ Makes sleep, EEG, brain imaging and brain blood-flow diagnostic systems sold in 
 
 Previous close
 
-A$0.195
+A$0.215
 
 Open
 
-A$0.200
+A$0.215
 
 Shares on issue
 

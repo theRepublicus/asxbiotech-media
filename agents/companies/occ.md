@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/occ/
 
 ASX · OCC / Tissue repair
 
-A$0.700 -2.78% Close · 23 Dec 2026
+A$0.700 +0.00% Close · 24 Dec 2026
 
 Market cap
 
@@ -14,11 +14,11 @@ A$191.00m
 
 Volume
 
-120,446
+68,549
 
 Day range
 
-$0.680 – $0.720
+$0.680 – $0.715
 
 52-week range
 
@@ -38,11 +38,11 @@ Makes and sells Remplir collagen nerve wraps to surgeons, mainly in Australia an
 
 Previous close
 
-A$0.720
+A$0.700
 
 Open
 
-A$0.720
+A$0.685
 
 Shares on issue
 

@@ -6,6 +6,36 @@ Canonical source: https://asxbiotech.com.au/filings/
 
 Up to 12 recent disclosures per company from the coverage feed. To see how a company’s targets have changed, [compare dated management guidance](https://asxbiotech.com.au/guidance-tracker/) and check the original announcements.
 
+[ALA](https://asxbiotech.com.au/companies/ala/)
+
+### [Changes to Board Composition](https://announcements.asx.com.au/asxpdf/20261224/pdf/07876qc66m4w7z.pdf)
+
+24 Dec 2026 · Board and management
+
+[EBR](https://asxbiotech.com.au/companies/ebr/)
+
+### [Update on FDA Approval for New Manufacturing Facility](https://announcements.asx.com.au/asxpdf/20261224/pdf/07873bm9kq0z1w.pdf)
+
+24 Dec 2026 · Regulatory
+
+[EIQ](https://asxbiotech.com.au/companies/eiq/)
+
+### [Proposed Acquisition of HeartLab - Investor Presentation](https://announcements.asx.com.au/asxpdf/20261224/pdf/0786wzkm4w4sk4.pdf)
+
+24 Dec 2026 · Deal
+
+[EIQ](https://asxbiotech.com.au/companies/eiq/)
+
+### [HeartLab Acquisition to Accelerate Echo IQs Global Expansion](https://announcements.asx.com.au/asxpdf/20261224/pdf/0786wmw7gsq932.pdf)
+
+24 Dec 2026 · Deal
+
+[NOX](https://asxbiotech.com.au/companies/nox/)
+
+### [Security Class Reinstatement to Quotation](https://announcements.asx.com.au/asxpdf/20261224/pdf/07871xgvwjwb06.pdf)
+
+24 Dec 2026 · Other
+
 [EBR](https://asxbiotech.com.au/companies/ebr/)
 
 ### [FDA Approves WiSE System Labelling Update](https://announcements.asx.com.au/asxpdf/20261223/pdf/0785q8p8h1zv2w.pdf)
@@ -1338,12 +1368,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 4 Nov 2026 · Clinical
 
-[OSS](https://asxbiotech.com.au/companies/oss/)
-
-### [Ocean Sciences secures commitments for $700,000 Placement](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03161914)
-
-4 Nov 2026 · Other
-
 [RAD](https://asxbiotech.com.au/companies/rad/)
 
 ### [RAD Alignment with US FDA for Development of RAD101](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03161787)
@@ -1421,12 +1445,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 ### [Strongest U.S. Remplir Sales Month Since Launch](https://announcements.asx.com.au/asxpdf/20261102/pdf/0763vcp2zyh7z8.pdf)
 
 2 Nov 2026 · Guidance
-
-[OSS](https://asxbiotech.com.au/companies/oss/)
-
-### [Trading Halt](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03160982)
-
-2 Nov 2026 · Other
 
 [PIQ](https://asxbiotech.com.au/companies/piq/)
 
@@ -1550,7 +1568,7 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 [NX1](https://asxbiotech.com.au/companies/nx1/)
 
-### [Sep26 Quarterly Activities Report](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760l94jlh0p8z.pdf)
+### [Sep26 Quarterly Activities Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03159838)
 
 30 Oct 2026 · Other
 
@@ -1563,12 +1581,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 [OSL](https://asxbiotech.com.au/companies/osl/)
 
 ### [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760p4yct1xt44.pdf)
-
-30 Oct 2026 · Other
-
-[OSS](https://asxbiotech.com.au/companies/oss/)
-
-### [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261030/pdf/076236lmvgmcf0.pdf)
 
 30 Oct 2026 · Other
 
@@ -1827,12 +1839,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 [NXN](https://asxbiotech.com.au/companies/nxn/)
 
 ### [Quarterly Report - Q1 FY27](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03158124)
-
-28 Oct 2026 · Other
-
-[OSS](https://asxbiotech.com.au/companies/oss/)
-
-### [R&D PROGRAM TO TARGET RETIRED DATA CENTRE RECYCLING](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03158327)
 
 28 Oct 2026 · Other
 
@@ -2202,12 +2208,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 21 Oct 2026 · Other
 
-[OSS](https://asxbiotech.com.au/companies/oss/)
-
-### [First commercial sale of Spinosum seaweed to China](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03155079)
-
-21 Oct 2026 · Other
-
 [PIQ](https://asxbiotech.com.au/companies/piq/)
 
 ### [Proteomics International receives $2.0m in R&D tax incentive](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03155075)
@@ -2237,12 +2237,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 ### [EBR Submits TGA ARTG Application for WiSE System](https://announcements.asx.com.au/asxpdf/20261020/pdf/075jd4gcpn73kw.pdf)
 
 20 Oct 2026 · Regulatory
-
-[OSS](https://asxbiotech.com.au/companies/oss/)
-
-### [Non-Binding MOU with Australia-Indonesia Centre](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03154501)
-
-20 Oct 2026 · Other
 
 [PER](https://asxbiotech.com.au/companies/per/)
 
@@ -3300,12 +3294,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 7 Sep 2026 · Trading halt
 
-[EIQ](https://asxbiotech.com.au/companies/eiq/)
-
-### [Pause in Trading](https://announcements.asx.com.au/asxpdf/20260907/pdf/073t0x0xr6196g.pdf)
-
-7 Sep 2026 · Trading halt
-
 [NUZ](https://asxbiotech.com.au/companies/nuz/)
 
 ### [Neurizon Appoints Chief Executive Officer](https://announcements.asx.com.au/asxpdf/20260907/pdf/073sr6kt3p5qby.pdf)
@@ -3413,12 +3401,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 ### [EUR526,500 Nordic Agreement Expands Felix European Footprint](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03134067)
 
 1 Sep 2026 · Other
-
-[NOX](https://asxbiotech.com.au/companies/nox/)
-
-### [Novel oligonucleotides data presented at Options Conference](https://announcements.asx.com.au/asxpdf/20260901/pdf/073krvzsk4ncgv.pdf)
-
-1 Sep 2026 · Clinical
 
 [NX1](https://asxbiotech.com.au/companies/nx1/)
 
@@ -3699,12 +3681,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 [ECS](https://asxbiotech.com.au/companies/ecs/)
 
 ### [Appendix 4E & Annual Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03131917)
-
-28 Aug 2026 · Other
-
-[EIQ](https://asxbiotech.com.au/companies/eiq/)
-
-### [Preliminary Final Report](https://announcements.asx.com.au/asxpdf/20260828/pdf/073dpq7hl0ry3j.pdf)
 
 28 Aug 2026 · Other
 
@@ -4916,7 +4892,7 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 [NX1](https://asxbiotech.com.au/companies/nx1/)
 
-### [Jun26 Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260731/pdf/072901nvfg1vpy.pdf)
+### [Jun26 Appendix 4C Cash Flow Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03120659)
 
 31 Jul 2026 · Other
 
@@ -5982,12 +5958,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 11 Jun 2026 · Other
 
-[EBR](https://asxbiotech.com.au/companies/ebr/)
-
-### [Retail Entitlement Offer Opens](https://announcements.asx.com.au/asxpdf/20260611/pdf/070jbgwzsl28d6.pdf)
-
-11 Jun 2026 · Capital raising
-
 [AGN](https://asxbiotech.com.au/companies/agn/)
 
 ### [WHO Confirms Xaranetide as INN for ARG-007](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03102467)
@@ -6096,12 +6066,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 28 May 2026 · Other
 
-[NX1](https://asxbiotech.com.au/companies/nx1/)
-
-### [Binding Letter of Intent to replace existing $53m facility](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03098470)
-
-28 May 2026 · Other
-
 [OSS](https://asxbiotech.com.au/companies/oss/)
 
 ### [Strong seaweed trading results A$3.33M over first 12 months](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03098468)
@@ -6153,12 +6117,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 [FPH](https://asxbiotech.com.au/companies/fph/)
 
 ### [Preliminary Final Report](https://announcements.asx.com.au/asxpdf/20260526/pdf/06zymdlgjkwk32.pdf)
-
-26 May 2026 · Other
-
-[NX1](https://asxbiotech.com.au/companies/nx1/)
-
-### [Suspension from Quotation](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03097579)
 
 26 May 2026 · Other
 
@@ -6438,6 +6396,12 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 7 May 2026 · Other
 
+[OSS](https://asxbiotech.com.au/companies/oss/)
+
+### [Testing Agreement Executed for Project Giddy-Up](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03091535)
+
+7 May 2026 · Other
+
 [PYC](https://asxbiotech.com.au/companies/pyc/)
 
 ### [PKD - Initiation of Multiple Dose Clinical Trial](https://announcements.asx.com.au/asxpdf/20260507/pdf/06zbl2gx1fp0dt.pdf)
@@ -6462,6 +6426,12 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 6 May 2026 · Other
 
+[OSS](https://asxbiotech.com.au/companies/oss/)
+
+### [Binding MoU to Progress Development of Makassar Coastal Site](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03090973)
+
+6 May 2026 · Other
+
 [CAN](https://asxbiotech.com.au/companies/can/)
 
 ### [Cann announces leadership transition](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03090440)
@@ -6473,12 +6443,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 ### [EYE lifts Sales Guidance](https://announcements.asx.com.au/asxpdf/20260505/pdf/06z7vcdx6n1jf4.pdf)
 
 5 May 2026 · Guidance
-
-[ALA](https://asxbiotech.com.au/companies/ala/)
-
-### [Board Refresh and CEO Resignation](https://announcements.asx.com.au/asxpdf/20260504/pdf/06z6dj7cbtnf57.pdf)
-
-4 May 2026 · Board and management
 
 [NXN](https://asxbiotech.com.au/companies/nxn/)
 
@@ -6593,6 +6557,12 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 ### [First Sales of Remplir Achieved in US$75m Canadian Market](https://announcements.asx.com.au/asxpdf/20260430/pdf/06z1h8mtt0ql5z.pdf)
 
 30 Apr 2026 · Guidance
+
+[OSS](https://asxbiotech.com.au/companies/oss/)
+
+### [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260430/pdf/06z2kq52jdrpll.pdf)
+
+30 Apr 2026 · Other
 
 [PER](https://asxbiotech.com.au/companies/per/)
 
@@ -6720,6 +6690,12 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 28 Apr 2026 · Clinical
 
+[OSS](https://asxbiotech.com.au/companies/oss/)
+
+### [Trading Results Rebound as Seasonal Conditions Improve](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03086889)
+
+28 Apr 2026 · Other
+
 [PYC](https://asxbiotech.com.au/companies/pyc/)
 
 ### [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260428/pdf/06yxn87l39kknx.pdf)
@@ -6786,6 +6762,12 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 23 Apr 2026 · Other
 
+[OSS](https://asxbiotech.com.au/companies/oss/)
+
+### [Development of Seaweed-based anti-aging supplement](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03085572)
+
+23 Apr 2026 · Other
+
 [TTX](https://asxbiotech.com.au/companies/ttx/)
 
 ### [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260423/pdf/06ys7ffgb967tk.pdf)
@@ -6797,6 +6779,12 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 ### [Trading update and reduction to FY26 earnings guidance](https://announcements.asx.com.au/asxpdf/20260422/pdf/06yqjm0ttfryc1.pdf)
 
 22 Apr 2026 · Guidance
+
+[OSS](https://asxbiotech.com.au/companies/oss/)
+
+### [BPH Global Secures Coastal Site for Seaweed Cultivation](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03085101)
+
+22 Apr 2026 · Other
 
 [ACL](https://asxbiotech.com.au/companies/acl/)
 
@@ -7601,6 +7589,18 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 ### [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260129/pdf/06vpbw924vhl8n.pdf)
 
 29 Jan 2026 · Results
+
+[NX1](https://asxbiotech.com.au/companies/nx1/)
+
+### [Dec25 Quarterly Activities Report](https://announcements.asx.com.au/asxpdf/20260129/pdf/06vq3s4w60hkrj.pdf)
+
+29 Jan 2026 · Other
+
+[NX1](https://asxbiotech.com.au/companies/nx1/)
+
+### [Dec25 Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260129/pdf/06vq3l651jwmyq.pdf)
+
+29 Jan 2026 · Other
 
 [ZLD](https://asxbiotech.com.au/companies/zld/)
 

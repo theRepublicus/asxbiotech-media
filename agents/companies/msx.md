@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/msx/
 
 ASX · MSX / Cell therapy
 
-A$0.041 +0.00% Close · 23 Dec 2026
+A$0.041 +0.00% Close · 24 Dec 2026
 
 Market cap
 
@@ -14,7 +14,7 @@ A$20.00m
 
 Volume
 
-65,019
+0
 
 Day range
 

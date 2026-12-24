@@ -6,19 +6,19 @@ Canonical source: https://asxbiotech.com.au/companies/rmd/
 
 ASX · RMD / Sleep and respiratory
 
-A$37.04 -0.70% Close · 23 Dec 2026
+A$37.15 +0.30% Close · 24 Dec 2026
 
 Market cap
 
-A$51,864.40m
+A$52,018.40m
 
 Volume
 
-1,433,026
+671,297
 
 Day range
 
-$36.56 – $37.04
+$37.02 – $37.30
 
 52-week range
 
@@ -38,11 +38,11 @@ Sells CPAP machines, masks and cloud software for sleep apnoea and breathing car
 
 Previous close
 
-A$37.30
+A$37.04
 
 Open
 
-A$36.80
+A$37.08
 
 Shares on issue
 

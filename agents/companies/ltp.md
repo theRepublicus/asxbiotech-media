@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/ltp/
 
 ASX · LTP / Men's health
 
-A$0.315 +0.00% Close · 23 Dec 2026
+A$0.315 +0.00% Close · 24 Dec 2026
 
 Market cap
 
@@ -14,11 +14,11 @@ A$58.20m
 
 Volume
 
-21,515
+25,000
 
 Day range
 
-$0.315 – $0.320
+$0.315 – $0.315
 
 52-week range
 
@@ -42,7 +42,7 @@ A$0.315
 
 Open
 
-A$0.320
+A$0.315
 
 Shares on issue
 

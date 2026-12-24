@@ -6,19 +6,19 @@ Canonical source: https://asxbiotech.com.au/companies/alc/
 
 ASX · ALC / Health IT
 
-A$1.19 +2.16% Close · 23 Dec 2026
+A$1.20 +0.84% Close · 24 Dec 2026
 
 Market cap
 
-A$159.00m
+A$160.40m
 
 Volume
 
-27,005
+5,806
 
 Day range
 
-$1.17 – $1.19
+$1.17 – $1.20
 
 52-week range
 
@@ -38,11 +38,11 @@ Sells Miya hospital software for patient records, alerts and patient flow to NHS
 
 Previous close
 
-A$1.16
+A$1.19
 
 Open
 
-A$1.17
+A$1.19
 
 Shares on issue
 

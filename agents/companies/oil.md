@@ -6,19 +6,19 @@ Canonical source: https://asxbiotech.com.au/companies/oil/
 
 ASX · OIL / Surgical imaging
 
-A$0.120 +4.35% Close · 23 Dec 2026
+A$0.110 -8.33% Close · 24 Dec 2026
 
 Market cap
 
-A$125.50m
+A$115.00m
 
 Volume
 
-16,354
+52,133
 
 Day range
 
-$0.110 – $0.120
+$0.105 – $0.120
 
 52-week range
 
@@ -38,7 +38,7 @@ Makes cellular-level imaging probes for surgery, pathology and veterinary use; t
 
 Previous close
 
-A$0.115
+A$0.120
 
 Open
 

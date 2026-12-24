@@ -6,19 +6,19 @@ Canonical source: https://asxbiotech.com.au/companies/atx/
 
 ASX · ATX / Oncology
 
-A$0.085 +0.00% Close · 23 Dec 2026
+A$0.086 +1.18% Close · 24 Dec 2026
 
 Market cap
 
-A$43.70m
+A$44.20m
 
 Volume
 
-234,248
+156,748
 
 Day range
 
-$0.084 – $0.085
+$0.084 – $0.086
 
 52-week range
 
@@ -42,7 +42,7 @@ A$0.085
 
 Open
 
-A$0.085
+A$0.084
 
 Shares on issue
 

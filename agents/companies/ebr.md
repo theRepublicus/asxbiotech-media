@@ -6,19 +6,19 @@ Canonical source: https://asxbiotech.com.au/companies/ebr/
 
 ASX · EBR / Cardiology
 
-A$0.195 +11.43% Close · 23 Dec 2026
+A$0.205 +5.13% Close · 24 Dec 2026
 
 Market cap
 
-A$164.90m
+A$173.30m
 
 Volume
 
-2,263,669
+1,368,877
 
 Day range
 
-$0.170 – $0.195
+$0.185 – $0.205
 
 52-week range
 
@@ -38,11 +38,11 @@ Sells WiSE, a leadless heart pacing implant, to US hospitals for heart failure p
 
 Previous close
 
-A$0.175
+A$0.195
 
 Open
 
-A$0.170
+A$0.185
 
 Shares on issue
 
@@ -52,13 +52,15 @@ Shares on issue
 
 [All filings](https://www.asx.com.au/markets/company/ebr)
 
+24 Dec 2026 [Update on FDA Approval for New Manufacturing Facility](https://announcements.asx.com.au/asxpdf/20261224/pdf/07873bm9kq0z1w.pdf)
+
 23 Dec 2026 [FDA Approves WiSE System Labelling Update](https://announcements.asx.com.au/asxpdf/20261223/pdf/0785q8p8h1zv2w.pdf)
 
 20 Nov 2026 [CMS Proposes National Medicare Coverage for WiSE System](https://announcements.asx.com.au/asxpdf/20261120/pdf/076v1395v8w590.pdf)
 
-10 Nov 2026 [Q3 2026 Quarterly Activity Report and Form 10-Q Submission](https://announcements.asx.com.au/asxpdf/20261110/pdf/076f28g39wtmhs.pdf)
-
 Earlier announcements (9)
+
+10 Nov 2026 [Q3 2026 Quarterly Activity Report and Form 10-Q Submission](https://announcements.asx.com.au/asxpdf/20261110/pdf/076f28g39wtmhs.pdf)
 
 20 Oct 2026 [EBR Submits TGA ARTG Application for WiSE System](https://announcements.asx.com.au/asxpdf/20261020/pdf/075jd4gcpn73kw.pdf)
 
@@ -75,8 +77,6 @@ Earlier announcements (9)
 30 Jul 2026 [Q2 2026 Progress in WiSE Commercial Rollout](https://announcements.asx.com.au/asxpdf/20260730/pdf/0726vlmccs4k20.pdf)
 
 24 Jul 2026 [Launch of WiSE Coupler Accessory for U.S. Commercial Use](https://announcements.asx.com.au/asxpdf/20260724/pdf/0720lc6wbjt3t0.pdf)
-
-11 Jun 2026 [Retail Entitlement Offer Opens](https://announcements.asx.com.au/asxpdf/20260611/pdf/070jbgwzsl28d6.pdf)
 
 ### Upcoming catalysts
 
@@ -285,6 +285,11 @@ Management guidance history
 
 Statements reflect their publication dates. Automated matches may include context beyond management guidance.
 
+24 Dec 2026
+EBR reported an FDA request for more information on its Santa Clara facility and now anticipates possible approval in Q1 2027, subject to review.
+
+[Automated filing match](https://announcements.asx.com.au/asxpdf/20261224/pdf/07873bm9kq0z1w.pdf)
+
 20 Nov 2026
 EBR expected a final WiSE Medicare decision by 16 February 2027, earlier than its June forecast. The 18 November proposal would require eligible patients to enrol in a study. The decision was still pending.
 
@@ -319,11 +324,6 @@ An FDA Pre-Approval Inspection of the new facility is scheduled for September 20
 EBR completed the first two tranches of a fully underwritten A$150 million raise, with the final A$35 million tranche expected by 24 August 2026.
 
 [Automated filing match](https://announcements.asx.com.au/asxpdf/20260812/pdf/072nmtxg53375t.pdf)
-
-30 Jul 2026
-EBR expects Q2 2026 revenue of US$2.50 million to US$2.60 million, based on preliminary unaudited results.
-
-[Automated filing match](https://announcements.asx.com.au/asxpdf/20260730/pdf/0726vlmccs4k20.pdf)
 
 Directors · 15 Dec 2026
 

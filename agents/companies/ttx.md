@@ -6,19 +6,19 @@ Canonical source: https://asxbiotech.com.au/companies/ttx/
 
 ASX · TTX / Biomaterials
 
-A$5.13 +2.40% Close · 23 Dec 2026
+A$4.85 -5.46% Close · 24 Dec 2026
 
 Market cap
 
-A$274.60m
+A$259.70m
 
 Volume
 
-8,327
+2,294
 
 Day range
 
-$5.01 – $5.25
+$4.85 – $5.20
 
 52-week range
 
@@ -38,11 +38,11 @@ Makes an injectable gel for surgery and drug delivery, licensed and supplied to 
 
 Previous close
 
-A$5.01
+A$5.13
 
 Open
 
-A$5.18
+A$5.20
 
 Shares on issue
 

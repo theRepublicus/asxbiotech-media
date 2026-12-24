@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/nox/
 
 ASX · NOX / Immunology
 
-A$0.035 +0.00% Close · 23 Dec 2026
+A$0.035 +0.00% Close · 24 Dec 2026
 
 Market cap
 
@@ -14,7 +14,7 @@ A$15.50m
 
 Volume
 
-0
+10,084
 
 Day range
 
@@ -52,13 +52,15 @@ Shares on issue
 
 [All filings](https://www.asx.com.au/markets/company/nox)
 
+24 Dec 2026 [Security Class Reinstatement to Quotation](https://announcements.asx.com.au/asxpdf/20261224/pdf/07871xgvwjwb06.pdf)
+
 23 Dec 2026 [Security Class Suspension from Quotation](https://announcements.asx.com.au/asxpdf/20261223/pdf/0785jpr01stm74.pdf)
 
 17 Dec 2026 [Hudson Institute receives $1 million ARC grant](https://announcements.asx.com.au/asxpdf/20261217/pdf/077y4krm6m6328.pdf)
 
-16 Dec 2026 [Share Purchase Plan Results](https://announcements.asx.com.au/asxpdf/20261216/pdf/077wpw399vkgf0.pdf)
-
 Earlier announcements (9)
+
+16 Dec 2026 [Share Purchase Plan Results](https://announcements.asx.com.au/asxpdf/20261216/pdf/077wpw399vkgf0.pdf)
 
 9 Dec 2026 [Ethics approval secured for SOF-SKN extension study](https://announcements.asx.com.au/asxpdf/20261209/pdf/077mz257h7dpx9.pdf)
 
@@ -75,8 +77,6 @@ Earlier announcements (9)
 29 Oct 2026 [Voluntary Suspension](https://announcements.asx.com.au/asxpdf/20261029/pdf/075y9m37rz2xdw.pdf)
 
 27 Oct 2026 [Trading Halt](https://announcements.asx.com.au/asxpdf/20261027/pdf/075tj1n39h6dmd.pdf)
-
-1 Sep 2026 [Novel oligonucleotides data presented at Options Conference](https://announcements.asx.com.au/asxpdf/20260901/pdf/073krvzsk4ncgv.pdf)
 
 ### Upcoming catalysts
 

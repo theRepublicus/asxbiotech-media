@@ -4,6 +4,20 @@
   "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20261224/pdf/0786wzkm4w4sk4.pdf",
+      "asxPathDate": "2026-12-24",
+      "citedBy": [
+        "https://asxbiotech.com.au/companies/eiq/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261224/pdf/0786wmw7gsq932.pdf",
+      "asxPathDate": "2026-12-24",
+      "citedBy": [
+        "https://asxbiotech.com.au/companies/eiq/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20261222/pdf/0784473q086pw1.pdf",
       "asxPathDate": "2026-12-22",
       "citedBy": [
@@ -83,13 +97,6 @@
       ]
     },
     {
-      "url": "https://announcements.asx.com.au/asxpdf/20260907/pdf/073t0x0xr6196g.pdf",
-      "asxPathDate": "2026-09-07",
-      "citedBy": [
-        "https://asxbiotech.com.au/companies/eiq/"
-      ]
-    },
-    {
       "url": "https://announcements.asx.com.au/asxpdf/20260901/pdf/073k9n4dtptk51.pdf",
       "asxPathDate": "2026-09-01",
       "citedBy": [
@@ -102,13 +109,6 @@
       "citedBy": [
         "https://asxbiotech.com.au/companies/eiq/",
         "https://asxbiotech.com.au/company-research/eiq/"
-      ]
-    },
-    {
-      "url": "https://announcements.asx.com.au/asxpdf/20260828/pdf/073dpq7hl0ry3j.pdf",
-      "asxPathDate": "2026-08-28",
-      "citedBy": [
-        "https://asxbiotech.com.au/companies/eiq/"
       ]
     },
     {

@@ -4,6 +4,13 @@
   "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20261224/pdf/0787b2pg67bxp3.pdf",
+      "asxPathDate": "2026-12-24",
+      "citedBy": [
+        "https://asxbiotech.com.au/companies/chm/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20261029/pdf/075zjdwmbptf4p.pdf",
       "asxPathDate": "2026-10-29",
       "citedBy": [

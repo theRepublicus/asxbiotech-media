@@ -6,19 +6,19 @@ Canonical source: https://asxbiotech.com.au/companies/cuv/
 
 ASX · CUV / Dermatology
 
-A$6.06 +5.21% Close · 23 Dec 2026
+A$6.10 +0.66% Close · 24 Dec 2026
 
 Market cap
 
-A$306.00m
+A$308.00m
 
 Volume
 
-486,431
+381,113
 
 Day range
 
-$5.76 – $6.18
+$6.08 – $6.45
 
 52-week range
 
@@ -38,11 +38,11 @@ Sells SCENESSE, a light-protection implant for rare EPP, in Europe and the US; t
 
 Previous close
 
-A$5.76
+A$6.06
 
 Open
 
-A$5.76
+A$6.22
 
 Shares on issue
 

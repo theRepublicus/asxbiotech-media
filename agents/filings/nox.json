@@ -4,6 +4,13 @@
   "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20261224/pdf/07871xgvwjwb06.pdf",
+      "asxPathDate": "2026-12-24",
+      "citedBy": [
+        "https://asxbiotech.com.au/companies/nox/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20261223/pdf/0785jpr01stm74.pdf",
       "asxPathDate": "2026-12-23",
       "citedBy": [
@@ -116,13 +123,6 @@
     {
       "url": "https://announcements.asx.com.au/asxpdf/20261016/pdf/075dq73rrfy8yy.pdf",
       "asxPathDate": "2026-10-16",
-      "citedBy": [
-        "https://asxbiotech.com.au/companies/nox/"
-      ]
-    },
-    {
-      "url": "https://announcements.asx.com.au/asxpdf/20260901/pdf/073krvzsk4ncgv.pdf",
-      "asxPathDate": "2026-09-01",
       "citedBy": [
         "https://asxbiotech.com.au/companies/nox/"
       ]
