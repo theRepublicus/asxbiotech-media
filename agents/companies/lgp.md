@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/lgp/
 
 ASX · LGP / Life sciences
 
-A$0.063 Last price · retrieved 24 Dec 2026
+A$0.067 Last price · retrieved 24 Dec 2026
 
 Market cap
 
@@ -14,7 +14,7 @@ A$52.16m
 
 Volume
 
-8,000
+9,791
 
 52-week range
 

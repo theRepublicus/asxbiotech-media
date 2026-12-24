@@ -5198,7 +5198,7 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 [CYV](https://asxbiotech.com.au/companies/cyv/)
 
-### [Quarterly Activities/Appendix 4C Cash Flow Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03118400)
+### [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260727/pdf/0722qcvf9c0bcj.pdf)
 
 27 Jul 2026 · Other
 
@@ -7538,7 +7538,7 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 [CYV](https://asxbiotech.com.au/companies/cyv/)
 
-### [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260130/pdf/06vrdm0cg109yk.pdf)
+### [Quarterly Activities/Appendix 4C Cash Flow Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03054589)
 
 30 Jan 2026 · Other
 
