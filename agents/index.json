@@ -909,7 +909,7 @@
     "title": "Nexalis Therapeutics (ASX:NX1) · Share price and announcements",
     "url": "https://asxbiotech.com.au/companies/nx1/",
     "markdown": "https://asxbiotech.com.au/agents/companies/nx1.md",
-    "sha256": "a4489fefcea6799eb5fe22402e2e0dbb9a07934a360113a0374bbe043fb25821",
+    "sha256": "d0743ec3ad3489196034e294f45406139f8659c5675a26fce8b604b76eebc729",
     "ticker": "NX1",
     "company": "NEXALIS THERAPEUTICS LTD",
     "kind": "profile",
@@ -2491,7 +2491,7 @@
     "title": "ASX biotech filing search",
     "url": "https://asxbiotech.com.au/filings/",
     "markdown": "https://asxbiotech.com.au/agents/filings.md",
-    "sha256": "f11a330270536e56b609c1312050f3a6c3938f16a0db77c43e691cd77bcd759f",
+    "sha256": "00ea0a324615e86cae5a7e8b25577d99fd1bd5717bbce63801a0aed27149ea1a",
     "kind": "page",
     "description": "Search recent announcements, including capital raises and trading halts. Up to 12 recent disclosures per company from the coverage feed."
   },
