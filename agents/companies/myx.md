@@ -82,8 +82,6 @@ Earlier announcements (9)
 
 [Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
-31 December 2026 · Company milestone [Rubric Capital's convertible notes mature: convert into 7,685,488 shares at A$5.356 or are redeemed](https://announcements.asx.com.au/asxpdf/20261117/pdf/076p3c2f8vv7cz.pdf)
-
 1 February 2027 · Company target [ACCC approval and completion of sale of International segment](https://announcements.asx.com.au/asxpdf/20261218/pdf/078135k7lwknt1.pdf)
 
 ### Cash position

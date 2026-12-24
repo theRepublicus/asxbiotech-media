@@ -18,9 +18,11 @@ Compare the cash required at maturity with the shares that would be issued under
 
 NEXTSTELLIS · Marketed. [Program source](https://announcements.asx.com.au/asxpdf/20260827/pdf/0739clm7672t5m.pdf)
 
-Company milestone · 31 December 2026
+Company target · 1 February 2027
 
-Rubric Capital's convertible notes mature: convert into 7,685,488 shares at A$5.356 or are redeemed. [17 November 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261117/pdf/076p3c2f8vv7cz.pdf)
+ACCC approval and completion of sale of International segment. [18 December 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261218/pdf/078135k7lwknt1.pdf)
+
+Earlier context · [Rubric Capital's convertible notes mature: convert into 7,685,488 shares at A$5.356 or are redeemed](https://announcements.asx.com.au/asxpdf/20261117/pdf/076p3c2f8vv7cz.pdf) (17 November 2026).
 
 ### From loss to profit despite lower revenue
 
