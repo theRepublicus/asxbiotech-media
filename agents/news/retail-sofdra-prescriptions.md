@@ -45,7 +45,7 @@ What Retail Is Watching examines questions raised in investor discussions agains
 
 ### Clinical dates · BOT
 
-Calendar snapshot on 24 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 25 Dec 2026. Targets may change. Decisions use ASX announcement dates.
 
 Approved 5 Sep 2025 · [South Korean MFDS · ECCLOCK](https://announcements.asx.com.au/asxpdf/20250905/pdf/06nvq796smzftk.pdf#page=1)
 

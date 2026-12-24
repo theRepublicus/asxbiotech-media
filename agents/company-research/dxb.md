@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/dxb/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 24 December 2026
+Snapshot 25 December 2026
 
 ### Key takeaways
 
@@ -33,7 +33,7 @@ Historical cash figures. Check more recent filings before assessing current liqu
 
 ### Clinical dates · DXB
 
-Calendar snapshot on 24 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 25 Dec 2026. Targets may change. Decisions use ASX announcement dates.
 
 2027 · Target · [DMX-652 Phase 2 reaches 50% recruitment](https://announcements.asx.com.au/asxpdf/20261125/pdf/0771nw7ftdcfzp.pdf)
 

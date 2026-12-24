@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/aya/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 24 December 2026
+Snapshot 25 December 2026
 
 ### Key takeaways
 
@@ -33,7 +33,7 @@ Cash stood at A$37.17m on 30 September 2026. Operations used A$6.82m in the [qua
 
 ### Clinical dates · AYA
 
-Calendar snapshot on 24 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 25 Dec 2026. Targets may change. Decisions use ASX announcement dates.
 
 Cleared 21 Aug 2025 · [US FDA · Salix Coronary Plaque](https://announcements.asx.com.au/asxpdf/20250821/pdf/06n43w9qtmk8wv.pdf#page=1)
 

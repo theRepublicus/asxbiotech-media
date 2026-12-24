@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/csl/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 24 December 2026
+Snapshot 25 December 2026
 
 ### Key takeaways
 
@@ -47,7 +47,7 @@ Cash stood at [US$1,513.00m](https://stockanalysis.com/quote/asx/CSL/financials/
 
 ### Clinical dates · CSL
 
-Calendar snapshot on 24 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 25 Dec 2026. Targets may change. Decisions use ASX announcement dates.
 
 Mid-2027 · Target · [Clinical activities using Broadmeadows plasma manufacturing material](https://announcements.asx.com.au/asxpdf/20260729/pdf/07257sm52ttd3q.pdf)
 

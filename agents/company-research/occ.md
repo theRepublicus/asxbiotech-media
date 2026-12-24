@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/occ/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 24 December 2026
+Snapshot 25 December 2026
 
 ### Key takeaways
 
@@ -33,7 +33,7 @@ Cash stood at A$5.23m on 30 September 2026. Operations used A$4.47m in the [quar
 
 ### Clinical dates · OCC
 
-Calendar snapshot on 24 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 25 Dec 2026. Targets may change. Decisions use ASX announcement dates.
 
 FY27; US regulatory study starts 1H CY27 · Target · [SmrtWrap tendon repair US pre-submission with FDA](https://announcements.asx.com.au/asxpdf/20261106/pdf/0769l3kbr8b75z.pdf)
 

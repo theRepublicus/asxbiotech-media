@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/arx/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 24 December 2026
+Snapshot 25 December 2026
 
 ### Key takeaways
 
@@ -33,7 +33,7 @@ Cash stood at [NZ$21.06m](https://stockanalysis.com/quote/asx/ARX/financials/bal
 
 ### Clinical dates · ARX
 
-Calendar snapshot on 24 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 25 Dec 2026. Targets may change. Decisions use ASX announcement dates.
 
 Cleared 9 Dec 2026 · [US FDA · Symphony powder](https://announcements.asx.com.au/asxpdf/20261209/pdf/077n0jc21d6h0r.pdf#page=1)
 [Decision history and price moves](https://asxbiotech.com.au/clinical-calendar/?issuer=ARX#decisions)

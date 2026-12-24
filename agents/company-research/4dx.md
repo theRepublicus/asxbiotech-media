@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/4dx/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 24 December 2026
+Snapshot 25 December 2026
 
 ### Key takeaways
 
@@ -33,7 +33,7 @@ Cash stood at A$242.76m on 30 September 2026. Operations used A$15.17m in the [q
 
 ### Clinical dates · 4DX
 
-Calendar snapshot on 24 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 25 Dec 2026. Targets may change. Decisions use ASX announcement dates.
 
 CY2027 · Target · [CLEAR study readout](https://announcements.asx.com.au/asxpdf/20261028/pdf/075wjmryq5ykxd.pdf)
 

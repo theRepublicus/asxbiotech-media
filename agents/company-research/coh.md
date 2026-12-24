@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/coh/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 24 December 2026
+Snapshot 25 December 2026
 
 ### Key takeaways
 
@@ -33,7 +33,7 @@ Cash stood at [A$187.70m](https://stockanalysis.com/quote/asx/COH/financials/bal
 
 ### Clinical dates · COH
 
-Calendar snapshot on 24 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 25 Dec 2026. Targets may change. Decisions use ASX announcement dates.
 
 Approved 8 Jul 2025 · [US FDA · Nucleus Nexa](https://announcements.asx.com.au/asxpdf/20250708/pdf/06lkt6ztkfw1b0.pdf#page=1)
 [Decision history and price moves](https://asxbiotech.com.au/clinical-calendar/?issuer=COH#decisions)

@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/rac/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 24 December 2026
+Snapshot 25 December 2026
 
 ### Key takeaways
 
@@ -49,7 +49,7 @@ Cash stood at A$30.74m on 30 September 2026. Operations used A$3.54m in the [qua
 
 ### Clinical dates · RAC
 
-Calendar snapshot on 24 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 25 Dec 2026. Targets may change. Decisions use ASX announcement dates.
 
 Early January 2027 · Target · [HARNESS-1 · St Leonards initiation visit](https://announcements.asx.com.au/asxpdf/20261218/pdf/077zxbpj2jy3tx.pdf)
 

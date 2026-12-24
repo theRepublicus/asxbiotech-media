@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/eye/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 24 December 2026
+Snapshot 25 December 2026
 
 ### Key takeaways
 
@@ -33,7 +33,7 @@ Cash stood at A$2.11m on 30 September 2026. Operations generated A$515,000 in th
 
 ### Clinical dates · EYE
 
-Calendar snapshot on 24 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 25 Dec 2026. Targets may change. Decisions use ASX announcement dates.
 
 Cleared 3 Mar 2026 · [EU MDR · iTrack portfolio](https://announcements.asx.com.au/asxpdf/20260303/pdf/06wzt8jhmvyc4g.pdf#page=1)
 

@@ -45,7 +45,7 @@ What Retail Is Watching examines questions raised in investor discussions agains
 
 ### Clinical dates · MSB
 
-Calendar snapshot on 24 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 25 Dec 2026. Targets may change. Decisions use ASX announcement dates.
 
 Mid-2027 · Target · [Rexlemestrocel-L back pain trial topline results](https://announcements.asx.com.au/asxpdf/20260827/pdf/07396nlwrrhwk1.pdf)
 

@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/oil/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 24 December 2026
+Snapshot 25 December 2026
 
 ### Key takeaways
 
@@ -33,7 +33,7 @@ Cash stood at A$11.09m on 30 September 2026. Operations used A$3.18m in the [qua
 
 ### Clinical dates · OIL
 
-Calendar snapshot on 24 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 25 Dec 2026. Targets may change. Decisions use ASX announcement dates.
 
 Mid 2027 · Target · [Authorised use at reference sites ahead of clearance](https://announcements.asx.com.au/asxpdf/20261123/pdf/076xck8t505j9m.pdf)
 

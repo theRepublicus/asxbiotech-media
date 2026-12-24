@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/tlx/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 24 December 2026
+Snapshot 25 December 2026
 
 ### Key takeaways
 
@@ -51,7 +51,7 @@ The [Telix–ITM deal record](https://asxbiotech.com.au/ma-tracker/#deal-telix-i
 
 ### Clinical dates · TLX
 
-Calendar snapshot on 24 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 25 Dec 2026. Targets may change. Decisions use ASX announcement dates.
 
 January 2027 · Target · [ITM closing conditional on ITM-11 NDA resubmission or satisfactory progress toward it](https://announcements.asx.com.au/asxpdf/20261201/pdf/0779rxwvfwr8c3.pdf)
 
