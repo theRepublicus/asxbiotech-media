@@ -1538,7 +1538,7 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 [NX1](https://asxbiotech.com.au/companies/nx1/)
 
-### [Sep26 Quarterly Activities Report](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760l94jlh0p8z.pdf)
+### [Sep26 Quarterly Activities Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03159838)
 
 30 Oct 2026 · Other
 
@@ -4880,7 +4880,7 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 [NX1](https://asxbiotech.com.au/companies/nx1/)
 
-### [Jun26 Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260731/pdf/072901nvfg1vpy.pdf)
+### [Jun26 Appendix 4C Cash Flow Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03120659)
 
 31 Jul 2026 · Other
 
@@ -6060,12 +6060,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 28 May 2026 · Other
 
-[NX1](https://asxbiotech.com.au/companies/nx1/)
-
-### [Binding Letter of Intent to replace existing $53m facility](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03098470)
-
-28 May 2026 · Other
-
 [OSS](https://asxbiotech.com.au/companies/oss/)
 
 ### [Strong seaweed trading results A$3.33M over first 12 months](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03098468)
@@ -6117,12 +6111,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 [FPH](https://asxbiotech.com.au/companies/fph/)
 
 ### [Preliminary Final Report](https://announcements.asx.com.au/asxpdf/20260526/pdf/06zymdlgjkwk32.pdf)
-
-26 May 2026 · Other
-
-[NX1](https://asxbiotech.com.au/companies/nx1/)
-
-### [Suspension from Quotation](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03097579)
 
 26 May 2026 · Other
 
@@ -7601,6 +7589,18 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 ### [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260129/pdf/06vpbw924vhl8n.pdf)
 
 29 Jan 2026 · Results
+
+[NX1](https://asxbiotech.com.au/companies/nx1/)
+
+### [Dec25 Quarterly Activities Report](https://announcements.asx.com.au/asxpdf/20260129/pdf/06vq3s4w60hkrj.pdf)
+
+29 Jan 2026 · Other
+
+[NX1](https://asxbiotech.com.au/companies/nx1/)
+
+### [Dec25 Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260129/pdf/06vq3l651jwmyq.pdf)
+
+29 Jan 2026 · Other
 
 [ZLD](https://asxbiotech.com.au/companies/zld/)
 
