@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/pkp/
 
 ASX · PKP / Life sciences
 
-A$0.012 Last price · retrieved 24 Dec 2026
+A$0.013 Last price · retrieved 24 Dec 2026
 
 Market cap
 
@@ -14,7 +14,7 @@ A$14.76m
 
 Volume
 
-1,019,031
+1,033,542
 
 52-week range
 

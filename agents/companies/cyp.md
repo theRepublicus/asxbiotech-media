@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/cyp/
 
 ASX · CYP / Life sciences
 
-A$0.015 Last price · retrieved 24 Dec 2026
+A$0.014 Last price · retrieved 24 Dec 2026
 
 Market cap
 
@@ -14,7 +14,7 @@ A$4.94m
 
 Volume
 
-2,700
+4,500
 
 52-week range
 

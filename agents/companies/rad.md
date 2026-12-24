@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/rad/
 
 ASX · RAD / Life sciences
 
-A$0.0020 Last price · retrieved 24 Dec 2026
+A$0.0030 Last price · retrieved 24 Dec 2026
 
 Market cap
 
@@ -14,7 +14,7 @@ A$9.42m
 
 Volume
 
-4,975
+204,975
 
 52-week range
 

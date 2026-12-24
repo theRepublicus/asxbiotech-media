@@ -13029,7 +13029,7 @@ Canonical source: https://asxbiotech.com.au/companies/ado/
 
 ASX · ADO / Life sciences
 
-A$0.016 Last price · retrieved 24 Dec 2026
+A$0.017 Last price · retrieved 24 Dec 2026
 
 Market cap
 
@@ -13037,7 +13037,7 @@ A$45.74m
 
 Volume
 
-517,595
+1,056,933
 
 52-week range
 
@@ -15958,7 +15958,7 @@ Canonical source: https://asxbiotech.com.au/companies/ave/
 
 ASX · AVE / Life sciences
 
-A$0.0070 Last price · retrieved 24 Dec 2026
+A$0.0075 Last price · retrieved 24 Dec 2026
 
 Market cap
 
@@ -15966,7 +15966,7 @@ A$27.05m
 
 Volume
 
-434,030
+2,141,107
 
 52-week range
 
@@ -18069,7 +18069,7 @@ A$8.30m
 
 Volume
 
-0
+393
 
 52-week range
 
@@ -21369,7 +21369,7 @@ Canonical source: https://asxbiotech.com.au/companies/cyp/
 
 ASX · CYP / Life sciences
 
-A$0.015 Last price · retrieved 24 Dec 2026
+A$0.014 Last price · retrieved 24 Dec 2026
 
 Market cap
 
@@ -21377,7 +21377,7 @@ A$4.94m
 
 Volume
 
-2,700
+4,500
 
 52-week range
 
@@ -21563,7 +21563,7 @@ A$13.68m
 
 Volume
 
-1,294
+2,589
 
 52-week range
 
@@ -21743,7 +21743,7 @@ A$20.74m
 
 Volume
 
-69,637
+270,137
 
 52-week range
 
@@ -23263,7 +23263,7 @@ A$44.12m
 
 Volume
 
-0
+21,845
 
 52-week range
 
@@ -27340,7 +27340,7 @@ Canonical source: https://asxbiotech.com.au/companies/imu/
 
 ASX · IMU / Life sciences
 
-A$0.027 Last price · retrieved 24 Dec 2026
+A$0.026 Last price · retrieved 24 Dec 2026
 
 Market cap
 
@@ -27348,7 +27348,7 @@ A$14.62m
 
 Volume
 
-2,681,167
+2,862,214
 
 52-week range
 
@@ -27901,7 +27901,7 @@ Canonical source: https://asxbiotech.com.au/companies/ixc/
 
 ASX · IXC / Life sciences
 
-A$0.080 Last price · retrieved 24 Dec 2026
+A$0.083 Last price · retrieved 24 Dec 2026
 
 Market cap
 
@@ -27909,7 +27909,7 @@ A$19.61m
 
 Volume
 
-0
+20,000
 
 52-week range
 
@@ -28343,7 +28343,7 @@ Canonical source: https://asxbiotech.com.au/companies/lgp/
 
 ASX · LGP / Life sciences
 
-A$0.067 Last price · retrieved 24 Dec 2026
+A$0.065 Last price · retrieved 24 Dec 2026
 
 Market cap
 
@@ -28351,7 +28351,7 @@ A$52.16m
 
 Volume
 
-9,791
+11,425
 
 52-week range
 
@@ -33324,7 +33324,7 @@ Canonical source: https://asxbiotech.com.au/companies/pab/
 
 ASX · PAB / Life sciences
 
-A$0.019 Last price · retrieved 24 Dec 2026
+A$0.021 Last price · retrieved 24 Dec 2026
 
 Market cap
 
@@ -33332,7 +33332,7 @@ A$13.51m
 
 Volume
 
-0
+9,905
 
 52-week range
 
@@ -34192,7 +34192,7 @@ A$9.63m
 
 Volume
 
-6,853
+162,915
 
 52-week range
 
@@ -34371,7 +34371,7 @@ Canonical source: https://asxbiotech.com.au/companies/pkp/
 
 ASX · PKP / Life sciences
 
-A$0.012 Last price · retrieved 24 Dec 2026
+A$0.013 Last price · retrieved 24 Dec 2026
 
 Market cap
 
@@ -34379,7 +34379,7 @@ A$14.76m
 
 Volume
 
-1,019,031
+1,033,542
 
 52-week range
 
@@ -36037,7 +36037,7 @@ Canonical source: https://asxbiotech.com.au/companies/rad/
 
 ASX · RAD / Life sciences
 
-A$0.0020 Last price · retrieved 24 Dec 2026
+A$0.0030 Last price · retrieved 24 Dec 2026
 
 Market cap
 
@@ -36045,7 +36045,7 @@ A$9.42m
 
 Volume
 
-4,975
+204,975
 
 52-week range
 

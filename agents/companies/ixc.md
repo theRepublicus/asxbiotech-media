@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/ixc/
 
 ASX · IXC / Life sciences
 
-A$0.080 Last price · retrieved 24 Dec 2026
+A$0.083 Last price · retrieved 24 Dec 2026
 
 Market cap
 
@@ -14,7 +14,7 @@ A$19.61m
 
 Volume
 
-0
+20,000
 
 52-week range
 

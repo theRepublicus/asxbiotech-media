@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/pab/
 
 ASX · PAB / Life sciences
 
-A$0.019 Last price · retrieved 24 Dec 2026
+A$0.021 Last price · retrieved 24 Dec 2026
 
 Market cap
 
@@ -14,7 +14,7 @@ A$13.51m
 
 Volume
 
-0
+9,905
 
 52-week range
 
