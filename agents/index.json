@@ -499,7 +499,7 @@
     "title": "Ceryvyn Therapeutics (ASX:CYV) · Share price and announcements",
     "url": "https://asxbiotech.com.au/companies/cyv/",
     "markdown": "https://asxbiotech.com.au/agents/companies/cyv.md",
-    "sha256": "0d38bb9109ef8369e4c6a611318f320f859ddc2a79255ef4dd0204166b3c4cbf",
+    "sha256": "f8eee8e32092d6768500bf8ed11eb6803b08521650012861058bbefa79c7cfcd",
     "ticker": "CYV",
     "company": "CERYVYN THERAPEUTICS LIMITED",
     "kind": "profile",
@@ -2491,7 +2491,7 @@
     "title": "ASX biotech filing search",
     "url": "https://asxbiotech.com.au/filings/",
     "markdown": "https://asxbiotech.com.au/agents/filings.md",
-    "sha256": "65e2b6744904d98174af5bdda2ba0d6a227d943aeb0634ff2c3813addd68cc57",
+    "sha256": "849b2d5d4d373e5d2e5a5c7a20dd851fc18845d83f1c61de90cfd6480104131e",
     "kind": "page",
     "description": "Search recent announcements, including capital raises and trading halts. Up to 12 recent disclosures per company from the coverage feed."
   },
