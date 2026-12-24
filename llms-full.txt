@@ -11415,7 +11415,7 @@ Canonical source: https://asxbiotech.com.au/companies/1ad/
 
 ASX · 1AD / Life sciences
 
-A$0.0025 Last price · retrieved 24 Dec 2026
+A$0.0025 Last price · retrieved 25 Dec 2026
 
 Market cap
 
@@ -11586,7 +11586,7 @@ AdAlta expected analytical results from the EW-001 manufacturing transfer run in
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261126/pdf/0772rx3n33syl1.pdf)
 
-Directors · 24 Dec 2026
+Directors · 25 Dec 2026
 
 Dr Paul MacLeman Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/1AD/about)
 
@@ -11609,7 +11609,7 @@ Canonical source: https://asxbiotech.com.au/companies/1ai/
 
 ASX · 1AI / Life sciences
 
-A$0.011 Last price · retrieved 24 Dec 2026
+A$0.011 Last price · retrieved 25 Dec 2026
 
 Market cap
 
@@ -11776,7 +11776,7 @@ Algorae expected a screen of 40 drug combinations across four cancer cell lines 
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760kqt0bvyh30.pdf)
 
-Directors · 24 Dec 2026
+Directors · 25 Dec 2026
 
 Mr David Hainsworth Executive Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/1AI/about)
 
@@ -12593,7 +12593,7 @@ Canonical source: https://asxbiotech.com.au/companies/acr/
 
 ASX · ACR / Life sciences
 
-A$0.010 Last price · retrieved 24 Dec 2026
+A$0.010 Last price · retrieved 25 Dec 2026
 
 Market cap
 
@@ -12752,7 +12752,7 @@ Acrux said proceeds from selling 19 pre-submission generics would support Phase 
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261215/pdf/077vtl651g2dvf.pdf)
 
-Directors · 24 Dec 2026
+Directors · 25 Dec 2026
 
 Mr Ross Dobinson Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/ACR/about)
 
@@ -13029,7 +13029,7 @@ Canonical source: https://asxbiotech.com.au/companies/ado/
 
 ASX · ADO / Life sciences
 
-A$0.017 Last price · retrieved 24 Dec 2026
+A$0.017 Last price · retrieved 25 Dec 2026
 
 Market cap
 
@@ -13189,7 +13189,7 @@ AnteoTech reported recurring supply revenue and an extension of its separate ARE
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261029/pdf/075ygxcfsq6v10.pdf)
 
-Directors · 24 Dec 2026
+Directors · 25 Dec 2026
 
 Ms Glenda McLoughlin Chair, Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/ADO/about)
 
@@ -13481,7 +13481,7 @@ Canonical source: https://asxbiotech.com.au/companies/agn/
 
 ASX · AGN / Life sciences
 
-A$0.070 Last price · retrieved 24 Dec 2026
+A$0.070 Last price · retrieved 25 Dec 2026
 
 Market cap
 
@@ -13646,7 +13646,7 @@ Argenica planned to request a Type A meeting after the FDA asked for an addition
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261119/pdf/076tb2sn23mtrg.pdf)
 
-Directors · 24 Dec 2026
+Directors · 25 Dec 2026
 
 Dr Liz Dallimore Managing Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/AGN/about)
 
@@ -14186,7 +14186,7 @@ Canonical source: https://asxbiotech.com.au/companies/an1/
 
 ASX · AN1 / Life sciences
 
-A$0.0040 Last price · retrieved 24 Dec 2026
+A$0.0040 Last price · retrieved 25 Dec 2026
 
 Market cap
 
@@ -14349,7 +14349,7 @@ Anagenics announced the sale of its haircare technology and said it would contin
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261105/pdf/07686z8kbtrlym.pdf)
 
-Directors · 24 Dec 2026
+Directors · 25 Dec 2026
 
 Mr Sandy Beard Non Exec. Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/AN1/about)
 
@@ -14662,7 +14662,7 @@ Canonical source: https://asxbiotech.com.au/companies/anr/
 
 ASX · ANR / Life sciences
 
-A$0.0075 Last price · retrieved 24 Dec 2026
+A$0.0075 Last price · retrieved 25 Dec 2026
 
 Market cap
 
@@ -14813,7 +14813,7 @@ Anatara planned to use a demonstration batch for stability testing.
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261013/pdf/07582jfp0yndtg.pdf)
 
-Directors · 24 Dec 2026
+Directors · 25 Dec 2026
 
 Dr David Lionel Brookes Executive Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/ANR/about)
 
@@ -15958,7 +15958,7 @@ Canonical source: https://asxbiotech.com.au/companies/ave/
 
 ASX · AVE / Life sciences
 
-A$0.0075 Last price · retrieved 24 Dec 2026
+A$0.0075 Last price · retrieved 25 Dec 2026
 
 Market cap
 
@@ -16123,7 +16123,7 @@ Avecho planned to activate eight further trial sites as funding became available
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261210/pdf/077pgpz1hn61q6.pdf)
 
-Directors · 24 Dec 2026
+Directors · 25 Dec 2026
 
 Dr Gregory Collier Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/AVE/about)
 
@@ -17172,7 +17172,7 @@ Canonical source: https://asxbiotech.com.au/companies/bdx/
 
 ASX · BDX / Life sciences
 
-A$0.065 Last price · retrieved 24 Dec 2026
+A$0.065 Last price · retrieved 25 Dec 2026
 
 Market cap
 
@@ -17339,7 +17339,7 @@ BCAL targeted a November 2026 launch. This disclosure does not confirm launch.
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261030/pdf/076190l2gcb5mz.pdf)
 
-Directors · 24 Dec 2026
+Directors · 25 Dec 2026
 
 Ms Jayne Andrea Shaw Executive Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/BDX/about)
 
@@ -17366,7 +17366,7 @@ Canonical source: https://asxbiotech.com.au/companies/bit/
 
 ASX · BIT / Life sciences
 
-A$0.0020 Last price · retrieved 24 Dec 2026
+A$0.0020 Last price · retrieved 25 Dec 2026
 
 Market cap
 
@@ -17533,7 +17533,7 @@ Biotron identified engagement with the European Medicines Agency and defining pi
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261028/pdf/075wrxljswpl8s.pdf)
 
-Directors · 24 Dec 2026
+Directors · 25 Dec 2026
 
 Dr Paul Alexander Kasian Non Exec. Chair, Independent Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/BIT/about)
 
@@ -18061,7 +18061,7 @@ Canonical source: https://asxbiotech.com.au/companies/can/
 
 ASX · CAN / Life sciences
 
-A$0.0050 Last price · retrieved 24 Dec 2026
+A$0.0050 Last price · retrieved 25 Dec 2026
 
 Market cap
 
@@ -18232,7 +18232,7 @@ Cann Group expected the timing of September invoicing to benefit receipts in the
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261030/pdf/076134l78vg6tt.pdf)
 
-Directors · 24 Dec 2026
+Directors · 25 Dec 2026
 
 Mr Peter Kopanidis Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/CAN/about)
 
@@ -18510,7 +18510,7 @@ Canonical source: https://asxbiotech.com.au/companies/chm/
 
 ASX · CHM / Life sciences
 
-A$0.0030 Last price · retrieved 24 Dec 2026
+A$0.0030 Last price · retrieved 25 Dec 2026
 
 Volume
 
@@ -18674,7 +18674,7 @@ Following a safety review, Chimeric said remaining patients would be followed un
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261029/pdf/075zjdwmbptf4p.pdf)
 
-Directors · 24 Dec 2026
+Directors · 25 Dec 2026
 
 Mr Phillip Hains Non Exec. Chair, Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/CHM/about)
 
@@ -18695,7 +18695,7 @@ Canonical source: https://asxbiotech.com.au/companies/cmb/
 
 ASX · CMB / Life sciences
 
-A$0.350 Last price · retrieved 24 Dec 2026
+A$0.350 Last price · retrieved 25 Dec 2026
 
 Market cap
 
@@ -18858,7 +18858,7 @@ The quarterly report targeted first patient entry by year-end 2026 and topline d
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261028/pdf/075xkc3pzjt97b.pdf)
 
-Directors · 24 Dec 2026
+Directors · 25 Dec 2026
 
 Mr Edmund Waller Executive Chair, Executive Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/CMB/about)
 
@@ -19456,7 +19456,7 @@ Canonical source: https://asxbiotech.com.au/companies/cov/
 
 ASX · COV / Life sciences
 
-A$0.230 Last price · retrieved 24 Dec 2026
+A$0.230 Last price · retrieved 25 Dec 2026
 
 Market cap
 
@@ -19614,7 +19614,7 @@ CLEO expected an FDA submission and commercial launch in 2027.
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261112/pdf/076j16k8172r1q.pdf)
 
-Directors · 24 Dec 2026
+Directors · 25 Dec 2026
 
 Mr Adrien Wing Chair, Non Exec. Director, Investor Relations [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/COV/about)
 
@@ -21374,7 +21374,7 @@ Canonical source: https://asxbiotech.com.au/companies/cyp/
 
 ASX · CYP / Life sciences
 
-A$0.014 Last price · retrieved 24 Dec 2026
+A$0.014 Last price · retrieved 25 Dec 2026
 
 Market cap
 
@@ -21537,7 +21537,7 @@ Cynata said the board was exploring ways to realise value from Cymerus and acqui
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261027/pdf/075ts9g6hvpq55.pdf)
 
-Directors · 24 Dec 2026
+Directors · 25 Dec 2026
 
 Dr Geoffrey Brooke Non Exec. Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/CYP/about)
 
@@ -21560,7 +21560,7 @@ Canonical source: https://asxbiotech.com.au/companies/cyv/
 
 ASX · CYV / Life sciences
 
-A$0.010 Last price · retrieved 24 Dec 2026
+A$0.010 Last price · retrieved 25 Dec 2026
 
 Market cap
 
@@ -21719,7 +21719,7 @@ Ceryvyn said progression towards human testing depended on evidence at its secon
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261202/pdf/077ccpk6zcytgs.pdf)
 
-Directors · 24 Dec 2026
+Directors · 25 Dec 2026
 
 Dr Jeremy Levin Executive Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/CYV/about)
 
@@ -21740,7 +21740,7 @@ Canonical source: https://asxbiotech.com.au/companies/dvl/
 
 ASX · DVL / Life sciences
 
-A$0.015 Last price · retrieved 24 Dec 2026
+A$0.015 Last price · retrieved 25 Dec 2026
 
 Market cap
 
@@ -21907,7 +21907,7 @@ dorsaVi targeted additional opportunities across Europe and Asia after signing i
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261119/pdf/076sbh01886hlq.pdf)
 
-Directors · 24 Dec 2026
+Directors · 25 Dec 2026
 
 Mr Gernot Abl Chair, Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/DVL/about)
 
@@ -22564,7 +22564,7 @@ Canonical source: https://asxbiotech.com.au/companies/ecs/
 
 ASX · ECS / Life sciences
 
-A$0.0050 Last price · retrieved 24 Dec 2026
+A$0.0050 Last price · retrieved 25 Dec 2026
 
 Market cap
 
@@ -22723,7 +22723,7 @@ ECS planned to supply Australian-grown flower for local manufacturing by Curalea
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261007/pdf/07510wrpx7836g.pdf)
 
-Directors · 24 Dec 2026
+Directors · 25 Dec 2026
 
 Mr Jeremy King Non Exec. Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/ECS/about)
 
@@ -23260,7 +23260,7 @@ Canonical source: https://asxbiotech.com.au/companies/enp/
 
 ASX · ENP / Life sciences
 
-A$0.027 Last price · retrieved 24 Dec 2026
+A$0.027 Last price · retrieved 25 Dec 2026
 
 Market cap
 
@@ -23421,7 +23421,7 @@ Entropy described a proposed US trial with UCSF comparing TRP-8803 with escitalo
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261210/pdf/077pdy76y15l1c.pdf)
 
-Directors · 24 Dec 2026
+Directors · 25 Dec 2026
 
 Mr Herwig Janssen Non Exec. Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/ENP/about)
 
@@ -23694,7 +23694,7 @@ Canonical source: https://asxbiotech.com.au/companies/epn/
 
 ASX · EPN / Life sciences
 
-A$0.025 Last price · retrieved 24 Dec 2026
+A$0.025 Last price · retrieved 25 Dec 2026
 
 Market cap
 
@@ -23847,7 +23847,7 @@ Epsilon expected to add dosage forms to its contract development and manufacturi
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261030/pdf/07617993q0dvm8.pdf)
 
-Directors · 24 Dec 2026
+Directors · 25 Dec 2026
 
 Mr Alan Preston Beasley Non Exec. Chair, Deputy Chair, Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/EPN/about)
 
@@ -24668,7 +24668,7 @@ Canonical source: https://asxbiotech.com.au/companies/gss/
 
 ASX · GSS / Life sciences
 
-A$0.050 Last price · retrieved 24 Dec 2026
+A$0.050 Last price · retrieved 25 Dec 2026
 
 Market cap
 
@@ -24835,7 +24835,7 @@ Genetic Signatures reported the end of the proposed Microba transaction and said
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261118/pdf/076qwpgdxx6zbc.pdf)
 
-Directors · 24 Dec 2026
+Directors · 25 Dec 2026
 
 Mr Mike Aicher Executive Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/GSS/about)
 
@@ -25594,7 +25594,7 @@ Canonical source: https://asxbiotech.com.au/companies/idt/
 
 ASX · IDT / Life sciences
 
-A$0.048 Last price · retrieved 24 Dec 2026
+A$0.048 Last price · retrieved 25 Dec 2026
 
 Market cap
 
@@ -25743,7 +25743,7 @@ IDT forecast FY27 revenue of A$19–20 million and EBITDA of A$1–1.5 million.
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261118/pdf/076qsnrvznjq0z.pdf)
 
-Directors · 24 Dec 2026
+Directors · 25 Dec 2026
 
 Mr Mark Simari Chair, Executive Chair, Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/IDT/about)
 
@@ -27345,7 +27345,7 @@ Canonical source: https://asxbiotech.com.au/companies/imu/
 
 ASX · IMU / Life sciences
 
-A$0.026 Last price · retrieved 24 Dec 2026
+A$0.026 Last price · retrieved 25 Dec 2026
 
 Market cap
 
@@ -27512,7 +27512,7 @@ Imugene planned to report additional cohort three data as enrolment continued an
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760wfx539bc2r.pdf)
 
-Directors · 24 Dec 2026
+Directors · 25 Dec 2026
 
 Mr Paul Hopper Executive Chair, Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/IMU/about)
 
@@ -27539,7 +27539,7 @@ Canonical source: https://asxbiotech.com.au/companies/ivg/
 
 ASX · IVG / Life sciences
 
-A$0.026 Last price · retrieved 24 Dec 2026
+A$0.026 Last price · retrieved 25 Dec 2026
 
 Market cap
 
@@ -27699,7 +27699,7 @@ The company reported that the research collaboration runs to September 2027.
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261021/pdf/075l51gv5fhgnw.pdf)
 
-Directors · 24 Dec 2026
+Directors · 25 Dec 2026
 
 Mr Simon Taylor Non Exec. Chair, Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/IVG/about)
 
@@ -27724,7 +27724,7 @@ Canonical source: https://asxbiotech.com.au/companies/ivx/
 
 ASX · IVX / Life sciences
 
-A$0.034 Last price · retrieved 24 Dec 2026
+A$0.034 Last price · retrieved 25 Dec 2026
 
 Market cap
 
@@ -27883,7 +27883,7 @@ Invion said Sangmyung would continue evaluating the program after the initial pr
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261130/pdf/0777krt7yz2bbr.pdf)
 
-Directors · 24 Dec 2026
+Directors · 25 Dec 2026
 
 Mr Thian Chew Chair, CEO [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/IVX/about)
 
@@ -27906,7 +27906,7 @@ Canonical source: https://asxbiotech.com.au/companies/ixc/
 
 ASX · IXC / Life sciences
 
-A$0.083 Last price · retrieved 24 Dec 2026
+A$0.083 Last price · retrieved 25 Dec 2026
 
 Market cap
 
@@ -28069,7 +28069,7 @@ Invex described the planned REVIVE study as part of the proposed Rekover acquisi
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261026/pdf/075s0fkyzv9wn3.pdf)
 
-Directors · 24 Dec 2026
+Directors · 25 Dec 2026
 
 Mr David Wheeler Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/IXC/about)
 
@@ -28348,7 +28348,7 @@ Canonical source: https://asxbiotech.com.au/companies/lgp/
 
 ASX · LGP / Life sciences
 
-A$0.065 Last price · retrieved 24 Dec 2026
+A$0.065 Last price · retrieved 25 Dec 2026
 
 Market cap
 
@@ -28495,7 +28495,7 @@ Little Green Pharma expected equipment operations to start in the second half of
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261030/pdf/0762694ln536cr.pdf)
 
-Directors · 24 Dec 2026
+Directors · 25 Dec 2026
 
 Mr Brent Dennison Non Exec. Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/LGP/about)
 
@@ -29010,7 +29010,7 @@ Canonical source: https://asxbiotech.com.au/companies/mem/
 
 ASX · MEM / Life sciences
 
-A$0.044 Last price · retrieved 24 Dec 2026
+A$0.044 Last price · retrieved 25 Dec 2026
 
 Market cap
 
@@ -29178,7 +29178,7 @@ Memphasys targeted US clearance in 2027, subject to FDA feedback.
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261209/pdf/077n25gpfmtn5g.pdf)
 
-Directors · 24 Dec 2026
+Directors · 25 Dec 2026
 
 Mr David Tasker Non Exec. Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/MEM/about)
 
@@ -31797,7 +31797,7 @@ Canonical source: https://asxbiotech.com.au/companies/nx1/
 
 ASX · NX1 / Life sciences
 
-A$0.0070 Last price · retrieved 24 Dec 2026
+A$0.0070 Last price · retrieved 25 Dec 2026
 
 Market cap
 
@@ -31960,7 +31960,7 @@ Nexalis said funding would support close-out activities and working capital whil
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261214/pdf/077syn8kpq930m.pdf)
 
-Directors · 24 Dec 2026
+Directors · 25 Dec 2026
 
 Mr Niv Dagan Non Exec. Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/NX1/about)
 
@@ -31981,7 +31981,7 @@ Canonical source: https://asxbiotech.com.au/companies/nxn/
 
 ASX · NXN / Life sciences
 
-A$0.115 Last price · retrieved 24 Dec 2026
+A$0.115 Last price · retrieved 25 Dec 2026
 
 Market cap
 
@@ -32127,7 +32127,7 @@ Nexsen moved its US submission target to early 2027.
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261028/pdf/075w529ymrcst6.pdf)
 
-Directors · 24 Dec 2026
+Directors · 25 Dec 2026
 
 Mr Reece O¿Connell Executive Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/NXN/about)
 
@@ -32954,7 +32954,7 @@ Canonical source: https://asxbiotech.com.au/companies/osl/
 
 ASX · OSL / Life sciences
 
-A$0.505 Last price · retrieved 24 Dec 2026
+A$0.505 Last price · retrieved 25 Dec 2026
 
 Market cap
 
@@ -33120,7 +33120,7 @@ OncoSil expected the German study to begin in the first half of 2027.
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261210/pdf/077pfl0z0xdj32.pdf)
 
-Directors · 24 Dec 2026
+Directors · 25 Dec 2026
 
 Dr Thomas George Duthy Non Exec. Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/OSL/about)
 
@@ -33141,7 +33141,7 @@ Canonical source: https://asxbiotech.com.au/companies/oss/
 
 ASX · OSS / Life sciences
 
-A$0.0090 Last price · retrieved 24 Dec 2026
+A$0.0090 Last price · retrieved 25 Dec 2026
 
 Market cap
 
@@ -33306,7 +33306,7 @@ Before the name change, BPH Global expected continued strength in harvesting vol
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20260731/pdf/072984lflhs7vg.pdf)
 
-Directors · 24 Dec 2026
+Directors · 25 Dec 2026
 
 Mr Paul Stephenson Chair, Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/OSS/about)
 
@@ -33327,7 +33327,7 @@ Canonical source: https://asxbiotech.com.au/companies/pab/
 
 ASX · PAB / Life sciences
 
-A$0.021 Last price · retrieved 24 Dec 2026
+A$0.021 Last price · retrieved 25 Dec 2026
 
 Market cap
 
@@ -33477,7 +33477,7 @@ Patrys targeted Q1 2027 for topline results from its bridging trial.
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261217/pdf/077ydk9btnnyx5.pdf)
 
-Directors · 24 Dec 2026
+Directors · 25 Dec 2026
 
 Mr Peter Christie Non Exec. Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/PAB/about)
 
@@ -33504,7 +33504,7 @@ Canonical source: https://asxbiotech.com.au/companies/par/
 
 ASX · PAR / Life sciences
 
-A$0.245 Last price · retrieved 24 Dec 2026
+A$0.245 Last price · retrieved 25 Dec 2026
 
 Volume
 
@@ -33669,7 +33669,7 @@ The board proposal envisaged a February 2027 shareholder meeting, conditional on
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261218/pdf/0780mlzs530cmn.pdf)
 
-Directors · 24 Dec 2026
+Directors · 25 Dec 2026
 
 Mr Paul Rennie Chair, CEO [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/PAR/about)
 
@@ -34004,7 +34004,7 @@ Canonical source: https://asxbiotech.com.au/companies/per/
 
 ASX · PER / Life sciences
 
-A$0.0035 Last price · retrieved 24 Dec 2026
+A$0.0035 Last price · retrieved 25 Dec 2026
 
 Market cap
 
@@ -34164,7 +34164,7 @@ The company expected Stanford to begin recruiting in Q1 2027.
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261217/pdf/077y7fqc26l486.pdf)
 
-Directors · 24 Dec 2026
+Directors · 25 Dec 2026
 
 Dr Charmaine Gittleson Non Exec. Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/PER/about)
 
@@ -34187,7 +34187,7 @@ Canonical source: https://asxbiotech.com.au/companies/piq/
 
 ASX · PIQ / Life sciences
 
-A$0.055 Last price · retrieved 24 Dec 2026
+A$0.055 Last price · retrieved 25 Dec 2026
 
 Market cap
 
@@ -34351,7 +34351,7 @@ Proteomics targeted January to March 2027 for launch.
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261102/pdf/0763znlcnynd0n.pdf)
 
-Directors · 24 Dec 2026
+Directors · 25 Dec 2026
 
 Mr David Morris Managing Director, CEO [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/PIQ/about)
 
@@ -34374,7 +34374,7 @@ Canonical source: https://asxbiotech.com.au/companies/pkp/
 
 ASX · PKP / Life sciences
 
-A$0.013 Last price · retrieved 24 Dec 2026
+A$0.013 Last price · retrieved 25 Dec 2026
 
 Market cap
 
@@ -34560,7 +34560,7 @@ Peak expected wage support to continue into the second quarter of FY27.
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261030/pdf/0762hlj6hgst6l.pdf)
 
-Directors · 24 Dec 2026
+Directors · 25 Dec 2026
 
 Mr Manik Pujara Non Exec. Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/PKP/about)
 
@@ -36040,7 +36040,7 @@ Canonical source: https://asxbiotech.com.au/companies/rad/
 
 ASX · RAD / Life sciences
 
-A$0.0030 Last price · retrieved 24 Dec 2026
+A$0.0030 Last price · retrieved 25 Dec 2026
 
 Market cap
 
@@ -36207,7 +36207,7 @@ Radiopharm targeted the first half of 2027 to begin dosing.
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261104/pdf/0766j0y9gh6xgh.pdf)
 
-Directors · 24 Dec 2026
+Directors · 25 Dec 2026
 
 Mr Paul Hopper Executive Chair, Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/RAD/about)
 
@@ -36486,7 +36486,7 @@ Canonical source: https://asxbiotech.com.au/companies/rgt/
 
 ASX · RGT / Life sciences
 
-A$0.017 Last price · retrieved 24 Dec 2026
+A$0.017 Last price · retrieved 25 Dec 2026
 
 Market cap
 
@@ -36653,7 +36653,7 @@ Argent said it would use the findings alongside existing clinical data in discus
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261201/pdf/0779c8hq25t400.pdf)
 
-Directors · 24 Dec 2026
+Directors · 25 Dec 2026
 
 Mr Roby Zomer Executive Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/RGT/about)
 
@@ -37709,7 +37709,7 @@ Canonical source: https://asxbiotech.com.au/companies/snt/
 
 ASX · SNT / Life sciences
 
-A$0.013 Last price · retrieved 24 Dec 2026
+A$0.013 Last price · retrieved 25 Dec 2026
 
 Market cap
 
@@ -37876,7 +37876,7 @@ The MESSAGE study update anticipated preliminary results in H1 2027. A separate 
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261030/pdf/0761jc4fjg32wz.pdf)
 
-Directors · 24 Dec 2026
+Directors · 25 Dec 2026
 
 Dr Kathleen M Metters Chair, Independent Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/SNT/about)
 
@@ -39305,7 +39305,7 @@ Canonical source: https://asxbiotech.com.au/companies/trp/
 
 ASX · TRP / Life sciences
 
-A$0.110 Last price · retrieved 24 Dec 2026
+A$0.110 Last price · retrieved 25 Dec 2026
 
 Market cap
 
@@ -39465,7 +39465,7 @@ Tissue Repair targeted April 2027 for its US FDA 510(k) submission in the Septem
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261029/pdf/075yy2qj2djy0f.pdf)
 
-Directors · 24 Dec 2026
+Directors · 25 Dec 2026
 
 Mr Anthony Charara Director, Investor Relations [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/TRP/about)
 
@@ -39738,7 +39738,7 @@ Canonical source: https://asxbiotech.com.au/companies/vbs/
 
 ASX · VBS / Life sciences
 
-A$0.037 Last price · retrieved 24 Dec 2026
+A$0.037 Last price · retrieved 25 Dec 2026
 
 Market cap
 
@@ -39899,7 +39899,7 @@ Vectus previously expected FDA written responses by mid-November 2026. This repo
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261029/pdf/075zh5nkf724m8.pdf)
 
-Directors · 24 Dec 2026
+Directors · 25 Dec 2026
 
 Dr Ronald Shnier Non Exec. Chair, Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/VBS/about)
 
@@ -40170,7 +40170,7 @@ Canonical source: https://asxbiotech.com.au/companies/vls/
 
 ASX · VLS / Life sciences
 
-A$2.87 Last price · retrieved 24 Dec 2026
+A$2.87 Last price · retrieved 25 Dec 2026
 
 Market cap
 
@@ -40315,7 +40315,7 @@ Vita forecast FY2026 sales of A$98.5–100 million and pre-tax profit of A$15.5�
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261210/pdf/077py9wcjrdz6n.pdf)
 
-Directors · 24 Dec 2026
+Directors · 25 Dec 2026
 
 Mr Henry Townsing Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/VLS/about)
 

@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/bdx/
 
 ASX · BDX / Life sciences
 
-A$0.065 Last price · retrieved 24 Dec 2026
+A$0.065 Last price · retrieved 25 Dec 2026
 
 Market cap
 
@@ -173,7 +173,7 @@ BCAL targeted a November 2026 launch. This disclosure does not confirm launch.
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261030/pdf/076190l2gcb5mz.pdf)
 
-Directors · 24 Dec 2026
+Directors · 25 Dec 2026
 
 Ms Jayne Andrea Shaw Executive Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/BDX/about)
 
