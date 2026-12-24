@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/vbs/
 
 ASX · VBS / Life sciences
 
-A$0.034 Last price · retrieved 24 Dec 2026
+A$0.037 Last price · retrieved 24 Dec 2026
 
 Market cap
 
@@ -14,7 +14,7 @@ A$2.29m
 
 Volume
 
-0
+2,780
 
 52-week range
 

@@ -13029,7 +13029,7 @@ Canonical source: https://asxbiotech.com.au/companies/ado/
 
 ASX · ADO / Life sciences
 
-A$0.014 Last price · retrieved 24 Dec 2026
+A$0.016 Last price · retrieved 24 Dec 2026
 
 Market cap
 
@@ -13037,7 +13037,7 @@ A$45.74m
 
 Volume
 
-0
+513,009
 
 52-week range
 
@@ -15958,7 +15958,7 @@ Canonical source: https://asxbiotech.com.au/companies/ave/
 
 ASX · AVE / Life sciences
 
-A$0.0080 Last price · retrieved 24 Dec 2026
+A$0.0070 Last price · retrieved 24 Dec 2026
 
 Market cap
 
@@ -15966,7 +15966,7 @@ A$27.05m
 
 Volume
 
-150,000
+434,030
 
 52-week range
 
@@ -21377,7 +21377,7 @@ A$4.94m
 
 Volume
 
-0
+2,700
 
 52-week range
 
@@ -22567,7 +22567,7 @@ A$8.03m
 
 Volume
 
-59
+422,965
 
 52-week range
 
@@ -27348,7 +27348,7 @@ A$14.62m
 
 Volume
 
-691,616
+1,887,210
 
 52-week range
 
@@ -29013,7 +29013,7 @@ A$13.62m
 
 Volume
 
-0
+22,727
 
 52-week range
 
@@ -32959,7 +32959,7 @@ A$18.54m
 
 Volume
 
-0
+700
 
 52-week range
 
@@ -34192,7 +34192,7 @@ A$9.63m
 
 Volume
 
-0
+6,853
 
 52-week range
 
@@ -34371,7 +34371,7 @@ Canonical source: https://asxbiotech.com.au/companies/pkp/
 
 ASX · PKP / Life sciences
 
-A$0.011 Last price · retrieved 24 Dec 2026
+A$0.012 Last price · retrieved 24 Dec 2026
 
 Market cap
 
@@ -34379,7 +34379,7 @@ A$14.76m
 
 Volume
 
-0
+443,793
 
 52-week range
 
@@ -39735,7 +39735,7 @@ Canonical source: https://asxbiotech.com.au/companies/vbs/
 
 ASX · VBS / Life sciences
 
-A$0.034 Last price · retrieved 24 Dec 2026
+A$0.037 Last price · retrieved 24 Dec 2026
 
 Market cap
 
@@ -39743,7 +39743,7 @@ A$2.29m
 
 Volume
 
-0
+2,780
 
 52-week range
 
@@ -40167,7 +40167,7 @@ Canonical source: https://asxbiotech.com.au/companies/vls/
 
 ASX · VLS / Life sciences
 
-A$2.88 Last price · retrieved 24 Dec 2026
+A$2.87 Last price · retrieved 24 Dec 2026
 
 Market cap
 
@@ -40175,7 +40175,7 @@ A$154.18m
 
 Volume
 
-2
+1,743
 
 52-week range
 

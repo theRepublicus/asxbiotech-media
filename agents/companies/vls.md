@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/vls/
 
 ASX · VLS / Life sciences
 
-A$2.88 Last price · retrieved 24 Dec 2026
+A$2.87 Last price · retrieved 24 Dec 2026
 
 Market cap
 
@@ -14,7 +14,7 @@ A$154.18m
 
 Volume
 
-2
+1,743
 
 52-week range
 
