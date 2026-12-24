@@ -14,7 +14,7 @@ A$20.74m
 
 Volume
 
-0
+69,637
 
 52-week range
 
