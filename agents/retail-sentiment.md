@@ -2,15 +2,15 @@
 
 Canonical source: https://asxbiotech.com.au/retail-sentiment/
 
-Helix data · 166 companies
+Community activity · 166 companies
 
 ## Retail Sentiment Tracker
 
-Hourly refresh · Last successful Helix check 26 Dec 2026, 09:21 AEDT · Newest tagged post 2026-12-22
+Hourly collection · Helix checked 26 Dec 2026, 10:02 AEDT · Latest HotCopper tag 2026-12-22
 
 67 sampled HotCopper tags across 44 companies in 30 days.
 
-Sydney calendar dates, including today. Today starts at midnight in Sydney. Changes compare equal periods. A missing tag is not a Hold. These are self-selected posts, not investor consensus. Helix test accounts are excluded.
+HotCopper tags are author selections. Bullish and bearish labels use explicit case headings, directional idea titles or reviewed research. Discussion means no assigned direction. Strawman links open company pages. Reddit is a reviewed historical sample. Public feeds can omit posts. Dates use Sydney time where timestamps include a zone, otherwise the source date. Today starts at midnight in Sydney. Changes compare equal periods. A missing tag is not a Hold. These are self-selected posts, not investor consensus. Helix test accounts are excluded.
 
 Original sample and research · 19 Nov – 18 Dec 2026
 
