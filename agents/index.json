@@ -3,7 +3,7 @@
     "title": "Australian biotech news and market data",
     "url": "https://asxbiotech.com.au/",
     "markdown": "https://asxbiotech.com.au/agents/index.md",
-    "sha256": "815160efd8ac2a70408c5a0e4083207b61ef21e30b8fc86a1843891fc7a4d5d8",
+    "sha256": "ffe117812bf18dd1f43c24e4ae989a30e4a32cba9bd359c803f07e93ca46dc32",
     "kind": "page",
     "description": "Follow Australian biotech announcements, upcoming trial milestones and sector analysis alongside ASX market data."
   },
@@ -67,7 +67,7 @@
     "title": "ASX biotech cash runway tracker | Quarterly cash burn",
     "url": "https://asxbiotech.com.au/cash-runway/",
     "markdown": "https://asxbiotech.com.au/agents/cash-runway.md",
-    "sha256": "411f128acb335dc15f6dd4cd0feb787d5cacf7c0b22f6958c1fae47a087d398f",
+    "sha256": "43ec865d6fbddc63a8727e505388c37260e93192f16e062d2cfabefb4a0eb992",
     "kind": "page",
     "description": "Compare ASX biotech cash balances, operating outflows and estimated months of cash. Screen for under 12 months and verify each Appendix 4C."
   },
@@ -969,7 +969,7 @@
     "title": "Ocean Sciences (ASX:OSS) · Share price and announcements",
     "url": "https://asxbiotech.com.au/companies/oss/",
     "markdown": "https://asxbiotech.com.au/agents/companies/oss.md",
-    "sha256": "95d53343b32b77a6e394bdf0a61eb6743d62573dff5320c4cc62a0fb054ae85e",
+    "sha256": "b568823a4d2c3d13a69b739057b5dcab50390c839394ee63c181c874194ade14",
     "ticker": "OSS",
     "company": "OCEAN SCIENCES LTD",
     "kind": "profile",
@@ -2491,7 +2491,7 @@
     "title": "ASX biotech filing search",
     "url": "https://asxbiotech.com.au/filings/",
     "markdown": "https://asxbiotech.com.au/agents/filings.md",
-    "sha256": "6f7a4b5ec5c3d079333f160598b0c05ecfd852a7a414d323f9b9dba72e2e8b3d",
+    "sha256": "e6940bc0263ade95d84f57c2e1878b18e1b4834c1d0e3d82fa23f61b9e79b170",
     "kind": "page",
     "description": "Search recent announcements, including capital raises and trading halts. Up to 12 recent disclosures per company from the coverage feed."
   },
@@ -2539,7 +2539,7 @@
     "title": "Biotech news",
     "url": "https://asxbiotech.com.au/news/",
     "markdown": "https://asxbiotech.com.au/agents/news.md",
-    "sha256": "56ccfb5ab8ae04a491b62b5d8dfd5644751c908ea3cec88013ea882492d90b04",
+    "sha256": "6afbe339eea9a42046db38252b1bec396f52372f1c25e1d474f90e10ce4f7dc5",
     "kind": "page",
     "description": "Read original ASXBiotech coverage of company announcements, clinical milestones, financing and sector trends."
   },
@@ -2635,7 +2635,7 @@
     "title": "Retail Sentiment Tracker",
     "url": "https://asxbiotech.com.au/retail-sentiment/",
     "markdown": "https://asxbiotech.com.au/agents/retail-sentiment.md",
-    "sha256": "b413961cf3e5778934116f3fa063af09406b3096143e7abe0ba87695a2b8330e",
+    "sha256": "4f0d6cbf6a91d43262acbca193d566cfb4445bb215657f51c3759f8cef279e20",
     "kind": "page",
     "description": "Compare dated, self-selected HotCopper tags with ASX biotech share prices and company research. Read What Retail Is Watching."
   },
@@ -2646,6 +2646,14 @@
     "sha256": "a8c6dbf7898e31149cf7172112959e9bd315c10feb9c15ebb3577afab2179bb4",
     "kind": "sector",
     "description": "Of 25 companies with less than a year of cash cover in September, 18 had increased their share count by at least 25% in the year to June 2026. Only two of the 16 companies with longer cover crossed that threshold."
+  },
+  {
+    "title": "Eight ASX healthcare companies cross a year of cash cover only if unused facilities count",
+    "url": "https://asxbiotech.com.au/sector/cash-runway-unused-facilities-2026/",
+    "markdown": "https://asxbiotech.com.au/agents/sector/cash-runway-unused-facilities-2026.md",
+    "sha256": "70e6986d51e8ad74dd4b1278aac7b21aa61acd03543aa9386c66a6c41da5c6a2",
+    "kind": "sector",
+    "description": "Of 42 companies with less than a year of cash at September spending rates, 12 reported unused facilities. Counting the full amounts would take eight to at least a year. Botanix explains why that can overstate access to funding."
   },
   {
     "title": "Which ASX biotech trial targets changed in 2026?",

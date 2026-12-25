@@ -54,6 +54,7 @@ Use the profile for reported facts and the analysis for interpretation. Check th
 - [Why more Sofdra prescriptions left Botanix net revenue flat](https://asxbiotech.com.au/agents/news/retail-sofdra-prescriptions.md)
 - [Retail Sentiment Tracker](https://asxbiotech.com.au/agents/retail-sentiment.md)
 - [ASX biotechs with less September cash cover had higher median share growth in the year to June](https://asxbiotech.com.au/agents/sector/biotech-monthly-2026-12.md)
+- [Eight ASX healthcare companies cross a year of cash cover only if unused facilities count](https://asxbiotech.com.au/agents/sector/cash-runway-unused-facilities-2026.md)
 - [Which ASX biotech trial targets changed in 2026?](https://asxbiotech.com.au/agents/sector/clinical-guidance-changes-2026.md)
 - [Which ASX companies have multiple clinical milestones ahead?](https://asxbiotech.com.au/agents/sector/clinical-outlook.md)
 - [41 of 123 ASX healthcare stocks rose in the latest session | 25 Dec 2026](https://asxbiotech.com.au/agents/sector/daily-2026-12-25.md)
