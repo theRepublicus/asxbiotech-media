@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Look for ownership of the results, repeatable material specifications and customer qualification. The scheduled end of the research agreement alone does not establish demand for RapidGraphite.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/ivg/#read-0) [The loss widened by A$357,560](https://asxbiotech.com.au/company-research/ivg/#read-1) [Operating cash flow](https://asxbiotech.com.au/company-research/ivg/#read-2)
+
 ### Evidence to follow
 
 RapidGraphite research with Curtin University · Non-clinical materials research. [Program source](https://announcements.asx.com.au/asxpdf/20261021/pdf/075l51gv5fhgnw.pdf)

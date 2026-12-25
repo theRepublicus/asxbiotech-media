@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Database lock fixes the dataset for analysis. Check the prespecified test threshold and missed cases before judging whether results support the proposed use of Cxbladder Triage.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/peb/#read-0) [The loss widened by NZ$5.84m](https://asxbiotech.com.au/company-research/peb/#read-1) [Operating cash flow](https://asxbiotech.com.au/company-research/peb/#read-2) [Trial dates](https://asxbiotech.com.au/company-research/peb/#read-3)
+
 ### Evidence to follow
 
 Cxbladder Triage · Marketed (US lab-developed test); Medicare coverage effective 20 Dec 2026. [Program source](https://announcements.asx.com.au/asxpdf/20261106/pdf/0769670qn8td2k.pdf)

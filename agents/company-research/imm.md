@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Separate IMP761 development plans from efti results. A decision to advance one molecule does not change the evidence for the other, even when the updates appear in the same announcement.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/imm/#read-0) [Operating cash flow](https://asxbiotech.com.au/company-research/imm/#read-2) [Trial dates](https://asxbiotech.com.au/company-research/imm/#read-3)
+
 ### Evidence to follow
 
 Eftilagimod alfa (efti), soft tissue sarcoma · Phase 2. [Program source](https://announcements.asx.com.au/asxpdf/20260911/pdf/073zl69kd2xxpc.pdf)

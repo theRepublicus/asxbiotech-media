@@ -20,7 +20,9 @@ Volume
 
 $0.032 – $0.099
 
-[Filings](https://asxbiotech.com.au/companies/ivx/#announcements) [Watch](https://asxbiotech.com.au/companies/ivx/#catalysts) [Financials](https://asxbiotech.com.au/companies/ivx/#financials) [Dilution](https://asxbiotech.com.au/companies/ivx/#ownership) [Company](https://asxbiotech.com.au/companies/ivx/#company)
+[Cash on hand ↘ 0.512m Quarterly](https://asxbiotech.com.au/companies/ivx/#funds) [Ownership dilution ↘ 22.28% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/ivx/#ownership) [Next milestone ↘ Timing unconfirmed Further wet AMD preclinical results](https://asxbiotech.com.au/companies/ivx/#catalysts)
+
+[Filings](https://asxbiotech.com.au/companies/ivx/#announcements) [Watch](https://asxbiotech.com.au/companies/ivx/#catalysts) [Financials](https://asxbiotech.com.au/companies/ivx/#financials) [Dilution](https://asxbiotech.com.au/companies/ivx/#ownership) [Company](https://asxbiotech.com.au/companies/ivx/#company) [Guidance history](https://asxbiotech.com.au/companies/ivx/#guidance)
 
 ### Share price
 

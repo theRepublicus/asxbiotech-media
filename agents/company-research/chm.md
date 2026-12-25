@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Check the number of participants still under observation and time since treatment. A response rate calculated from a smaller group can obscure what happened to the original cohort.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/chm/#read-0) [The loss widened by A$8.38m](https://asxbiotech.com.au/company-research/chm/#read-1) [What moved the cash balance?](https://asxbiotech.com.au/company-research/chm/#read-2)
+
 ### Evidence to follow
 
 CHM CDH17 · Phase 1/2 enrolment and dosing stopped. [Program source](https://announcements.asx.com.au/asxpdf/20261029/pdf/075zjdwmbptf4p.pdf)

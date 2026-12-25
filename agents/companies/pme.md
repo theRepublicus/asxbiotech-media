@@ -24,7 +24,9 @@ $261.86 – $269.87
 
 $107.75 – $284.16
 
-[Filings](https://asxbiotech.com.au/companies/pme/#announcements) [Catalysts](https://asxbiotech.com.au/companies/pme/#catalysts) [Financials](https://asxbiotech.com.au/companies/pme/#financials) [Dilution](https://asxbiotech.com.au/companies/pme/#ownership) [Company](https://asxbiotech.com.au/companies/pme/#company)
+[Cash on hand ↘ 146.482m Annual](https://asxbiotech.com.au/companies/pme/#funds) [Ownership dilution ↘ 0.01% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/pme/#ownership) [Next milestone ↘ 1Q CY27 · Company milestone Beth Israel Lahey Health (A$90m, 7 years) go-live](https://asxbiotech.com.au/companies/pme/#catalysts)
+
+[Filings](https://asxbiotech.com.au/companies/pme/#announcements) [Catalysts](https://asxbiotech.com.au/companies/pme/#catalysts) [Financials](https://asxbiotech.com.au/companies/pme/#financials) [Dilution](https://asxbiotech.com.au/companies/pme/#ownership) [Company](https://asxbiotech.com.au/companies/pme/#company) [Guidance history](https://asxbiotech.com.au/companies/pme/#guidance)
 
 ### Share price
 

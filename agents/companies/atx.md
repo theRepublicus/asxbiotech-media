@@ -24,7 +24,9 @@ $0.084 – $0.086
 
 $0.070 – $0.275
 
-[Filings](https://asxbiotech.com.au/companies/atx/#announcements) [Catalysts](https://asxbiotech.com.au/companies/atx/#catalysts) [Financials](https://asxbiotech.com.au/companies/atx/#financials) [Dilution](https://asxbiotech.com.au/companies/atx/#ownership) [Company](https://asxbiotech.com.au/companies/atx/#company)
+[Cash on hand ↘ A$20.773m 30 Sep 2026](https://asxbiotech.com.au/companies/atx/#funds) [Cash runway ↘ 20.2 months At reported outflow from 30 Sep 2026](https://asxbiotech.com.au/companies/atx/#funds) [Ownership dilution ↘ 0.05% 30 Sep 2025 to 30 Sep 2026](https://asxbiotech.com.au/companies/atx/#ownership) [Next milestone ↘ Late 2026 · Company guidance First patient dosed in the Lilly olomorasib lung trial](https://asxbiotech.com.au/companies/atx/#catalysts)
+
+[Filings](https://asxbiotech.com.au/companies/atx/#announcements) [Catalysts](https://asxbiotech.com.au/companies/atx/#catalysts) [Financials](https://asxbiotech.com.au/companies/atx/#financials) [Dilution](https://asxbiotech.com.au/companies/atx/#ownership) [Company](https://asxbiotech.com.au/companies/atx/#company) [Guidance history](https://asxbiotech.com.au/companies/atx/#guidance)
 
 ### Share price
 

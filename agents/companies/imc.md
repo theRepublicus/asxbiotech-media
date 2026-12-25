@@ -24,7 +24,9 @@ $0.057 – $0.057
 
 $0.026 – $0.065
 
-[Filings](https://asxbiotech.com.au/companies/imc/#announcements) [Watch](https://asxbiotech.com.au/companies/imc/#catalysts) [Financials](https://asxbiotech.com.au/companies/imc/#financials) [Dilution](https://asxbiotech.com.au/companies/imc/#ownership) [Company](https://asxbiotech.com.au/companies/imc/#company)
+[Cash on hand ↘ 9.018m Annual](https://asxbiotech.com.au/companies/imc/#funds) [Cash runway ↘ 33.2 months At reported outflow from Annual](https://asxbiotech.com.au/companies/imc/#funds) [Ownership dilution ↘ 27.53% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/imc/#ownership) [Next milestone ↘ Timing unconfirmed FDA End-of-Phase 2 meeting for Travelan](https://asxbiotech.com.au/companies/imc/#catalysts)
+
+[Filings](https://asxbiotech.com.au/companies/imc/#announcements) [Watch](https://asxbiotech.com.au/companies/imc/#catalysts) [Financials](https://asxbiotech.com.au/companies/imc/#financials) [Dilution](https://asxbiotech.com.au/companies/imc/#ownership) [Company](https://asxbiotech.com.au/companies/imc/#company) [Guidance history](https://asxbiotech.com.au/companies/imc/#guidance)
 
 ### Share price
 

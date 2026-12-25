@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Follow product launches through customer qualification and repeat production orders. Development revenue and recurring consumable sales can have very different margins.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/trj/#read-0) [Operating cash flow](https://asxbiotech.com.au/company-research/trj/#read-2)
+
 ### Evidence to follow
 
 Components and Consumables · Marketed. [Program source](https://announcements.asx.com.au/asxpdf/20260827/pdf/07396w47btvy2h.pdf)

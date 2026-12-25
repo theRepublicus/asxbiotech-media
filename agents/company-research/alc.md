@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Count hospitals using the system in daily care and compare that number with contracted sites. A gap can push recurring service revenue into later periods even after an agreement is signed.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/alc/#read-1) [Net earnings rose by A$640,000](https://asxbiotech.com.au/company-research/alc/#read-2) [Operating cash flow](https://asxbiotech.com.au/company-research/alc/#read-3)
+
 ASX:ALC · Reviewed 23 December 2026
 
 ### What does the Miya Flow contract tell us about hospital adoption?

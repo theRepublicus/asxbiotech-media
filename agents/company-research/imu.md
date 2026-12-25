@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Compare the third cohort with earlier cohorts at the same time after treatment. A shorter observation window can make a newly reported response look more durable than the evidence allows.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/imu/#read-0) [The loss widened by A$58.07m](https://asxbiotech.com.au/company-research/imu/#read-1) [What moved the cash balance?](https://asxbiotech.com.au/company-research/imu/#read-2)
+
 ### Evidence to follow
 
 Azer-cel · Phase 1b data presented. [Program source](https://announcements.asx.com.au/asxpdf/20261214/pdf/077tbmb2g8jnnx.pdf)

@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Identify which licences are in place and whether customers have booked production. Compare actual batches with the Brisbane operation before attributing group sales growth to Scotland.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/bls/#read-0) [Net earnings rose by A$10.50m](https://asxbiotech.com.au/company-research/bls/#read-1) [Operating cash flow](https://asxbiotech.com.au/company-research/bls/#read-2)
+
 ### Evidence to follow
 
 Brisbane GMP contract manufacturing and white label (medicinal cannabis) · Marketed (TGA, Office of Drug Control and Queensland Health licences; 24 products registered for export on the ARTG in FY26). [Program source](https://announcements.asx.com.au/asxpdf/20260831/pdf/073httxbfqghnt.pdf)

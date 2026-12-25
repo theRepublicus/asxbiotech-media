@@ -12,7 +12,15 @@ Snapshot 25 December 2026
 
 ### Key takeaways
 
-A St Leonards initiation visit prepares a site to recruit. Look for patients screened and treated across active HARNESS-1 sites. EMILI enrolment concerns a different cancer and cannot answer that question.
+A St Leonards initiation visit prepares a site to recruit.
+
+Look for patients screened and treated across active HARNESS-1 sites.
+
+EMILI enrolment concerns a different cancer and cannot answer that question.
+
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/rac/#read-1) [The loss widened by A$6.30m](https://asxbiotech.com.au/company-research/rac/#read-2) [Operating cash flow](https://asxbiotech.com.au/company-research/rac/#read-3) [Trial dates](https://asxbiotech.com.au/company-research/rac/#read-4)
 
 ASX:RAC · Reviewed 23 December 2026
 

@@ -20,7 +20,9 @@ Volume
 
 $2.27 – $2.90
 
-[Filings](https://asxbiotech.com.au/companies/vls/#announcements) [Watch](https://asxbiotech.com.au/companies/vls/#catalysts) [Financials](https://asxbiotech.com.au/companies/vls/#financials) [Dilution](https://asxbiotech.com.au/companies/vls/#ownership) [Company](https://asxbiotech.com.au/companies/vls/#company)
+[Cash on hand ↘ 35.564m Annual](https://asxbiotech.com.au/companies/vls/#funds) [Ownership dilution ↘ 0.84% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/vls/#ownership) [Next milestone ↘ Timing unconfirmed FY2026 results versus management guidance](https://asxbiotech.com.au/companies/vls/#catalysts)
+
+[Filings](https://asxbiotech.com.au/companies/vls/#announcements) [Watch](https://asxbiotech.com.au/companies/vls/#catalysts) [Financials](https://asxbiotech.com.au/companies/vls/#financials) [Dilution](https://asxbiotech.com.au/companies/vls/#ownership) [Company](https://asxbiotech.com.au/companies/vls/#company) [Guidance history](https://asxbiotech.com.au/companies/vls/#guidance)
 
 ### Share price
 

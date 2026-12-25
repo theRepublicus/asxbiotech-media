@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Look for agreement on the study population and endpoint required for the proposed indication. Existing over-the-counter sales answer a separate question about consumer demand.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/imc/#read-0) [The loss narrowed by A$1.54m](https://asxbiotech.com.au/company-research/imc/#read-1) [Operating cash flow](https://asxbiotech.com.au/company-research/imc/#read-2)
+
 ### Evidence to follow
 
 Travelan (IMM-124E) over-the-counter · Marketed. [Program source](https://announcements.asx.com.au/asxpdf/20261211/pdf/077qtvt6684l2d.pdf)

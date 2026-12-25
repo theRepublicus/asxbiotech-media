@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Separate recurring DAYBUE royalties from any milestone receipts in the partner accounts. An NNZ-2591 filing would advance a separate program without changing the royalty base for DAYBUE.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/neu/#read-1) [Net earnings fell by A$111.60m](https://asxbiotech.com.au/company-research/neu/#read-2) [Operating cash flow](https://asxbiotech.com.au/company-research/neu/#read-3) [Trial dates](https://asxbiotech.com.au/company-research/neu/#read-4)
+
 ASX:NEU · Reviewed 23 December 2026
 
 ### How much of Neuren’s trofinetide guidance comes from a single sale milestone?

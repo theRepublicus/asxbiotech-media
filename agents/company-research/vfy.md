@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Separate the device listing from installed freezers and paying LifeChain users. Hardware placements and continuing software fees should be measured independently.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/vfy/#read-0) [The loss narrowed by A$16.54m](https://asxbiotech.com.au/company-research/vfy/#read-1) [Operating cash flow](https://asxbiotech.com.au/company-research/vfy/#read-2) [Trial dates](https://asxbiotech.com.au/company-research/vfy/#read-3)
+
 ### Evidence to follow
 
 Guardion freezer and LifeChain software: US blood (platelets, red cells, plasma) · Pre-commercial: research-use units placed; FDA Class II device listing pending. [Program source](https://announcements.asx.com.au/asxpdf/20261028/pdf/075w2696vdjbq8.pdf)

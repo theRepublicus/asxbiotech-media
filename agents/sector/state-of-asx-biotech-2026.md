@@ -12,7 +12,11 @@ Prices through 18 December 2026
 
 ### Key takeaways
 
-Of 101 companies tracked from 31 December 2025 to 18 December 2026, 34 saw their share price fall by at least half. Only 32 rose. We look at the biggest winners and losers, the cost of dilution and what to watch in 2027.
+Of 101 companies tracked from 31 December 2025 to 18 December 2026, 34 saw their share price fall by at least half.
+
+Only 32 rose.
+
+We look at the biggest winners and losers, the cost of dilution and what to watch in 2027.
 
 [Download the report (PDF, 6 pages)](https://asxbiotech.com.au/assets/reports/State-of-ASX-Biotech-2026.pdf) · [Get the data (CSV)](https://asxbiotech.com.au/assets/reports/State-of-ASX-Biotech-2026.csv)
 

@@ -24,7 +24,9 @@ $1.72 – $1.78
 
 $1.60 – $3.31
 
-[Research note →](https://asxbiotech.com.au/company-research/msb/#evidence) [Filings](https://asxbiotech.com.au/companies/msb/#announcements) [Catalysts](https://asxbiotech.com.au/companies/msb/#catalysts) [Financials](https://asxbiotech.com.au/companies/msb/#financials) [Dilution](https://asxbiotech.com.au/companies/msb/#ownership) [Company](https://asxbiotech.com.au/companies/msb/#company)
+[Cash on hand ↘ 98.545m Quarterly](https://asxbiotech.com.au/companies/msb/#funds) [Cash runway ↘ 138.9 months At reported outflow from Quarterly](https://asxbiotech.com.au/companies/msb/#funds) [Ownership dilution ↘ 1.29% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/msb/#ownership) [Next milestone ↘ Mid-2027 · Company target Rexlemestrocel-L back pain trial topline results](https://asxbiotech.com.au/companies/msb/#catalysts)
+
+[Research note →](https://asxbiotech.com.au/company-research/msb/#evidence) [Filings](https://asxbiotech.com.au/companies/msb/#announcements) [Catalysts](https://asxbiotech.com.au/companies/msb/#catalysts) [Financials](https://asxbiotech.com.au/companies/msb/#financials) [Dilution](https://asxbiotech.com.au/companies/msb/#ownership) [Company](https://asxbiotech.com.au/companies/msb/#company) [Guidance history](https://asxbiotech.com.au/companies/msb/#guidance)
 
 ### Share price
 

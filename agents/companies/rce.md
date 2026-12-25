@@ -24,7 +24,9 @@ $0.340 – $0.360
 
 $0.265 – $0.730
 
-[Filings](https://asxbiotech.com.au/companies/rce/#announcements) [Catalysts](https://asxbiotech.com.au/companies/rce/#catalysts) [Financials](https://asxbiotech.com.au/companies/rce/#financials) [Dilution](https://asxbiotech.com.au/companies/rce/#ownership) [Company](https://asxbiotech.com.au/companies/rce/#company)
+[Cash on hand ↘ 1.040m Quarterly](https://asxbiotech.com.au/companies/rce/#funds) [Cash runway ↘ 0.8 months At reported outflow from Quarterly](https://asxbiotech.com.au/companies/rce/#funds) [Ownership dilution ↘ 0.28% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/rce/#ownership) [Next milestone ↘ Later in December 2026 · Company guidance Independent DMC unblinds 75 patients and gives its recommendation](https://asxbiotech.com.au/companies/rce/#catalysts)
+
+[Filings](https://asxbiotech.com.au/companies/rce/#announcements) [Catalysts](https://asxbiotech.com.au/companies/rce/#catalysts) [Financials](https://asxbiotech.com.au/companies/rce/#financials) [Dilution](https://asxbiotech.com.au/companies/rce/#ownership) [Company](https://asxbiotech.com.au/companies/rce/#company) [Guidance history](https://asxbiotech.com.au/companies/rce/#guidance)
 
 ### Share price
 

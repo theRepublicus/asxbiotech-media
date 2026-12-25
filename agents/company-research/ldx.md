@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Check whether discussions with BARDA lead to a defined paediatric study. A new age group would require evidence beyond the population covered by the existing US indication.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/ldx/#read-0) [The loss narrowed by US$2.23m](https://asxbiotech.com.au/company-research/ldx/#read-1) [Operating cash flow](https://asxbiotech.com.au/company-research/ldx/#read-2) [Trial dates](https://asxbiotech.com.au/company-research/ldx/#read-3)
+
 ### Evidence to follow
 
 FebriDx (US, ages 12 to 64) · Approved (FDA 510(k) with CLIA waiver, 27 Mar 2026). [Program source](https://announcements.asx.com.au/asxpdf/20261215/pdf/077vf88r5fch5f.pdf)

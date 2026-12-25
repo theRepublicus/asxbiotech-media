@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Separate the annualised savings estimate from savings achieved during the half. Implementation costs and changes in scan volumes can obscure the underlying result.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/idx/#read-0) [Net earnings rose by A$17.20m](https://asxbiotech.com.au/company-research/idx/#read-1) [Operating cash flow](https://asxbiotech.com.au/company-research/idx/#read-2)
+
 ### Evidence to follow
 
 Australian imaging clinics and hospital contracts · Marketed. [Program source](https://announcements.asx.com.au/asxpdf/20260825/pdf/0735l08x9hs91r.pdf)

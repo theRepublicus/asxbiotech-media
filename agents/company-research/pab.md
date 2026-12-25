@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Check safety and exposure across the reported groups before interpreting any early activity signal. A small Phase 1a study has limited power to establish clinical benefit.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/pab/#read-0) [The loss widened by A$402,140](https://asxbiotech.com.au/company-research/pab/#read-1) [What moved the cash balance?](https://asxbiotech.com.au/company-research/pab/#read-2) [Trial dates](https://asxbiotech.com.au/company-research/pab/#read-3)
+
 ### Evidence to follow
 
 RLS-2202 · Phase 1a dosing completed. [Program source](https://announcements.asx.com.au/asxpdf/20261217/pdf/077ydk9btnnyx5.pdf)

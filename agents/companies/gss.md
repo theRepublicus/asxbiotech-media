@@ -20,7 +20,9 @@ Volume
 
 $0.050 – $0.250
 
-[Filings](https://asxbiotech.com.au/companies/gss/#announcements) [Watch](https://asxbiotech.com.au/companies/gss/#catalysts) [Financials](https://asxbiotech.com.au/companies/gss/#financials) [Dilution](https://asxbiotech.com.au/companies/gss/#ownership) [Company](https://asxbiotech.com.au/companies/gss/#company)
+[Cash on hand ↘ A$20.931m 30 Sep 2026](https://asxbiotech.com.au/companies/gss/#funds) [Cash runway ↘ 63.9 months At reported outflow from 30 Sep 2026](https://asxbiotech.com.au/companies/gss/#funds) [Ownership dilution ↘ 0.00% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/gss/#ownership) [Next milestone ↘ Timing unconfirmed Standalone strategy following the end of the proposed merger](https://asxbiotech.com.au/companies/gss/#catalysts)
+
+[Filings](https://asxbiotech.com.au/companies/gss/#announcements) [Watch](https://asxbiotech.com.au/companies/gss/#catalysts) [Financials](https://asxbiotech.com.au/companies/gss/#financials) [Dilution](https://asxbiotech.com.au/companies/gss/#ownership) [Company](https://asxbiotech.com.au/companies/gss/#company) [Guidance history](https://asxbiotech.com.au/companies/gss/#guidance)
 
 ### Share price
 

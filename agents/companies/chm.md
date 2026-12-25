@@ -16,7 +16,9 @@ Volume
 
 $0.0030 – $0.300
 
-[Filings](https://asxbiotech.com.au/companies/chm/#announcements) [Watch](https://asxbiotech.com.au/companies/chm/#catalysts) [Financials](https://asxbiotech.com.au/companies/chm/#financials) [Dilution](https://asxbiotech.com.au/companies/chm/#ownership) [Company](https://asxbiotech.com.au/companies/chm/#company)
+[Cash on hand ↘ A$1.347m 30 Sep 2026](https://asxbiotech.com.au/companies/chm/#funds) [Cash runway ↘ 2.4 months At reported outflow from 30 Sep 2026](https://asxbiotech.com.au/companies/chm/#funds) [Ownership dilution ↘ 63.18% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/chm/#ownership) [Next milestone ↘ Timing unconfirmed Follow-up for remaining participants after the safety review](https://asxbiotech.com.au/companies/chm/#catalysts)
+
+[Filings](https://asxbiotech.com.au/companies/chm/#announcements) [Watch](https://asxbiotech.com.au/companies/chm/#catalysts) [Financials](https://asxbiotech.com.au/companies/chm/#financials) [Dilution](https://asxbiotech.com.au/companies/chm/#ownership) [Company](https://asxbiotech.com.au/companies/chm/#company) [Guidance history](https://asxbiotech.com.au/companies/chm/#guidance)
 
 ### Share price
 

@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Look for confirmation of funding, study approval and first enrolment for TRP-8803. A proposed study leaves the timing of both expenditure and results uncertain.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/enp/#read-0) [The loss narrowed by A$463,350](https://asxbiotech.com.au/company-research/enp/#read-1) [Operating cash flow](https://asxbiotech.com.au/company-research/enp/#read-2)
+
 ### Evidence to follow
 
 TRP-8803 for major depressive disorder · Phase 2 proposed. [Program source](https://announcements.asx.com.au/asxpdf/20261210/pdf/077pdy76y15l1c.pdf)

@@ -24,7 +24,9 @@ $0.645 – $0.675
 
 $0.300 – $1.05
 
-[Filings](https://asxbiotech.com.au/companies/hls/#announcements) [Catalysts](https://asxbiotech.com.au/companies/hls/#catalysts) [Financials](https://asxbiotech.com.au/companies/hls/#financials) [Dilution](https://asxbiotech.com.au/companies/hls/#ownership) [Company](https://asxbiotech.com.au/companies/hls/#company)
+[Cash on hand ↘ 67.200m Annual](https://asxbiotech.com.au/companies/hls/#funds) [Ownership dilution ↘ 0.00% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/hls/#ownership) [Next milestone ↘ H2 FY27 · Company guidance Completion of the Agilex Biolabs sale to Novotech once FIRB approves](https://asxbiotech.com.au/companies/hls/#catalysts)
+
+[Filings](https://asxbiotech.com.au/companies/hls/#announcements) [Catalysts](https://asxbiotech.com.au/companies/hls/#catalysts) [Financials](https://asxbiotech.com.au/companies/hls/#financials) [Dilution](https://asxbiotech.com.au/companies/hls/#ownership) [Company](https://asxbiotech.com.au/companies/hls/#company) [Guidance history](https://asxbiotech.com.au/companies/hls/#guidance)
 
 ### Share price
 

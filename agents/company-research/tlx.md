@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Check the precise ITM-11 regulatory condition and any other outstanding approvals in the transaction documents. A development affecting the deal should be assessed separately from Illuccix sales.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/tlx/#read-1) [From profit to loss despite higher revenue](https://asxbiotech.com.au/company-research/tlx/#read-2) [Operating cash flow](https://asxbiotech.com.au/company-research/tlx/#read-3) [Trial dates](https://asxbiotech.com.au/company-research/tlx/#read-4)
+
 ASX:TLX · Reviewed 23 December 2026
 
 ### Which FDA filing matters for Telix’s acquisition of ITM?

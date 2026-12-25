@@ -20,7 +20,9 @@ Volume
 
 $0.0080 – $0.025
 
-[Filings](https://asxbiotech.com.au/companies/cyv/#announcements) [Watch](https://asxbiotech.com.au/companies/cyv/#catalysts) [Financials](https://asxbiotech.com.au/companies/cyv/#financials) [Dilution](https://asxbiotech.com.au/companies/cyv/#ownership) [Company](https://asxbiotech.com.au/companies/cyv/#company)
+[Cash on hand ↘ A$27.463m 30 Sep 2026](https://asxbiotech.com.au/companies/cyv/#funds) [Cash runway ↘ 34.9 months At reported outflow from 30 Sep 2026](https://asxbiotech.com.au/companies/cyv/#funds) [Ownership dilution ↘ 9.99% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/cyv/#ownership) [Next milestone ↘ Timing unconfirmed Second scientific decision on CYV-101](https://asxbiotech.com.au/companies/cyv/#catalysts)
+
+[Filings](https://asxbiotech.com.au/companies/cyv/#announcements) [Watch](https://asxbiotech.com.au/companies/cyv/#catalysts) [Financials](https://asxbiotech.com.au/companies/cyv/#financials) [Dilution](https://asxbiotech.com.au/companies/cyv/#ownership) [Company](https://asxbiotech.com.au/companies/cyv/#company) [Guidance history](https://asxbiotech.com.au/companies/cyv/#guidance)
 
 ### Share price
 

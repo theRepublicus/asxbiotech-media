@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Compare the MESSAGE results with the scope of the discontinued work. Publication of study data can still inform the science without implying that company-funded development has restarted.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/snt/#read-0) [The loss widened by A$1.08m](https://asxbiotech.com.au/company-research/snt/#read-1) [Operating cash flow](https://asxbiotech.com.au/company-research/snt/#read-2) [Trial dates](https://asxbiotech.com.au/company-research/snt/#read-3)
+
 ### Evidence to follow
 
 SNT-9465 for skin scarring · Development discontinued. [Program source](https://announcements.asx.com.au/asxpdf/20261216/pdf/077x3k8s3tsv4v.pdf)

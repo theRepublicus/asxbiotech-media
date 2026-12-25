@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Check how the pivotal study classified children against the reference assessment, including inconclusive results. A submission date alone gives no measure of diagnostic accuracy.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/bb1/#read-0) [The loss widened by A$1.51m](https://asxbiotech.com.au/company-research/bb1/#read-1) [Operating cash flow](https://asxbiotech.com.au/company-research/bb1/#read-2) [Trial dates](https://asxbiotech.com.au/company-research/bb1/#read-3)
+
 ### Evidence to follow
 
 BlinkLab Dx 1 (autism) · US pivotal study for FDA 510(k); pilot 84% sensitivity, 85% specificity in 485 children. [Program source](https://announcements.asx.com.au/asxpdf/20261029/pdf/075ycfz7bb7wdw.pdf)

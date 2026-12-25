@@ -1,0 +1,96 @@
+:root{--read-blue:#164e89;--read-rule:#d7e1eb;--read-paper:#f4f8fc}
+.top nav[aria-label=Main]{display:flex;gap:clamp(10px,1.45vw,24px);flex-wrap:wrap}
+.top nav[aria-label=Main] a,.jump a,.extra-links a,.profile-tabs a{display:inline-flex;align-items:center;min-height:44px}
+.top nav[aria-label=Main] a{font-size:15px;padding:0}
+.extra-links,.jump{display:flex;align-items:center;gap:0 18px;flex-wrap:wrap}
+.jump{margin-block:14px!important;border-block:1px solid var(--read-rule);font-size:14px;font-weight:600;color:var(--read-blue)}
+:where(article,section,h2,details)[id]{scroll-margin-top:110px}
+:focus-visible{outline:3px solid #1764ad;outline-offset:3px}
+main .front a.lead{display:flex;flex-direction:column;justify-content:center;gap:22px;background:#fff;color:#10263b;padding:clamp(16px,2.2vw,34px);border:1px solid var(--read-rule);border-top:4px solid var(--read-blue);min-height:auto}
+main .front a.lead>div{padding:0;width:100%;margin:0}
+main .front .lead h1{font-size:clamp(29px,3.3vw,48px);line-height:1.09;margin:12px 0;color:#112b42;text-wrap:balance}
+main .front .lead p{font-size:18px;line-height:1.55;margin:0;color:#364c60}
+main .front .lead .news-ticker,main .front .lead-trend b{color:var(--read-blue)}
+main .front a.lead>.lead-trend{background:var(--read-paper);border-radius:6px;padding:14px}
+main .lead .lead-trend>div{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:15px;font-variant-numeric:tabular-nums}
+main .lead .lead-trend span{color:#38536b;font-size:13px;font-weight:500}
+.lead-trend svg{width:100%;display:block;margin-block:6px}
+main .front .article-row b,main #sector-analysis .copy b{font-size:18px;line-height:1.32}
+main #sector-analysis .copy p{font-size:16px;line-height:1.5;max-width:76ch}
+main #sector-analysis{margin-top:28px}
+.more-stories summary{padding:15px 0;color:var(--read-blue);font-weight:650;cursor:pointer}
+main .front.lower{align-items:start}
+.leaders h3{font-size:16px;margin:18px 0 4px}
+.leaders .mover{padding:9px 0;border-top:1px solid var(--read-rule)}
+.leaders .mover .pricegrid{border:none;padding:0;font-size:15px}
+.leaders small{display:block;font-size:14px;line-height:1.45;color:#496076}
+.leaders .mover>small{margin-top:5px}
+.desk-tools{padding:20px 0;border:0;margin-top:24px}
+.quick{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(218px,100%),1fr));gap:12px;margin:18px 0}
+main .quick>a{background:var(--read-paper);border-top:3px solid #386890;border-radius:4px;display:block;padding:16px;color:#39516a;font-size:15px;line-height:1.45;overflow-wrap:anywhere}
+main .quick>a:hover{background:#e7f1fa}
+main .quick>a b{display:block;font-size:20px;line-height:1.25;color:#102c45;margin:4px 0;font-variant-numeric:tabular-nums}
+main .quick>a small{font-size:14px;letter-spacing:0;color:var(--read-blue);font-weight:600}
+main .profile .profile-block p, main .profile .milestone,main .profile .disclosure,main .profile details p{font-size:16px;line-height:1.55}
+main .profile-tabs{flex-wrap:wrap;gap:0 18px}
+main .reading.story>:not(#price-chart):not(.issuer-depth):not(.clinical-dates){max-width:720px!important;margin-inline:auto!important}
+main .reading.story h1{font-size:clamp(29px,3.4vw,46px);line-height:1.12;text-wrap:balance}
+main .reading.story{--copy-size:18px}
+main .reading.story :is(p,li):not(.pxc *){font-size:var(--copy-size);line-height:1.65;max-width:72ch;overflow-wrap:anywhere}
+main .reading.story>p{margin-block:0 1.1em}
+main .reading.story>h2{font-size:clamp(22px,2.2vw,29px);margin-block:1.4em .5em}
+main .reading.story .story-key{padding:16px 20px;background:var(--read-paper);border:0;border-left:3px solid var(--read-blue);border-radius:3px}
+main .story-key ul{padding-left:1.15em;margin:8px 0 0}
+main .story-key li+li{margin-top:.45em}
+main .story-key li::marker{color:var(--read-blue)}
+main #price-chart{margin:22px auto}
+main .story table,main .profile table{font-variant-numeric:tabular-nums}
+main :is(.story,.profile) table :is(td,th):not(:first-child){text-align:right}
+main :is(.story,.profile) table :is(td,th){border-inline:none;padding-block:10px}
+@media(max-width:1060px){
+ header .top{display:flex;flex-wrap:wrap;height:auto;align-items:center;gap:4px 14px}
+ header .top nav[aria-label=Main]{order:5;width:100%;justify-content:space-between;gap:0 10px}
+ header .top .search{margin-left:auto}
+}
+@media(max-width:680px){
+ header .top nav[aria-label=Main]{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0}
+ header .top nav[aria-label=Main] a{justify-content:center;min-height:44px;font-size:14px}
+ header:has(.top){position:static}
+ main .reading.story{--copy-size:17px}
+ main .reading.story .story-key{padding:14px}
+ main .front .lead p{font-size:17px}
+ main .lead .lead-trend span{font-size:12px}
+ main .quick{grid-template-columns:1fr 1fr;gap:8px}
+ main .quick>a{padding:11px;font-size:14px}
+ main .quick>a b{font-size:17px}
+ main .quick>a:last-child:nth-child(odd){grid-column:1/-1}
+ main .jump{gap:0 14px}
+ main .profile-tabs a{font-size:14px}
+ main .leaders .pricegrid .issuer{min-width:0;overflow-wrap:anywhere}
+}
+@media(max-width:365px){main .quick{grid-template-columns:1fr}}
+header .top nav[aria-label=Main] a:nth-child(n){grid-column:auto}
+main .profile details:target{outline:2px solid var(--read-blue)}
+main .leaders .mover .pricegrid{grid-template-columns:minmax(0,1.6fr) 1fr 1fr}
+main .leaders .mover svg{display:none}
+main .leaders .mover .issuer .muted{white-space:normal}
+main .leaders .mover .close-date{display:none}
+main .research p{max-width:72ch;font-size:16px;line-height:1.55}
+@media(max-width:680px){
+ main .reading.story>h1{margin-top:12px}
+ main .reading.story .story-tags{margin-block:10px}
+ main .reading.story .byline,main .reading.story .story-source{margin-block:6px}
+ main .jump{margin-block:8px!important}
+}
+main .reading.story .guide{margin-block:8px!important;border:0;background:none;padding:0}
+main .guide summary{font-size:15px;line-height:44px;font-weight:600;cursor:pointer;color:var(--read-blue)}
+main .guide .jump{margin:0!important}
+main .leaders .mover>a{min-height:44px}
+main .profile .profile-tabs{overflow:visible}
+@media(min-width:1050px){
+ main .leaders .mover .pricegrid{min-height:30px}
+ main .leaders .mover .issuer .muted{display:none}
+}
+main .issue-link p,main .resources p{font-size:16px;line-height:1.55;max-width:70ch}
+main .resources a{min-height:44px;display:flex;align-items:center}
+main #price-chart .pxc label{min-height:40px}

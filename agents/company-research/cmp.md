@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Check the exact indication and device version covered by each clearance. A new submission can expand the potential use of Somfit without changing what clinicians may order today.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/cmp/#read-0) [From loss to profit](https://asxbiotech.com.au/company-research/cmp/#read-1) [Operating cash flow](https://asxbiotech.com.au/company-research/cmp/#read-2) [Trial dates](https://asxbiotech.com.au/company-research/cmp/#read-3)
+
 ### Evidence to follow
 
 Somfit and NEXUS 360 (home sleep testing and SaaS) · Approved (FDA 510(k) cleared; Somfit D cleared Sep 2025). [Program source](https://announcements.asx.com.au/asxpdf/20261111/pdf/076glbfpnrk274.pdf)

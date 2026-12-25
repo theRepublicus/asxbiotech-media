@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Compare recurring test kit revenue with the cost of supporting instruments and sales staff. The volume of tests per customer matters as much as the number of instruments placed.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/gss/#read-0) [What moved the cash balance?](https://asxbiotech.com.au/company-research/gss/#read-2)
+
 ### Evidence to follow
 
 EasyScreen infectious disease diagnostics · Commercial diagnostics. [Program source](https://announcements.asx.com.au/asxpdf/20260922/pdf/074c69tx34knzq.pdf)

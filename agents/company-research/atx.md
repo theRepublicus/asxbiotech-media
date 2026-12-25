@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Check which partner drug and patient group the update covers. Results with one combination cannot establish what Narmafotinib contributes in another without a suitable comparison.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/atx/#read-0) [Operating cash flow](https://asxbiotech.com.au/company-research/atx/#read-2) [Trial dates](https://asxbiotech.com.au/company-research/atx/#read-3)
+
 ### Evidence to follow
 
 Narmafotinib + gemcitabine/Abraxane (pancreatic) · Phase 2. [Program source](https://announcements.asx.com.au/asxpdf/20261119/pdf/076s7kzhs0xcm7.pdf)

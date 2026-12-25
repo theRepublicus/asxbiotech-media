@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Check the product and indication named in the 510(k) filing against the Phase 3 program. Progress on a device submission does not automatically resolve the clinical study requirements.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/trp/#read-0) [Operating cash flow](https://asxbiotech.com.au/company-research/trp/#read-2)
+
 ### Evidence to follow
 
 Chronic wound program · US Phase 3. [Program source](https://announcements.asx.com.au/asxpdf/20261124/pdf/076zhtcm0mhs1p.pdf)

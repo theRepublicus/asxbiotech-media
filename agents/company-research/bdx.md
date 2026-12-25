@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Follow accreditation, availability to clinicians and actual orders separately. A laboratory can be ready to offer a test well before it receives enough samples to cover its costs.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/bdx/#read-0) [The loss widened by A$130,490](https://asxbiotech.com.au/company-research/bdx/#read-1) [What moved the cash balance?](https://asxbiotech.com.au/company-research/bdx/#read-2)
+
 ### Evidence to follow
 
 BREASTESTplus 2 · Clinical validation completed. [Program source](https://announcements.asx.com.au/asxpdf/20261030/pdf/076190l2gcb5mz.pdf)

@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Look for the first customer billings and the share of storage capacity in use. A new facility can generate revenue while occupancy is still too low to cover staffing and refrigeration.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/cte/#read-0) [Net earnings rose by A$350,000](https://asxbiotech.com.au/company-research/cte/#read-1) [Operating cash flow](https://asxbiotech.com.au/company-research/cte/#read-2)
+
 ### Evidence to follow
 
 Ambient, cold and frozen storage and distribution · Marketed. [Program source](https://announcements.asx.com.au/asxpdf/20260818/pdf/072wmkgb771rxl.pdf)

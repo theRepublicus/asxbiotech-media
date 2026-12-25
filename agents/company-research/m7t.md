@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Follow the first customer installations through to acceptance and billing. Revenue timing depends on contract terms and deployment, even when the customer has already signed.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/m7t/#read-0) [The loss widened by A$2.73m](https://asxbiotech.com.au/company-research/m7t/#read-1) [Operating cash flow](https://asxbiotech.com.au/company-research/m7t/#read-2)
+
 ### Evidence to follow
 
 Enterprise Imaging Solution: Vendor Neutral Archive (VNA) and eUnity viewer · Marketed. [Program source](https://www.investing.com/news/company-news/mach7-fy26-slides-reset-complete-subscription-shift-underway-93CH-4880390)

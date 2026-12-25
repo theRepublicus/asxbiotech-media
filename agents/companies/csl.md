@@ -24,7 +24,9 @@ $198.85 – $200.50
 
 $90.00 – $210.65
 
-[Research note →](https://asxbiotech.com.au/company-research/csl/#evidence) [Filings](https://asxbiotech.com.au/companies/csl/#announcements) [Catalysts](https://asxbiotech.com.au/companies/csl/#catalysts) [Financials](https://asxbiotech.com.au/companies/csl/#financials) [Dilution](https://asxbiotech.com.au/companies/csl/#ownership) [Company](https://asxbiotech.com.au/companies/csl/#company)
+[Cash on hand ↘ 1,513.000m Annual](https://asxbiotech.com.au/companies/csl/#funds) [Ownership dilution ↘ 1.11% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/csl/#ownership) [Next milestone ↘ Mid-2027 · Company target Clinical activities using Broadmeadows plasma manufacturing material](https://asxbiotech.com.au/companies/csl/#catalysts)
+
+[Research note →](https://asxbiotech.com.au/company-research/csl/#evidence) [Filings](https://asxbiotech.com.au/companies/csl/#announcements) [Catalysts](https://asxbiotech.com.au/companies/csl/#catalysts) [Financials](https://asxbiotech.com.au/companies/csl/#financials) [Dilution](https://asxbiotech.com.au/companies/csl/#ownership) [Company](https://asxbiotech.com.au/companies/csl/#company) [Guidance history](https://asxbiotech.com.au/companies/csl/#guidance)
 
 ### Share price
 

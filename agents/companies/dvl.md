@@ -20,7 +20,9 @@ Volume
 
 $0.013 – $0.048
 
-[Filings](https://asxbiotech.com.au/companies/dvl/#announcements) [Watch](https://asxbiotech.com.au/companies/dvl/#catalysts) [Financials](https://asxbiotech.com.au/companies/dvl/#financials) [Dilution](https://asxbiotech.com.au/companies/dvl/#ownership) [Company](https://asxbiotech.com.au/companies/dvl/#company)
+[Cash on hand ↘ A$1.123m 30 Sep 2026](https://asxbiotech.com.au/companies/dvl/#funds) [Cash runway ↘ 3.4 months At reported outflow from 30 Sep 2026](https://asxbiotech.com.au/companies/dvl/#funds) [Ownership dilution ↘ 31.89% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/dvl/#ownership) [Next milestone ↘ Timing unconfirmed Further international distributor agreements](https://asxbiotech.com.au/companies/dvl/#catalysts)
+
+[Filings](https://asxbiotech.com.au/companies/dvl/#announcements) [Watch](https://asxbiotech.com.au/companies/dvl/#catalysts) [Financials](https://asxbiotech.com.au/companies/dvl/#financials) [Dilution](https://asxbiotech.com.au/companies/dvl/#ownership) [Company](https://asxbiotech.com.au/companies/dvl/#company) [Guidance history](https://asxbiotech.com.au/companies/dvl/#guidance)
 
 ### Share price
 

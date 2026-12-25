@@ -24,7 +24,9 @@ $0.365 – $0.365
 
 $0.230 – $0.785
 
-[Filings](https://asxbiotech.com.au/companies/som/#announcements) [Catalysts](https://asxbiotech.com.au/companies/som/#catalysts) [Financials](https://asxbiotech.com.au/companies/som/#financials) [Dilution](https://asxbiotech.com.au/companies/som/#ownership) [Company](https://asxbiotech.com.au/companies/som/#company)
+[Cash on hand ↘ 17.184m Annual](https://asxbiotech.com.au/companies/som/#funds) [Ownership dilution ↘ 1.41% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/som/#ownership) [Next milestone ↘ By March 2027 · Company milestone Connected Care market validation complete and commercial model finalised](https://asxbiotech.com.au/companies/som/#catalysts)
+
+[Filings](https://asxbiotech.com.au/companies/som/#announcements) [Catalysts](https://asxbiotech.com.au/companies/som/#catalysts) [Financials](https://asxbiotech.com.au/companies/som/#financials) [Dilution](https://asxbiotech.com.au/companies/som/#ownership) [Company](https://asxbiotech.com.au/companies/som/#company) [Guidance history](https://asxbiotech.com.au/companies/som/#guidance)
 
 ### Share price
 

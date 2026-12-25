@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 First patient entry starts the observation period for that participant. Recruitment across the remaining sites and the required follow-up will determine when the full dry eye dataset can be read.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/cmb/#read-0) [The loss widened by A$251,840](https://asxbiotech.com.au/company-research/cmb/#read-1) [Operating cash flow](https://asxbiotech.com.au/company-research/cmb/#read-2) [Trial dates](https://asxbiotech.com.au/company-research/cmb/#read-3)
+
 ### Evidence to follow
 
 Elate Ocular for dry eye · Phase 3 preparation. [Program source](https://announcements.asx.com.au/asxpdf/20261125/pdf/0771bxw9hfljm5.pdf)

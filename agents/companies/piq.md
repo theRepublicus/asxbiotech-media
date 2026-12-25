@@ -20,7 +20,9 @@ Volume
 
 $0.051 – $0.860
 
-[Filings](https://asxbiotech.com.au/companies/piq/#announcements) [Catalysts](https://asxbiotech.com.au/companies/piq/#catalysts) [Financials](https://asxbiotech.com.au/companies/piq/#financials) [Dilution](https://asxbiotech.com.au/companies/piq/#ownership) [Company](https://asxbiotech.com.au/companies/piq/#company)
+[Cash on hand ↘ A$1.831m 30 Sep 2026](https://asxbiotech.com.au/companies/piq/#funds) [Cash runway ↘ 3.4 months At reported outflow from 30 Sep 2026](https://asxbiotech.com.au/companies/piq/#funds) [Ownership dilution ↘ 1.01% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/piq/#ownership) [Next milestone ↘ Q1 2027 · Company target PromarkerEndo launch target](https://asxbiotech.com.au/companies/piq/#catalysts)
+
+[Filings](https://asxbiotech.com.au/companies/piq/#announcements) [Catalysts](https://asxbiotech.com.au/companies/piq/#catalysts) [Financials](https://asxbiotech.com.au/companies/piq/#financials) [Dilution](https://asxbiotech.com.au/companies/piq/#ownership) [Company](https://asxbiotech.com.au/companies/piq/#company) [Guidance history](https://asxbiotech.com.au/companies/piq/#guidance)
 
 ### Share price
 

@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Check the study model, comparison group and observation period for Galidesivir. Survival evidence from a non-human study cannot directly establish a treatment effect in patients.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/ila/#read-0) [Operating cash flow](https://asxbiotech.com.au/company-research/ila/#read-2) [Trial dates](https://asxbiotech.com.au/company-research/ila/#read-3)
+
 ### Evidence to follow
 
 Galidesivir (Marburg virus disease, FDA Animal Rule) · Clinical stage (Phase 1 human safety; monkey efficacy studies under the Animal Rule). [Program source](https://announcements.asx.com.au/asxpdf/20261202/pdf/077cjv9qm9j7dk.pdf)

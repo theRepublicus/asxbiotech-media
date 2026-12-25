@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Compare the volume sold through distributors with the cash retained after production and selling costs. A management appointment alone leaves the commercial trajectory unchanged.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/mvp/#read-0) [Net earnings rose by A$540,000](https://asxbiotech.com.au/company-research/mvp/#read-1) [Operating cash flow](https://asxbiotech.com.au/company-research/mvp/#read-2)
+
 ### Evidence to follow
 
 Penthrox (methoxyflurane) in Australia · Approved. [Program source](https://announcements.asx.com.au/asxpdf/20260820/pdf/072z87d447nxgk.pdf)

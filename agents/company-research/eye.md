@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Reconcile the geographic scope and currency of guidance with reported sales. A change in Chinese orders can move the group total even if other markets meet their targets.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/eye/#read-0) [The loss narrowed by A$4.73m](https://asxbiotech.com.au/company-research/eye/#read-1) [Operating cash flow](https://asxbiotech.com.au/company-research/eye/#read-2) [Trial dates](https://asxbiotech.com.au/company-research/eye/#read-3)
+
 ### Evidence to follow
 
 iTrack Advance (canaloplasty device) · Marketed (FDA cleared; US launch May 2023; China approval Sep 2025; EU MDR certificate Mar 2026; first Korean sale Nov 2026). [Program source](https://announcements.asx.com.au/asxpdf/20261027/pdf/075v36727q0ktw.pdf)

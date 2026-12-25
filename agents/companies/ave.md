@@ -20,7 +20,9 @@ Volume
 
 $0.0070 – $0.027
 
-[Filings](https://asxbiotech.com.au/companies/ave/#announcements) [Watch](https://asxbiotech.com.au/companies/ave/#catalysts) [Financials](https://asxbiotech.com.au/companies/ave/#financials) [Dilution](https://asxbiotech.com.au/companies/ave/#ownership) [Company](https://asxbiotech.com.au/companies/ave/#company)
+[Cash on hand ↘ A$5.275m 30 Sep 2026](https://asxbiotech.com.au/companies/ave/#funds) [Cash runway ↘ 8.9 months At reported outflow from 30 Sep 2026](https://asxbiotech.com.au/companies/ave/#funds) [Ownership dilution ↘ 17.87% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/ave/#ownership) [Next milestone ↘ Timing unconfirmed Activation of further insomnia study sites, subject to funding](https://asxbiotech.com.au/companies/ave/#catalysts)
+
+[Filings](https://asxbiotech.com.au/companies/ave/#announcements) [Watch](https://asxbiotech.com.au/companies/ave/#catalysts) [Financials](https://asxbiotech.com.au/companies/ave/#financials) [Dilution](https://asxbiotech.com.au/companies/ave/#ownership) [Company](https://asxbiotech.com.au/companies/ave/#company) [Guidance history](https://asxbiotech.com.au/companies/ave/#guidance)
 
 ### Share price
 

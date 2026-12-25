@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Reconcile the annual result with operating cash generation before attributing a change to demand for immunoglobulins. Separate non-cash charges and inventory movements from the economics of plasma collection.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/csl/#read-1) [From profit to loss despite higher revenue](https://asxbiotech.com.au/company-research/csl/#read-2) [Operating cash flow](https://asxbiotech.com.au/company-research/csl/#read-3) [Trial dates](https://asxbiotech.com.au/company-research/csl/#read-4)
+
 ASX:CSL · Reviewed 23 December 2026
 
 ### How did CSL report a loss while generating operating cash?

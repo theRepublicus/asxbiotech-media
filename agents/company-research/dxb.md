@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Track DMX-652 enrolment separately from the DMX-200 Phase 3 program. A recruitment threshold can trigger a review, while the outcome of that review and evidence of efficacy are separate disclosures.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/dxb/#read-0) [The loss widened by A$16.56m](https://asxbiotech.com.au/company-research/dxb/#read-1) [Operating cash flow](https://asxbiotech.com.au/company-research/dxb/#read-2) [Trial dates](https://asxbiotech.com.au/company-research/dxb/#read-3)
+
 ### Evidence to follow
 
 DMX-200 · Phase 3. [Program source](https://announcements.asx.com.au/asxpdf/20261125/pdf/0771nw7ftdcfzp.pdf)

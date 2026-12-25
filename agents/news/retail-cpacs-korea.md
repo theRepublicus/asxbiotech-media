@@ -14,6 +14,16 @@ As of 23 December 2026
 
 Two patients in South Korea have completed their first combination cycle. How much does that tell us about the pace of recruitment and the prospects for RC220?
 
+Jump to a section
+
+[Price chart](https://asxbiotech.com.au/news/retail-cpacs-korea/#read-0) [What counts as progress?](https://asxbiotech.com.au/news/retail-cpacs-korea/#read-1) [What would demonstrate faster recruitment?](https://asxbiotech.com.au/news/retail-cpacs-korea/#read-2) [Trial dates](https://asxbiotech.com.au/news/retail-cpacs-korea/#read-3)
+
+### RAC · Trial recruitment
+
+Select a marker or disclosure for the source. Moves compare consecutive traded closes
+and reflect all news that day. The ASX 200, where available, starts at the same price.
+[Historical prices](https://au.finance.yahoo.com/quote/RAC.AX/history/)
+
 The most informative detail in Racura Oncology’s December update concerns a patient who never received its drug. A participant in Hong Kong left the study after being unable to tolerate doxorubicin during the introductory safety cycle. That matters for anyone trying to predict when the next dose group can start.
 
 ### What counts as progress?
@@ -29,12 +39,6 @@ The strongest argument for the Korean expansion is that the hospitals have alrea
 Racura counted six active hospitals across three countries on 23 December. It described a seventh, Asan Medical Center, as scheduled. We have left it out of the active count. To measure acceleration we would need comparable enrolments per active site per month, including the dates each hospital started recruiting.
 
 Watch for the third participant’s progress and the safety committee’s decision on moving to 160 mg/m² of RC220. Clearance would answer a dosing question. Whether the combination protects the heart or improves cancer outcomes will require separate clinical results.
-
-### RAC · Trial recruitment
-
-Select a marker or disclosure for the source. Moves compare consecutive traded closes
-and reflect all news that day. The ASX 200, where available, starts at the same price.
-[Historical prices](https://au.finance.yahoo.com/quote/RAC.AX/history/)
 
 Company announcements on ASX (see opening pages) · [2026-09-01](https://announcements.asx.com.au/asxpdf/20260901/pdf/073khrg632vmby.pdf) · [2026-12-21](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782cp2bfyxnlv.pdf) · [2026-12-23](https://announcements.asx.com.au/asxpdf/20261223/pdf/0785h4n7dqz42p.pdf)
 

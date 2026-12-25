@@ -24,7 +24,9 @@ $0.012 – $0.013
 
 $0.010 – $0.096
 
-[Filings](https://asxbiotech.com.au/companies/ptx/#announcements) [Watch](https://asxbiotech.com.au/companies/ptx/#catalysts) [Financials](https://asxbiotech.com.au/companies/ptx/#financials) [Dilution](https://asxbiotech.com.au/companies/ptx/#ownership) [Company](https://asxbiotech.com.au/companies/ptx/#company)
+[Cash on hand ↘ 5.786m Quarterly](https://asxbiotech.com.au/companies/ptx/#funds) [Cash runway ↘ 5.4 months At reported outflow from Quarterly](https://asxbiotech.com.au/companies/ptx/#funds) [Ownership dilution ↘ 23.41% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/ptx/#ownership) [Next milestone ↘ Timing unconfirmed March 2027 quarter Appendix 4C](https://asxbiotech.com.au/companies/ptx/#catalysts)
+
+[Filings](https://asxbiotech.com.au/companies/ptx/#announcements) [Watch](https://asxbiotech.com.au/companies/ptx/#catalysts) [Financials](https://asxbiotech.com.au/companies/ptx/#financials) [Dilution](https://asxbiotech.com.au/companies/ptx/#ownership) [Company](https://asxbiotech.com.au/companies/ptx/#company) [Guidance history](https://asxbiotech.com.au/companies/ptx/#guidance)
 
 ### Share price
 

@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Separate observations from expanded access participants from the controlled HEALEY study. Different eligibility criteria and follow-up can make outcomes difficult to compare.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/nuz/#read-0) [The loss narrowed by A$5.87m](https://asxbiotech.com.au/company-research/nuz/#read-1) [Operating cash flow](https://asxbiotech.com.au/company-research/nuz/#read-2) [Trial dates](https://asxbiotech.com.au/company-research/nuz/#read-3)
+
 ### Evidence to follow
 
 NUZ-001 (monepantel), HEALEY Regimen I · Phase 2/3. [Program source](https://announcements.asx.com.au/asxpdf/20261028/pdf/075wkwkcr6tdlb.pdf)

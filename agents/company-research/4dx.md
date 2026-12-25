@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Separate the contract term from the number of scans that attract a fee. A minimum payment would make revenue less sensitive to how quickly clinicians adopt the software.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/4dx/#read-0) [What moved the cash balance?](https://asxbiotech.com.au/company-research/4dx/#read-2) [Trial dates](https://asxbiotech.com.au/company-research/4dx/#read-3)
+
 ### Evidence to follow
 
 CT:VQ (non-contrast CT ventilation-perfusion imaging) · Marketed (FDA cleared 1 Sep 2025; EU, UK, Canada, NZ, Australia authorised). [Program source](https://announcements.asx.com.au/asxpdf/20261028/pdf/075wjmryq5ykxd.pdf)

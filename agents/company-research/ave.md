@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Compare the enrolment added each month with the number of active sites. A higher site count with flat recruitment would point to a slower path to the final study visit.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/ave/#read-0) [Operating cash flow](https://asxbiotech.com.au/company-research/ave/#read-2)
+
 ### Evidence to follow
 
 Insomnia treatment · Phase 3 recruitment. [Program source](https://announcements.asx.com.au/asxpdf/20261210/pdf/077pgpz1hn61q6.pdf)

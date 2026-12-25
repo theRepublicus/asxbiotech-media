@@ -24,7 +24,9 @@ $0.847 – $0.897
 
 $0.760 – $1.29
 
-[Filings](https://asxbiotech.com.au/companies/pnv/#announcements) [Watch](https://asxbiotech.com.au/companies/pnv/#catalysts) [Financials](https://asxbiotech.com.au/companies/pnv/#financials) [Dilution](https://asxbiotech.com.au/companies/pnv/#ownership) [Company](https://asxbiotech.com.au/companies/pnv/#company)
+[Cash on hand ↘ 35.424m Annual](https://asxbiotech.com.au/companies/pnv/#funds) [Ownership dilution ↘ 0.00% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/pnv/#ownership) [Next milestone ↘ Timing unconfirmed NovoSorb MTX UK registration](https://asxbiotech.com.au/companies/pnv/#catalysts)
+
+[Filings](https://asxbiotech.com.au/companies/pnv/#announcements) [Watch](https://asxbiotech.com.au/companies/pnv/#catalysts) [Financials](https://asxbiotech.com.au/companies/pnv/#financials) [Dilution](https://asxbiotech.com.au/companies/pnv/#ownership) [Company](https://asxbiotech.com.au/companies/pnv/#company) [Guidance history](https://asxbiotech.com.au/companies/pnv/#guidance)
 
 ### Share price
 

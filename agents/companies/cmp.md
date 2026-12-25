@@ -24,7 +24,9 @@ $0.215 – $0.215
 
 $0.180 – $0.450
 
-[Filings](https://asxbiotech.com.au/companies/cmp/#announcements) [Catalysts](https://asxbiotech.com.au/companies/cmp/#catalysts) [Financials](https://asxbiotech.com.au/companies/cmp/#financials) [Dilution](https://asxbiotech.com.au/companies/cmp/#ownership) [Company](https://asxbiotech.com.au/companies/cmp/#company)
+[Cash on hand ↘ 6.146m Annual](https://asxbiotech.com.au/companies/cmp/#funds) [Ownership dilution ↘ 3.78% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/cmp/#ownership) [Next milestone ↘ December 2026 quarter · Company guidance FDA 510(k) submission for a Somfit respiratory-effort channel and central apnoea](https://asxbiotech.com.au/companies/cmp/#catalysts)
+
+[Filings](https://asxbiotech.com.au/companies/cmp/#announcements) [Catalysts](https://asxbiotech.com.au/companies/cmp/#catalysts) [Financials](https://asxbiotech.com.au/companies/cmp/#financials) [Dilution](https://asxbiotech.com.au/companies/cmp/#ownership) [Company](https://asxbiotech.com.au/companies/cmp/#company) [Guidance history](https://asxbiotech.com.au/companies/cmp/#guidance)
 
 ### Share price
 

@@ -20,7 +20,9 @@ Volume
 
 $0.015 – $0.110
 
-[Filings](https://asxbiotech.com.au/companies/rgt/#announcements) [Watch](https://asxbiotech.com.au/companies/rgt/#catalysts) [Financials](https://asxbiotech.com.au/companies/rgt/#financials) [Dilution](https://asxbiotech.com.au/companies/rgt/#ownership) [Company](https://asxbiotech.com.au/companies/rgt/#company)
+[Cash on hand ↘ A$0.011m 30 Sep 2026](https://asxbiotech.com.au/companies/rgt/#funds) [Cash runway ↘ 0.0 months At reported outflow from 30 Sep 2026](https://asxbiotech.com.au/companies/rgt/#funds) [Ownership dilution ↘ 35.03% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/rgt/#ownership) [Next milestone ↘ Timing unconfirmed Decision on further clinical development of CimetrA](https://asxbiotech.com.au/companies/rgt/#catalysts)
+
+[Filings](https://asxbiotech.com.au/companies/rgt/#announcements) [Watch](https://asxbiotech.com.au/companies/rgt/#catalysts) [Financials](https://asxbiotech.com.au/companies/rgt/#financials) [Dilution](https://asxbiotech.com.au/companies/rgt/#ownership) [Company](https://asxbiotech.com.au/companies/rgt/#company) [Guidance history](https://asxbiotech.com.au/companies/rgt/#guidance)
 
 ### Share price
 

@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Compare operating cash generation with research spending. Early work on VLRX-L has a different evidence base from a marketed treatment and should be assessed on its own results.
 
+Jump to a section
+
+[What did the CUV105 vitiligo study show?](https://asxbiotech.com.au/company-research/cuv/#read-0) [Evidence to follow](https://asxbiotech.com.au/company-research/cuv/#read-1) [Net earnings fell by A$2.25m](https://asxbiotech.com.au/company-research/cuv/#read-2) [Operating cash flow](https://asxbiotech.com.au/company-research/cuv/#read-3) [Trial dates](https://asxbiotech.com.au/company-research/cuv/#read-4)
+
 ASX:CUV · Reviewed 23 December 2026
 
 ### What did the CUV105 vitiligo study show?

@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Check whether customer receipts cover operating payments across successive quarters. A single quarter can reach breakeven through earlier collections or deferred payments.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/avh/#read-0) [The loss narrowed by US$13.26m](https://asxbiotech.com.au/company-research/avh/#read-1) [Operating cash flow](https://asxbiotech.com.au/company-research/avh/#read-2) [Trial dates](https://asxbiotech.com.au/company-research/avh/#read-3)
+
 ### Evidence to follow
 
 RECELL system (RECELL and RECELL GO) · Marketed. [Program source](https://announcements.asx.com.au/asxpdf/20261106/pdf/0769b2p1xrdk35.pdf)

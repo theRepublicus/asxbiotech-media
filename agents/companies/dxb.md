@@ -24,7 +24,9 @@ $0.185 – $0.187
 
 $0.158 – $0.570
 
-[Filings](https://asxbiotech.com.au/companies/dxb/#announcements) [Catalysts](https://asxbiotech.com.au/companies/dxb/#catalysts) [Financials](https://asxbiotech.com.au/companies/dxb/#financials) [Dilution](https://asxbiotech.com.au/companies/dxb/#ownership) [Company](https://asxbiotech.com.au/companies/dxb/#company)
+[Cash on hand ↘ 34.843m Quarterly](https://asxbiotech.com.au/companies/dxb/#funds) [Ownership dilution ↘ 0.31% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/dxb/#ownership) [Next milestone ↘ 2027 · Company guidance DMX-652 Phase 2 reaches 50% recruitment](https://asxbiotech.com.au/companies/dxb/#catalysts)
+
+[Filings](https://asxbiotech.com.au/companies/dxb/#announcements) [Catalysts](https://asxbiotech.com.au/companies/dxb/#catalysts) [Financials](https://asxbiotech.com.au/companies/dxb/#financials) [Dilution](https://asxbiotech.com.au/companies/dxb/#ownership) [Company](https://asxbiotech.com.au/companies/dxb/#company) [Guidance history](https://asxbiotech.com.au/companies/dxb/#guidance)
 
 ### Share price
 

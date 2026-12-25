@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Separate own harvest volumes from third-party trading and compare gross margins. Higher traded volume can lift reported sales without a similar gain in harvest productivity.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/oss/#read-0) [Operating cash flow](https://asxbiotech.com.au/company-research/oss/#read-2)
+
 ### Evidence to follow
 
 Seaweed harvesting and trading · Commercial operations under former name BPH Global. [Program source](https://announcements.asx.com.au/asxpdf/20260731/pdf/072984lflhs7vg.pdf)

@@ -20,7 +20,9 @@ Volume
 
 $0.071 – $0.140
 
-[Filings](https://asxbiotech.com.au/companies/ixc/#announcements) [Watch](https://asxbiotech.com.au/companies/ixc/#catalysts) [Financials](https://asxbiotech.com.au/companies/ixc/#financials) [Dilution](https://asxbiotech.com.au/companies/ixc/#ownership) [Company](https://asxbiotech.com.au/companies/ixc/#company)
+[Cash on hand ↘ A$3.591m 30 Sep 2026](https://asxbiotech.com.au/companies/ixc/#funds) [Cash runway ↘ 25.3 months At reported outflow from 30 Sep 2026](https://asxbiotech.com.au/companies/ixc/#funds) [Ownership dilution ↘ 0.00% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/ixc/#ownership) [Next milestone ↘ Timing unconfirmed Progress of the proposed acquisition and REVIVE study](https://asxbiotech.com.au/companies/ixc/#catalysts)
+
+[Filings](https://asxbiotech.com.au/companies/ixc/#announcements) [Watch](https://asxbiotech.com.au/companies/ixc/#catalysts) [Financials](https://asxbiotech.com.au/companies/ixc/#financials) [Dilution](https://asxbiotech.com.au/companies/ixc/#ownership) [Company](https://asxbiotech.com.au/companies/ixc/#company) [Guidance history](https://asxbiotech.com.au/companies/ixc/#guidance)
 
 ### Share price
 

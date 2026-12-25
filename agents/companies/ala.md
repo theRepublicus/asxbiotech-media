@@ -24,7 +24,9 @@ $0.051 – $0.053
 
 $0.042 – $0.100
 
-[Filings](https://asxbiotech.com.au/companies/ala/#announcements) [Catalysts](https://asxbiotech.com.au/companies/ala/#catalysts) [Financials](https://asxbiotech.com.au/companies/ala/#financials) [Dilution](https://asxbiotech.com.au/companies/ala/#ownership) [Company](https://asxbiotech.com.au/companies/ala/#company)
+[Cash on hand ↘ A$11.602m 30 Sep 2026](https://asxbiotech.com.au/companies/ala/#funds) [Cash runway ↘ 12.7 months At reported outflow from 30 Sep 2026](https://asxbiotech.com.au/companies/ala/#funds) [Ownership dilution ↘ 1.68% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/ala/#ownership) [Next milestone ↘ By end Q1 2027 · Company target ALA-101 first dose level completed and second started](https://asxbiotech.com.au/companies/ala/#catalysts)
+
+[Filings](https://asxbiotech.com.au/companies/ala/#announcements) [Catalysts](https://asxbiotech.com.au/companies/ala/#catalysts) [Financials](https://asxbiotech.com.au/companies/ala/#financials) [Dilution](https://asxbiotech.com.au/companies/ala/#ownership) [Company](https://asxbiotech.com.au/companies/ala/#company) [Guidance history](https://asxbiotech.com.au/companies/ala/#guidance)
 
 ### Share price
 

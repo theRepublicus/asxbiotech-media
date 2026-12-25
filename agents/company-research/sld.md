@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Check the conditions and deadline for drawing the next tranche, together with the interest cost. Undrawn borrowing capacity is conditional and should be kept separate from cash on hand.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/sld/#read-0) [Operating cash flow](https://asxbiotech.com.au/company-research/sld/#read-2) [Trial dates](https://asxbiotech.com.au/company-research/sld/#read-3)
+
 ### Evidence to follow
 
 Evoke closed-loop spinal cord stimulator (percutaneous leads, with EVA programming) · Marketed (FDA PMA; US soft launch Dec 2022; EVA automated programming FDA Dec 2024, CE mark Dec 2025). [Program source](https://announcements.asx.com.au/asxpdf/20261029/pdf/075yfmz0bhmvdf.pdf)

@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Compare sales with the amount tied up in stock and customer invoices. Larger production runs can reduce unit costs while increasing the need for working capital.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/pkp/#read-0) [Operating cash flow](https://asxbiotech.com.au/company-research/pkp/#read-2)
+
 ### Evidence to follow
 
 Beverage production · Commercial manufacturing. [Program source](https://announcements.asx.com.au/asxpdf/20261030/pdf/0762hlj6hgst6l.pdf)

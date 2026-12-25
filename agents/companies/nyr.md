@@ -24,7 +24,9 @@ $0.480 – $0.510
 
 $0.390 – $1.44
 
-[Filings](https://asxbiotech.com.au/companies/nyr/#announcements) [Catalysts](https://asxbiotech.com.au/companies/nyr/#catalysts) [Financials](https://asxbiotech.com.au/companies/nyr/#financials) [Dilution](https://asxbiotech.com.au/companies/nyr/#ownership) [Company](https://asxbiotech.com.au/companies/nyr/#company)
+[Cash on hand ↘ A$13.716m 30 Sep 2026](https://asxbiotech.com.au/companies/nyr/#funds) [Cash runway ↘ 33.7 months At reported outflow from 30 Sep 2026](https://asxbiotech.com.au/companies/nyr/#funds) [Ownership dilution ↘ 14.64% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/nyr/#ownership) [Next milestone ↘ H1 2027 · Company target Xolatryp US IND submission](https://asxbiotech.com.au/companies/nyr/#catalysts)
+
+[Filings](https://asxbiotech.com.au/companies/nyr/#announcements) [Catalysts](https://asxbiotech.com.au/companies/nyr/#catalysts) [Financials](https://asxbiotech.com.au/companies/nyr/#financials) [Dilution](https://asxbiotech.com.au/companies/nyr/#ownership) [Company](https://asxbiotech.com.au/companies/nyr/#company) [Guidance history](https://asxbiotech.com.au/companies/nyr/#guidance)
 
 ### Share price
 

@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Compare the cash required at maturity with the shares that would be issued under the conversion terms. The two outcomes have different implications for liquidity and ownership.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/myx/#read-0) [From loss to profit despite lower revenue](https://asxbiotech.com.au/company-research/myx/#read-1) [Operating cash flow](https://asxbiotech.com.au/company-research/myx/#read-2)
+
 ### Evidence to follow
 
 NEXTSTELLIS · Marketed. [Program source](https://announcements.asx.com.au/asxpdf/20260827/pdf/0739clm7672t5m.pdf)

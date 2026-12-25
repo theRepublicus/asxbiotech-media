@@ -12,7 +12,21 @@ As of 21 December 2026
 
 ### Key takeaways
 
-Monash IVF closed on Friday 18 December at 57.5¢. That is exactly where it closed on 20 November, the day it warned on earnings. The biggest one-day move in this comparison came seven months after the board rejected 90¢ a share.
+Monash IVF closed on Friday 18 December at 57.5¢.
+
+That is exactly where it closed on 20 November, the day it warned on earnings.
+
+The biggest one-day move in this comparison came seven months after the board rejected 90¢ a share.
+
+Jump to a section
+
+[Price chart](https://asxbiotech.com.au/news/monash-ivf-90c/#read-0) [What the consortium wanted for the extra 10¢](https://asxbiotech.com.au/news/monash-ivf-90c/#read-1) [November changed the comparison](https://asxbiotech.com.au/news/monash-ivf-90c/#read-2) [How to cite the figures](https://asxbiotech.com.au/news/monash-ivf-90c/#read-3)
+
+### MVF through the takeover talks and earnings warning
+
+Select a marker or disclosure for the source. Moves compare consecutive traded closes
+and reflect all news that day. The ASX 200, where available, starts at the same price.
+[Historical prices](https://au.finance.yahoo.com/quote/MVF.AX/history/)
 
 The gap is 32.5¢ a share. For someone holding 10,000 MVF shares, that is the difference
 between A$9,000 at the proposed price and A$5,750 at Friday’s close. Nobody had a guaranteed
@@ -21,12 +35,6 @@ A$9,000 payout. The consortium still needed to examine the business and approve 
 As of the morning of 21 December 2026 in Sydney, we found no fresh bid in
 [Monash IVF’s ASX disclosures](https://www.asx.com.au/markets/company/mvf) .
 The April proposal has expired.
-
-### MVF through the takeover talks and earnings warning
-
-Select a marker or disclosure for the source. Moves compare consecutive traded closes
-and reflect all news that day. The ASX 200, where available, starts at the same price.
-[Historical prices](https://au.finance.yahoo.com/quote/MVF.AX/history/)
 
 Prices and volume cover 254 traded sessions
 through 18 December 2026. The dashed line shows the [S&P/ASX 200](https://au.finance.yahoo.com/quote/%5EAXJO/history/)

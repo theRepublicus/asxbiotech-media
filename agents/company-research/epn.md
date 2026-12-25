@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Look for commercial production orders after qualification of each new dosage form. Capacity expansion raises the sales ceiling, but repeat batches determine how much of that capacity earns revenue.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/epn/#read-0) [The loss narrowed by A$4.22m](https://asxbiotech.com.au/company-research/epn/#read-1) [Operating cash flow](https://asxbiotech.com.au/company-research/epn/#read-2)
+
 ### Evidence to follow
 
 Pharmaceutical contract manufacturing · Commercial services. [Program source](https://announcements.asx.com.au/asxpdf/20261030/pdf/07617993q0dvm8.pdf)

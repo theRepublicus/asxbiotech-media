@@ -24,7 +24,9 @@ $0.390 – $0.390
 
 $0.330 – $1.29
 
-[Filings](https://asxbiotech.com.au/companies/cyc/#announcements) [Watch](https://asxbiotech.com.au/companies/cyc/#catalysts) [Financials](https://asxbiotech.com.au/companies/cyc/#financials) [Dilution](https://asxbiotech.com.au/companies/cyc/#ownership) [Company](https://asxbiotech.com.au/companies/cyc/#company)
+[Cash on hand ↘ 6.626m Annual](https://asxbiotech.com.au/companies/cyc/#funds) [Cash runway ↘ 4.6 months At reported outflow from Annual](https://asxbiotech.com.au/companies/cyc/#funds) [Ownership dilution ↘ 11.84% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/cyc/#ownership) [Next milestone ↘ Timing unconfirmed 250 to 300 revenue-generating US Technegas locations (84 systems installed at 30 Sep 2026)](https://asxbiotech.com.au/companies/cyc/#catalysts)
+
+[Filings](https://asxbiotech.com.au/companies/cyc/#announcements) [Watch](https://asxbiotech.com.au/companies/cyc/#catalysts) [Financials](https://asxbiotech.com.au/companies/cyc/#financials) [Dilution](https://asxbiotech.com.au/companies/cyc/#ownership) [Company](https://asxbiotech.com.au/companies/cyc/#company) [Guidance history](https://asxbiotech.com.au/companies/cyc/#guidance)
 
 ### Share price
 

@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Match invoices with subsequent customer receipts and check the movement in trade receivables. Rising invoice values alongside slow collections would tie up more working capital.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/can/#read-0) [From loss to profit despite lower revenue](https://asxbiotech.com.au/company-research/can/#read-1) [Operating cash flow](https://asxbiotech.com.au/company-research/can/#read-2)
+
 ### Evidence to follow
 
 GMP medicinal cannabis from Mildura · Commercial production. [Program source](https://announcements.asx.com.au/asxpdf/20261030/pdf/076134l78vg6tt.pdf)

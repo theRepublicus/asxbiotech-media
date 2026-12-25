@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Distinguish study preparation from signed site commitments and first enrolment. The latter two give a clearer indication of when the cost of a larger trial may reach the cash flow statement.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/ath/#read-0) [What moved the cash balance?](https://asxbiotech.com.au/company-research/ath/#read-2) [Trial dates](https://asxbiotech.com.au/company-research/ath/#read-3)
+
 ### Evidence to follow
 
 ATH434 · Phase 2. [Program source](https://announcements.asx.com.au/asxpdf/20260707/pdf/071g77f9lz5yb4.pdf)

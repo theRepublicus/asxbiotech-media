@@ -24,7 +24,9 @@ $0.160 – $0.165
 
 $0.160 – $0.785
 
-[Filings](https://asxbiotech.com.au/companies/ath/#announcements) [Catalysts](https://asxbiotech.com.au/companies/ath/#catalysts) [Financials](https://asxbiotech.com.au/companies/ath/#financials) [Dilution](https://asxbiotech.com.au/companies/ath/#ownership) [Company](https://asxbiotech.com.au/companies/ath/#company)
+[Cash on hand ↘ A$41.308m 30 Sep 2026](https://asxbiotech.com.au/companies/ath/#funds) [Cash runway ↘ 92.5 months At reported outflow from 30 Sep 2026](https://asxbiotech.com.au/companies/ath/#funds) [Ownership dilution ↘ 16.07% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/ath/#ownership) [Next milestone ↘ By the end of 2026 · Company guidance Start-up work on the approval-enabling Phase 3](https://asxbiotech.com.au/companies/ath/#catalysts)
+
+[Filings](https://asxbiotech.com.au/companies/ath/#announcements) [Catalysts](https://asxbiotech.com.au/companies/ath/#catalysts) [Financials](https://asxbiotech.com.au/companies/ath/#financials) [Dilution](https://asxbiotech.com.au/companies/ath/#ownership) [Company](https://asxbiotech.com.au/companies/ath/#company) [Guidance history](https://asxbiotech.com.au/companies/ath/#guidance)
 
 ### Share price
 

@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Watch for paid enrolments, continued usage and the share of device users who take up the service. Market validation matters most if it translates into sustained use after onboarding.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/som/#read-0) [The loss narrowed by A$810,000](https://asxbiotech.com.au/company-research/som/#read-1) [Operating cash flow](https://asxbiotech.com.au/company-research/som/#read-2)
+
 ### Evidence to follow
 
 Oral appliance therapy (SomnoDent range) · Marketed. [Program source](https://announcements.asx.com.au/asxpdf/20261123/pdf/076y470mkr79kk.pdf)

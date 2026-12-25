@@ -20,7 +20,9 @@ Volume
 
 $0.0020 – $0.0080
 
-[Filings](https://asxbiotech.com.au/companies/1ad/#announcements) [Catalysts](https://asxbiotech.com.au/companies/1ad/#catalysts) [Financials](https://asxbiotech.com.au/companies/1ad/#financials) [Dilution](https://asxbiotech.com.au/companies/1ad/#ownership) [Company](https://asxbiotech.com.au/companies/1ad/#company)
+[Cash on hand ↘ A$0.648m 30 Sep 2026](https://asxbiotech.com.au/companies/1ad/#funds) [Cash runway ↘ 3.3 months At reported outflow from 30 Sep 2026](https://asxbiotech.com.au/companies/1ad/#funds) [Ownership dilution ↘ 64.00% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/1ad/#ownership) [Next milestone ↘ Early 2027 · Company target EW-001 manufacturing analysis](https://asxbiotech.com.au/companies/1ad/#catalysts)
+
+[Filings](https://asxbiotech.com.au/companies/1ad/#announcements) [Catalysts](https://asxbiotech.com.au/companies/1ad/#catalysts) [Financials](https://asxbiotech.com.au/companies/1ad/#financials) [Dilution](https://asxbiotech.com.au/companies/1ad/#ownership) [Company](https://asxbiotech.com.au/companies/1ad/#company) [Guidance history](https://asxbiotech.com.au/companies/1ad/#guidance)
 
 ### Share price
 

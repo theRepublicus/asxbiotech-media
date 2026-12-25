@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Expiry may change what a counterparty is permitted to do. Evidence of a transaction would require a separate disclosure, while the DurAVR clinical evidence remains a distinct issue.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/avr/#read-0) [The loss widened by US$18.25m](https://asxbiotech.com.au/company-research/avr/#read-1) [Operating cash flow](https://asxbiotech.com.au/company-research/avr/#read-2)
+
 ### Evidence to follow
 
 DurAVR THV System (PARADIGM pivotal trial) · Pivotal trial (PMA and CE Mark route). [Program source](https://announcements.asx.com.au/asxpdf/20261111/pdf/076gmyn2pqyhnf.pdf)

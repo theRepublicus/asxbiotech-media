@@ -12,7 +12,15 @@ Snapshot 25 December 2026
 
 ### Key takeaways
 
-45 of 118 covered issuers have a dated clinical or regulatory milestone. Together they account for 90 entries. The five issuers with the most entries account for 28% of the calendar.
+45 of 118 covered issuers have a dated clinical or regulatory milestone.
+
+Together they account for 90 entries.
+
+The five issuers with the most entries account for 28% of the calendar.
+
+Jump to a section
+
+[Where the calendar is busiest](https://asxbiotech.com.au/sector/clinical-outlook/#read-0) [What the count leaves out](https://asxbiotech.com.au/sector/clinical-outlook/#read-1)
 
 ### Where the calendar is busiest
 

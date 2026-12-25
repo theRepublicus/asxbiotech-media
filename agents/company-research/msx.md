@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Check for the first treated participant and the follow-up required to assess response. An Australian site opening provides a starting point for recruitment, with clinical evidence still to come.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/msx/#read-0) [Operating cash flow](https://asxbiotech.com.au/company-research/msx/#read-2) [Trial dates](https://asxbiotech.com.au/company-research/msx/#read-3)
+
 ### Evidence to follow
 
 StemSmart in refractory Crohn's disease · Phase 2 (planned). [Program source](https://announcements.asx.com.au/asxpdf/20261105/pdf/0767yztzfksbry.pdf)

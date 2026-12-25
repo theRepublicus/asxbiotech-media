@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Check output quality, yield and operating time after equipment installation. Delivery of the equipment alone cannot establish the cost of producing fibre at commercial volumes.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/nc6/#read-0) [The loss widened by A$960,000](https://asxbiotech.com.au/company-research/nc6/#read-1) [What moved the cash balance?](https://asxbiotech.com.au/company-research/nc6/#read-2)
+
 ### Evidence to follow
 
 Nullarbor fibre: microbial cellulose pulp for lyocell · Pilot scale; Stage 1 equipment ordered and paid, Stage 2 not funded. [Program source](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760pvh8ckx0n7.pdf)

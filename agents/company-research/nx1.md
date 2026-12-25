@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Check for final research invoices and any continuing commitments before estimating future spending. Costs recorded during close-out may be a poor guide to the following year.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/nx1/#read-0) [Operating cash flow](https://asxbiotech.com.au/company-research/nx1/#read-2)
+
 ### Evidence to follow
 
 IRX-616a for panic disorder · Close-out. [Program source](https://announcements.asx.com.au/asxpdf/20261214/pdf/077syn8kpq930m.pdf)

@@ -24,7 +24,9 @@ $0.035 – $0.035
 
 $0.032 – $0.110
 
-[Filings](https://asxbiotech.com.au/companies/nox/#announcements) [Catalysts](https://asxbiotech.com.au/companies/nox/#catalysts) [Financials](https://asxbiotech.com.au/companies/nox/#financials) [Dilution](https://asxbiotech.com.au/companies/nox/#ownership) [Company](https://asxbiotech.com.au/companies/nox/#company)
+[Cash on hand ↘ A$0.031m 30 Sep 2026](https://asxbiotech.com.au/companies/nox/#funds) [Cash runway ↘ 0.1 months At reported outflow from 30 Sep 2026](https://asxbiotech.com.au/companies/nox/#funds) [Ownership dilution ↘ 4.88% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/nox/#ownership) [Next milestone ↘ Q2 CY2027 · Company guidance Initial efficacy signals from the SOF-SKN extension study in cutaneous lupus](https://asxbiotech.com.au/companies/nox/#catalysts)
+
+[Filings](https://asxbiotech.com.au/companies/nox/#announcements) [Catalysts](https://asxbiotech.com.au/companies/nox/#catalysts) [Financials](https://asxbiotech.com.au/companies/nox/#financials) [Dilution](https://asxbiotech.com.au/companies/nox/#ownership) [Company](https://asxbiotech.com.au/companies/nox/#company) [Guidance history](https://asxbiotech.com.au/companies/nox/#guidance)
 
 ### Share price
 

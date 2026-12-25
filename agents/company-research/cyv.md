@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Check the scientific decision against the criteria set before the work began. A decision to continue research does not establish benefit in people with LAM.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/cyv/#read-0) [From loss to profit despite lower revenue](https://asxbiotech.com.au/company-research/cyv/#read-1) [What moved the cash balance?](https://asxbiotech.com.au/company-research/cyv/#read-2)
+
 ### Evidence to follow
 
 CYV-101 for LAM · Preclinical. [Program source](https://announcements.asx.com.au/asxpdf/20261202/pdf/077ccpk6zcytgs.pdf)

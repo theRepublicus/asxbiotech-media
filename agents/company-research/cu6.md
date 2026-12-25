@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Track CLARIFY follow-up separately from AMPLIFY recruitment. A final visit closes a data collection window for one study and says little about how quickly the other is progressing.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/cu6/#read-0) [Operating cash flow](https://asxbiotech.com.au/company-research/cu6/#read-2) [Trial dates](https://asxbiotech.com.au/company-research/cu6/#read-3)
+
 ### Evidence to follow
 
 64Cu-SAR-bisPSMA (AMPLIFY trial) · Phase 3. [Program source](https://announcements.asx.com.au/asxpdf/20261119/pdf/076s8cdbb8db0l.pdf)

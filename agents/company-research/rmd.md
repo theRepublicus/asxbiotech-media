@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Separate new device shipments from repeat purchases of masks and accessories. A forecast based on group revenue can hide a slowdown in either source of demand.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/rmd/#read-0) [Net earnings rose by US$122.60m](https://asxbiotech.com.au/company-research/rmd/#read-1) [Operating cash flow](https://asxbiotech.com.au/company-research/rmd/#read-2)
+
 ### Evidence to follow
 
 Sleep devices (AirSense 11, AirCurve 11 and other flow generators) · Marketed. [Program source](https://announcements.asx.com.au/asxpdf/20260814/pdf/072r6pv5kkgfys.pdf)

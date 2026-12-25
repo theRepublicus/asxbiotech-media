@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Look for the share of flagged patients who receive a confirmatory assessment or a treatment referral. Detection accuracy alone cannot show whether a health system acts on the result.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/eiq/#read-0) [The loss widened by A$5.31m](https://asxbiotech.com.au/company-research/eiq/#read-1) [What moved the cash balance?](https://asxbiotech.com.au/company-research/eiq/#read-2) [Trial dates](https://asxbiotech.com.au/company-research/eiq/#read-3)
+
 ### Evidence to follow
 
 EchoSolv AS (aortic stenosis detection) · Marketed (FDA 510(k) cleared 4 Oct 2024, early sales). [Program source](https://announcements.asx.com.au/asxpdf/20261026/pdf/075rh4w2nf0yd9.pdf)

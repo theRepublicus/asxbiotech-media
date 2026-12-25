@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Compare contracted work scheduled for the year with revenue actually recognised. A sponsor who delays a study can move revenue into another year without cancelling the underlying contract.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/cgs/#read-0) [Net earnings rose by US$1.76m](https://asxbiotech.com.au/company-research/cgs/#read-1) [Operating cash flow](https://asxbiotech.com.au/company-research/cgs/#read-2)
+
 ### Evidence to follow
 
 Clinical Trials (digital cognitive tests, central rating, endpoint quality) · Marketed. [Program source](https://announcements.asx.com.au/asxpdf/20260818/pdf/072vvqt4lj74ny.pdf)

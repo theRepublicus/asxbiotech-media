@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Match the ARENA milestone to its payment conditions and any spending requirement. The grant headline can overstate cash available for the separate life sciences supply business.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/ado/#read-1) [Operating cash flow](https://asxbiotech.com.au/company-research/ado/#read-3)
+
 ASX:ADO · Reviewed 23 December 2026
 
 ### Why did AnteoTech use so little operating cash in September?

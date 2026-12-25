@@ -12,7 +12,15 @@ As of 19 December 2026
 
 ### Key takeaways
 
-Net operating cash outflows fell 6.3% at the five companies with the largest June outflows, taken together. They rose 8.9% across the other 29. The combined increase of 1.2% hides that split.
+Net operating cash outflows fell 6.3% at the five companies with the largest June outflows, taken together.
+
+They rose 8.9% across the other 29.
+
+The combined increase of 1.2% hides that split.
+
+Jump to a section
+
+[Why the starting quarter matters](https://asxbiotech.com.au/sector/state-of-asx-biotech-2026-09/#read-0) [How to check the figures](https://asxbiotech.com.au/sector/state-of-asx-biotech-2026-09/#read-1) [Cite this report](https://asxbiotech.com.au/sector/state-of-asx-biotech-2026-09/#cite)
 
 [Download chart (PNG)](https://asxbiotech.com.au/assets/state-2026-09.png) · [Download figures and filings (CSV)](https://asxbiotech.com.au/assets/state-2026-09.csv)
 
@@ -26,7 +34,9 @@ Choosing the five largest by September instead replaces ATH with SPL. For those 
 
 ### How to check the figures
 
-Of 118 issuers, 34 had reconciled Australian-dollar reports for both quarters ending 30 June and 30 September 2026. We excluded the other 84. Each figure is the magnitude of negative operating cash flow in Appendix 4C item 8.1. Divide each group’s September sum by its June sum and subtract one. Selecting the five largest June values captures about half the opening total. Extreme values can move back towards the average.
+Of 118 issuers, 34 had reconciled Australian-dollar reports for both quarters ending 30 June and 30 September 2026. We excluded the other 84. Each figure is the magnitude of negative operating cash flow in Appendix 4C item 8.1.
+
+Divide each group’s September sum by its June sum and subtract one. Selecting the five largest June values captures about half the opening total. Extreme values can move back towards the average.
 
 Amounts link to the original filing pages. Receipt timing and one-off payments can shift net outflows. For the median and individual changes see the [quarterly comparison](https://asxbiotech.com.au/sector/quarterly-cash-flows/) . The [cash runway tool](https://asxbiotech.com.au/cash-runway/) also accounts for available funding.
 

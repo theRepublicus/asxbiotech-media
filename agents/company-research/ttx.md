@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Check the indications covered and any minimum purchases in the distribution agreement. A regulatory decision can open the market before a sales channel is ready to deliver orders.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/ttx/#read-0) [The loss narrowed by A$110,000](https://asxbiotech.com.au/company-research/ttx/#read-1) [Operating cash flow](https://asxbiotech.com.au/company-research/ttx/#read-2) [Trial dates](https://asxbiotech.com.au/company-research/ttx/#read-3)
+
 ### Evidence to follow
 
 Tegenix (bone regeneration, dental and orthopaedic bone-graft carrier) · FDA 510(k) under review. [Program source](https://announcements.asx.com.au/asxpdf/20261006/pdf/074z8cg5hfx73r.pdf)

@@ -2,7 +2,7 @@
 
 Canonical source: https://asxbiotech.com.au/tools/
 
-## Research
+## Research tools
 
 Monthly research · December 2026
 

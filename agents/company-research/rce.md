@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Check whether the committee recommends continuing, modifying or stopping the study. A recommendation to continue does not by itself establish that the gel is effective.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/rce/#read-0) [The loss narrowed by A$6.47m](https://asxbiotech.com.au/company-research/rce/#read-1) [Operating cash flow](https://asxbiotech.com.au/company-research/rce/#read-2) [Trial dates](https://asxbiotech.com.au/company-research/rce/#read-3)
+
 ### Evidence to follow
 
 R327G topical gel, diabetic foot infection (Indonesia Phase 3) · Phase 3 (registrational). [Program source](https://www.sharecafe.com.au/2026/12/03/recce-pharmaceuticals-phase-3-recruitment-surpasses-130-patients-ahead-of-independent-data-monitoring-committee-review/)

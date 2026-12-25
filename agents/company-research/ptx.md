@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Compare the next Appendix 4C research payments with the number of patients still under observation. A lower enrolment rate can reduce near-term spending while extending the trial timetable.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/ptx/#read-0) [Operating cash flow](https://asxbiotech.com.au/company-research/ptx/#read-2)
+
 ### Evidence to follow
 
 PTX-100 (relapsed or refractory CTCL, Phase 2a) · Phase 2a. [Program source](https://announcements.asx.com.au/asxpdf/20261125/pdf/07710xpxr852qy.pdf)

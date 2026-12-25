@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Check whether the proposed endpoint, comparator and follow-up period survive regulatory feedback. A longer observation period could move both the readout and the next funding decision.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/bit/#read-0) [The loss widened by A$1.20m](https://asxbiotech.com.au/company-research/bit/#read-1) [Operating cash flow](https://asxbiotech.com.au/company-research/bit/#read-2)
+
 ### Evidence to follow
 
 SedRx · Regulatory planning. [Program source](https://announcements.asx.com.au/asxpdf/20261028/pdf/075wrxljswpl8s.pdf)

@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 A request for an FDA meeting establishes a route to discuss the hold. Look for the agency’s written requirements and subsequent confirmation that recruitment may resume.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/agn/#read-0) [Operating cash flow](https://asxbiotech.com.au/company-research/agn/#read-2)
+
 ### Evidence to follow
 
 Xaranetide for acute ischaemic stroke · US clinical hold. [Program source](https://announcements.asx.com.au/asxpdf/20261119/pdf/076tb2sn23mtrg.pdf)

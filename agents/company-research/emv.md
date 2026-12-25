@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Compare the patients, operators and setting in the pivotal study with those in first responder work. Accuracy measured in hospital may change when the device is used in the field.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/emv/#read-0) [The loss narrowed by A$1.49m](https://asxbiotech.com.au/company-research/emv/#read-1) [Operating cash flow](https://asxbiotech.com.au/company-research/emv/#read-2) [Trial dates](https://asxbiotech.com.au/company-research/emv/#read-3)
+
 ### Evidence to follow
 
 emu bedside brain scanner (haemorrhage and ischaemia detection) · Pivotal (validation) trial: over 230 patients enrolled by early Oct 2026 across ten sites; 300-patient bleed cohort (150 bleeds, 150 non-bleeds); needs sensitivity and specificity above 80%. [Program source](https://announcements.asx.com.au/asxpdf/20261026/pdf/075rp9y45214g6.pdf)

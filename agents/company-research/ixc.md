@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Separate conditions for closing the acquisition from commitments to fund the multiple sclerosis study. Completion of one does not guarantee the resources required for the other.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/ixc/#read-0) [The loss widened by A$875,480](https://asxbiotech.com.au/company-research/ixc/#read-1) [Operating cash flow](https://asxbiotech.com.au/company-research/ixc/#read-2)
+
 ### Evidence to follow
 
 Nalfurafine for multiple sclerosis · REVIVE Phase 2a proposed. [Program source](https://announcements.asx.com.au/asxpdf/20261026/pdf/075s0fkyzv9wn3.pdf)

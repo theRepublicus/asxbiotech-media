@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Look for live patient enrolments and billable monitoring after the Epic connection. A technical integration can remove a workflow barrier without generating a fee for every eligible patient.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/hmd/#read-0) [Operating cash flow](https://asxbiotech.com.au/company-research/hmd/#read-2)
+
 ### Evidence to follow
 
 HeraCARE (maternity care platform) · Commercial rollout (first paid US cohort). [Program source](https://announcements.asx.com.au/asxpdf/20261214/pdf/077t8r1srgnwvw.pdf)

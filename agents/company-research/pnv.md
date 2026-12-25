@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Track registration and first orders for MTX separately from BTM volumes. Existing BTM sales can obscure whether an additional product is attracting new customers.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/pnv/#read-0) [Operating cash flow](https://asxbiotech.com.au/company-research/pnv/#read-2) [Trial dates](https://asxbiotech.com.au/company-research/pnv/#read-3)
+
 ### Evidence to follow
 
 NovoSorb BTM (Biodegradable Temporising Matrix) · Marketed (US 510(k) since Dec 2015); PMA for full-thickness burns filed 23 Nov 2026. [Program source](https://announcements.asx.com.au/asxpdf/20261123/pdf/076xsw7mdm1n8n.pdf)

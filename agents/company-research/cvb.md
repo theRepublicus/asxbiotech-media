@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Watch for the scope of any bone mineral density clearance and the number of sites adopting the feature. More scans per installed unit and sales of new units are distinct routes to growth.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/cvb/#read-0) [The loss widened by A$1.99m](https://asxbiotech.com.au/company-research/cvb/#read-1) [What moved the cash balance?](https://asxbiotech.com.au/company-research/cvb/#read-2) [Trial dates](https://asxbiotech.com.au/company-research/cvb/#read-3)
+
 ### Evidence to follow
 
 HiRise weight-bearing CT (US, Europe and other markets) · Marketed (FDA 510(k) Nov 2020; enhanced version 12 Jul 2024). [Program source](https://announcements.asx.com.au/asxpdf/20261126/pdf/0772sy1kkf8v8h.pdf)

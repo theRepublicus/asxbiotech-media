@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Compare revenue on a consistent ownership basis before attributing growth to test volumes. Including LADR for a longer period can change reported sales even with flat activity at existing labs.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/shl/#read-0) [Net earnings rose by A$94.70m](https://asxbiotech.com.au/company-research/shl/#read-1) [Operating cash flow](https://asxbiotech.com.au/company-research/shl/#read-2)
+
 ### Evidence to follow
 
 Germany pathology (incl. LADR from Jul 2025) · Marketed. [Program source](https://announcements.asx.com.au/asxpdf/20260820/pdf/072zhg5rhzbt79.pdf)

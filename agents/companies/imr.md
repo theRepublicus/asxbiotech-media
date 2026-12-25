@@ -24,7 +24,9 @@ $0.995 – $1.04
 
 $0.905 – $2.25
 
-[Filings](https://asxbiotech.com.au/companies/imr/#announcements) [Catalysts](https://asxbiotech.com.au/companies/imr/#catalysts) [Financials](https://asxbiotech.com.au/companies/imr/#financials) [Dilution](https://asxbiotech.com.au/companies/imr/#ownership) [Company](https://asxbiotech.com.au/companies/imr/#company)
+[Cash on hand ↘ 19.502m Annual](https://asxbiotech.com.au/companies/imr/#funds) [Cash runway ↘ 12.3 months At reported outflow from Annual](https://asxbiotech.com.au/companies/imr/#funds) [Ownership dilution ↘ 10.63% 30 Sep 2025 to 30 Sep 2026](https://asxbiotech.com.au/companies/imr/#ownership) [Next milestone ↘ Q1 2027 · Company target VISABL-AFL final PMA module submission](https://asxbiotech.com.au/companies/imr/#catalysts)
+
+[Filings](https://asxbiotech.com.au/companies/imr/#announcements) [Catalysts](https://asxbiotech.com.au/companies/imr/#catalysts) [Financials](https://asxbiotech.com.au/companies/imr/#financials) [Dilution](https://asxbiotech.com.au/companies/imr/#ownership) [Company](https://asxbiotech.com.au/companies/imr/#company) [Guidance history](https://asxbiotech.com.au/companies/imr/#guidance)
 
 ### Share price
 

@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Distinguish RAD101 dosing from the RAD202 HEAT study. The programs are at different stages, so progress in one does not shorten the observation period for the other.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/rad/#read-0) [The loss widened by A$18.45m](https://asxbiotech.com.au/company-research/rad/#read-1) [Operating cash flow](https://asxbiotech.com.au/company-research/rad/#read-2) [Trial dates](https://asxbiotech.com.au/company-research/rad/#read-3)
+
 ### Evidence to follow
 
 177Lu-RAD202 HEAT study · Phase 1. [Program source](https://announcements.asx.com.au/asxpdf/20261216/pdf/077xln8xlf0qpg.pdf)

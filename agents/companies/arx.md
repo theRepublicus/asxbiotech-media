@@ -24,7 +24,9 @@ $0.545 – $0.550
 
 $0.445 – $0.775
 
-[Filings](https://asxbiotech.com.au/companies/arx/#announcements) [Watch](https://asxbiotech.com.au/companies/arx/#catalysts) [Financials](https://asxbiotech.com.au/companies/arx/#financials) [Dilution](https://asxbiotech.com.au/companies/arx/#ownership) [Company](https://asxbiotech.com.au/companies/arx/#company)
+[Cash on hand ↘ 21.061m Annual](https://asxbiotech.com.au/companies/arx/#funds) [Ownership dilution ↘ 0.25% 30 Sep 2025 to 30 Sep 2026](https://asxbiotech.com.au/companies/arx/#ownership) [Next milestone ↘ Timing unconfirmed Symphony outpatient payment rate of US$127.14 per sq cm applies through 2027, and to non-sheet products in physician offices from 1 Jan 2027](https://asxbiotech.com.au/companies/arx/#catalysts)
+
+[Filings](https://asxbiotech.com.au/companies/arx/#announcements) [Watch](https://asxbiotech.com.au/companies/arx/#catalysts) [Financials](https://asxbiotech.com.au/companies/arx/#financials) [Dilution](https://asxbiotech.com.au/companies/arx/#ownership) [Company](https://asxbiotech.com.au/companies/arx/#company) [Guidance history](https://asxbiotech.com.au/companies/arx/#guidance)
 
 ### Share price
 

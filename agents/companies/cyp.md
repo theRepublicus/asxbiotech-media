@@ -20,7 +20,9 @@ Volume
 
 $0.0092 – $0.401
 
-[Filings](https://asxbiotech.com.au/companies/cyp/#announcements) [Watch](https://asxbiotech.com.au/companies/cyp/#catalysts) [Financials](https://asxbiotech.com.au/companies/cyp/#financials) [Dilution](https://asxbiotech.com.au/companies/cyp/#ownership) [Company](https://asxbiotech.com.au/companies/cyp/#company)
+[Cash on hand ↘ 0.175m Quarterly](https://asxbiotech.com.au/companies/cyp/#funds) [Cash runway ↘ 0.4 months At reported outflow from Quarterly](https://asxbiotech.com.au/companies/cyp/#funds) [Ownership dilution ↘ 7.19% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/cyp/#ownership) [Next milestone ↘ Timing unconfirmed Outcome of the Cymerus strategic review](https://asxbiotech.com.au/companies/cyp/#catalysts)
+
+[Filings](https://asxbiotech.com.au/companies/cyp/#announcements) [Watch](https://asxbiotech.com.au/companies/cyp/#catalysts) [Financials](https://asxbiotech.com.au/companies/cyp/#financials) [Dilution](https://asxbiotech.com.au/companies/cyp/#ownership) [Company](https://asxbiotech.com.au/companies/cyp/#company) [Guidance history](https://asxbiotech.com.au/companies/cyp/#guidance)
 
 ### Share price
 

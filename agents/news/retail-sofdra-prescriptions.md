@@ -12,7 +12,21 @@ As of 23 December 2026
 
 ### Key takeaways
 
-Botanix shipped 1,772 more Sofdra prescriptions in the September quarter. Its reported net revenue stayed at $10.1 million. What happened between shipment and revenue?
+Botanix shipped 1,772 more Sofdra prescriptions in the September quarter.
+
+Its reported net revenue stayed at $10.1 million.
+
+What happened between shipment and revenue?
+
+Jump to a section
+
+[Price chart](https://asxbiotech.com.au/news/retail-sofdra-prescriptions/#read-0) [Follow a prescription through the numbers](https://asxbiotech.com.au/news/retail-sofdra-prescriptions/#read-1) [Cash tells a different part of the story](https://asxbiotech.com.au/news/retail-sofdra-prescriptions/#read-2) [Trial dates](https://asxbiotech.com.au/news/retail-sofdra-prescriptions/#read-3)
+
+### BOT · Revenue conversion
+
+Select a marker or disclosure for the source. Moves compare consecutive traded closes
+and reflect all news that day. The ASX 200, where available, starts at the same price.
+[Historical prices](https://au.finance.yahoo.com/quote/BOT.AX/history/)
 
 Investors debating the potential value of Botanix Pharmaceuticals can start with a question the company’s accounts can answer. How much reported revenue did each shipment represent, on average, as more prescriptions went out the door?
 
@@ -20,21 +34,19 @@ Investors debating the potential value of Botanix Pharmaceuticals can start with
 
 In the June quarter Botanix shipped 33,358 prescriptions. That rose to 35,130 in September, a gain of 5.3%. Gross sales also increased, from $46.7 million to $49.3 million. On both measures the commercial team delivered growth.
 
-Only a fraction of those gross sales flows through to net revenue. Botanix reported that average gross-to-net yield fell from 22% to 21%. A single percentage point on September’s gross sales represents about $493,000. That gives a sense of why even a small shift in yield matters. Both percentages are rounded, so multiplying them by sales will only approximate reported revenue.
+Only a fraction of those gross sales flows through to net revenue. Botanix reported that average gross-to-net yield fell from 22% to 21%. A single percentage point on September’s gross sales represents about $493,000.
 
-Divide the reported unaudited net revenue of $10.1 million in each quarter by prescriptions shipped. The result falls from roughly $303 per shipment in June to $288 in September, a decline of about 5%. This calculation uses rounded quarterly totals in the company’s reporting units. It cannot tell us what any individual patient paid or when a particular prescription generated revenue.
+That gives a sense of why even a small shift in yield matters. Both percentages are rounded, so multiplying them by sales will only approximate reported revenue.
+
+Divide the reported unaudited net revenue of $10.1 million in each quarter by prescriptions shipped. The result falls from roughly $303 per shipment in June to $288 in September, a decline of about 5%.
+
+This calculation uses rounded quarterly totals in the company’s reporting units. It cannot tell us what any individual patient paid or when a particular prescription generated revenue.
 
 ### Cash tells a different part of the story
 
 Product sales receipts rose from $13.4 million to $15.2 million. Operating cash outflows narrowed from $10.6 million to $9.2 million. That improvement gives investors a reason to look beyond the flat revenue line, although collection timing can separate cash receipts from sales recorded in the quarter.
 
 The next quarterly report offers a straightforward test. If shipments rise again, check whether yield holds and net revenue grows with volume. A further decline in revenue per shipment would make prescription growth alone a weaker basis for estimating future sales. These figures cannot establish a takeover price or a buyer’s interest.
-
-### BOT · Revenue conversion
-
-Select a marker or disclosure for the source. Moves compare consecutive traded closes
-and reflect all news that day. The ASX 200, where available, starts at the same price.
-[Historical prices](https://au.finance.yahoo.com/quote/BOT.AX/history/)
 
 Company announcements on ASX (see opening pages) · [2026-07-27](https://announcements.asx.com.au/asxpdf/20260727/pdf/0722hxxgfcvbfw.pdf) · [2026-10-27](https://announcements.asx.com.au/asxpdf/20261027/pdf/075tpcwqc84108.pdf)
 

@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Look for a final study design and a funded start date for Female Testosterone MDTS. A development plan gives less information about the cost still to come than a confirmed trial size and duration.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/acr/#read-0) [The loss narrowed by A$5.34m](https://asxbiotech.com.au/company-research/acr/#read-1) [Operating cash flow](https://asxbiotech.com.au/company-research/acr/#read-2)
+
 ### Evidence to follow
 
 Female Testosterone MDTS · Phase 3 development planned. [Program source](https://announcements.asx.com.au/asxpdf/20261215/pdf/077vtl651g2dvf.pdf)

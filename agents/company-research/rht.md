@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Match the trial schedule with the scans processed and the billing milestones. A multi-period contract can add substantial committed work while contributing little immediate cash.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/rht/#read-0) [From loss to profit](https://asxbiotech.com.au/company-research/rht/#read-1) [Operating cash flow](https://asxbiotech.com.au/company-research/rht/#read-2)
+
 ### Evidence to follow
 
 SaMD imaging core lab (FerriScan, HepaFatScan, MRE and VAT/SAT central reads) · Commercial (FDA, CE, TGA cleared; ISO 13485). [Program source](https://announcements.asx.com.au/asxpdf/20260828/pdf/073d1rscnfzwg7.pdf)

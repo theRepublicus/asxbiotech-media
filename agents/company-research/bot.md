@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Compare new prescriptions with paid refills. Evidence on the onset and duration of sweat reduction may help explain patient experience, while refills show whether use persists.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/bot/#read-1) [The loss narrowed by A$16.63m](https://asxbiotech.com.au/company-research/bot/#read-2) [What moved the cash balance?](https://asxbiotech.com.au/company-research/bot/#read-3) [Trial dates](https://asxbiotech.com.au/company-research/bot/#read-4)
+
 ASX:BOT · Reviewed 23 December 2026
 
 ### Sofdra refills and the limits of six weeks of treatment data

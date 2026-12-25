@@ -24,7 +24,9 @@ $3.57 – $3.61
 
 $1.83 – $3.64
 
-[Filings](https://asxbiotech.com.au/companies/acl/#announcements) [Catalysts](https://asxbiotech.com.au/companies/acl/#catalysts) [Financials](https://asxbiotech.com.au/companies/acl/#financials) [Dilution](https://asxbiotech.com.au/companies/acl/#ownership) [Company](https://asxbiotech.com.au/companies/acl/#company)
+[Cash on hand ↘ 24.733m Annual](https://asxbiotech.com.au/companies/acl/#funds) [Ownership dilution ↘ 5.09% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/acl/#ownership) [Next milestone ↘ By 31 Dec 2026 · Company milestone Bank facility renewal or refinance](https://asxbiotech.com.au/companies/acl/#catalysts)
+
+[Filings](https://asxbiotech.com.au/companies/acl/#announcements) [Catalysts](https://asxbiotech.com.au/companies/acl/#catalysts) [Financials](https://asxbiotech.com.au/companies/acl/#financials) [Dilution](https://asxbiotech.com.au/companies/acl/#ownership) [Company](https://asxbiotech.com.au/companies/acl/#company) [Guidance history](https://asxbiotech.com.au/companies/acl/#guidance)
 
 ### Share price
 

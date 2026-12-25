@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Look for the number and duration of studies proposed after FDA feedback. A change in the evidence required for the US pathway could alter funding needs before recruitment starts.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/ltp/#read-0) [Operating cash flow](https://asxbiotech.com.au/company-research/ltp/#read-2) [Trial dates](https://asxbiotech.com.au/company-research/ltp/#read-3)
+
 ### Evidence to follow
 
 SPONTAN (US, FDA 505(b)(2)) · Phase II complete (pharmacokinetics); Phase III planned. [Program source](https://announcements.asx.com.au/asxpdf/20261211/pdf/077qp2pvqcktjw.pdf)

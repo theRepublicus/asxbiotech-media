@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Read the industrial segment’s sales growth alongside its margin. A larger contribution from lower-margin products could lift reported revenue while leaving less profit per dollar of sales.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/ann/#read-0) [Net earnings rose by US$107.00m](https://asxbiotech.com.au/company-research/ann/#read-1) [Operating cash flow](https://asxbiotech.com.au/company-research/ann/#read-2)
+
 ### Evidence to follow
 
 Industrial segment (HyFlex, Ringers, AlphaTec) · Marketed. [Program source](https://announcements.asx.com.au/asxpdf/20260824/pdf/0732zv8h3wn1qj.pdf)

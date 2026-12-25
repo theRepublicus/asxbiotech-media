@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Look for a filing receipt and the exact patient population covered. The intended screening use determines which validation results matter for a regulatory decision.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/nxn/#read-0) [Operating cash flow](https://asxbiotech.com.au/company-research/nxn/#read-2) [Trial dates](https://asxbiotech.com.au/company-research/nxn/#read-3)
+
 ### Evidence to follow
 
 StrepSure screening test · Regulatory preparation. [Program source](https://announcements.asx.com.au/asxpdf/20261028/pdf/075w529ymrcst6.pdf)

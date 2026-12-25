@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Separate new implant volumes from processor replacements and service revenue. The two streams respond to different factors, including surgery capacity and the age of the installed base.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/coh/#read-0) [Operating cash flow](https://asxbiotech.com.au/company-research/coh/#read-2) [Trial dates](https://asxbiotech.com.au/company-research/coh/#read-3)
+
 ### Evidence to follow
 
 Nucleus cochlear implant system (Nexa) · Marketed. [Program source](https://announcements.asx.com.au/asxpdf/20260818/pdf/072vlb13j40ckk.pdf)

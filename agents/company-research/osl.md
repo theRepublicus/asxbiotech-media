@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Compare the number of sites open with patients actually treated. Site setup costs can precede enrolment, while follow-up obligations may continue well after recruitment ends.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/osl/#read-0) [The loss narrowed by A$4.24m](https://asxbiotech.com.au/company-research/osl/#read-1) [What moved the cash balance?](https://asxbiotech.com.au/company-research/osl/#read-2) [Trial dates](https://asxbiotech.com.au/company-research/osl/#read-3)
+
 ### Evidence to follow
 
 OncoSil device in Germany · Phase 3 preparation. [Program source](https://announcements.asx.com.au/asxpdf/20261210/pdf/077pfl0z0xdj32.pdf)

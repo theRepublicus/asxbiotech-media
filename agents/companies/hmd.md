@@ -24,7 +24,9 @@ $0.033 – $0.033
 
 $0.030 – $0.055
 
-[Filings](https://asxbiotech.com.au/companies/hmd/#announcements) [Catalysts](https://asxbiotech.com.au/companies/hmd/#catalysts) [Financials](https://asxbiotech.com.au/companies/hmd/#financials) [Dilution](https://asxbiotech.com.au/companies/hmd/#ownership) [Company](https://asxbiotech.com.au/companies/hmd/#company)
+[Cash on hand ↘ 2.130m Quarterly](https://asxbiotech.com.au/companies/hmd/#funds) [Cash runway ↘ 8.1 months At reported outflow from Quarterly](https://asxbiotech.com.au/companies/hmd/#funds) [Ownership dilution ↘ 24.43% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/hmd/#ownership) [Next milestone ↘ Completion targeted for March 2027 · Company milestone Epic EMR integration with Lee Health completes](https://asxbiotech.com.au/companies/hmd/#catalysts)
+
+[Filings](https://asxbiotech.com.au/companies/hmd/#announcements) [Catalysts](https://asxbiotech.com.au/companies/hmd/#catalysts) [Financials](https://asxbiotech.com.au/companies/hmd/#financials) [Dilution](https://asxbiotech.com.au/companies/hmd/#ownership) [Company](https://asxbiotech.com.au/companies/hmd/#company) [Guidance history](https://asxbiotech.com.au/companies/hmd/#guidance)
 
 ### Share price
 

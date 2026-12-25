@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Check the model and comparator behind any reported change in eye disease measures. Preclinical results can inform further development without establishing a benefit for patients.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/ivx/#read-0) [The loss narrowed by A$3.17m](https://asxbiotech.com.au/company-research/ivx/#read-1) [Operating cash flow](https://asxbiotech.com.au/company-research/ivx/#read-2)
+
 ### Evidence to follow
 
 INV386 for wet AMD · Preclinical. [Program source](https://announcements.asx.com.au/asxpdf/20261130/pdf/0777krt7yz2bbr.pdf)

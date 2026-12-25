@@ -24,7 +24,9 @@ $0.105 – $0.120
 
 $0.080 – $0.200
 
-[Filings](https://asxbiotech.com.au/companies/oil/#announcements) [Catalysts](https://asxbiotech.com.au/companies/oil/#catalysts) [Financials](https://asxbiotech.com.au/companies/oil/#financials) [Dilution](https://asxbiotech.com.au/companies/oil/#ownership) [Company](https://asxbiotech.com.au/companies/oil/#company)
+[Cash on hand ↘ A$11.093m 30 Sep 2026](https://asxbiotech.com.au/companies/oil/#funds) [Cash runway ↘ 10.5 months At reported outflow from 30 Sep 2026](https://asxbiotech.com.au/companies/oil/#funds) [Ownership dilution ↘ 20.00% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/oil/#ownership) [Next milestone ↘ Mid 2027 · Company guidance Authorised use at reference sites ahead of clearance](https://asxbiotech.com.au/companies/oil/#catalysts)
+
+[Filings](https://asxbiotech.com.au/companies/oil/#announcements) [Catalysts](https://asxbiotech.com.au/companies/oil/#catalysts) [Financials](https://asxbiotech.com.au/companies/oil/#financials) [Dilution](https://asxbiotech.com.au/companies/oil/#ownership) [Company](https://asxbiotech.com.au/companies/oil/#company) [Guidance history](https://asxbiotech.com.au/companies/oil/#guidance)
 
 ### Share price
 

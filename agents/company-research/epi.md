@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Check the monitoring period for the last participant and how much EEG recording is usable. Reaching the enrolment target alone cannot tell readers when the final analysis will be ready.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/epi/#read-0) [The loss widened by A$10.95m](https://asxbiotech.com.au/company-research/epi/#read-1) [Operating cash flow](https://asxbiotech.com.au/company-research/epi/#read-2) [Trial dates](https://asxbiotech.com.au/company-research/epi/#read-3)
+
 ### Evidence to follow
 
 Minder implantable continuous EEG monitor (first generation) · FDA authorised (de novo, Apr 2025, ages 18 to 75; widened to 12 and over on 30 Oct 2026); in the DETECT post-market randomised study. [Program source](https://announcements.asx.com.au/asxpdf/20261203/pdf/077f81fd93qqty.pdf)

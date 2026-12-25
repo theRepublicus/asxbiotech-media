@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Look for the upfront payment, obligations retained and rights transferred. A strategic review can lead to several outcomes, each with different implications for ongoing research costs.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/cyp/#read-0) [Operating cash flow](https://asxbiotech.com.au/company-research/cyp/#read-2)
+
 ### Evidence to follow
 
 Cymerus technology · Strategic review. [Program source](https://announcements.asx.com.au/asxpdf/20261027/pdf/075ts9g6hvpq55.pdf)

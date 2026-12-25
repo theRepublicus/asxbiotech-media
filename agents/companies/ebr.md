@@ -24,7 +24,9 @@ $0.185 – $0.205
 
 $0.105 – $1.14
 
-[Filings](https://asxbiotech.com.au/companies/ebr/#announcements) [Catalysts](https://asxbiotech.com.au/companies/ebr/#catalysts) [Financials](https://asxbiotech.com.au/companies/ebr/#financials) [Dilution](https://asxbiotech.com.au/companies/ebr/#ownership) [Company](https://asxbiotech.com.au/companies/ebr/#company)
+[Cash on hand ↘ 5.794m Annual](https://asxbiotech.com.au/companies/ebr/#funds) [Cash runway ↘ 1.3 months At reported outflow from Annual](https://asxbiotech.com.au/companies/ebr/#funds) [Ownership dilution ↘ 46.79% 30 Sep 2025 to 30 Sep 2026](https://asxbiotech.com.au/companies/ebr/#ownership) [Next milestone ↘ By 16 February 2027 · Company target CMS national coverage decision on the WiSE system](https://asxbiotech.com.au/companies/ebr/#catalysts)
+
+[Filings](https://asxbiotech.com.au/companies/ebr/#announcements) [Catalysts](https://asxbiotech.com.au/companies/ebr/#catalysts) [Financials](https://asxbiotech.com.au/companies/ebr/#financials) [Dilution](https://asxbiotech.com.au/companies/ebr/#ownership) [Company](https://asxbiotech.com.au/companies/ebr/#company) [Guidance history](https://asxbiotech.com.au/companies/ebr/#guidance)
 
 ### Share price
 

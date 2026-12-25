@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Look for any additional evidence requested before a clinical filing. That work could change both the preparation budget and the timing of an initial pulmonary fibrosis study.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/vbs/#read-0) [From loss to profit despite lower revenue](https://asxbiotech.com.au/company-research/vbs/#read-1) [Operating cash flow](https://asxbiotech.com.au/company-research/vbs/#read-2)
+
 ### Evidence to follow
 
 VB0004 for idiopathic pulmonary fibrosis · Pre-IND. [Program source](https://announcements.asx.com.au/asxpdf/20261029/pdf/075zh5nkf724m8.pdf)

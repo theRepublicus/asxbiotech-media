@@ -24,7 +24,9 @@ $23.14 – $23.36
 
 $18.11 – $24.27
 
-[Filings](https://asxbiotech.com.au/companies/shl/#announcements) [Watch](https://asxbiotech.com.au/companies/shl/#catalysts) [Financials](https://asxbiotech.com.au/companies/shl/#financials) [Dilution](https://asxbiotech.com.au/companies/shl/#ownership) [Company](https://asxbiotech.com.au/companies/shl/#company)
+[Cash on hand ↘ 653.695m Annual](https://asxbiotech.com.au/companies/shl/#funds) [Ownership dilution ↘ 2.82% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/shl/#ownership) [Next milestone ↘ Timing unconfirmed Half-year result to 31 Dec 2026](https://asxbiotech.com.au/companies/shl/#catalysts)
+
+[Filings](https://asxbiotech.com.au/companies/shl/#announcements) [Watch](https://asxbiotech.com.au/companies/shl/#catalysts) [Financials](https://asxbiotech.com.au/companies/shl/#financials) [Dilution](https://asxbiotech.com.au/companies/shl/#ownership) [Company](https://asxbiotech.com.au/companies/shl/#company) [Guidance history](https://asxbiotech.com.au/companies/shl/#guidance)
 
 ### Share price
 

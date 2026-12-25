@@ -24,7 +24,9 @@ $0.027 – $0.027
 
 $0.024 – $0.070
 
-[Filings](https://asxbiotech.com.au/companies/fre/#announcements) [Catalysts](https://asxbiotech.com.au/companies/fre/#catalysts) [Financials](https://asxbiotech.com.au/companies/fre/#financials) [Dilution](https://asxbiotech.com.au/companies/fre/#ownership) [Company](https://asxbiotech.com.au/companies/fre/#company)
+[Cash on hand ↘ A$0.875m 30 Sep 2026](https://asxbiotech.com.au/companies/fre/#funds) [Cash runway ↘ 6.6 months At reported outflow from 30 Sep 2026](https://asxbiotech.com.au/companies/fre/#funds) [Ownership dilution ↘ 21.26% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/fre/#ownership) [Next milestone ↘ Dec 2026 quarter · Company milestone R&D tax incentive refund of A$259,078 due](https://asxbiotech.com.au/companies/fre/#catalysts)
+
+[Filings](https://asxbiotech.com.au/companies/fre/#announcements) [Catalysts](https://asxbiotech.com.au/companies/fre/#catalysts) [Financials](https://asxbiotech.com.au/companies/fre/#financials) [Dilution](https://asxbiotech.com.au/companies/fre/#ownership) [Company](https://asxbiotech.com.au/companies/fre/#company) [Guidance history](https://asxbiotech.com.au/companies/fre/#guidance)
 
 ### Share price
 

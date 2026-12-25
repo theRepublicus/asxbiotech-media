@@ -20,7 +20,9 @@ Volume
 
 $0.070 – $0.345
 
-[Filings](https://asxbiotech.com.au/companies/agn/#announcements) [Watch](https://asxbiotech.com.au/companies/agn/#catalysts) [Financials](https://asxbiotech.com.au/companies/agn/#financials) [Dilution](https://asxbiotech.com.au/companies/agn/#ownership) [Company](https://asxbiotech.com.au/companies/agn/#company)
+[Cash on hand ↘ A$5.385m 30 Sep 2026](https://asxbiotech.com.au/companies/agn/#funds) [Cash runway ↘ 16.7 months At reported outflow from 30 Sep 2026](https://asxbiotech.com.au/companies/agn/#funds) [Ownership dilution ↘ 0.01% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/agn/#ownership) [Next milestone ↘ Timing unconfirmed Request for an FDA Type A meeting](https://asxbiotech.com.au/companies/agn/#catalysts)
+
+[Filings](https://asxbiotech.com.au/companies/agn/#announcements) [Watch](https://asxbiotech.com.au/companies/agn/#catalysts) [Financials](https://asxbiotech.com.au/companies/agn/#financials) [Dilution](https://asxbiotech.com.au/companies/agn/#ownership) [Company](https://asxbiotech.com.au/companies/agn/#company) [Guidance history](https://asxbiotech.com.au/companies/agn/#guidance)
 
 ### Share price
 

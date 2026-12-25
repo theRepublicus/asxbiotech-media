@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Look for a defined indication, supporting data and a budget for the proposed study. A decision to explore clinical development still leaves the cost and timing of patient recruitment open.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/rgt/#read-0) [What moved the cash balance?](https://asxbiotech.com.au/company-research/rgt/#read-2)
+
 ### Evidence to follow
 
 CimetrA · Preclinical research update. [Program source](https://announcements.asx.com.au/asxpdf/20261201/pdf/0779c8hq25t400.pdf)

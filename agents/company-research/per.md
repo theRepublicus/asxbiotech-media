@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Check how many participants receive both treatments and how side effects are attributed. Recruitment into a combination study alone cannot isolate the contribution of HMBD-002.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/per/#read-0) [Operating cash flow](https://asxbiotech.com.au/company-research/per/#read-2) [Trial dates](https://asxbiotech.com.au/company-research/per/#read-3)
+
 ### Evidence to follow
 
 HMBD-002 with radiotherapy · Phase 1 cleared to start. [Program source](https://announcements.asx.com.au/asxpdf/20261217/pdf/077y7fqc26l486.pdf)

@@ -24,7 +24,9 @@ $1.17 – $1.20
 
 $0.830 – $1.45
 
-[Research note →](https://asxbiotech.com.au/company-research/alc/#evidence) [Filings](https://asxbiotech.com.au/companies/alc/#announcements) [Watch](https://asxbiotech.com.au/companies/alc/#catalysts) [Financials](https://asxbiotech.com.au/companies/alc/#financials) [Dilution](https://asxbiotech.com.au/companies/alc/#ownership) [Company](https://asxbiotech.com.au/companies/alc/#company)
+[Cash on hand ↘ 20.642m Quarterly](https://asxbiotech.com.au/companies/alc/#funds) [Ownership dilution ↘ 0.05% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/alc/#ownership) [Next milestone ↘ Timing unconfirmed Miya Flow implementation at Northern Care Alliance replaces ExtraMed](https://asxbiotech.com.au/companies/alc/#catalysts)
+
+[Research note →](https://asxbiotech.com.au/company-research/alc/#evidence) [Filings](https://asxbiotech.com.au/companies/alc/#announcements) [Watch](https://asxbiotech.com.au/companies/alc/#catalysts) [Financials](https://asxbiotech.com.au/companies/alc/#financials) [Dilution](https://asxbiotech.com.au/companies/alc/#ownership) [Company](https://asxbiotech.com.au/companies/alc/#company) [Guidance history](https://asxbiotech.com.au/companies/alc/#guidance)
 
 ### Share price
 

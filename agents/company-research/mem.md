@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Check the scope of any clearance and the number of fertility clinics placing repeat orders. Access to the US market would leave the economics of routine use to be demonstrated.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/mem/#read-0) [The loss narrowed by A$935,650](https://asxbiotech.com.au/company-research/mem/#read-1) [What moved the cash balance?](https://asxbiotech.com.au/company-research/mem/#read-2) [Trial dates](https://asxbiotech.com.au/company-research/mem/#read-3)
+
 ### Evidence to follow
 
 Felix assisted reproduction device · Commercial and regulatory expansion. [Program source](https://announcements.asx.com.au/asxpdf/20261209/pdf/077n25gpfmtn5g.pdf)

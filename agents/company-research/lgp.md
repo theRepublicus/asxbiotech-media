@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Compare quantities sold with inventory and collections in the second half. Growing output ahead of demand can consume cash even when production costs per unit decline.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/lgp/#read-0) [From profit to loss despite higher revenue](https://asxbiotech.com.au/company-research/lgp/#read-1) [Operating cash flow](https://asxbiotech.com.au/company-research/lgp/#read-2)
+
 ### Evidence to follow
 
 Medicinal cannabis production · Commercial operations. [Program source](https://announcements.asx.com.au/asxpdf/20261030/pdf/0762694ln536cr.pdf)

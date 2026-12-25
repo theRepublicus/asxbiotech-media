@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Compare the mix of development contracts and commercial batches with the EBITDA target. A shift toward lower-margin work can raise revenue without a similar increase in earnings.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/idt/#read-0) [The loss narrowed by A$5.35m](https://asxbiotech.com.au/company-research/idt/#read-1) [Operating cash flow](https://asxbiotech.com.au/company-research/idt/#read-2)
+
 ### Evidence to follow
 
 Contract development and manufacturing · Commercial services. [Program source](https://announcements.asx.com.au/asxpdf/20261118/pdf/076qsnrvznjq0z.pdf)

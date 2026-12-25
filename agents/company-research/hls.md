@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Start with proceeds actually received and deduct any debt repayment and transaction costs. Future earnings comparisons also need to exclude the contribution of the business sold.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/hls/#read-0) [Operating cash flow](https://asxbiotech.com.au/company-research/hls/#read-2)
+
 ### Evidence to follow
 
 Healius Pathology (community, hospital, genomics, veterinary and B2B testing) · Marketed. [Program source](https://announcements.asx.com.au/asxpdf/20260819/pdf/072xsmcx3ph4qv.pdf)

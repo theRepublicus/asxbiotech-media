@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Look for ordering clinicians, samples processed and the amount collected per test. A launch date establishes availability, while repeat ordering measures adoption.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/piq/#read-0) [Operating cash flow](https://asxbiotech.com.au/company-research/piq/#read-2)
+
 ### Evidence to follow
 
 PromarkerEndo · Launch preparation. [Program source](https://announcements.asx.com.au/asxpdf/20261102/pdf/0763znlcnynd0n.pdf)

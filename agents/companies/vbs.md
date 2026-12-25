@@ -20,7 +20,9 @@ Volume
 
 $0.034 – $0.220
 
-[Filings](https://asxbiotech.com.au/companies/vbs/#announcements) [Watch](https://asxbiotech.com.au/companies/vbs/#catalysts) [Financials](https://asxbiotech.com.au/companies/vbs/#financials) [Dilution](https://asxbiotech.com.au/companies/vbs/#ownership) [Company](https://asxbiotech.com.au/companies/vbs/#company)
+[Cash on hand ↘ 0.410m Quarterly](https://asxbiotech.com.au/companies/vbs/#funds) [Cash runway ↘ 4.0 months At reported outflow from Quarterly](https://asxbiotech.com.au/companies/vbs/#funds) [Ownership dilution ↘ 13.64% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/vbs/#ownership) [Next milestone ↘ Timing unconfirmed Confirmation of FDA feedback on VB0004](https://asxbiotech.com.au/companies/vbs/#catalysts)
+
+[Filings](https://asxbiotech.com.au/companies/vbs/#announcements) [Watch](https://asxbiotech.com.au/companies/vbs/#catalysts) [Financials](https://asxbiotech.com.au/companies/vbs/#financials) [Dilution](https://asxbiotech.com.au/companies/vbs/#ownership) [Company](https://asxbiotech.com.au/companies/vbs/#company) [Guidance history](https://asxbiotech.com.au/companies/vbs/#guidance)
 
 ### Share price
 

@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Compare collections from customers with payments to suppliers and staff before including the R&D refund. A refund can extend available funding even when repeat orders remain limited.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/fre/#read-0) [The loss widened by A$430,000](https://asxbiotech.com.au/company-research/fre/#read-1) [What moved the cash balance?](https://asxbiotech.com.au/company-research/fre/#read-2) [Trial dates](https://asxbiotech.com.au/company-research/fre/#read-3)
+
 ### Evidence to follow
 
 Nasodine Nasal Spray (0.5% povidone-iodine) · Commercial (early). [Program source](https://announcements.asx.com.au/asxpdf/20261016/pdf/075d74n0qz65rm.pdf)

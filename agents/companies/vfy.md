@@ -24,7 +24,9 @@ $2.87 – $2.90
 
 $1.28 – $4.66
 
-[Filings](https://asxbiotech.com.au/companies/vfy/#announcements) [Catalysts](https://asxbiotech.com.au/companies/vfy/#catalysts) [Financials](https://asxbiotech.com.au/companies/vfy/#financials) [Dilution](https://asxbiotech.com.au/companies/vfy/#ownership) [Company](https://asxbiotech.com.au/companies/vfy/#company)
+[Cash on hand ↘ 23.174m Quarterly](https://asxbiotech.com.au/companies/vfy/#funds) [Cash runway ↘ 14.3 months At reported outflow from Quarterly](https://asxbiotech.com.au/companies/vfy/#funds) [Ownership dilution ↘ 15.31% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/vfy/#ownership) [Next milestone ↘ By end of 1H FY27 · Company guidance FDA Class II medical device listing for the Guardion](https://asxbiotech.com.au/companies/vfy/#catalysts)
+
+[Filings](https://asxbiotech.com.au/companies/vfy/#announcements) [Catalysts](https://asxbiotech.com.au/companies/vfy/#catalysts) [Financials](https://asxbiotech.com.au/companies/vfy/#financials) [Dilution](https://asxbiotech.com.au/companies/vfy/#ownership) [Company](https://asxbiotech.com.au/companies/vfy/#company) [Guidance history](https://asxbiotech.com.au/companies/vfy/#guidance)
 
 ### Share price
 

@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Check where the signal appears and how consistently it is observed. Imaging can inform distribution of the compound, while tumour response and durability require separate evidence.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/spl/#read-0) [The loss narrowed by A$2.53m](https://asxbiotech.com.au/company-research/spl/#read-1) [What moved the cash balance?](https://asxbiotech.com.au/company-research/spl/#read-2) [Trial dates](https://asxbiotech.com.au/company-research/spl/#read-3)
+
 ### Evidence to follow
 
 DEP HER2-Lutetium (radiotherapy for HER2 cancers) · Preclinical; first-in-human Phase 1 (up to 15 patients, Groningen) awaiting EU approval. [Program source](https://announcements.asx.com.au/asxpdf/20261106/pdf/0769vr4nm7063n.pdf)

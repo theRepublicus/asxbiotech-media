@@ -20,7 +20,9 @@ Volume
 
 $0.205 – $0.900
 
-[Filings](https://asxbiotech.com.au/companies/cov/#announcements) [Catalysts](https://asxbiotech.com.au/companies/cov/#catalysts) [Financials](https://asxbiotech.com.au/companies/cov/#financials) [Dilution](https://asxbiotech.com.au/companies/cov/#ownership) [Company](https://asxbiotech.com.au/companies/cov/#company)
+[Cash on hand ↘ A$4.367m 30 Sep 2026](https://asxbiotech.com.au/companies/cov/#funds) [Cash runway ↘ 3.9 months At reported outflow from 30 Sep 2026](https://asxbiotech.com.au/companies/cov/#funds) [Ownership dilution ↘ 6.28% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/cov/#ownership) [Next milestone ↘ 2027 · Company target Ovarian test submission and launch targets](https://asxbiotech.com.au/companies/cov/#catalysts)
+
+[Filings](https://asxbiotech.com.au/companies/cov/#announcements) [Catalysts](https://asxbiotech.com.au/companies/cov/#catalysts) [Financials](https://asxbiotech.com.au/companies/cov/#financials) [Dilution](https://asxbiotech.com.au/companies/cov/#ownership) [Company](https://asxbiotech.com.au/companies/cov/#company) [Guidance history](https://asxbiotech.com.au/companies/cov/#guidance)
 
 ### Share price
 

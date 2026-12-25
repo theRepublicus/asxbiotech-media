@@ -24,7 +24,9 @@ $0.265 – $0.265
 
 $0.145 – $0.710
 
-[Filings](https://asxbiotech.com.au/companies/trj/#announcements) [Catalysts](https://asxbiotech.com.au/companies/trj/#catalysts) [Financials](https://asxbiotech.com.au/companies/trj/#financials) [Dilution](https://asxbiotech.com.au/companies/trj/#ownership) [Company](https://asxbiotech.com.au/companies/trj/#company)
+[Cash on hand ↘ 12.623m Annual](https://asxbiotech.com.au/companies/trj/#funds) [Ownership dilution ↘ 0.32% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/trj/#ownership) [Next milestone ↘ During FY27 · Company milestone Several new products scheduled for launch in FY27](https://asxbiotech.com.au/companies/trj/#catalysts)
+
+[Filings](https://asxbiotech.com.au/companies/trj/#announcements) [Catalysts](https://asxbiotech.com.au/companies/trj/#catalysts) [Financials](https://asxbiotech.com.au/companies/trj/#financials) [Dilution](https://asxbiotech.com.au/companies/trj/#ownership) [Company](https://asxbiotech.com.au/companies/trj/#company) [Guidance history](https://asxbiotech.com.au/companies/trj/#guidance)
 
 ### Share price
 

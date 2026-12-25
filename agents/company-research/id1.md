@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Check the mix of affected and unaffected samples and how many produce an interpretable result. For rare inherited conditions, total sample count can conceal a small number of confirmed cases.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/id1/#read-0) [The loss narrowed by US$230,000](https://asxbiotech.com.au/company-research/id1/#read-1) [Operating cash flow](https://asxbiotech.com.au/company-research/id1/#read-2) [Trial dates](https://asxbiotech.com.au/company-research/id1/#read-3)
+
 ### Evidence to follow
 
 Windrose Single Gene (fetal screen for inherited recessive conditions) · Validation (pre-launch): CLIA registration under way, US validation study about to start. [Program source](https://announcements.asx.com.au/asxpdf/20261009/pdf/0754kdq8v160wg.pdf)

@@ -20,7 +20,9 @@ Volume
 
 $0.019 – $0.040
 
-[Filings](https://asxbiotech.com.au/companies/epn/#announcements) [Watch](https://asxbiotech.com.au/companies/epn/#catalysts) [Financials](https://asxbiotech.com.au/companies/epn/#financials) [Dilution](https://asxbiotech.com.au/companies/epn/#ownership) [Company](https://asxbiotech.com.au/companies/epn/#company)
+[Cash on hand ↘ 0.997m Quarterly](https://asxbiotech.com.au/companies/epn/#funds) [Cash runway ↘ 6.0 months At reported outflow from Quarterly](https://asxbiotech.com.au/companies/epn/#funds) [Ownership dilution ↘ 4.50% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/epn/#ownership) [Next milestone ↘ Timing unconfirmed Expansion of contract manufacturing dosage forms](https://asxbiotech.com.au/companies/epn/#catalysts)
+
+[Filings](https://asxbiotech.com.au/companies/epn/#announcements) [Watch](https://asxbiotech.com.au/companies/epn/#catalysts) [Financials](https://asxbiotech.com.au/companies/epn/#financials) [Dilution](https://asxbiotech.com.au/companies/epn/#ownership) [Company](https://asxbiotech.com.au/companies/epn/#company) [Guidance history](https://asxbiotech.com.au/companies/epn/#guidance)
 
 ### Share price
 

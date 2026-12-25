@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Separate PYC-002 filing costs from PYC-003 clinical activity. The combined research bill cannot establish how far either individual program has progressed.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/pyc/#read-0) [The loss narrowed by A$6.96m](https://asxbiotech.com.au/company-research/pyc/#read-1) [Operating cash flow](https://asxbiotech.com.au/company-research/pyc/#read-2) [Trial dates](https://asxbiotech.com.au/company-research/pyc/#read-3)
+
 ### Evidence to follow
 
 PYC-003 (polycystic kidney disease) · Phase 1b. [Program source](https://announcements.asx.com.au/asxpdf/20261113/pdf/076kcr2vph43lh.pdf)

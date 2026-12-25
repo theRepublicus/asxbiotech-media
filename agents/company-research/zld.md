@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Check repayment terms and the cash required for development work. A short-term funding commitment can bridge an immediate payment without covering the next stage of the program.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/zld/#read-0) [What moved the cash balance?](https://asxbiotech.com.au/company-research/zld/#read-2)
+
 ### Evidence to follow
 
 HOPE 1 (ZEL-HOP1), Phelan-McDermid syndrome with autism · Preclinical (IND not filed; no FDA-regulated dosing yet). [Program source](https://announcements.asx.com.au/asxpdf/20260116/pdf/06vb071nv440xh.pdf)

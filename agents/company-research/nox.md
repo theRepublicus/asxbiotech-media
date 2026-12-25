@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Look for the number of evaluable patients, the comparator and the duration of improvement. An early change in a skin score can be hard to interpret without a control group.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/nox/#read-0) [The loss narrowed by A$420,000](https://asxbiotech.com.au/company-research/nox/#read-1) [What moved the cash balance?](https://asxbiotech.com.au/company-research/nox/#read-2) [Trial dates](https://asxbiotech.com.au/company-research/nox/#read-3)
+
 ### Evidence to follow
 
 SOF-SKN (cutaneous lupus) · Phase 1 complete (healthy volunteers, Jan 2026). [Program source](https://announcements.asx.com.au/asxpdf/20261117/pdf/076nwzwhwmby9g.pdf)

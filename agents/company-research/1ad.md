@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Look for a release decision on the manufactured material and confirmation that a site can enrol patients. A completed manufacturing analysis alone leaves both questions open.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/1ad/#read-0) [The loss widened by A$181,580](https://asxbiotech.com.au/company-research/1ad/#read-1) [What moved the cash balance?](https://asxbiotech.com.au/company-research/1ad/#read-2)
+
 ### Evidence to follow
 
 EW-001 cellular immunotherapy · Phase 1 planned. [Program source](https://announcements.asx.com.au/asxpdf/20261217/pdf/077y40ry24nj07.pdf)

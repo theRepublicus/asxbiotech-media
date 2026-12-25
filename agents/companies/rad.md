@@ -20,7 +20,9 @@ Volume
 
 $0.0020 – $0.027
 
-[Filings](https://asxbiotech.com.au/companies/rad/#announcements) [Catalysts](https://asxbiotech.com.au/companies/rad/#catalysts) [Financials](https://asxbiotech.com.au/companies/rad/#financials) [Dilution](https://asxbiotech.com.au/companies/rad/#ownership) [Company](https://asxbiotech.com.au/companies/rad/#company)
+[Cash on hand ↘ 7.462m Quarterly](https://asxbiotech.com.au/companies/rad/#funds) [Cash runway ↘ 2.1 months At reported outflow from Quarterly](https://asxbiotech.com.au/companies/rad/#funds) [Ownership dilution ↘ 33.27% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/rad/#ownership) [Next milestone ↘ H1 2027 · Company target RAD101 Phase 3 dosing target](https://asxbiotech.com.au/companies/rad/#catalysts)
+
+[Filings](https://asxbiotech.com.au/companies/rad/#announcements) [Catalysts](https://asxbiotech.com.au/companies/rad/#catalysts) [Financials](https://asxbiotech.com.au/companies/rad/#financials) [Dilution](https://asxbiotech.com.au/companies/rad/#ownership) [Company](https://asxbiotech.com.au/companies/rad/#company) [Guidance history](https://asxbiotech.com.au/companies/rad/#guidance)
 
 ### Share price
 

@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Check which party pays for manufacturing, inventory and distribution. The same volume of medicinal cannabis can produce different cash returns under different supply terms.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/ecs/#read-0) [The loss narrowed by A$3.83m](https://asxbiotech.com.au/company-research/ecs/#read-1) [Operating cash flow](https://asxbiotech.com.au/company-research/ecs/#read-2)
+
 ### Evidence to follow
 
 Medicinal cannabis portfolio · UK distribution agreement. [Program source](https://announcements.asx.com.au/asxpdf/20261007/pdf/07510wrpx7836g.pdf)

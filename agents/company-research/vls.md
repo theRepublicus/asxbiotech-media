@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Match the period and earnings definition in the outlook to the final accounts. Changes in distributor inventory can cause shipments to diverge from retail demand.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/vls/#read-0) [Net earnings rose by A$1.65m](https://asxbiotech.com.au/company-research/vls/#read-1) [Operating cash flow](https://asxbiotech.com.au/company-research/vls/#read-2)
+
 ### Evidence to follow
 
 Vitamins and complementary medicines · Commercial distribution. [Program source](https://announcements.asx.com.au/asxpdf/20260817/pdf/072v97qqqxkcp8.pdf)

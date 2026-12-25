@@ -24,7 +24,9 @@ $6.08 – $6.45
 
 $5.19 – $13.48
 
-[Research note →](https://asxbiotech.com.au/company-research/cuv/#evidence) [Filings](https://asxbiotech.com.au/companies/cuv/#announcements) [Catalysts](https://asxbiotech.com.au/companies/cuv/#catalysts) [Financials](https://asxbiotech.com.au/companies/cuv/#financials) [Dilution](https://asxbiotech.com.au/companies/cuv/#ownership) [Company](https://asxbiotech.com.au/companies/cuv/#company)
+[Cash on hand ↘ 21.392m Annual](https://asxbiotech.com.au/companies/cuv/#funds) [Ownership dilution ↘ 0.60% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/cuv/#ownership) [Next milestone ↘ Early Q1 2027 · Company guidance Further preclinical study of the VLRX-L long-acting liquid peptide formulation](https://asxbiotech.com.au/companies/cuv/#catalysts)
+
+[Research note →](https://asxbiotech.com.au/company-research/cuv/#evidence) [Filings](https://asxbiotech.com.au/companies/cuv/#announcements) [Catalysts](https://asxbiotech.com.au/companies/cuv/#catalysts) [Financials](https://asxbiotech.com.au/companies/cuv/#financials) [Dilution](https://asxbiotech.com.au/companies/cuv/#ownership) [Company](https://asxbiotech.com.au/companies/cuv/#company) [Guidance history](https://asxbiotech.com.au/companies/cuv/#guidance)
 
 ### Share price
 

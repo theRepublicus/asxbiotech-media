@@ -24,7 +24,9 @@ $4.85 – $5.20
 
 $3.09 – $8.08
 
-[Filings](https://asxbiotech.com.au/companies/ttx/#announcements) [Catalysts](https://asxbiotech.com.au/companies/ttx/#catalysts) [Financials](https://asxbiotech.com.au/companies/ttx/#financials) [Dilution](https://asxbiotech.com.au/companies/ttx/#ownership) [Company](https://asxbiotech.com.au/companies/ttx/#company)
+[Cash on hand ↘ 26.352m Quarterly](https://asxbiotech.com.au/companies/ttx/#funds) [Cash runway ↘ 19.3 months At reported outflow from Quarterly](https://asxbiotech.com.au/companies/ttx/#funds) [Ownership dilution ↘ 5.10% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/ttx/#ownership) [Next milestone ↘ FY27 · Company guidance FDA clearance for TegenEOS and selection of a long-term strategic partner](https://asxbiotech.com.au/companies/ttx/#catalysts)
+
+[Filings](https://asxbiotech.com.au/companies/ttx/#announcements) [Catalysts](https://asxbiotech.com.au/companies/ttx/#catalysts) [Financials](https://asxbiotech.com.au/companies/ttx/#financials) [Dilution](https://asxbiotech.com.au/companies/ttx/#ownership) [Company](https://asxbiotech.com.au/companies/ttx/#company) [Guidance history](https://asxbiotech.com.au/companies/ttx/#guidance)
 
 ### Share price
 

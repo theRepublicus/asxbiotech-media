@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Compare a dated prediction with the shortage that followed. The lead time available to buyers and the frequency of false alarms tell more about the product than the number of forecasts published.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/1ai/#read-0) [The loss widened by A$1.91m](https://asxbiotech.com.au/company-research/1ai/#read-1) [Operating cash flow](https://asxbiotech.com.au/company-research/1ai/#read-2)
+
 ### Evidence to follow
 
 GapWatch medicine shortage forecasts · Commercial platform. [Program source](https://announcements.asx.com.au/asxpdf/20261207/pdf/077jqlb3g1y379.pdf)

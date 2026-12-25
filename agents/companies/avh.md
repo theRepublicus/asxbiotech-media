@@ -24,7 +24,9 @@ $5.85 – $5.91
 
 $1.00 – $5.91
 
-[Filings](https://asxbiotech.com.au/companies/avh/#announcements) [Catalysts](https://asxbiotech.com.au/companies/avh/#catalysts) [Financials](https://asxbiotech.com.au/companies/avh/#financials) [Dilution](https://asxbiotech.com.au/companies/avh/#ownership) [Company](https://asxbiotech.com.au/companies/avh/#company)
+[Cash on hand ↘ 10.243m Annual](https://asxbiotech.com.au/companies/avh/#funds) [Cash runway ↘ 3.9 months At reported outflow from Annual](https://asxbiotech.com.au/companies/avh/#funds) [Ownership dilution ↘ 1.52% 30 Sep 2025 to 30 Sep 2026](https://asxbiotech.com.au/companies/avh/#ownership) [Next milestone ↘ Q4 2026 · Company milestone Cash-flow breakeven in Q4 2026](https://asxbiotech.com.au/companies/avh/#catalysts)
+
+[Filings](https://asxbiotech.com.au/companies/avh/#announcements) [Catalysts](https://asxbiotech.com.au/companies/avh/#catalysts) [Financials](https://asxbiotech.com.au/companies/avh/#financials) [Dilution](https://asxbiotech.com.au/companies/avh/#ownership) [Company](https://asxbiotech.com.au/companies/avh/#company) [Guidance history](https://asxbiotech.com.au/companies/avh/#guidance)
 
 ### Share price
 

@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Compare the change in annual revenue with the movement in net losses and operating cash. Back pain trial results concern a separate indication and should be evaluated independently of Ryoncil sales.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/msb/#read-1) [The loss narrowed by US$44.64m](https://asxbiotech.com.au/company-research/msb/#read-2) [Operating cash flow](https://asxbiotech.com.au/company-research/msb/#read-3) [Trial dates](https://asxbiotech.com.au/company-research/msb/#read-4)
+
 ASX:MSB · Reviewed 23 December 2026
 
 ### Why Mesoblast’s cash fell by more than its operating outflow

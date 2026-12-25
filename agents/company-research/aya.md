@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Separate any R&D rebate from recurring customer receipts. The rebate may fund further sales work, while paid use of the coronary software is the better measure of commercial adoption.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/aya/#read-0) [The loss widened by A$8.77m](https://asxbiotech.com.au/company-research/aya/#read-1) [Operating cash flow](https://asxbiotech.com.au/company-research/aya/#read-2) [Trial dates](https://asxbiotech.com.au/company-research/aya/#read-3)
+
 ### Evidence to follow
 
 Salix Coronary Anatomy · FDA 510(k) cleared Mar 2025; in clinical use at Tanner Health and Northeast Georgia Health System. [Program source](https://announcements.asx.com.au/asxpdf/20261113/pdf/076kwl4kfx0qd1.pdf)

@@ -12,7 +12,15 @@ Data through 18 December 2026
 
 ### Key takeaways
 
-We compared 6 clinical milestones at four ASX companies. Cambium Bio pushed back two targets for the same trial. Two targets held, one window widened and one trial stopped.
+We compared 6 clinical milestones at four ASX companies.
+
+Cambium Bio pushed back two targets for the same trial.
+
+Two targets held, one window widened and one trial stopped.
+
+Jump to a section
+
+[One trial can have several timelines](https://asxbiotech.com.au/sector/clinical-guidance-changes-2026/#read-0) [How to read the changes](https://asxbiotech.com.au/sector/clinical-guidance-changes-2026/#read-1) [What the sample can tell us](https://asxbiotech.com.au/sector/clinical-guidance-changes-2026/#read-2)
 
 ### One trial can have several timelines
 
@@ -51,8 +59,12 @@ Syntara. Recruitment paused in November. The December decision to stop SNT-9465 
 
 ### What the sample can tell us
 
-We screened the 19 December 2026 snapshot of 118 issuers. Of these, 51 had at least one entry in the reviewed guidance history and 10 had two or more. We checked those ten for the same clinical event in the same programme with an earlier target and a later update. The other six covered different events or programmes (1AD, 1AI, RAD), financing (EIQ), reimbursement (EBR) or conflicting device submission dates (TRP).
+We screened the 19 December 2026 snapshot of 118 issuers. Of these, 51 had at least one entry in the reviewed guidance history and 10 had two or more. We checked those ten for the same clinical event in the same programme with an earlier target and a later update.
 
-Each row counts once. A later window starts after the old deadline. A wider window overlaps it but extends beyond it. An unchanged window repeats the target. Withdrawn means the company ended development. The dates are historical expectations. Missing pairs tell us nothing about whether a company met its targets, and this small sample cannot establish a sector delay rate.
+The other six covered different events or programmes (1AD, 1AI, RAD), financing (EIQ), reimbursement (EBR) or conflicting device submission dates (TRP).
+
+Each row counts once. A later window starts after the old deadline. A wider window overlaps it but extends beyond it. An unchanged window repeats the target.
+
+Withdrawn means the company ended development. The dates are historical expectations. Missing pairs tell us nothing about whether a company met its targets, and this small sample cannot establish a sector delay rate.
 
 [Current clinical calendar](https://asxbiotech.com.au/clinical-calendar/) · [Management guidance](https://asxbiotech.com.au/guidance-tracker/)

@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Follow the antibiotic eye drop from submission through regulatory feedback. The commercial medicines portfolio provides a separate measure of how much development spending the business can support.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/afp/#read-0) [Net earnings rose by NZ$2.68m](https://asxbiotech.com.au/company-research/afp/#read-1) [Operating cash flow](https://asxbiotech.com.au/company-research/afp/#read-2) [Trial dates](https://asxbiotech.com.au/company-research/afp/#read-3)
+
 ### Evidence to follow
 
 Australasian medicines portfolio (OTC, prescription, hospital) · Marketed. [Program source](https://announcements.asx.com.au/asxpdf/20261126/pdf/0772kbm0npwfxk.pdf)

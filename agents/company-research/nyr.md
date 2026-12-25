@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Separate submission of the IND from permission to proceed and the first US participant. Each step provides different evidence about when PROTECT-MI might generate additional results.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/nyr/#read-0) [The loss widened by A$1.71m](https://asxbiotech.com.au/company-research/nyr/#read-1) [Operating cash flow](https://asxbiotech.com.au/company-research/nyr/#read-2) [Trial dates](https://asxbiotech.com.au/company-research/nyr/#read-3)
+
 ### Evidence to follow
 
 Xolatryp, PROTECT-MI (heart attack, reperfusion injury) · Phase 2. [Program source](https://announcements.asx.com.au/asxpdf/20261130/pdf/0777kv39g678j5.pdf)

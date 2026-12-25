@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Quarterly operating cash outflows increased at 15 of the 34 companies with comparable reports and fell at 19. The median change was -15.0%.
 
+Jump to a section
+
+[Which companies changed most?](https://asxbiotech.com.au/sector/quarterly-cash-flows/#read-0) [How to read the comparison](https://asxbiotech.com.au/sector/quarterly-cash-flows/#read-1)
+
 ### Which companies changed most?
 
 Each row compares the quarters ending 30 June 2026 and 30 September 2026 in Australian dollars. The links open the two Appendix 4C reports.

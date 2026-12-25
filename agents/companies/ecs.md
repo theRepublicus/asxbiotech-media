@@ -20,7 +20,9 @@ Volume
 
 $0.0030 – $0.0075
 
-[Filings](https://asxbiotech.com.au/companies/ecs/#announcements) [Watch](https://asxbiotech.com.au/companies/ecs/#catalysts) [Financials](https://asxbiotech.com.au/companies/ecs/#financials) [Dilution](https://asxbiotech.com.au/companies/ecs/#ownership) [Company](https://asxbiotech.com.au/companies/ecs/#company)
+[Cash on hand ↘ 1.766m Quarterly](https://asxbiotech.com.au/companies/ecs/#funds) [Ownership dilution ↘ 18.80% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/ecs/#ownership) [Next milestone ↘ Timing unconfirmed UK manufacturing and distribution under the Curaleaf agreement](https://asxbiotech.com.au/companies/ecs/#catalysts)
+
+[Filings](https://asxbiotech.com.au/companies/ecs/#announcements) [Watch](https://asxbiotech.com.au/companies/ecs/#catalysts) [Financials](https://asxbiotech.com.au/companies/ecs/#financials) [Dilution](https://asxbiotech.com.au/companies/ecs/#ownership) [Company](https://asxbiotech.com.au/companies/ecs/#company) [Guidance history](https://asxbiotech.com.au/companies/ecs/#guidance)
 
 ### Share price
 

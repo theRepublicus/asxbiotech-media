@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Read the conditions on the board proposal and identify the claims that rank ahead of ordinary equity. Approval of a meeting or proposal alone cannot establish what shareholders retain.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/par/#read-0) [What moved the cash balance?](https://asxbiotech.com.au/company-research/par/#read-2)
+
 ### Evidence to follow
 
 Restructuring under voluntary administration · Clinical outlook uncertain. [Program source](https://announcements.asx.com.au/asxpdf/20261218/pdf/0780mlzs530cmn.pdf)

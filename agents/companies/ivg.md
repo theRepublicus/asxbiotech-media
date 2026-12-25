@@ -20,7 +20,9 @@ Volume
 
 $0.019 – $0.055
 
-[Filings](https://asxbiotech.com.au/companies/ivg/#announcements) [Catalysts](https://asxbiotech.com.au/companies/ivg/#catalysts) [Financials](https://asxbiotech.com.au/companies/ivg/#financials) [Dilution](https://asxbiotech.com.au/companies/ivg/#ownership) [Company](https://asxbiotech.com.au/companies/ivg/#company)
+[Cash on hand ↘ 3.198m Quarterly](https://asxbiotech.com.au/companies/ivg/#funds) [Cash runway ↘ 21.1 months At reported outflow from Quarterly](https://asxbiotech.com.au/companies/ivg/#funds) [Ownership dilution ↘ 0.00% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/ivg/#ownership) [Next milestone ↘ September 2027 · Company target Curtin research program scheduled end](https://asxbiotech.com.au/companies/ivg/#catalysts)
+
+[Filings](https://asxbiotech.com.au/companies/ivg/#announcements) [Catalysts](https://asxbiotech.com.au/companies/ivg/#catalysts) [Financials](https://asxbiotech.com.au/companies/ivg/#financials) [Dilution](https://asxbiotech.com.au/companies/ivg/#ownership) [Company](https://asxbiotech.com.au/companies/ivg/#company) [Guidance history](https://asxbiotech.com.au/companies/ivg/#guidance)
 
 ### Share price
 

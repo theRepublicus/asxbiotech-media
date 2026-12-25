@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Read the validation results against the intended patient population and then check the submission status. Performance in a selected group may differ from performance in routine referrals.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/cov/#read-0) [What moved the cash balance?](https://asxbiotech.com.au/company-research/cov/#read-2)
+
 ### Evidence to follow
 
 Ovarian disease diagnostic test · Clinical validation preparation. [Program source](https://announcements.asx.com.au/asxpdf/20261112/pdf/076j16k8172r1q.pdf)

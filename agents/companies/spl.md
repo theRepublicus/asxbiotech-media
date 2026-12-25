@@ -24,7 +24,9 @@ $0.455 – $0.465
 
 $0.330 – $0.875
 
-[Filings](https://asxbiotech.com.au/companies/spl/#announcements) [Catalysts](https://asxbiotech.com.au/companies/spl/#catalysts) [Financials](https://asxbiotech.com.au/companies/spl/#financials) [Dilution](https://asxbiotech.com.au/companies/spl/#ownership) [Company](https://asxbiotech.com.au/companies/spl/#company)
+[Cash on hand ↘ A$34.374m 30 Sep 2026](https://asxbiotech.com.au/companies/spl/#funds) [Cash runway ↘ 17.5 months At reported outflow from 30 Sep 2026](https://asxbiotech.com.au/companies/spl/#funds) [Ownership dilution ↘ 0.64% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/spl/#ownership) [Next milestone ↘ H1 2027 · Company target DEP HER2-Lu initial imaging data](https://asxbiotech.com.au/companies/spl/#catalysts)
+
+[Filings](https://asxbiotech.com.au/companies/spl/#announcements) [Catalysts](https://asxbiotech.com.au/companies/spl/#catalysts) [Financials](https://asxbiotech.com.au/companies/spl/#financials) [Dilution](https://asxbiotech.com.au/companies/spl/#ownership) [Company](https://asxbiotech.com.au/companies/spl/#company) [Guidance history](https://asxbiotech.com.au/companies/spl/#guidance)
 
 ### Share price
 

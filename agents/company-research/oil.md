@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Check what use is authorised and whether sites pay for the device. Experience in a reference centre may inform training needs without demonstrating broader hospital demand.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/oil/#read-0) [The loss widened by A$680,000](https://asxbiotech.com.au/company-research/oil/#read-1) [Operating cash flow](https://asxbiotech.com.au/company-research/oil/#read-2) [Trial dates](https://asxbiotech.com.au/company-research/oil/#read-3)
+
 ### Evidence to follow
 
 InVue (surgery imaging probe) · FDA 510(k) filed 5 Oct 2026 (under review). [Program source](https://announcements.asx.com.au/asxpdf/20261005/pdf/074y0bgxy8r84g.pdf)

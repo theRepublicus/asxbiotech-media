@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Check the deployment timetable and minimum commitments for the Beth Israel Lahey agreement. Dividing the headline value by the contract term can misstate revenue during rollout.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/pme/#read-0) [Net earnings rose by A$150.12m](https://asxbiotech.com.au/company-research/pme/#read-1) [Operating cash flow](https://asxbiotech.com.au/company-research/pme/#read-2) [Trial dates](https://asxbiotech.com.au/company-research/pme/#read-3)
+
 ### Evidence to follow
 
 Visage 7 Enterprise Imaging (Viewer, Open Archive, Workflow) · Marketed. [Program source](https://announcements.asx.com.au/asxpdf/20260818/pdf/072w8h7mqc909z.pdf)

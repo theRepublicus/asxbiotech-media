@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Check whether the demonstration batch meets specification and how long the material remains stable. Manufacturing progress alone gives no evidence of weight loss in patients.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/anr/#read-0) [The loss narrowed by A$1.02m](https://asxbiotech.com.au/company-research/anr/#read-1) [Operating cash flow](https://asxbiotech.com.au/company-research/anr/#read-2)
+
 ### Evidence to follow
 
 Anti-obesity program · Demonstration batch. [Program source](https://announcements.asx.com.au/asxpdf/20261013/pdf/07582jfp0yndtg.pdf)

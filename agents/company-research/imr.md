@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Track whether the regulator accepts the filing for review and requests further evidence. A complete submission and a decision allowing commercial use occur at different stages.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/imr/#read-0) [Operating cash flow](https://asxbiotech.com.au/company-research/imr/#read-2) [Trial dates](https://asxbiotech.com.au/company-research/imr/#read-3)
+
 ### Evidence to follow
 
 NorthStar mapping system and the iMR lab (Imricor Cardiovascular) · Marketed (FDA 510(k) cleared Jan 2026, paediatric label Jul 2026; CE marked). [Program source](https://announcements.asx.com.au/asxpdf/20261113/pdf/076kd1g38xsqmf.pdf)

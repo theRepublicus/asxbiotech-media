@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Separate proceeds received at settlement from payments dependent on later sales or other conditions. The trigger and the collection date determine how much of the sale can fund current commitments.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/an1/#read-0) [From loss to profit](https://asxbiotech.com.au/company-research/an1/#read-1) [What moved the cash balance?](https://asxbiotech.com.au/company-research/an1/#read-2)
+
 ### Evidence to follow
 
 Haircare technology · IP sale and earn-out. [Program source](https://announcements.asx.com.au/asxpdf/20261105/pdf/07686z8kbtrlym.pdf)

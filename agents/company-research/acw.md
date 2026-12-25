@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 An open-label extension can show how long participants stay on treatment and what adverse events emerge. Without a concurrent control group it cannot settle whether Xanamem changes the course of Alzheimer’s disease.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/acw/#read-0) [The loss widened by A$650,000](https://asxbiotech.com.au/company-research/acw/#read-1) [Operating cash flow](https://asxbiotech.com.au/company-research/acw/#read-2) [Trial dates](https://asxbiotech.com.au/company-research/acw/#read-3)
+
 ### Evidence to follow
 
 Xanamem (emestedastat) in Alzheimer's disease · Phase 2b/3 completed (primary endpoint missed); open-label extension running. [Program source](https://announcements.asx.com.au/asxpdf/20261119/pdf/076s82q9dnvg97.pdf)

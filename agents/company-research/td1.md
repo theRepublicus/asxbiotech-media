@@ -14,6 +14,10 @@ Snapshot 25 December 2026
 
 Compare the size of each educator group with renewals and paid participation. A second intake may reflect new customer acquisition even if previous users have yet to return.
 
+Jump to a section
+
+[Evidence to follow](https://asxbiotech.com.au/company-research/td1/#read-0) [What moved the cash balance?](https://asxbiotech.com.au/company-research/td1/#read-2)
+
 ### Evidence to follow
 
 YCDI! (You Can Do It! Education) · Commercial. [Program source](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760g853wwfs3d.pdf)
