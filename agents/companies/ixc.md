@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/ixc/
 
 ASX · IXC / Life sciences
 
-A$0.083 Last price · retrieved 25 Dec 2026
+A$0.083 Last price · retrieved 26 Dec 2026
 
 Market cap
 
@@ -171,7 +171,7 @@ Invex described the planned REVIVE study as part of the proposed Rekover acquisi
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261026/pdf/075s0fkyzv9wn3.pdf)
 
-Directors · 25 Dec 2026
+Directors · 26 Dec 2026
 
 Mr David Wheeler Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/IXC/about)
 

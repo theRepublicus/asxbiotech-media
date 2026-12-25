@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/pnv/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 25 December 2026
+Snapshot 26 December 2026
 
 ### Key takeaways
 
@@ -37,7 +37,7 @@ Cash stood at [A$35.42m](https://stockanalysis.com/quote/asx/PNV/financials/bala
 
 ### Clinical dates · PNV
 
-Calendar snapshot on 25 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 26 Dec 2026. Targets may change. Decisions use ASX announcement dates.
 
 Cleared 12 May 2025 · [TGA · NovoSorb MTX](https://announcements.asx.com.au/asxpdf/20250512/pdf/06jnc3y4b4slpg.pdf#page=1)
 [Decision history and price moves](https://asxbiotech.com.au/clinical-calendar/?issuer=PNV#decisions)

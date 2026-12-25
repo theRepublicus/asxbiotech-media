@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/eiq/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 25 December 2026
+Snapshot 26 December 2026
 
 ### Key takeaways
 
@@ -39,7 +39,7 @@ Echo IQ used A$2.73m in operations in the quarter ended 30 June 2026 and A$5.88m
 
 ### Clinical dates · EIQ
 
-Calendar snapshot on 25 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 26 Dec 2026. Targets may change. Decisions use ASX announcement dates.
 
 2027 · Target · [US health outcomes study commences](https://announcements.asx.com.au/asxpdf/20261117/pdf/076pm3hfd64dgd.pdf)
 

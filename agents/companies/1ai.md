@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/1ai/
 
 ASX · 1AI / Life sciences
 
-A$0.011 Last price · retrieved 25 Dec 2026
+A$0.011 Last price · retrieved 26 Dec 2026
 
 Market cap
 
@@ -175,7 +175,7 @@ Algorae expected a screen of 40 drug combinations across four cancer cell lines 
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760kqt0bvyh30.pdf)
 
-Directors · 25 Dec 2026
+Directors · 26 Dec 2026
 
 Mr David Hainsworth Executive Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/1AI/about)
 

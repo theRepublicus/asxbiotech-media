@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/cmp/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 25 December 2026
+Snapshot 26 December 2026
 
 ### Key takeaways
 
@@ -37,7 +37,7 @@ Cash stood at [A$6.15m](https://stockanalysis.com/quote/asx/CMP/financials/balan
 
 ### Clinical dates · CMP
 
-Calendar snapshot on 25 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 26 Dec 2026. Targets may change. Decisions use ASX announcement dates.
 
 December 2026 quarter · Target · [FDA 510(k) submission for a Somfit respiratory-effort channel and central apnoea](https://announcements.asx.com.au/asxpdf/20261111/pdf/076glbfpnrk274.pdf)
 

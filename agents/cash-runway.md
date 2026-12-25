@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/cash-runway/
 
 [Capital raises →](https://asxbiotech.com.au/capital-raises/)
 
-As of 25 Dec 2026 · Historical cash scenarios. The ranked comparison uses reconciled AUD quarterly reports only.
+As of 26 Dec 2026 · Historical cash scenarios. The ranked comparison uses reconciled AUD quarterly reports only.
 
 45 of 118 in quarterly comparison
 

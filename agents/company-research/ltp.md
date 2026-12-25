@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/ltp/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 25 December 2026
+Snapshot 26 December 2026
 
 ### Key takeaways
 
@@ -37,7 +37,7 @@ Cash stood at A$18.17m on 30 September 2026. Operations used A$1.59m in the [qua
 
 ### Clinical dates · LTP
 
-Calendar snapshot on 25 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 26 Dec 2026. Targets may change. Decisions use ASX announcement dates.
 
 Q1 2027, subject to FDA scheduling · Target · [FDA meeting on the SPONTAN Phase III design and 505(b)(2) pathway](https://announcements.asx.com.au/asxpdf/20261211/pdf/077qp2pvqcktjw.pdf)
 

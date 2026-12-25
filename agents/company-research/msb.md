@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/msb/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 25 December 2026
+Snapshot 26 December 2026
 
 ### Key takeaways
 
@@ -55,7 +55,7 @@ Mesoblast raised A$260 million at A$2.50 per share in January 2025, partly to fu
 
 ### Clinical dates · MSB
 
-Calendar snapshot on 25 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 26 Dec 2026. Targets may change. Decisions use ASX announcement dates.
 
 Mid-2027 · Target · [Rexlemestrocel-L back pain trial topline results](https://announcements.asx.com.au/asxpdf/20260827/pdf/07396nlwrrhwk1.pdf)
 

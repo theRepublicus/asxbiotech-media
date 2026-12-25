@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/cyc/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 25 December 2026
+Snapshot 26 December 2026
 
 ### Key takeaways
 
@@ -37,7 +37,7 @@ Cash stood at [A$6.63m](https://stockanalysis.com/quote/asx/CYC/financials/balan
 
 ### Clinical dates · CYC
 
-Calendar snapshot on 25 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 26 Dec 2026. Targets may change. Decisions use ASX announcement dates.
 
 Approved 22 Dec 2025 · [Colombia · Technegas](https://announcements.asx.com.au/asxpdf/20251222/pdf/06tm5fvmpf0nc5.pdf#page=1)
 

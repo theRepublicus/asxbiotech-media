@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/nyr/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 25 December 2026
+Snapshot 26 December 2026
 
 ### Key takeaways
 
@@ -37,7 +37,7 @@ Cash stood at A$13.72m on 30 September 2026. Operations used A$1.22m in the [qua
 
 ### Clinical dates · NYR
 
-Calendar snapshot on 25 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 26 Dec 2026. Targets may change. Decisions use ASX announcement dates.
 
 H1 2027 · Target · [Xolatryp US IND submission](https://announcements.asx.com.au/asxpdf/20261013/pdf/0757kll019sh77.pdf)
 

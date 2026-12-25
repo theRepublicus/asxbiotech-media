@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/fre/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 25 December 2026
+Snapshot 26 December 2026
 
 ### Key takeaways
 
@@ -37,7 +37,7 @@ Cash stood at A$875,000 on 30 September 2026. Operations used A$398,000 in the [
 
 ### Clinical dates · FRE
 
-Calendar snapshot on 25 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 26 Dec 2026. Targets may change. Decisions use ASX announcement dates.
 
 Approved 16 Oct 2026 · [Philippines FDA · Nasodine Nasal Spray](https://announcements.asx.com.au/asxpdf/20261016/pdf/075d74n0qz65rm.pdf#page=1)
 

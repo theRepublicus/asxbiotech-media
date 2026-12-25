@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/per/
 
 ASX · PER / Life sciences
 
-A$0.0035 Last price · retrieved 25 Dec 2026
+A$0.0035 Last price · retrieved 26 Dec 2026
 
 Market cap
 
@@ -168,7 +168,7 @@ The company expected Stanford to begin recruiting in Q1 2027.
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261217/pdf/077y7fqc26l486.pdf)
 
-Directors · 25 Dec 2026
+Directors · 26 Dec 2026
 
 Dr Charmaine Gittleson Non Exec. Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/PER/about)
 

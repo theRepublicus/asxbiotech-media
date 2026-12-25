@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/imm/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 25 December 2026
+Snapshot 26 December 2026
 
 ### Key takeaways
 
@@ -37,7 +37,7 @@ Historical cash figures. Check more recent filings before assessing current liqu
 
 ### Clinical dates · IMM
 
-Calendar snapshot on 25 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 26 Dec 2026. Targets may change. Decisions use ASX announcement dates.
 
 H2 CY2027 · Target · [Possible IMP761 Phase II start (for example in rheumatoid arthritis)](https://announcements.asx.com.au/asxpdf/20261127/pdf/0774n44jlqsxpk.pdf)
 [Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=IMM)

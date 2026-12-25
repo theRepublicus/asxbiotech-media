@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/peb/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 25 December 2026
+Snapshot 26 December 2026
 
 ### Key takeaways
 
@@ -37,7 +37,7 @@ Cash stood at [NZ$7.78m](https://stockanalysis.com/quote/nze/PEB/financials/bala
 
 ### Clinical dates · PEB
 
-Calendar snapshot on 25 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 26 Dec 2026. Targets may change. Decisions use ASX announcement dates.
 
 May 2027 · Target · [LOBSTER validation study database lock](https://announcements.asx.com.au/asxpdf/20261124/pdf/076yvz31w46sn9.pdf)
 [Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=PEB)

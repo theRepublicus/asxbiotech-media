@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/nox/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 25 December 2026
+Snapshot 26 December 2026
 
 ### Key takeaways
 
@@ -37,7 +37,7 @@ Cash stood at A$31,000 on 30 September 2026. Operations used A$663,000 in the [q
 
 ### Clinical dates · NOX
 
-Calendar snapshot on 25 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 26 Dec 2026. Targets may change. Decisions use ASX announcement dates.
 
 Q2 CY2027 · Target · [Initial efficacy signals from the SOF-SKN extension study in cutaneous lupus](https://announcements.asx.com.au/asxpdf/20261209/pdf/077mz257h7dpx9.pdf)
 [Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=NOX)

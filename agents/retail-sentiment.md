@@ -6,9 +6,9 @@ Helix data · 166 companies
 
 ## Retail Sentiment Tracker
 
-Hourly refresh · Last successful Helix check 25 Dec 2026, 22:31 AEDT · Newest tagged post 2026-12-22
+Hourly refresh · Last successful Helix check 26 Dec 2026, 03:36 AEDT · Newest tagged post 2026-12-22
 
-69 sampled HotCopper tags across 46 companies in 30 days.
+67 sampled HotCopper tags across 44 companies in 30 days.
 
 Sydney calendar dates, including today. Today starts at midnight in Sydney. Changes compare equal periods. A missing tag is not a Hold. These are self-selected posts, not investor consensus. Helix test accounts are excluded.
 

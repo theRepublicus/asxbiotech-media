@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/cuv/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 25 December 2026
+Snapshot 26 December 2026
 
 ### Key takeaways
 
@@ -51,7 +51,7 @@ Cash stood at [A$21.39m](https://stockanalysis.com/quote/asx/CUV/financials/bala
 
 ### Clinical dates · CUV
 
-Calendar snapshot on 25 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 26 Dec 2026. Targets may change. Decisions use ASX announcement dates.
 
 Early Q1 2027 · Target · [Further preclinical study of the VLRX-L long-acting liquid peptide formulation](https://announcements.asx.com.au/asxpdf/20260812/pdf/072nt54wvhrhn2.pdf)
 
