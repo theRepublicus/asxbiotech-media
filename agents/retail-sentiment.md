@@ -6,7 +6,7 @@ Helix data · 166 companies
 
 ## Retail Sentiment Tracker
 
-Last Helix source check 25 Dec 2026, 19:44 UTC+11:00 · Newest tagged post 2026-12-22
+Hourly refresh · Last successful Helix check 25 Dec 2026, 19:50 AEDT · Newest tagged post 2026-12-22
 
 69 sampled HotCopper tags across 46 companies in 30 days.
 
@@ -14,23 +14,17 @@ Sydney calendar dates, including today. Today starts at midnight in Sydney. Chan
 
 Original sample and research · 19 Nov – 18 Dec 2026
 
-ASXBiotech research · 30-day sample · 23 Nov – 22 Dec 2026
+ASXBiotech research · Historical sample · 19 Nov – 18 Dec 2026
 
 ### Original research sample
 
-Latest tagged post · 22 Dec 2026 (3 days ago)
+How did investors label their own HotCopper posts? We found 81 tagged posts across 52 of 118 companies. Each tag describes one post. It cannot establish a consensus.
 
-Feed checked · 25 Dec 2026, 19:49 AEDT
+53 Buy tags
 
-Scheduled checks every six hours. The 30-day window ends on the latest available post. Coverage varies by company and date.
+25 Hold tags
 
-How did investors label their own HotCopper posts? We found 76 tagged posts across 48 of 118 companies. Each tag describes one post. It cannot establish a consensus.
-
-50 Buy tags
-
-24 Hold tags
-
-2 Sell tags
+3 Sell tags
 
 ### What Retail Is Watching
 
@@ -38,7 +32,7 @@ How did investors label their own HotCopper posts? We found 76 tagged posts acro
 
 ### Compare companies
 
-Weekly posts compare 09 Dec–15 Dec with 16 Dec–22 Dec. Close change uses 15 Dec and 22 Dec. [How to read this](https://asxbiotech.com.au/retail-sentiment/#method)
+Weekly posts compare 05 Dec–11 Dec with 12 Dec–18 Dec. Close change uses 11 Dec and 18 Dec. [How to read this](https://asxbiotech.com.au/retail-sentiment/#method)
 
 Company
 
@@ -54,9 +48,9 @@ Health
 
 4 Buy · 0 Hold · 1 Sell
 
-Weekly posts 2 → 1 (-1)
+Weekly posts 1 → 3 (+2)
 
-Close change -30.8%
+Close change -36.8%
 
 Health Outside model
 
@@ -97,9 +91,9 @@ Compare operating cash generation with research spending. Early work on VLRX-L h
 
 4 Buy · 0 Hold · 0 Sell
 
-Weekly posts 1 → 0 (-1)
+Weekly posts 2 → 0 (-2)
 
-Close change -3.1%
+Close change +2.2%
 
 Health Outside model
 
@@ -136,9 +130,9 @@ Check where the signal appears and how consistently it is observed. Imaging can 
 
 0 Buy · 2 Hold · 0 Sell
 
-Weekly posts 2 → 0 (-2)
+Weekly posts 0 → 2 (+2)
 
-Close change +6.1%
+Close change +4.4%
 
 Health U · U · U
 
@@ -167,7 +161,7 @@ Look for the safety review and the decision on dose escalation alongside the num
 
 Weekly posts 0 → 0 (+0)
 
-Close change +2.0%
+Close change -6.5%
 
 Health Outside model
 
@@ -194,9 +188,9 @@ Compare the payment per procedure with the cost to the provider, then check how 
 
 0 Buy · 2 Hold · 0 Sell
 
-Weekly posts 1 → 0 (-1)
+Weekly posts 0 → 1 (+1)
 
-Close change +1.2%
+Close change +10.5%
 
 Health Outside model
 
@@ -227,7 +221,7 @@ Check whether customer receipts cover operating payments across successive quart
 
 Weekly posts 0 → 2 (+2)
 
-Close change +17.9%
+Close change +12.8%
 
 Health Outside model
 
@@ -287,9 +281,9 @@ Compare new prescriptions with paid refills. Evidence on the onset and duration 
 
 1 Buy · 1 Hold · 0 Sell
 
-Weekly posts 2 → 0 (-2)
+Weekly posts 0 → 2 (+2)
 
-Close change —
+Close change -11.8%
 
 Health Outside model
 
@@ -347,7 +341,7 @@ Separate installations from sites placing recurring orders. The gap measures how
 
 Weekly posts 0 → 2 (+2)
 
-Close change +3.9%
+Close change +8.3%
 
 Health Outside model
 
@@ -376,7 +370,7 @@ Start with proceeds actually received and deduct any debt repayment and transact
 
 Weekly posts 0 → 2 (+2)
 
-Close change —
+Close change -10.3%
 
 Health Outside model
 
@@ -401,13 +395,42 @@ Look for live patient enrolments and billable monitoring after the Epic connecti
 [Read our research →](https://asxbiotech.com.au/company-research/hmd/)
 [Explore prices →](https://asxbiotech.com.au/companies/hmd/#chart)
 
+[ID1](https://asxbiotech.com.au/companies/id1/) · Identifai Genetics
+
+2 Buy · 0 Hold · 0 Sell
+
+Weekly posts 0 → 0 (+0)
+
+Close change +2.5%
+
+Health Outside model
+
+2 tagged posts · Discussion and research
+
+#### Thread · Newest ASX listee identifai genetics up 20 on IPO day eyeing prenatal screening disruption in the usa
+
+01 Dec 2026 Buy A$0.46 → A$0.47 (+2.2%) [Source](https://hotcopper.com.au/threads/newest-asx-listee-identifai-genetics-up-20-on-ipo-day-eyeing-prenatal-screening-disruption-in-the-usa.9385142/page-54?post_id=86155060)
+
+20 Nov 2026 Buy A$0.38 → A$0.41 (+7.9%) [Source](https://hotcopper.com.au/threads/newest-asx-listee-identifai-genetics-up-20-on-ipo-day-eyeing-prenatal-screening-disruption-in-the-usa.9385142/page-53?post_id=86047217)
+
+Tags come from the authors. Prices compare the previous recorded close with the post date, where available. Neither establishes what drove a move.
+
+ASXBiotech research · 2026-10-09
+
+#### What makes a Windrose validation sample useful?
+
+Check the mix of affected and unaffected samples and how many produce an interpretable result. For rare inherited conditions, total sample count can conceal a small number of confirmed cases.
+
+[Read our research →](https://asxbiotech.com.au/company-research/id1/)
+[Explore prices →](https://asxbiotech.com.au/companies/id1/#chart)
+
 [ILA](https://asxbiotech.com.au/companies/ila/) · Island Pharmaceuticals
 
 1 Buy · 1 Hold · 0 Sell
 
 Weekly posts 0 → 2 (+2)
 
-Close change +13.2%
+Close change +0.0%
 
 Health E1 · F1 · U
 
@@ -436,7 +459,7 @@ Check the study model, comparison group and observation period for Galidesivir. 
 
 Weekly posts 0 → 2 (+2)
 
-Close change —
+Close change +6.4%
 
 Health Outside model
 
@@ -467,7 +490,7 @@ Look for agreement on the study population and endpoint required for the propose
 
 Weekly posts 0 → 2 (+2)
 
-Close change +6.3%
+Close change +1.9%
 
 Health Outside model
 
@@ -496,7 +519,7 @@ Track whether the regulator accepts the filing for review and requests further e
 
 Weekly posts 0 → 2 (+2)
 
-Close change -1.6%
+Close change -10.0%
 
 Health Outside model
 
@@ -523,9 +546,9 @@ Look for the number and duration of studies proposed after FDA feedback. A chang
 
 2 Buy · 0 Hold · 0 Sell
 
-Weekly posts 1 → 1 (+0)
+Weekly posts 0 → 2 (+2)
 
-Close change -8.9%
+Close change -8.7%
 
 Health E2 · U · U
 
@@ -556,7 +579,7 @@ Check for the first treated participant and the follow-up required to assess res
 
 Weekly posts 0 → 2 (+2)
 
-Close change -7.6%
+Close change -2.9%
 
 Health E1 · U · U
 
@@ -585,7 +608,7 @@ Separate submission of the IND from permission to proceed and the first US parti
 
 Weekly posts 0 → 2 (+2)
 
-Close change +9.5%
+Close change -3.4%
 
 Health Outside model
 
@@ -614,7 +637,7 @@ Check what use is authorised and whether sites pay for the device. Experience in
 
 Weekly posts 0 → 0 (+0)
 
-Close change +6.4%
+Close change +8.1%
 
 Health Outside model
 
@@ -645,7 +668,7 @@ Track registration and first orders for MTX separately from BTM volumes. Existin
 
 Weekly posts 0 → 2 (+2)
 
-Close change +18.2%
+Close change +0.0%
 
 Health E2 · U · U
 
@@ -672,9 +695,9 @@ Compare the next Appendix 4C research payments with the number of patients still
 
 1 Buy · 1 Hold · 0 Sell
 
-Weekly posts 0 → 0 (+0)
+Weekly posts 1 → 0 (-1)
 
-Close change +4.3%
+Close change +2.9%
 
 Health Outside model
 
@@ -705,7 +728,7 @@ Match the trial schedule with the scans processed and the billing milestones. A 
 
 Weekly posts 0 → 2 (+2)
 
-Close change +5.6%
+Close change +6.6%
 
 Health Outside model
 
@@ -732,9 +755,9 @@ Check the precise ITM-11 regulatory condition and any other outstanding approval
 
 1 Buy · 1 Hold · 0 Sell
 
-Weekly posts 1 → 1 (+0)
+Weekly posts 0 → 2 (+2)
 
-Close change -1.8%
+Close change -5.4%
 
 Health Outside model
 
@@ -759,13 +782,67 @@ Check the indications covered and any minimum purchases in the distribution agre
 [Read our research →](https://asxbiotech.com.au/company-research/ttx/)
 [Explore prices →](https://asxbiotech.com.au/companies/ttx/#chart)
 
+[4DX](https://asxbiotech.com.au/companies/4dx/) · 4DMedical
+
+1 Buy · 0 Hold · 0 Sell
+
+Weekly posts 0 → 0 (+0)
+
+Close change -1.9%
+
+Health Outside model
+
+1 tagged post · Discussion and research
+
+#### Thread · Nojin still bullish
+
+19 Nov 2026 Buy A$2.15 → A$2.26 (+5.1%) [Source](https://hotcopper.com.au/threads/nojin-still-bullish.9446566/?post_id=86024761#post-86024761)
+
+Tags come from the authors. Prices compare the previous recorded close with the post date, where available. Neither establishes what drove a move.
+
+ASXBiotech research · 2026-10-28
+
+#### When does a CT:VQ agreement become recurring revenue?
+
+Separate the contract term from the number of scans that attract a fee. A minimum payment would make revenue less sensitive to how quickly clinicians adopt the software.
+
+[Read our research →](https://asxbiotech.com.au/company-research/4dx/)
+[Explore prices →](https://asxbiotech.com.au/companies/4dx/#chart)
+
+[ACW](https://asxbiotech.com.au/companies/acw/) · Actinogen Medical
+
+0 Buy · 1 Hold · 0 Sell
+
+Weekly posts 0 → 0 (+0)
+
+Close change +0.0%
+
+Health E1 · U · U
+
+1 tagged post · Discussion and research
+
+#### Thread · Guess the ACW sale price
+
+22 Nov 2026 Hold [Source](https://hotcopper.com.au/threads/guess-the-acw-sale-price.9451222/?post_id=86059096#post-86059096)
+
+Tags come from the authors. Prices compare the previous recorded close with the post date, where available. Neither establishes what drove a move.
+
+ASXBiotech research · 2026-11-19
+
+#### What can the Xanamem extension actually show?
+
+An open-label extension can show how long participants stay on treatment and what adverse events emerge. Without a concurrent control group it cannot settle whether Xanamem changes the course of Alzheimer’s disease.
+
+[Read our research →](https://asxbiotech.com.au/company-research/acw/)
+[Explore prices →](https://asxbiotech.com.au/companies/acw/#chart)
+
 [ALC](https://asxbiotech.com.au/companies/alc/) · Alcidion Group
 
 1 Buy · 0 Hold · 0 Sell
 
 Weekly posts 0 → 1 (+1)
 
-Close change +3.6%
+Close change +3.5%
 
 Health Outside model
 
@@ -817,9 +894,9 @@ Check which partner drug and patient group the update covers. Results with one c
 
 1 Buy · 0 Hold · 0 Sell
 
-Weekly posts 0 → 0 (+0)
+Weekly posts 1 → 0 (-1)
 
-Close change +4.2%
+Close change +13.5%
 
 Health Outside model
 
@@ -846,7 +923,7 @@ Expiry may change what a counterparty is permitted to do. Evidence of a transact
 
 Weekly posts 0 → 0 (+0)
 
-Close change +3.2%
+Close change -0.6%
 
 Health Outside model
 
@@ -873,7 +950,7 @@ Identify which licences are in place and whether customers have booked productio
 
 Weekly posts 1 → 0 (-1)
 
-Close change +0.0%
+Close change +3.4%
 
 Health Outside model
 
@@ -898,9 +975,9 @@ Check the exact indication and device version covered by each clearance. A new s
 
 1 Buy · 0 Hold · 0 Sell
 
-Weekly posts 0 → 0 (+0)
+Weekly posts 1 → 0 (-1)
 
-Close change -0.0%
+Close change +5.9%
 
 Health Outside model
 
@@ -927,7 +1004,7 @@ Separate new implant volumes from processor replacements and service revenue. Th
 
 Weekly posts 0 → 1 (+1)
 
-Close change +30.1%
+Close change +24.0%
 
 Health E2 · U · U
 
@@ -954,7 +1031,7 @@ Track CLARIFY follow-up separately from AMPLIFY recruitment. A final visit close
 
 Weekly posts 0 → 1 (+1)
 
-Close change -5.1%
+Close change -5.0%
 
 Health E1 · U · U
 
@@ -975,13 +1052,40 @@ Track DMX-652 enrolment separately from the DMX-200 Phase 3 program. A recruitme
 [Read our research →](https://asxbiotech.com.au/company-research/dxb/)
 [Explore prices →](https://asxbiotech.com.au/companies/dxb/#chart)
 
+[EBR](https://asxbiotech.com.au/companies/ebr/) · EBR Systems
+
+1 Buy · 0 Hold · 0 Sell
+
+Weekly posts 0 → 0 (+0)
+
+Close change -2.9%
+
+Health Outside model
+
+1 tagged post · Discussion and research
+
+#### Thread · EBR chart 10 30 bays have crossed gives a 25c price target and a stretch target of 38c
+
+20 Nov 2026 Buy A$0.155 → A$0.16 (+3.2%) [Source](https://hotcopper.com.au/threads/ebr-chart-10-30-bays-have-crossed-gives-a-25c-price-target-and-a-stretch-target-of-38c.9449561/#post-86043494)
+
+Tags come from the authors. Prices compare the previous recorded close with the post date, where available. Neither establishes what drove a move.
+
+ASXBiotech research · 2026-11-20
+
+#### What would Medicare coverage mean for WiSE CRT?
+
+Read the population and site restrictions in any coverage determination. FDA approval establishes a different threshold from reimbursement, and both precede routine hospital purchases.
+
+[Read our research →](https://asxbiotech.com.au/company-research/ebr/)
+[Explore prices →](https://asxbiotech.com.au/companies/ebr/#chart)
+
 [EIQ](https://asxbiotech.com.au/companies/eiq/) · Echo IQ
 
 1 Buy · 0 Hold · 0 Sell
 
 Weekly posts 0 → 1 (+1)
 
-Close change +27.9%
+Close change +25.4%
 
 Health Outside model
 
@@ -1008,7 +1112,7 @@ Look for the share of flagged patients who receive a confirmatory assessment or 
 
 Weekly posts 0 → 0 (+0)
 
-Close change +10.6%
+Close change +5.0%
 
 Health Outside model
 
@@ -1029,13 +1133,40 @@ Compare the patients, operators and setting in the pivotal study with those in f
 [Read our research →](https://asxbiotech.com.au/company-research/emv/)
 [Explore prices →](https://asxbiotech.com.au/companies/emv/#chart)
 
+[EYE](https://asxbiotech.com.au/companies/eye/) · Nova Eye Medical
+
+1 Buy · 0 Hold · 0 Sell
+
+Weekly posts 0 → 0 (+0)
+
+Close change +0.0%
+
+Health Outside model
+
+1 tagged post · Discussion and research
+
+#### Thread · Dr duthy
+
+19 Nov 2026 Buy A$0.16 → A$0.16 (+0.0%) [Source](https://hotcopper.com.au/threads/dr-duthy.9447316/#post-86029243)
+
+Tags come from the authors. Prices compare the previous recorded close with the post date, where available. Neither establishes what drove a move.
+
+ASXBiotech research · 2026-10-27
+
+#### How much of iTrack growth comes from outside China?
+
+Reconcile the geographic scope and currency of guidance with reported sales. A change in Chinese orders can move the group total even if other markets meet their targets.
+
+[Read our research →](https://asxbiotech.com.au/company-research/eye/)
+[Explore prices →](https://asxbiotech.com.au/companies/eye/#chart)
+
 [FRE](https://asxbiotech.com.au/companies/fre/) · Firebrick Pharma
 
 1 Buy · 0 Hold · 0 Sell
 
 Weekly posts 0 → 0 (+0)
 
-Close change -3.6%
+Close change +3.7%
 
 Health Outside model
 
@@ -1056,40 +1187,13 @@ Compare collections from customers with payments to suppliers and staff before i
 [Read our research →](https://asxbiotech.com.au/company-research/fre/)
 [Explore prices →](https://asxbiotech.com.au/companies/fre/#chart)
 
-[ID1](https://asxbiotech.com.au/companies/id1/) · Identifai Genetics
-
-1 Buy · 0 Hold · 0 Sell
-
-Weekly posts 0 → 0 (+0)
-
-Close change -11.1%
-
-Health Outside model
-
-1 tagged post · Discussion and research
-
-#### Thread · Newest ASX listee identifai genetics up 20 on IPO day eyeing prenatal screening disruption in the usa
-
-01 Dec 2026 Buy A$0.46 → A$0.47 (+2.2%) [Source](https://hotcopper.com.au/threads/newest-asx-listee-identifai-genetics-up-20-on-ipo-day-eyeing-prenatal-screening-disruption-in-the-usa.9385142/page-54?post_id=86155060)
-
-Tags come from the authors. Prices compare the previous recorded close with the post date, where available. Neither establishes what drove a move.
-
-ASXBiotech research · 2026-10-09
-
-#### What makes a Windrose validation sample useful?
-
-Check the mix of affected and unaffected samples and how many produce an interpretable result. For rare inherited conditions, total sample count can conceal a small number of confirmed cases.
-
-[Read our research →](https://asxbiotech.com.au/company-research/id1/)
-[Explore prices →](https://asxbiotech.com.au/companies/id1/#chart)
-
 [M7T](https://asxbiotech.com.au/companies/m7t/) · Mach7 Technologies
 
 1 Buy · 0 Hold · 0 Sell
 
-Weekly posts 1 → 0 (-1)
+Weekly posts 0 → 1 (+1)
 
-Close change -9.6%
+Close change +0.0%
 
 Health Outside model
 
@@ -1118,7 +1222,7 @@ Follow the first customer installations through to acceptance and billing. Reven
 
 Weekly posts 0 → 1 (+1)
 
-Close change +3.2%
+Close change +6.1%
 
 Health Outside model
 
@@ -1139,13 +1243,40 @@ Compare the change in annual revenue with the movement in net losses and operati
 [Read our research →](https://asxbiotech.com.au/company-research/msb/)
 [Explore prices →](https://asxbiotech.com.au/companies/msb/#chart)
 
+[MYX](https://asxbiotech.com.au/companies/myx/) · Mayne Pharma
+
+0 Buy · 0 Hold · 1 Sell
+
+Weekly posts 0 → 0 (+0)
+
+Close change +0.2%
+
+Health Outside model
+
+1 tagged post · Discussion and research
+
+#### Thread · MYX ax the end of a saga
+
+20 Nov 2026 Sell A$6.06 → A$6.04 (-0.3%) [Source](https://hotcopper.com.au/threads/myx-ax-the-end-of-a-saga.9450432/#post-86048517)
+
+Tags come from the authors. Prices compare the previous recorded close with the post date, where available. Neither establishes what drove a move.
+
+ASXBiotech research · 2026-11-17
+
+#### How could the convertible notes affect existing shareholders?
+
+Compare the cash required at maturity with the shares that would be issued under the conversion terms. The two outcomes have different implications for liquidity and ownership.
+
+[Read our research →](https://asxbiotech.com.au/company-research/myx/)
+[Explore prices →](https://asxbiotech.com.au/companies/myx/#chart)
+
 [NAN](https://asxbiotech.com.au/companies/nan/) · Nanosonics
 
 0 Buy · 1 Hold · 0 Sell
 
 Weekly posts 0 → 1 (+1)
 
-Close change +1.0%
+Close change +3.3%
 
 Health Outside model
 
@@ -1172,7 +1303,7 @@ Track initial CORIS placements separately from repeat consumable orders. The exi
 
 Weekly posts 1 → 0 (-1)
 
-Close change +6.1%
+Close change +12.6%
 
 Health Outside model
 
@@ -1197,9 +1328,9 @@ Separate recurring DAYBUE royalties from any milestone receipts in the partner a
 
 1 Buy · 0 Hold · 0 Sell
 
-Weekly posts 0 → 0 (+0)
+Weekly posts 1 → 0 (-1)
 
-Close change -10.3%
+Close change -15.0%
 
 Health E1 · U · U
 
@@ -1226,7 +1357,7 @@ Look for the number of evaluable patients, the comparator and the duration of im
 
 Weekly posts 0 → 0 (+0)
 
-Close change -1.8%
+Close change +1.7%
 
 Health E2 · U · U
 
@@ -1251,9 +1382,9 @@ Separate observations from expanded access participants from the controlled HEAL
 
 1 Buy · 0 Hold · 0 Sell
 
-Weekly posts 0 → 0 (+0)
+Weekly posts 1 → 0 (-1)
 
-Close change +25.5%
+Close change +10.6%
 
 Health Outside model
 
@@ -1280,7 +1411,7 @@ Database lock fixes the dataset for analysis. Check the prespecified test thresh
 
 Weekly posts 0 → 1 (+1)
 
-Close change -7.5%
+Close change +6.4%
 
 Health E1 · U · R2
 
@@ -1307,7 +1438,7 @@ Separate PYC-002 filing costs from PYC-003 clinical activity. The combined resea
 
 Weekly posts 0 → 0 (+0)
 
-Close change +9.4%
+Close change +4.8%
 
 Health E1 · U · U
 
@@ -1334,7 +1465,7 @@ Check whether the committee recommends continuing, modifying or stopping the stu
 
 Weekly posts 0 → 0 (+0)
 
-Close change +1.2%
+Close change +3.1%
 
 Health Outside model
 
@@ -1361,7 +1492,7 @@ Compare revenue on a consistent ownership basis before attributing growth to tes
 
 Weekly posts 1 → 0 (-1)
 
-Close change -17.4%
+Close change -21.3%
 
 Health Outside model
 
@@ -1388,7 +1519,7 @@ Check the conditions and deadline for drawing the next tranche, together with th
 
 Weekly posts 0 → 0 (+0)
 
-Close change -1.9%
+Close change +5.9%
 
 Health Outside model
 
@@ -1409,40 +1540,13 @@ Follow product launches through customer qualification and repeat production ord
 [Read our research →](https://asxbiotech.com.au/company-research/trj/)
 [Explore prices →](https://asxbiotech.com.au/companies/trj/#chart)
 
-[VFY](https://asxbiotech.com.au/companies/vfy/) · Vitrafy Life Sciences
-
-1 Buy · 0 Hold · 0 Sell
-
-Weekly posts 0 → 1 (+1)
-
-Close change +18.9%
-
-Health Outside model
-
-1 tagged post · Discussion and research
-
-#### Thread · Vitrafy achieves FDA device listing for guardion
-
-22 Dec 2026 Buy A$2.55 → A$2.9 (+13.7%) [Source](https://hotcopper.com.au/threads/ann-vitrafy-achieves-fda-device-listing-for-guardion.9500473/page-2?post_id=86349583)
-
-Tags come from the authors. Prices compare the previous recorded close with the post date, where available. Neither establishes what drove a move.
-
-ASXBiotech research · 2026-11-17
-
-#### When can the Guardion system begin generating service income?
-
-Separate the device listing from installed freezers and paying LifeChain users. Hardware placements and continuing software fees should be measured independently.
-
-[Read our research →](https://asxbiotech.com.au/company-research/vfy/)
-[Explore prices →](https://asxbiotech.com.au/companies/vfy/#chart)
-
 [1AD](https://asxbiotech.com.au/companies/1ad/) · ADALTA LIMITED
 
 No sample
 
 Weekly posts —
 
-Close change +25.0%
+Close change —
 
 Health E2 · U · U
 
@@ -1452,17 +1556,7 @@ No sample
 
 Weekly posts —
 
-Close change +0.0%
-
-Health Outside model
-
-[4DX](https://asxbiotech.com.au/companies/4dx/) · 4DMedical
-
-No sample
-
-Weekly posts —
-
-Close change +3.4%
+Close change +5.0%
 
 Health Outside model
 
@@ -1472,7 +1566,7 @@ No sample
 
 Weekly posts —
 
-Close change +3.8%
+Close change +2.3%
 
 Health Outside model
 
@@ -1486,23 +1580,13 @@ Close change +0.0%
 
 Health Outside model
 
-[ACW](https://asxbiotech.com.au/companies/acw/) · Actinogen Medical
-
-No sample
-
-Weekly posts —
-
-Close change +10.0%
-
-Health E1 · U · U
-
 [ADO](https://asxbiotech.com.au/companies/ado/) · ANTEOTECH LTD
 
 No sample
 
 Weekly posts —
 
-Close change +7.7%
+Close change +7.1%
 
 Health Outside model
 
@@ -1512,7 +1596,7 @@ No sample
 
 Weekly posts —
 
-Close change +12.4%
+Close change +4.0%
 
 Health Outside model
 
@@ -1522,7 +1606,7 @@ No sample
 
 Weekly posts —
 
-Close change —
+Close change -6.5%
 
 Health E1 · U · U
 
@@ -1532,7 +1616,7 @@ No sample
 
 Weekly posts —
 
-Close change —
+Close change +0.0%
 
 Health Outside model
 
@@ -1542,7 +1626,7 @@ No sample
 
 Weekly posts —
 
-Close change +0.3%
+Close change -1.3%
 
 Health Outside model
 
@@ -1552,7 +1636,7 @@ No sample
 
 Weekly posts —
 
-Close change +0.0%
+Close change —
 
 Health Scope pending
 
@@ -1562,7 +1646,7 @@ No sample
 
 Weekly posts —
 
-Close change +0.0%
+Close change -7.3%
 
 Health E2 · U · U
 
@@ -1572,7 +1656,7 @@ No sample
 
 Weekly posts —
 
-Close change -11.1%
+Close change —
 
 Health E1 · U · U
 
@@ -1582,7 +1666,7 @@ No sample
 
 Weekly posts —
 
-Close change -5.6%
+Close change -9.3%
 
 Health Outside model
 
@@ -1592,7 +1676,7 @@ No sample
 
 Weekly posts —
 
-Close change —
+Close change +0.0%
 
 Health Outside model
 
@@ -1602,7 +1686,7 @@ No sample
 
 Weekly posts —
 
-Close change —
+Close change +0.0%
 
 Health U · U · U
 
@@ -1612,7 +1696,7 @@ No sample
 
 Weekly posts —
 
-Close change +25.0%
+Close change +0.0%
 
 Health Outside model
 
@@ -1622,7 +1706,7 @@ No sample
 
 Weekly posts —
 
-Close change +3.9%
+Close change +2.4%
 
 Health Outside model
 
@@ -1652,7 +1736,7 @@ No sample
 
 Weekly posts —
 
-Close change +2.2%
+Close change —
 
 Health Outside model
 
@@ -1662,7 +1746,7 @@ No sample
 
 Weekly posts —
 
-Close change +1.3%
+Close change +1.6%
 
 Health Outside model
 
@@ -1672,7 +1756,7 @@ No sample
 
 Weekly posts —
 
-Close change —
+Close change +0.0%
 
 Health Outside model
 
@@ -1702,17 +1786,7 @@ No sample
 
 Weekly posts —
 
-Close change -6.7%
-
-Health Outside model
-
-[EBR](https://asxbiotech.com.au/companies/ebr/) · EBR Systems
-
-No sample
-
-Weekly posts —
-
-Close change +6.1%
+Close change —
 
 Health Outside model
 
@@ -1732,7 +1806,7 @@ No sample
 
 Weekly posts —
 
-Close change +4.2%
+Close change -3.8%
 
 Health E2 · U · U
 
@@ -1742,7 +1816,7 @@ No sample
 
 Weekly posts —
 
-Close change -10.0%
+Close change +7.4%
 
 Health Outside model
 
@@ -1756,23 +1830,13 @@ Close change —
 
 Health Outside model
 
-[EYE](https://asxbiotech.com.au/companies/eye/) · Nova Eye Medical
-
-No sample
-
-Weekly posts —
-
-Close change +3.3%
-
-Health Outside model
-
 [FPH](https://asxbiotech.com.au/companies/fph/) · Fisher & Paykel Healthcare
 
 No sample
 
 Weekly posts —
 
-Close change +0.3%
+Close change +1.7%
 
 Health Outside model
 
@@ -1782,7 +1846,7 @@ No sample
 
 Weekly posts —
 
-Close change —
+Close change -25.7%
 
 Health Outside model
 
@@ -1792,7 +1856,7 @@ No sample
 
 Weekly posts —
 
-Close change -4.1%
+Close change -6.0%
 
 Health Outside model
 
@@ -1802,7 +1866,7 @@ No sample
 
 Weekly posts —
 
-Close change +9.1%
+Close change +3.3%
 
 Health Outside model
 
@@ -1812,7 +1876,7 @@ No sample
 
 Weekly posts —
 
-Close change -4.8%
+Close change -4.5%
 
 Health E2 · U · U
 
@@ -1822,7 +1886,7 @@ No sample
 
 Weekly posts —
 
-Close change -7.4%
+Close change +0.0%
 
 Health E2 · U · R0
 
@@ -1832,7 +1896,7 @@ No sample
 
 Weekly posts —
 
-Close change +0.0%
+Close change —
 
 Health Outside model
 
@@ -1842,7 +1906,7 @@ No sample
 
 Weekly posts —
 
-Close change —
+Close change +6.1%
 
 Health E2 · U · U
 
@@ -1852,7 +1916,7 @@ No sample
 
 Weekly posts —
 
-Close change -1.2%
+Close change —
 
 Health U · U · U
 
@@ -1862,7 +1926,7 @@ No sample
 
 Weekly posts —
 
-Close change +1.5%
+Close change -10.7%
 
 Health Outside model
 
@@ -1872,7 +1936,7 @@ No sample
 
 Weekly posts —
 
-Close change +4.6%
+Close change +0.0%
 
 Health Outside model
 
@@ -1882,7 +1946,7 @@ No sample
 
 Weekly posts —
 
-Close change +7.3%
+Close change +0.0%
 
 Health Outside model
 
@@ -1892,17 +1956,7 @@ No sample
 
 Weekly posts —
 
-Close change +2.5%
-
-Health Outside model
-
-[MYX](https://asxbiotech.com.au/companies/myx/) · Mayne Pharma
-
-No sample
-
-Weekly posts —
-
-Close change +0.6%
+Close change -2.4%
 
 Health Outside model
 
@@ -1912,7 +1966,7 @@ No sample
 
 Weekly posts —
 
-Close change —
+Close change -9.1%
 
 Health Outside model
 
@@ -1922,7 +1976,7 @@ No sample
 
 Weekly posts —
 
-Close change -30.0%
+Close change —
 
 Health E1 · U · U
 
@@ -1932,7 +1986,7 @@ No sample
 
 Weekly posts —
 
-Close change —
+Close change -16.0%
 
 Health Outside model
 
@@ -1942,7 +1996,7 @@ No sample
 
 Weekly posts —
 
-Close change -2.7%
+Close change +4.1%
 
 Health Outside model
 
@@ -1952,7 +2006,7 @@ No sample
 
 Weekly posts —
 
-Close change -14.4%
+Close change -26.4%
 
 Health Outside model
 
@@ -1992,7 +2046,7 @@ No sample
 
 Weekly posts —
 
-Close change —
+Close change -12.5%
 
 Health E1 · U · U
 
@@ -2002,7 +2056,7 @@ No sample
 
 Weekly posts —
 
-Close change -14.5%
+Close change -8.1%
 
 Health Outside model
 
@@ -2012,7 +2066,7 @@ No sample
 
 Weekly posts —
 
-Close change -8.3%
+Close change -12.0%
 
 Health Outside model
 
@@ -2022,7 +2076,7 @@ No sample
 
 Weekly posts —
 
-Close change +24.6%
+Close change +16.6%
 
 Health Outside model
 
@@ -2034,7 +2088,7 @@ No sample
 
 Weekly posts —
 
-Close change +8.5%
+Close change -1.8%
 
 Health E1 · F2 · U
 
@@ -2044,7 +2098,7 @@ No sample
 
 Weekly posts —
 
-Close change -25.0%
+Close change —
 
 Health E1 · U · U
 
@@ -2054,7 +2108,7 @@ No sample
 
 Weekly posts —
 
-Close change +20.0%
+Close change —
 
 Health Outside model
 
@@ -2064,7 +2118,7 @@ No sample
 
 Weekly posts —
 
-Close change +0.0%
+Close change +2.9%
 
 Health Outside model
 
@@ -2074,7 +2128,7 @@ No sample
 
 Weekly posts —
 
-Close change -13.3%
+Close change —
 
 Health E2 · U · U
 
@@ -2084,7 +2138,7 @@ No sample
 
 Weekly posts —
 
-Close change -8.8%
+Close change -0.8%
 
 Health Outside model
 
@@ -2094,7 +2148,7 @@ No sample
 
 Weekly posts —
 
-Close change +0.0%
+Close change -4.3%
 
 Health Outside model
 
@@ -2114,9 +2168,19 @@ No sample
 
 Weekly posts —
 
-Close change -20.0%
+Close change —
 
 Health E1 · U · U
+
+[VFY](https://asxbiotech.com.au/companies/vfy/) · Vitrafy Life Sciences
+
+No sample
+
+Weekly posts —
+
+Close change +9.3%
+
+Health Outside model
 
 [VLS](https://asxbiotech.com.au/companies/vls/) · VITA LIFE SCIENCES LIMITED
 
@@ -2124,7 +2188,7 @@ No sample
 
 Weekly posts —
 
-Close change —
+Close change +1.1%
 
 Health Outside model
 
@@ -2134,13 +2198,13 @@ No sample
 
 Weekly posts —
 
-Close change —
+Close change +0.0%
 
 Health Outside model
 
 Methods and limitations
 
-This sample includes only explicitly tagged public HotCopper posts with a date and unique post ID. Expand the post counts for original links. We count explicit Buy, Hold or Sell tags once per post ID. Users may appear repeatedly. We cannot verify their holdings, incentives or independence. Links may require access or change. The import reads recorded author tags only. It does not infer sentiment from text or prices.
+This is a historical selection of public HotCopper posts recorded in a dated review. Expand the post counts for original links. We count explicit Buy, Hold or Sell tags once per post ID. Users may appear repeatedly. We cannot verify their holdings, incentives or independence. Links may require access or change. No real-time feed or automated reading of comments.
 
 Coverage varies by thread and day. A zero counts tags in this sample only. No sample means we lack qualifying observations. Changes in counts can reflect collection gaps. No bullish or bearish score is inferred. Editorial topics come from reader questions and do not count as votes.
 
