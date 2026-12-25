@@ -68,5 +68,9 @@
 }
 .reading.story .story-points{margin-bottom:6px}
 .reading.story .story-points li+li{margin-top:.65em}
-.reading.story .block-refs{display:block;font:400 13px/1.6 var(--font);letter-spacing:normal;text-transform:none;color:#546980}
-.reading.story .block-refs a{color:#355982}
+
+.reading.story .story-sources{border-top:1px solid #dce4ef;margin-top:2rem;padding-top:1rem}
+.reading.story .story-sources h2{font-size:1.25rem;margin:0 0 .6rem}
+.reading.story .story-sources ul{list-style:none;margin:0;padding:0}
+.reading.story .story-sources li{font:400 15px/1.8 var(--font);color:#465c78;margin:.25rem 0}
+.reading.story .story-sources a{white-space:nowrap}

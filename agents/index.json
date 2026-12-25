@@ -3,7 +3,7 @@
     "title": "Australian biotech news and market data",
     "url": "https://asxbiotech.com.au/",
     "markdown": "https://asxbiotech.com.au/agents/index.md",
-    "sha256": "02ecaa96f31058a9ce1d785bd632099fc199284e4d3bc133554f5f653ab23aa5",
+    "sha256": "6f9ff815526a3cac1658d1fc8a076bba368e266ad4e030c2ecbab0d171255988",
     "kind": "page",
     "description": "Follow Australian biotech announcements, upcoming trial milestones and sector analysis alongside ASX market data."
   },
@@ -67,7 +67,7 @@
     "title": "ASX biotech cash runway tracker | Quarterly cash burn",
     "url": "https://asxbiotech.com.au/cash-runway/",
     "markdown": "https://asxbiotech.com.au/agents/cash-runway.md",
-    "sha256": "a511cb293c06aa8bbc05a979efd497403443385f16892f2fae68fac75425574f",
+    "sha256": "df9f9c7c4aa52f37606efcf94d54da1c5eccd0f564ce94db3b0eeba16e2454a9",
     "kind": "page",
     "description": "Compare ASX biotech cash balances, operating outflows and estimated months of cash. Screen for under 12 months and verify each Appendix 4C."
   },
@@ -909,7 +909,7 @@
     "title": "Nexalis Therapeutics (ASX:NX1) · Share price and announcements",
     "url": "https://asxbiotech.com.au/companies/nx1/",
     "markdown": "https://asxbiotech.com.au/agents/companies/nx1.md",
-    "sha256": "55d1c6cd300a70c0ac8a762058f72cae7ca148c5695e555db81929a8945fb78c",
+    "sha256": "bde123f088534ac7ded068d189b1470c6d8071fd1f7353098ee31c715f6b8dee",
     "ticker": "NX1",
     "company": "NEXALIS THERAPEUTICS LTD",
     "kind": "profile",
@@ -969,7 +969,7 @@
     "title": "Ocean Sciences (ASX:OSS) · Share price and announcements",
     "url": "https://asxbiotech.com.au/companies/oss/",
     "markdown": "https://asxbiotech.com.au/agents/companies/oss.md",
-    "sha256": "5686d3391be273d801bca5151d09a250c3c76d925bdb88c0ef175f31d942c2e0",
+    "sha256": "6a7211ed3ea734c4f62b21cbb8e23bdfd7f19329f946c561682007bf27208127",
     "ticker": "OSS",
     "company": "OCEAN SCIENCES LTD",
     "kind": "profile",
@@ -2491,7 +2491,7 @@
     "title": "ASX biotech filing search",
     "url": "https://asxbiotech.com.au/filings/",
     "markdown": "https://asxbiotech.com.au/agents/filings.md",
-    "sha256": "79611d0fec3bc713b1c5e8885a7cf4a165d26ac9073d7500ec0f732c7a761e0c",
+    "sha256": "6725595368e0dc2cfd772a04b7b9de0e6d01f950b286f5d22aafab29a9d2d780",
     "kind": "page",
     "description": "Search recent announcements, including capital raises and trading halts. Up to 12 recent disclosures per company from the coverage feed."
   },
@@ -2547,7 +2547,7 @@
     "title": "Arovella reports pancreatic tumour shrinkage in mice after one dose of armoured ALA-105",
     "url": "https://asxbiotech.com.au/news/ala-03181010/",
     "markdown": "https://asxbiotech.com.au/agents/news/ala-03181010.md",
-    "sha256": "639d747a79f7596ee5644bf2888ea2be84ec543c4033432d4aad5d0a1035a550",
+    "sha256": "44fb58113fc0fe1e1e7a023b4bd7b75864522c27e2bcbfc076cec502289b7ed3",
     "kind": "news",
     "description": "Arovella Therapeutics said a single intravenous dose of its experimental cell therapy ALA-105 substantially shrank established pancreatic tumours in mice. Researchers at the University of North Carolina at Chapel Hill found that an unarmoured version of the cells did not achieve comparable control of the primary tumours at the same dose."
   },
@@ -2555,7 +2555,7 @@
     "title": "Cann signs conditional note deal for up to $250,000 with optional second tranche",
     "url": "https://asxbiotech.com.au/news/can-03181070/",
     "markdown": "https://asxbiotech.com.au/agents/news/can-03181070.md",
-    "sha256": "c805cc5fff4803218707f938cb5de91d6e975f6e03ebd9d34afdda62e5f89998",
+    "sha256": "7988bcb4183e40eb4bb86ffeba9270a977a6309f2120cbe8fdb7204beb0d8464",
     "kind": "news",
     "description": "Cann Group has signed a conditional agreement with an existing shareholder to raise up to $250,000 before costs through unsecured convertible notes. The company expects the first $125,000 within two business days of signing. It must elect to draw the balance if it wants the full amount."
   },
@@ -2563,7 +2563,7 @@
     "title": "CurveBeam AI issues 1,542,275 ordinary shares for director fees and incentives",
     "url": "https://asxbiotech.com.au/news/cvb-03181877/",
     "markdown": "https://asxbiotech.com.au/agents/news/cvb-03181877.md",
-    "sha256": "abf9b5ddf6865f13da2bc521afd442383c01fb5a0df821dc43e9c980e7c92e3c",
+    "sha256": "356254ecc2f47dfae77723418675e3f9a78bed0682f666c649b490cbbc728544",
     "kind": "news",
     "description": "CurveBeam AI has issued 1,542,275 ordinary shares to cover fees for two directors and an incentive for a third. In a cleansing notice dated 22 December 2026, the medical imaging company said it had issued the shares the previous day under approvals given at its annual general meeting."
   },
@@ -2579,7 +2579,7 @@
     "title": "Neurizon issues 76,566,218 options with a 12 cent exercise price",
     "url": "https://asxbiotech.com.au/news/nuz-03181790/",
     "markdown": "https://asxbiotech.com.au/agents/news/nuz-03181790.md",
-    "sha256": "bc99e3e44417bcb342542810622bab3c4fbceae7634966ad2e3cbe2bfa1297a1",
+    "sha256": "bc96b8b72842b538f846bc13f173b5d55a72170fcba7c4f837b742b10e97c729",
     "kind": "news",
     "description": "Neurizon Therapeutics issued 76,566,218 options on 22 December 2026, with a distribution report showing that 104 holders accounted for 95.77% of the new class. Each option carries an exercise price of 12 cents and expires in June 2028."
   },
@@ -2587,7 +2587,7 @@
     "title": "Optiscan sends terms for partially underwritten offer of up to $10.1 million",
     "url": "https://asxbiotech.com.au/news/oil-03181753/",
     "markdown": "https://asxbiotech.com.au/agents/news/oil-03181753.md",
-    "sha256": "90ff3910fa2cc0a09605355b8df64ebf0079737eee4493bee685780387053290",
+    "sha256": "72cd373a467bea92f091ca51bf0e3a4aefcdfe26f9f4ab9d778b347cfe2f4576",
     "kind": "news",
     "description": "Optiscan Imaging has opened its partially underwritten entitlement offer to eligible shareholders and sent them personalised acceptance forms. The medical device company is seeking up to approximately $10.1 million before costs at an issue price of $0.10 a share."
   },
@@ -2595,7 +2595,7 @@
     "title": "Paradigm proposes up to 2,180 convertible notes subject to creditor and other conditions",
     "url": "https://asxbiotech.com.au/news/par-03180746/",
     "markdown": "https://asxbiotech.com.au/agents/news/par-03180746.md",
-    "sha256": "36cd3bbfa71a854fc51f09bc80d52ca45748bd1a73b728a779fe0aded8597e92",
+    "sha256": "e74dc069e32da2db6fbefe1152207c321dddf74aeb6d6c7a27d80aacb4a27b0b",
     "kind": "news",
     "description": "Paradigm Biopharmaceuticals has proposed issuing up to 2,180 convertible notes at a thousand Australian dollars each, subject to conditions involving its administrators, creditors and Obsidian. The ASX filing dated 18 December 2026 names 21 December as the proposed issue date. It does not confirm completion."
   },
@@ -2603,7 +2603,7 @@
     "title": "Racura opens three more Australian sites for its HARNESS-1 lung cancer trial",
     "url": "https://asxbiotech.com.au/news/rac-03180357/",
     "markdown": "https://asxbiotech.com.au/agents/news/rac-03180357.md",
-    "sha256": "a02bbfbc71e2602ef8fd766511c3dd1856813f432d5b335bdf82475dcc56147e",
+    "sha256": "eb4a100a1c6fcc5d11735ffab6de3592601b9f328c3ccda7df514b016a9222a5",
     "kind": "news",
     "description": "Racura Oncology has opened three more Australian sites for its HARNESS-1 lung cancer trial, taking the number of active centres to four. The new sites are screening patients. At Monash Health, a patient was in final screening for the next dose of RC220 when Racura reported on 18 December 2026."
   },
@@ -2662,6 +2662,14 @@
     "sha256": "5cce0ff44abc4063fdbd07bf2d5a5a1b332005fb2a1dd499bc853daa8cc421c4",
     "kind": "sector",
     "description": "45 of 118 covered issuers have a dated clinical or regulatory milestone. Together they account for 90 entries. The five issuers with the most entries account for 28% of the calendar."
+  },
+  {
+    "title": "41 of 123 ASX healthcare stocks rose in the latest session | 25 Dec 2026",
+    "url": "https://asxbiotech.com.au/sector/daily-2026-12-25/",
+    "markdown": "https://asxbiotech.com.au/agents/sector/daily-2026-12-25.md",
+    "sha256": "978a23d2510ec24730a72599ce64c925556a7755a14e44eb2dc2c1ec5022681a",
+    "kind": "sector",
+    "description": "The median price change was +0.0%. At the 24 Dec 2026 close, 34 stocks were down and 48 were unchanged over the period."
   },
   {
     "title": "How quarterly operating cash outflows changed across ASX biotech",

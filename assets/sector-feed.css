@@ -1,0 +1,17 @@
+
+#sector-analysis .row.article-row{display:grid;grid-template-columns:min(23%,230px) minmax(0,1fr);align-items:center;gap:20px;padding:18px 0;margin:0}
+#sector-analysis .story-thumb{grid-area:auto;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;margin:0}
+#sector-analysis .copy{display:grid;gap:7px;grid-column:2;align-content:center}
+#sector-analysis .copy b{font:600 1.3rem/1.22 var(--serif);letter-spacing:-.01em;margin:0}
+#sector-analysis .copy p{font-size:1rem;line-height:1.5;margin:0;max-width:78ch}
+#sector-analysis .copy small{color:var(--muted);font-size:.8rem;font-weight:600}
+#sector-analysis .daily{background:#101831;color:white;display:grid;align-content:center;text-align:center;gap:5px;font:600 .8rem/1.2 system-ui}
+#sector-analysis .daily strong{font-size:clamp(22px,3vw,36px);color:#cec5ff}
+@media(max-width:680px){
+#sector-analysis .row.article-row{grid-template-columns:90px 1fr;gap:10px 12px;align-items:center;padding:15px 0}
+#sector-analysis .copy{display:contents}
+#sector-analysis .copy b{grid-column:2;font-size:1.08rem}
+#sector-analysis .copy p,#sector-analysis .copy small{grid-column:1/-1}
+#sector-analysis .copy small{grid-row:1}
+#sector-analysis .story-thumb{aspect-ratio:4/3;font-size:.68rem}
+}
