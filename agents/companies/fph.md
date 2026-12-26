@@ -24,6 +24,7 @@ $40.51 – $41.28
 
 $26.51 – $42.11
 
+[View price chart ↓](https://asxbiotech.com.au/companies/fph/#chart)
 [Cash on hand ↘ 461.100m Annual](https://asxbiotech.com.au/companies/fph/#funds) [Ownership dilution ↘ 0.17% 30 Sep 2025 to 30 Sep 2026](https://asxbiotech.com.au/companies/fph/#ownership) [Next milestone ↘ December 2026 · Company milestone Final NZ$15.0m settlement for the Karaka land for the second New Zealand campus](https://asxbiotech.com.au/companies/fph/#catalysts)
 
 [Filings](https://asxbiotech.com.au/companies/fph/#announcements) [Catalysts](https://asxbiotech.com.au/companies/fph/#catalysts) [Financials](https://asxbiotech.com.au/companies/fph/#financials) [Dilution](https://asxbiotech.com.au/companies/fph/#ownership) [Company](https://asxbiotech.com.au/companies/fph/#company) [Guidance history](https://asxbiotech.com.au/companies/fph/#guidance)

@@ -34,3 +34,7 @@ Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/IXC/
 
 Cash stood at A$3.59m on 30 September 2026. Operations used A$425,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261030/pdf/0761bwyylj2b1s.pdf) . That outflow was 11.8% of closing cash. The comparison excludes subsequent funding and changes in spending.
 [IXC company profile →](https://asxbiotech.com.au/companies/ixc/)
+
+### Continue researching
+
+[IXC · Company overview and financials](https://asxbiotech.com.au/companies/ixc/) [Compare cash runways](https://asxbiotech.com.au/cash-runway/) [Clinical milestones across the sector](https://asxbiotech.com.au/sector/clinical-outlook/)

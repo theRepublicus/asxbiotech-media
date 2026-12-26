@@ -20,6 +20,7 @@ Volume
 
 $0.025 – $0.410
 
+[View price chart ↓](https://asxbiotech.com.au/companies/imu/#chart)
 [Cash on hand ↘ A$5.245m 30 Sep 2026](https://asxbiotech.com.au/companies/imu/#funds) [Cash runway ↘ 2.1 months At reported outflow from 30 Sep 2026](https://asxbiotech.com.au/companies/imu/#funds) [Ownership dilution ↘ 47.19% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/imu/#ownership) [Next milestone ↘ Timing unconfirmed Additional cohort three data](https://asxbiotech.com.au/companies/imu/#catalysts)
 
 [Filings](https://asxbiotech.com.au/companies/imu/#announcements) [Watch](https://asxbiotech.com.au/companies/imu/#catalysts) [Financials](https://asxbiotech.com.au/companies/imu/#financials) [Dilution](https://asxbiotech.com.au/companies/imu/#ownership) [Company](https://asxbiotech.com.au/companies/imu/#company) [Guidance history](https://asxbiotech.com.au/companies/imu/#guidance)

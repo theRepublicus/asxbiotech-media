@@ -43,3 +43,7 @@ Q3 to Q4 2027 · Target · [Sample collection for the US clinical validation stu
 
 Q3 to Q4 2027 · Target · [US clinical validation study (about 600 samples): sample collection complete, interim…](https://announcements.asx.com.au/asxpdf/20261009/pdf/0754kdq8v160wg.pdf)
 [Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=ID1)
+
+### Continue researching
+
+[ID1 · Company overview and financials](https://asxbiotech.com.au/companies/id1/) [Clinical milestones across the sector](https://asxbiotech.com.au/sector/clinical-outlook/) [Quarterly cash flow research](https://asxbiotech.com.au/sector/quarterly-cash-flows/)

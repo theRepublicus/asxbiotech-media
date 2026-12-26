@@ -34,3 +34,7 @@ Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/AN1/
 
 Cash stood at A$532,000 on 30 September 2026. Operations used A$10,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261022/pdf/075n8w6dy315f8.pdf) . Compared with [30 June 2026](https://announcements.asx.com.au/asxpdf/20260730/pdf/0726z85859khpc.pdf) , cash fell by A$32,000. That left A$22,000 less cash than operating flows alone explain. Check investing, financing and exchange movements in the cash flow statement.
 [AN1 company profile →](https://asxbiotech.com.au/companies/an1/)
+
+### Continue researching
+
+[AN1 · Company overview and financials](https://asxbiotech.com.au/companies/an1/) [Compare cash runways](https://asxbiotech.com.au/cash-runway/) [Clinical milestones across the sector](https://asxbiotech.com.au/sector/clinical-outlook/)

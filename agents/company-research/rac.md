@@ -65,3 +65,7 @@ Late 2026 or early Q1 2027 · Target · [EMILI · Sheba site initiation](https:/
 
 Q1 2027 · Target · [EMILI first patient enrolment and treatment](https://announcements.asx.com.au/asxpdf/20261217/pdf/077yjvp7wtd91y.pdf)
 [Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=RAC)
+
+### Continue researching
+
+[RAC · Company overview and financials](https://asxbiotech.com.au/companies/rac/) [Racura opens three more Australian sites for its HARNESS-1 lung cancer trial →](https://asxbiotech.com.au/news/rac-03180357/) [What South Korea changes for Racura’s CPACS trial →](https://asxbiotech.com.au/news/retail-cpacs-korea/)

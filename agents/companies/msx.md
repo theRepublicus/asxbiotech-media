@@ -24,6 +24,7 @@ $0.041 – $0.041
 
 $0.040 – $0.180
 
+[View price chart ↓](https://asxbiotech.com.au/companies/msx/#chart)
 [Cash on hand ↘ 2.630m Annual](https://asxbiotech.com.au/companies/msx/#funds) [Cash runway ↘ 11.4 months At reported outflow from Annual](https://asxbiotech.com.au/companies/msx/#funds) [Ownership dilution ↘ 14.66% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/msx/#ownership) [Next milestone ↘ By end of CY2026 · Company guidance Australian Phase 2 trial initiated in refractory Crohn's disease](https://asxbiotech.com.au/companies/msx/#catalysts)
 
 [Filings](https://asxbiotech.com.au/companies/msx/#announcements) [Catalysts](https://asxbiotech.com.au/companies/msx/#catalysts) [Financials](https://asxbiotech.com.au/companies/msx/#financials) [Dilution](https://asxbiotech.com.au/companies/msx/#ownership) [Company](https://asxbiotech.com.au/companies/msx/#company) [Guidance history](https://asxbiotech.com.au/companies/msx/#guidance)

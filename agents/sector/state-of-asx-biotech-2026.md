@@ -188,3 +188,7 @@ The number of stocks below their starting price fell between March and September
 #### Coverage and reproduction
 
 ASXBiotech’s current roster creates selection and survivorship bias. The price ranking requires exact 31 Dec 2025 and 18 Dec 2026 observations. It excludes 17 of 118 companies. Returns use supplied historical closes, without dividends, costs or participation in raises. Twelve pairs include zero recorded volume at an endpoint. Excluding them leaves 89 companies and the same −35.7% median. The quarterly panel requires all five dates. The S&P/ASX 200 price index moved from 8,714.3 to 8,788.3. The separate June share-count study excludes 12 unmatched issuers. The accompanying [CSV](https://asxbiotech.com.au/assets/reports/State-of-ASX-Biotech-2026.csv) lists the observations and sources. All 2027 milestones remain prospective. General information only.
+
+### Continue researching
+
+[Compare companies](https://asxbiotech.com.au/companies/) [Clinical milestones across the sector](https://asxbiotech.com.au/sector/clinical-outlook/) [Quarterly cash flow research](https://asxbiotech.com.au/sector/quarterly-cash-flows/)

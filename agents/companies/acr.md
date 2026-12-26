@@ -20,6 +20,7 @@ Volume
 
 $0.0090 – $0.021
 
+[View price chart ↓](https://asxbiotech.com.au/companies/acr/#chart)
 [Cash on hand ↘ 1.396m Quarterly](https://asxbiotech.com.au/companies/acr/#funds) [Ownership dilution ↘ 22.00% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/acr/#ownership) [Next milestone ↘ Timing unconfirmed Female Testosterone MDTS Phase 3 development](https://asxbiotech.com.au/companies/acr/#catalysts)
 
 [Filings](https://asxbiotech.com.au/companies/acr/#announcements) [Watch](https://asxbiotech.com.au/companies/acr/#catalysts) [Financials](https://asxbiotech.com.au/companies/acr/#financials) [Dilution](https://asxbiotech.com.au/companies/acr/#ownership) [Company](https://asxbiotech.com.au/companies/acr/#company) [Guidance history](https://asxbiotech.com.au/companies/acr/#guidance)

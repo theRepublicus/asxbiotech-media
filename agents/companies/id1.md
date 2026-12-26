@@ -20,6 +20,7 @@ Day range
 
 $0.410 – $0.410
 
+[View price chart ↓](https://asxbiotech.com.au/companies/id1/#chart)
 [Cash on hand ↘ 0.669m Annual](https://asxbiotech.com.au/companies/id1/#funds) [Cash runway ↘ 3.6 months At reported outflow from Annual](https://asxbiotech.com.au/companies/id1/#funds) [Next milestone ↘ Q3 to Q4 2027 · Company guidance Sample collection for the US clinical validation study](https://asxbiotech.com.au/companies/id1/#catalysts)
 
 [Filings](https://asxbiotech.com.au/companies/id1/#announcements) [Catalysts](https://asxbiotech.com.au/companies/id1/#catalysts) [Financials](https://asxbiotech.com.au/companies/id1/#financials) [Dilution](https://asxbiotech.com.au/companies/id1/#ownership) [Company](https://asxbiotech.com.au/companies/id1/#company) [Guidance history](https://asxbiotech.com.au/companies/id1/#guidance)

@@ -20,6 +20,7 @@ Volume
 
 $0.0070 – $0.014
 
+[View price chart ↓](https://asxbiotech.com.au/companies/anr/#chart)
 [Cash on hand ↘ 0.551m Quarterly](https://asxbiotech.com.au/companies/anr/#funds) [Ownership dilution ↘ 32.46% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/anr/#ownership) [Next milestone ↘ Timing unconfirmed Demonstration batch and stability testing](https://asxbiotech.com.au/companies/anr/#catalysts)
 
 [Filings](https://asxbiotech.com.au/companies/anr/#announcements) [Watch](https://asxbiotech.com.au/companies/anr/#catalysts) [Financials](https://asxbiotech.com.au/companies/anr/#financials) [Dilution](https://asxbiotech.com.au/companies/anr/#ownership) [Company](https://asxbiotech.com.au/companies/anr/#company) [Guidance history](https://asxbiotech.com.au/companies/anr/#guidance)

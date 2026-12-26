@@ -34,3 +34,7 @@ Between [FY24](https://asx.api.markitdigital.com/asx-research/1.0/companies/EPN/
 
 Cash stood at A$997,000 on 30 September 2026. Operations used A$500,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261030/pdf/07617993q0dvm8.pdf) . That outflow was 50.2% of closing cash. The comparison excludes subsequent funding and changes in spending.
 [EPN company profile →](https://asxbiotech.com.au/companies/epn/)
+
+### Continue researching
+
+[EPN · Company overview and financials](https://asxbiotech.com.au/companies/epn/) [Clinical milestones across the sector](https://asxbiotech.com.au/sector/clinical-outlook/) [Quarterly cash flow research](https://asxbiotech.com.au/sector/quarterly-cash-flows/)

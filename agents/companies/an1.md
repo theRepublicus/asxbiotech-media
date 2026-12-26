@@ -20,6 +20,7 @@ Volume
 
 $0.0040 – $0.010
 
+[View price chart ↓](https://asxbiotech.com.au/companies/an1/#chart)
 [Cash on hand ↘ A$0.532m 30 Sep 2026](https://asxbiotech.com.au/companies/an1/#funds) [Cash runway ↘ 159.6 months At reported outflow from 30 Sep 2026](https://asxbiotech.com.au/companies/an1/#funds) [Ownership dilution ↘ 49.64% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/an1/#ownership) [Next milestone ↘ Timing unconfirmed Earn-out under the haircare IP sale](https://asxbiotech.com.au/companies/an1/#catalysts)
 
 [Filings](https://asxbiotech.com.au/companies/an1/#announcements) [Watch](https://asxbiotech.com.au/companies/an1/#catalysts) [Financials](https://asxbiotech.com.au/companies/an1/#financials) [Dilution](https://asxbiotech.com.au/companies/an1/#ownership) [Company](https://asxbiotech.com.au/companies/an1/#company) [Guidance history](https://asxbiotech.com.au/companies/an1/#guidance)

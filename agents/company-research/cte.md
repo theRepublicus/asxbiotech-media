@@ -34,3 +34,7 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20260818/pdf/072wmkgb771r
 
 Cash stood at [A$2.24m](https://stockanalysis.com/quote/asx/CTE/financials/balance-sheet/) on 30 June 2026. Operations generated A$2.82m in the [year to that date](https://stockanalysis.com/quote/asx/CTE/financials/cash-flow-statement/) . Check customer receipts and working capital movements before treating that inflow as recurring.
 [CTE company profile →](https://asxbiotech.com.au/companies/cte/)
+
+### Continue researching
+
+[CTE · Company overview and financials](https://asxbiotech.com.au/companies/cte/) [Clinical milestones across the sector](https://asxbiotech.com.au/sector/clinical-outlook/) [Quarterly cash flow research](https://asxbiotech.com.au/sector/quarterly-cash-flows/)

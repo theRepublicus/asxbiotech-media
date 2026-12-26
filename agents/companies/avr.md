@@ -24,6 +24,7 @@ $9.25 – $9.25
 
 $6.70 – $15.47
 
+[View price chart ↓](https://asxbiotech.com.au/companies/avr/#chart)
 [Cash on hand ↘ 12.076m Annual](https://asxbiotech.com.au/companies/avr/#funds) [Cash runway ↘ 1.9 months At reported outflow from Annual](https://asxbiotech.com.au/companies/avr/#funds) [Ownership dilution ↘ 63.01% 30 Sep 2025 to 30 Sep 2026](https://asxbiotech.com.au/companies/avr/#ownership) [Next milestone ↘ 22 May 2027 · Scheduled Medtronic's standstill ends](https://asxbiotech.com.au/companies/avr/#catalysts)
 
 [Filings](https://asxbiotech.com.au/companies/avr/#announcements) [Catalysts](https://asxbiotech.com.au/companies/avr/#catalysts) [Financials](https://asxbiotech.com.au/companies/avr/#financials) [Dilution](https://asxbiotech.com.au/companies/avr/#ownership) [Company](https://asxbiotech.com.au/companies/avr/#company) [Guidance history](https://asxbiotech.com.au/companies/avr/#guidance)

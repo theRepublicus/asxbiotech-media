@@ -34,3 +34,7 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250826/pdf/06nbprm5q6mx
 
 Cash stood at [A$51.29m](https://stockanalysis.com/quote/asx/IDX/financials/balance-sheet/) on 30 June 2026. Operations generated A$95.24m in the [year to that date](https://stockanalysis.com/quote/asx/IDX/financials/cash-flow-statement/) . Check customer receipts and working capital movements before treating that inflow as recurring.
 [IDX company profile →](https://asxbiotech.com.au/companies/idx/)
+
+### Continue researching
+
+[IDX · Company overview and financials](https://asxbiotech.com.au/companies/idx/) [Compare cash runways](https://asxbiotech.com.au/cash-runway/) [Clinical milestones across the sector](https://asxbiotech.com.au/sector/clinical-outlook/)

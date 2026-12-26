@@ -24,6 +24,7 @@ $0.180 – $0.210
 
 $0.165 – $1.46
 
+[View price chart ↓](https://asxbiotech.com.au/companies/sld/#chart)
 [Cash on hand ↘ 73.605m Quarterly](https://asxbiotech.com.au/companies/sld/#funds) [Cash runway ↘ 5.2 months At reported outflow from Quarterly](https://asxbiotech.com.au/companies/sld/#funds) [Ownership dilution ↘ 0.00% 31 Dec 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/sld/#ownership) [Next milestone ↘ By 31 December 2026 · Company milestone Last day to draw the third US$25m Perceptive loan tranche (subject to conditions)](https://asxbiotech.com.au/companies/sld/#catalysts)
 
 [Filings](https://asxbiotech.com.au/companies/sld/#announcements) [Catalysts](https://asxbiotech.com.au/companies/sld/#catalysts) [Financials](https://asxbiotech.com.au/companies/sld/#financials) [Dilution](https://asxbiotech.com.au/companies/sld/#ownership) [Company](https://asxbiotech.com.au/companies/sld/#company) [Guidance history](https://asxbiotech.com.au/companies/sld/#guidance)

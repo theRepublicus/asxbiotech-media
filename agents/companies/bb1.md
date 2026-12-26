@@ -24,6 +24,7 @@ $0.505 – $0.525
 
 $0.470 – $1.07
 
+[View price chart ↓](https://asxbiotech.com.au/companies/bb1/#chart)
 [Cash on hand ↘ A$16.211m 30 Sep 2026](https://asxbiotech.com.au/companies/bb1/#funds) [Cash runway ↘ 27.0 months At reported outflow from 30 Sep 2026](https://asxbiotech.com.au/companies/bb1/#funds) [Ownership dilution ↘ 18.66% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/bb1/#ownership) [Next milestone ↘ Q1 CY2027 · Company guidance Dx 1 510(k) submission to the FDA](https://asxbiotech.com.au/companies/bb1/#catalysts)
 
 [Filings](https://asxbiotech.com.au/companies/bb1/#announcements) [Catalysts](https://asxbiotech.com.au/companies/bb1/#catalysts) [Financials](https://asxbiotech.com.au/companies/bb1/#financials) [Dilution](https://asxbiotech.com.au/companies/bb1/#ownership) [Company](https://asxbiotech.com.au/companies/bb1/#company) [Guidance history](https://asxbiotech.com.au/companies/bb1/#guidance)

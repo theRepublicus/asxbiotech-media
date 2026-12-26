@@ -45,3 +45,7 @@ Approved 2 Oct 2023 · [FDA · Technegas](https://announcements.asx.com.au/asxpd
 
 Rejected 28 Jun 2021 · [FDA · Technegas](https://announcements.asx.com.au/asxpdf/20210628/pdf/44xqs3zph9gtrq.pdf#page=1)
 [Decision history and price moves](https://asxbiotech.com.au/clinical-calendar/?issuer=CYC#decisions)
+
+### Continue researching
+
+[CYC · Company overview and financials](https://asxbiotech.com.au/companies/cyc/) [Clinical milestones across the sector](https://asxbiotech.com.au/sector/clinical-outlook/) [Quarterly cash flow research](https://asxbiotech.com.au/sector/quarterly-cash-flows/)

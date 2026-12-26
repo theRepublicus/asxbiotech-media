@@ -24,6 +24,7 @@ $0.0090 – $0.010
 
 $0.0080 – $0.150
 
+[View price chart ↓](https://asxbiotech.com.au/companies/bot/#chart)
 [Cash on hand ↘ A$24.358m 30 Sep 2026](https://asxbiotech.com.au/companies/bot/#funds) [Cash runway ↘ 7.9 months At reported outflow from 30 Sep 2026](https://asxbiotech.com.au/companies/bot/#funds) [Ownership dilution ↘ 28.28% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/bot/#ownership) [Next milestone ↘ 12 Jan 2027 · Company milestone Onset and duration of sweat reduction paper published online in SKIN The Journal of Cutaneous Medicine](https://asxbiotech.com.au/companies/bot/#catalysts)
 
 [Research note →](https://asxbiotech.com.au/company-research/bot/#evidence) [Filings](https://asxbiotech.com.au/companies/bot/#announcements) [Catalysts](https://asxbiotech.com.au/companies/bot/#catalysts) [Financials](https://asxbiotech.com.au/companies/bot/#financials) [Dilution](https://asxbiotech.com.au/companies/bot/#ownership) [Company](https://asxbiotech.com.au/companies/bot/#company) [Guidance history](https://asxbiotech.com.au/companies/bot/#guidance)

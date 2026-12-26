@@ -34,3 +34,7 @@ Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/TRP/
 
 Cash stood at A$4.74m on 30 September 2026. Operations used A$19,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261029/pdf/075yy2qj2djy0f.pdf) . That outflow was 0.4% of closing cash. The comparison excludes subsequent funding and changes in spending.
 Historical cash figures. Check more recent filings before assessing current liquidity. [TRP company profile →](https://asxbiotech.com.au/companies/trp/)
+
+### Continue researching
+
+[TRP · Company overview and financials](https://asxbiotech.com.au/companies/trp/) [Clinical milestones across the sector](https://asxbiotech.com.au/sector/clinical-outlook/) [Quarterly cash flow research](https://asxbiotech.com.au/sector/quarterly-cash-flows/)

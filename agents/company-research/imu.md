@@ -34,3 +34,7 @@ Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/IMU/
 
 Cash stood at A$5.25m on 30 September 2026. Operations used A$7.50m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760wfx539bc2r.pdf) . Compared with [30 June 2026](https://announcements.asx.com.au/asxpdf/20260731/pdf/07289d85zs6jcs.pdf) , cash rose by A$2.74m. That left A$10.23m more cash than operating flows alone explain. Check investing, financing and exchange movements in the cash flow statement.
 [IMU company profile →](https://asxbiotech.com.au/companies/imu/)
+
+### Continue researching
+
+[IMU · Company overview and financials](https://asxbiotech.com.au/companies/imu/) [Clinical milestones across the sector](https://asxbiotech.com.au/sector/clinical-outlook/) [Quarterly cash flow research](https://asxbiotech.com.au/sector/quarterly-cash-flows/)

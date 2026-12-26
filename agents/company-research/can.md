@@ -36,3 +36,7 @@ Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/CAN/
 
 Cash stood at A$49,000 on 30 September 2026. Operations used A$733,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261030/pdf/076134l78vg6tt.pdf) . That outflow was 1495.9% of closing cash. The comparison excludes subsequent funding and changes in spending.
 [CAN company profile →](https://asxbiotech.com.au/companies/can/) [Cann signs conditional note deal for up to $250,000 with optional second tranche →](https://asxbiotech.com.au/news/can-03181070/)
+
+### Continue researching
+
+[CAN · Company overview and financials](https://asxbiotech.com.au/companies/can/) [Compare cash runways](https://asxbiotech.com.au/cash-runway/) [Cann signs conditional note deal for up to $250,000 with optional second tranche →](https://asxbiotech.com.au/news/can-03181070/)

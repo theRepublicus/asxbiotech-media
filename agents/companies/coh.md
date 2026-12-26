@@ -24,6 +24,7 @@ $163.37 – $164.82
 
 $88.74 – $278.35
 
+[View price chart ↓](https://asxbiotech.com.au/companies/coh/#chart)
 [Cash on hand ↘ 187.700m Annual](https://asxbiotech.com.au/companies/coh/#funds) [Ownership dilution ↘ 0.00% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/coh/#ownership) [Next milestone ↘ 16 February 2027 · Company target HY27 result](https://asxbiotech.com.au/companies/coh/#catalysts)
 
 [Filings](https://asxbiotech.com.au/companies/coh/#announcements) [Catalysts](https://asxbiotech.com.au/companies/coh/#catalysts) [Financials](https://asxbiotech.com.au/companies/coh/#financials) [Dilution](https://asxbiotech.com.au/companies/coh/#ownership) [Company](https://asxbiotech.com.au/companies/coh/#company) [Guidance history](https://asxbiotech.com.au/companies/coh/#guidance)

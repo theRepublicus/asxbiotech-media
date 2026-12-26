@@ -24,6 +24,7 @@ $4.92 – $4.92
 
 $2.73 – $4.92
 
+[View price chart ↓](https://asxbiotech.com.au/companies/afp/#chart)
 [Cash on hand ↘ 10.240m Annual](https://asxbiotech.com.au/companies/afp/#funds) [Cash runway ↘ 12.9 months At reported outflow from Annual](https://asxbiotech.com.au/companies/afp/#funds) [Ownership dilution ↘ 0.01% 30 Sep 2025 to 30 Sep 2026](https://asxbiotech.com.au/companies/afp/#ownership) [Next milestone ↘ First quarter of calendar 2027 · Company guidance Antibiotic eye drop IND submission to the US FDA](https://asxbiotech.com.au/companies/afp/#catalysts)
 
 [Filings](https://asxbiotech.com.au/companies/afp/#announcements) [Catalysts](https://asxbiotech.com.au/companies/afp/#catalysts) [Financials](https://asxbiotech.com.au/companies/afp/#financials) [Dilution](https://asxbiotech.com.au/companies/afp/#ownership) [Company](https://asxbiotech.com.au/companies/afp/#company) [Guidance history](https://asxbiotech.com.au/companies/afp/#guidance)

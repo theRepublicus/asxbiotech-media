@@ -45,3 +45,7 @@ Mid Feb to end Mar 2027 · Target · [Texas Biomed 12 animal time-of-treatment s
 
 Q4 CY26 to Q2 CY27 · Target · [Prospective human clinical, safety and virological data from the Uganda MEURI framework](https://announcements.asx.com.au/asxpdf/20261117/pdf/076pbftw1zccq1.pdf)
 [Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=ILA)
+
+### Continue researching
+
+[ILA · Company overview and financials](https://asxbiotech.com.au/companies/ila/) [Clinical milestones across the sector](https://asxbiotech.com.au/sector/clinical-outlook/) [Quarterly cash flow research](https://asxbiotech.com.au/sector/quarterly-cash-flows/)

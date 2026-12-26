@@ -20,6 +20,7 @@ Volume
 
 $0.030 – $0.055
 
+[View price chart ↓](https://asxbiotech.com.au/companies/idt/#chart)
 [Cash on hand ↘ 2.515m Annual](https://asxbiotech.com.au/companies/idt/#funds) [Ownership dilution ↘ 0.53% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/idt/#ownership) [Next milestone ↘ Timing unconfirmed FY27 revenue and EBITDA versus guidance](https://asxbiotech.com.au/companies/idt/#catalysts)
 
 [Filings](https://asxbiotech.com.au/companies/idt/#announcements) [Watch](https://asxbiotech.com.au/companies/idt/#catalysts) [Financials](https://asxbiotech.com.au/companies/idt/#financials) [Dilution](https://asxbiotech.com.au/companies/idt/#ownership) [Company](https://asxbiotech.com.au/companies/idt/#company) [Guidance history](https://asxbiotech.com.au/companies/idt/#guidance)

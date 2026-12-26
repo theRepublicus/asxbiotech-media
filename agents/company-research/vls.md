@@ -34,3 +34,7 @@ Between [FY24](https://asx.api.markitdigital.com/asx-research/1.0/companies/VLS/
 
 Cash stood at [A$35.56m](https://stockanalysis.com/quote/asx/VLS/financials/balance-sheet/) on 31 December 2025. Operations generated A$16.43m in the [year to that date](https://stockanalysis.com/quote/asx/VLS/financials/cash-flow-statement/) . Check customer receipts and working capital movements before treating that inflow as recurring.
 [VLS company profile →](https://asxbiotech.com.au/companies/vls/)
+
+### Continue researching
+
+[VLS · Company overview and financials](https://asxbiotech.com.au/companies/vls/) [Clinical milestones across the sector](https://asxbiotech.com.au/sector/clinical-outlook/) [Quarterly cash flow research](https://asxbiotech.com.au/sector/quarterly-cash-flows/)

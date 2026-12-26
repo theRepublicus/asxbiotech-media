@@ -48,3 +48,7 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250828/pdf/06ng56klr9zf
 
 Cash stood at A$20.64m on 30 June 2026. Operations generated A$7.73m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20260723/pdf/071z7fnh1b6f8t.pdf) . Check customer receipts and working capital movements before treating that inflow as recurring.
 [ALC company profile →](https://asxbiotech.com.au/companies/alc/)
+
+### Continue researching
+
+[ALC · Company overview and financials](https://asxbiotech.com.au/companies/alc/) [Clinical milestones across the sector](https://asxbiotech.com.au/sector/clinical-outlook/) [Quarterly cash flow research](https://asxbiotech.com.au/sector/quarterly-cash-flows/)

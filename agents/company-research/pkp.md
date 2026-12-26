@@ -34,3 +34,7 @@ Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/PKP/
 
 Cash stood at A$813,000 on 30 September 2026. Operations used A$317,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261030/pdf/0762hlj6hgst6l.pdf) . That outflow was 39.0% of closing cash. The comparison excludes subsequent funding and changes in spending.
 [PKP company profile →](https://asxbiotech.com.au/companies/pkp/)
+
+### Continue researching
+
+[PKP · Company overview and financials](https://asxbiotech.com.au/companies/pkp/) [Compare cash runways](https://asxbiotech.com.au/cash-runway/) [Clinical milestones across the sector](https://asxbiotech.com.au/sector/clinical-outlook/)

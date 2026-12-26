@@ -34,3 +34,7 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250826/pdf/06nb3mcrxhw4
 
 Cash stood at [A$24.73m](https://stockanalysis.com/quote/asx/ACL/financials/balance-sheet/) on 30 June 2026. Operations generated A$163.31m in the [year to that date](https://stockanalysis.com/quote/asx/ACL/financials/cash-flow-statement/) . Check customer receipts and working capital movements before treating that inflow as recurring.
 [ACL company profile →](https://asxbiotech.com.au/companies/acl/)
+
+### Continue researching
+
+[ACL · Company overview and financials](https://asxbiotech.com.au/companies/acl/) [Clinical milestones across the sector](https://asxbiotech.com.au/sector/clinical-outlook/) [Quarterly cash flow research](https://asxbiotech.com.au/sector/quarterly-cash-flows/)

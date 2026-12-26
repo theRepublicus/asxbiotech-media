@@ -24,6 +24,7 @@ $0.275 – $0.275
 
 $0.140 – $0.295
 
+[View price chart ↓](https://asxbiotech.com.au/companies/peb/#chart)
 [Cash on hand ↘ 7.776m Annual](https://asxbiotech.com.au/companies/peb/#funds) [Cash runway ↘ 2.9 months At reported outflow from Annual](https://asxbiotech.com.au/companies/peb/#funds) [Ownership dilution ↘ 17.69% 30 Sep 2025 to 30 Sep 2026](https://asxbiotech.com.au/companies/peb/#ownership) [Next milestone ↘ May 2027 · Company guidance LOBSTER validation study database lock](https://asxbiotech.com.au/companies/peb/#catalysts)
 
 [Filings](https://asxbiotech.com.au/companies/peb/#announcements) [Catalysts](https://asxbiotech.com.au/companies/peb/#catalysts) [Financials](https://asxbiotech.com.au/companies/peb/#financials) [Dilution](https://asxbiotech.com.au/companies/peb/#ownership) [Company](https://asxbiotech.com.au/companies/peb/#company) [Guidance history](https://asxbiotech.com.au/companies/peb/#guidance)

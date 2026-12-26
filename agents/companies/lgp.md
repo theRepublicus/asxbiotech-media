@@ -20,6 +20,7 @@ Volume
 
 $0.056 – $0.140
 
+[View price chart ↓](https://asxbiotech.com.au/companies/lgp/#chart)
 [Cash on hand ↘ 22.310m Quarterly](https://asxbiotech.com.au/companies/lgp/#funds) [Ownership dilution ↘ 63.24% 30 Sep 2025 to 30 Sep 2026](https://asxbiotech.com.au/companies/lgp/#ownership) [Next milestone ↘ Timing unconfirmed Operations update against the second-half FY27 target](https://asxbiotech.com.au/companies/lgp/#catalysts)
 
 [Filings](https://asxbiotech.com.au/companies/lgp/#announcements) [Watch](https://asxbiotech.com.au/companies/lgp/#catalysts) [Financials](https://asxbiotech.com.au/companies/lgp/#financials) [Dilution](https://asxbiotech.com.au/companies/lgp/#ownership) [Company](https://asxbiotech.com.au/companies/lgp/#company) [Guidance history](https://asxbiotech.com.au/companies/lgp/#guidance)

@@ -24,6 +24,7 @@ $46.66 – $47.00
 
 $25.05 – $49.13
 
+[View price chart ↓](https://asxbiotech.com.au/companies/ann/#chart)
 [Cash on hand ↘ 249.500m Annual](https://asxbiotech.com.au/companies/ann/#funds) [Ownership dilution ↘ 4.17% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/ann/#ownership) [Next milestone ↘ 22 Feb 2027 · Company milestone Half-year result to Dec 2026 against FY27 EPS guidance of US158c to 170c](https://asxbiotech.com.au/companies/ann/#catalysts)
 
 [Filings](https://asxbiotech.com.au/companies/ann/#announcements) [Catalysts](https://asxbiotech.com.au/companies/ann/#catalysts) [Financials](https://asxbiotech.com.au/companies/ann/#financials) [Dilution](https://asxbiotech.com.au/companies/ann/#ownership) [Company](https://asxbiotech.com.au/companies/ann/#company) [Guidance history](https://asxbiotech.com.au/companies/ann/#guidance)

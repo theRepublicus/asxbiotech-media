@@ -34,3 +34,7 @@ Between [FY24](https://asx.api.markitdigital.com/asx-research/1.0/companies/AVE/
 
 Cash stood at A$5.28m on 30 September 2026. Operations used A$1.77m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261028/pdf/075wly19dj8wyq.pdf) . That outflow was 33.6% of closing cash. The comparison excludes subsequent funding and changes in spending.
 [AVE company profile →](https://asxbiotech.com.au/companies/ave/)
+
+### Continue researching
+
+[AVE · Company overview and financials](https://asxbiotech.com.au/companies/ave/) [Upcoming clinical milestones](https://asxbiotech.com.au/clinical-calendar/) [Clinical milestones across the sector](https://asxbiotech.com.au/sector/clinical-outlook/)

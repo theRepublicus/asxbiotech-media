@@ -34,3 +34,7 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250829/pdf/06nlcnjkv7xy
 
 Cash stood at A$758,000 on 30 September 2026. Operations used A$538,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760pvh8ckx0n7.pdf) . Compared with [30 June 2026](https://announcements.asx.com.au/asxpdf/20260731/pdf/07283w2b988hxr.pdf) , cash fell by A$592,000. That left A$54,000 less cash than operating flows alone explain. Check investing, financing and exchange movements in the cash flow statement.
 [NC6 company profile →](https://asxbiotech.com.au/companies/nc6/)
+
+### Continue researching
+
+[NC6 · Company overview and financials](https://asxbiotech.com.au/companies/nc6/) [Clinical milestones across the sector](https://asxbiotech.com.au/sector/clinical-outlook/) [Quarterly cash flow research](https://asxbiotech.com.au/sector/quarterly-cash-flows/)

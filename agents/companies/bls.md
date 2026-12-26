@@ -24,6 +24,7 @@ $0.825 – $0.855
 
 $0.360 – $1.29
 
+[View price chart ↓](https://asxbiotech.com.au/companies/bls/#chart)
 [Cash on hand ↘ 12.710m Quarterly](https://asxbiotech.com.au/companies/bls/#funds) [Ownership dilution ↘ 5.87% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/bls/#ownership) [Next milestone ↘ Timing unconfirmed Scottish plant licensing: UK Home Office inspection began 16 Nov 2026](https://asxbiotech.com.au/companies/bls/#catalysts)
 
 [Filings](https://asxbiotech.com.au/companies/bls/#announcements) [Watch](https://asxbiotech.com.au/companies/bls/#catalysts) [Financials](https://asxbiotech.com.au/companies/bls/#financials) [Dilution](https://asxbiotech.com.au/companies/bls/#ownership) [Company](https://asxbiotech.com.au/companies/bls/#company) [Guidance history](https://asxbiotech.com.au/companies/bls/#guidance)

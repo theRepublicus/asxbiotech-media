@@ -20,6 +20,7 @@ Volume
 
 $0.0020 – $0.010
 
+[View price chart ↓](https://asxbiotech.com.au/companies/per/#chart)
 [Cash on hand ↘ 4.875m Quarterly](https://asxbiotech.com.au/companies/per/#funds) [Cash runway ↘ 25.6 months At reported outflow from Quarterly](https://asxbiotech.com.au/companies/per/#funds) [Ownership dilution ↘ 28.57% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/per/#ownership) [Next milestone ↘ Q1 2027 · Company target Stanford Phase 1 recruitment start](https://asxbiotech.com.au/companies/per/#catalysts)
 
 [Filings](https://asxbiotech.com.au/companies/per/#announcements) [Catalysts](https://asxbiotech.com.au/companies/per/#catalysts) [Financials](https://asxbiotech.com.au/companies/per/#financials) [Dilution](https://asxbiotech.com.au/companies/per/#ownership) [Company](https://asxbiotech.com.au/companies/per/#company) [Guidance history](https://asxbiotech.com.au/companies/per/#guidance)

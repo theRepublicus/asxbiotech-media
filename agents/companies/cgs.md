@@ -24,6 +24,7 @@ $3.84 – $3.99
 
 $2.01 – $4.01
 
+[View price chart ↓](https://asxbiotech.com.au/companies/cgs/#chart)
 [Cash on hand ↘ 34.781m Annual](https://asxbiotech.com.au/companies/cgs/#funds) [Ownership dilution ↘ 0.58% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/cgs/#ownership) [Next milestone ↘ Year end 30 Jun 2027 · Company milestone FY27 year end: US$56.8m of FY27 revenue contracted and EBITDA margin held near FY26](https://asxbiotech.com.au/companies/cgs/#catalysts)
 
 [Filings](https://asxbiotech.com.au/companies/cgs/#announcements) [Catalysts](https://asxbiotech.com.au/companies/cgs/#catalysts) [Financials](https://asxbiotech.com.au/companies/cgs/#financials) [Dilution](https://asxbiotech.com.au/companies/cgs/#ownership) [Company](https://asxbiotech.com.au/companies/cgs/#company) [Guidance history](https://asxbiotech.com.au/companies/cgs/#guidance)

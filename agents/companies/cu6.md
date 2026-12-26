@@ -24,6 +24,7 @@ $2.08 – $2.17
 
 $1.34 – $4.26
 
+[View price chart ↓](https://asxbiotech.com.au/companies/cu6/#chart)
 [Cash on hand ↘ 152.898m Quarterly](https://asxbiotech.com.au/companies/cu6/#funds) [Cash runway ↘ 19.8 months At reported outflow from Quarterly](https://asxbiotech.com.au/companies/cu6/#funds) [Ownership dilution ↘ 13.81% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/cu6/#ownership) [Next milestone ↘ Coming weeks from 25 Nov 2026 · Scheduled Last CLARIFY participants complete follow-up](https://asxbiotech.com.au/companies/cu6/#catalysts)
 
 [Filings](https://asxbiotech.com.au/companies/cu6/#announcements) [Catalysts](https://asxbiotech.com.au/companies/cu6/#catalysts) [Financials](https://asxbiotech.com.au/companies/cu6/#financials) [Dilution](https://asxbiotech.com.au/companies/cu6/#ownership) [Company](https://asxbiotech.com.au/companies/cu6/#company) [Guidance history](https://asxbiotech.com.au/companies/cu6/#guidance)

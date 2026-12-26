@@ -20,6 +20,7 @@ Volume
 
 $0.099 – $0.345
 
+[View price chart ↓](https://asxbiotech.com.au/companies/nxn/#chart)
 [Cash on hand ↘ 4.490m Annual](https://asxbiotech.com.au/companies/nxn/#funds) [Cash runway ↘ 16.1 months At reported outflow from Annual](https://asxbiotech.com.au/companies/nxn/#funds) [Ownership dilution ↘ 0.00% 31 Dec 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/nxn/#ownership) [Next milestone ↘ Early 2027 · Company target StrepSure US FDA submission](https://asxbiotech.com.au/companies/nxn/#catalysts)
 
 [Filings](https://asxbiotech.com.au/companies/nxn/#announcements) [Catalysts](https://asxbiotech.com.au/companies/nxn/#catalysts) [Financials](https://asxbiotech.com.au/companies/nxn/#financials) [Dilution](https://asxbiotech.com.au/companies/nxn/#ownership) [Company](https://asxbiotech.com.au/companies/nxn/#company) [Guidance history](https://asxbiotech.com.au/companies/nxn/#guidance)

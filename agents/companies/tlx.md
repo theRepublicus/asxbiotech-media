@@ -24,6 +24,7 @@ $13.13 – $13.46
 
 $8.26 – $18.22
 
+[View price chart ↓](https://asxbiotech.com.au/companies/tlx/#chart)
 [Cash on hand ↘ 141.866m Annual](https://asxbiotech.com.au/companies/tlx/#funds) [Cash runway ↘ 98.4 months At reported outflow from Annual](https://asxbiotech.com.au/companies/tlx/#funds) [Ownership dilution ↘ 0.41% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/tlx/#ownership) [Next milestone ↘ January 2027 · Company guidance ITM closing conditional on ITM-11 NDA resubmission or satisfactory progress toward it](https://asxbiotech.com.au/companies/tlx/#catalysts)
 
 [Research note →](https://asxbiotech.com.au/company-research/tlx/#evidence) [Filings](https://asxbiotech.com.au/companies/tlx/#announcements) [Catalysts](https://asxbiotech.com.au/companies/tlx/#catalysts) [Financials](https://asxbiotech.com.au/companies/tlx/#financials) [Dilution](https://asxbiotech.com.au/companies/tlx/#ownership) [Company](https://asxbiotech.com.au/companies/tlx/#company) [Guidance history](https://asxbiotech.com.au/companies/tlx/#guidance)

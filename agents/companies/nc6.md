@@ -24,6 +24,7 @@ $0.048 – $0.048
 
 $0.045 – $0.083
 
+[View price chart ↓](https://asxbiotech.com.au/companies/nc6/#chart)
 [Cash on hand ↘ A$0.758m 30 Sep 2026](https://asxbiotech.com.au/companies/nc6/#funds) [Cash runway ↘ 4.2 months At reported outflow from 30 Sep 2026](https://asxbiotech.com.au/companies/nc6/#funds) [Ownership dilution ↘ 25.40% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/nc6/#ownership) [Next milestone ↘ By about Dec 2026 · Company milestone Final Stage 1 pilot equipment deliveries](https://asxbiotech.com.au/companies/nc6/#catalysts)
 
 [Filings](https://asxbiotech.com.au/companies/nc6/#announcements) [Catalysts](https://asxbiotech.com.au/companies/nc6/#catalysts) [Financials](https://asxbiotech.com.au/companies/nc6/#financials) [Dilution](https://asxbiotech.com.au/companies/nc6/#ownership) [Company](https://asxbiotech.com.au/companies/nc6/#company) [Guidance history](https://asxbiotech.com.au/companies/nc6/#guidance)

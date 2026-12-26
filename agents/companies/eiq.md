@@ -24,6 +24,7 @@ $0.430 – $0.455
 
 $0.240 – $1.88
 
+[View price chart ↓](https://asxbiotech.com.au/companies/eiq/#chart)
 [Cash on hand ↘ A$107.784m 30 Sep 2026](https://asxbiotech.com.au/companies/eiq/#funds) [Cash runway ↘ 55.0 months At reported outflow from 30 Sep 2026](https://asxbiotech.com.au/companies/eiq/#funds) [Ownership dilution ↘ 2.37% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/eiq/#ownership) [Next milestone ↘ 2027 · Company guidance US health outcomes study commences](https://asxbiotech.com.au/companies/eiq/#catalysts)
 
 [Filings](https://asxbiotech.com.au/companies/eiq/#announcements) [Catalysts](https://asxbiotech.com.au/companies/eiq/#catalysts) [Financials](https://asxbiotech.com.au/companies/eiq/#financials) [Dilution](https://asxbiotech.com.au/companies/eiq/#ownership) [Company](https://asxbiotech.com.au/companies/eiq/#company) [Guidance history](https://asxbiotech.com.au/companies/eiq/#guidance)

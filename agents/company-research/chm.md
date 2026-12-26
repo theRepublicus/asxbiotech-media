@@ -34,3 +34,7 @@ Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/CHM/
 
 Cash stood at A$1.35m on 30 September 2026. Operations used A$1.68m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261029/pdf/075zjdwmbptf4p.pdf) . Compared with [30 June 2026](https://announcements.asx.com.au/asxpdf/20260731/pdf/072974n6yvtcf1.pdf) , cash rose by A$547,000. That left A$2.23m more cash than operating flows alone explain. Check investing, financing and exchange movements in the cash flow statement.
 [CHM company profile →](https://asxbiotech.com.au/companies/chm/)
+
+### Continue researching
+
+[CHM · Company overview and financials](https://asxbiotech.com.au/companies/chm/) [Clinical milestones across the sector](https://asxbiotech.com.au/sector/clinical-outlook/) [Quarterly cash flow research](https://asxbiotech.com.au/sector/quarterly-cash-flows/)

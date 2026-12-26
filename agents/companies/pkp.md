@@ -20,6 +20,7 @@ Volume
 
 $0.010 – $0.021
 
+[View price chart ↓](https://asxbiotech.com.au/companies/pkp/#chart)
 [Cash on hand ↘ A$0.813m 30 Sep 2026](https://asxbiotech.com.au/companies/pkp/#funds) [Cash runway ↘ 7.7 months At reported outflow from 30 Sep 2026](https://asxbiotech.com.au/companies/pkp/#funds) [Ownership dilution ↘ 38.09% 31 Mar 2025 to 31 Mar 2026](https://asxbiotech.com.au/companies/pkp/#ownership) [Next milestone ↘ Timing unconfirmed Beverage production and operating cash flow](https://asxbiotech.com.au/companies/pkp/#catalysts)
 
 [Filings](https://asxbiotech.com.au/companies/pkp/#announcements) [Watch](https://asxbiotech.com.au/companies/pkp/#catalysts) [Financials](https://asxbiotech.com.au/companies/pkp/#financials) [Dilution](https://asxbiotech.com.au/companies/pkp/#ownership) [Company](https://asxbiotech.com.au/companies/pkp/#company) [Guidance history](https://asxbiotech.com.au/companies/pkp/#guidance)

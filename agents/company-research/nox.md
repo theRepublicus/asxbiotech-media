@@ -41,3 +41,7 @@ Calendar snapshot on 26 Dec 2026. Targets may change. Decisions use ASX announce
 
 Q2 CY2027 · Target · [Initial efficacy signals from the SOF-SKN extension study in cutaneous lupus](https://announcements.asx.com.au/asxpdf/20261209/pdf/077mz257h7dpx9.pdf)
 [Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=NOX)
+
+### Continue researching
+
+[NOX · Company overview and financials](https://asxbiotech.com.au/companies/nox/) [Clinical milestones across the sector](https://asxbiotech.com.au/sector/clinical-outlook/) [Quarterly cash flow research](https://asxbiotech.com.au/sector/quarterly-cash-flows/)

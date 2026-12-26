@@ -45,3 +45,7 @@ Early Q2 CY2027 · Target · [Randomised phase completes: last participants fini
 
 Late Q2 CY2027 · Target · [HEALEY Regimen I topline: ALSFRS-R and survival at week 36 versus placebo](https://announcements.asx.com.au/asxpdf/20261028/pdf/075wkwkcr6tdlb.pdf)
 [Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=NUZ)
+
+### Continue researching
+
+[NUZ · Company overview and financials](https://asxbiotech.com.au/companies/nuz/) [Neurizon issues 76,566,218 options with a 12 cent exercise price →](https://asxbiotech.com.au/news/nuz-03181790/) [Clinical milestones across the sector](https://asxbiotech.com.au/sector/clinical-outlook/)

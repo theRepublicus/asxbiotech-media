@@ -34,3 +34,7 @@ Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/IDT/
 
 Cash stood at [A$2.52m](https://stockanalysis.com/quote/asx/IDT/financials/balance-sheet/) on 30 June 2026. Operations generated A$1.07m in the [year to that date](https://stockanalysis.com/quote/asx/IDT/financials/cash-flow-statement/) . Check customer receipts and working capital movements before treating that inflow as recurring.
 [IDT company profile →](https://asxbiotech.com.au/companies/idt/)
+
+### Continue researching
+
+[IDT · Company overview and financials](https://asxbiotech.com.au/companies/idt/) [Clinical milestones across the sector](https://asxbiotech.com.au/sector/clinical-outlook/) [Quarterly cash flow research](https://asxbiotech.com.au/sector/quarterly-cash-flows/)

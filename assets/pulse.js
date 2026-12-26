@@ -38,6 +38,49 @@ function signals(rows,bars,n,cut,today){
  const divergence=change!==null&&move!==null&&Math.abs(change)>=20&&Math.abs(move)>=2&&change*move<0;
  return {quality,change,move,divergence,detail:rated.length+' classified · '+sources+' sources · Latest label '+(rated[0]?.[2]||'—')};
 }
+function dashboard(groups,a,z){
+ const root=$('board');root.replaceChildren();
+ if($('source').value==='Aussie Stock Forums'){
+  el('p','Selected archive threads only. Rankings are disabled because coverage varies by ticker.',root);return
+ }
+ const active=groups.filter(g=>g.rows.length);
+ for(const g of active)g.metric=signals(g.rows,data.prices[g.t].filter(r=>r[0]>=a&&r[0]<=z),n,date(Math.floor(n/2)-1),z);
+ const signed=v=>(v>0?'+':'')+v;
+ const momentum=g=>signed(g.metric.change)+' pp';
+ const options=[
+ ['Most discussed',active,g=>g.rows.length+(g.rows.length===1?' post':' posts'),'No sampled posts. Try a longer period.'],
+ ['Unusual volume',active.filter(g=>n<=180&&g.prior>=1&&g.rows.length>=3&&g.rows.length>=2*g.prior).sort((a,b)=>b.delta-a.delta),g=>g.prior+' → '+g.rows.length+' posts',n>180?'A previous year is unavailable. Select 180 days or less.':'No company has three or more posts and twice its previous nonzero count.'],
+ ['Improving',active.filter(g=>g.metric.change>0).sort((a,b)=>b.metric.change-a.metric.change),momentum,'No qualifying increase. Each half needs at least two classified posts.'],
+ ['Deteriorating',active.filter(g=>g.metric.change<0).sort((a,b)=>a.metric.change-b.metric.change),momentum,'No qualifying decrease. Each half needs at least two classified posts.'],
+ ['Divergence',active.filter(g=>g.metric.divergence).sort((a,b)=>Math.abs(b.metric.change)-Math.abs(a.metric.change)),g=>momentum(g)+' · price '+signed(+g.metric.move.toFixed(1))+'%','No qualifying divergence. See the signal thresholds below.']
+ ];
+ const nav=el('div','',root),list=el('div','',root);
+ nav.className='rankNav';list.setAttribute('aria-live','polite');
+ function show(i){
+  rank=i;list.replaceChildren();
+  Array.from(nav.children).forEach((b,j)=>b.setAttribute('aria-pressed',String(j===i)));
+  const [,items,value,empty]=options[i];
+  if(!items.length)el('p',empty,list);
+  for(const g of items.slice(0,5)){
+   const b=el('button','',list);b.className='rankRow';
+   el('b',g.t,b);el('span',data.names[g.t],b);el('strong',value(g)+' ›',b);
+   b.onclick=()=>{$('lookup').value=g.t;render();const target=Array.from($('results').querySelectorAll('details')).find(d=>d.querySelector('b').textContent===g.t);target.open=true;target.querySelector('summary').focus();target.scrollIntoView({block:'center'})};
+  }
+ }
+ options.forEach(([name],i)=>el('button',name,nav).onclick=()=>show(i));show(rank);
+ const notes=data.notes.filter(([t,ids])=>ids.every(id=>active.find(g=>g.t===t)?.rows.some(r=>r[0]===id)));
+ if(notes.length){
+  const section=el('details','',root);el('summary','AI research notes · '+notes.length+' companies',section);
+  for(const [t,ids,body] of notes){
+   const p=el('p','',section);el('b',t+'  ',p);p.append(body+' ');
+   for(const id of ids){
+    const r=active.find(g=>g.t===t).rows.find(r=>r[0]===id);
+    const link=el('a',r[5]+' · '+r[2]+' ↗',p);link.href=r[4];link.target='_blank';link.rel='noreferrer';
+   }
+  }
+ }
+}
+let rank=0;
 function render(){
  const all=[...data.tags.map(r=>[...r,'HotCopper']),...data.posts].filter(r=>data.names[r[1]]&&(!$('source').value?r[5]!=='Aussie Stock Forums':r[5]===$('source').value)).sort((a,b)=>b[2].localeCompare(a[2]));
  const sources=Object.entries(data.sources);
@@ -49,8 +92,7 @@ function render(){
  $('delay').textContent=(!data.checked||Date.now()-Date.parse(data.checked)>3*3600000||!data.scan||Date.now()-Date.parse(data.scan)>10800000?'Source check overdue. ':'')+(sources.some(([,list])=>list.length<Object.keys(data.names).length)?'Some checks failed. Retaining prior posts. ':'')+(!latest||latest<date(1)?'Recent coverage is incomplete. Newer posts may be missing.':'');
  $('brief').textContent=cur.length?cur.length+' sampled posts across '+new Set(cur.map(r=>r[1])).size+' companies · '+a+' to '+z:'No sampled posts in this window. Try a longer period.';
  $('totals').replaceChildren();counts(cur).forEach((v,i)=>el('strong',v+' '+names[i],$('totals')));
- const rising=groups.filter(g=>g.rows.length>=2&&g.delta>0).sort((a,b)=>b.delta-a.delta).slice(0,3);
- $('trend').textContent=n<=180&&rising.length&&old.length?'Largest increases in sampled posts · '+rising.map(g=>g.t+' '+g.prior+' → '+g.rows.length).join('   ·   '):'Too few comparable observations to rank increases.';
+ dashboard(groups,a,z);
  const q=$('lookup').value.trim().toUpperCase(),out=$('results');out.replaceChildren();
  const matches=groups.filter(g=>(!$('only').checked||g.rows.length)&&(g.t+' '+data.names[g.t]).toUpperCase().includes(q));
  for(const {t,rows,prior} of matches.slice(0,limit)){

@@ -61,3 +61,7 @@ Approved 25 Aug 2026 · [European Commission · Daybu](https://announcements.asx
 
 Approved 15 Dec 2025 · [US FDA · Daybue Stix](https://announcements.asx.com.au/asxpdf/20251215/pdf/06tbdgbfyrmk4b.pdf#page=1)
 [Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=NEU) · [Decision history and price moves](https://asxbiotech.com.au/clinical-calendar/?issuer=NEU#decisions)
+
+### Continue researching
+
+[NEU · Company overview and financials](https://asxbiotech.com.au/companies/neu/) [Clinical milestones across the sector](https://asxbiotech.com.au/sector/clinical-outlook/) [Quarterly cash flow research](https://asxbiotech.com.au/sector/quarterly-cash-flows/)

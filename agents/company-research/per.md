@@ -41,3 +41,7 @@ Calendar snapshot on 26 Dec 2026. Targets may change. Decisions use ASX announce
 
 Q1 2027 · Target · [Stanford Phase 1 recruitment start](https://announcements.asx.com.au/asxpdf/20261217/pdf/077y7fqc26l486.pdf)
 [Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=PER)
+
+### Continue researching
+
+[PER · Company overview and financials](https://asxbiotech.com.au/companies/per/) [Upcoming clinical milestones](https://asxbiotech.com.au/clinical-calendar/) [Clinical milestones across the sector](https://asxbiotech.com.au/sector/clinical-outlook/)

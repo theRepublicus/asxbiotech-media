@@ -34,3 +34,7 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250828/pdf/06ng8dfldklh
 
 Cash stood at [A$12.62m](https://stockanalysis.com/quote/asx/TRJ/financials/balance-sheet/) on 30 June 2026. Operations generated A$242,000 in the [year to that date](https://stockanalysis.com/quote/asx/TRJ/financials/cash-flow-statement/) . Check customer receipts and working capital movements before treating that inflow as recurring.
 [TRJ company profile →](https://asxbiotech.com.au/companies/trj/)
+
+### Continue researching
+
+[TRJ · Company overview and financials](https://asxbiotech.com.au/companies/trj/) [Clinical milestones across the sector](https://asxbiotech.com.au/sector/clinical-outlook/) [Quarterly cash flow research](https://asxbiotech.com.au/sector/quarterly-cash-flows/)

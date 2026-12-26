@@ -49,3 +49,7 @@ Approved 18 Oct 2023 · [FDA · Maxigesic IV](https://announcements.asx.com.au/a
 
 Rejected 1 Jul 2022 · [FDA · Maxigesic IV](https://announcements.asx.com.au/asxpdf/20220701/pdf/45bg3lg95yv803.pdf#page=1)
 [Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=AFP) · [Decision history and price moves](https://asxbiotech.com.au/clinical-calendar/?issuer=AFP#decisions)
+
+### Continue researching
+
+[AFP · Company overview and financials](https://asxbiotech.com.au/companies/afp/) [Clinical milestones across the sector](https://asxbiotech.com.au/sector/clinical-outlook/) [Quarterly cash flow research](https://asxbiotech.com.au/sector/quarterly-cash-flows/)

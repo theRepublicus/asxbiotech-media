@@ -24,6 +24,7 @@ $0.010 – $0.011
 
 $0.0050 – $0.072
 
+[View price chart ↓](https://asxbiotech.com.au/companies/acw/#chart)
 [Cash on hand ↘ 15.870m Quarterly](https://asxbiotech.com.au/companies/acw/#funds) [Cash runway ↘ 7.7 months At reported outflow from Quarterly](https://asxbiotech.com.au/companies/acw/#funds) [Ownership dilution ↘ 14.53% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/acw/#ownership) [Next milestone ↘ Q1 CY2027 · Company guidance Open-label extension data at about 100 participants with 24 weeks of treatment](https://asxbiotech.com.au/companies/acw/#catalysts)
 
 [Filings](https://asxbiotech.com.au/companies/acw/#announcements) [Catalysts](https://asxbiotech.com.au/companies/acw/#catalysts) [Financials](https://asxbiotech.com.au/companies/acw/#financials) [Dilution](https://asxbiotech.com.au/companies/acw/#ownership) [Company](https://asxbiotech.com.au/companies/acw/#company) [Guidance history](https://asxbiotech.com.au/companies/acw/#guidance)

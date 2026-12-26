@@ -34,3 +34,7 @@ Between [FY24](https://announcements.asx.com.au/asxpdf/20250228/pdf/06g45zt4qm84
 
 Cash stood at A$2.13m on 30 September 2026. Operations used A$791,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261030/pdf/07612d4r6rnfxm.pdf) . That outflow was 37.1% of closing cash. The comparison excludes subsequent funding and changes in spending.
 [HMD company profile →](https://asxbiotech.com.au/companies/hmd/)
+
+### Continue researching
+
+[HMD · Company overview and financials](https://asxbiotech.com.au/companies/hmd/) [Clinical milestones across the sector](https://asxbiotech.com.au/sector/clinical-outlook/) [Quarterly cash flow research](https://asxbiotech.com.au/sector/quarterly-cash-flows/)

@@ -20,6 +20,7 @@ Volume
 
 $0.300 – $0.600
 
+[View price chart ↓](https://asxbiotech.com.au/companies/cmb/#chart)
 [Cash on hand ↘ A$1.194m 30 Sep 2026](https://asxbiotech.com.au/companies/cmb/#funds) [Cash runway ↘ 4.9 months At reported outflow from 30 Sep 2026](https://asxbiotech.com.au/companies/cmb/#funds) [Ownership dilution ↘ 33.11% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/cmb/#ownership) [Next milestone ↘ Q1 2027 · Company target CAMOMILE-2 first patient entry](https://asxbiotech.com.au/companies/cmb/#catalysts)
 
 [Filings](https://asxbiotech.com.au/companies/cmb/#announcements) [Catalysts](https://asxbiotech.com.au/companies/cmb/#catalysts) [Financials](https://asxbiotech.com.au/companies/cmb/#financials) [Dilution](https://asxbiotech.com.au/companies/cmb/#ownership) [Company](https://asxbiotech.com.au/companies/cmb/#company) [Guidance history](https://asxbiotech.com.au/companies/cmb/#guidance)

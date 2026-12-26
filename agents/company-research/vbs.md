@@ -34,3 +34,7 @@ Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/VBS/
 
 Cash stood at A$410,000 on 30 September 2026. Operations used A$309,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261029/pdf/075zh5nkf724m8.pdf) . That outflow was 75.4% of closing cash. The comparison excludes subsequent funding and changes in spending.
 [VBS company profile →](https://asxbiotech.com.au/companies/vbs/)
+
+### Continue researching
+
+[VBS · Company overview and financials](https://asxbiotech.com.au/companies/vbs/) [Upcoming clinical milestones](https://asxbiotech.com.au/clinical-calendar/) [Clinical milestones across the sector](https://asxbiotech.com.au/sector/clinical-outlook/)

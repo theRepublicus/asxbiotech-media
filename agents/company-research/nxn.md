@@ -41,3 +41,7 @@ Calendar snapshot on 26 Dec 2026. Targets may change. Decisions use ASX announce
 
 Early 2027 · Target · [StrepSure US FDA submission](https://announcements.asx.com.au/asxpdf/20261028/pdf/075w529ymrcst6.pdf)
 [Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=NXN)
+
+### Continue researching
+
+[NXN · Company overview and financials](https://asxbiotech.com.au/companies/nxn/) [Clinical milestones across the sector](https://asxbiotech.com.au/sector/clinical-outlook/) [Quarterly cash flow research](https://asxbiotech.com.au/sector/quarterly-cash-flows/)

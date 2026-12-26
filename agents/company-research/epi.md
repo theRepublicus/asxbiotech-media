@@ -45,3 +45,7 @@ By end 2027 · Target · [Next-generation system FDA clearance target](https://a
 
 Cleared 30 Oct 2026 · [US FDA · Minder System](https://announcements.asx.com.au/asxpdf/20261030/pdf/07616hn0ctcnz0.pdf#page=1)
 [Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=EPI) · [Decision history and price moves](https://asxbiotech.com.au/clinical-calendar/?issuer=EPI#decisions)
+
+### Continue researching
+
+[EPI · Company overview and financials](https://asxbiotech.com.au/companies/epi/) [Clinical milestones across the sector](https://asxbiotech.com.au/sector/clinical-outlook/) [Quarterly cash flow research](https://asxbiotech.com.au/sector/quarterly-cash-flows/)

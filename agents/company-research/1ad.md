@@ -34,3 +34,7 @@ Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/1AD/
 
 Cash stood at A$648,000 on 30 September 2026. Operations used A$584,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261026/pdf/075s1rbzvcfvjh.pdf) . Compared with [30 June 2026](https://announcements.asx.com.au/asxpdf/20260729/pdf/072582c21my9gx.pdf) , cash fell by A$636,000. That left A$52,000 less cash than operating flows alone explain. Check investing, financing and exchange movements in the cash flow statement.
 [1AD company profile →](https://asxbiotech.com.au/companies/1ad/)
+
+### Continue researching
+
+[1AD · Company overview and financials](https://asxbiotech.com.au/companies/1ad/) [Clinical milestones across the sector](https://asxbiotech.com.au/sector/clinical-outlook/) [Quarterly cash flow research](https://asxbiotech.com.au/sector/quarterly-cash-flows/)

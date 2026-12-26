@@ -41,3 +41,7 @@ Calendar snapshot on 26 Dec 2026. Targets may change. Decisions use ASX announce
 
 2H 2027 · Target · [PYC-002 US IND submission](https://announcements.asx.com.au/asxpdf/20261029/pdf/075y6h4mgwcjfm.pdf)
 [Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=PYC)
+
+### Continue researching
+
+[PYC · Company overview and financials](https://asxbiotech.com.au/companies/pyc/) [Clinical milestones across the sector](https://asxbiotech.com.au/sector/clinical-outlook/) [Quarterly cash flow research](https://asxbiotech.com.au/sector/quarterly-cash-flows/)

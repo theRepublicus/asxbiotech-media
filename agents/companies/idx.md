@@ -24,6 +24,7 @@ $1.86 – $1.90
 
 $1.61 – $2.71
 
+[View price chart ↓](https://asxbiotech.com.au/companies/idx/#chart)
 [Cash on hand ↘ 51.286m Annual](https://asxbiotech.com.au/companies/idx/#funds) [Ownership dilution ↘ 0.07% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/idx/#ownership) [Next milestone ↘ February 2027 company timetable · Company milestone 1H FY27 result, with cost initiatives quantified](https://asxbiotech.com.au/companies/idx/#catalysts)
 
 [Filings](https://asxbiotech.com.au/companies/idx/#announcements) [Catalysts](https://asxbiotech.com.au/companies/idx/#catalysts) [Financials](https://asxbiotech.com.au/companies/idx/#financials) [Dilution](https://asxbiotech.com.au/companies/idx/#ownership) [Company](https://asxbiotech.com.au/companies/idx/#company) [Guidance history](https://asxbiotech.com.au/companies/idx/#guidance)

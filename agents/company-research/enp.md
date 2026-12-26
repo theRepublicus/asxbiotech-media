@@ -34,3 +34,7 @@ Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/ENP/
 
 Cash stood at A$3.63m on 30 September 2026. Operations used A$1.82m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261028/pdf/075w5pd3kvncpr.pdf) . That outflow was 50.2% of closing cash. The comparison excludes subsequent funding and changes in spending.
 Historical cash figures. Check more recent filings before assessing current liquidity. [ENP company profile →](https://asxbiotech.com.au/companies/enp/)
+
+### Continue researching
+
+[ENP · Company overview and financials](https://asxbiotech.com.au/companies/enp/) [Upcoming clinical milestones](https://asxbiotech.com.au/clinical-calendar/) [Clinical milestones across the sector](https://asxbiotech.com.au/sector/clinical-outlook/)

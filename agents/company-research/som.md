@@ -34,3 +34,7 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250828/pdf/06ngx5sm27b6
 
 Cash stood at [A$17.18m](https://stockanalysis.com/quote/asx/SOM/financials/balance-sheet/) on 30 June 2026. Operations generated A$8.28m in the [year to that date](https://stockanalysis.com/quote/asx/SOM/financials/cash-flow-statement/) . Check customer receipts and working capital movements before treating that inflow as recurring.
 [SOM company profile →](https://asxbiotech.com.au/companies/som/)
+
+### Continue researching
+
+[SOM · Company overview and financials](https://asxbiotech.com.au/companies/som/) [Clinical milestones across the sector](https://asxbiotech.com.au/sector/clinical-outlook/) [Quarterly cash flow research](https://asxbiotech.com.au/sector/quarterly-cash-flows/)

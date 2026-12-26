@@ -24,6 +24,7 @@ $2.18 – $2.28
 
 $1.70 – $6.49
 
+[View price chart ↓](https://asxbiotech.com.au/companies/aya/#chart)
 [Cash on hand ↘ 37.169m Quarterly](https://asxbiotech.com.au/companies/aya/#funds) [Cash runway ↘ 16.3 months At reported outflow from Quarterly](https://asxbiotech.com.au/companies/aya/#funds) [Ownership dilution ↘ 30.44% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/aya/#ownership) [Next milestone ↘ Early 2027 · Company milestone Receipt of A$4.8m FY26 R&D rebate](https://asxbiotech.com.au/companies/aya/#catalysts)
 
 [Filings](https://asxbiotech.com.au/companies/aya/#announcements) [Catalysts](https://asxbiotech.com.au/companies/aya/#catalysts) [Financials](https://asxbiotech.com.au/companies/aya/#financials) [Dilution](https://asxbiotech.com.au/companies/aya/#ownership) [Company](https://asxbiotech.com.au/companies/aya/#company) [Guidance history](https://asxbiotech.com.au/companies/aya/#guidance)

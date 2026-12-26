@@ -34,3 +34,7 @@ Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/CYV/
 
 Cash stood at A$27.46m on 30 September 2026. Operations used A$2.36m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261029/pdf/075ygzh61hdwvx.pdf) . Compared with [30 June 2026](https://announcements.asx.com.au/asxpdf/20260727/pdf/0722qcvf9c0bcj.pdf) , cash fell by A$2.56m. That left A$194,000 less cash than operating flows alone explain. Check investing, financing and exchange movements in the cash flow statement.
 [CYV company profile →](https://asxbiotech.com.au/companies/cyv/)
+
+### Continue researching
+
+[CYV · Company overview and financials](https://asxbiotech.com.au/companies/cyv/) [Clinical milestones across the sector](https://asxbiotech.com.au/sector/clinical-outlook/) [Quarterly cash flow research](https://asxbiotech.com.au/sector/quarterly-cash-flows/)

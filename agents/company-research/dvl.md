@@ -34,3 +34,7 @@ Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/DVL/
 
 Cash stood at A$1.12m on 30 September 2026. Operations used A$996,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261023/pdf/075pbx5k4j8btl.pdf) . That outflow was 88.7% of closing cash. The comparison excludes subsequent funding and changes in spending.
 [DVL company profile →](https://asxbiotech.com.au/companies/dvl/)
+
+### Continue researching
+
+[DVL · Company overview and financials](https://asxbiotech.com.au/companies/dvl/) [Clinical milestones across the sector](https://asxbiotech.com.au/sector/clinical-outlook/) [Quarterly cash flow research](https://asxbiotech.com.au/sector/quarterly-cash-flows/)

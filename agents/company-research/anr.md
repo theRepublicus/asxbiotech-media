@@ -34,3 +34,7 @@ Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/ANR/
 
 Cash stood at A$551,000 on 30 September 2026. Operations generated A$80,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261013/pdf/07582jfp0yndtg.pdf) . Check customer receipts and working capital movements before treating that inflow as recurring.
 Historical cash figures. Check more recent filings before assessing current liquidity. [ANR company profile →](https://asxbiotech.com.au/companies/anr/)
+
+### Continue researching
+
+[ANR · Company overview and financials](https://asxbiotech.com.au/companies/anr/) [Clinical milestones across the sector](https://asxbiotech.com.au/sector/clinical-outlook/) [Quarterly cash flow research](https://asxbiotech.com.au/sector/quarterly-cash-flows/)

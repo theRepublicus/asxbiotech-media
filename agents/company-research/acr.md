@@ -34,3 +34,7 @@ Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/ACR/
 
 Cash stood at A$1.40m on 30 September 2026. Operations generated A$226,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261019/pdf/075gy469kxc6s0.pdf) . Check customer receipts and working capital movements before treating that inflow as recurring.
 Historical cash figures. Check more recent filings before assessing current liquidity. [ACR company profile →](https://asxbiotech.com.au/companies/acr/)
+
+### Continue researching
+
+[ACR · Company overview and financials](https://asxbiotech.com.au/companies/acr/) [Clinical milestones across the sector](https://asxbiotech.com.au/sector/clinical-outlook/) [Quarterly cash flow research](https://asxbiotech.com.au/sector/quarterly-cash-flows/)

@@ -43,3 +43,7 @@ Calendar snapshot on 26 Dec 2026. Targets may change. Decisions use ASX announce
 
 H1 2027 · Target · [MESSAGE preliminary results](https://announcements.asx.com.au/asxpdf/20261030/pdf/0761jc4fjg32wz.pdf)
 [Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=SNT)
+
+### Continue researching
+
+[SNT · Company overview and financials](https://asxbiotech.com.au/companies/snt/) [comparison of six clinical milestones](https://asxbiotech.com.au/sector/clinical-guidance-changes-2026/) [Clinical milestones across the sector](https://asxbiotech.com.au/sector/clinical-outlook/)

@@ -34,3 +34,7 @@ Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/ECS/
 
 Cash stood at A$1.77m on 30 September 2026. Operations generated A$243,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261019/pdf/075grwrh7clwgt.pdf) . Check customer receipts and working capital movements before treating that inflow as recurring.
 [ECS company profile →](https://asxbiotech.com.au/companies/ecs/)
+
+### Continue researching
+
+[ECS · Company overview and financials](https://asxbiotech.com.au/companies/ecs/) [Clinical milestones across the sector](https://asxbiotech.com.au/sector/clinical-outlook/) [Quarterly cash flow research](https://asxbiotech.com.au/sector/quarterly-cash-flows/)

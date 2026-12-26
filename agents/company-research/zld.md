@@ -34,3 +34,7 @@ Between [FY24](https://announcements.asx.com.au/asxpdf/20240828/pdf/06759508n0lb
 
 Cash stood at A$47,000 on 30 September 2026. Operations used A$56,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261030/pdf/0761d3zznhklz5.pdf) . Compared with [30 June 2026](https://announcements.asx.com.au/asxpdf/20260730/pdf/07270cn9hxft85.pdf) , cash fell by A$15,000. That left A$41,000 more cash than operating flows alone explain. Check investing, financing and exchange movements in the cash flow statement.
 [ZLD company profile →](https://asxbiotech.com.au/companies/zld/)
+
+### Continue researching
+
+[ZLD · Company overview and financials](https://asxbiotech.com.au/companies/zld/) [Clinical milestones across the sector](https://asxbiotech.com.au/sector/clinical-outlook/) [Quarterly cash flow research](https://asxbiotech.com.au/sector/quarterly-cash-flows/)

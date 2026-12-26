@@ -24,6 +24,7 @@ $0.070 – $0.071
 
 $0.035 – $0.099
 
+[View price chart ↓](https://asxbiotech.com.au/companies/rht/#chart)
 [Cash on hand ↘ 4.849m Quarterly](https://asxbiotech.com.au/companies/rht/#funds) [Ownership dilution ↘ 3.61% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/rht/#ownership) [Next milestone ↘ Early calendar 2027 · Company milestone The A$13.8m global pharma trial run by Resonance Clinical completes (A$7.5m of FY26 revenue)](https://asxbiotech.com.au/companies/rht/#catalysts)
 
 [Filings](https://asxbiotech.com.au/companies/rht/#announcements) [Catalysts](https://asxbiotech.com.au/companies/rht/#catalysts) [Financials](https://asxbiotech.com.au/companies/rht/#financials) [Dilution](https://asxbiotech.com.au/companies/rht/#ownership) [Company](https://asxbiotech.com.au/companies/rht/#company) [Guidance history](https://asxbiotech.com.au/companies/rht/#guidance)

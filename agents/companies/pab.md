@@ -20,6 +20,7 @@ Volume
 
 $0.018 – $0.052
 
+[View price chart ↓](https://asxbiotech.com.au/companies/pab/#chart)
 [Cash on hand ↘ A$2.233m 30 Sep 2026](https://asxbiotech.com.au/companies/pab/#funds) [Cash runway ↘ 5.4 months At reported outflow from 30 Sep 2026](https://asxbiotech.com.au/companies/pab/#funds) [Ownership dilution ↘ 48.89% 31 Dec 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/pab/#ownership) [Next milestone ↘ Q1 2027 · Company target RLS-2202 Phase 1a topline results](https://asxbiotech.com.au/companies/pab/#catalysts)
 
 [Filings](https://asxbiotech.com.au/companies/pab/#announcements) [Catalysts](https://asxbiotech.com.au/companies/pab/#catalysts) [Financials](https://asxbiotech.com.au/companies/pab/#financials) [Dilution](https://asxbiotech.com.au/companies/pab/#ownership) [Company](https://asxbiotech.com.au/companies/pab/#company) [Guidance history](https://asxbiotech.com.au/companies/pab/#guidance)

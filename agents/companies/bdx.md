@@ -20,6 +20,7 @@ Volume
 
 $0.047 – $0.155
 
+[View price chart ↓](https://asxbiotech.com.au/companies/bdx/#chart)
 [Cash on hand ↘ A$0.580m 30 Sep 2026](https://asxbiotech.com.au/companies/bdx/#funds) [Cash runway ↘ 0.9 months At reported outflow from 30 Sep 2026](https://asxbiotech.com.au/companies/bdx/#funds) [Ownership dilution ↘ 0.74% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/bdx/#ownership) [Next milestone ↘ Timing unconfirmed Confirmation of launch and accreditation](https://asxbiotech.com.au/companies/bdx/#catalysts)
 
 [Filings](https://asxbiotech.com.au/companies/bdx/#announcements) [Watch](https://asxbiotech.com.au/companies/bdx/#catalysts) [Financials](https://asxbiotech.com.au/companies/bdx/#financials) [Dilution](https://asxbiotech.com.au/companies/bdx/#ownership) [Company](https://asxbiotech.com.au/companies/bdx/#company) [Guidance history](https://asxbiotech.com.au/companies/bdx/#guidance)

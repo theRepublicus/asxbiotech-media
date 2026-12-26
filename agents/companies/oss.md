@@ -20,6 +20,7 @@ Volume
 
 $0.0080 – $0.030
 
+[View price chart ↓](https://asxbiotech.com.au/companies/oss/#chart)
 [Cash on hand ↘ A$0.072m 30 Sep 2026](https://asxbiotech.com.au/companies/oss/#funds) [Cash runway ↘ 1.2 months At reported outflow from 30 Sep 2026](https://asxbiotech.com.au/companies/oss/#funds) [Ownership dilution ↘ 55.34% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/oss/#ownership) [Next milestone ↘ Timing unconfirmed Harvest volumes and trading activity](https://asxbiotech.com.au/companies/oss/#catalysts)
 
 [Filings](https://asxbiotech.com.au/companies/oss/#announcements) [Watch](https://asxbiotech.com.au/companies/oss/#catalysts) [Financials](https://asxbiotech.com.au/companies/oss/#financials) [Dilution](https://asxbiotech.com.au/companies/oss/#ownership) [Company](https://asxbiotech.com.au/companies/oss/#company) [Guidance history](https://asxbiotech.com.au/companies/oss/#guidance)

@@ -109,3 +109,34 @@ header .mobile-menu{display:none}
  header .top .mobile-menu nav a{display:flex;align-items:center;min-height:44px;padding:0 14px;font-size:16px;justify-content:start;text-align:left;border-radius:6px}
  header .top .mobile-menu nav a:last-child{border-top:1px solid var(--line)}
 }
+
+.next-reads{margin-top:28px;border-top:2px solid var(--ink);padding:8px 0}
+.next-reads a,.chart-shortcut{display:flex;align-items:center;min-height:44px;color:var(--read-blue);font:600 16px/1.4 var(--font);padding:7px 0}
+.next-reads a{border-bottom:1px solid var(--read-rule);justify-content:space-between;gap:12px}
+.next-reads a::after{content:"→"}
+#chart .plot svg{touch-action:pan-y;cursor:crosshair}
+#chart .point.selected{stroke:var(--ink);stroke-width:3px;opacity:1;r:7px}
+#chart .close-readout{display:block;font:600 15px/1.5 system-ui;font-variant-numeric:tabular-nums;color:var(--ink);padding-top:8px}
+@media screen and (max-width:1060px){
+ header:has(.mobile-menu){position:sticky!important;top:0;transition:transform .18s ease}
+ header.nav-away:not(:focus-within):not(:has(details[open])){transform:translateY(-105%)}
+ html{scroll-padding-top:58px}
+ :where(article,section,h2,details)[id]{scroll-margin-top:12px}
+}
+@media(prefers-reduced-motion:reduce){header:has(.mobile-menu){transition:none}}
+@media(max-width:680px){
+ main .reading.story .same-day,main .reading.story .story-tags:has(a[href^="companies/"])>:not(a[href^="companies/"]){display:none}
+ main .reading.story .story-tags{margin:6px 0;gap:5px}
+ main .reading.story .byline{font-size:14px;gap:4px 10px;margin:6px 0;padding-bottom:8px;flex-wrap:wrap}
+ main .reading.story .story-key{margin:12px 0}
+ main .reading.story>h1{font-size:clamp(25px,6.8vw,32px);margin:6px 0 10px;text-wrap:pretty}
+ main .profile .profile-head{gap:8px;margin-block:6px}
+ main .profile .profile-head h1{font-size:25px;line-height:1.14}
+ main .profile .quote-strip{margin:8px 0 0;padding-block:10px}
+ main .profile .quick{grid-template-columns:repeat(2,minmax(0,1fr));margin:6px 0 14px}
+ main .profile .quick a{padding:9px;font-size:13px;overflow-wrap:anywhere}
+ main .profile .quick b{font-size:16px}
+ main #chart .period,main #price-chart .pxc button{min-height:44px;min-width:44px}
+ main #chart .block-head,main #price-chart .pxc-controls{flex-wrap:wrap}
+ main #chart .axis{font-size:13px}
+}

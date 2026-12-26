@@ -99,3 +99,7 @@ These three selected sessions include all news and market movements. The compari
 dividends, tax and costs. The proposed prices are indicative terms, not traded prices.
 
 [Compare other healthcare transactions and their status →](https://asxbiotech.com.au/ma-tracker/)
+
+### Continue researching
+
+[Compare companies](https://asxbiotech.com.au/companies/) [Clinical milestones across the sector](https://asxbiotech.com.au/sector/clinical-outlook/) [Quarterly cash flow research](https://asxbiotech.com.au/sector/quarterly-cash-flows/)

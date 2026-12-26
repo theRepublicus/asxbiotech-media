@@ -65,3 +65,7 @@ Use the [cash runway](https://asxbiotech.com.au/cash-runway/) inputs from Append
 Use Stock Analysis quarterly shares outstanding at 30 June 2025 and 30 June 2026 from the [share inflation tracker](https://asxbiotech.com.au/share-inflation/) . For each issuer, divide closing shares by opening shares and subtract one. For ownership loss, subtract the inverse ratio from one. Take each median separately. Corporate actions, acquisitions and employee incentives can affect share counts. We did not isolate equity issued for cash or adjust for company stage.
 
 Suggested citation · [ASXBiotech, December 2026 biotech report](https://asxbiotech.com.au/sector/biotech-monthly-2026-12/) , 23 December 2026, figures 1–2.
+
+### Continue researching
+
+[Compare companies](https://asxbiotech.com.au/companies/) [Compare cash runways](https://asxbiotech.com.au/cash-runway/) [Clinical milestones across the sector](https://asxbiotech.com.au/sector/clinical-outlook/)

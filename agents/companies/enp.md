@@ -20,6 +20,7 @@ Volume
 
 $0.023 – $0.043
 
+[View price chart ↓](https://asxbiotech.com.au/companies/enp/#chart)
 [Cash on hand ↘ 3.626m Quarterly](https://asxbiotech.com.au/companies/enp/#funds) [Cash runway ↘ 6.0 months At reported outflow from Quarterly](https://asxbiotech.com.au/companies/enp/#funds) [Ownership dilution ↘ 11.82% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/enp/#ownership) [Next milestone ↘ Timing unconfirmed Progression of the proposed UCSF Phase 2 study](https://asxbiotech.com.au/companies/enp/#catalysts)
 
 [Filings](https://asxbiotech.com.au/companies/enp/#announcements) [Watch](https://asxbiotech.com.au/companies/enp/#catalysts) [Financials](https://asxbiotech.com.au/companies/enp/#financials) [Dilution](https://asxbiotech.com.au/companies/enp/#ownership) [Company](https://asxbiotech.com.au/companies/enp/#company) [Guidance history](https://asxbiotech.com.au/companies/enp/#guidance)

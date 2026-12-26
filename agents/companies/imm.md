@@ -24,6 +24,7 @@ $0.019 – $0.020
 
 $0.019 – $0.470
 
+[View price chart ↓](https://asxbiotech.com.au/companies/imm/#chart)
 [Cash on hand ↘ 48.409m Quarterly](https://asxbiotech.com.au/companies/imm/#funds) [Cash runway ↘ 7.6 months At reported outflow from Quarterly](https://asxbiotech.com.au/companies/imm/#funds) [Ownership dilution ↘ 0.90% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/imm/#ownership) [Next milestone ↘ H2 CY2027 · Company guidance Possible IMP761 Phase II start (for example in rheumatoid arthritis)](https://asxbiotech.com.au/companies/imm/#catalysts)
 
 [Filings](https://asxbiotech.com.au/companies/imm/#announcements) [Catalysts](https://asxbiotech.com.au/companies/imm/#catalysts) [Financials](https://asxbiotech.com.au/companies/imm/#financials) [Dilution](https://asxbiotech.com.au/companies/imm/#ownership) [Company](https://asxbiotech.com.au/companies/imm/#company) [Guidance history](https://asxbiotech.com.au/companies/imm/#guidance)

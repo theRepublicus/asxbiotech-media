@@ -24,6 +24,7 @@ $6.19 – $6.21
 
 $2.04 – $6.21
 
+[View price chart ↓](https://asxbiotech.com.au/companies/myx/#chart)
 [Cash on hand ↘ 80.003m Annual](https://asxbiotech.com.au/companies/myx/#funds) [Ownership dilution ↘ 0.00% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/myx/#ownership) [Next milestone ↘ 1 February 2027 · Company target ACCC approval and completion of sale of International segment](https://asxbiotech.com.au/companies/myx/#catalysts)
 
 [Filings](https://asxbiotech.com.au/companies/myx/#announcements) [Catalysts](https://asxbiotech.com.au/companies/myx/#catalysts) [Financials](https://asxbiotech.com.au/companies/myx/#financials) [Dilution](https://asxbiotech.com.au/companies/myx/#ownership) [Company](https://asxbiotech.com.au/companies/myx/#company) [Guidance history](https://asxbiotech.com.au/companies/myx/#guidance)

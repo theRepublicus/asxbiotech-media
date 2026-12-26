@@ -41,3 +41,7 @@ Calendar snapshot on 26 Dec 2026. Targets may change. Decisions use ASX announce
 
 By end Q1 2027 · Target · [ALA-101 first dose level completed and second started](https://announcements.asx.com.au/asxpdf/20261023/pdf/075nyk65qdk1dd.pdf)
 [Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=ALA)
+
+### Continue researching
+
+[ALA · Company overview and financials](https://asxbiotech.com.au/companies/ala/) [Arovella reports pancreatic tumour shrinkage in mice after one dose of armoured ALA-105 →](https://asxbiotech.com.au/news/ala-03181010/) [Clinical milestones across the sector](https://asxbiotech.com.au/sector/clinical-outlook/)

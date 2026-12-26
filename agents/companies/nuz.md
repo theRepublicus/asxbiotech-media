@@ -24,6 +24,7 @@ $0.053 – $0.055
 
 $0.052 – $0.105
 
+[View price chart ↓](https://asxbiotech.com.au/companies/nuz/#chart)
 [Cash on hand ↘ 11.429m Quarterly](https://asxbiotech.com.au/companies/nuz/#funds) [Cash runway ↘ 4.3 months At reported outflow from Quarterly](https://asxbiotech.com.au/companies/nuz/#funds) [Ownership dilution ↘ 35.53% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/nuz/#ownership) [Next milestone ↘ Q3 FY2027 · Company guidance NIH-funded expanded access programme starts enrolling](https://asxbiotech.com.au/companies/nuz/#catalysts)
 
 [Filings](https://asxbiotech.com.au/companies/nuz/#announcements) [Catalysts](https://asxbiotech.com.au/companies/nuz/#catalysts) [Financials](https://asxbiotech.com.au/companies/nuz/#financials) [Dilution](https://asxbiotech.com.au/companies/nuz/#ownership) [Company](https://asxbiotech.com.au/companies/nuz/#company) [Guidance history](https://asxbiotech.com.au/companies/nuz/#guidance)

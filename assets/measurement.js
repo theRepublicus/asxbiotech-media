@@ -16,6 +16,7 @@
   if (['companies','company-research'].includes(parts[0]) && /^[a-z0-9]{3,5}$/.test(parts[1])) context.ticker = parts[1].toUpperCase();
   let active = false;
   function tag(){ window.dataLayer.push(arguments); }
+  const visitKey='asxb:last-visit';
   function enable(){
     if (active || navigator.globalPrivacyControl === true) return;
     active = true;
@@ -32,8 +33,24 @@
     script.async = true;
     script.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-WJW44PPW';
     document.head.append(script);
+    try {
+      const last=Number(localStorage.getItem(visitKey));
+      if(last && Date.now()-last>1800000)event('return_visit','after_30m');
+      localStorage.setItem(visitKey,String(Date.now()));
+    } catch {}
+    const end=document.querySelector('article.story .next-reads');
+    if(end && 'IntersectionObserver' in window){
+      const observer=new IntersectionObserver(entries=>{
+        if(entries.some(e=>e.isIntersecting)&&active){
+          event('article_complete','reached_end');
+          observer.disconnect();
+        }
+      });
+      observer.observe(end);
+    }
   }
   function disable(){
+    try{localStorage.removeItem(visitKey)}catch{}
     if (active) {
       tag('consent','update',{analytics_storage:'denied'});
       window['ga-disable-'+id] = true;
@@ -67,6 +84,9 @@
     if (active) tag('event',name,{...context,action,send_to:id});
   }
   document.addEventListener('click',e=>{
+    if(e.target.closest('.next-reads a'))event('research_click','article_end');
+    if(e.target.closest('.profile .quick a,.chart-shortcut'))event('profile_metric','open');
+    if(e.target.closest('.mobile-menu summary'))event('mobile_nav',e.target.closest('details').open?'close':'open');
     const a=e.target.closest('a[href]');
     if (a && a.origin==='https://therepublicus.github.io' && a.pathname.startsWith('/asxbiotech/community/')) {
       event('community_click',a.closest('footer')?'footer':'content');

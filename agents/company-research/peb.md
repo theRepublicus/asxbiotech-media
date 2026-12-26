@@ -41,3 +41,7 @@ Calendar snapshot on 26 Dec 2026. Targets may change. Decisions use ASX announce
 
 May 2027 · Target · [LOBSTER validation study database lock](https://announcements.asx.com.au/asxpdf/20261124/pdf/076yvz31w46sn9.pdf)
 [Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=PEB)
+
+### Continue researching
+
+[PEB · Company overview and financials](https://asxbiotech.com.au/companies/peb/) [Clinical milestones across the sector](https://asxbiotech.com.au/sector/clinical-outlook/) [Quarterly cash flow research](https://asxbiotech.com.au/sector/quarterly-cash-flows/)

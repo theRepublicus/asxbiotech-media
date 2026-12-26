@@ -34,3 +34,7 @@ Between [FY24](https://announcements.asx.com.au/asxpdf/20250313/pdf/06gkh8k27vs5
 
 Cash stood at [US$12.08m](https://stockanalysis.com/quote/asx/AVR/financials/balance-sheet/) on 31 December 2025. Operations used US$77.80m in the [year to that date](https://stockanalysis.com/quote/asx/AVR/financials/cash-flow-statement/) . That outflow was 644.3% of closing cash. The comparison excludes subsequent funding and changes in spending.
 [AVR company profile →](https://asxbiotech.com.au/companies/avr/)
+
+### Continue researching
+
+[AVR · Company overview and financials](https://asxbiotech.com.au/companies/avr/) [Clinical milestones across the sector](https://asxbiotech.com.au/sector/clinical-outlook/) [Quarterly cash flow research](https://asxbiotech.com.au/sector/quarterly-cash-flows/)

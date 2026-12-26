@@ -34,3 +34,7 @@ Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/AGN/
 
 Cash stood at A$5.39m on 30 September 2026. Operations used A$970,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760m6ch08w9c1.pdf) . That outflow was 18.0% of closing cash. The comparison excludes subsequent funding and changes in spending.
 [AGN company profile →](https://asxbiotech.com.au/companies/agn/)
+
+### Continue researching
+
+[AGN · Company overview and financials](https://asxbiotech.com.au/companies/agn/) [Clinical milestones across the sector](https://asxbiotech.com.au/sector/clinical-outlook/) [Quarterly cash flow research](https://asxbiotech.com.au/sector/quarterly-cash-flows/)

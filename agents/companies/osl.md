@@ -20,6 +20,7 @@ Volume
 
 $0.370 – $1.64
 
+[View price chart ↓](https://asxbiotech.com.au/companies/osl/#chart)
 [Cash on hand ↘ A$8.721m 30 Sep 2026](https://asxbiotech.com.au/companies/osl/#funds) [Cash runway ↘ 8.5 months At reported outflow from 30 Sep 2026](https://asxbiotech.com.au/companies/osl/#funds) [Ownership dilution ↘ 53.96% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/osl/#ownership) [Next milestone ↘ H1 2027 · Company target German Phase 3 study start](https://asxbiotech.com.au/companies/osl/#catalysts)
 
 [Filings](https://asxbiotech.com.au/companies/osl/#announcements) [Catalysts](https://asxbiotech.com.au/companies/osl/#catalysts) [Financials](https://asxbiotech.com.au/companies/osl/#financials) [Dilution](https://asxbiotech.com.au/companies/osl/#ownership) [Company](https://asxbiotech.com.au/companies/osl/#company) [Guidance history](https://asxbiotech.com.au/companies/osl/#guidance)

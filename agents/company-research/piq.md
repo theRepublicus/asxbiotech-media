@@ -36,3 +36,7 @@ Cash stood at A$1.83m on 30 September 2026. Operations used A$1.61m in the [quar
 
 [Compare PIQ’s operating cash outflows with 33 other ASX companies in the June and September 2026 quarters →](https://asxbiotech.com.au/sector/state-of-asx-biotech-2026-09/)
 [PIQ company profile →](https://asxbiotech.com.au/companies/piq/)
+
+### Continue researching
+
+[PIQ · Company overview and financials](https://asxbiotech.com.au/companies/piq/) [Compare PIQ’s operating cash outflows with 33 other ASX companies in the June and September 2026 quarters →](https://asxbiotech.com.au/sector/state-of-asx-biotech-2026-09/) [Clinical milestones across the sector](https://asxbiotech.com.au/sector/clinical-outlook/)

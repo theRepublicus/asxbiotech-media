@@ -24,6 +24,7 @@ $1.50 – $1.57
 
 $1.04 – $2.93
 
+[View price chart ↓](https://asxbiotech.com.au/companies/pyc/#chart)
 [Cash on hand ↘ A$16.820m 30 Sep 2026](https://asxbiotech.com.au/companies/pyc/#funds) [Cash runway ↘ 3.4 months At reported outflow from 30 Sep 2026](https://asxbiotech.com.au/companies/pyc/#funds) [Ownership dilution ↘ 40.70% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/pyc/#ownership) [Next milestone ↘ 2H 2027 · Company guidance PYC-002 US IND submission](https://asxbiotech.com.au/companies/pyc/#catalysts)
 
 [Filings](https://asxbiotech.com.au/companies/pyc/#announcements) [Catalysts](https://asxbiotech.com.au/companies/pyc/#catalysts) [Financials](https://asxbiotech.com.au/companies/pyc/#financials) [Dilution](https://asxbiotech.com.au/companies/pyc/#ownership) [Company](https://asxbiotech.com.au/companies/pyc/#company) [Guidance history](https://asxbiotech.com.au/companies/pyc/#guidance)

@@ -20,6 +20,7 @@ Volume
 
 $0.0020 – $0.011
 
+[View price chart ↓](https://asxbiotech.com.au/companies/can/#chart)
 [Cash on hand ↘ A$0.049m 30 Sep 2026](https://asxbiotech.com.au/companies/can/#funds) [Cash runway ↘ 0.2 months At reported outflow from 30 Sep 2026](https://asxbiotech.com.au/companies/can/#funds) [Ownership dilution ↘ 61.69% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/can/#ownership) [Next milestone ↘ 31 January 2027 · Company target Convertible Notes issue](https://asxbiotech.com.au/companies/can/#catalysts)
 
 [Filings](https://asxbiotech.com.au/companies/can/#announcements) [Catalysts](https://asxbiotech.com.au/companies/can/#catalysts) [Financials](https://asxbiotech.com.au/companies/can/#financials) [Dilution](https://asxbiotech.com.au/companies/can/#ownership) [Company](https://asxbiotech.com.au/companies/can/#company) [Guidance history](https://asxbiotech.com.au/companies/can/#guidance)

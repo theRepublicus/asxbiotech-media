@@ -24,6 +24,7 @@ $22.30 – $22.80
 
 $11.00 – $24.55
 
+[View price chart ↓](https://asxbiotech.com.au/companies/neu/#chart)
 [Cash on hand ↘ 4.227m Annual](https://asxbiotech.com.au/companies/neu/#funds) [Ownership dilution ↘ 1.80% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/neu/#ownership) [Next milestone ↘ H1 2027 · Company target NNZ-2591 IND submission for HIE](https://asxbiotech.com.au/companies/neu/#catalysts)
 
 [Research note →](https://asxbiotech.com.au/company-research/neu/#evidence) [Filings](https://asxbiotech.com.au/companies/neu/#announcements) [Catalysts](https://asxbiotech.com.au/companies/neu/#catalysts) [Financials](https://asxbiotech.com.au/companies/neu/#financials) [Dilution](https://asxbiotech.com.au/companies/neu/#ownership) [Company](https://asxbiotech.com.au/companies/neu/#company) [Guidance history](https://asxbiotech.com.au/companies/neu/#guidance)

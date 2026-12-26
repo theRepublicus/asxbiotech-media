@@ -43,3 +43,7 @@ Approved 30 Jun 2026 · [US FDA · CAP24](https://announcements.asx.com.au/asxpd
 
 Cleared 22 Dec 2025 · [EU CE mark · EVA Sensing Technology](https://announcements.asx.com.au/asxpdf/20251222/pdf/06tmz5hqzw6kb4.pdf#page=1)
 [Decision history and price moves](https://asxbiotech.com.au/clinical-calendar/?issuer=SLD#decisions)
+
+### Continue researching
+
+[SLD · Company overview and financials](https://asxbiotech.com.au/companies/sld/) [Clinical milestones across the sector](https://asxbiotech.com.au/sector/clinical-outlook/) [Quarterly cash flow research](https://asxbiotech.com.au/sector/quarterly-cash-flows/)

@@ -24,6 +24,7 @@ $1.62 – $1.70
 
 $1.19 – $3.60
 
+[View price chart ↓](https://asxbiotech.com.au/companies/rac/#chart)
 [Cash on hand ↘ A$30.735m 30 Sep 2026](https://asxbiotech.com.au/companies/rac/#funds) [Cash runway ↘ 26.0 months At reported outflow from 30 Sep 2026](https://asxbiotech.com.au/companies/rac/#funds) [Ownership dilution ↘ 11.39% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/rac/#ownership) [Next milestone ↘ Early January 2027 · Scheduled HARNESS-1 · St Leonards initiation visit](https://asxbiotech.com.au/companies/rac/#catalysts)
 
 [Research note →](https://asxbiotech.com.au/company-research/rac/#evidence) [Filings](https://asxbiotech.com.au/companies/rac/#announcements) [Catalysts](https://asxbiotech.com.au/companies/rac/#catalysts) [Financials](https://asxbiotech.com.au/companies/rac/#financials) [Dilution](https://asxbiotech.com.au/companies/rac/#ownership) [Company](https://asxbiotech.com.au/companies/rac/#company) [Guidance history](https://asxbiotech.com.au/companies/rac/#guidance)

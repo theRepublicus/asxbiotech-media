@@ -47,3 +47,7 @@ Rejected 19 Nov 2026 · [FDA · EchoSolv HF](https://announcements.asx.com.au/as
 
 Rejected 8 Sep 2026 · [FDA · EchoSolv HF](https://announcements.asx.com.au/asxpdf/20260908/pdf/073w1vm96np9kz.pdf#page=1)
 [Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=EIQ) · [Decision history and price moves](https://asxbiotech.com.au/clinical-calendar/?issuer=EIQ#decisions)
+
+### Continue researching
+
+[EIQ · Company overview and financials](https://asxbiotech.com.au/companies/eiq/) [Compare the change in operating cash outflows with 33 other companies](https://asxbiotech.com.au/sector/quarterly-cash-flows/) [Clinical milestones across the sector](https://asxbiotech.com.au/sector/clinical-outlook/)

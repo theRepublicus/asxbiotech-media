@@ -24,6 +24,7 @@ $0.285 – $0.285
 
 $0.240 – $1.08
 
+[View price chart ↓](https://asxbiotech.com.au/companies/epi/#chart)
 [Cash on hand ↘ 65.144m Quarterly](https://asxbiotech.com.au/companies/epi/#funds) [Cash runway ↘ 18.7 months At reported outflow from Quarterly](https://asxbiotech.com.au/companies/epi/#funds) [Ownership dilution ↘ 60.41% 31 Dec 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/epi/#ownership) [Next milestone ↘ By end H1 2027 · Company target DETECT enrolment completion](https://asxbiotech.com.au/companies/epi/#catalysts)
 
 [Filings](https://asxbiotech.com.au/companies/epi/#announcements) [Catalysts](https://asxbiotech.com.au/companies/epi/#catalysts) [Financials](https://asxbiotech.com.au/companies/epi/#financials) [Dilution](https://asxbiotech.com.au/companies/epi/#ownership) [Company](https://asxbiotech.com.au/companies/epi/#company) [Guidance history](https://asxbiotech.com.au/companies/epi/#guidance)

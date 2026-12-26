@@ -6,7 +6,7 @@ Community activity · 166 companies
 
 ## Retail Sentiment Tracker
 
-Hourly collection · Helix checked 26 Dec 2026, 13:27 AEDT · Latest HotCopper tag 2026-12-22
+Hourly collection · Helix checked 26 Dec 2026, 13:43 AEDT · Latest HotCopper tag 2026-12-22
 
 67 sampled HotCopper tags across 44 companies in 30 days.
 
@@ -14,7 +14,7 @@ How to read the signals
 
 Momentum compares the second half of the selected window with the first. Each half needs two classified posts and the window must cover at least seven days. Net sentiment is positive minus negative posts as a percentage of classified posts. Hold counts as zero. Divergence flags opposite moves of at least 20 percentage points and 2% in closing price, with prices in both halves.
 
-Sample confidence is high with 10 labels from 3 sources and a label within 7 days, moderate with 4 from 2 within 30 days, otherwise low. This measures evidence, not investment quality. The separate Aussie Stock Forums archive covers the CSL thread only. Select it under Source to browse dated links.
+Sample confidence is high with 10 labels from 3 sources and a label within 7 days, moderate with 4 from 2 within 30 days, otherwise low. This measures evidence, not investment quality. The separate Aussie Stock Forums archive covers selected threads. Select it under Source to browse dated links.
 
 Buy, Hold and Sell are author selections or explicit positions, including reported sales. Bullish and bearish labels use explicit case headings, directional idea titles or reviewed research. Discussion means no assigned direction. Strawman links open company pages. Reddit is a reviewed historical sample. Public feeds can omit posts. Dates use Sydney time where timestamps include a zone, otherwise the source date. Today starts at midnight in Sydney. History is partial. The 1Y view spans 365 days. A missing tag is not a Hold. These are self-selected posts, not investor consensus. Helix test accounts are excluded.
 

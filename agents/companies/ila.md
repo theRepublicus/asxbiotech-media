@@ -24,6 +24,7 @@ $0.300 – $0.310
 
 $0.255 – $0.550
 
+[View price chart ↓](https://asxbiotech.com.au/companies/ila/#chart)
 [Cash on hand ↘ A$7.828m 30 Sep 2026](https://asxbiotech.com.au/companies/ila/#funds) [Cash runway ↘ 4.8 months At reported outflow from 30 Sep 2026](https://asxbiotech.com.au/companies/ila/#funds) [Ownership dilution ↘ 20.22% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/ila/#ownership) [Next milestone ↘ Mid Jan 2027 · Company guidance Topline survival results from the USAMRIID Marburg dose optimisation study](https://asxbiotech.com.au/companies/ila/#catalysts)
 
 [Filings](https://asxbiotech.com.au/companies/ila/#announcements) [Catalysts](https://asxbiotech.com.au/companies/ila/#catalysts) [Financials](https://asxbiotech.com.au/companies/ila/#financials) [Dilution](https://asxbiotech.com.au/companies/ila/#ownership) [Company](https://asxbiotech.com.au/companies/ila/#company) [Guidance history](https://asxbiotech.com.au/companies/ila/#guidance)

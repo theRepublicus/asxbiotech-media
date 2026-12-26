@@ -24,6 +24,7 @@ $0.066 – $0.066
 
 $0.040 – $0.135
 
+[View price chart ↓](https://asxbiotech.com.au/companies/td1/#chart)
 [Cash on hand ↘ A$3.892m 30 Sep 2026](https://asxbiotech.com.au/companies/td1/#funds) [Cash runway ↘ 37.2 months At reported outflow from 30 Sep 2026](https://asxbiotech.com.au/companies/td1/#funds) [Ownership dilution ↘ 12.36% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/td1/#ownership) [Next milestone ↘ February 2027 · Company milestone Second REPlenish educator intake](https://asxbiotech.com.au/companies/td1/#catalysts)
 
 [Filings](https://asxbiotech.com.au/companies/td1/#announcements) [Catalysts](https://asxbiotech.com.au/companies/td1/#catalysts) [Financials](https://asxbiotech.com.au/companies/td1/#financials) [Dilution](https://asxbiotech.com.au/companies/td1/#ownership) [Company](https://asxbiotech.com.au/companies/td1/#company) [Guidance history](https://asxbiotech.com.au/companies/td1/#guidance)

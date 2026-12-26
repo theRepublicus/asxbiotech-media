@@ -24,6 +24,7 @@ $0.066 – $0.066
 
 $0.055 – $0.330
 
+[View price chart ↓](https://asxbiotech.com.au/companies/ldx/#chart)
 [Cash on hand ↘ 11.791m Quarterly](https://asxbiotech.com.au/companies/ldx/#funds) [Cash runway ↘ 7.5 months At reported outflow from Quarterly](https://asxbiotech.com.au/companies/ldx/#funds) [Ownership dilution ↘ 20.74% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/ldx/#ownership) [Next milestone ↘ By end of calendar 2026 · Company guidance Lumos and BARDA discuss the paediatric study parameters with the FDA](https://asxbiotech.com.au/companies/ldx/#catalysts)
 
 [Filings](https://asxbiotech.com.au/companies/ldx/#announcements) [Catalysts](https://asxbiotech.com.au/companies/ldx/#catalysts) [Financials](https://asxbiotech.com.au/companies/ldx/#financials) [Dilution](https://asxbiotech.com.au/companies/ldx/#ownership) [Company](https://asxbiotech.com.au/companies/ldx/#company) [Guidance history](https://asxbiotech.com.au/companies/ldx/#guidance)

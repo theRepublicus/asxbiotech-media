@@ -61,3 +61,7 @@ Approved 20 Jun 2024 · [FDA · Sofdra (sofpironium)](https://announcements.asx.
 
 Rejected 26 Sep 2023 · [FDA · Sofpironium bromide gel](https://announcements.asx.com.au/asxpdf/20230926/pdf/05v8xgd9jpcpqy.pdf#page=1)
 [Decision history and price moves](https://asxbiotech.com.au/clinical-calendar/?issuer=BOT#decisions)
+
+### Continue researching
+
+[BOT · Company overview and financials](https://asxbiotech.com.au/companies/bot/) [Why more Sofdra prescriptions left Botanix net revenue flat →](https://asxbiotech.com.au/news/retail-sofdra-prescriptions/) [Clinical milestones across the sector](https://asxbiotech.com.au/sector/clinical-outlook/)

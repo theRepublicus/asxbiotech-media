@@ -24,6 +24,7 @@ $2.12 – $2.19
 
 $2.02 – $7.55
 
+[View price chart ↓](https://asxbiotech.com.au/companies/4dx/#chart)
 [Cash on hand ↘ A$242.763m 30 Sep 2026](https://asxbiotech.com.au/companies/4dx/#funds) [Cash runway ↘ 48.0 months At reported outflow from 30 Sep 2026](https://asxbiotech.com.au/companies/4dx/#funds) [Ownership dilution ↘ 22.09% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/4dx/#ownership) [Next milestone ↘ July 2027 · Company milestone Stanford Medicine software agreement term ends (12-month renewal through July 2027)](https://asxbiotech.com.au/companies/4dx/#catalysts)
 
 [Filings](https://asxbiotech.com.au/companies/4dx/#announcements) [Catalysts](https://asxbiotech.com.au/companies/4dx/#catalysts) [Financials](https://asxbiotech.com.au/companies/4dx/#financials) [Dilution](https://asxbiotech.com.au/companies/4dx/#ownership) [Company](https://asxbiotech.com.au/companies/4dx/#company) [Guidance history](https://asxbiotech.com.au/companies/4dx/#guidance)

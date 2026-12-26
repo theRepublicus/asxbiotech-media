@@ -34,3 +34,7 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20260831/pdf/073htftwn12l
 
 Cash stood at A$12.71m on 30 September 2026. Operations generated A$1.96m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261015/pdf/075c2br776pldl.pdf) . Check customer receipts and working capital movements before treating that inflow as recurring.
 [BLS company profile →](https://asxbiotech.com.au/companies/bls/)
+
+### Continue researching
+
+[BLS · Company overview and financials](https://asxbiotech.com.au/companies/bls/) [Clinical milestones across the sector](https://asxbiotech.com.au/sector/clinical-outlook/) [Quarterly cash flow research](https://asxbiotech.com.au/sector/quarterly-cash-flows/)

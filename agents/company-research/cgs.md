@@ -34,3 +34,7 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250822/pdf/06n5q0yp7j5r
 
 Cash stood at [US$34.78m](https://stockanalysis.com/quote/asx/CGS/financials/balance-sheet/) on 30 June 2026. Operations generated US$8.51m in the [year to that date](https://stockanalysis.com/quote/asx/CGS/financials/cash-flow-statement/) . Check customer receipts and working capital movements before treating that inflow as recurring.
 [CGS company profile →](https://asxbiotech.com.au/companies/cgs/)
+
+### Continue researching
+
+[CGS · Company overview and financials](https://asxbiotech.com.au/companies/cgs/) [Upcoming clinical milestones](https://asxbiotech.com.au/clinical-calendar/) [Clinical milestones across the sector](https://asxbiotech.com.au/sector/clinical-outlook/)

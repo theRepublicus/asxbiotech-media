@@ -24,6 +24,7 @@ $0.015 – $0.015
 
 $0.013 – $0.098
 
+[View price chart ↓](https://asxbiotech.com.au/companies/cvb/#chart)
 [Cash on hand ↘ A$5.827m 30 Sep 2026](https://asxbiotech.com.au/companies/cvb/#funds) [Cash runway ↘ 12.9 months At reported outflow from 30 Sep 2026](https://asxbiotech.com.au/companies/cvb/#funds) [Ownership dilution ↘ 18.80% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/cvb/#ownership) [Next milestone ↘ Timing unconfirmed HiRise bone mineral density clearance](https://asxbiotech.com.au/companies/cvb/#catalysts)
 
 [Filings](https://asxbiotech.com.au/companies/cvb/#announcements) [Watch](https://asxbiotech.com.au/companies/cvb/#catalysts) [Financials](https://asxbiotech.com.au/companies/cvb/#financials) [Dilution](https://asxbiotech.com.au/companies/cvb/#ownership) [Company](https://asxbiotech.com.au/companies/cvb/#company) [Guidance history](https://asxbiotech.com.au/companies/cvb/#guidance)

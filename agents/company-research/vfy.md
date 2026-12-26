@@ -41,3 +41,7 @@ Calendar snapshot on 26 Dec 2026. Targets may change. Decisions use ASX announce
 
 By end of 1H FY27 · Target · [FDA Class II medical device listing for the Guardion](https://announcements.asx.com.au/asxpdf/20261117/pdf/076pj4vsgzgx7p.pdf)
 [Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=VFY)
+
+### Continue researching
+
+[VFY · Company overview and financials](https://asxbiotech.com.au/companies/vfy/) [Clinical milestones across the sector](https://asxbiotech.com.au/sector/clinical-outlook/) [Quarterly cash flow research](https://asxbiotech.com.au/sector/quarterly-cash-flows/)

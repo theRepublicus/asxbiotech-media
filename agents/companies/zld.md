@@ -24,6 +24,7 @@ $0.500 – $0.500
 
 $0.350 – $1.15
 
+[View price chart ↓](https://asxbiotech.com.au/companies/zld/#chart)
 [Cash on hand ↘ A$0.047m 30 Sep 2026](https://asxbiotech.com.au/companies/zld/#funds) [Cash runway ↘ 2.5 months At reported outflow from 30 Sep 2026](https://asxbiotech.com.au/companies/zld/#funds) [Ownership dilution ↘ 4.62% 30 Jun 2024 to 30 Jun 2025](https://asxbiotech.com.au/companies/zld/#ownership) [Next milestone ↘ 15 Jun 2027 · Company milestone US$100,000 director loan from Osagie Imasogie matures](https://asxbiotech.com.au/companies/zld/#catalysts)
 
 [Filings](https://asxbiotech.com.au/companies/zld/#announcements) [Catalysts](https://asxbiotech.com.au/companies/zld/#catalysts) [Financials](https://asxbiotech.com.au/companies/zld/#financials) [Dilution](https://asxbiotech.com.au/companies/zld/#ownership) [Company](https://asxbiotech.com.au/companies/zld/#company) [Guidance history](https://asxbiotech.com.au/companies/zld/#guidance)

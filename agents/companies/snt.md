@@ -20,6 +20,7 @@ Volume
 
 $0.012 – $0.036
 
+[View price chart ↓](https://asxbiotech.com.au/companies/snt/#chart)
 [Cash on hand ↘ 14.060m Quarterly](https://asxbiotech.com.au/companies/snt/#funds) [Ownership dilution ↘ 17.17% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/snt/#ownership) [Next milestone ↘ H1 2027 · Company target MESSAGE preliminary results](https://asxbiotech.com.au/companies/snt/#catalysts)
 
 [Filings](https://asxbiotech.com.au/companies/snt/#announcements) [Catalysts](https://asxbiotech.com.au/companies/snt/#catalysts) [Financials](https://asxbiotech.com.au/companies/snt/#financials) [Dilution](https://asxbiotech.com.au/companies/snt/#ownership) [Company](https://asxbiotech.com.au/companies/snt/#company) [Guidance history](https://asxbiotech.com.au/companies/snt/#guidance)

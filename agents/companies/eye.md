@@ -24,6 +24,7 @@ $0.155 – $0.160
 
 $0.100 – $0.205
 
+[View price chart ↓](https://asxbiotech.com.au/companies/eye/#chart)
 [Cash on hand ↘ 2.107m Quarterly](https://asxbiotech.com.au/companies/eye/#funds) [Ownership dilution ↘ 0.25% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/eye/#ownership) [Next milestone ↘ FY27 · Company milestone Sales excluding China of US$26m to US$31m, positive EBITDA](https://asxbiotech.com.au/companies/eye/#catalysts)
 
 [Filings](https://asxbiotech.com.au/companies/eye/#announcements) [Catalysts](https://asxbiotech.com.au/companies/eye/#catalysts) [Financials](https://asxbiotech.com.au/companies/eye/#financials) [Dilution](https://asxbiotech.com.au/companies/eye/#ownership) [Company](https://asxbiotech.com.au/companies/eye/#company) [Guidance history](https://asxbiotech.com.au/companies/eye/#guidance)

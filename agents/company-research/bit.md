@@ -34,3 +34,7 @@ Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/BIT/
 
 Cash stood at A$1.06m on 30 September 2026. Operations used A$494,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261028/pdf/075wrxljswpl8s.pdf) . That outflow was 46.6% of closing cash. The comparison excludes subsequent funding and changes in spending.
 [BIT company profile →](https://asxbiotech.com.au/companies/bit/)
+
+### Continue researching
+
+[BIT · Company overview and financials](https://asxbiotech.com.au/companies/bit/) [Upcoming clinical milestones](https://asxbiotech.com.au/clinical-calendar/) [Clinical milestones across the sector](https://asxbiotech.com.au/sector/clinical-outlook/)

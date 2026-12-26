@@ -34,3 +34,7 @@ Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/COV/
 
 Cash stood at A$4.37m on 30 September 2026. Operations used A$3.33m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261030/pdf/0761xqrrdsnwhn.pdf) . Compared with [30 June 2026](https://announcements.asx.com.au/asxpdf/20260729/pdf/0725bk3h1v57mw.pdf) , cash fell by A$1.86m. That left A$1.47m more cash than operating flows alone explain. Check investing, financing and exchange movements in the cash flow statement.
 [COV company profile →](https://asxbiotech.com.au/companies/cov/)
+
+### Continue researching
+
+[COV · Company overview and financials](https://asxbiotech.com.au/companies/cov/) [Clinical milestones across the sector](https://asxbiotech.com.au/sector/clinical-outlook/) [Quarterly cash flow research](https://asxbiotech.com.au/sector/quarterly-cash-flows/)

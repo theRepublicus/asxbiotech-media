@@ -34,3 +34,7 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250829/pdf/06nkvkqbvjvj
 
 Cash stood at A$4.85m on 30 June 2026. Operations generated A$724,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20260724/pdf/0720l91r2zbfb3.pdf) . Check customer receipts and working capital movements before treating that inflow as recurring.
 [RHT company profile →](https://asxbiotech.com.au/companies/rht/)
+
+### Continue researching
+
+[RHT · Company overview and financials](https://asxbiotech.com.au/companies/rht/) [Clinical milestones across the sector](https://asxbiotech.com.au/sector/clinical-outlook/) [Quarterly cash flow research](https://asxbiotech.com.au/sector/quarterly-cash-flows/)

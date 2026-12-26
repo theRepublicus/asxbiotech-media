@@ -119,3 +119,7 @@ ASXBiotech (19 December 2026). [State of ASX Biotech — September quarter 2026]
 Embed the chart with its source
 
 <a href="https://asxbiotech.com.au/sector/state-of-asx-biotech-2026-09/"><img src="https://asxbiotech.com.au/assets/state-2026-09.png" style="max-width:100%;height:auto" alt="ASXBiotech September 2026 operating cash outflows by June cohort"></a>
+
+### Continue researching
+
+[PAR · Company overview and financials](https://asxbiotech.com.au/companies/par/) [BOT · Company overview and financials](https://asxbiotech.com.au/companies/bot/) [quarterly comparison](https://asxbiotech.com.au/sector/quarterly-cash-flows/)

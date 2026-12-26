@@ -34,3 +34,7 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250820/pdf/06n38d4tccxh
 
 Cash stood at A$5.79m on 30 September 2026. Operations used A$3.22m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261013/pdf/0757wycx471znb.pdf) . That outflow was 55.6% of closing cash. The comparison excludes subsequent funding and changes in spending.
 [PTX company profile →](https://asxbiotech.com.au/companies/ptx/)
+
+### Continue researching
+
+[PTX · Company overview and financials](https://asxbiotech.com.au/companies/ptx/) [Compare cash runways](https://asxbiotech.com.au/cash-runway/) [Clinical milestones across the sector](https://asxbiotech.com.au/sector/clinical-outlook/)

@@ -43,3 +43,7 @@ Approved 13 Oct 2026 · [China NMPA · HiRise](https://announcements.asx.com.au/
 
 Cleared 15 Sep 2026 · [US FDA · CT bone mineral density technology](https://announcements.asx.com.au/asxpdf/20260915/pdf/07433lqzr0p5l2.pdf#page=1)
 [Decision history and price moves](https://asxbiotech.com.au/clinical-calendar/?issuer=CVB#decisions)
+
+### Continue researching
+
+[CVB · Company overview and financials](https://asxbiotech.com.au/companies/cvb/) [CurveBeam AI issues 1,542,275 ordinary shares for director fees and incentives →](https://asxbiotech.com.au/news/cvb-03181877/) [Clinical milestones across the sector](https://asxbiotech.com.au/sector/clinical-outlook/)

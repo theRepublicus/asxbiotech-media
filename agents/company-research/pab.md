@@ -41,3 +41,7 @@ Calendar snapshot on 26 Dec 2026. Targets may change. Decisions use ASX announce
 
 Q1 2027 · Target · [RLS-2202 Phase 1a topline results](https://announcements.asx.com.au/asxpdf/20261217/pdf/077ydk9btnnyx5.pdf)
 [Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=PAB)
+
+### Continue researching
+
+[PAB · Company overview and financials](https://asxbiotech.com.au/companies/pab/) [Clinical milestones across the sector](https://asxbiotech.com.au/sector/clinical-outlook/) [Quarterly cash flow research](https://asxbiotech.com.au/sector/quarterly-cash-flows/)

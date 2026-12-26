@@ -45,3 +45,7 @@ Cleared 4 Sep 2025 · [US FDA · Somfit D](https://announcements.asx.com.au/asxp
 
 Cleared 5 Mar 2025 · [US FDA · Falcon HST](https://announcements.asx.com.au/asxpdf/20250305/pdf/06g8g80mxzrjz6.pdf#page=1)
 [Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=CMP) · [Decision history and price moves](https://asxbiotech.com.au/clinical-calendar/?issuer=CMP#decisions)
+
+### Continue researching
+
+[CMP · Company overview and financials](https://asxbiotech.com.au/companies/cmp/) [Clinical milestones across the sector](https://asxbiotech.com.au/sector/clinical-outlook/) [Quarterly cash flow research](https://asxbiotech.com.au/sector/quarterly-cash-flows/)

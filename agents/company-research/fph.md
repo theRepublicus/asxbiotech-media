@@ -34,3 +34,7 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250528/pdf/06k56fclp51n
 
 Cash stood at [NZ$461.10m](https://stockanalysis.com/quote/nze/FPH/financials/balance-sheet/) on 31 March 2026. Operations generated NZ$663.20m in the [year to that date](https://stockanalysis.com/quote/nze/FPH/financials/cash-flow-statement/) . Check customer receipts and working capital movements before treating that inflow as recurring.
 [FPH company profile →](https://asxbiotech.com.au/companies/fph/)
+
+### Continue researching
+
+[FPH · Company overview and financials](https://asxbiotech.com.au/companies/fph/) [Compare cash runways](https://asxbiotech.com.au/cash-runway/) [Clinical milestones across the sector](https://asxbiotech.com.au/sector/clinical-outlook/)

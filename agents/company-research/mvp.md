@@ -34,3 +34,7 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250821/pdf/06n4bv2fhnmq
 
 Cash stood at A$20.60m on 30 September 2026. Operations used A$329,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261015/pdf/075c18hbq35tns.pdf) . That outflow was 1.6% of closing cash. The comparison excludes subsequent funding and changes in spending.
 [MVP company profile →](https://asxbiotech.com.au/companies/mvp/)
+
+### Continue researching
+
+[MVP · Company overview and financials](https://asxbiotech.com.au/companies/mvp/) [Clinical milestones across the sector](https://asxbiotech.com.au/sector/clinical-outlook/) [Quarterly cash flow research](https://asxbiotech.com.au/sector/quarterly-cash-flows/)

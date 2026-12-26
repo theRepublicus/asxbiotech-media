@@ -24,6 +24,7 @@ $1.23 – $1.23
 
 $1.00 – $1.40
 
+[View price chart ↓](https://asxbiotech.com.au/companies/cte/#chart)
 [Cash on hand ↘ 2.244m Annual](https://asxbiotech.com.au/companies/cte/#funds) [Ownership dilution ↘ 0.00% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/cte/#ownership) [Next milestone ↘ FY27 · Company guidance First client revenue from the Auburn site after TGA licence variation](https://asxbiotech.com.au/companies/cte/#catalysts)
 
 [Filings](https://asxbiotech.com.au/companies/cte/#announcements) [Catalysts](https://asxbiotech.com.au/companies/cte/#catalysts) [Financials](https://asxbiotech.com.au/companies/cte/#financials) [Dilution](https://asxbiotech.com.au/companies/cte/#ownership) [Company](https://asxbiotech.com.au/companies/cte/#company) [Guidance history](https://asxbiotech.com.au/companies/cte/#guidance)

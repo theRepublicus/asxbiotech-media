@@ -34,3 +34,7 @@ Between [FY25](https://asx.api.markitdigital.com/asx-research/1.0/companies/IVX/
 
 Cash stood at A$512,000 on 30 September 2026. Operations generated A$18,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261029/pdf/075ybnvt9gjzh4.pdf) . Check customer receipts and working capital movements before treating that inflow as recurring.
 Historical cash figures. Check more recent filings before assessing current liquidity. [IVX company profile →](https://asxbiotech.com.au/companies/ivx/)
+
+### Continue researching
+
+[IVX · Company overview and financials](https://asxbiotech.com.au/companies/ivx/) [Clinical milestones across the sector](https://asxbiotech.com.au/sector/clinical-outlook/) [Quarterly cash flow research](https://asxbiotech.com.au/sector/quarterly-cash-flows/)

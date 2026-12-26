@@ -34,3 +34,7 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20260826/pdf/0737lqmxn341
 
 Cash stood at A$3.89m on 30 September 2026. Operations used A$314,000 in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760g853wwfs3d.pdf) . Compared with [30 June 2026](https://announcements.asx.com.au/asxpdf/20260730/pdf/0727fpgfl44zbm.pdf) , cash rose by A$2.92m. That left A$3.23m more cash than operating flows alone explain. Check investing, financing and exchange movements in the cash flow statement.
 [TD1 company profile →](https://asxbiotech.com.au/companies/td1/)
+
+### Continue researching
+
+[TD1 · Company overview and financials](https://asxbiotech.com.au/companies/td1/) [Clinical milestones across the sector](https://asxbiotech.com.au/sector/clinical-outlook/) [Quarterly cash flow research](https://asxbiotech.com.au/sector/quarterly-cash-flows/)
