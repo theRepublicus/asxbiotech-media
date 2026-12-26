@@ -6,11 +6,11 @@ Canonical source: https://asxbiotech.com.au/companies/snt/
 
 ASX · SNT / Life sciences
 
-A$0.013 Last price · retrieved 26 Dec 2026
+A$0.013 Last price · retrieved 27 Dec 2026
 
 Market cap
 
-A$25.54m
+A$25.57m
 
 Volume
 
@@ -37,7 +37,7 @@ Syntara Limited is a clinical stage drug development company with a focus on blo
 
 Shares on issue
 
-1,964.52m
+1,966.83m
 
 Listed
 
@@ -176,7 +176,7 @@ The MESSAGE study update anticipated preliminary results in H1 2027. A separate 
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261030/pdf/0761jc4fjg32wz.pdf)
 
-Directors · 26 Dec 2026
+Directors · 27 Dec 2026
 
 Dr Kathleen M Metters Chair, Independent Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/SNT/about)
 
