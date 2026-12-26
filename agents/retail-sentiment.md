@@ -6,7 +6,7 @@ Community activity · 166 companies
 
 ## Retail Sentiment Tracker
 
-Hourly collection · Helix checked 26 Dec 2026, 15:48 AEDT · Latest HotCopper tag 2026-12-22
+Hourly collection · Helix checked 26 Dec 2026, 16:14 AEDT · Latest HotCopper tag 2026-12-22
 
 67 sampled HotCopper tags across 44 companies in 30 days.
 

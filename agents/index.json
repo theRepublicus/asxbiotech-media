@@ -32,10 +32,10 @@
     "description": "Jonathan Retsani is Managing Director of ASXBiotech, a former radiologist and an equity researcher covering Australian biotech companies."
   },
   {
-    "title": "ASX and international biotech ETFs",
+    "title": "Biotech ETF Tracker | ASX and international rankings",
     "url": "https://asxbiotech.com.au/biotech-etfs/",
     "markdown": "https://asxbiotech.com.au/agents/biotech-etfs.md",
-    "sha256": "38c1e888d471a9794c5033d179600892173b555b66b1654951f02d804c7c3dac",
+    "sha256": "da7e9272b20f3cdd7cbdfdd843da9fce3ad6ce004d90885a2944e9d270cd604d",
     "kind": "page",
     "description": "Compare five biotech ETFs and two global healthcare funds by listing, annual costs, portfolio exposure and concentration."
   },
@@ -2643,7 +2643,7 @@
     "title": "Retail Sentiment Tracker",
     "url": "https://asxbiotech.com.au/retail-sentiment/",
     "markdown": "https://asxbiotech.com.au/agents/retail-sentiment.md",
-    "sha256": "b69b13f334bb4a7730bbcfdcd22b2b3b6565c3231814d46d621321d5f346ed02",
+    "sha256": "11550ea85d78e3581a71dc31ca6606fc72c2391c470f780b490bc062b61dd53a",
     "kind": "page",
     "description": "Compare dated, self-selected HotCopper tags with ASX biotech share prices and company research. Read What Retail Is Watching."
   },
@@ -2731,7 +2731,7 @@
     "title": "ASX biotech research",
     "url": "https://asxbiotech.com.au/tools/",
     "markdown": "https://asxbiotech.com.au/agents/tools.md",
-    "sha256": "9c36e20f2fca111bd15f588885177463189aa7f7d25fb09bbb40f2432b339616",
+    "sha256": "6f31328f2cb5e6451d79323598a1d6565ecf509223aa09c782e3ba36e7657919",
     "kind": "page",
     "description": "Explore the clinical calendar, cash runway, share inflation and historical biotech deals."
   }

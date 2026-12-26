@@ -6,9 +6,9 @@ Canonical source: https://asxbiotech.com.au/tools/
 
 ETF comparison · 7 funds
 
-### [ASX and international biotech ETFs →](https://asxbiotech.com.au/biotech-etfs/)
+### [Biotech ETF Tracker | ASX and international rankings →](https://asxbiotech.com.au/biotech-etfs/)
 
-Compare fees, holdings and concentration across Australia, the US and London.
+Rank returns, risk and fees, then compare holdings and Australian exposure.
 
 Monthly research · December 2026
 
