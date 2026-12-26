@@ -32,6 +32,14 @@
     "description": "Jonathan Retsani is Managing Director of ASXBiotech, a former radiologist and an equity researcher covering Australian biotech companies."
   },
   {
+    "title": "ASX and international biotech ETFs",
+    "url": "https://asxbiotech.com.au/biotech-etfs/",
+    "markdown": "https://asxbiotech.com.au/agents/biotech-etfs.md",
+    "sha256": "38c1e888d471a9794c5033d179600892173b555b66b1654951f02d804c7c3dac",
+    "kind": "page",
+    "description": "Compare five biotech ETFs and two global healthcare funds by listing, annual costs, portfolio exposure and concentration."
+  },
+  {
     "title": "Biotech health framework",
     "url": "https://asxbiotech.com.au/biotech-health/",
     "markdown": "https://asxbiotech.com.au/agents/biotech-health.md",
@@ -909,7 +917,7 @@
     "title": "Nexalis Therapeutics (ASX:NX1) · Share price and announcements",
     "url": "https://asxbiotech.com.au/companies/nx1/",
     "markdown": "https://asxbiotech.com.au/agents/companies/nx1.md",
-    "sha256": "49ebfc2915354a7bb344d534c424a6f7506de7995efe8bec3bfa5faaa6f356f6",
+    "sha256": "3d87e6591d0fc212863009d115328310204dacc0d0cdc64a481f3b9351585170",
     "ticker": "NX1",
     "company": "NEXALIS THERAPEUTICS LTD",
     "kind": "profile",
@@ -2491,7 +2499,7 @@
     "title": "ASX biotech filing search",
     "url": "https://asxbiotech.com.au/filings/",
     "markdown": "https://asxbiotech.com.au/agents/filings.md",
-    "sha256": "79611d0fec3bc713b1c5e8885a7cf4a165d26ac9073d7500ec0f732c7a761e0c",
+    "sha256": "849b2d5d4d373e5d2e5a5c7a20dd851fc18845d83f1c61de90cfd6480104131e",
     "kind": "page",
     "description": "Search recent announcements, including capital raises and trading halts. Up to 12 recent disclosures per company from the coverage feed."
   },
@@ -2635,7 +2643,7 @@
     "title": "Retail Sentiment Tracker",
     "url": "https://asxbiotech.com.au/retail-sentiment/",
     "markdown": "https://asxbiotech.com.au/agents/retail-sentiment.md",
-    "sha256": "718e5bae2e0d0061a3d25e5adc1219fe08f43a1aa6ca32c2a3b4db3590c1b3eb",
+    "sha256": "b69b13f334bb4a7730bbcfdcd22b2b3b6565c3231814d46d621321d5f346ed02",
     "kind": "page",
     "description": "Compare dated, self-selected HotCopper tags with ASX biotech share prices and company research. Read What Retail Is Watching."
   },
@@ -2723,7 +2731,7 @@
     "title": "ASX biotech research",
     "url": "https://asxbiotech.com.au/tools/",
     "markdown": "https://asxbiotech.com.au/agents/tools.md",
-    "sha256": "cf38b7494c9547afab47969dbe18428cdc1e9e389b972984ab9e66bec69b291c",
+    "sha256": "9c36e20f2fca111bd15f588885177463189aa7f7d25fb09bbb40f2432b339616",
     "kind": "page",
     "description": "Explore the clinical calendar, cash runway, share inflation and historical biotech deals."
   }

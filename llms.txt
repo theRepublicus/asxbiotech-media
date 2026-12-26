@@ -22,6 +22,7 @@ Use the profile for reported facts and the analysis for interpretation. Check th
 - [About ASXBiotech](https://asxbiotech.com.au/agents/about.md)
 - [ASX biotech data API](https://asxbiotech.com.au/agents/api.md)
 - [Jonathan Retsani](https://asxbiotech.com.au/agents/authors.md)
+- [ASX and international biotech ETFs](https://asxbiotech.com.au/agents/biotech-etfs.md)
 - [Biotech health framework](https://asxbiotech.com.au/agents/biotech-health.md)
 - [Biotech health leaderboard](https://asxbiotech.com.au/agents/biotech-health/leaderboard.md)
 - [ASXBiotech 30 Index](https://asxbiotech.com.au/agents/biotech-index.md)

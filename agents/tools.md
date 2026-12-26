@@ -4,6 +4,12 @@ Canonical source: https://asxbiotech.com.au/tools/
 
 ## Research tools
 
+ETF comparison · 7 funds
+
+### [ASX and international biotech ETFs →](https://asxbiotech.com.au/biotech-etfs/)
+
+Compare fees, holdings and concentration across Australia, the US and London.
+
 Monthly research · December 2026
 
 ### [Cash cover and share growth across 41 ASX biotechs →](https://asxbiotech.com.au/sector/biotech-monthly-2026-12/)
