@@ -94,3 +94,18 @@ main .profile .profile-tabs{overflow:visible}
 main .issue-link p,main .resources p{font-size:16px;line-height:1.55;max-width:70ch}
 main .resources a{min-height:44px;display:flex;align-items:center}
 main #price-chart .pxc label{min-height:40px}
+
+header .mobile-menu{display:none}
+@media screen and (max-width:1060px){
+ header:has(.mobile-menu){position:relative!important;top:auto;z-index:100}
+ header .top.wrap{height:56px;padding-block:0;flex-wrap:nowrap;gap:4px;position:relative;overflow:visible}
+ header .top nav[aria-label=Main],header .top .watch,header .top .search span{display:none}
+ header .top .search,header .mobile-menu summary{display:flex;align-items:center;justify-content:center;box-sizing:border-box;width:44px;height:44px;padding:0;border:0;background:none;color:var(--ink);cursor:pointer;border-radius:8px}
+ header .top .search{margin-left:auto;order:1}
+ header .top .mobile-menu{display:block;order:2;margin:0;padding:0;border:0;position:static}
+ header .mobile-menu summary::-webkit-details-marker,header .mobile-menu summary::after{display:none}
+ header .mobile-menu[open] summary,header .mobile-menu a:focus-visible,header .mobile-menu a:hover{background:var(--soft)}
+ header .top .mobile-menu nav{position:absolute;z-index:110;right:0;top:100%;display:flex;flex-direction:column;align-items:stretch;gap:0;width:min(290px,100%);max-height:calc(100dvh - 68px);overflow:auto;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:6px;box-sizing:border-box;box-shadow:0 10px 28px #12244824}
+ header .top .mobile-menu nav a{display:flex;align-items:center;min-height:44px;padding:0 14px;font-size:16px;justify-content:start;text-align:left;border-radius:6px}
+ header .top .mobile-menu nav a:last-child{border-top:1px solid var(--line)}
+}
