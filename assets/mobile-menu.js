@@ -29,7 +29,8 @@
 })();
 
 document.querySelectorAll('#chart [data-days] .plot svg').forEach(svg=>{
-  const pts=Array.from(svg.querySelectorAll('circle.point')).filter(p=>p.querySelector('title'));
+  const label=p=>p.getAttribute('aria-label')||p.querySelector('title')?.textContent;
+  const pts=Array.from(svg.querySelectorAll('circle.point')).filter(label);
   if(!pts.length)return;
   const out=document.createElement('output');
   out.className='close-readout';
@@ -43,7 +44,7 @@ document.querySelectorAll('#chart [data-days] .plot svg').forEach(svg=>{
     pts[index].classList.remove('selected');
     index=Math.min(pts.length-1,Math.max(0,i));
     pts[index].classList.add('selected');
-    const value=pts[index].querySelector('title').textContent;
+    const value=label(pts[index]);
     out.textContent=value;
     svg.setAttribute('aria-valuenow',String(index+1));
     svg.setAttribute('aria-valuetext',value);
