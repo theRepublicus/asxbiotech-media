@@ -4,8 +4,8 @@ const day=86400000, now=()=>new Date().toLocaleDateString('sv-SE',{timeZone:'Aus
 const el=(tag,txt,parent)=>{const x=document.createElement(tag);x.textContent=txt;parent.append(x);return x};
 let n=30,limit=15;
 const names=['Buy','Hold','Sell','Bullish','Bearish','Discussion'], counts=rows=>names.map(k=>rows.filter(r=>r[3]===k).length);
-for(const i of [1,7,30,90,180]){
- const b=el('button',i===1?'Today':i+'d',$('windows')); b.dataset.n=i;
+for(const i of [1,7,30,90,180,365]){
+ const b=el('button',i===1?'Today':i===365?'1Y':i+'d',$('windows')); b.dataset.n=i;
  b.onclick=()=>{n=i;limit=15;render()};
 }
 function chart(t,rows,box){
@@ -26,8 +26,20 @@ function chart(t,rows,box){
  draw('text',{x:65,y:147,fill:'currentColor'},date(n-1));draw('text',{x:595,y:147,'text-anchor':'end',fill:'currentColor'},date(0));
  el('p','ASX close · A$'+prices[0]+' ('+bars[0][0]+') to A$'+prices.at(-1)+' ('+bars.at(-1)[0]+'). Bars show daily posts below the price line.',box);box.append(svg)
 }
+function signals(rows,bars,n,cut,today){
+ const rated=rows.filter(r=>r[3]!=='Discussion');
+ const sources=new Set(rated.map(r=>r[5])).size;
+ const age=rated.length?(Date.parse(today)-Date.parse(rated[0][2]))/86400000:Infinity;
+ const quality=!rated.length?'Unrated':rated.length>=10&&sources>=3&&age<=7?'High':rated.length>=4&&sources>=2&&age<=30?'Moderate':'Low';
+ const score=arr=>arr.length<2?null:100*arr.reduce((s,r)=>s+(['Buy','Bullish'].includes(r[3])?1:['Sell','Bearish'].includes(r[3])?-1:0),0)/arr.length;
+ const first=score(rated.filter(r=>r[2]<cut)),last=score(rated.filter(r=>r[2]>=cut));
+ const change=n<7||first===null||last===null?null:Math.round(last-first);
+ const move=bars.length>=2&&bars[0][0]<cut&&bars.at(-1)[0]>=cut?100*(bars.at(-1)[1]/bars[0][1]-1):null;
+ const divergence=change!==null&&move!==null&&Math.abs(change)>=20&&Math.abs(move)>=2&&change*move<0;
+ return {quality,change,move,divergence,detail:rated.length+' classified · '+sources+' sources · Latest label '+(rated[0]?.[2]||'—')};
+}
 function render(){
- const all=[...data.tags.map(r=>[...r,'HotCopper']),...data.posts].filter(r=>data.names[r[1]]&&(!$('source').value||r[5]===$('source').value)).sort((a,b)=>b[2].localeCompare(a[2]));
+ const all=[...data.tags.map(r=>[...r,'HotCopper']),...data.posts].filter(r=>data.names[r[1]]&&(!$('source').value?r[5]!=='Aussie Stock Forums':r[5]===$('source').value)).sort((a,b)=>b[2].localeCompare(a[2]));
  const sources=Object.entries(data.sources);
  $('health').textContent='Public feeds checked '+(data.scan?new Date(data.scan).toLocaleString('en-AU',{timeZone:'Australia/Sydney'})+' Sydney':'—')+' · Successful checks '+sources.map(([s,list])=>s+' '+list.length+'/'+Object.keys(data.names).length).join(' · ');
  const a=date(n-1),z=date(0),prev=date(2*n-1),cur=all.filter(r=>r[2]>=a&&r[2]<=z),old=all.filter(r=>r[2]>=prev&&r[2]<a);
@@ -38,15 +50,22 @@ function render(){
  $('brief').textContent=cur.length?cur.length+' sampled posts across '+new Set(cur.map(r=>r[1])).size+' companies · '+a+' to '+z:'No sampled posts in this window. Try a longer period.';
  $('totals').replaceChildren();counts(cur).forEach((v,i)=>el('strong',v+' '+names[i],$('totals')));
  const rising=groups.filter(g=>g.rows.length>=2&&g.delta>0).sort((a,b)=>b.delta-a.delta).slice(0,3);
- $('trend').textContent=rising.length&&old.length?'Largest increases in sampled posts · '+rising.map(g=>g.t+' '+g.prior+' → '+g.rows.length).join('   ·   '):'Too few comparable observations to rank increases.';
+ $('trend').textContent=n<=180&&rising.length&&old.length?'Largest increases in sampled posts · '+rising.map(g=>g.t+' '+g.prior+' → '+g.rows.length).join('   ·   '):'Too few comparable observations to rank increases.';
  const q=$('lookup').value.trim().toUpperCase(),out=$('results');out.replaceChildren();
  const matches=groups.filter(g=>(!$('only').checked||g.rows.length)&&(g.t+' '+data.names[g.t]).toUpperCase().includes(q));
  for(const {t,rows,prior} of matches.slice(0,limit)){
+ const m=signals(rows,data.prices[t].filter(r=>r[0]>=a&&r[0]<=z),n,date(Math.floor(n/2)-1),z);
  const box=el('details','',out),head=el('summary','',box);
  el('b',t,head);el('span',data.names[t],head);
  el('small',rows.length?counts(rows).map((v,i)=>v?v+' '+names[i]:'').filter(Boolean).join(' · '):'No sample',head);
+ if(rows.length){
+ const label=el('span',m.quality==='Unrated'?'Discussion only':m.quality+' confidence'+(m.change===null?'':' · Momentum '+(m.change>0?'+':'')+m.change+' pp')+(m.divergence?' · Price divergence':''),head);
+ label.style.gridColumn='2 / -1';
+ }
  box.ontoggle=()=>{if(!box.open||box.children.length>1)return;
- el('p','Previous period · '+prior+' sampled posts. Current period · '+rows.length+'.',box);const missing=sources.filter(([,list])=>!list.includes(t)).map(([s])=>s);
+ el('p',m.detail,box);
+ el('p',(m.change===null?'Insufficient labels to compare halves':'Sentiment change '+m.change+' percentage points')+' · '+(m.move===null?'Price comparison unavailable':'Price '+m.move.toFixed(1)+'%'),box);
+ if(n<=180)el('p','Previous period · '+prior+' sampled posts. Current period · '+rows.length+'.',box);const missing=sources.filter(([,list])=>!list.includes(t)).map(([s])=>s);
  if(missing.length)el('p','Check unavailable · '+missing.join(', '),box);
  chart(t,rows,box);
  for(const r of rows){const l=el('a',r[2]+' · '+r[3]+' · '+r[5]+' ↗',box);l.href=r[4];l.rel='noreferrer';l.target='_blank'}
