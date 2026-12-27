@@ -110,7 +110,7 @@ Automated selections may miss context. Check the original wording and later upda
 
 [TLX](https://asxbiotech.com.au/companies/tlx/)
 
-### [Telix resubmitted its US FDA Biologics License Application for TLX250-Px (Zircaix) kidney cancer PET imaging agent, addressing all Complete Response Letter items, with a US decision expected in 2027.](https://announcements.asx.com.au/asxpdf/20261216/pdf/077wpd58skt1m5.pdf)
+### [Telix resubmitted its US FDA Biologics License Application for TLX250-Px (Zircaix), a PET imaging agent for clear cell renal cell carcinoma, addressing all Complete Response Letter items, with a decision expected in 2027.](https://announcements.asx.com.au/asxpdf/20261216/pdf/077wpd58skt1m5.pdf)
 
 16 Dec 2026 · Automated filing match
 
@@ -131,6 +131,12 @@ Automated selections may miss context. Check the original wording and later upda
 ### [InForm and InVue 510(k)s were filed in October 2026 with clearances anticipated by October 2027; pro-forma cash of about A$19.3 million funds the company into late 2027 if fully subscribed.](https://announcements.asx.com.au/asxpdf/20261215/pdf/077vq08z1jg96b.pdf)
 
 15 Dec 2026 · Automated filing match
+
+[IMR](https://asxbiotech.com.au/companies/imr/)
+
+### [Amsterdam UMC bought Imricor's NorthStar iMR mapping and guidance system for a dedicated interventional MR lab, the first built on the Philips and Imricor iMR lab solution launched in August 2026.](https://announcements.asx.com.au/asxpdf/20261214/pdf/077szrjfcvxj8x.pdf)
+
+14 Dec 2026 · Automated filing match
 
 [NX1](https://asxbiotech.com.au/companies/nx1/)
 
@@ -242,7 +248,7 @@ Automated selections may miss context. Check the original wording and later upda
 
 [CUV](https://asxbiotech.com.au/companies/cuv/)
 
-### [Clinuvel is building long-acting injectable manufacturing in Singapore, investing S$30M from 2026 to 2030 with first validation batches expected in 2027, and a larger plant planned for North America.](https://announcements.asx.com.au/asxpdf/20261201/pdf/0779nwkn87g8pz.pdf)
+### [Clinuvel is building long-acting injectable manufacturing capacity in Singapore, investing about S$30 million from 2026 to 2030 with first validation batches expected in 2027, and plans a larger North American plant.](https://announcements.asx.com.au/asxpdf/20261201/pdf/0779nwkn87g8pz.pdf)
 
 1 Dec 2026 · Automated filing match
 
@@ -392,7 +398,7 @@ Automated selections may miss context. Check the original wording and later upda
 
 [PME](https://asxbiotech.com.au/companies/pme/)
 
-### [Pro Medicus signed a 10-year, A$128m contract with NYC Health + Hospitals for the cloud-based Visage 7 platform, with go-live targeted for late Q3 of calendar 2027.](https://announcements.asx.com.au/asxpdf/20261120/pdf/076tz5gz94wczz.pdf)
+### [Pro Medicus signed a 10-year, A$128 million transaction-based contract with NYC Health + Hospitals for the full cloud-based Visage 7 platform, with go-live targeted for late Q3 of calendar 2027.](https://announcements.asx.com.au/asxpdf/20261120/pdf/076tz5gz94wczz.pdf)
 
 20 Nov 2026 · Automated filing match
 
@@ -455,12 +461,6 @@ Automated selections may miss context. Check the original wording and later upda
 ### [Sheba activation expected by year-end. Phase 3 depends on results, funding and regulatory consultation.](https://announcements.asx.com.au/asxpdf/20261118/pdf/076qnpvf83zxw2.pdf)
 
 18 Nov 2026 · Research note
-
-[BOT](https://asxbiotech.com.au/companies/bot/)
-
-### [A peer-reviewed JAAD article on 20,667 US Sofdra prescriptions found 194 reports of 431 adverse events consistent with the known safety profile, reaffirming a favourable benefit-risk profile.](https://announcements.asx.com.au/asxpdf/20261117/pdf/076p7v6by9bzcp.pdf)
-
-17 Nov 2026 · Automated filing match
 
 [MYX](https://asxbiotech.com.au/companies/myx/)
 
@@ -560,7 +560,7 @@ Automated selections may miss context. Check the original wording and later upda
 
 [MYX](https://asxbiotech.com.au/companies/myx/)
 
-### [Mayne Pharma agreed to sell its International segment to Evaris Pharma for $55.5m cash (0.79x FY26 revenue of $70.7m), subject to ACCC approval, completion expected 3Q FY27, leaving a US-only business.](https://announcements.asx.com.au/asxpdf/20261106/pdf/0769dsgny79nbx.pdf)
+### [Mayne Pharma signed a binding agreement to sell Mayne Pharma International to Evaris Pharma for $55.5 million cash, subject to working capital adjustments and ACCC clearance, with completion expected 3Q FY27.](https://announcements.asx.com.au/asxpdf/20261106/pdf/0769dsgny79nbx.pdf)
 
 6 Nov 2026 · Automated filing match
 
@@ -1028,7 +1028,7 @@ Automated selections may miss context. Check the original wording and later upda
 
 [PME](https://asxbiotech.com.au/companies/pme/)
 
-### [Pro Medicus signed a 7-year, A$24m contract with Billings Clinic - Logan Health for the full Visage 7 cloud stack, with go-live targeted for Q1 calendar 2027.](https://announcements.asx.com.au/asxpdf/20261019/pdf/075gn1h4np77gw.pdf)
+### [Pro Medicus subsidiary Visage Imaging signed a 7-year, A$24 million contract with Billings Clinic - Logan Health for its cloud-based Visage 7 platform, with go-live targeted for Q1 CY2027.](https://announcements.asx.com.au/asxpdf/20261019/pdf/075gn1h4np77gw.pdf)
 
 19 Oct 2026 · Automated filing match
 
@@ -1220,7 +1220,7 @@ Automated selections may miss context. Check the original wording and later upda
 
 [ACW](https://asxbiotech.com.au/companies/acw/)
 
-### [Actinogen's XanaMIA Phase 2b/3 Alzheimer's trial completed its last patient visit with 247 participants; topline results remain on track for November 2026.](https://announcements.asx.com.au/asxpdf/20260923/pdf/074dkqm3kzp0c2.pdf)
+### [Actinogen's XanaMIA Phase 2b/3 Alzheimer's trial of oral Xanamem completed its final patient visit with 247 participants, and topline results remain on track for November 2026.](https://announcements.asx.com.au/asxpdf/20260923/pdf/074dkqm3kzp0c2.pdf)
 
 23 Sep 2026 · Automated filing match
 
@@ -2286,12 +2286,6 @@ Automated selections may miss context. Check the original wording and later upda
 
 5 May 2026 · Automated filing match
 
-[IMR](https://asxbiotech.com.au/companies/imr/)
-
-### [Imricor expects cash reserves of about A$102.9 million (US$74.1 million) after costs.](https://announcements.asx.com.au/asxpdf/20260504/pdf/06z65lj57tx2nj.pdf)
-
-4 May 2026 · Automated filing match
-
 [PYC](https://asxbiotech.com.au/companies/pyc/)
 
 ### [VP-001 targets Retinitis Pigmentosa type 11 and PYC-001 targets Autosomal Dominant Optic Atrophy, both blinding eye diseases of childhood.](https://announcements.asx.com.au/asxpdf/20260504/pdf/06z65ybpvyq2g7.pdf)
@@ -2867,6 +2861,12 @@ Automated selections may miss context. Check the original wording and later upda
 ### [FY26 revenue guidance was raised to US$85 million, up 21% year on year, from US$81.9 million in the prospectus, with H2 revenue expected to exceed H1.](https://announcements.asx.com.au/asxpdf/20260128/pdf/06vms5t4nqphg7.pdf)
 
 28 Jan 2026 · Automated filing match
+
+[BOT](https://asxbiotech.com.au/companies/bot/)
+
+### [Market research showed 90% of healthcare professionals expect to increase Sofdra prescribing volume in the next six months.](https://announcements.asx.com.au/asxpdf/20260127/pdf/06vl88qmr5n6fq.pdf)
+
+27 Jan 2026 · Automated filing match
 
 [CYC](https://asxbiotech.com.au/companies/cyc/)
 

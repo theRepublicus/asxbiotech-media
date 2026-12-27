@@ -314,7 +314,7 @@ The scheme meeting is expected in late January 2027 and implementation in March 
 [Automated filing match](https://announcements.asx.com.au/asxpdf/20261117/pdf/076p3c2f8vv7cz.pdf)
 
 6 Nov 2026
-Mayne Pharma agreed to sell its International segment to Evaris Pharma for $55.5m cash (0.79x FY26 revenue of $70.7m), subject to ACCC approval, completion expected 3Q FY27, leaving a US-only business.
+Mayne Pharma signed a binding agreement to sell Mayne Pharma International to Evaris Pharma for $55.5 million cash, subject to working capital adjustments and ACCC clearance, with completion expected 3Q FY27.
 
 [Automated filing match](https://announcements.asx.com.au/asxpdf/20261106/pdf/0769dsgny79nbx.pdf)
 

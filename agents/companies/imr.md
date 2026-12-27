@@ -229,6 +229,11 @@ Module 4, the fourth and final PMA module containing VISABL-AFL pivotal data, is
 
 [Automated filing match](https://announcements.asx.com.au/asxpdf/20261215/pdf/077vgs0fbrp55b.pdf)
 
+14 Dec 2026
+Amsterdam UMC bought Imricor's NorthStar iMR mapping and guidance system for a dedicated interventional MR lab, the first built on the Philips and Imricor iMR lab solution launched in August 2026.
+
+[Automated filing match](https://announcements.asx.com.au/asxpdf/20261214/pdf/077szrjfcvxj8x.pdf)
+
 8 Oct 2026
 Module 3 was submitted on 11 June 2026, and Module 4 submission is targeted for November, completing all submissions.
 
@@ -258,11 +263,6 @@ Imricor launched US commercial operations, with Rady Children's Hospital in San 
 The PMA seeks approval for treating type I atrial flutter under real-time interventional MR guidance.
 
 [Automated filing match](https://announcements.asx.com.au/asxpdf/20260611/pdf/070j3tr14gc3yd.pdf)
-
-4 May 2026
-Imricor expects cash reserves of about A$102.9 million (US$74.1 million) after costs.
-
-[Automated filing match](https://announcements.asx.com.au/asxpdf/20260504/pdf/06z65lj57tx2nj.pdf)
 
 Directors · 15 Dec 2026
 

@@ -205,7 +205,7 @@ The product is now available to Visage 7 customers in the US; the filing gives n
 [Automated filing match](https://announcements.asx.com.au/asxpdf/20261125/pdf/07717b4r741w06.pdf)
 
 20 Nov 2026
-Pro Medicus signed a 10-year, A$128m contract with NYC Health + Hospitals for the cloud-based Visage 7 platform, with go-live targeted for late Q3 of calendar 2027.
+Pro Medicus signed a 10-year, A$128 million transaction-based contract with NYC Health + Hospitals for the full cloud-based Visage 7 platform, with go-live targeted for late Q3 of calendar 2027.
 
 [Automated filing match](https://announcements.asx.com.au/asxpdf/20261120/pdf/076tz5gz94wczz.pdf)
 
@@ -215,7 +215,7 @@ Next step: go-live targeted for late Q2 to early Q3 of calendar 2027, with plann
 [Automated filing match](https://announcements.asx.com.au/asxpdf/20261021/pdf/075kqbn12gk07j.pdf)
 
 19 Oct 2026
-Pro Medicus signed a 7-year, A$24m contract with Billings Clinic - Logan Health for the full Visage 7 cloud stack, with go-live targeted for Q1 calendar 2027.
+Pro Medicus subsidiary Visage Imaging signed a 7-year, A$24 million contract with Billings Clinic - Logan Health for its cloud-based Visage 7 platform, with go-live targeted for Q1 CY2027.
 
 [Automated filing match](https://announcements.asx.com.au/asxpdf/20261019/pdf/075gn1h4np77gw.pdf)
 

@@ -251,7 +251,7 @@ Shareholder vote expected 2 April 2027 and implementation 20 April 2027, subject
 [Automated filing match](https://announcements.asx.com.au/asxpdf/20261204/pdf/077gc5r9zl1qnm.pdf)
 
 1 Dec 2026
-Clinuvel is building long-acting injectable manufacturing in Singapore, investing S$30M from 2026 to 2030 with first validation batches expected in 2027, and a larger plant planned for North America.
+Clinuvel is building long-acting injectable manufacturing capacity in Singapore, investing about S$30 million from 2026 to 2030 with first validation batches expected in 2027, and plans a larger North American plant.
 
 [Automated filing match](https://announcements.asx.com.au/asxpdf/20261201/pdf/0779nwkn87g8pz.pdf)
 

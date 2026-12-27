@@ -301,7 +301,7 @@ Management guidance history
 Statements reflect their publication dates. Automated matches may include context beyond management guidance.
 
 16 Dec 2026
-Telix resubmitted its US FDA Biologics License Application for TLX250-Px (Zircaix) kidney cancer PET imaging agent, addressing all Complete Response Letter items, with a US decision expected in 2027.
+Telix resubmitted its US FDA Biologics License Application for TLX250-Px (Zircaix), a PET imaging agent for clear cell renal cell carcinoma, addressing all Complete Response Letter items, with a decision expected in 2027.
 
 [Automated filing match](https://announcements.asx.com.au/asxpdf/20261216/pdf/077wpd58skt1m5.pdf)
 
