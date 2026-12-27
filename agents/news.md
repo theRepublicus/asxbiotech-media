@@ -4,7 +4,7 @@ Canonical source: https://asxbiotech.com.au/news/
 
 ## ASX biotech news
 
-[What Retail Is Watching · Retail Sentiment Tracker →](https://asxbiotech.com.au/retail-sentiment/)
+[Deep dive · FivepHusion and the ten-patient test →](https://asxbiotech.com.au/research/fivephusion/) [What Retail Is Watching · Retail Sentiment Tracker →](https://asxbiotech.com.au/retail-sentiment/)
 
 ### Company news
 

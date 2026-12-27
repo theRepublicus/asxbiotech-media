@@ -4,6 +4,8 @@ Canonical source: https://asxbiotech.com.au/tools/
 
 ## Research tools
 
+[Deep dive · FivepHusion and the ten-patient test →](https://asxbiotech.com.au/research/fivephusion/)
+
 ETF comparison · 7 funds
 
 ### [Biotech ETF Tracker | ASX and international rankings →](https://asxbiotech.com.au/biotech-etfs/)

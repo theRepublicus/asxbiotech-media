@@ -53,6 +53,7 @@ Use the profile for reported facts and the analysis for interpretation. Check th
 - [What South Korea changes for Racura’s CPACS trial](https://asxbiotech.com.au/agents/news/retail-cpacs-korea.md)
 - [Mesoblast’s Ryoncil sales rose 44% and fell 22%. Both figures are right](https://asxbiotech.com.au/agents/news/retail-ryoncil-sales.md)
 - [Why more Sofdra prescriptions left Botanix net revenue flat](https://asxbiotech.com.au/agents/news/retail-sofdra-prescriptions.md)
+- [FivepHusion and the ten-patient test](https://asxbiotech.com.au/agents/research/fivephusion.md)
 - [Retail Sentiment Tracker](https://asxbiotech.com.au/agents/retail-sentiment.md)
 - [ASX biotechs with less September cash cover had higher median share growth in the year to June](https://asxbiotech.com.au/agents/sector/biotech-monthly-2026-12.md)
 - [Eight ASX healthcare companies cross a year of cash cover only if unused facilities count](https://asxbiotech.com.au/agents/sector/cash-runway-unused-facilities-2026.md)
