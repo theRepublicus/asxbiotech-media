@@ -6,21 +6,6 @@ Canonical source: https://asxbiotech.com.au/companies/pkp/
 
 ASX · PKP / Life sciences
 
-A$0.013 Last price · retrieved 27 Dec 2026
-
-Market cap
-
-A$14.76m
-
-Volume
-
-1,033,542
-
-52-week range
-
-$0.010 – $0.021
-
-[View price chart ↓](https://asxbiotech.com.au/companies/pkp/#chart)
 [Cash on hand ↘ A$0.813m 30 Sep 2026](https://asxbiotech.com.au/companies/pkp/#funds) [Cash runway ↘ 7.7 months At reported outflow from 30 Sep 2026](https://asxbiotech.com.au/companies/pkp/#funds) [Ownership dilution ↘ 38.09% 31 Mar 2025 to 31 Mar 2026](https://asxbiotech.com.au/companies/pkp/#ownership) [Next milestone ↘ Timing unconfirmed Beverage production and operating cash flow](https://asxbiotech.com.au/companies/pkp/#catalysts)
 
 [Filings](https://asxbiotech.com.au/companies/pkp/#announcements) [Watch](https://asxbiotech.com.au/companies/pkp/#catalysts) [Financials](https://asxbiotech.com.au/companies/pkp/#financials) [Dilution](https://asxbiotech.com.au/companies/pkp/#ownership) [Company](https://asxbiotech.com.au/companies/pkp/#company) [Guidance history](https://asxbiotech.com.au/companies/pkp/#guidance)
@@ -32,21 +17,6 @@ $0.010 – $0.021
 ### Snapshot
 
 [ASX profile](https://www.asx.com.au/markets/company/pkp)
-
-Peak Processing is a leading FMCG organisation specialising in the manufacturing, sales, and
-distribution of THC beverages in regulated global markets, including USA and Canada.
-
-Shares on issue
-
-1,341.69m
-
-Listed
-
-21 Sep 2018
-
-Price source
-
-[ASX snapshot](https://asx.api.markitdigital.com/asx-research/1.0/companies/PKP/header)
 
 ### Announcements
 
@@ -195,15 +165,6 @@ Peak expected wage support to continue into the second quarter of FY27.
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261030/pdf/0762hlj6hgst6l.pdf)
 
-Directors · 27 Dec 2026
-
-Mr Manik Pujara Non Exec. Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/PKP/about)
-
-Mr Barry Katzman Managing Director, CEO [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/PKP/about)
-
-Mr Zakary Fleisher-Sharbanee Executive Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/PKP/about)
-
-Mr Matt Adams Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/PKP/about)
 [Analysis · Does beverage production growth release or consume cash? →](https://asxbiotech.com.au/company-research/pkp/)
 
 [All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

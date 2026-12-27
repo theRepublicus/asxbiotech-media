@@ -6,21 +6,6 @@ Canonical source: https://asxbiotech.com.au/companies/ivg/
 
 ASX · IVG / Life sciences
 
-A$0.026 Last price · retrieved 27 Dec 2026
-
-Market cap
-
-A$13.93m
-
-Volume
-
-0
-
-52-week range
-
-$0.019 – $0.055
-
-[View price chart ↓](https://asxbiotech.com.au/companies/ivg/#chart)
 [Cash on hand ↘ 3.198m Quarterly](https://asxbiotech.com.au/companies/ivg/#funds) [Cash runway ↘ 21.1 months At reported outflow from Quarterly](https://asxbiotech.com.au/companies/ivg/#funds) [Ownership dilution ↘ 0.00% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/ivg/#ownership) [Next milestone ↘ September 2027 · Company target Curtin research program scheduled end](https://asxbiotech.com.au/companies/ivg/#catalysts)
 
 [Filings](https://asxbiotech.com.au/companies/ivg/#announcements) [Catalysts](https://asxbiotech.com.au/companies/ivg/#catalysts) [Financials](https://asxbiotech.com.au/companies/ivg/#financials) [Dilution](https://asxbiotech.com.au/companies/ivg/#ownership) [Company](https://asxbiotech.com.au/companies/ivg/#company) [Guidance history](https://asxbiotech.com.au/companies/ivg/#guidance)
@@ -32,20 +17,6 @@ $0.019 – $0.055
 ### Snapshot
 
 [ASX profile](https://www.asx.com.au/markets/company/ivg)
-
-Mineral exploration company focused on the discovery and development of critical mineral resources in Tanzania and South Australia.
-
-Shares on issue
-
-535.94m
-
-Listed
-
-19 Mar 2004
-
-Price source
-
-[ASX snapshot](https://asx.api.markitdigital.com/asx-research/1.0/companies/IVG/header)
 
 ### Announcements
 
@@ -169,17 +140,6 @@ The company reported that the research collaboration runs to September 2027.
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261021/pdf/075l51gv5fhgnw.pdf)
 
-Directors · 27 Dec 2026
-
-Mr Simon Taylor Non Exec. Chair, Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/IVG/about)
-
-Mr Andrew Lawson Managing Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/IVG/about)
-
-Mr Andrew Boyd Executive Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/IVG/about)
-
-Mr Dominic Allen Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/IVG/about)
-
-Mr Anastasios Arima Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/IVG/about)
 [Analysis · What would turn the Curtin research into a commercial asset? →](https://asxbiotech.com.au/company-research/ivg/)
 
 [All companies →](https://asxbiotech.com.au/companies/) [Investor discussions →](https://therepublicus.github.io/asxbiotech/community/)

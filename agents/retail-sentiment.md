@@ -2,11 +2,11 @@
 
 Canonical source: https://asxbiotech.com.au/retail-sentiment/
 
-Community activity · 166 companies
+Community activity · 164 companies
 
 ## Retail Sentiment Tracker
 
-Hourly collection · Helix checked 27 Dec 2026, 18:26 AEDT · Latest HotCopper tag 2026-12-22
+Hourly collection · Helix checked 27 Dec 2026, 21:14 AEDT · Latest HotCopper tag 2026-12-22
 
 67 sampled HotCopper tags across 44 companies in 30 days.
 
