@@ -21,20 +21,6 @@
       ]
     },
     {
-      "url": "https://announcements.asx.com.au/asxpdf/20261030/pdf/0760l94jlh0p8z.pdf",
-      "asxPathDate": "2026-10-30",
-      "citedBy": [
-        "https://asxbiotech.com.au/companies/nx1/"
-      ]
-    },
-    {
-      "url": "https://announcements.asx.com.au/asxpdf/20260731/pdf/072901nvfg1vpy.pdf",
-      "asxPathDate": "2026-07-31",
-      "citedBy": [
-        "https://asxbiotech.com.au/companies/nx1/"
-      ]
-    },
-    {
       "url": "https://announcements.asx.com.au/asxpdf/20260706/pdf/071f1f4k30dnm4.pdf",
       "asxPathDate": "2026-07-06",
       "citedBy": [
@@ -46,6 +32,20 @@
       "asxPathDate": "2026-03-31",
       "citedBy": [
         "https://asxbiotech.com.au/capital-raises/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260129/pdf/06vq3s4w60hkrj.pdf",
+      "asxPathDate": "2026-01-29",
+      "citedBy": [
+        "https://asxbiotech.com.au/companies/nx1/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20260129/pdf/06vq3l651jwmyq.pdf",
+      "asxPathDate": "2026-01-29",
+      "citedBy": [
+        "https://asxbiotech.com.au/companies/nx1/"
       ]
     }
   ],
