@@ -225,7 +225,7 @@ Management guidance history
 Statements reflect their publication dates. Automated matches may include context beyond management guidance.
 
 15 Dec 2026
-InForm and InVue were filed as 510(k)s with the US FDA in October 2026, with clearances anticipated by October 2027, subject to FDA review.
+InForm and InVue 510(k)s were filed in October 2026 with clearances anticipated by October 2027; pro-forma cash of about A$19.3 million funds the company into late 2027 if fully subscribed.
 
 [Automated filing match](https://announcements.asx.com.au/asxpdf/20261215/pdf/077vq08z1jg96b.pdf)
 

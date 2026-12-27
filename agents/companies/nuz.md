@@ -211,7 +211,7 @@ Management guidance history
 Statements reflect their publication dates. Automated matches may include context beyond management guidance.
 
 11 Dec 2026
-Topline results from Regimen I of the Phase 2/3 HEALEY ALS Platform Trial are anticipated in late Q2 CY27.
+13,330,926 new shares issued 11 December 2026 at A$0.068; trading expected from 14 December 2026.
 
 [Automated filing match](https://announcements.asx.com.au/asxpdf/20261211/pdf/077qwdsvmd1c0s.pdf)
 

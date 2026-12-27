@@ -284,8 +284,13 @@ Management guidance history
 
 Statements reflect their publication dates. Automated matches may include context beyond management guidance.
 
+25 Nov 2026
+Both diagnostic Phase III trials have closed recruitment; AMPLIFY has completed follow-up and the last CLARIFY participants are expected to finish follow-up within weeks.
+
+[Automated filing match](https://announcements.asx.com.au/asxpdf/20261125/pdf/0771610vtrnff0.pdf)
+
 19 Nov 2026
-AMPLIFY is a single-arm, open-label trial targeting about 220 participants with PSA above 0.2 ng/mL, with the target enrolment reached in March 2026.
+AMPLIFY began in May 2025 targeting about 220 participants with PSA above 0.2 ng/mL across US and Australian sites; enrolment target was reached in March 2026.
 
 [Automated filing match](https://announcements.asx.com.au/asxpdf/20261119/pdf/076s8cdbb8db0l.pdf)
 
@@ -318,11 +323,6 @@ The non-dilutive funding extends cash runway and supports the Targeted Copper Th
 The agreement builds on a Master Services Agreement and 67Cu clinical supply agreement from November 2024, ahead of an anticipated commercial launch after the Phase III AMPLIFY and CLARIFY trials.
 
 [Automated filing match](https://announcements.asx.com.au/asxpdf/20260414/pdf/06yg127rxk941f.pdf)
-
-25 Mar 2026
-The supply is intended for the anticipated commercial launch of 64Cu-SAR-bisPSMA, subject to completing the Phase III AMPLIFY and CLARIFY trials and FDA NDA approval.
-
-[Automated filing match](https://announcements.asx.com.au/asxpdf/20260325/pdf/06xscqkkc2qfl3.pdf)
 
 Directors · 15 Dec 2026
 

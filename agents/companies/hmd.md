@@ -192,11 +192,6 @@ Management guidance history
 
 Statements reflect their publication dates. Automated matches may include context beyond management guidance.
 
-15 Dec 2026
-The pilot involves up to 50 women and targets prenatal hypertension, postpartum hypertension and postpartum depression, led by Dr Teresa Byrd.
-
-[Automated filing match](https://announcements.asx.com.au/asxpdf/20261215/pdf/077vjmbgnl6ld5.pdf)
-
 14 Jul 2026
 HeraMED and Lee Health are progressing final internal sign-off for Phase 2, with a decision targeted in the coming weeks.
 

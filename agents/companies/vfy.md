@@ -194,6 +194,11 @@ Management guidance history
 
 Statements reflect their publication dates. Automated matches may include context beyond management guidance.
 
+17 Nov 2026
+Management expects FDA listing of the Guardion as a Class II medical device in the coming weeks, which it calls a significant milestone.
+
+[Automated filing match](https://announcements.asx.com.au/asxpdf/20261117/pdf/076pj4vsgzgx7p.pdf)
+
 28 Oct 2026
 US FDA medical device listing remains on track for late 2026, with pre-commercial device deployments being prepared.
 
@@ -228,11 +233,6 @@ FDA medical device registration for the Guardion is targeted for H1 FY2027.
 It signed an exclusive 12-month strategic commercial agreement with IMV Technologies on 15 January 2026 for animal reproduction cryopreservation, with a long-term agreement expected on completion.
 
 [Automated filing match](https://announcements.asx.com.au/asxpdf/20260129/pdf/06vp5y60jsw6cp.pdf)
-
-15 Jan 2026
-Monthly revenues will be generated during the term, with milestone payments ahead of an anticipated long-term commercial agreement.
-
-[Automated filing match](https://announcements.asx.com.au/asxpdf/20260115/pdf/06v8n46rw9htv4.pdf)
 
 Directors · 15 Dec 2026
 

@@ -272,12 +272,12 @@ Management guidance history
 Statements reflect their publication dates. Automated matches may include context beyond management guidance.
 
 26 Nov 2026
-CurveBeam AI expects no material reduction in HiRise placements and is progressing a pipeline of more than 100 US prospects.
+CurveBeam says the US agreement generated fewer placements than expected and its exclusivity limited bundled programs with other orthopaedic companies.
 
 [Automated filing match](https://announcements.asx.com.au/asxpdf/20261126/pdf/0772sy1kkf8v8h.pdf)
 
 19 Nov 2026
-The company expects the next A$1 million milestone investment, at A$0.405 per share, within the quarter.
+The next milestone investment of A$1 million at A$0.405 per share is expected this quarter, triggered by NMPA clearance announced on 13 October 2026.
 
 [Automated filing match](https://announcements.asx.com.au/asxpdf/20261119/pdf/076sbrvtrf5vg8.pdf)
 

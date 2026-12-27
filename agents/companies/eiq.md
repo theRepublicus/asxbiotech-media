@@ -208,14 +208,9 @@ Echo IQ reported A$105.524m in net financing cash flow from the A$110m placement
 [September quarter report, pp. 7, 10–11](https://announcements.asx.com.au/asxpdf/20261026/pdf/075rh4w2nf0yd9.pdf)
 
 12 Oct 2026
-A meeting with the FDA on the appeal is expected within the next 30 days.
+Next step: a meeting with the FDA expected within 30 days, after which the company expects greater clarity on the pathway.
 
 [Automated filing match](https://announcements.asx.com.au/asxpdf/20261012/pdf/0756g5dcfcg4ym.pdf)
-
-8 Sep 2026
-Echo IQ believes there is a pathway to clearance under the 510(k) route and intends to engage the FDA and assess administrative and regulatory options.
-
-[Automated filing match](https://announcements.asx.com.au/asxpdf/20260908/pdf/073w1vm96np9kz.pdf)
 
 1 Jul 2026
 After the June quarter closed, Echo IQ announced commitments for 75,862,069 new shares at A$1.45 each. It planned to use the proceeds for US expansion and product development. The June share count predates this placement.
@@ -241,6 +236,11 @@ Echo IQ completed the formal 510(k) submission to the US FDA for EchoSolv HF, wi
 Mayo Clinic Platform validation study of EchoSolv HF has begun, described as the final requirement before an FDA submission, with clearance targeted in H2 CY25.
 
 [Automated filing match](https://announcements.asx.com.au/asxpdf/20250701/pdf/06l9z3w9dg65y0.pdf)
+
+24 Dec 2024
+Pre-submission meeting requested with the FDA for EchoSolv HF, citing studies where the AI alone detected 86% of heart failure cases versus 46% in standard practice; clearance targeted H2 CY2025.
+
+[Automated filing match](https://announcements.asx.com.au/asxpdf/20241224/pdf/06d0n0zzlglwp0.pdf)
 
 Directors · 15 Dec 2026
 

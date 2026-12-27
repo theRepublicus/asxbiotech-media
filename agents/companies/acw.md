@@ -210,7 +210,7 @@ Cash was $15.9m at September end, or about $21.9m pro forma with an expected R&D
 [Automated filing match](https://announcements.asx.com.au/asxpdf/20261019/pdf/075h0zdl7ff222.pdf)
 
 23 Sep 2026
-Actinogen confirmed the final participant visit in the XanaMIA Phase 2b/3 Alzheimer's trial occurred in the USA, with topline results on track for November 2026.
+Actinogen's XanaMIA Phase 2b/3 Alzheimer's trial completed its last patient visit with 247 participants; topline results remain on track for November 2026.
 
 [Automated filing match](https://announcements.asx.com.au/asxpdf/20260923/pdf/074dkqm3kzp0c2.pdf)
 

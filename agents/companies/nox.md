@@ -200,18 +200,8 @@ Management guidance history
 
 Statements reflect their publication dates. Automated matches may include context beyond management guidance.
 
-17 Dec 2026
-Noxopharm expects the research to broaden the scope of its Sofra assets, which use synthetic short RNAs to regulate chronic inflammation and cancer-associated immune responses.
-
-[Automated filing match](https://announcements.asx.com.au/asxpdf/20261217/pdf/077y4krm6m6328.pdf)
-
-16 Dec 2026
-Funds are directed to evaluating lead program SOF-SKN in lupus patients, which the company expects to begin in 2027.
-
-[Automated filing match](https://announcements.asx.com.au/asxpdf/20261216/pdf/077wpw399vkgf0.pdf)
-
 9 Dec 2026
-Governance approval is expected in the coming weeks, with first dosing targeted for Q1 CY27 and initial efficacy signals expected in Q2 CY27.
+Recruitment starts only after hospital governance approval, expected in the coming weeks; first dosing is targeted for Q1 CY27 and initial efficacy signals in Q2 CY27.
 
 [Automated filing match](https://announcements.asx.com.au/asxpdf/20261209/pdf/077mz257h7dpx9.pdf)
 
@@ -239,6 +229,16 @@ The global inhaled therapies market was valued at about US$11.6 billion in 2024 
 The Board said it expects to announce a successor in the very near future.
 
 [Automated filing match](https://announcements.asx.com.au/asxpdf/20260414/pdf/06yg8z0454qkqh.pdf)
+
+27 Feb 2026
+Cutaneous lupus is the first target indication, with the global CLE market cited as worth more than US$3.3 billion.
+
+[Automated filing match](https://announcements.asx.com.au/asxpdf/20260227/pdf/06wvrsq67krg69.pdf)
+
+30 Jan 2026
+The company expects to start Phase II-enabling studies in the near future.
+
+[Automated filing match](https://announcements.asx.com.au/asxpdf/20260130/pdf/06vrchrf9pgvc3.pdf)
 
 Directors · 15 Dec 2026
 

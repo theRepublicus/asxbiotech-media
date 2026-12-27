@@ -197,7 +197,7 @@ Management guidance history
 Statements reflect their publication dates. Automated matches may include context beyond management guidance.
 
 3 Dec 2026
-More than 130 patients are now enrolled in the Phase 3 trial of RECCE 327 Topical Gel for diabetic foot infections, up from 90 on 20 October 2026, with an approvable interim analysis targeted at 155 patients.
+Next step: the DMC's formal recommendations, expected later in December 2026, which Recce will announce once evaluated.
 
 [Automated filing match](https://announcements.asx.com.au/asxpdf/20261203/pdf/077f5xn0lxvzsv.pdf)
 

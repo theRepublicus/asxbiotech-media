@@ -54,9 +54,9 @@ Automated selections may miss context. Check the original wording and later upda
 
 17 Dec 2026 · ASX filing, p. 1
 
-[NOX](https://asxbiotech.com.au/companies/nox/)
+[NYR](https://asxbiotech.com.au/companies/nyr/)
 
-### [Noxopharm expects the research to broaden the scope of its Sofra assets, which use synthetic short RNAs to regulate chronic inflammation and cancer-associated immune responses.](https://announcements.asx.com.au/asxpdf/20261217/pdf/077y4krm6m6328.pdf)
+### [Nine of a targeted 100 evaluable patients are dosed; Sunshine Hospital (VIC) is the sixth active site, Auckland City Hospital has regulatory approval and Singapore applications are submitted.](https://announcements.asx.com.au/asxpdf/20261217/pdf/077y82lnk4c0c7.pdf)
 
 17 Dec 2026 · Automated filing match
 
@@ -74,7 +74,7 @@ Automated selections may miss context. Check the original wording and later upda
 
 [PME](https://asxbiotech.com.au/companies/pme/)
 
-### [The deal uses a transaction-based licensing model with potential upside; planning starts immediately and go-live is targeted to begin in Q2 of calendar 2027.](https://announcements.asx.com.au/asxpdf/20261217/pdf/077y8c8hhrkx60.pdf)
+### [Rollout planning starts immediately, with go-live targeted to begin in Q2 of calendar 2027; revenue depends on transaction volumes once live.](https://announcements.asx.com.au/asxpdf/20261217/pdf/077y8c8hhrkx60.pdf)
 
 17 Dec 2026 · Automated filing match
 
@@ -86,13 +86,13 @@ Automated selections may miss context. Check the original wording and later upda
 
 [SPL](https://asxbiotech.com.au/companies/spl/)
 
-### [Initial imaging data from the first 3 to 4 patients is expected in H1 CY2027, with topline data from up to 15 patients targeted by end of CY2027.](https://announcements.asx.com.au/asxpdf/20261217/pdf/077yh2bw67s820.pdf)
+### [Initial imaging data from the first 3 to 4 patients is expected in H1 CY2027, with topline Phase 1 data targeted by end of CY2027.](https://announcements.asx.com.au/asxpdf/20261217/pdf/077yh2bw67s820.pdf)
 
 17 Dec 2026 · Automated filing match
 
-[NOX](https://asxbiotech.com.au/companies/nox/)
+[CUV](https://asxbiotech.com.au/companies/cuv/)
 
-### [Funds are directed to evaluating lead program SOF-SKN in lupus patients, which the company expects to begin in 2027.](https://announcements.asx.com.au/asxpdf/20261216/pdf/077wpw399vkgf0.pdf)
+### [Board decision on the vitiligo program expected mid-January 2027; final CUV105 results expected mid-2027.](https://announcements.asx.com.au/asxpdf/20261216/pdf/077x0bypw0fgvv.pdf)
 
 16 Dec 2026 · Automated filing match
 
@@ -110,7 +110,7 @@ Automated selections may miss context. Check the original wording and later upda
 
 [TLX](https://asxbiotech.com.au/companies/tlx/)
 
-### [A US regulatory decision is expected in 2027, subject to FDA acceptance and review.](https://announcements.asx.com.au/asxpdf/20261216/pdf/077wpd58skt1m5.pdf)
+### [Telix resubmitted its US FDA Biologics License Application for TLX250-Px (Zircaix) kidney cancer PET imaging agent, addressing all Complete Response Letter items, with a US decision expected in 2027.](https://announcements.asx.com.au/asxpdf/20261216/pdf/077wpd58skt1m5.pdf)
 
 16 Dec 2026 · Automated filing match
 
@@ -120,29 +120,17 @@ Automated selections may miss context. Check the original wording and later upda
 
 15 Dec 2026 · Filing summary
 
-[HMD](https://asxbiotech.com.au/companies/hmd/)
-
-### [The pilot involves up to 50 women and targets prenatal hypertension, postpartum hypertension and postpartum depression, led by Dr Teresa Byrd.](https://announcements.asx.com.au/asxpdf/20261215/pdf/077vjmbgnl6ld5.pdf)
-
-15 Dec 2026 · Automated filing match
-
 [IMR](https://asxbiotech.com.au/companies/imr/)
 
-### [PMA Module 4, the final module containing the VISABL-AFL clinical data, is now expected to be submitted to the FDA in Q1 2027.](https://announcements.asx.com.au/asxpdf/20261215/pdf/077vgs0fbrp55b.pdf)
+### [Module 4, the fourth and final PMA module containing VISABL-AFL pivotal data, is now expected to be submitted to FDA in Q1 2027.](https://announcements.asx.com.au/asxpdf/20261215/pdf/077vgs0fbrp55b.pdf)
 
 15 Dec 2026 · Automated filing match
 
 [OIL](https://asxbiotech.com.au/companies/oil/)
 
-### [InForm and InVue were filed as 510(k)s with the US FDA in October 2026, with clearances anticipated by October 2027, subject to FDA review.](https://announcements.asx.com.au/asxpdf/20261215/pdf/077vq08z1jg96b.pdf)
+### [InForm and InVue 510(k)s were filed in October 2026 with clearances anticipated by October 2027; pro-forma cash of about A$19.3 million funds the company into late 2027 if fully subscribed.](https://announcements.asx.com.au/asxpdf/20261215/pdf/077vq08z1jg96b.pdf)
 
 15 Dec 2026 · Automated filing match
-
-[IMR](https://asxbiotech.com.au/companies/imr/)
-
-### [Amsterdam UMC has purchased Imricor's NorthStar iMR mapping and guidance system for the dedicated iMR lab in its new heart centre.](https://announcements.asx.com.au/asxpdf/20261214/pdf/077szrjfcvxj8x.pdf)
-
-14 Dec 2026 · Automated filing match
 
 [NX1](https://asxbiotech.com.au/companies/nx1/)
 
@@ -152,13 +140,13 @@ Automated selections may miss context. Check the original wording and later upda
 
 [IMC](https://asxbiotech.com.au/companies/imc/)
 
-### [Initial commercial activities are targeted for the second half of FY27, starting on Amazon UK and e-commerce before expanding into retail and pharmacy chains.](https://announcements.asx.com.au/asxpdf/20261211/pdf/077qtvt6684l2d.pdf)
+### [Limits: no fees, contract term, sales targets or revenue expectations were disclosed; initial commercial activity is targeted for the second half of FY27.](https://announcements.asx.com.au/asxpdf/20261211/pdf/077qtvt6684l2d.pdf)
 
 11 Dec 2026 · Automated filing match
 
 [NUZ](https://asxbiotech.com.au/companies/nuz/)
 
-### [Topline results from Regimen I of the Phase 2/3 HEALEY ALS Platform Trial are anticipated in late Q2 CY27.](https://announcements.asx.com.au/asxpdf/20261211/pdf/077qwdsvmd1c0s.pdf)
+### [13,330,926 new shares issued 11 December 2026 at A$0.068; trading expected from 14 December 2026.](https://announcements.asx.com.au/asxpdf/20261211/pdf/077qwdsvmd1c0s.pdf)
 
 11 Dec 2026 · Automated filing match
 
@@ -170,7 +158,7 @@ Automated selections may miss context. Check the original wording and later upda
 
 [EMV](https://asxbiotech.com.au/companies/emv/)
 
-### [Production equivalent First Responder brain scanner units are on track to be built during Q2 CY27.](https://announcements.asx.com.au/asxpdf/20261210/pdf/077p4pnd8gfqdj.pdf)
+### [Production equivalent First Responder units are on track to be built in Q2 CY27; the design is smaller, lighter and easier to manufacture than the prior prototype.](https://announcements.asx.com.au/asxpdf/20261210/pdf/077p4pnd8gfqdj.pdf)
 
 10 Dec 2026 · Automated filing match
 
@@ -200,7 +188,7 @@ Automated selections may miss context. Check the original wording and later upda
 
 [NOX](https://asxbiotech.com.au/companies/nox/)
 
-### [Governance approval is expected in the coming weeks, with first dosing targeted for Q1 CY27 and initial efficacy signals expected in Q2 CY27.](https://announcements.asx.com.au/asxpdf/20261209/pdf/077mz257h7dpx9.pdf)
+### [Recruitment starts only after hospital governance approval, expected in the coming weeks; first dosing is targeted for Q1 CY27 and initial efficacy signals in Q2 CY27.](https://announcements.asx.com.au/asxpdf/20261209/pdf/077mz257h7dpx9.pdf)
 
 9 Dec 2026 · Automated filing match
 
@@ -210,21 +198,33 @@ Automated selections may miss context. Check the original wording and later upda
 
 7 Dec 2026 · Filing summary
 
+[PEB](https://asxbiotech.com.au/companies/peb/)
+
+### [Index inclusion can broaden the investor base, as the chair notes; the filing gives no detail on expected index fund demand.](https://announcements.asx.com.au/asxpdf/20261207/pdf/077jcnbp7gcf69.pdf)
+
+7 Dec 2026 · Automated filing match
+
 [CUV](https://asxbiotech.com.au/companies/cuv/)
 
-### [The shareholder vote is expected on 2 April 2027 and implementation on 20 April 2027, subject to regulatory, Court and shareholder approvals.](https://announcements.asx.com.au/asxpdf/20261204/pdf/077gc5r9zl1qnm.pdf)
+### [Shareholder vote expected 2 April 2027 and implementation 20 April 2027, subject to Court, regulatory and shareholder approvals; the board recommends the scheme subject to stated qualifications.](https://announcements.asx.com.au/asxpdf/20261204/pdf/077gc5r9zl1qnm.pdf)
+
+4 Dec 2026 · Automated filing match
+
+[NEU](https://asxbiotech.com.au/companies/neu/)
+
+### [US Patent Application No. 18/546,234, 'Treatments of Prader-Willi Syndrome', is expected to issue after standard administrative steps.](https://announcements.asx.com.au/asxpdf/20261204/pdf/077ghw635nf3qg.pdf)
 
 4 Dec 2026 · Automated filing match
 
 [EPI](https://asxbiotech.com.au/companies/epi/)
 
-### [Epiminder enrolled the 125th participant in its US DETECT study of the Minder System in drug-resistant epilepsy, in line with its December 2026 target.](https://announcements.asx.com.au/asxpdf/20261203/pdf/077f81fd93qqty.pdf)
+### [The 125th enrolment met the company's December 2026 target, following the 100th participant in mid-October.](https://announcements.asx.com.au/asxpdf/20261203/pdf/077f81fd93qqty.pdf)
 
 3 Dec 2026 · Automated filing match
 
 [RCE](https://asxbiotech.com.au/companies/rce/)
 
-### [More than 130 patients are now enrolled in the Phase 3 trial of RECCE 327 Topical Gel for diabetic foot infections, up from 90 on 20 October 2026, with an approvable interim analysis targeted at 155 patients.](https://announcements.asx.com.au/asxpdf/20261203/pdf/077f5xn0lxvzsv.pdf)
+### [Next step: the DMC's formal recommendations, expected later in December 2026, which Recce will announce once evaluated.](https://announcements.asx.com.au/asxpdf/20261203/pdf/077f5xn0lxvzsv.pdf)
 
 3 Dec 2026 · Automated filing match
 
@@ -236,13 +236,13 @@ Automated selections may miss context. Check the original wording and later upda
 
 [ILA](https://asxbiotech.com.au/companies/ila/)
 
-### [The study aims to identify the minimum effective dose and assess treatment at 24 and 48 hours after infection.](https://announcements.asx.com.au/asxpdf/20261202/pdf/077cjv9qm9j7dk.pdf)
+### [It aims to find the minimum effective dose giving a statistically significant survival benefit versus placebo, to inform a pivotal study under the FDA Animal Rule.](https://announcements.asx.com.au/asxpdf/20261202/pdf/077cjv9qm9j7dk.pdf)
 
 2 Dec 2026 · Automated filing match
 
 [CUV](https://asxbiotech.com.au/companies/cuv/)
 
-### [Phase 1 is the VALLAURIX facilities in Singapore, with S$30 million invested from CY2026 to CY2030, and first validation batches expected in 2027.](https://announcements.asx.com.au/asxpdf/20261201/pdf/0779nwkn87g8pz.pdf)
+### [Clinuvel is building long-acting injectable manufacturing in Singapore, investing S$30M from 2026 to 2030 with first validation batches expected in 2027, and a larger plant planned for North America.](https://announcements.asx.com.au/asxpdf/20261201/pdf/0779nwkn87g8pz.pdf)
 
 1 Dec 2026 · Automated filing match
 
@@ -260,19 +260,25 @@ Automated selections may miss context. Check the original wording and later upda
 
 [NYR](https://asxbiotech.com.au/companies/nyr/)
 
-### [The first Safety Review Committee meeting is provisionally scheduled for mid-December 2026.](https://announcements.asx.com.au/asxpdf/20261130/pdf/0777kv39g678j5.pdf)
+### [Eight patients are dosed, up from five at the previous update, against a target of 100 evaluable patients randomised 1:1 to drug or placebo.](https://announcements.asx.com.au/asxpdf/20261130/pdf/0777kv39g678j5.pdf)
 
 30 Nov 2026 · Automated filing match
 
 [IMM](https://asxbiotech.com.au/companies/imm/)
 
-### [Immutep's chairman says TACTI-004 was stopped in March for futility, with scale differences (2,000L versus 200L efti) found as root cause; a new 200L run targets a study start in the second half of 2027.](https://announcements.asx.com.au/asxpdf/20261127/pdf/0774mzv2t257fm.pdf)
+### [Efti development continues in HNSCC (CPS under 1) and neoadjuvant soft tissue sarcoma, with study starts targeted for H2 CY2027.](https://announcements.asx.com.au/asxpdf/20261127/pdf/0774n44jlqsxpk.pdf)
+
+27 Nov 2026 · Automated filing match
+
+[IMM](https://asxbiotech.com.au/companies/imm/)
+
+### [Efti development now targets first-line low PD-L1 head and neck cancer and neoadjuvant soft tissue sarcoma, which gained FDA Orphan Drug Designation in April 2026.](https://announcements.asx.com.au/asxpdf/20261127/pdf/0774mzv2t257fm.pdf)
 
 27 Nov 2026 · Automated filing match
 
 [NEU](https://asxbiotech.com.au/companies/neu/)
 
-### [Neuren expects to give guidance in the New Year on timing of top-line results from the ongoing Phase 3 study in Phelan-McDermid syndrome.](https://announcements.asx.com.au/asxpdf/20261127/pdf/07750x69n53v94.pdf)
+### [Risk: the Pitt Hopkins Phase 3 path remains unresolved; Neuren calls its Phelan-McDermid Phase 3 its most important milestone, with top-line timing guidance due in the New Year.](https://announcements.asx.com.au/asxpdf/20261127/pdf/07750x69n53v94.pdf)
 
 27 Nov 2026 · Automated filing match
 
@@ -284,25 +290,25 @@ Automated selections may miss context. Check the original wording and later upda
 
 [AFP](https://asxbiotech.com.au/companies/afp/)
 
-### [FY27 revenue of at least NZ$300 million is targeted, with adjusted operating profit guidance of NZ$28 to 32 million maintained.](https://announcements.asx.com.au/asxpdf/20261126/pdf/0772kgy1t78lyz.pdf)
+### [FY27 guidance of NZ$28 to 32 million adjusted operating profit was maintained, with at least NZ$300 million revenue targeted; first interim dividend of 1.0 cent per share.](https://announcements.asx.com.au/asxpdf/20261126/pdf/0772kgy1t78lyz.pdf)
 
 26 Nov 2026 · Automated filing match
 
 [AFP](https://asxbiotech.com.au/companies/afp/)
 
-### [FY27 adjusted operating profit is expected to reach at least the upper end of $28 million to $32 million, with a revenue target of at least $300 million.](https://announcements.asx.com.au/asxpdf/20261126/pdf/0772kbm0npwfxk.pdf)
+### [FY27 adjusted operating profit is expected at least at the upper end of NZ$28 million to NZ$32 million, with revenue of at least NZ$300 million; International sales are second-half weighted.](https://announcements.asx.com.au/asxpdf/20261126/pdf/0772kbm0npwfxk.pdf)
 
 26 Nov 2026 · Automated filing match
 
 [CVB](https://asxbiotech.com.au/companies/cvb/)
 
-### [CurveBeam AI expects no material reduction in HiRise placements and is progressing a pipeline of more than 100 US prospects.](https://announcements.asx.com.au/asxpdf/20261126/pdf/0772sy1kkf8v8h.pdf)
+### [CurveBeam says the US agreement generated fewer placements than expected and its exclusivity limited bundled programs with other orthopaedic companies.](https://announcements.asx.com.au/asxpdf/20261126/pdf/0772sy1kkf8v8h.pdf)
 
 26 Nov 2026 · Automated filing match
 
 [FPH](https://asxbiotech.com.au/companies/fph/)
 
-### [Full-year guidance was raised to operating revenue of about $2.5 billion to $2.6 billion and net profit after tax of about $565 million to $605 million.](https://announcements.asx.com.au/asxpdf/20261126/pdf/0772krlmvdc5q7.pdf)
+### [FY27 guidance raised to revenue of about NZ$2.5bn to NZ$2.6bn and NPAT NZ$565M to NZ$605M, from NZ$2.47bn to NZ$2.57bn and NZ$525M to NZ$565M.](https://announcements.asx.com.au/asxpdf/20261126/pdf/0772krlmvdc5q7.pdf)
 
 26 Nov 2026 · Automated filing match
 
@@ -312,15 +318,45 @@ Automated selections may miss context. Check the original wording and later upda
 
 25 Nov 2026 · Filing summary
 
+[CU6](https://asxbiotech.com.au/companies/cu6/)
+
+### [Both diagnostic Phase III trials have closed recruitment; AMPLIFY has completed follow-up and the last CLARIFY participants are expected to finish follow-up within weeks.](https://announcements.asx.com.au/asxpdf/20261125/pdf/0771610vtrnff0.pdf)
+
+25 Nov 2026 · Automated filing match
+
+[PME](https://asxbiotech.com.au/companies/pme/)
+
+### [The product is now available to Visage 7 customers in the US; the filing gives no pricing or revenue guidance.](https://announcements.asx.com.au/asxpdf/20261125/pdf/07717b4r741w06.pdf)
+
+25 Nov 2026 · Automated filing match
+
 [ARX](https://asxbiotech.com.au/companies/arx/)
 
-### [FY27 guidance is reaffirmed at revenue of NZ$115 to 125 million and normalised EBITDA of NZ$8 to 11 million.](https://announcements.asx.com.au/asxpdf/20261124/pdf/076z9lfkr8406q.pdf)
+### [TELA Bio supply revenue declined and is expected to fall 20% versus FY26, to under 30% of revenue.](https://announcements.asx.com.au/asxpdf/20261124/pdf/076z9y97z4lr24.pdf)
+
+24 Nov 2026 · Automated filing match
+
+[ARX](https://asxbiotech.com.au/companies/arx/)
+
+### [FY27 guidance reaffirmed at revenue of NZ$115 to 125 million and normalised EBITDA of NZ$8 to 11 million; management expects the usual stronger second half.](https://announcements.asx.com.au/asxpdf/20261124/pdf/076z9lfkr8406q.pdf)
+
+24 Nov 2026 · Automated filing match
+
+[ARX](https://asxbiotech.com.au/companies/arx/)
+
+### [FY27 guidance of NZ$115 to 125 million revenue and NZ$8 to 11 million normalised EBITDA is reaffirmed, with revenue expected in the lower half.](https://announcements.asx.com.au/asxpdf/20261124/pdf/076z8ybjc5462d.pdf)
+
+24 Nov 2026 · Automated filing match
+
+[BOT](https://asxbiotech.com.au/companies/bot/)
+
+### [Allowance means the examiner intends to grant once issue fees and administrative steps are met; the patent is not yet issued and no expiry date is given for these claims.](https://announcements.asx.com.au/asxpdf/20261124/pdf/076zbn81z2nrb1.pdf)
 
 24 Nov 2026 · Automated filing match
 
 [PEB](https://asxbiotech.com.au/companies/peb/)
 
-### [Operating expenses fell 17.3% to NZ$21.7 million, and average monthly cash burn was NZ$2.2 million, below the NZ$2.5 million target.](https://announcements.asx.com.au/asxpdf/20261124/pdf/076yvz31w46sn9.pdf)
+### [Operating expenses fell 17.3% to NZ$21.7 million; average monthly cash burn NZ$2.2 million, below the NZ$2.5 million target; operating cash outflow NZ$12.3 million.](https://announcements.asx.com.au/asxpdf/20261124/pdf/076yvz31w46sn9.pdf)
 
 24 Nov 2026 · Automated filing match
 
@@ -330,15 +366,21 @@ Automated selections may miss context. Check the original wording and later upda
 
 24 Nov 2026 · Filing summary
 
-[SOM](https://asxbiotech.com.au/companies/som/)
+[PNV](https://asxbiotech.com.au/companies/pnv/)
 
-### [AGM presentation reviewed FY26 revenue up 3% and EBITDA up 19% with net cash of $16.8m, and set FY27 guidance of revenue of $115m to $119m and EBITDA of $11m to $13m.](https://announcements.asx.com.au/asxpdf/20261123/pdf/076y4m65pyywc1.pdf)
+### [FDA acceptance and substantive review, possibly with information requests and inspections, comes next; the company expects no further pivotal trials.](https://announcements.asx.com.au/asxpdf/20261123/pdf/076xsw7mdm1n8n.pdf)
 
 23 Nov 2026 · Automated filing match
 
 [SOM](https://asxbiotech.com.au/companies/som/)
 
-### [SomnoMed released its 2026 AGM Chair and CEO addresses, including an FY27 guidance and outlook update.](https://announcements.asx.com.au/asxpdf/20261123/pdf/076y470mkr79kk.pdf)
+### [FY27 guidance: revenue $115 to 119 million, EBITDA $11 to 13 million, capex $4 to 6 million; about 95% of revenue is in non-AUD currencies.](https://announcements.asx.com.au/asxpdf/20261123/pdf/076y4m65pyywc1.pdf)
+
+23 Nov 2026 · Automated filing match
+
+[SOM](https://asxbiotech.com.au/companies/som/)
+
+### [FY27 guidance: EBITDA margin 9.6% to 10.9% and capex $4 to 6 million; in August the company had targeted high single digit revenue growth with stable margins.](https://announcements.asx.com.au/asxpdf/20261123/pdf/076y470mkr79kk.pdf)
 
 23 Nov 2026 · Automated filing match
 
@@ -350,7 +392,7 @@ Automated selections may miss context. Check the original wording and later upda
 
 [PME](https://asxbiotech.com.au/companies/pme/)
 
-### [Rollout planning starts immediately, with go-live targeted for late Q3 of calendar 2027.](https://announcements.asx.com.au/asxpdf/20261120/pdf/076tz5gz94wczz.pdf)
+### [Pro Medicus signed a 10-year, A$128m contract with NYC Health + Hospitals for the cloud-based Visage 7 platform, with go-live targeted for late Q3 of calendar 2027.](https://announcements.asx.com.au/asxpdf/20261120/pdf/076tz5gz94wczz.pdf)
 
 20 Nov 2026 · Automated filing match
 
@@ -362,25 +404,25 @@ Automated selections may miss context. Check the original wording and later upda
 
 [ATX](https://asxbiotech.com.au/companies/atx/)
 
-### [Safety and pharmacokinetic data are expected in late Q1 or early Q2 2027 to support an FDA protocol submission for a registrational study.](https://announcements.asx.com.au/asxpdf/20261119/pdf/076s7kzhs0xcm7.pdf)
+### [Safety and pharmacokinetic data are expected late Q1 to early Q2 2027 and will feed the FDA protocol submission for a registrational study.](https://announcements.asx.com.au/asxpdf/20261119/pdf/076s7kzhs0xcm7.pdf)
 
 19 Nov 2026 · Automated filing match
 
 [BB1](https://asxbiotech.com.au/companies/bb1/)
 
-### [Completion of the US pivotal study and FDA submission is expected in Q1 2027.](https://announcements.asx.com.au/asxpdf/20261119/pdf/076ss75wfc9yc1.pdf)
+### [BlinkLab says it is funded to complete its US pivotal study and lodge the FDA submission, expected in Q1 2027.](https://announcements.asx.com.au/asxpdf/20261119/pdf/076ss75wfc9yc1.pdf)
 
 19 Nov 2026 · Automated filing match
 
 [CU6](https://asxbiotech.com.au/companies/cu6/)
 
-### [AMPLIFY is a single-arm, open-label trial targeting about 220 participants with PSA above 0.2 ng/mL, with the target enrolment reached in March 2026.](https://announcements.asx.com.au/asxpdf/20261119/pdf/076s8cdbb8db0l.pdf)
+### [AMPLIFY began in May 2025 targeting about 220 participants with PSA above 0.2 ng/mL across US and Australian sites; enrolment target was reached in March 2026.](https://announcements.asx.com.au/asxpdf/20261119/pdf/076s8cdbb8db0l.pdf)
 
 19 Nov 2026 · Automated filing match
 
 [CVB](https://asxbiotech.com.au/companies/cvb/)
 
-### [The company expects the next A$1 million milestone investment, at A$0.405 per share, within the quarter.](https://announcements.asx.com.au/asxpdf/20261119/pdf/076sbrvtrf5vg8.pdf)
+### [The next milestone investment of A$1 million at A$0.405 per share is expected this quarter, triggered by NMPA clearance announced on 13 October 2026.](https://announcements.asx.com.au/asxpdf/20261119/pdf/076sbrvtrf5vg8.pdf)
 
 19 Nov 2026 · Automated filing match
 
@@ -390,11 +432,11 @@ Automated selections may miss context. Check the original wording and later upda
 
 19 Nov 2026 · Filing summary
 
-[EMV](https://asxbiotech.com.au/companies/emv/)
+[RHT](https://asxbiotech.com.au/companies/rht/)
 
-### [Ethics submission is scheduled for CY Q1 2027 and study activation for CY H2 2027.](https://announcements.asx.com.au/asxpdf/20261118/pdf/076qlshmh1mhy2.pdf)
+### [Net profit after tax was $1.5M versus a $1.7M loss; normalised EBITDA of $2.6M met upgraded guidance.](https://announcements.asx.com.au/asxpdf/20261119/pdf/076syb3zm6kqz3.pdf)
 
-18 Nov 2026 · Automated filing match
+19 Nov 2026 · Automated filing match
 
 [GSS](https://asxbiotech.com.au/companies/gss/)
 
@@ -417,6 +459,18 @@ Automated selections may miss context. Check the original wording and later upda
 [BOT](https://asxbiotech.com.au/companies/bot/)
 
 ### [A peer-reviewed JAAD article on 20,667 US Sofdra prescriptions found 194 reports of 431 adverse events consistent with the known safety profile, reaffirming a favourable benefit-risk profile.](https://announcements.asx.com.au/asxpdf/20261117/pdf/076p7v6by9bzcp.pdf)
+
+17 Nov 2026 · Automated filing match
+
+[MYX](https://asxbiotech.com.au/companies/myx/)
+
+### [The scheme meeting is expected in late January 2027 and implementation in March 2027; dates are indicative.](https://announcements.asx.com.au/asxpdf/20261117/pdf/076p3c2f8vv7cz.pdf)
+
+17 Nov 2026 · Automated filing match
+
+[VFY](https://asxbiotech.com.au/companies/vfy/)
+
+### [Management expects FDA listing of the Guardion as a Class II medical device in the coming weeks, which it calls a significant milestone.](https://announcements.asx.com.au/asxpdf/20261117/pdf/076pj4vsgzgx7p.pdf)
 
 17 Nov 2026 · Automated filing match
 
@@ -506,7 +560,7 @@ Automated selections may miss context. Check the original wording and later upda
 
 [MYX](https://asxbiotech.com.au/companies/myx/)
 
-### [The deal is not subject to FIRB approval but requires ACCC approval, with completion expected in 3Q FY27.](https://announcements.asx.com.au/asxpdf/20261106/pdf/0769dsgny79nbx.pdf)
+### [Mayne Pharma agreed to sell its International segment to Evaris Pharma for $55.5m cash (0.79x FY26 revenue of $70.7m), subject to ACCC approval, completion expected 3Q FY27, leaving a US-only business.](https://announcements.asx.com.au/asxpdf/20261106/pdf/0769dsgny79nbx.pdf)
 
 6 Nov 2026 · Automated filing match
 
@@ -900,6 +954,12 @@ Automated selections may miss context. Check the original wording and later upda
 
 21 Oct 2026 · Automated filing match
 
+[CSL](https://asxbiotech.com.au/companies/csl/)
+
+### [Base salary £1,500,000 a year; FY27 STI target 120% and maximum 240% of base, 30% deferred two years as equity.](https://announcements.asx.com.au/asxpdf/20261021/pdf/075ls88gvn0xhw.pdf)
+
+21 Oct 2026 · Automated filing match
+
 [IVG](https://asxbiotech.com.au/companies/ivg/)
 
 ### [The company reported that the research collaboration runs to September 2027.](https://announcements.asx.com.au/asxpdf/20261021/pdf/075l51gv5fhgnw.pdf)
@@ -908,13 +968,13 @@ Automated selections may miss context. Check the original wording and later upda
 
 [PME](https://asxbiotech.com.au/companies/pme/)
 
-### [Go-live is targeted for late Q2 or early Q3 of calendar 2027.](https://announcements.asx.com.au/asxpdf/20261021/pdf/075kqbn12gk07j.pdf)
+### [Next step: go-live targeted for late Q2 to early Q3 of calendar 2027, with planning starting immediately.](https://announcements.asx.com.au/asxpdf/20261021/pdf/075kqbn12gk07j.pdf)
 
 21 Oct 2026 · Automated filing match
 
 [TLX](https://asxbiotech.com.au/companies/tlx/)
 
-### [Telix announced a merger with Isotope Technologies Munich SE (ITM), and management expects over 25% Precision Medicine revenue growth in 2026.](https://announcements.asx.com.au/asxpdf/20261021/pdf/075kxcfh7744m1.pdf)
+### [Revenue is tracking at the upper end of US$950 million to US$970 million guidance plus US$40 million other income; R&D guidance was revised to US$240 million to US$260 million.](https://announcements.asx.com.au/asxpdf/20261021/pdf/075kxcfh7744m1.pdf)
 
 21 Oct 2026 · Automated filing match
 
@@ -968,7 +1028,7 @@ Automated selections may miss context. Check the original wording and later upda
 
 [PME](https://asxbiotech.com.au/companies/pme/)
 
-### [It includes migrating legacy PACS archives and EHR-integrated image distribution, with go-live targeted for Q1 of calendar 2027.](https://announcements.asx.com.au/asxpdf/20261019/pdf/075gn1h4np77gw.pdf)
+### [Pro Medicus signed a 7-year, A$24m contract with Billings Clinic - Logan Health for the full Visage 7 cloud stack, with go-live targeted for Q1 calendar 2027.](https://announcements.asx.com.au/asxpdf/20261019/pdf/075gn1h4np77gw.pdf)
 
 19 Oct 2026 · Automated filing match
 
@@ -1034,7 +1094,7 @@ Automated selections may miss context. Check the original wording and later upda
 
 [EIQ](https://asxbiotech.com.au/companies/eiq/)
 
-### [A meeting with the FDA on the appeal is expected within the next 30 days.](https://announcements.asx.com.au/asxpdf/20261012/pdf/0756g5dcfcg4ym.pdf)
+### [Next step: a meeting with the FDA expected within 30 days, after which the company expects greater clarity on the pathway.](https://announcements.asx.com.au/asxpdf/20261012/pdf/0756g5dcfcg4ym.pdf)
 
 12 Oct 2026 · Automated filing match
 
@@ -1160,7 +1220,7 @@ Automated selections may miss context. Check the original wording and later upda
 
 [ACW](https://asxbiotech.com.au/companies/acw/)
 
-### [Actinogen confirmed the final participant visit in the XanaMIA Phase 2b/3 Alzheimer's trial occurred in the USA, with topline results on track for November 2026.](https://announcements.asx.com.au/asxpdf/20260923/pdf/074dkqm3kzp0c2.pdf)
+### [Actinogen's XanaMIA Phase 2b/3 Alzheimer's trial completed its last patient visit with 247 participants; topline results remain on track for November 2026.](https://announcements.asx.com.au/asxpdf/20260923/pdf/074dkqm3kzp0c2.pdf)
 
 23 Sep 2026 · Automated filing match
 
@@ -1202,6 +1262,12 @@ Automated selections may miss context. Check the original wording and later upda
 
 [TLX](https://asxbiotech.com.au/companies/tlx/)
 
+### [Deferred consideration of up to US$700 million depends on ITM-11 approvals through FY 2031 and an FY 2030 sales target, payable in cash or shares.](https://announcements.asx.com.au/asxpdf/20260921/pdf/0749hzt03jy8lj.pdf)
+
+21 Sep 2026 · Automated filing match
+
+[TLX](https://asxbiotech.com.au/companies/tlx/)
+
 ### [Upfront consideration is US$1.65 billion cash-free and debt-free, with ITM shareholders expected to receive about US$1.25 billion in Telix shares at US$11.841 per share as Nasdaq ADRs after escrow periods.](https://announcements.asx.com.au/asxpdf/20260921/pdf/0749hvk34sbwq0.pdf)
 
 21 Sep 2026 · Automated filing match
@@ -1223,12 +1289,6 @@ Automated selections may miss context. Check the original wording and later upda
 ### [The program is expected to give up to 200 people with ALS who are ineligible for trials access for up to 96 weeks, fully funded including drug supply and regulatory costs.](https://announcements.asx.com.au/asxpdf/20260909/pdf/073x1dqw27rzm9.pdf)
 
 9 Sep 2026 · Automated filing match
-
-[EIQ](https://asxbiotech.com.au/companies/eiq/)
-
-### [Echo IQ believes there is a pathway to clearance under the 510(k) route and intends to engage the FDA and assess administrative and regulatory options.](https://announcements.asx.com.au/asxpdf/20260908/pdf/073w1vm96np9kz.pdf)
-
-8 Sep 2026 · Automated filing match
 
 [PTX](https://asxbiotech.com.au/companies/ptx/)
 
@@ -1515,6 +1575,12 @@ Automated selections may miss context. Check the original wording and later upda
 [COH](https://asxbiotech.com.au/companies/coh/)
 
 ### [Cochlear's FY26 sales revenue was A$2,343.4M, up 2% in constant currency and 6% in the second half, with underlying net profit of A$322.4M, down 22% and at the upper end of revised guidance.](https://announcements.asx.com.au/asxpdf/20260818/pdf/072vlb13j40ckk.pdf)
+
+18 Aug 2026 · Automated filing match
+
+[CSL](https://asxbiotech.com.au/companies/csl/)
+
+### [FY27 guidance at constant currency: revenue in line with FY26 and underlying NPAT growth of about 5%, with about US$200 million of further impairments anticipated.](https://announcements.asx.com.au/asxpdf/20260818/pdf/072vq7zfyd3zhp.pdf)
 
 18 Aug 2026 · Automated filing match
 
@@ -1986,12 +2052,6 @@ Automated selections may miss context. Check the original wording and later upda
 
 29 Jun 2026 · Automated filing match
 
-[NEU](https://asxbiotech.com.au/companies/neu/)
-
-### [If granted, DAYBU would be the first EU-approved treatment for this indication, and the European Commission is expected to issue a final decision in the coming months.](https://announcements.asx.com.au/asxpdf/20260629/pdf/07134yjfhsvmm4.pdf)
-
-29 Jun 2026 · Automated filing match
-
 [HLS](https://asxbiotech.com.au/companies/hls/)
 
 ### [The new agreements have initial terms of two to five years, with total annual revenue expected to be about A$45 million.](https://announcements.asx.com.au/asxpdf/20260626/pdf/07121s4wygj08k.pdf)
@@ -2001,12 +2061,6 @@ Automated selections may miss context. Check the original wording and later upda
 [EIQ](https://asxbiotech.com.au/companies/eiq/)
 
 ### [Definitive documentation is being finalised, with completion expected in the coming weeks.](https://announcements.asx.com.au/asxpdf/20260625/pdf/070zqvs6lwttpp.pdf)
-
-25 Jun 2026 · Automated filing match
-
-[PME](https://asxbiotech.com.au/companies/pme/)
-
-### [Pro Medicus plans to offer Echo IQ technology to its Visage 7 Cardiology customers as part of its AI strategy.](https://announcements.asx.com.au/asxpdf/20260625/pdf/070zsss29bsg3w.pdf)
 
 25 Jun 2026 · Automated filing match
 
@@ -2232,6 +2286,12 @@ Automated selections may miss context. Check the original wording and later upda
 
 5 May 2026 · Automated filing match
 
+[IMR](https://asxbiotech.com.au/companies/imr/)
+
+### [Imricor expects cash reserves of about A$102.9 million (US$74.1 million) after costs.](https://announcements.asx.com.au/asxpdf/20260504/pdf/06z65lj57tx2nj.pdf)
+
+4 May 2026 · Automated filing match
+
 [PYC](https://asxbiotech.com.au/companies/pyc/)
 
 ### [VP-001 targets Retinitis Pigmentosa type 11 and PYC-001 targets Autosomal Dominant Optic Atrophy, both blinding eye diseases of childhood.](https://announcements.asx.com.au/asxpdf/20260504/pdf/06z65ybpvyq2g7.pdf)
@@ -2346,12 +2406,6 @@ Automated selections may miss context. Check the original wording and later upda
 
 29 Apr 2026 · Automated filing match
 
-[RHT](https://asxbiotech.com.au/companies/rht/)
-
-### [Recruitment of 60 patients for the major pharma $13.8 million trial was expected to complete in April 2026.](https://announcements.asx.com.au/asxpdf/20260429/pdf/06yz9yjs3p4lkb.pdf)
-
-29 Apr 2026 · Automated filing match
-
 [ZLD](https://asxbiotech.com.au/companies/zld/)
 
 ### [Zelira and Thirdgate extended the close of the fundraising and remain committed to completing it, after which Zelira intends to lodge its 31 December 2025 interim financial statements.](https://announcements.asx.com.au/asxpdf/20260429/pdf/06yzx3k5lhpg00.pdf)
@@ -2460,12 +2514,6 @@ Automated selections may miss context. Check the original wording and later upda
 
 16 Apr 2026 · Automated filing match
 
-[IMM](https://asxbiotech.com.au/companies/imm/)
-
-### [The designation is supported by the Phase II EFTISARC-NEO trial, which met its primary endpoint with median tumour hyalinization/fibrosis of 51.5% in 38 evaluable patients versus a 35% target and about 15% for radiotherapy alone.](https://announcements.asx.com.au/asxpdf/20260415/pdf/06yhm8py3nnp2w.pdf)
-
-15 Apr 2026 · Automated filing match
-
 [NYR](https://asxbiotech.com.au/companies/nyr/)
 
 ### [Cash was A$6.74 million at 31 March 2026, with an A$2.45 million R&D tax rebate expected for FY2025.](https://announcements.asx.com.au/asxpdf/20260415/pdf/06yhgrkwl2x6nc.pdf)
@@ -2514,12 +2562,6 @@ Automated selections may miss context. Check the original wording and later upda
 
 10 Apr 2026 · Automated filing match
 
-[TLX](https://asxbiotech.com.au/companies/tlx/)
-
-### [Telix Q1 2026 unaudited group revenue was US$230 million, up 11% on the prior quarter and 24% on Q1 2025, and FY2026 guidance of US$950 million to US$970 million was reaffirmed.](https://announcements.asx.com.au/asxpdf/20260407/pdf/06y63qr0xmrq6f.pdf)
-
-7 Apr 2026 · Automated filing match
-
 [CYC](https://asxbiotech.com.au/companies/cyc/)
 
 ### [UNC Health installed its first Technegas system with a second installation scheduled in coming days, and Emory Health Care placed an order progressing to its fourth system.](https://announcements.asx.com.au/asxpdf/20260331/pdf/06xzmst19rrsn2.pdf)
@@ -2562,12 +2604,6 @@ Automated selections may miss context. Check the original wording and later upda
 
 27 Mar 2026 · Automated filing match
 
-[CU6](https://asxbiotech.com.au/companies/cu6/)
-
-### [The supply is intended for the anticipated commercial launch of 64Cu-SAR-bisPSMA, subject to completing the Phase III AMPLIFY and CLARIFY trials and FDA NDA approval.](https://announcements.asx.com.au/asxpdf/20260325/pdf/06xscqkkc2qfl3.pdf)
-
-25 Mar 2026 · Automated filing match
-
 [BB1](https://asxbiotech.com.au/companies/bb1/)
 
 ### [The pilot study (n=485) showed 83.7% sensitivity and 84.7% specificity against target thresholds of above 65% for both.](https://announcements.asx.com.au/asxpdf/20260324/pdf/06xr4fjdtjdnxf.pdf)
@@ -2607,6 +2643,12 @@ Automated selections may miss context. Check the original wording and later upda
 [LDX](https://asxbiotech.com.au/companies/ldx/)
 
 ### [A A$5.0 million loan facility was established to provide working capital through to the anticipated CLIA waiver; an investor webinar was set for Tuesday 3 March at 11.00am.](https://announcements.asx.com.au/asxpdf/20260227/pdf/06wvwg0p82kq80.pdf)
+
+27 Feb 2026 · Automated filing match
+
+[NOX](https://asxbiotech.com.au/companies/nox/)
+
+### [Cutaneous lupus is the first target indication, with the global CLE market cited as worth more than US$3.3 billion.](https://announcements.asx.com.au/asxpdf/20260227/pdf/06wvrsq67krg69.pdf)
 
 27 Feb 2026 · Automated filing match
 
@@ -2754,12 +2796,6 @@ Automated selections may miss context. Check the original wording and later upda
 
 5 Feb 2026 · Automated filing match
 
-[ARX](https://asxbiotech.com.au/companies/arx/)
-
-### [AROA's Symphony randomised controlled trial in diabetic foot ulcers has concluded, with publication expected in FY27.](https://announcements.asx.com.au/asxpdf/20260203/pdf/06vwt6ld6gn5hd.pdf)
-
-3 Feb 2026 · Automated filing match
-
 [CYC](https://asxbiotech.com.au/companies/cyc/)
 
 ### [The company reaffirmed guidance of 250 to 300 revenue-generating US Technegas installations by the second half of 2026.](https://announcements.asx.com.au/asxpdf/20260202/pdf/06vvlpdp1qnk41.pdf)
@@ -2781,6 +2817,12 @@ Automated selections may miss context. Check the original wording and later upda
 [NC6](https://asxbiotech.com.au/companies/nc6/)
 
 ### [Nanollose advanced a fourth pilot production spin of Nullarbor fibre with an India-based manufacturing partner, expected to produce about 500kg of Nullarbor-30, its largest batch to date.](https://announcements.asx.com.au/asxpdf/20260130/pdf/06vr85rz7ztkjs.pdf)
+
+30 Jan 2026 · Automated filing match
+
+[NOX](https://asxbiotech.com.au/companies/nox/)
+
+### [The company expects to start Phase II-enabling studies in the near future.](https://announcements.asx.com.au/asxpdf/20260130/pdf/06vrchrf9pgvc3.pdf)
 
 30 Jan 2026 · Automated filing match
 
@@ -2814,17 +2856,17 @@ Automated selections may miss context. Check the original wording and later upda
 
 29 Jan 2026 · Automated filing match
 
+[EMV](https://asxbiotech.com.au/companies/emv/)
+
+### [Cash was $17.5 million at 31 December 2025, with a further $7.0 million of grant funding available and the FY25 R&D tax incentive rebate expected next quarter (FY24: $2.1 million).](https://announcements.asx.com.au/asxpdf/20260128/pdf/06vmpqzrf90vp3.pdf)
+
+28 Jan 2026 · Automated filing match
+
 [SLD](https://asxbiotech.com.au/companies/sld/)
 
 ### [FY26 revenue guidance was raised to US$85 million, up 21% year on year, from US$81.9 million in the prospectus, with H2 revenue expected to exceed H1.](https://announcements.asx.com.au/asxpdf/20260128/pdf/06vms5t4nqphg7.pdf)
 
 28 Jan 2026 · Automated filing match
-
-[BOT](https://asxbiotech.com.au/companies/bot/)
-
-### [Market research showed 90% of healthcare professionals expect to increase Sofdra prescribing volume in the next six months.](https://announcements.asx.com.au/asxpdf/20260127/pdf/06vl88qmr5n6fq.pdf)
-
-27 Jan 2026 · Automated filing match
 
 [CYC](https://asxbiotech.com.au/companies/cyc/)
 
@@ -2847,12 +2889,6 @@ Automated selections may miss context. Check the original wording and later upda
 [M7T](https://asxbiotech.com.au/companies/m7t/)
 
 ### [The VHA is expected to remain with its incumbent vendor, and neither Phase 1 nor the contingent Phase 2 will proceed.](https://announcements.asx.com.au/asxpdf/20260123/pdf/06vjd7v5065q3j.pdf)
-
-23 Jan 2026 · Automated filing match
-
-[NYR](https://asxbiotech.com.au/companies/nyr/)
-
-### [Nyrada received HREC approval for a Phase IIa trial of Xolatryp in heart attack patients undergoing angioplasty with stenting, with patient recruitment expected to start in March 2026.](https://announcements.asx.com.au/asxpdf/20260123/pdf/06vj2jxxrg4kph.pdf)
 
 23 Jan 2026 · Automated filing match
 
@@ -2880,12 +2916,6 @@ Automated selections may miss context. Check the original wording and later upda
 
 19 Jan 2026 · Automated filing match
 
-[VFY](https://asxbiotech.com.au/companies/vfy/)
-
-### [Monthly revenues will be generated during the term, with milestone payments ahead of an anticipated long-term commercial agreement.](https://announcements.asx.com.au/asxpdf/20260115/pdf/06v8n46rw9htv4.pdf)
-
-15 Jan 2026 · Automated filing match
-
 [CUV](https://asxbiotech.com.au/companies/cuv/)
 
 ### [Preliminary results are expected in H2 2026, and the preclinical program is intended to be completed in the second half of 2026.](https://announcements.asx.com.au/asxpdf/20260112/pdf/06v59gc1wbhhqm.pdf)
@@ -2909,12 +2939,6 @@ Automated selections may miss context. Check the original wording and later upda
 ### [AGM presentation and addresses reviewed FY25 revenue of $111.5m and EBITDA of $9.2m, and reaffirmed FY26 guidance of revenue of $119m to $126m, EBITDA of $10m to $12m and capex of $6m to $8m.](https://announcements.asx.com.au/asxpdf/20251127/pdf/06sll0lx65s4h0.pdf)
 
 27 Nov 2025 · Automated filing match
-
-[ARX](https://asxbiotech.com.au/companies/arx/)
-
-### [Half year revenue rose 14% to NZ$44.9m with Myriad revenue up 33%, normalised EBITDA of NZ$1.8m and cash of NZ$23.4m, with FY26 guidance of NZ$92m to NZ$100m reaffirmed.](https://announcements.asx.com.au/asxpdf/20251125/pdf/06sg18dn2ssj8h.pdf)
-
-25 Nov 2025 · Automated filing match
 
 [AFP](https://asxbiotech.com.au/companies/afp/)
 
@@ -3162,12 +3186,6 @@ Automated selections may miss context. Check the original wording and later upda
 
 12 Jun 2025 · Automated filing match
 
-[PEB](https://asxbiotech.com.au/companies/peb/)
-
-### [Placement upsized to NZ$16m at NZ$0.10 a share, a premium to the 20-day VWAP, subject to shareholder approval, with a NZ$5m share purchase plan to follow.](https://announcements.asx.com.au/asxpdf/20250603/pdf/06kchydcqbypd4.pdf)
-
-3 Jun 2025 · Automated filing match
-
 [TRJ](https://asxbiotech.com.au/companies/trj/)
 
 ### [FY25 revenue guidance of $160.0M to $165.0M maintained, with some risk to nEBITDA guidance as Trajan responds to tariffs and geopolitical shifts.](https://announcements.asx.com.au/asxpdf/20250529/pdf/06k6smv07n04y6.pdf)
@@ -3191,12 +3209,6 @@ Automated selections may miss context. Check the original wording and later upda
 ### [FY25 results: record revenue of NZ$208.0m, up 6%, operating profit of NZ$17.6m in line with guidance, and a revenue target of NZ$300m by the end of FY27.](https://announcements.asx.com.au/asxpdf/20250522/pdf/06jzhbmckq6hm4.pdf)
 
 22 May 2025 · Automated filing match
-
-[CUV](https://asxbiotech.com.au/companies/cuv/)
-
-### [CUV105 Phase III vitiligo trial of SCENESSE reached its recruitment target of more than 200 patients across North America, Africa and Europe, with first results expected in 2H 2026.](https://announcements.asx.com.au/asxpdf/20250507/pdf/06jh6p2k6mr29x.pdf)
-
-7 May 2025 · Automated filing match
 
 [HLS](https://asxbiotech.com.au/companies/hls/)
 
@@ -3287,3 +3299,9 @@ Automated selections may miss context. Check the original wording and later upda
 ### [H1 FY25 sales orders reached a record $32.8m, up 55% excluding MEG, with US orders up 208%, and FY25 guidance of sales above $55m excluding MEG and EBITDA above $5m was maintained.](https://announcements.asx.com.au/asxpdf/20250115/pdf/06dk15drhpqzsj.pdf)
 
 15 Jan 2025 · Automated filing match
+
+[EIQ](https://asxbiotech.com.au/companies/eiq/)
+
+### [Pre-submission meeting requested with the FDA for EchoSolv HF, citing studies where the AI alone detected 86% of heart failure cases versus 46% in standard practice; clearance targeted H2 CY2025.](https://announcements.asx.com.au/asxpdf/20241224/pdf/06d0n0zzlglwp0.pdf)
+
+24 Dec 2024 · Automated filing match

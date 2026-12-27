@@ -301,14 +301,19 @@ Management guidance history
 Statements reflect their publication dates. Automated matches may include context beyond management guidance.
 
 16 Dec 2026
-A US regulatory decision is expected in 2027, subject to FDA acceptance and review.
+Telix resubmitted its US FDA Biologics License Application for TLX250-Px (Zircaix) kidney cancer PET imaging agent, addressing all Complete Response Letter items, with a US decision expected in 2027.
 
 [Automated filing match](https://announcements.asx.com.au/asxpdf/20261216/pdf/077wpd58skt1m5.pdf)
 
 21 Oct 2026
-Telix announced a merger with Isotope Technologies Munich SE (ITM), and management expects over 25% Precision Medicine revenue growth in 2026.
+Revenue is tracking at the upper end of US$950 million to US$970 million guidance plus US$40 million other income; R&D guidance was revised to US$240 million to US$260 million.
 
 [Automated filing match](https://announcements.asx.com.au/asxpdf/20261021/pdf/075kxcfh7744m1.pdf)
+
+21 Sep 2026
+Deferred consideration of up to US$700 million depends on ITM-11 approvals through FY 2031 and an FY 2030 sales target, payable in cash or shares.
+
+[Automated filing match](https://announcements.asx.com.au/asxpdf/20260921/pdf/0749hzt03jy8lj.pdf)
 
 21 Sep 2026
 Upfront consideration is US$1.65 billion cash-free and debt-free, with ITM shareholders expected to receive about US$1.25 billion in Telix shares at US$11.841 per share as Nasdaq ADRs after escrow periods.
@@ -334,11 +339,6 @@ The collaboration will use multiple solid tumour targets from Regeneron's antibo
 The agent targets characterising recurrent or progressive glioma from treatment-related changes in adult and paediatric patients.
 
 [Automated filing match](https://announcements.asx.com.au/asxpdf/20260410/pdf/06ybpjj6gq899s.pdf)
-
-7 Apr 2026
-Telix Q1 2026 unaudited group revenue was US$230 million, up 11% on the prior quarter and 24% on Q1 2025, and FY2026 guidance of US$950 million to US$970 million was reaffirmed.
-
-[Automated filing match](https://announcements.asx.com.au/asxpdf/20260407/pdf/06y63qr0xmrq6f.pdf)
 
 Directors · 15 Dec 2026
 

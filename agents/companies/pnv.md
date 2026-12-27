@@ -297,6 +297,11 @@ Management guidance history
 
 Statements reflect their publication dates. Automated matches may include context beyond management guidance.
 
+23 Nov 2026
+FDA acceptance and substantive review, possibly with information requests and inspections, comes next; the company expects no further pivotal trials.
+
+[Automated filing match](https://announcements.asx.com.au/asxpdf/20261123/pdf/076xsw7mdm1n8n.pdf)
+
 29 Jul 2025
 Unaudited FY25 trading: cash A$33.5m at 30 June 2025, 2H operating cash inflow A$15.7m versus a 1H outflow of A$12.5m, and FY25 EBITDA expected at A$11.2m to A$12.4m.
 

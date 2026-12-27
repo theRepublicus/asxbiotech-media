@@ -210,6 +210,11 @@ Management guidance history
 
 Statements reflect their publication dates. Automated matches may include context beyond management guidance.
 
+19 Nov 2026
+Net profit after tax was $1.5M versus a $1.7M loss; normalised EBITDA of $2.6M met upgraded guidance.
+
+[Automated filing match](https://announcements.asx.com.au/asxpdf/20261119/pdf/076syb3zm6kqz3.pdf)
+
 4 Nov 2026
 Site identification has begun, with the first east coast sites expected to open from H2 FY27 at about two a year.
 
@@ -244,11 +249,6 @@ A live webinar and Q&A with CEO Andrew Harrison and CSO Dr Wenjie Pang was sched
 Resonance Health upgraded FY26 underlying EBITDA guidance to about $2.6 million from $2.0 million, a 30% increase, implying a margin of about 16.3% versus 11.8%.
 
 [Automated filing match](https://announcements.asx.com.au/asxpdf/20260505/pdf/06z7w3ll9sq781.pdf)
-
-29 Apr 2026
-Recruitment of 60 patients for the major pharma $13.8 million trial was expected to complete in April 2026.
-
-[Automated filing match](https://announcements.asx.com.au/asxpdf/20260429/pdf/06yz9yjs3p4lkb.pdf)
 
 Directors · 15 Dec 2026
 

@@ -308,8 +308,13 @@ Management guidance history
 
 Statements reflect their publication dates. Automated matches may include context beyond management guidance.
 
+17 Nov 2026
+The scheme meeting is expected in late January 2027 and implementation in March 2027; dates are indicative.
+
+[Automated filing match](https://announcements.asx.com.au/asxpdf/20261117/pdf/076p3c2f8vv7cz.pdf)
+
 6 Nov 2026
-The deal is not subject to FIRB approval but requires ACCC approval, with completion expected in 3Q FY27.
+Mayne Pharma agreed to sell its International segment to Evaris Pharma for $55.5m cash (0.79x FY26 revenue of $70.7m), subject to ACCC approval, completion expected 3Q FY27, leaving a US-only business.
 
 [Automated filing match](https://announcements.asx.com.au/asxpdf/20261106/pdf/0769dsgny79nbx.pdf)
 

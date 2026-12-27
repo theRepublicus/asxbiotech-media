@@ -271,7 +271,7 @@ Management guidance history
 Statements reflect their publication dates. Automated matches may include context beyond management guidance.
 
 19 Nov 2026
-Safety and pharmacokinetic data are expected in late Q1 or early Q2 2027 to support an FDA protocol submission for a registrational study.
+Safety and pharmacokinetic data are expected late Q1 to early Q2 2027 and will feed the FDA protocol submission for a registrational study.
 
 [Automated filing match](https://announcements.asx.com.au/asxpdf/20261119/pdf/076s7kzhs0xcm7.pdf)
 

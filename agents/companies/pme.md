@@ -195,22 +195,27 @@ Management guidance history
 Statements reflect their publication dates. Automated matches may include context beyond management guidance.
 
 17 Dec 2026
-The deal uses a transaction-based licensing model with potential upside; planning starts immediately and go-live is targeted to begin in Q2 of calendar 2027.
+Rollout planning starts immediately, with go-live targeted to begin in Q2 of calendar 2027; revenue depends on transaction volumes once live.
 
 [Automated filing match](https://announcements.asx.com.au/asxpdf/20261217/pdf/077y8c8hhrkx60.pdf)
 
+25 Nov 2026
+The product is now available to Visage 7 customers in the US; the filing gives no pricing or revenue guidance.
+
+[Automated filing match](https://announcements.asx.com.au/asxpdf/20261125/pdf/07717b4r741w06.pdf)
+
 20 Nov 2026
-Rollout planning starts immediately, with go-live targeted for late Q3 of calendar 2027.
+Pro Medicus signed a 10-year, A$128m contract with NYC Health + Hospitals for the cloud-based Visage 7 platform, with go-live targeted for late Q3 of calendar 2027.
 
 [Automated filing match](https://announcements.asx.com.au/asxpdf/20261120/pdf/076tz5gz94wczz.pdf)
 
 21 Oct 2026
-Go-live is targeted for late Q2 or early Q3 of calendar 2027.
+Next step: go-live targeted for late Q2 to early Q3 of calendar 2027, with planning starting immediately.
 
 [Automated filing match](https://announcements.asx.com.au/asxpdf/20261021/pdf/075kqbn12gk07j.pdf)
 
 19 Oct 2026
-It includes migrating legacy PACS archives and EHR-integrated image distribution, with go-live targeted for Q1 of calendar 2027.
+Pro Medicus signed a 7-year, A$24m contract with Billings Clinic - Logan Health for the full Visage 7 cloud stack, with go-live targeted for Q1 calendar 2027.
 
 [Automated filing match](https://announcements.asx.com.au/asxpdf/20261019/pdf/075gn1h4np77gw.pdf)
 
@@ -228,11 +233,6 @@ Pro Medicus CEO Dr Sam Hupert said FY26 met targets on a constant currency basis
 Rollout planning begins immediately, with go-live targeted for the first quarter of calendar 2027.
 
 [Automated filing match](https://announcements.asx.com.au/asxpdf/20260812/pdf/072ntfvv8q17jq.pdf)
-
-25 Jun 2026
-Pro Medicus plans to offer Echo IQ technology to its Visage 7 Cardiology customers as part of its AI strategy.
-
-[Automated filing match](https://announcements.asx.com.au/asxpdf/20260625/pdf/070zsss29bsg3w.pdf)
 
 Directors · 15 Dec 2026
 

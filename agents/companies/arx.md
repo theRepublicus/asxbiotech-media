@@ -226,9 +226,19 @@ Management guidance history
 Statements reflect their publication dates. Automated matches may include context beyond management guidance.
 
 24 Nov 2026
-FY27 guidance is reaffirmed at revenue of NZ$115 to 125 million and normalised EBITDA of NZ$8 to 11 million.
+TELA Bio supply revenue declined and is expected to fall 20% versus FY26, to under 30% of revenue.
+
+[Automated filing match](https://announcements.asx.com.au/asxpdf/20261124/pdf/076z9y97z4lr24.pdf)
+
+24 Nov 2026
+FY27 guidance reaffirmed at revenue of NZ$115 to 125 million and normalised EBITDA of NZ$8 to 11 million; management expects the usual stronger second half.
 
 [Automated filing match](https://announcements.asx.com.au/asxpdf/20261124/pdf/076z9lfkr8406q.pdf)
+
+24 Nov 2026
+FY27 guidance of NZ$115 to 125 million revenue and NZ$8 to 11 million normalised EBITDA is reaffirmed, with revenue expected in the lower half.
+
+[Automated filing match](https://announcements.asx.com.au/asxpdf/20261124/pdf/076z8ybjc5462d.pdf)
 
 5 Oct 2026
 The results were published in International Wound Journal and are expected to support adoption and US reimbursement requirements.
@@ -254,16 +264,6 @@ Aroa's unaudited FY26 revenue was about NZ$104 million (NZ$101 million constant 
 Publication is expected to support clinical adoption and anticipated future US reimbursement requirements.
 
 [Automated filing match](https://announcements.asx.com.au/asxpdf/20260330/pdf/06xy8rbp793895.pdf)
-
-3 Feb 2026
-AROA's Symphony randomised controlled trial in diabetic foot ulcers has concluded, with publication expected in FY27.
-
-[Automated filing match](https://announcements.asx.com.au/asxpdf/20260203/pdf/06vwt6ld6gn5hd.pdf)
-
-25 Nov 2025
-Half year revenue rose 14% to NZ$44.9m with Myriad revenue up 33%, normalised EBITDA of NZ$1.8m and cash of NZ$23.4m, with FY26 guidance of NZ$92m to NZ$100m reaffirmed.
-
-[Automated filing match](https://announcements.asx.com.au/asxpdf/20251125/pdf/06sg18dn2ssj8h.pdf)
 
 Directors · 17 Dec 2026
 

@@ -233,7 +233,7 @@ Management guidance history
 Statements reflect their publication dates. Automated matches may include context beyond management guidance.
 
 2 Dec 2026
-The study aims to identify the minimum effective dose and assess treatment at 24 and 48 hours after infection.
+It aims to find the minimum effective dose giving a statistically significant survival benefit versus placebo, to inform a pivotal study under the FDA Animal Rule.
 
 [Automated filing match](https://announcements.asx.com.au/asxpdf/20261202/pdf/077cjv9qm9j7dk.pdf)
 

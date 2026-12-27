@@ -445,7 +445,12 @@ Management guidance history
 Statements reflect their publication dates. Automated matches may include context beyond management guidance.
 
 27 Nov 2026
-Immutep's chairman says TACTI-004 was stopped in March for futility, with scale differences (2,000L versus 200L efti) found as root cause; a new 200L run targets a study start in the second half of 2027.
+Efti development continues in HNSCC (CPS under 1) and neoadjuvant soft tissue sarcoma, with study starts targeted for H2 CY2027.
+
+[Automated filing match](https://announcements.asx.com.au/asxpdf/20261127/pdf/0774n44jlqsxpk.pdf)
+
+27 Nov 2026
+Efti development now targets first-line low PD-L1 head and neck cancer and neoadjuvant soft tissue sarcoma, which gained FDA Orphan Drug Designation in April 2026.
 
 [Automated filing match](https://announcements.asx.com.au/asxpdf/20261127/pdf/0774mzv2t257fm.pdf)
 
@@ -478,11 +483,6 @@ The TACTI-004 root cause analysis is ongoing, with additional results expected i
 Phase I IMP761 data showed a favourable safety profile, the trial is progressing to multiple ascending dose, and data are expected at EULAR in June CY2026.
 
 [Automated filing match](https://announcements.asx.com.au/asxpdf/20260430/pdf/06z1d2yc78pk6l.pdf)
-
-15 Apr 2026
-The designation is supported by the Phase II EFTISARC-NEO trial, which met its primary endpoint with median tumour hyalinization/fibrosis of 51.5% in 38 evaluable patients versus a 35% target and about 15% for radiotherapy alone.
-
-[Automated filing match](https://announcements.asx.com.au/asxpdf/20260415/pdf/06yhm8py3nnp2w.pdf)
 
 Directors · 15 Dec 2026
 

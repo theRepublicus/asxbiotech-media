@@ -207,12 +207,12 @@ Management guidance history
 Statements reflect their publication dates. Automated matches may include context beyond management guidance.
 
 23 Nov 2026
-AGM presentation reviewed FY26 revenue up 3% and EBITDA up 19% with net cash of $16.8m, and set FY27 guidance of revenue of $115m to $119m and EBITDA of $11m to $13m.
+FY27 guidance: revenue $115 to 119 million, EBITDA $11 to 13 million, capex $4 to 6 million; about 95% of revenue is in non-AUD currencies.
 
 [Automated filing match](https://announcements.asx.com.au/asxpdf/20261123/pdf/076y4m65pyywc1.pdf)
 
 23 Nov 2026
-SomnoMed released its 2026 AGM Chair and CEO addresses, including an FY27 guidance and outlook update.
+FY27 guidance: EBITDA margin 9.6% to 10.9% and capex $4 to 6 million; in August the company had targeted high single digit revenue growth with stable margins.
 
 [Automated filing match](https://announcements.asx.com.au/asxpdf/20261123/pdf/076y470mkr79kk.pdf)
 

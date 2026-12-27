@@ -189,7 +189,7 @@ Management guidance history
 Statements reflect their publication dates. Automated matches may include context beyond management guidance.
 
 19 Nov 2026
-Completion of the US pivotal study and FDA submission is expected in Q1 2027.
+BlinkLab says it is funded to complete its US pivotal study and lodge the FDA submission, expected in Q1 2027.
 
 [Automated filing match](https://announcements.asx.com.au/asxpdf/20261119/pdf/076ss75wfc9yc1.pdf)
 

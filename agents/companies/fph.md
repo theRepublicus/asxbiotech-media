@@ -223,7 +223,7 @@ Management guidance history
 Statements reflect their publication dates. Automated matches may include context beyond management guidance.
 
 26 Nov 2026
-Full-year guidance was raised to operating revenue of about $2.5 billion to $2.6 billion and net profit after tax of about $565 million to $605 million.
+FY27 guidance raised to revenue of about NZ$2.5bn to NZ$2.6bn and NPAT NZ$565M to NZ$605M, from NZ$2.47bn to NZ$2.57bn and NZ$525M to NZ$565M.
 
 [Automated filing match](https://announcements.asx.com.au/asxpdf/20261126/pdf/0772krlmvdc5q7.pdf)
 

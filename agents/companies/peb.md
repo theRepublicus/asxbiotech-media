@@ -258,8 +258,13 @@ Management guidance history
 
 Statements reflect their publication dates. Automated matches may include context beyond management guidance.
 
+7 Dec 2026
+Index inclusion can broaden the investor base, as the chair notes; the filing gives no detail on expected index fund demand.
+
+[Automated filing match](https://announcements.asx.com.au/asxpdf/20261207/pdf/077jcnbp7gcf69.pdf)
+
 24 Nov 2026
-Operating expenses fell 17.3% to NZ$21.7 million, and average monthly cash burn was NZ$2.2 million, below the NZ$2.5 million target.
+Operating expenses fell 17.3% to NZ$21.7 million; average monthly cash burn NZ$2.2 million, below the NZ$2.5 million target; operating cash outflow NZ$12.3 million.
 
 [Automated filing match](https://announcements.asx.com.au/asxpdf/20261124/pdf/076yvz31w46sn9.pdf)
 
@@ -292,11 +297,6 @@ The halt remains until the earlier of normal trading on Tuesday 24 February 2026
 Medicare contractor Novitas plans to convene an expert Contractor Advisory Committee, likely early 2026, to consider coverage for tests in the 2025 AUA microhematuria guideline including Cxbladder Triage.
 
 [Automated filing match](https://announcements.asx.com.au/asxpdf/20250915/pdf/06p6bdgs5z32hx.pdf)
-
-3 Jun 2025
-Placement upsized to NZ$16m at NZ$0.10 a share, a premium to the 20-day VWAP, subject to shareholder approval, with a NZ$5m share purchase plan to follow.
-
-[Automated filing match](https://announcements.asx.com.au/asxpdf/20250603/pdf/06kchydcqbypd4.pdf)
 
 Directors · 15 Dec 2026
 

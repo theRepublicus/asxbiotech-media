@@ -201,14 +201,9 @@ Management guidance history
 Statements reflect their publication dates. Automated matches may include context beyond management guidance.
 
 10 Dec 2026
-Production equivalent First Responder brain scanner units are on track to be built during Q2 CY27.
+Production equivalent First Responder units are on track to be built in Q2 CY27; the design is smaller, lighter and easier to manufacture than the prior prototype.
 
 [Automated filing match](https://announcements.asx.com.au/asxpdf/20261210/pdf/077p4pnd8gfqdj.pdf)
-
-18 Nov 2026
-Ethics submission is scheduled for CY Q1 2027 and study activation for CY H2 2027.
-
-[Automated filing match](https://announcements.asx.com.au/asxpdf/20261118/pdf/076qlshmh1mhy2.pdf)
 
 26 Oct 2026
 EMVision's pivotal validation trial passed 230 patients by early October, working towards a 300-participant primary analysis target.
@@ -239,6 +234,11 @@ The emu Regional Benefit Study is progressing, with ethics approval expected in 
 Reporting is expected this quarter across multiple pre-hospital First Responder feasibility and usability studies.
 
 [Automated filing match](https://announcements.asx.com.au/asxpdf/20260413/pdf/06ydvyfs95hbjq.pdf)
+
+28 Jan 2026
+Cash was $17.5 million at 31 December 2025, with a further $7.0 million of grant funding available and the FY25 R&D tax incentive rebate expected next quarter (FY24: $2.1 million).
+
+[Automated filing match](https://announcements.asx.com.au/asxpdf/20260128/pdf/06vmpqzrf90vp3.pdf)
 
 Directors · 15 Dec 2026
 

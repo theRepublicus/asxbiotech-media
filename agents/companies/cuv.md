@@ -240,13 +240,18 @@ Management guidance history
 
 Statements reflect their publication dates. Automated matches may include context beyond management guidance.
 
+16 Dec 2026
+Board decision on the vitiligo program expected mid-January 2027; final CUV105 results expected mid-2027.
+
+[Automated filing match](https://announcements.asx.com.au/asxpdf/20261216/pdf/077x0bypw0fgvv.pdf)
+
 4 Dec 2026
-The shareholder vote is expected on 2 April 2027 and implementation on 20 April 2027, subject to regulatory, Court and shareholder approvals.
+Shareholder vote expected 2 April 2027 and implementation 20 April 2027, subject to Court, regulatory and shareholder approvals; the board recommends the scheme subject to stated qualifications.
 
 [Automated filing match](https://announcements.asx.com.au/asxpdf/20261204/pdf/077gc5r9zl1qnm.pdf)
 
 1 Dec 2026
-Phase 1 is the VALLAURIX facilities in Singapore, with S$30 million invested from CY2026 to CY2030, and first validation batches expected in 2027.
+Clinuvel is building long-acting injectable manufacturing in Singapore, investing S$30M from 2026 to 2030 with first validation batches expected in 2027, and a larger plant planned for North America.
 
 [Automated filing match](https://announcements.asx.com.au/asxpdf/20261201/pdf/0779nwkn87g8pz.pdf)
 
@@ -274,11 +279,6 @@ CLINUVEL presented at the 2026 American Academy of Dermatology meeting in Denver
 Preliminary results are expected in H2 2026, and the preclinical program is intended to be completed in the second half of 2026.
 
 [Automated filing match](https://announcements.asx.com.au/asxpdf/20260112/pdf/06v59gc1wbhhqm.pdf)
-
-7 May 2025
-CUV105 Phase III vitiligo trial of SCENESSE reached its recruitment target of more than 200 patients across North America, Africa and Europe, with first results expected in 2H 2026.
-
-[Automated filing match](https://announcements.asx.com.au/asxpdf/20250507/pdf/06jh6p2k6mr29x.pdf)
 
 Directors · 15 Dec 2026
 

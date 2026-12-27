@@ -231,7 +231,7 @@ Management guidance history
 Statements reflect their publication dates. Automated matches may include context beyond management guidance.
 
 17 Dec 2026
-Initial imaging data from the first 3 to 4 patients is expected in H1 CY2027, with topline data from up to 15 patients targeted by end of CY2027.
+Initial imaging data from the first 3 to 4 patients is expected in H1 CY2027, with topline Phase 1 data targeted by end of CY2027.
 
 [Automated filing match](https://announcements.asx.com.au/asxpdf/20261217/pdf/077yh2bw67s820.pdf)
 

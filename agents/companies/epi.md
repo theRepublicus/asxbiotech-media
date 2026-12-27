@@ -189,7 +189,7 @@ Management guidance history
 Statements reflect their publication dates. Automated matches may include context beyond management guidance.
 
 3 Dec 2026
-Epiminder enrolled the 125th participant in its US DETECT study of the Minder System in drug-resistant epilepsy, in line with its December 2026 target.
+The 125th enrolment met the company's December 2026 target, following the 100th participant in mid-October.
 
 [Automated filing match](https://announcements.asx.com.au/asxpdf/20261203/pdf/077f81fd93qqty.pdf)
 

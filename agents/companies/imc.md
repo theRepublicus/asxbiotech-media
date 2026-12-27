@@ -230,7 +230,7 @@ Management guidance history
 Statements reflect their publication dates. Automated matches may include context beyond management guidance.
 
 11 Dec 2026
-Initial commercial activities are targeted for the second half of FY27, starting on Amazon UK and e-commerce before expanding into retail and pharmacy chains.
+Limits: no fees, contract term, sales targets or revenue expectations were disclosed; initial commercial activity is targeted for the second half of FY27.
 
 [Automated filing match](https://announcements.asx.com.au/asxpdf/20261211/pdf/077qtvt6684l2d.pdf)
 

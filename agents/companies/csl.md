@@ -230,6 +230,16 @@ Management guidance history
 
 Statements reflect their publication dates. Automated matches may include context beyond management guidance.
 
+21 Oct 2026
+Base salary £1,500,000 a year; FY27 STI target 120% and maximum 240% of base, 30% deferred two years as equity.
+
+[Automated filing match](https://announcements.asx.com.au/asxpdf/20261021/pdf/075ls88gvn0xhw.pdf)
+
+18 Aug 2026
+FY27 guidance at constant currency: revenue in line with FY26 and underlying NPAT growth of about 5%, with about US$200 million of further impairments anticipated.
+
+[Automated filing match](https://announcements.asx.com.au/asxpdf/20260818/pdf/072vq7zfyd3zhp.pdf)
+
 18 Aug 2026
 The transformation program has delivered about US$176 million of cost savings in its first 12 months, ahead of target.
 

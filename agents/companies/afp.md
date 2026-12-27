@@ -217,12 +217,12 @@ Management guidance history
 Statements reflect their publication dates. Automated matches may include context beyond management guidance.
 
 26 Nov 2026
-FY27 revenue of at least NZ$300 million is targeted, with adjusted operating profit guidance of NZ$28 to 32 million maintained.
+FY27 guidance of NZ$28 to 32 million adjusted operating profit was maintained, with at least NZ$300 million revenue targeted; first interim dividend of 1.0 cent per share.
 
 [Automated filing match](https://announcements.asx.com.au/asxpdf/20261126/pdf/0772kgy1t78lyz.pdf)
 
 26 Nov 2026
-FY27 adjusted operating profit is expected to reach at least the upper end of $28 million to $32 million, with a revenue target of at least $300 million.
+FY27 adjusted operating profit is expected at least at the upper end of NZ$28 million to NZ$32 million, with revenue of at least NZ$300 million; International sales are second-half weighted.
 
 [Automated filing match](https://announcements.asx.com.au/asxpdf/20261126/pdf/0772kbm0npwfxk.pdf)
 

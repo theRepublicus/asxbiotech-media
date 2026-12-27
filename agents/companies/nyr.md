@@ -226,8 +226,13 @@ Management guidance history
 
 Statements reflect their publication dates. Automated matches may include context beyond management guidance.
 
+17 Dec 2026
+Nine of a targeted 100 evaluable patients are dosed; Sunshine Hospital (VIC) is the sixth active site, Auckland City Hospital has regulatory approval and Singapore applications are submitted.
+
+[Automated filing match](https://announcements.asx.com.au/asxpdf/20261217/pdf/077y82lnk4c0c7.pdf)
+
 30 Nov 2026
-The first Safety Review Committee meeting is provisionally scheduled for mid-December 2026.
+Eight patients are dosed, up from five at the previous update, against a target of 100 evaluable patients randomised 1:1 to drug or placebo.
 
 [Automated filing match](https://announcements.asx.com.au/asxpdf/20261130/pdf/0777kv39g678j5.pdf)
 
@@ -260,11 +265,6 @@ The trial is on track for completion in CY2027, with the final patient dosed in 
 Cash was A$6.74 million at 31 March 2026, with an A$2.45 million R&D tax rebate expected for FY2025.
 
 [Automated filing match](https://announcements.asx.com.au/asxpdf/20260415/pdf/06yhgrkwl2x6nc.pdf)
-
-23 Jan 2026
-Nyrada received HREC approval for a Phase IIa trial of Xolatryp in heart attack patients undergoing angioplasty with stenting, with patient recruitment expected to start in March 2026.
-
-[Automated filing match](https://announcements.asx.com.au/asxpdf/20260123/pdf/06vj2jxxrg4kph.pdf)
 
 Directors · 15 Dec 2026
 

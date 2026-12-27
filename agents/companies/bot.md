@@ -210,6 +210,11 @@ Management guidance history
 
 Statements reflect their publication dates. Automated matches may include context beyond management guidance.
 
+24 Nov 2026
+Allowance means the examiner intends to grant once issue fees and administrative steps are met; the patent is not yet issued and no expiry date is given for these claims.
+
+[Automated filing match](https://announcements.asx.com.au/asxpdf/20261124/pdf/076zbn81z2nrb1.pdf)
+
 17 Nov 2026
 A peer-reviewed JAAD article on 20,667 US Sofdra prescriptions found 194 reports of 431 adverse events consistent with the known safety profile, reaffirming a favourable benefit-risk profile.
 
@@ -244,11 +249,6 @@ Botanix amended its API supply agreement with Kaken Pharmaceutical, moving purch
 It also intends to offer a security purchase plan underwritten up to A$5 million, and directors and the CEO committed about A$500,000 in aggregate.
 
 [Automated filing match](https://announcements.asx.com.au/asxpdf/20260217/pdf/06wd7dh5wy4wn3.pdf)
-
-27 Jan 2026
-Market research showed 90% of healthcare professionals expect to increase Sofdra prescribing volume in the next six months.
-
-[Automated filing match](https://announcements.asx.com.au/asxpdf/20260127/pdf/06vl88qmr5n6fq.pdf)
 
 Directors · 15 Dec 2026
 

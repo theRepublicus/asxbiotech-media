@@ -210,8 +210,13 @@ Management guidance history
 
 Statements reflect their publication dates. Automated matches may include context beyond management guidance.
 
+4 Dec 2026
+US Patent Application No. 18/546,234, 'Treatments of Prader-Willi Syndrome', is expected to issue after standard administrative steps.
+
+[Automated filing match](https://announcements.asx.com.au/asxpdf/20261204/pdf/077ghw635nf3qg.pdf)
+
 27 Nov 2026
-Neuren expects to give guidance in the New Year on timing of top-line results from the ongoing Phase 3 study in Phelan-McDermid syndrome.
+Risk: the Pitt Hopkins Phase 3 path remains unresolved; Neuren calls its Phelan-McDermid Phase 3 its most important milestone, with top-line timing guidance due in the New Year.
 
 [Automated filing match](https://announcements.asx.com.au/asxpdf/20261127/pdf/07750x69n53v94.pdf)
 
@@ -244,11 +249,6 @@ Acadia has said commercial launch in Germany is anticipated in early Q4 2026.
 Acadia raised 2026 DAYBUE net sales guidance to US$480 to 510 million from US$460 to 490 million, implying Neuren royalty income of US$53 to 56 million.
 
 [Automated filing match](https://announcements.asx.com.au/asxpdf/20260805/pdf/072frd89s1lstg.pdf)
-
-29 Jun 2026
-If granted, DAYBU would be the first EU-approved treatment for this indication, and the European Commission is expected to issue a final decision in the coming months.
-
-[Automated filing match](https://announcements.asx.com.au/asxpdf/20260629/pdf/07134yjfhsvmm4.pdf)
 
 Directors · 15 Dec 2026
 
