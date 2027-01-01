@@ -3,7 +3,7 @@
     "title": "Australian biotech news and market data",
     "url": "https://asxbiotech.com.au/",
     "markdown": "https://asxbiotech.com.au/agents/index.md",
-    "sha256": "20e9f6b56413f4c0ee11cb859b4551342636af19ef68e58068cf385d1de4593f",
+    "sha256": "a0d6880c14fd941d6992329fccfe7150785d30b907fc9b52386cf57223b7a704",
     "kind": "page",
     "description": "Follow Australian biotech announcements, upcoming trial milestones and sector analysis alongside ASX market data."
   },
@@ -75,7 +75,7 @@
     "title": "ASX biotech cash runway tracker | Quarterly cash burn",
     "url": "https://asxbiotech.com.au/cash-runway/",
     "markdown": "https://asxbiotech.com.au/agents/cash-runway.md",
-    "sha256": "e8d35b80660bebe7afb5686de8f7e9591f0b4e5ea79658bd1157cb2ad78ff62e",
+    "sha256": "edfe7fd5341ae7746c6c6e65e5f28b1f6a1c6ea75a9fe0e0c465a5fc43f03c31",
     "kind": "page",
     "description": "Compare ASX biotech cash balances, operating outflows and estimated months of cash. Screen for under 12 months and verify each Appendix 4C."
   },
@@ -967,7 +967,7 @@
     "title": "Ocean Sciences (ASX:OSS) · Share price and announcements",
     "url": "https://asxbiotech.com.au/companies/oss/",
     "markdown": "https://asxbiotech.com.au/agents/companies/oss.md",
-    "sha256": "e11ff7976c23b318b6433dd6e016cc2e91eacb1df5ce96e503f636e9fc9d74b2",
+    "sha256": "7747baed92e6754458dd17d536de708155085790dca0d8fc162f47aec71e8d44",
     "ticker": "OSS",
     "company": "OCEAN SCIENCES LTD",
     "kind": "profile",
@@ -2459,7 +2459,7 @@
     "title": "ASX biotech filing search",
     "url": "https://asxbiotech.com.au/filings/",
     "markdown": "https://asxbiotech.com.au/agents/filings.md",
-    "sha256": "2533ef9384f4ce650d59729f154516f9fdde87b70008378770dd15a7335c0071",
+    "sha256": "4dfa867ce84936bf51e3695e8d5de8fb79529056783b433dce14aab5514e5605",
     "kind": "page",
     "description": "Search recent announcements, including capital raises and trading halts. Up to 12 recent disclosures per company from the coverage feed."
   },
@@ -2507,7 +2507,7 @@
     "title": "Biotech news",
     "url": "https://asxbiotech.com.au/news/",
     "markdown": "https://asxbiotech.com.au/agents/news.md",
-    "sha256": "f1d9d0c738c234bb8e0a11b72f7125d83e1fc73054852760ce819b8864b26c85",
+    "sha256": "b10ba693e61e81e8e5f946ac52e26902aa0806598446fef9948a8b9bcd56e8c9",
     "kind": "page",
     "description": "Read original ASXBiotech coverage of company announcements, clinical milestones, financing and sector trends."
   },
@@ -2611,9 +2611,17 @@
     "title": "Retail Sentiment Tracker",
     "url": "https://asxbiotech.com.au/retail-sentiment/",
     "markdown": "https://asxbiotech.com.au/agents/retail-sentiment.md",
-    "sha256": "9bb8a818467c451d895b7146c590d2dcb4a3cf40745d4f3a28db64f06a041720",
+    "sha256": "6b1bfb60c1d95bc01fc3d0a644ee35ab1c31b966c6d03bbee75c67a9ca798c70",
     "kind": "page",
     "description": "Compare dated, self-selected HotCopper tags with ASX biotech share prices and company research. Read What Retail Is Watching."
+  },
+  {
+    "title": "Why six ASX healthcare companies left the financing pressure list",
+    "url": "https://asxbiotech.com.au/sector/biotech-financing-pressure-january-2027/",
+    "markdown": "https://asxbiotech.com.au/agents/sector/biotech-financing-pressure-january-2027.md",
+    "sha256": "87e4ce22edccad3538d33cd685e7db66abe4a91975f6d203796d4984255268c3",
+    "kind": "sector",
+    "description": "The list fell from 49 companies to 43 in a week. Among the 107 companies we could assess on both dates, the same 43 had less than a year of cash at their reported spending rate."
   },
   {
     "title": "ASX biotechs with less September cash cover had higher median share growth in the year to June",

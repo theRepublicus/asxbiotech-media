@@ -23,9 +23,9 @@ Canonical source: https://asxbiotech.com.au/
 
 [Company analysis →](https://asxbiotech.com.au/companies/)
 
-[-18.2% Median · 180 days Helix daily · 2 Jan 2027 39 of 139 ASX healthcare stocks rose over 180 days The median price change was -18.2%. At the 31 Dec 2026 close, 97 stocks were down and 3 were unchanged over the period.](https://asxbiotech.com.au/sector/daily-2027-01-02/) [Share counts grew faster at companies with less cash cover Of 25 companies with less than a year of cash cover in September, 18 grew their share count by at least 25% in the year to June. Only two of 16 with longer cover did so.](https://asxbiotech.com.au/sector/biotech-monthly-2026-12/) [Eight ASX healthcare companies cross a year of cash cover only if unused facilities count Of 42 companies with less than a year of cash at September spending rates, 12 reported unused facilities. Counting the full amounts would take eight to at least a year. Botanix explains why that can overstate access to funding.](https://asxbiotech.com.au/sector/cash-runway-unused-facilities-2026/)
+[-18.2% Median · 180 days Helix daily · 2 Jan 2027 39 of 139 ASX healthcare stocks rose over 180 days The median price change was -18.2%. At the 31 Dec 2026 close, 97 stocks were down and 3 were unchanged over the period.](https://asxbiotech.com.au/sector/daily-2027-01-02/) [Share counts grew faster at companies with less cash cover Of 25 companies with less than a year of cash cover in September, 18 grew their share count by at least 25% in the year to June. Only two of 16 with longer cover did so.](https://asxbiotech.com.au/sector/biotech-monthly-2026-12/) [Why six ASX healthcare companies left the financing pressure list The list fell from 49 companies to 43 in a week. Among the 107 companies we could assess on both dates, the same 43 had less than a year of cash at their reported spending rate.](https://asxbiotech.com.au/sector/biotech-financing-pressure-january-2027/)
 More research
-[More biotech stocks halved than rose in 2026 From 31 December 2025 to 18 December 2026, 34 of 101 stocks fell by at least half. Only 32 gained ground.](https://asxbiotech.com.au/sector/state-of-asx-biotech-2026/) [Five big spenders cut cash outflows in the September quarter Operating cash outflows fell 6.3% across the five biggest spenders from June. They rose 8.9% across the other 29 companies.](https://asxbiotech.com.au/sector/state-of-asx-biotech-2026-09/) [Which trial timelines changed in 2026? We checked six milestones across four companies. Cambium Bio delayed two targets for the same trial. Two targets held, one window widened and one trial stopped.](https://asxbiotech.com.au/sector/clinical-guidance-changes-2026/) [Operating cash outflows fell at 19 of 34 biotechs Among companies with comparable quarterly reports, the median change was a 15% decline. The other 15 companies reported higher outflows.](https://asxbiotech.com.au/sector/quarterly-cash-flows/) [Five companies account for 28% of upcoming milestones Of 118 companies tracked, 45 have dated clinical or regulatory milestones. Together they account for 90 calendar entries.](https://asxbiotech.com.au/sector/clinical-outlook/)
+[Eight ASX healthcare companies cross a year of cash cover only if unused facilities count Of 42 companies with less than a year of cash at September spending rates, 12 reported unused facilities. Counting the full amounts would take eight to at least a year. Botanix explains why that can overstate access to funding.](https://asxbiotech.com.au/sector/cash-runway-unused-facilities-2026/) [More biotech stocks halved than rose in 2026 From 31 December 2025 to 18 December 2026, 34 of 101 stocks fell by at least half. Only 32 gained ground.](https://asxbiotech.com.au/sector/state-of-asx-biotech-2026/) [Five big spenders cut cash outflows in the September quarter Operating cash outflows fell 6.3% across the five biggest spenders from June. They rose 8.9% across the other 29 companies.](https://asxbiotech.com.au/sector/state-of-asx-biotech-2026-09/) [Which trial timelines changed in 2026? We checked six milestones across four companies. Cambium Bio delayed two targets for the same trial. Two targets held, one window widened and one trial stopped.](https://asxbiotech.com.au/sector/clinical-guidance-changes-2026/) [Operating cash outflows fell at 19 of 34 biotechs Among companies with comparable quarterly reports, the median change was a 15% decline. The other 15 companies reported higher outflows.](https://asxbiotech.com.au/sector/quarterly-cash-flows/) [Five companies account for 28% of upcoming milestones Of 118 companies tracked, 45 have dated clinical or regulatory milestones. Together they account for 90 calendar entries.](https://asxbiotech.com.au/sector/clinical-outlook/)
 
 ### Market movers
 
@@ -7840,9 +7840,9 @@ As of 2 Jan 2027 · Historical cash scenarios. The ranked comparison uses reconc
 
 44 of 116 in quarterly comparison
 
-7 under 12 months, unflagged
+8 under 12 months, unflagged
 
-29 for review
+28 for review
 
 Methodology and review flags
 
@@ -7996,7 +7996,7 @@ Disclosures to check
 
 23 Oct 2026 · [Deferral of AGM and Financial Reporting Obligations](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03156083)
 
-[OSS](https://asxbiotech.com.au/companies/oss/#funds) OCEAN SCIENCES LTD Check later filings
+[OSS](https://asxbiotech.com.au/companies/oss/#funds) OCEAN SCIENCES LTD
 
 $0.072m
 
@@ -8017,10 +8017,6 @@ Appendix 4C filed 30 Oct 2026 · Available funding $0.072m · [Model spending ch
 [30 Sep 2026](https://announcements.asx.com.au/asxpdf/20261030/pdf/076236lmvgmcf0.pdf) · Cash $0.072m · Outflow $0.177m
 
 [30 Jun 2026](https://announcements.asx.com.au/asxpdf/20260731/pdf/072984lflhs7vg.pdf) · Cash $0.253m · Outflow $0.468m
-Disclosures to check
-4 Nov 2026 · [Ocean Sciences secures commitments for $700,000 Placement](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03161914)
-
-2 Nov 2026 · [Trading Halt](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03160982)
 
 [IMU](https://asxbiotech.com.au/companies/imu/#funds) IMUGENE LIMITED
 
@@ -33214,31 +33210,31 @@ Price source
 
 [All filings](https://www.asx.com.au/markets/company/oss)
 
-18 Dec 2026 [Change of Director's Interest Notices x 2 - Options Expiry](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03180742)
+7 Sep 2026 [Final Director's Interest Notice](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03136455)
 
-13 Nov 2026 [Ceasing to be a substantial holder](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03165724)
+4 Sep 2026 [Resignation of Non-Executive Director](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03135824)
 
-12 Nov 2026 [Change in substantial holding](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03165033)
+31 Aug 2026 [Preliminary Final Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03133633)
 
 Earlier announcements (9)
 
-4 Nov 2026 [Ocean Sciences secures commitments for $700,000 Placement](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03161914)
+11 Aug 2026 [Notice of General Meeting, Proxy Form & Access Letter](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03124070)
 
-2 Nov 2026 [Trading Halt](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03160982)
+31 Jul 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260731/pdf/072984lflhs7vg.pdf)
 
-30 Oct 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261030/pdf/076236lmvgmcf0.pdf)
+16 Jul 2026 [Becoming a substantial holder](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03115612)
 
-28 Oct 2026 [R&D PROGRAM TO TARGET RETIRED DATA CENTRE RECYCLING](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03158327)
+13 Jul 2026 [Seaweed Trading Results - Direct China Exports Commence](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03114295)
 
-22 Oct 2026 [Change in substantial holding](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03155685)
+22 Jun 2026 [Final Director's Interest Notice](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03106483)
 
-21 Oct 2026 [First commercial sale of Spinosum seaweed to China](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03155079)
+22 Jun 2026 [Resignation / Appointment of Chairman](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03106327)
 
-20 Oct 2026 [Non-Binding MOU with Australia-Indonesia Centre](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03154501)
+12 Jun 2026 [Investor Presentation](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03103474)
 
-29 Sep 2026 [Change of Director's Interest Notices - Consolidation](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03145619)
+28 May 2026 [Strong seaweed trading results A$3.33M over first 12 months](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03098468)
 
-29 Sep 2026 [Annual Report to shareholders](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03145583)
+27 May 2026 [Becoming a substantial holder](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03098232)
 
 ### What to watch
 
@@ -46581,12 +46577,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 18 Dec 2026 · Other
 
-[OSS](https://asxbiotech.com.au/companies/oss/)
-
-### [Change of Director's Interest Notices x 2 - Options Expiry](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03180742)
-
-18 Dec 2026 · Other
-
 [PAR](https://asxbiotech.com.au/companies/par/)
 
 ### [Voluntary Administration Update](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03180638)
@@ -47967,12 +47957,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 13 Nov 2026 · Clinical
 
-[OSS](https://asxbiotech.com.au/companies/oss/)
-
-### [Ceasing to be a substantial holder](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03165724)
-
-13 Nov 2026 · Other
-
 [1AD](https://asxbiotech.com.au/companies/1ad/)
 
 ### [$1.4m additional RDTI refund](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03164830)
@@ -48012,12 +47996,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 [NOX](https://asxbiotech.com.au/companies/nox/)
 
 ### [Noxopharm receives $1.4 million R&D tax incentive rebate](https://announcements.asx.com.au/asxpdf/20261112/pdf/076jhxnzccnvgj.pdf)
-
-12 Nov 2026 · Other
-
-[OSS](https://asxbiotech.com.au/companies/oss/)
-
-### [Change in substantial holding](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03165033)
 
 12 Nov 2026 · Other
 
@@ -48285,12 +48263,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 4 Nov 2026 · Clinical
 
-[OSS](https://asxbiotech.com.au/companies/oss/)
-
-### [Ocean Sciences secures commitments for $700,000 Placement](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03161914)
-
-4 Nov 2026 · Other
-
 [RAD](https://asxbiotech.com.au/companies/rad/)
 
 ### [RAD Alignment with US FDA for Development of RAD101](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03161787)
@@ -48392,12 +48364,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 ### [Strongest U.S. Remplir Sales Month Since Launch](https://announcements.asx.com.au/asxpdf/20261102/pdf/0763vcp2zyh7z8.pdf)
 
 2 Nov 2026 · Guidance
-
-[OSS](https://asxbiotech.com.au/companies/oss/)
-
-### [Trading Halt](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03160982)
-
-2 Nov 2026 · Other
 
 [PIQ](https://asxbiotech.com.au/companies/piq/)
 
@@ -48534,12 +48500,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 [OSL](https://asxbiotech.com.au/companies/osl/)
 
 ### [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760p4yct1xt44.pdf)
-
-30 Oct 2026 · Other
-
-[OSS](https://asxbiotech.com.au/companies/oss/)
-
-### [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261030/pdf/076236lmvgmcf0.pdf)
 
 30 Oct 2026 · Other
 
@@ -48816,12 +48776,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 [NXN](https://asxbiotech.com.au/companies/nxn/)
 
 ### [Quarterly Report - Q1 FY27](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03158124)
-
-28 Oct 2026 · Other
-
-[OSS](https://asxbiotech.com.au/companies/oss/)
-
-### [R&D PROGRAM TO TARGET RETIRED DATA CENTRE RECYCLING](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03158327)
 
 28 Oct 2026 · Other
 
@@ -49131,12 +49085,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 22 Oct 2026 · Results
 
-[OSS](https://asxbiotech.com.au/companies/oss/)
-
-### [Change in substantial holding](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03155685)
-
-22 Oct 2026 · Other
-
 [PAB](https://asxbiotech.com.au/companies/pab/)
 
 ### [RLS-2202 Phase 1a Trial Advances to Cohort 2](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03155467)
@@ -49227,12 +49175,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 21 Oct 2026 · Other
 
-[OSS](https://asxbiotech.com.au/companies/oss/)
-
-### [First commercial sale of Spinosum seaweed to China](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03155079)
-
-21 Oct 2026 · Other
-
 [PIQ](https://asxbiotech.com.au/companies/piq/)
 
 ### [Proteomics International receives $2.0m in R&D tax incentive](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03155075)
@@ -49262,12 +49204,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 ### [EBR Submits TGA ARTG Application for WiSE System](https://announcements.asx.com.au/asxpdf/20261020/pdf/075jd4gcpn73kw.pdf)
 
 20 Oct 2026 · Regulatory
-
-[OSS](https://asxbiotech.com.au/companies/oss/)
-
-### [Non-Binding MOU with Australia-Indonesia Centre](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03154501)
-
-20 Oct 2026 · Other
 
 [PER](https://asxbiotech.com.au/companies/per/)
 
@@ -50103,18 +50039,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 29 Sep 2026 · Trading halt
 
-[OSS](https://asxbiotech.com.au/companies/oss/)
-
-### [Change of Director's Interest Notices - Consolidation](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03145619)
-
-29 Sep 2026 · Other
-
-[OSS](https://asxbiotech.com.au/companies/oss/)
-
-### [Annual Report to shareholders](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03145583)
-
-29 Sep 2026 · Other
-
 [PAB](https://asxbiotech.com.au/companies/pab/)
 
 ### [Patrys Completes Cohort 1 Dosing and Follow-Up](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03145049)
@@ -50559,6 +50483,12 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 7 Sep 2026 · Other
 
+[OSS](https://asxbiotech.com.au/companies/oss/)
+
+### [Final Director's Interest Notice](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03136455)
+
+7 Sep 2026 · Other
+
 [SLD](https://asxbiotech.com.au/companies/sld/)
 
 ### [CEO Transition](https://announcements.asx.com.au/asxpdf/20260907/pdf/073t5gjzkf7c1k.pdf)
@@ -50582,6 +50512,12 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 ### [PROIBS US Distribution Agreement](https://announcements.asx.com.au/asxpdf/20260904/pdf/073qg5b32l692m.pdf)
 
 4 Sep 2026 · Deal
+
+[OSS](https://asxbiotech.com.au/companies/oss/)
+
+### [Resignation of Non-Executive Director](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03135824)
+
+4 Sep 2026 · Other
 
 [VBS](https://asxbiotech.com.au/companies/vbs/)
 
@@ -50828,6 +50764,12 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 ### [Appendix 4E & Annual Report](https://announcements.asx.com.au/asxpdf/20260831/pdf/073hvbb3v25dgw.pdf)
 
 31 Aug 2026 · Results
+
+[OSS](https://asxbiotech.com.au/companies/oss/)
+
+### [Preliminary Final Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03133633)
+
+31 Aug 2026 · Other
 
 [PER](https://asxbiotech.com.au/companies/per/)
 
@@ -51777,6 +51719,12 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 11 Aug 2026 · Clinical
 
+[OSS](https://asxbiotech.com.au/companies/oss/)
+
+### [Notice of General Meeting, Proxy Form & Access Letter](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03124070)
+
+11 Aug 2026 · Other
+
 [SPL](https://asxbiotech.com.au/companies/spl/)
 
 ### [Successful Completion of $32 million Entitlement Offer](https://announcements.asx.com.au/asxpdf/20260811/pdf/072mntcpyqzj0r.pdf)
@@ -52016,6 +51964,12 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 ### [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260731/pdf/0728bqdqvnxqlr.pdf)
 
 31 Jul 2026 · Results
+
+[OSS](https://asxbiotech.com.au/companies/oss/)
+
+### [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260731/pdf/072984lflhs7vg.pdf)
+
+31 Jul 2026 · Other
 
 [RGT](https://asxbiotech.com.au/companies/rgt/)
 
@@ -52491,6 +52445,12 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 16 Jul 2026 · Guidance
 
+[OSS](https://asxbiotech.com.au/companies/oss/)
+
+### [Becoming a substantial holder](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03115612)
+
+16 Jul 2026 · Other
+
 [BIT](https://asxbiotech.com.au/companies/bit/)
 
 ### [Change of Director's Interest Notice](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03115294)
@@ -52580,6 +52540,12 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 ### [Quarterly Activity Report & Appendix 4C](https://announcements.asx.com.au/asxpdf/20260713/pdf/071mz1524fdpf6.pdf)
 
 13 Jul 2026 · Results
+
+[OSS](https://asxbiotech.com.au/companies/oss/)
+
+### [Seaweed Trading Results - Direct China Exports Commence](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03114295)
+
+13 Jul 2026 · Other
 
 [MSB](https://asxbiotech.com.au/companies/msb/)
 
@@ -52803,6 +52769,18 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 22 Jun 2026 · Other
 
+[OSS](https://asxbiotech.com.au/companies/oss/)
+
+### [Final Director's Interest Notice](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03106483)
+
+22 Jun 2026 · Other
+
+[OSS](https://asxbiotech.com.au/companies/oss/)
+
+### [Resignation / Appointment of Chairman](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03106327)
+
+22 Jun 2026 · Other
+
 [TD1](https://asxbiotech.com.au/companies/td1/)
 
 ### [Investor Presentation](https://announcements.asx.com.au/asxpdf/20260622/pdf/070wgq4k4r9432.pdf)
@@ -52826,6 +52804,12 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 ### [Response to ASX Aware Letter](https://announcements.asx.com.au/asxpdf/20260615/pdf/070n1tbwqzmsm2.pdf)
 
 15 Jun 2026 · Other
+
+[OSS](https://asxbiotech.com.au/companies/oss/)
+
+### [Investor Presentation](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03103474)
+
+12 Jun 2026 · Other
 
 [VFY](https://asxbiotech.com.au/companies/vfy/)
 
@@ -52959,6 +52943,12 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 28 May 2026 · Other
 
+[OSS](https://asxbiotech.com.au/companies/oss/)
+
+### [Strong seaweed trading results A$3.33M over first 12 months](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03098468)
+
+28 May 2026 · Other
+
 [TTX](https://asxbiotech.com.au/companies/ttx/)
 
 ### [Successful Completion $15M Placement](https://announcements.asx.com.au/asxpdf/20260528/pdf/0701lxzz1r6v73.pdf)
@@ -52988,6 +52978,12 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 ### [Aeromedical Study De-Risks Rural & Remote Stroke Use Cases](https://announcements.asx.com.au/asxpdf/20260527/pdf/07003pnm28ltf0.pdf)
 
 27 May 2026 · Clinical
+
+[OSS](https://asxbiotech.com.au/companies/oss/)
+
+### [Becoming a substantial holder](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03098232)
+
+27 May 2026 · Other
 
 [TRJ](https://asxbiotech.com.au/companies/trj/)
 
@@ -58806,7 +58802,7 @@ Canonical source: https://asxbiotech.com.au/news/
 
 [Browse companies →](https://asxbiotech.com.au/companies/)
 
-[ASX biotechs with less September cash cover had higher median share growth in the year to June Of 25 companies with less than a year of cash cover in September, 18 had increased their share count by at least 25% in the year to June 2026. Only two of the 16 companies with longer cover crossed that threshold.](https://asxbiotech.com.au/sector/biotech-monthly-2026-12/) [Eight ASX healthcare companies cross a year of cash cover only if unused facilities count Of 42 companies with less than a year of cash at September spending rates, 12 reported unused facilities. Counting the full amounts would take eight to at least a year. Botanix explains why that can overstate access to funding.](https://asxbiotech.com.au/sector/cash-runway-unused-facilities-2026/) [State of ASX Biotech 2026 | More stocks halved than rose Of 101 companies tracked from 31 December 2025 to 18 December 2026, 34 saw their share price fall by at least half. Only 32 rose. We look at the biggest winners and losers, the cost of dilution and what to watch in 2027.](https://asxbiotech.com.au/sector/state-of-asx-biotech-2026/) [State of ASX Biotech — September quarter 2026 Net operating cash outflows fell 6.3% at the five companies with the largest June outflows, taken together. They rose 8.9% across the other 29. The combined increase of 1.2% hides that split.](https://asxbiotech.com.au/sector/state-of-asx-biotech-2026-09/) [Which ASX biotech trial targets changed in 2026? We compared 6 clinical milestones at four ASX companies. Cambium Bio pushed back two targets for the same trial. Two targets held, one window widened and one trial stopped.](https://asxbiotech.com.au/sector/clinical-guidance-changes-2026/) [How quarterly operating cash outflows changed across ASX biotech Quarterly operating cash outflows increased at 15 of the 34 companies with comparable reports and fell at 19. The median change was -15.0%.](https://asxbiotech.com.au/sector/quarterly-cash-flows/) [Which ASX companies have multiple clinical milestones ahead? 40 of 116 covered issuers have a dated clinical or regulatory milestone. Together they account for 78 entries. The five issuers with the most entries account for 28% of the calendar.](https://asxbiotech.com.au/sector/clinical-outlook/)
+[ASX biotechs with less September cash cover had higher median share growth in the year to June Of 25 companies with less than a year of cash cover in September, 18 had increased their share count by at least 25% in the year to June 2026. Only two of the 16 companies with longer cover crossed that threshold.](https://asxbiotech.com.au/sector/biotech-monthly-2026-12/) [Why six ASX healthcare companies left the financing pressure list The list fell from 49 companies to 43 in a week. Among the 107 companies we could assess on both dates, the same 43 had less than a year of cash at their reported spending rate.](https://asxbiotech.com.au/sector/biotech-financing-pressure-january-2027/) [Eight ASX healthcare companies cross a year of cash cover only if unused facilities count Of 42 companies with less than a year of cash at September spending rates, 12 reported unused facilities. Counting the full amounts would take eight to at least a year. Botanix explains why that can overstate access to funding.](https://asxbiotech.com.au/sector/cash-runway-unused-facilities-2026/) [State of ASX Biotech 2026 | More stocks halved than rose Of 101 companies tracked from 31 December 2025 to 18 December 2026, 34 saw their share price fall by at least half. Only 32 rose. We look at the biggest winners and losers, the cost of dilution and what to watch in 2027.](https://asxbiotech.com.au/sector/state-of-asx-biotech-2026/) [State of ASX Biotech — September quarter 2026 Net operating cash outflows fell 6.3% at the five companies with the largest June outflows, taken together. They rose 8.9% across the other 29. The combined increase of 1.2% hides that split.](https://asxbiotech.com.au/sector/state-of-asx-biotech-2026-09/) [Which ASX biotech trial targets changed in 2026? We compared 6 clinical milestones at four ASX companies. Cambium Bio pushed back two targets for the same trial. Two targets held, one window widened and one trial stopped.](https://asxbiotech.com.au/sector/clinical-guidance-changes-2026/) [How quarterly operating cash outflows changed across ASX biotech Quarterly operating cash outflows increased at 15 of the 34 companies with comparable reports and fell at 19. The median change was -15.0%.](https://asxbiotech.com.au/sector/quarterly-cash-flows/) [Which ASX companies have multiple clinical milestones ahead? 40 of 116 covered issuers have a dated clinical or regulatory milestone. Together they account for 78 entries. The five issuers with the most entries account for 28% of the calendar.](https://asxbiotech.com.au/sector/clinical-outlook/)
 
 ---
 
@@ -59921,7 +59917,7 @@ Community activity · 171 companies
 
 ## Retail Sentiment Tracker
 
-Hourly collection · Helix checked 02 Jan 2027, 10:07 AEDT · Latest HotCopper tag 2026-12-22
+Hourly collection · Helix checked 02 Jan 2027, 10:13 AEDT · Latest HotCopper tag 2026-12-22
 
 58 sampled HotCopper tags across 37 companies in 30 days.
 
@@ -62110,6 +62106,119 @@ This is a historical selection of public HotCopper posts recorded in a dated rev
 Coverage varies by thread and day. A zero counts tags in this sample only. No sample means we lack qualifying observations. Changes in counts can reflect collection gaps. No bullish or bearish score is inferred. Editorial topics come from reader questions and do not count as votes.
 
 Share price changes use two dated closes without dividends or adjustments for corporate actions. A dash means unavailable. The separate [23 December 2026 health review](https://asxbiotech.com.au/biotech-health/leaderboard/) shows evidence, funding and resilience in that order. U means unrated. These later grades and prices are context only. Tags are neither recommendations nor explanations for price changes.
+
+---
+
+# Why six ASX healthcare companies left the financing pressure list
+
+Canonical source: https://asxbiotech.com.au/sector/biotech-financing-pressure-january-2027/
+
+## Why six ASX healthcare companies left the financing pressure list
+
+[Sector analysis](https://asxbiotech.com.au/news/)
+
+By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 2 January 2027
+
+Snapshot 2 January 2027
+
+### Key takeaways
+
+The list fell from 49 companies to 43 in a week. Among the 107 companies we could assess on both dates, the same 43 had less than a year of cash at their reported spending rate.
+
+Jump to a section
+
+[What changed on 2 January?](https://asxbiotech.com.au/sector/biotech-financing-pressure-january-2027/#read-0) [Why the missing nine matter](https://asxbiotech.com.au/sector/biotech-financing-pressure-january-2027/#read-1) [Which accounts expired?](https://asxbiotech.com.au/sector/biotech-financing-pressure-january-2027/#read-2) [How to reproduce the comparison](https://asxbiotech.com.au/sector/biotech-financing-pressure-january-2027/#read-3) [Sources](https://asxbiotech.com.au/sector/biotech-financing-pressure-january-2027/#read-4)
+
+### What changed on 2 January?
+
+Five companies crossed a reporting age limit. A sixth, Peak Processing (PKP), left our coverage.
+Together they explain the entire fall since 26 December 2026. The screen provides no evidence that any of
+those six extended its cash runway during the week.
+
+ASXBiotech Desk at each Saturday cutoff
+
+Group | 26 Dec 2026 | 2 Jan 2027
+
+Companies covered | 118 | 116
+
+Assessable | 118 | 107
+
+Under 12 months, with outflows | 49 (41.5%) | 43 (40.2%)
+
+Same 107 companies | 43 (40.2%) | 43 (40.2%)
+
+### Why the missing nine matter
+
+Of the 116 companies still covered, 48 met the test in December. Five of the nine records that expired
+had qualified (55.6%), compared with 43 of the remaining 107 (40.2%). Losing that group lowers the
+observed rate even with every retained cash figure unchanged.
+
+On a fixed base of 116, the January count could range from 43 to 52 (37.1% to 44.8%) if none or all
+of the nine qualified on fresh figures. The December result of 48 out of 116 (41.4%) sits inside that range.
+We cannot tell which way pressure moved across the whole group.
+
+### Which accounts expired?
+
+The screen accepts periods ending up to 366 days earlier. The year ended 31 December 2025 was
+360 days old on the first Saturday and 367 days old on the second. All nine became unassessable together.
+
+Year to 31 December 2025. Cash and operating cash flow in millions of the stated currency. Historical cover in months.
+
+ASX | Unit | Cash | Operating flow | Cover
+
+[AVH](https://asxbiotech.com.au/companies/avh/) | USD | 10.243 | -31.195 | 3.94
+
+[AVR](https://asxbiotech.com.au/companies/avr/) | USD | 12.076 | -77.803 | 1.86
+
+[CYC](https://asxbiotech.com.au/companies/cyc/) | AUD | 6.626 | -17.329 | 4.59
+
+[EBR](https://asxbiotech.com.au/companies/ebr/) | USD | 5.794 | -53.192 | 1.31
+
+[ID1](https://asxbiotech.com.au/companies/id1/) | USD | 0.669 | -2.209 | 3.63
+
+[IMR](https://asxbiotech.com.au/companies/imr/) | USD | 19.502 | -19.081 | 12.26
+
+[NEU](https://asxbiotech.com.au/companies/neu/) | AUD | 4.227 | +125.422 | Inflow
+
+[TLX](https://asxbiotech.com.au/companies/tlx/) | USD | 141.866 | -17.293 | 98.44
+
+[VLS](https://asxbiotech.com.au/companies/vls/) | AUD | 35.564 | +16.426 | Inflow
+
+For example, Cyclopharm held A$6.626 million against A$17.329 million of annual operating outflow.
+Multiplying that ratio by 12 gives 4.59 months from the balance date. Imricor sat just above the cutoff at
+12.26 months. Neither figure estimates cash remaining today.
+
+Identifai Genetics illustrates the risk of using old accounts. Its October listing raised A$10 million
+after the US dollar reporting period. We kept that transaction separate. Adding the proceeds directly would
+mix currencies and ignore intervening spending.
+
+### How to reproduce the comparison
+
+Start with each Saturday’s coverage list. Require a negative net operating cash flow and strictly less than
+12 months of cover. Divide period-end cash by absolute operating outflow and multiply by the number of months
+reported. Use the unrounded inputs and exclude unused facilities. Positive operating inflows do not qualify.
+
+Remove PKP (A$813,000 divided by A$317,000 times three, or 7.69 months to the accuracy shown, based on
+the September 2026 quarter) and InVert Graphite (IVG), which did not qualify.
+
+That takes 49 to 48. Remove the five qualifying rows below 12 months in the table to reach 43. There were no entrants. Match the remaining 107 by ticker and issuer, then compare membership individually.
+
+Figures are frozen at 2 January 2027. The annual feed was dated 18 December 2026. The screening data
+can lag disclosures. Anteris cash excludes about US$0.5 million restricted cash. Its November amendment
+concerned certifications. EBR corrected the summary outflow to US$53.2 million and left the financial
+statements unchanged. Period lengths differ across the wider sample and spending can change.
+See the [cash runway tracker](https://asxbiotech.com.au/cash-runway/) for later evidence.
+
+### Sources
+
+ASX filings, PDF pages. AVH [13 Feb 2026, p. 74](https://announcements.asx.com.au/asxpdf/20260213/pdf/06w8jf5yqmycpg.pdf#page=74) · AVR [27 Feb 2026, p. 79](https://announcements.asx.com.au/asxpdf/20260227/pdf/06wvngmt0k4xpp.pdf#page=79) · CYC [27 Mar 2026, p. 40](https://announcements.asx.com.au/asxpdf/20260327/pdf/06xws3prftry22.pdf#page=40) · EBR [31 Mar 2026, p. 117](https://announcements.asx.com.au/asxpdf/20260331/pdf/06xzsykx2k97jf.pdf#page=117) · ID1 [09 Oct 2026, p. 8](https://announcements.asx.com.au/asxpdf/20261009/pdf/0754kvtnl0l8d1.pdf#page=8) · IMR [27 Mar 2026, p. 36](https://announcements.asx.com.au/asxpdf/20260327/pdf/06xw3nknyrfjxn.pdf#page=36) · NEU [24 Apr 2026, p. 37](https://announcements.asx.com.au/asxpdf/20260424/pdf/06ytxvp6hrglcg.pdf#page=37) · TLX [20 Feb 2026, p. 299](https://announcements.asx.com.au/asxpdf/20260220/pdf/06wjh9ptg0z84g.pdf#page=299) · VLS [26 Mar 2026, p. 27](https://announcements.asx.com.au/asxpdf/20260326/pdf/06xvd8g08lt2bs.pdf#page=27) .
+
+AVR restricted cash [27 Feb 2026, p. 83](https://announcements.asx.com.au/asxpdf/20260227/pdf/06wvngmt0k4xpp.pdf#page=83) and amendment [10 Nov 2026, p. 1](https://announcements.asx.com.au/asxpdf/20261110/pdf/076f7c9t820g86.pdf#page=1) · EBR correction [31 Mar 2026, p. 1](https://announcements.asx.com.au/asxpdf/20260331/pdf/06xzsykx2k97jf.pdf#page=1)
+and cash [31 Mar 2026, p. 113](https://announcements.asx.com.au/asxpdf/20260331/pdf/06xzsykx2k97jf.pdf#page=113) · ID1 listing [13 Oct 2026, p. 1](https://announcements.asx.com.au/asxpdf/20261013/pdf/0757j4sntgslf5.pdf#page=1) · PKP quarterly report [30 Oct 2026, p. 11](https://announcements.asx.com.au/asxpdf/20261030/pdf/0762hlj6hgst6l.pdf#page=11) .
+
+### Continue researching
+
+[AVH · Company overview and financials](https://asxbiotech.com.au/companies/avh/) [AVR · Company overview and financials](https://asxbiotech.com.au/companies/avr/) [Clinical milestones across the sector](https://asxbiotech.com.au/sector/clinical-outlook/)
 
 ---
 
