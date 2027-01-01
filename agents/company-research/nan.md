@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/nan/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -37,7 +37,7 @@ Cash stood at [A$155.22m](https://stockanalysis.com/quote/asx/NAN/financials/bal
 
 ### Clinical dates · NAN
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 Cleared 11 Nov 2026 · [US FDA · CORIS](https://announcements.asx.com.au/asxpdf/20261111/pdf/076gsr0tylbm8h.pdf#page=1)
 

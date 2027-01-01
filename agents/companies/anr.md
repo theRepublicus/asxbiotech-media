@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/anr/
 
 ASX · ANR / Life sciences
 
-A$0.0070 Last price · retrieved 1 Jan 2027
+A$0.0070 Last price · retrieved 2 Jan 2027
 
 Market cap
 
@@ -164,7 +164,7 @@ Anatara planned to use a demonstration batch for stability testing.
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261013/pdf/07582jfp0yndtg.pdf)
 
-Directors · 1 Jan 2027
+Directors · 2 Jan 2027
 
 Dr David Lionel Brookes Executive Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/ANR/about)
 

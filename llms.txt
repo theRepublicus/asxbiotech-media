@@ -64,6 +64,7 @@ Use the profile for reported facts and the analysis for interpretation. Check th
 - [64 of 144 ASX healthcare stocks rose over 30 days | 27 Dec 2026](https://asxbiotech.com.au/agents/sector/daily-2026-12-27.md)
 - [41 of 140 ASX healthcare stocks rose over 180 days | 28 Dec 2026](https://asxbiotech.com.au/agents/sector/daily-2026-12-28.md)
 - [68 of 142 ASX healthcare stocks rose over 30 days | 1 Jan 2027](https://asxbiotech.com.au/agents/sector/daily-2027-01-01.md)
+- [39 of 139 ASX healthcare stocks rose over 180 days | 2 Jan 2027](https://asxbiotech.com.au/agents/sector/daily-2027-01-02.md)
 - [How quarterly operating cash outflows changed across ASX biotech](https://asxbiotech.com.au/agents/sector/quarterly-cash-flows.md)
 - [State of ASX Biotech — September quarter 2026](https://asxbiotech.com.au/agents/sector/state-of-asx-biotech-2026-09.md)
 - [State of ASX Biotech 2026 | More stocks halved than rose](https://asxbiotech.com.au/agents/sector/state-of-asx-biotech-2026.md)

@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/snt/
 
 ASX · SNT / Life sciences
 
-A$0.012 Last price · retrieved 1 Jan 2027
+A$0.012 Last price · retrieved 2 Jan 2027
 
 Market cap
 
@@ -176,7 +176,7 @@ The MESSAGE study update anticipated preliminary results in H1 2027. A separate 
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261030/pdf/0761jc4fjg32wz.pdf)
 
-Directors · 1 Jan 2027
+Directors · 2 Jan 2027
 
 Dr Kathleen M Metters Chair, Independent Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/SNT/about)
 

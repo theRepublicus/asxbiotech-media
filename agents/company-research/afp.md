@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/afp/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -37,7 +37,7 @@ Cash stood at [NZ$10.24m](https://stockanalysis.com/quote/nze/AFT/financials/bal
 
 ### Clinical dates · AFP
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 First quarter of calendar 2027 · Target · [Antibiotic eye drop IND submission to the US FDA](https://announcements.asx.com.au/asxpdf/20260728/pdf/0723hbbcthcddn.pdf)
 

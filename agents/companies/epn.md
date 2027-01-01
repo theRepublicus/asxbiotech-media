@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/epn/
 
 ASX · EPN / Life sciences
 
-A$0.026 Last price · retrieved 1 Jan 2027
+A$0.026 Last price · retrieved 2 Jan 2027
 
 Market cap
 
@@ -170,7 +170,7 @@ Epsilon expected to add dosage forms to its contract development and manufacturi
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261030/pdf/07617993q0dvm8.pdf)
 
-Directors · 1 Jan 2027
+Directors · 2 Jan 2027
 
 Mr Alan Preston Beasley Non Exec. Chair, Deputy Chair, Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/EPN/about)
 

@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/imr/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -37,7 +37,7 @@ Cash stood at [US$19.50m](https://stockanalysis.com/quote/asx/IMR/financials/bal
 
 ### Clinical dates · IMR
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 Q1 2027 · Target · [VISABL-AFL final PMA module submission](https://announcements.asx.com.au/asxpdf/20261215/pdf/077vgs0fbrp55b.pdf)
 

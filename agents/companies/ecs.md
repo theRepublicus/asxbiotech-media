@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/ecs/
 
 ASX · ECS / Life sciences
 
-A$0.0060 Last price · retrieved 1 Jan 2027
+A$0.0060 Last price · retrieved 2 Jan 2027
 
 Market cap
 
@@ -168,7 +168,7 @@ ECS planned to supply Australian-grown flower for local manufacturing by Curalea
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261007/pdf/07510wrpx7836g.pdf)
 
-Directors · 1 Jan 2027
+Directors · 2 Jan 2027
 
 Mr Jeremy King Non Exec. Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/ECS/about)
 

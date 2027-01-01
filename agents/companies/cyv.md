@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/cyv/
 
 ASX · CYV / Life sciences
 
-A$0.0090 Last price · retrieved 1 Jan 2027
+A$0.0090 Last price · retrieved 2 Jan 2027
 
 Market cap
 
@@ -51,31 +51,31 @@ Price source
 
 [All filings](https://www.asx.com.au/markets/company/cyv)
 
-8 Dec 2026 [Investor Presentation](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176075)
-
-2 Dec 2026 [Ceryvyn Completes First Scientific Decision Gate](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03173891)
-
-17 Nov 2026 [Investor Presentation](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03166751)
-
-Earlier announcements (9)
-
-29 Oct 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261029/pdf/075ygzh61hdwvx.pdf)
-
-13 Oct 2026 [Change in substantial holding](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03151749)
-
-8 Oct 2026 [Change in substantial holding](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03150215)
-
-6 Oct 2026 [Change in substantial holding](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03148944)
-
-2 Oct 2026 [Change in substantial holding](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03147904)
-
-31 Aug 2026 [Appendix 4E and 2026 Annual Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03133728)
-
-27 Jul 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260727/pdf/0722qcvf9c0bcj.pdf)
-
 25 Jun 2026 [Change of Director's Interest Notice - JL](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03107651)
 
 24 Jun 2026 [Becoming a substantial holder](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03107317)
+
+22 Jun 2026 [Ceasing to be a substantial holder](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03106566)
+
+Earlier announcements (9)
+
+19 Jun 2026 [Change of Director's Interest Notice - KC & LG](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03105916)
+
+18 Jun 2026 [Ceasing to be a substantial holder](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03105552)
+
+18 Jun 2026 [Ceasing to be a substantial holder](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03105235)
+
+16 Jun 2026 [Change in substantial holding](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03104671)
+
+12 Jun 2026 [Change in substantial holding](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03103738)
+
+12 Jun 2026 [Revised Webinar Details and Investor Presentation](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03103491)
+
+12 Jun 2026 [Becoming a substantial holder](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03103433)
+
+10 Jun 2026 [Change in substantial holding](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03102824)
+
+9 Jun 2026 [Change in substantial holding](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03102403)
 
 ### What to watch
 
@@ -174,7 +174,7 @@ Ceryvyn said progression towards human testing depended on evidence at its secon
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261202/pdf/077ccpk6zcytgs.pdf)
 
-Directors · 1 Jan 2027
+Directors · 2 Jan 2027
 
 Dr Jeremy Levin Executive Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/CYV/about)
 

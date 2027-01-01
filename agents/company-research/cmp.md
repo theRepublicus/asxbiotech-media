@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/cmp/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -35,7 +35,7 @@ Cash stood at [A$6.15m](https://stockanalysis.com/quote/asx/CMP/financials/balan
 
 ### Clinical dates · CMP
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 Cleared 4 Sep 2025 · [US FDA · Somfit D](https://announcements.asx.com.au/asxpdf/20250904/pdf/06nt6lpxhr5zbr.pdf#page=1)
 

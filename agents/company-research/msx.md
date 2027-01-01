@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/msx/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -37,7 +37,7 @@ Cash stood at [A$2.63m](https://stockanalysis.com/quote/asx/MSX/financials/balan
 
 ### Clinical dates · MSX
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 Q2 2027 · Target · [US IND submission to the FDA](https://announcements.asx.com.au/asxpdf/20261105/pdf/0767yztzfksbry.pdf)
 

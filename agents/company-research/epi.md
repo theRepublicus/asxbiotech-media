@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/epi/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -37,7 +37,7 @@ Cash stood at A$65.14m on 30 September 2026. Operations used A$10.48m in the [qu
 
 ### Clinical dates · EPI
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 By end H1 2027 · Target · [DETECT enrolment completion](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760x8v5p3w96t.pdf)
 

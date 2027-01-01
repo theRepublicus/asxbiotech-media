@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/idt/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 

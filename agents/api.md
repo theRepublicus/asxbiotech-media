@@ -2,7 +2,7 @@
 
 Canonical source: https://asxbiotech.com.au/api/
 
-Open access · JSON v1 · Snapshot 2027-01-01
+Open access · JSON v1 · Snapshot 2027-01-02
 
 ## ASX biotech data API
 

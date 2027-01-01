@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/vls/
 
 ASX · VLS / Life sciences
 
-A$2.84 Last price · retrieved 1 Jan 2027
+A$2.84 Last price · retrieved 2 Jan 2027
 
 Market cap
 
@@ -168,7 +168,7 @@ Vita forecast FY2026 sales of A$98.5–100 million and pre-tax profit of A$15.5�
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261210/pdf/077py9wcjrdz6n.pdf)
 
-Directors · 1 Jan 2027
+Directors · 2 Jan 2027
 
 Mr Henry Townsing Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/VLS/about)
 

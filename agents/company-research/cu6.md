@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/cu6/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -39,7 +39,7 @@ Cash stood at A$152.90m on 30 September 2026. Operations used A$23.15m in the [q
 
 ### Clinical dates · CU6
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 First half of CY2027 · Target · [CLARIFY Phase 3 topline results (staging before surgery, against pathology)](https://announcements.asx.com.au/asxpdf/20261027/pdf/075tm0qd756xz4.pdf)
 

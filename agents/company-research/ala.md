@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/ala/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -37,7 +37,7 @@ Cash stood at A$11.60m on 30 September 2026. Operations used A$2.73m in the [qua
 
 ### Clinical dates · ALA
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 By end Q1 2027 · Target · [ALA-101 first dose level completed and second started](https://announcements.asx.com.au/asxpdf/20261023/pdf/075nyk65qdk1dd.pdf)
 [Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=ALA)

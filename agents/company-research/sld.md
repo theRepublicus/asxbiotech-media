@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/sld/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -35,7 +35,7 @@ Cash stood at US$73.61m on 30 September 2026. Operations used US$42.67m in the [
 
 ### Clinical dates · SLD
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 Approved 30 Jun 2026 · [US FDA · CAP24](https://announcements.asx.com.au/asxpdf/20260630/pdf/07154rq663bx4x.pdf#page=1)
 

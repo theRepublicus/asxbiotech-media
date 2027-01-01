@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/ave/
 
 ASX · AVE / Life sciences
 
-A$0.0070 Last price · retrieved 1 Jan 2027
+A$0.0070 Last price · retrieved 2 Jan 2027
 
 Market cap
 
@@ -174,7 +174,7 @@ Avecho planned to activate eight further trial sites as funding became available
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261210/pdf/077pgpz1hn61q6.pdf)
 
-Directors · 1 Jan 2027
+Directors · 2 Jan 2027
 
 Dr Gregory Collier Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/AVE/about)
 

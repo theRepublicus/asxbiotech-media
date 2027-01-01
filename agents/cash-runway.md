@@ -8,13 +8,13 @@ Canonical source: https://asxbiotech.com.au/cash-runway/
 
 [Capital raises →](https://asxbiotech.com.au/capital-raises/)
 
-As of 1 Jan 2027 · Historical cash scenarios. The ranked comparison uses reconciled AUD quarterly reports only.
+As of 2 Jan 2027 · Historical cash scenarios. The ranked comparison uses reconciled AUD quarterly reports only.
 
 44 of 116 in quarterly comparison
 
-7 under 12 months, unflagged
+8 under 12 months, unflagged
 
-29 for review
+28 for review
 
 Methodology and review flags
 
@@ -168,7 +168,7 @@ Disclosures to check
 
 23 Oct 2026 · [Deferral of AGM and Financial Reporting Obligations](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03156083)
 
-[OSS](https://asxbiotech.com.au/companies/oss/#funds) OCEAN SCIENCES LTD Check later filings
+[OSS](https://asxbiotech.com.au/companies/oss/#funds) OCEAN SCIENCES LTD
 
 $0.072m
 
@@ -189,10 +189,6 @@ Appendix 4C filed 30 Oct 2026 · Available funding $0.072m · [Model spending ch
 [30 Sep 2026](https://announcements.asx.com.au/asxpdf/20261030/pdf/076236lmvgmcf0.pdf) · Cash $0.072m · Outflow $0.177m
 
 [30 Jun 2026](https://announcements.asx.com.au/asxpdf/20260731/pdf/072984lflhs7vg.pdf) · Cash $0.253m · Outflow $0.468m
-Disclosures to check
-4 Nov 2026 · [Ocean Sciences secures commitments for $700,000 Placement](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03161914)
-
-2 Nov 2026 · [Trading Halt](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03160982)
 
 [IMU](https://asxbiotech.com.au/companies/imu/#funds) IMUGENE LIMITED
 

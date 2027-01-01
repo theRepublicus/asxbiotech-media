@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/emv/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -37,7 +37,7 @@ Historical cash figures. Check more recent filings before assessing current liqu
 
 ### Clinical dates · EMV
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 Q4 CY26 to Q1 CY27 · Target · [First Responder data collection study and international clinical network established](https://announcements.asx.com.au/asxpdf/20261026/pdf/075rp9y45214g6.pdf)
 

@@ -23,7 +23,7 @@ Canonical source: https://asxbiotech.com.au/
 
 [Company analysis →](https://asxbiotech.com.au/companies/)
 
-[+0.0% Median · 30 days Helix daily · 1 Jan 2027 68 of 142 ASX healthcare stocks rose over 30 days The median price change was +0.0%. At the 31 Dec 2026 close, 58 stocks were down and 16 were unchanged over the period.](https://asxbiotech.com.au/sector/daily-2027-01-01/) [Share counts grew faster at companies with less cash cover Of 25 companies with less than a year of cash cover in September, 18 grew their share count by at least 25% in the year to June. Only two of 16 with longer cover did so.](https://asxbiotech.com.au/sector/biotech-monthly-2026-12/) [Eight ASX healthcare companies cross a year of cash cover only if unused facilities count Of 42 companies with less than a year of cash at September spending rates, 12 reported unused facilities. Counting the full amounts would take eight to at least a year. Botanix explains why that can overstate access to funding.](https://asxbiotech.com.au/sector/cash-runway-unused-facilities-2026/)
+[-18.2% Median · 180 days Helix daily · 2 Jan 2027 39 of 139 ASX healthcare stocks rose over 180 days The median price change was -18.2%. At the 31 Dec 2026 close, 97 stocks were down and 3 were unchanged over the period.](https://asxbiotech.com.au/sector/daily-2027-01-02/) [Share counts grew faster at companies with less cash cover Of 25 companies with less than a year of cash cover in September, 18 grew their share count by at least 25% in the year to June. Only two of 16 with longer cover did so.](https://asxbiotech.com.au/sector/biotech-monthly-2026-12/) [Eight ASX healthcare companies cross a year of cash cover only if unused facilities count Of 42 companies with less than a year of cash at September spending rates, 12 reported unused facilities. Counting the full amounts would take eight to at least a year. Botanix explains why that can overstate access to funding.](https://asxbiotech.com.au/sector/cash-runway-unused-facilities-2026/)
 More research
 [More biotech stocks halved than rose in 2026 From 31 December 2025 to 18 December 2026, 34 of 101 stocks fell by at least half. Only 32 gained ground.](https://asxbiotech.com.au/sector/state-of-asx-biotech-2026/) [Five big spenders cut cash outflows in the September quarter Operating cash outflows fell 6.3% across the five biggest spenders from June. They rose 8.9% across the other 29 companies.](https://asxbiotech.com.au/sector/state-of-asx-biotech-2026-09/) [Which trial timelines changed in 2026? We checked six milestones across four companies. Cambium Bio delayed two targets for the same trial. Two targets held, one window widened and one trial stopped.](https://asxbiotech.com.au/sector/clinical-guidance-changes-2026/) [Operating cash outflows fell at 19 of 34 biotechs Among companies with comparable quarterly reports, the median change was a 15% decline. The other 15 companies reported higher outflows.](https://asxbiotech.com.au/sector/quarterly-cash-flows/) [Five companies account for 28% of upcoming milestones Of 118 companies tracked, 45 have dated clinical or regulatory milestones. Together they account for 90 calendar entries.](https://asxbiotech.com.au/sector/clinical-outlook/)
 
@@ -115,7 +115,7 @@ Meet [Jonathan Retsani](https://asxbiotech.com.au/authors/) or [contact the publ
 
 Canonical source: https://asxbiotech.com.au/api/
 
-Open access · JSON v1 · Snapshot 2027-01-01
+Open access · JSON v1 · Snapshot 2027-01-02
 
 ## ASX biotech data API
 
@@ -7836,13 +7836,13 @@ Canonical source: https://asxbiotech.com.au/cash-runway/
 
 [Capital raises →](https://asxbiotech.com.au/capital-raises/)
 
-As of 1 Jan 2027 · Historical cash scenarios. The ranked comparison uses reconciled AUD quarterly reports only.
+As of 2 Jan 2027 · Historical cash scenarios. The ranked comparison uses reconciled AUD quarterly reports only.
 
 44 of 116 in quarterly comparison
 
-7 under 12 months, unflagged
+8 under 12 months, unflagged
 
-29 for review
+28 for review
 
 Methodology and review flags
 
@@ -7996,7 +7996,7 @@ Disclosures to check
 
 23 Oct 2026 · [Deferral of AGM and Financial Reporting Obligations](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03156083)
 
-[OSS](https://asxbiotech.com.au/companies/oss/#funds) OCEAN SCIENCES LTD Check later filings
+[OSS](https://asxbiotech.com.au/companies/oss/#funds) OCEAN SCIENCES LTD
 
 $0.072m
 
@@ -8017,10 +8017,6 @@ Appendix 4C filed 30 Oct 2026 · Available funding $0.072m · [Model spending ch
 [30 Sep 2026](https://announcements.asx.com.au/asxpdf/20261030/pdf/076236lmvgmcf0.pdf) · Cash $0.072m · Outflow $0.177m
 
 [30 Jun 2026](https://announcements.asx.com.au/asxpdf/20260731/pdf/072984lflhs7vg.pdf) · Cash $0.253m · Outflow $0.468m
-Disclosures to check
-4 Nov 2026 · [Ocean Sciences secures commitments for $700,000 Placement](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03161914)
-
-2 Nov 2026 · [Trading Halt](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03160982)
 
 [IMU](https://asxbiotech.com.au/companies/imu/#funds) IMUGENE LIMITED
 
@@ -11314,7 +11310,7 @@ Canonical source: https://asxbiotech.com.au/companies/1ad/
 
 ASX · 1AD / Life sciences
 
-A$0.0025 Last price · retrieved 1 Jan 2027
+A$0.0025 Last price · retrieved 2 Jan 2027
 
 Market cap
 
@@ -11488,7 +11484,7 @@ AdAlta expected analytical results from the EW-001 manufacturing transfer run in
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261126/pdf/0772rx3n33syl1.pdf)
 
-Directors · 1 Jan 2027
+Directors · 2 Jan 2027
 
 Dr Paul MacLeman Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/1AD/about)
 
@@ -11511,7 +11507,7 @@ Canonical source: https://asxbiotech.com.au/companies/1ai/
 
 ASX · 1AI / Life sciences
 
-A$0.010 Last price · retrieved 1 Jan 2027
+A$0.010 Last price · retrieved 2 Jan 2027
 
 Market cap
 
@@ -11681,7 +11677,7 @@ Algorae expected a screen of 40 drug combinations across four cancer cell lines 
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760kqt0bvyh30.pdf)
 
-Directors · 1 Jan 2027
+Directors · 2 Jan 2027
 
 Mr David Hainsworth Executive Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/1AI/about)
 
@@ -12504,7 +12500,7 @@ Canonical source: https://asxbiotech.com.au/companies/acr/
 
 ASX · ACR / Life sciences
 
-A$0.010 Last price · retrieved 1 Jan 2027
+A$0.010 Last price · retrieved 2 Jan 2027
 
 Market cap
 
@@ -12666,7 +12662,7 @@ Acrux said proceeds from selling 19 pre-submission generics would support Phase 
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261215/pdf/077vtl651g2dvf.pdf)
 
-Directors · 1 Jan 2027
+Directors · 2 Jan 2027
 
 Mr Ross Dobinson Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/ACR/about)
 
@@ -12946,7 +12942,7 @@ Canonical source: https://asxbiotech.com.au/companies/ado/
 
 ASX · ADO / Life sciences
 
-A$0.016 Last price · retrieved 1 Jan 2027
+A$0.016 Last price · retrieved 2 Jan 2027
 
 Market cap
 
@@ -13109,7 +13105,7 @@ AnteoTech reported recurring supply revenue and an extension of its separate ARE
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261029/pdf/075ygxcfsq6v10.pdf)
 
-Directors · 1 Jan 2027
+Directors · 2 Jan 2027
 
 Ms Glenda McLoughlin Chair, Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/ADO/about)
 
@@ -13404,7 +13400,7 @@ Canonical source: https://asxbiotech.com.au/companies/agn/
 
 ASX · AGN / Life sciences
 
-A$0.070 Last price · retrieved 1 Jan 2027
+A$0.070 Last price · retrieved 2 Jan 2027
 
 Market cap
 
@@ -13572,7 +13568,7 @@ Argenica planned to request a Type A meeting after the FDA asked for an addition
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261119/pdf/076tb2sn23mtrg.pdf)
 
-Directors · 1 Jan 2027
+Directors · 2 Jan 2027
 
 Dr Liz Dallimore Managing Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/AGN/about)
 
@@ -14118,7 +14114,7 @@ Canonical source: https://asxbiotech.com.au/companies/an1/
 
 ASX · AN1 / Life sciences
 
-A$0.0050 Last price · retrieved 1 Jan 2027
+A$0.0050 Last price · retrieved 2 Jan 2027
 
 Market cap
 
@@ -14288,7 +14284,7 @@ Anagenics announced the sale of its haircare technology and said it would contin
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261105/pdf/07686z8kbtrlym.pdf)
 
-Directors · 1 Jan 2027
+Directors · 2 Jan 2027
 
 Mr Sandy Beard Non Exec. Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/AN1/about)
 
@@ -14604,7 +14600,7 @@ Canonical source: https://asxbiotech.com.au/companies/anr/
 
 ASX · ANR / Life sciences
 
-A$0.0070 Last price · retrieved 1 Jan 2027
+A$0.0070 Last price · retrieved 2 Jan 2027
 
 Market cap
 
@@ -14762,7 +14758,7 @@ Anatara planned to use a demonstration batch for stability testing.
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261013/pdf/07582jfp0yndtg.pdf)
 
-Directors · 1 Jan 2027
+Directors · 2 Jan 2027
 
 Dr David Lionel Brookes Executive Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/ANR/about)
 
@@ -15915,7 +15911,7 @@ Canonical source: https://asxbiotech.com.au/companies/ave/
 
 ASX · AVE / Life sciences
 
-A$0.0070 Last price · retrieved 1 Jan 2027
+A$0.0070 Last price · retrieved 2 Jan 2027
 
 Market cap
 
@@ -16083,7 +16079,7 @@ Avecho planned to activate eight further trial sites as funding became available
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261210/pdf/077pgpz1hn61q6.pdf)
 
-Directors · 1 Jan 2027
+Directors · 2 Jan 2027
 
 Dr Gregory Collier Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/AVE/about)
 
@@ -17144,7 +17140,7 @@ Canonical source: https://asxbiotech.com.au/companies/bdx/
 
 ASX · BDX / Life sciences
 
-A$0.065 Last price · retrieved 1 Jan 2027
+A$0.065 Last price · retrieved 2 Jan 2027
 
 Market cap
 
@@ -17314,7 +17310,7 @@ BCAL targeted a November 2026 launch. This disclosure does not confirm launch.
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261030/pdf/076190l2gcb5mz.pdf)
 
-Directors · 1 Jan 2027
+Directors · 2 Jan 2027
 
 Ms Jayne Andrea Shaw Executive Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/BDX/about)
 
@@ -17341,7 +17337,7 @@ Canonical source: https://asxbiotech.com.au/companies/bit/
 
 ASX · BIT / Life sciences
 
-A$0.0020 Last price · retrieved 1 Jan 2027
+A$0.0020 Last price · retrieved 2 Jan 2027
 
 Market cap
 
@@ -17511,7 +17507,7 @@ Biotron identified engagement with the European Medicines Agency and defining pi
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261028/pdf/075wrxljswpl8s.pdf)
 
-Directors · 1 Jan 2027
+Directors · 2 Jan 2027
 
 Dr Paul Alexander Kasian Non Exec. Chair, Independent Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/BIT/about)
 
@@ -18045,7 +18041,7 @@ Canonical source: https://asxbiotech.com.au/companies/can/
 
 ASX · CAN / Life sciences
 
-A$0.0050 Last price · retrieved 1 Jan 2027
+A$0.0050 Last price · retrieved 2 Jan 2027
 
 Market cap
 
@@ -18219,7 +18215,7 @@ Cann Group expected the timing of September invoicing to benefit receipts in the
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261030/pdf/076134l78vg6tt.pdf)
 
-Directors · 1 Jan 2027
+Directors · 2 Jan 2027
 
 Mr Peter Kopanidis Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/CAN/about)
 
@@ -18500,7 +18496,7 @@ Canonical source: https://asxbiotech.com.au/companies/chm/
 
 ASX · CHM / Life sciences
 
-A$0.0030 Last price · retrieved 1 Jan 2027
+A$0.0030 Last price · retrieved 2 Jan 2027
 
 Volume
 
@@ -18667,7 +18663,7 @@ Following a safety review, Chimeric said remaining patients would be followed un
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261029/pdf/075zjdwmbptf4p.pdf)
 
-Directors · 1 Jan 2027
+Directors · 2 Jan 2027
 
 Mr Phillip Hains Non Exec. Chair, Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/CHM/about)
 
@@ -18688,7 +18684,7 @@ Canonical source: https://asxbiotech.com.au/companies/cmb/
 
 ASX · CMB / Life sciences
 
-A$0.350 Last price · retrieved 1 Jan 2027
+A$0.350 Last price · retrieved 2 Jan 2027
 
 Market cap
 
@@ -18856,7 +18852,7 @@ The quarterly report targeted first patient entry by year-end 2026 and topline d
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261028/pdf/075xkc3pzjt97b.pdf)
 
-Directors · 1 Jan 2027
+Directors · 2 Jan 2027
 
 Mr Edmund Waller Executive Chair, Executive Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/CMB/about)
 
@@ -19460,7 +19456,7 @@ Canonical source: https://asxbiotech.com.au/companies/cov/
 
 ASX · COV / Life sciences
 
-A$0.260 Last price · retrieved 1 Jan 2027
+A$0.260 Last price · retrieved 2 Jan 2027
 
 Market cap
 
@@ -19621,7 +19617,7 @@ CLEO expected an FDA submission and commercial launch in 2027.
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261112/pdf/076j16k8172r1q.pdf)
 
-Directors · 1 Jan 2027
+Directors · 2 Jan 2027
 
 Mr Adrien Wing Chair, Non Exec. Director, Investor Relations [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/COV/about)
 
@@ -21407,7 +21403,7 @@ Canonical source: https://asxbiotech.com.au/companies/cyp/
 
 ASX · CYP / Life sciences
 
-A$0.013 Last price · retrieved 1 Jan 2027
+A$0.013 Last price · retrieved 2 Jan 2027
 
 Market cap
 
@@ -21573,7 +21569,7 @@ Cynata said the board was exploring ways to realise value from Cymerus and acqui
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261027/pdf/075ts9g6hvpq55.pdf)
 
-Directors · 1 Jan 2027
+Directors · 2 Jan 2027
 
 Dr Geoffrey Brooke Non Exec. Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/CYP/about)
 
@@ -21596,7 +21592,7 @@ Canonical source: https://asxbiotech.com.au/companies/cyv/
 
 ASX · CYV / Life sciences
 
-A$0.0090 Last price · retrieved 1 Jan 2027
+A$0.0090 Last price · retrieved 2 Jan 2027
 
 Market cap
 
@@ -21641,31 +21637,31 @@ Price source
 
 [All filings](https://www.asx.com.au/markets/company/cyv)
 
-8 Dec 2026 [Investor Presentation](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176075)
-
-2 Dec 2026 [Ceryvyn Completes First Scientific Decision Gate](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03173891)
-
-17 Nov 2026 [Investor Presentation](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03166751)
-
-Earlier announcements (9)
-
-29 Oct 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261029/pdf/075ygzh61hdwvx.pdf)
-
-13 Oct 2026 [Change in substantial holding](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03151749)
-
-8 Oct 2026 [Change in substantial holding](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03150215)
-
-6 Oct 2026 [Change in substantial holding](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03148944)
-
-2 Oct 2026 [Change in substantial holding](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03147904)
-
-31 Aug 2026 [Appendix 4E and 2026 Annual Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03133728)
-
-27 Jul 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260727/pdf/0722qcvf9c0bcj.pdf)
-
 25 Jun 2026 [Change of Director's Interest Notice - JL](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03107651)
 
 24 Jun 2026 [Becoming a substantial holder](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03107317)
+
+22 Jun 2026 [Ceasing to be a substantial holder](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03106566)
+
+Earlier announcements (9)
+
+19 Jun 2026 [Change of Director's Interest Notice - KC & LG](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03105916)
+
+18 Jun 2026 [Ceasing to be a substantial holder](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03105552)
+
+18 Jun 2026 [Ceasing to be a substantial holder](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03105235)
+
+16 Jun 2026 [Change in substantial holding](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03104671)
+
+12 Jun 2026 [Change in substantial holding](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03103738)
+
+12 Jun 2026 [Revised Webinar Details and Investor Presentation](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03103491)
+
+12 Jun 2026 [Becoming a substantial holder](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03103433)
+
+10 Jun 2026 [Change in substantial holding](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03102824)
+
+9 Jun 2026 [Change in substantial holding](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03102403)
 
 ### What to watch
 
@@ -21764,7 +21760,7 @@ Ceryvyn said progression towards human testing depended on evidence at its secon
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261202/pdf/077ccpk6zcytgs.pdf)
 
-Directors · 1 Jan 2027
+Directors · 2 Jan 2027
 
 Dr Jeremy Levin Executive Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/CYV/about)
 
@@ -21785,7 +21781,7 @@ Canonical source: https://asxbiotech.com.au/companies/dvl/
 
 ASX · DVL / Life sciences
 
-A$0.017 Last price · retrieved 1 Jan 2027
+A$0.017 Last price · retrieved 2 Jan 2027
 
 Market cap
 
@@ -21955,7 +21951,7 @@ dorsaVi targeted additional opportunities across Europe and Asia after signing i
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261119/pdf/076sbh01886hlq.pdf)
 
-Directors · 1 Jan 2027
+Directors · 2 Jan 2027
 
 Mr Gernot Abl Chair, Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/DVL/about)
 
@@ -22618,7 +22614,7 @@ Canonical source: https://asxbiotech.com.au/companies/ecs/
 
 ASX · ECS / Life sciences
 
-A$0.0060 Last price · retrieved 1 Jan 2027
+A$0.0060 Last price · retrieved 2 Jan 2027
 
 Market cap
 
@@ -22780,7 +22776,7 @@ ECS planned to supply Australian-grown flower for local manufacturing by Curalea
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261007/pdf/07510wrpx7836g.pdf)
 
-Directors · 1 Jan 2027
+Directors · 2 Jan 2027
 
 Mr Jeremy King Non Exec. Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/ECS/about)
 
@@ -23323,7 +23319,7 @@ Canonical source: https://asxbiotech.com.au/companies/enp/
 
 ASX · ENP / Life sciences
 
-A$0.028 Last price · retrieved 1 Jan 2027
+A$0.028 Last price · retrieved 2 Jan 2027
 
 Market cap
 
@@ -23487,7 +23483,7 @@ Entropy described a proposed US trial with UCSF comparing TRP-8803 with escitalo
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261210/pdf/077pdy76y15l1c.pdf)
 
-Directors · 1 Jan 2027
+Directors · 2 Jan 2027
 
 Mr Herwig Janssen Non Exec. Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/ENP/about)
 
@@ -23763,7 +23759,7 @@ Canonical source: https://asxbiotech.com.au/companies/epn/
 
 ASX · EPN / Life sciences
 
-A$0.026 Last price · retrieved 1 Jan 2027
+A$0.026 Last price · retrieved 2 Jan 2027
 
 Market cap
 
@@ -23927,7 +23923,7 @@ Epsilon expected to add dosage forms to its contract development and manufacturi
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261030/pdf/07617993q0dvm8.pdf)
 
-Directors · 1 Jan 2027
+Directors · 2 Jan 2027
 
 Mr Alan Preston Beasley Non Exec. Chair, Deputy Chair, Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/EPN/about)
 
@@ -24757,7 +24753,7 @@ Canonical source: https://asxbiotech.com.au/companies/gss/
 
 ASX · GSS / Life sciences
 
-A$0.050 Last price · retrieved 1 Jan 2027
+A$0.050 Last price · retrieved 2 Jan 2027
 
 Market cap
 
@@ -24927,7 +24923,7 @@ Genetic Signatures reported the end of the proposed Microba transaction and said
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261118/pdf/076qwpgdxx6zbc.pdf)
 
-Directors · 1 Jan 2027
+Directors · 2 Jan 2027
 
 Mr Mike Aicher Executive Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/GSS/about)
 
@@ -25576,15 +25572,31 @@ Shares on issue
 
 [All filings](https://www.asx.com.au/markets/company/id1)
 
-23 Dec 2026 [Notification regarding unquoted securities - ID1](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03182219)
+23 Dec 2026 [Notification regarding unquoted securities - ID1](https://announcements.asx.com.au/asxpdf/20261223/pdf/0785p3r9b7czxr.pdf)
 
 11 Dec 2026 [Initial Director's Interest Notice](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177755)
 
 11 Dec 2026 [Final Director's Interest Notice](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177751)
 
-Earlier announcements (1)
+Earlier announcements (9)
 
 11 Dec 2026 [Board Changes](https://announcements.asx.com.au/asxpdf/20261211/pdf/077qvhlznx9jnq.pdf)
+
+19 Oct 2026 [Becoming a substantial holder](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03154149)
+
+16 Oct 2026 [Becoming a substantial holder](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03153434)
+
+14 Oct 2026 [IPO Investor Presentation](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03152254)
+
+13 Oct 2026 [Becoming a substantial holder](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03151813)
+
+13 Oct 2026 [Initial Director's Interest Notice x 4](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03151765)
+
+13 Oct 2026 [Interim Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03151708)
+
+13 Oct 2026 [ID1 advances US prenatal screening after $10m IPO](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03151424)
+
+9 Oct 2026 [Pre-quotation Disclosure Announcement](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03150654)
 
 ### Upcoming catalysts
 
@@ -25698,7 +25710,7 @@ Canonical source: https://asxbiotech.com.au/companies/idt/
 
 ASX · IDT / Life sciences
 
-A$0.052 Last price · retrieved 1 Jan 2027
+A$0.052 Last price · retrieved 2 Jan 2027
 
 Market cap
 
@@ -25860,7 +25872,7 @@ IDT forecast FY27 revenue of A$19–20 million and EBITDA of A$1–1.5 million.
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261118/pdf/076qsnrvznjq0z.pdf)
 
-Directors · 1 Jan 2027
+Directors · 2 Jan 2027
 
 Mr Mark Simari Chair, Executive Chair, Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/IDT/about)
 
@@ -27477,7 +27489,7 @@ Canonical source: https://asxbiotech.com.au/companies/imu/
 
 ASX · IMU / Life sciences
 
-A$0.027 Last price · retrieved 1 Jan 2027
+A$0.027 Last price · retrieved 2 Jan 2027
 
 Market cap
 
@@ -27647,7 +27659,7 @@ Imugene planned to report additional cohort three data as enrolment continued an
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760wfx539bc2r.pdf)
 
-Directors · 1 Jan 2027
+Directors · 2 Jan 2027
 
 Mr Paul Hopper Executive Chair, Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/IMU/about)
 
@@ -27674,7 +27686,7 @@ Canonical source: https://asxbiotech.com.au/companies/ivx/
 
 ASX · IVX / Life sciences
 
-A$0.034 Last price · retrieved 1 Jan 2027
+A$0.034 Last price · retrieved 2 Jan 2027
 
 Market cap
 
@@ -27836,7 +27848,7 @@ Invion said Sangmyung would continue evaluating the program after the initial pr
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261130/pdf/0777krt7yz2bbr.pdf)
 
-Directors · 1 Jan 2027
+Directors · 2 Jan 2027
 
 Mr Thian Chew Chair, CEO [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/IVX/about)
 
@@ -27859,7 +27871,7 @@ Canonical source: https://asxbiotech.com.au/companies/ixc/
 
 ASX · IXC / Life sciences
 
-A$0.080 Last price · retrieved 1 Jan 2027
+A$0.080 Last price · retrieved 2 Jan 2027
 
 Market cap
 
@@ -28025,7 +28037,7 @@ Invex described the planned REVIVE study as part of the proposed Rekover acquisi
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261026/pdf/075s0fkyzv9wn3.pdf)
 
-Directors · 1 Jan 2027
+Directors · 2 Jan 2027
 
 Mr David Wheeler Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/IXC/about)
 
@@ -28305,7 +28317,7 @@ Canonical source: https://asxbiotech.com.au/companies/lgp/
 
 ASX · LGP / Life sciences
 
-A$0.066 Last price · retrieved 1 Jan 2027
+A$0.066 Last price · retrieved 2 Jan 2027
 
 Market cap
 
@@ -28455,7 +28467,7 @@ Little Green Pharma expected equipment operations to start in the second half of
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261030/pdf/0762694ln536cr.pdf)
 
-Directors · 1 Jan 2027
+Directors · 2 Jan 2027
 
 Mr Brent Dennison Non Exec. Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/LGP/about)
 
@@ -28976,7 +28988,7 @@ Canonical source: https://asxbiotech.com.au/companies/mem/
 
 ASX · MEM / Life sciences
 
-A$0.038 Last price · retrieved 1 Jan 2027
+A$0.038 Last price · retrieved 2 Jan 2027
 
 Market cap
 
@@ -29147,7 +29159,7 @@ Memphasys targeted US clearance in 2027, subject to FDA feedback.
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261209/pdf/077n25gpfmtn5g.pdf)
 
-Directors · 1 Jan 2027
+Directors · 2 Jan 2027
 
 Mr David Tasker Non Exec. Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/MEM/about)
 
@@ -31793,7 +31805,7 @@ Canonical source: https://asxbiotech.com.au/companies/nx1/
 
 ASX · NX1 / Life sciences
 
-A$0.0070 Last price · retrieved 1 Jan 2027
+A$0.0070 Last price · retrieved 2 Jan 2027
 
 Market cap
 
@@ -31959,7 +31971,7 @@ Nexalis said funding would support close-out activities and working capital whil
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261214/pdf/077syn8kpq930m.pdf)
 
-Directors · 1 Jan 2027
+Directors · 2 Jan 2027
 
 Mr Niv Dagan Non Exec. Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/NX1/about)
 
@@ -31980,7 +31992,7 @@ Canonical source: https://asxbiotech.com.au/companies/nxn/
 
 ASX · NXN / Life sciences
 
-A$0.130 Last price · retrieved 1 Jan 2027
+A$0.130 Last price · retrieved 2 Jan 2027
 
 Market cap
 
@@ -32129,7 +32141,7 @@ Nexsen moved its US submission target to early 2027.
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261028/pdf/075w529ymrcst6.pdf)
 
-Directors · 1 Jan 2027
+Directors · 2 Jan 2027
 
 Mr Reece O¿Connell Executive Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/NXN/about)
 
@@ -32963,7 +32975,7 @@ Canonical source: https://asxbiotech.com.au/companies/osl/
 
 ASX · OSL / Life sciences
 
-A$0.595 Last price · retrieved 1 Jan 2027
+A$0.595 Last price · retrieved 2 Jan 2027
 
 Market cap
 
@@ -33132,7 +33144,7 @@ OncoSil expected the German study to begin in the first half of 2027.
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261210/pdf/077pfl0z0xdj32.pdf)
 
-Directors · 1 Jan 2027
+Directors · 2 Jan 2027
 
 Dr Thomas George Duthy Non Exec. Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/OSL/about)
 
@@ -33153,7 +33165,7 @@ Canonical source: https://asxbiotech.com.au/companies/oss/
 
 ASX · OSS / Life sciences
 
-A$0.0090 Last price · retrieved 1 Jan 2027
+A$0.0090 Last price · retrieved 2 Jan 2027
 
 Market cap
 
@@ -33198,31 +33210,31 @@ Price source
 
 [All filings](https://www.asx.com.au/markets/company/oss)
 
-18 Dec 2026 [Change of Director's Interest Notices x 2 - Options Expiry](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03180742)
+7 Sep 2026 [Final Director's Interest Notice](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03136455)
 
-13 Nov 2026 [Ceasing to be a substantial holder](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03165724)
+4 Sep 2026 [Resignation of Non-Executive Director](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03135824)
 
-12 Nov 2026 [Change in substantial holding](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03165033)
+31 Aug 2026 [Preliminary Final Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03133633)
 
 Earlier announcements (9)
 
-4 Nov 2026 [Ocean Sciences secures commitments for $700,000 Placement](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03161914)
+11 Aug 2026 [Notice of General Meeting, Proxy Form & Access Letter](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03124070)
 
-2 Nov 2026 [Trading Halt](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03160982)
+31 Jul 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260731/pdf/072984lflhs7vg.pdf)
 
-30 Oct 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261030/pdf/076236lmvgmcf0.pdf)
+16 Jul 2026 [Becoming a substantial holder](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03115612)
 
-28 Oct 2026 [R&D PROGRAM TO TARGET RETIRED DATA CENTRE RECYCLING](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03158327)
+13 Jul 2026 [Seaweed Trading Results - Direct China Exports Commence](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03114295)
 
-22 Oct 2026 [Change in substantial holding](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03155685)
+22 Jun 2026 [Final Director's Interest Notice](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03106483)
 
-21 Oct 2026 [First commercial sale of Spinosum seaweed to China](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03155079)
+22 Jun 2026 [Resignation / Appointment of Chairman](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03106327)
 
-20 Oct 2026 [Non-Binding MOU with Australia-Indonesia Centre](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03154501)
+12 Jun 2026 [Investor Presentation](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03103474)
 
-29 Sep 2026 [Change of Director's Interest Notices - Consolidation](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03145619)
+28 May 2026 [Strong seaweed trading results A$3.33M over first 12 months](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03098468)
 
-29 Sep 2026 [Annual Report to shareholders](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03145583)
+27 May 2026 [Becoming a substantial holder](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03098232)
 
 ### What to watch
 
@@ -33321,7 +33333,7 @@ Before the name change, BPH Global expected continued strength in harvesting vol
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20260731/pdf/072984lflhs7vg.pdf)
 
-Directors · 1 Jan 2027
+Directors · 2 Jan 2027
 
 Mr Paul Stephenson Chair, Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/OSS/about)
 
@@ -33342,7 +33354,7 @@ Canonical source: https://asxbiotech.com.au/companies/pab/
 
 ASX · PAB / Life sciences
 
-A$0.021 Last price · retrieved 1 Jan 2027
+A$0.021 Last price · retrieved 2 Jan 2027
 
 Market cap
 
@@ -33495,7 +33507,7 @@ Patrys targeted Q1 2027 for topline results from its bridging trial.
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261217/pdf/077ydk9btnnyx5.pdf)
 
-Directors · 1 Jan 2027
+Directors · 2 Jan 2027
 
 Mr Peter Christie Non Exec. Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/PAB/about)
 
@@ -33522,7 +33534,7 @@ Canonical source: https://asxbiotech.com.au/companies/par/
 
 ASX · PAR / Life sciences
 
-A$0.245 Last price · retrieved 1 Jan 2027
+A$0.245 Last price · retrieved 2 Jan 2027
 
 Volume
 
@@ -33690,7 +33702,7 @@ The board proposal envisaged a February 2027 shareholder meeting, conditional on
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261218/pdf/0780mlzs530cmn.pdf)
 
-Directors · 1 Jan 2027
+Directors · 2 Jan 2027
 
 Mr Paul Rennie Chair, CEO [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/PAR/about)
 
@@ -34028,7 +34040,7 @@ Canonical source: https://asxbiotech.com.au/companies/per/
 
 ASX · PER / Life sciences
 
-A$0.0035 Last price · retrieved 1 Jan 2027
+A$0.0035 Last price · retrieved 2 Jan 2027
 
 Market cap
 
@@ -34191,7 +34203,7 @@ The company expected Stanford to begin recruiting in Q1 2027.
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261217/pdf/077y7fqc26l486.pdf)
 
-Directors · 1 Jan 2027
+Directors · 2 Jan 2027
 
 Dr Charmaine Gittleson Non Exec. Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/PER/about)
 
@@ -34214,7 +34226,7 @@ Canonical source: https://asxbiotech.com.au/companies/piq/
 
 ASX · PIQ / Life sciences
 
-A$0.062 Last price · retrieved 1 Jan 2027
+A$0.062 Last price · retrieved 2 Jan 2027
 
 Market cap
 
@@ -34381,7 +34393,7 @@ Proteomics targeted January to March 2027 for launch.
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261102/pdf/0763znlcnynd0n.pdf)
 
-Directors · 1 Jan 2027
+Directors · 2 Jan 2027
 
 Mr David Morris Managing Director, CEO [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/PIQ/about)
 
@@ -35881,7 +35893,7 @@ Canonical source: https://asxbiotech.com.au/companies/rad/
 
 ASX · RAD / Life sciences
 
-A$0.0020 Last price · retrieved 1 Jan 2027
+A$0.0020 Last price · retrieved 2 Jan 2027
 
 Market cap
 
@@ -36051,7 +36063,7 @@ Radiopharm targeted the first half of 2027 to begin dosing.
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261104/pdf/0766j0y9gh6xgh.pdf)
 
-Directors · 1 Jan 2027
+Directors · 2 Jan 2027
 
 Mr Paul Hopper Executive Chair, Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/RAD/about)
 
@@ -36334,7 +36346,7 @@ Canonical source: https://asxbiotech.com.au/companies/rgt/
 
 ASX · RGT / Life sciences
 
-A$0.018 Last price · retrieved 1 Jan 2027
+A$0.018 Last price · retrieved 2 Jan 2027
 
 Market cap
 
@@ -36504,7 +36516,7 @@ Argent said it would use the findings alongside existing clinical data in discus
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261201/pdf/0779c8hq25t400.pdf)
 
-Directors · 1 Jan 2027
+Directors · 2 Jan 2027
 
 Mr Roby Zomer Executive Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/RGT/about)
 
@@ -37572,7 +37584,7 @@ Canonical source: https://asxbiotech.com.au/companies/snt/
 
 ASX · SNT / Life sciences
 
-A$0.012 Last price · retrieved 1 Jan 2027
+A$0.012 Last price · retrieved 2 Jan 2027
 
 Market cap
 
@@ -37742,7 +37754,7 @@ The MESSAGE study update anticipated preliminary results in H1 2027. A separate 
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261030/pdf/0761jc4fjg32wz.pdf)
 
-Directors · 1 Jan 2027
+Directors · 2 Jan 2027
 
 Dr Kathleen M Metters Chair, Independent Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/SNT/about)
 
@@ -39186,7 +39198,7 @@ Canonical source: https://asxbiotech.com.au/companies/trp/
 
 ASX · TRP / Life sciences
 
-A$0.130 Last price · retrieved 1 Jan 2027
+A$0.130 Last price · retrieved 2 Jan 2027
 
 Market cap
 
@@ -39355,7 +39367,7 @@ Tissue Repair targeted April 2027 for its US FDA 510(k) submission in the Septem
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261029/pdf/075yy2qj2djy0f.pdf)
 
-Directors · 1 Jan 2027
+Directors · 2 Jan 2027
 
 Mr Anthony Charara Director, Investor Relations [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/TRP/about)
 
@@ -39631,7 +39643,7 @@ Canonical source: https://asxbiotech.com.au/companies/vbs/
 
 ASX · VBS / Life sciences
 
-A$0.039 Last price · retrieved 1 Jan 2027
+A$0.039 Last price · retrieved 2 Jan 2027
 
 Market cap
 
@@ -39795,7 +39807,7 @@ Vectus previously expected FDA written responses by mid-November 2026. This repo
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261029/pdf/075zh5nkf724m8.pdf)
 
-Directors · 1 Jan 2027
+Directors · 2 Jan 2027
 
 Dr Ronald Shnier Non Exec. Chair, Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/VBS/about)
 
@@ -40069,7 +40081,7 @@ Canonical source: https://asxbiotech.com.au/companies/vls/
 
 ASX · VLS / Life sciences
 
-A$2.84 Last price · retrieved 1 Jan 2027
+A$2.84 Last price · retrieved 2 Jan 2027
 
 Market cap
 
@@ -40231,7 +40243,7 @@ Vita forecast FY2026 sales of A$98.5–100 million and pre-tax profit of A$15.5�
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261210/pdf/077py9wcjrdz6n.pdf)
 
-Directors · 1 Jan 2027
+Directors · 2 Jan 2027
 
 Mr Henry Townsing Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/VLS/about)
 
@@ -40500,7 +40512,7 @@ Canonical source: https://asxbiotech.com.au/company-research/1ad/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -40543,7 +40555,7 @@ Canonical source: https://asxbiotech.com.au/company-research/1ai/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -40586,7 +40598,7 @@ Canonical source: https://asxbiotech.com.au/company-research/4dx/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -40615,7 +40627,7 @@ Cash stood at A$242.76m on 30 September 2026. Operations used A$15.17m in the [q
 
 ### Clinical dates · 4DX
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 CY2027 · Target · [CLEAR study readout](https://announcements.asx.com.au/asxpdf/20261028/pdf/075wjmryq5ykxd.pdf)
 
@@ -40642,7 +40654,7 @@ Canonical source: https://asxbiotech.com.au/company-research/acl/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -40683,7 +40695,7 @@ Canonical source: https://asxbiotech.com.au/company-research/acr/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -40726,7 +40738,7 @@ Canonical source: https://asxbiotech.com.au/company-research/acw/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -40755,7 +40767,7 @@ Cash stood at A$15.87m on 30 September 2026. Operations used A$6.21m in the [qua
 
 ### Clinical dates · ACW
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 Q1 CY2027 · Target · [Open-label extension data at about 100 participants with 24 weeks of treatment](https://announcements.asx.com.au/asxpdf/20261119/pdf/076s82q9dnvg97.pdf)
 
@@ -40778,7 +40790,7 @@ Canonical source: https://asxbiotech.com.au/company-research/ado/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -40835,7 +40847,7 @@ Canonical source: https://asxbiotech.com.au/company-research/afp/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -40864,7 +40876,7 @@ Cash stood at [NZ$10.24m](https://stockanalysis.com/quote/nze/AFT/financials/bal
 
 ### Clinical dates · AFP
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 First quarter of calendar 2027 · Target · [Antibiotic eye drop IND submission to the US FDA](https://announcements.asx.com.au/asxpdf/20260728/pdf/0723hbbcthcddn.pdf)
 
@@ -40893,7 +40905,7 @@ Canonical source: https://asxbiotech.com.au/company-research/agn/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -40936,7 +40948,7 @@ Canonical source: https://asxbiotech.com.au/company-research/ala/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -40965,7 +40977,7 @@ Cash stood at A$11.60m on 30 September 2026. Operations used A$2.73m in the [qua
 
 ### Clinical dates · ALA
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 By end Q1 2027 · Target · [ALA-101 first dose level completed and second started](https://announcements.asx.com.au/asxpdf/20261023/pdf/075nyk65qdk1dd.pdf)
 [Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=ALA)
@@ -40986,7 +40998,7 @@ Canonical source: https://asxbiotech.com.au/company-research/alc/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -41043,7 +41055,7 @@ Canonical source: https://asxbiotech.com.au/company-research/an1/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -41086,7 +41098,7 @@ Canonical source: https://asxbiotech.com.au/company-research/ann/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -41129,7 +41141,7 @@ Canonical source: https://asxbiotech.com.au/company-research/anr/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -41172,7 +41184,7 @@ Canonical source: https://asxbiotech.com.au/company-research/arx/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -41201,7 +41213,7 @@ Cash stood at [NZ$21.06m](https://stockanalysis.com/quote/asx/ARX/financials/bal
 
 ### Clinical dates · ARX
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 Cleared 9 Dec 2026 · [US FDA · Symphony powder](https://announcements.asx.com.au/asxpdf/20261209/pdf/077n0jc21d6h0r.pdf#page=1)
 [Decision history and price moves](https://asxbiotech.com.au/clinical-calendar/?issuer=ARX#decisions)
@@ -41222,7 +41234,7 @@ Canonical source: https://asxbiotech.com.au/company-research/ath/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -41263,7 +41275,7 @@ Canonical source: https://asxbiotech.com.au/company-research/atx/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -41306,7 +41318,7 @@ Canonical source: https://asxbiotech.com.au/company-research/ave/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -41349,7 +41361,7 @@ Canonical source: https://asxbiotech.com.au/company-research/avh/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -41376,7 +41388,7 @@ Cash stood at [US$10.24m](https://stockanalysis.com/stocks/rcel/financials/balan
 
 ### Clinical dates · AVH
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 Cleared 30 Apr 2026 · [TGA · RECELL GO](https://announcements.asx.com.au/asxpdf/20260430/pdf/06z0wr80qdhw7k.pdf#page=1)
 
@@ -41401,7 +41413,7 @@ Canonical source: https://asxbiotech.com.au/company-research/avr/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -41444,7 +41456,7 @@ Canonical source: https://asxbiotech.com.au/company-research/aya/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -41473,7 +41485,7 @@ Cash stood at A$37.17m on 30 September 2026. Operations used A$6.82m in the [qua
 
 ### Clinical dates · AYA
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 Cleared 21 Aug 2025 · [US FDA · Salix Coronary Plaque](https://announcements.asx.com.au/asxpdf/20250821/pdf/06n43w9qtmk8wv.pdf#page=1)
 
@@ -41496,7 +41508,7 @@ Canonical source: https://asxbiotech.com.au/company-research/bb1/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -41525,7 +41537,7 @@ Cash stood at A$16.21m on 30 September 2026. Operations used A$1.80m in the [qua
 
 ### Clinical dates · BB1
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 Q1 CY2027 · Target · [Dx 1 510(k) submission to the FDA](https://announcements.asx.com.au/asxpdf/20261029/pdf/075ycfz7bb7wdw.pdf)
 
@@ -41550,7 +41562,7 @@ Canonical source: https://asxbiotech.com.au/company-research/bdx/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -41593,7 +41605,7 @@ Canonical source: https://asxbiotech.com.au/company-research/bit/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -41636,7 +41648,7 @@ Canonical source: https://asxbiotech.com.au/company-research/bls/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -41679,7 +41691,7 @@ Canonical source: https://asxbiotech.com.au/company-research/bot/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -41724,7 +41736,7 @@ Cash stood at A$24.36m on 30 September 2026. Operations used A$9.23m in the [qua
 
 ### Clinical dates · BOT
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 Approved 5 Sep 2025 · [South Korean MFDS · ECCLOCK](https://announcements.asx.com.au/asxpdf/20250905/pdf/06nvq796smzftk.pdf#page=1)
 
@@ -41749,7 +41761,7 @@ Canonical source: https://asxbiotech.com.au/company-research/can/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -41794,7 +41806,7 @@ Canonical source: https://asxbiotech.com.au/company-research/cgs/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -41837,7 +41849,7 @@ Canonical source: https://asxbiotech.com.au/company-research/chm/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -41880,7 +41892,7 @@ Canonical source: https://asxbiotech.com.au/company-research/cmb/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -41909,7 +41921,7 @@ Cash stood at A$1.19m on 30 September 2026. Operations used A$735,000 in the [qu
 
 ### Clinical dates · CMB
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 Q1 2027 · Target · [CAMOMILE-2 first patient entry](https://announcements.asx.com.au/asxpdf/20261125/pdf/0771bxw9hfljm5.pdf)
 
@@ -41934,7 +41946,7 @@ Canonical source: https://asxbiotech.com.au/company-research/cmp/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -41961,7 +41973,7 @@ Cash stood at [A$6.15m](https://stockanalysis.com/quote/asx/CMP/financials/balan
 
 ### Clinical dates · CMP
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 Cleared 4 Sep 2025 · [US FDA · Somfit D](https://announcements.asx.com.au/asxpdf/20250904/pdf/06nt6lpxhr5zbr.pdf#page=1)
 
@@ -41984,7 +41996,7 @@ Canonical source: https://asxbiotech.com.au/company-research/coh/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -42013,7 +42025,7 @@ Cash stood at [A$187.70m](https://stockanalysis.com/quote/asx/COH/financials/bal
 
 ### Clinical dates · COH
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 Approved 8 Jul 2025 · [US FDA · Nucleus Nexa](https://announcements.asx.com.au/asxpdf/20250708/pdf/06lkt6ztkfw1b0.pdf#page=1)
 [Decision history and price moves](https://asxbiotech.com.au/clinical-calendar/?issuer=COH#decisions)
@@ -42034,7 +42046,7 @@ Canonical source: https://asxbiotech.com.au/company-research/cov/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -42077,7 +42089,7 @@ Canonical source: https://asxbiotech.com.au/company-research/csl/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -42120,7 +42132,7 @@ Cash stood at [US$1,513.00m](https://stockanalysis.com/quote/asx/CSL/financials/
 
 ### Clinical dates · CSL
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 Mid-2027 · Target · [Clinical activities using Broadmeadows plasma manufacturing material](https://announcements.asx.com.au/asxpdf/20260729/pdf/07257sm52ttd3q.pdf)
 
@@ -42143,7 +42155,7 @@ Canonical source: https://asxbiotech.com.au/company-research/cte/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -42186,7 +42198,7 @@ Canonical source: https://asxbiotech.com.au/company-research/cu6/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -42217,7 +42229,7 @@ Cash stood at A$152.90m on 30 September 2026. Operations used A$23.15m in the [q
 
 ### Clinical dates · CU6
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 First half of CY2027 · Target · [CLARIFY Phase 3 topline results (staging before surgery, against pathology)](https://announcements.asx.com.au/asxpdf/20261027/pdf/075tm0qd756xz4.pdf)
 
@@ -42240,7 +42252,7 @@ Canonical source: https://asxbiotech.com.au/company-research/cuv/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -42283,7 +42295,7 @@ Cash stood at [A$21.39m](https://stockanalysis.com/quote/asx/CUV/financials/bala
 
 ### Clinical dates · CUV
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 Early Q1 2027 · Target · [Further preclinical study of the VLRX-L long-acting liquid peptide formulation](https://announcements.asx.com.au/asxpdf/20260812/pdf/072nt54wvhrhn2.pdf)
 
@@ -42306,7 +42318,7 @@ Canonical source: https://asxbiotech.com.au/company-research/cvb/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -42335,7 +42347,7 @@ Cash stood at A$5.83m on 30 September 2026. Operations used A$1.36m in the [quar
 
 ### Clinical dates · CVB
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 Approved 13 Oct 2026 · [China NMPA · HiRise](https://announcements.asx.com.au/asxpdf/20261013/pdf/0757t4q7zxhxx4.pdf#page=1)
 
@@ -42358,7 +42370,7 @@ Canonical source: https://asxbiotech.com.au/company-research/cyc/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -42387,7 +42399,7 @@ Cash stood at [A$6.63m](https://stockanalysis.com/quote/asx/CYC/financials/balan
 
 ### Clinical dates · CYC
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 Approved 22 Dec 2025 · [Colombia · Technegas](https://announcements.asx.com.au/asxpdf/20251222/pdf/06tm5fvmpf0nc5.pdf#page=1)
 
@@ -42412,7 +42424,7 @@ Canonical source: https://asxbiotech.com.au/company-research/cyp/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -42455,7 +42467,7 @@ Canonical source: https://asxbiotech.com.au/company-research/cyv/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -42498,7 +42510,7 @@ Canonical source: https://asxbiotech.com.au/company-research/dvl/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -42541,7 +42553,7 @@ Canonical source: https://asxbiotech.com.au/company-research/dxb/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -42570,7 +42582,7 @@ Historical cash figures. Check more recent filings before assessing current liqu
 
 ### Clinical dates · DXB
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 2027 · Target · [DMX-652 Phase 2 reaches 50% recruitment](https://announcements.asx.com.au/asxpdf/20261125/pdf/0771nw7ftdcfzp.pdf)
 
@@ -42595,7 +42607,7 @@ Canonical source: https://asxbiotech.com.au/company-research/ebr/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -42624,7 +42636,7 @@ Cash stood at [US$5.79m](https://stockanalysis.com/quote/asx/EBR/financials/bala
 
 ### Clinical dates · EBR
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 Approved 14 Apr 2025 · [US FDA · WiSE CRT](https://announcements.asx.com.au/asxpdf/20250414/pdf/06hpkks62jyjhb.pdf#page=1)
 [Decision history and price moves](https://asxbiotech.com.au/clinical-calendar/?issuer=EBR#decisions)
@@ -42645,7 +42657,7 @@ Canonical source: https://asxbiotech.com.au/company-research/ecs/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -42688,7 +42700,7 @@ Canonical source: https://asxbiotech.com.au/company-research/eiq/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -42719,7 +42731,7 @@ Echo IQ used A$2.73m in operations in the quarter ended 30 June 2026 and A$5.88m
 
 ### Clinical dates · EIQ
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 2027 · Target · [US health outcomes study commences](https://announcements.asx.com.au/asxpdf/20261117/pdf/076pm3hfd64dgd.pdf)
 
@@ -42744,7 +42756,7 @@ Canonical source: https://asxbiotech.com.au/company-research/emv/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -42773,7 +42785,7 @@ Historical cash figures. Check more recent filings before assessing current liqu
 
 ### Clinical dates · EMV
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 Q4 CY26 to Q1 CY27 · Target · [First Responder data collection study and international clinical network established](https://announcements.asx.com.au/asxpdf/20261026/pdf/075rp9y45214g6.pdf)
 
@@ -42798,7 +42810,7 @@ Canonical source: https://asxbiotech.com.au/company-research/enp/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -42841,7 +42853,7 @@ Canonical source: https://asxbiotech.com.au/company-research/epi/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -42870,7 +42882,7 @@ Cash stood at A$65.14m on 30 September 2026. Operations used A$10.48m in the [qu
 
 ### Clinical dates · EPI
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 By end H1 2027 · Target · [DETECT enrolment completion](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760x8v5p3w96t.pdf)
 
@@ -42895,7 +42907,7 @@ Canonical source: https://asxbiotech.com.au/company-research/epn/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -42938,7 +42950,7 @@ Canonical source: https://asxbiotech.com.au/company-research/eye/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -42967,7 +42979,7 @@ Cash stood at A$2.11m on 30 September 2026. Operations generated A$515,000 in th
 
 ### Clinical dates · EYE
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 Cleared 3 Mar 2026 · [EU MDR · iTrack portfolio](https://announcements.asx.com.au/asxpdf/20260303/pdf/06wzt8jhmvyc4g.pdf#page=1)
 
@@ -42990,7 +43002,7 @@ Canonical source: https://asxbiotech.com.au/company-research/fph/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -43031,7 +43043,7 @@ Canonical source: https://asxbiotech.com.au/company-research/fre/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -43058,7 +43070,7 @@ Cash stood at A$875,000 on 30 September 2026. Operations used A$398,000 in the [
 
 ### Clinical dates · FRE
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 Approved 16 Oct 2026 · [Philippines FDA · Nasodine Nasal Spray](https://announcements.asx.com.au/asxpdf/20261016/pdf/075d74n0qz65rm.pdf#page=1)
 
@@ -43083,7 +43095,7 @@ Canonical source: https://asxbiotech.com.au/company-research/gss/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -43126,7 +43138,7 @@ Canonical source: https://asxbiotech.com.au/company-research/hls/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -43169,7 +43181,7 @@ Canonical source: https://asxbiotech.com.au/company-research/hmd/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -43212,7 +43224,7 @@ Canonical source: https://asxbiotech.com.au/company-research/id1/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -43241,7 +43253,7 @@ Cash stood at [US$669,000](https://stockanalysis.com/quote/asx/ID1/financials/ba
 
 ### Clinical dates · ID1
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 Q3 to Q4 2027 · Target · [Sample collection for the US clinical validation study](https://announcements.asx.com.au/asxpdf/20261009/pdf/0754kdq8v160wg.pdf)
 
@@ -43264,7 +43276,7 @@ Canonical source: https://asxbiotech.com.au/company-research/idt/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -43307,7 +43319,7 @@ Canonical source: https://asxbiotech.com.au/company-research/idx/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -43350,7 +43362,7 @@ Canonical source: https://asxbiotech.com.au/company-research/ila/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -43379,7 +43391,7 @@ Cash stood at A$7.83m on 30 September 2026. Operations used A$4.93m in the [quar
 
 ### Clinical dates · ILA
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 Mid Jan 2027 · Target · [Topline survival results from the USAMRIID Marburg dose optimisation study](https://announcements.asx.com.au/asxpdf/20261117/pdf/076pbftw1zccq1.pdf)
 
@@ -43404,7 +43416,7 @@ Canonical source: https://asxbiotech.com.au/company-research/imc/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -43447,7 +43459,7 @@ Canonical source: https://asxbiotech.com.au/company-research/imm/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -43476,7 +43488,7 @@ Historical cash figures. Check more recent filings before assessing current liqu
 
 ### Clinical dates · IMM
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 H2 CY2027 · Target · [Possible IMP761 Phase II start (for example in rheumatoid arthritis)](https://announcements.asx.com.au/asxpdf/20261127/pdf/0774n44jlqsxpk.pdf)
 [Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=IMM)
@@ -43497,7 +43509,7 @@ Canonical source: https://asxbiotech.com.au/company-research/imr/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -43526,7 +43538,7 @@ Cash stood at [US$19.50m](https://stockanalysis.com/quote/asx/IMR/financials/bal
 
 ### Clinical dates · IMR
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 Q1 2027 · Target · [VISABL-AFL final PMA module submission](https://announcements.asx.com.au/asxpdf/20261215/pdf/077vgs0fbrp55b.pdf)
 
@@ -43553,7 +43565,7 @@ Canonical source: https://asxbiotech.com.au/company-research/imu/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -43596,7 +43608,7 @@ Canonical source: https://asxbiotech.com.au/company-research/ivx/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -43639,7 +43651,7 @@ Canonical source: https://asxbiotech.com.au/company-research/ixc/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -43682,7 +43694,7 @@ Canonical source: https://asxbiotech.com.au/company-research/ldx/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -43713,7 +43725,7 @@ Cash stood at US$11.79m on 30 September 2026. Operations used US$4.70m in the [q
 
 ### Clinical dates · LDX
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 By end March 2027 · Target · [Shipment of the US$4.2m PHASE order completes the Year 1 minimum and uses up the US$5.0m…](https://announcements.asx.com.au/asxpdf/20261215/pdf/077vf88r5fch5f.pdf)
 
@@ -43740,7 +43752,7 @@ Canonical source: https://asxbiotech.com.au/company-research/lgp/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -43783,7 +43795,7 @@ Canonical source: https://asxbiotech.com.au/company-research/ltp/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -43812,7 +43824,7 @@ Cash stood at A$18.17m on 30 September 2026. Operations used A$1.59m in the [qua
 
 ### Clinical dates · LTP
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 Q1 2027, subject to FDA scheduling · Target · [FDA meeting on the SPONTAN Phase III design and 505(b)(2) pathway](https://announcements.asx.com.au/asxpdf/20261211/pdf/077qp2pvqcktjw.pdf)
 
@@ -43837,7 +43849,7 @@ Canonical source: https://asxbiotech.com.au/company-research/m7t/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -43880,7 +43892,7 @@ Canonical source: https://asxbiotech.com.au/company-research/mem/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -43909,7 +43921,7 @@ Cash stood at A$3.46m on 30 September 2026. Operations used A$1.16m in the [quar
 
 ### Clinical dates · MEM
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 2027 · Target · [Felix US 510(k) clearance target](https://announcements.asx.com.au/asxpdf/20261209/pdf/077n25gpfmtn5g.pdf)
 
@@ -43932,7 +43944,7 @@ Canonical source: https://asxbiotech.com.au/company-research/msb/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -43979,7 +43991,7 @@ Mesoblast raised A$260 million at A$2.50 per share in January 2025, partly to fu
 
 ### Clinical dates · MSB
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 Mid-2027 · Target · [Rexlemestrocel-L back pain trial topline results](https://announcements.asx.com.au/asxpdf/20260827/pdf/07396nlwrrhwk1.pdf)
 
@@ -44006,7 +44018,7 @@ Canonical source: https://asxbiotech.com.au/company-research/msx/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -44035,7 +44047,7 @@ Cash stood at [A$2.63m](https://stockanalysis.com/quote/asx/MSX/financials/balan
 
 ### Clinical dates · MSX
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 Q2 2027 · Target · [US IND submission to the FDA](https://announcements.asx.com.au/asxpdf/20261105/pdf/0767yztzfksbry.pdf)
 
@@ -44060,7 +44072,7 @@ Canonical source: https://asxbiotech.com.au/company-research/mvp/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -44103,7 +44115,7 @@ Canonical source: https://asxbiotech.com.au/company-research/myx/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -44148,7 +44160,7 @@ Canonical source: https://asxbiotech.com.au/company-research/nan/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -44177,7 +44189,7 @@ Cash stood at [A$155.22m](https://stockanalysis.com/quote/asx/NAN/financials/bal
 
 ### Clinical dates · NAN
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 Cleared 11 Nov 2026 · [US FDA · CORIS](https://announcements.asx.com.au/asxpdf/20261111/pdf/076gsr0tylbm8h.pdf#page=1)
 
@@ -44202,7 +44214,7 @@ Canonical source: https://asxbiotech.com.au/company-research/nc6/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -44247,7 +44259,7 @@ Canonical source: https://asxbiotech.com.au/company-research/neu/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -44292,7 +44304,7 @@ Cash stood at [A$4.23m](https://stockanalysis.com/quote/asx/NEU/financials/balan
 
 ### Clinical dates · NEU
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 H1 2027 · Target · [NNZ-2591 IND submission for HIE](https://announcements.asx.com.au/asxpdf/20261102/pdf/0764bcy8pfdtwm.pdf)
 
@@ -44317,7 +44329,7 @@ Canonical source: https://asxbiotech.com.au/company-research/nox/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -44346,7 +44358,7 @@ Cash stood at A$31,000 on 30 September 2026. Operations used A$663,000 in the [q
 
 ### Clinical dates · NOX
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 Q2 CY2027 · Target · [Initial efficacy signals from the SOF-SKN extension study in cutaneous lupus](https://announcements.asx.com.au/asxpdf/20261209/pdf/077mz257h7dpx9.pdf)
 [Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=NOX)
@@ -44367,7 +44379,7 @@ Canonical source: https://asxbiotech.com.au/company-research/nuz/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -44396,7 +44408,7 @@ Cash stood at A$11.43m on 30 September 2026. Operations used A$7.90m in the [qua
 
 ### Clinical dates · NUZ
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 Q3 FY2027 · Target · [NIH-funded expanded access programme starts enrolling](https://announcements.asx.com.au/asxpdf/20261028/pdf/075wkwkcr6tdlb.pdf)
 
@@ -44421,7 +44433,7 @@ Canonical source: https://asxbiotech.com.au/company-research/nx1/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -44464,7 +44476,7 @@ Canonical source: https://asxbiotech.com.au/company-research/nxn/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -44493,7 +44505,7 @@ Cash stood at [A$4.49m](https://stockanalysis.com/quote/asx/NXN/financials/balan
 
 ### Clinical dates · NXN
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 Early 2027 · Target · [StrepSure US FDA submission](https://announcements.asx.com.au/asxpdf/20261028/pdf/075w529ymrcst6.pdf)
 [Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=NXN)
@@ -44514,7 +44526,7 @@ Canonical source: https://asxbiotech.com.au/company-research/nyr/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -44543,7 +44555,7 @@ Cash stood at A$13.72m on 30 September 2026. Operations used A$1.22m in the [qua
 
 ### Clinical dates · NYR
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 H1 2027 · Target · [Xolatryp US IND submission](https://announcements.asx.com.au/asxpdf/20261013/pdf/0757kll019sh77.pdf)
 
@@ -44566,7 +44578,7 @@ Canonical source: https://asxbiotech.com.au/company-research/occ/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -44595,7 +44607,7 @@ Cash stood at A$5.23m on 30 September 2026. Operations used A$4.47m in the [quar
 
 ### Clinical dates · OCC
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 1H CY27 · Target · [SmrtWrap US regulatory study starts](https://announcements.asx.com.au/asxpdf/20261106/pdf/0769l3kbr8b75z.pdf)
 
@@ -44622,7 +44634,7 @@ Canonical source: https://asxbiotech.com.au/company-research/oil/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -44651,7 +44663,7 @@ Cash stood at A$11.09m on 30 September 2026. Operations used A$3.18m in the [qua
 
 ### Clinical dates · OIL
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 Mid 2027 · Target · [Authorised use at reference sites ahead of clearance](https://announcements.asx.com.au/asxpdf/20261123/pdf/076xck8t505j9m.pdf)
 
@@ -44674,7 +44686,7 @@ Canonical source: https://asxbiotech.com.au/company-research/osl/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -44703,7 +44715,7 @@ Cash stood at A$8.72m on 30 September 2026. Operations used A$3.08m in the [quar
 
 ### Clinical dates · OSL
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 H1 2027 · Target · [German Phase 3 study start](https://announcements.asx.com.au/asxpdf/20261210/pdf/077pfl0z0xdj32.pdf)
 
@@ -44726,7 +44738,7 @@ Canonical source: https://asxbiotech.com.au/company-research/oss/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -44769,7 +44781,7 @@ Canonical source: https://asxbiotech.com.au/company-research/pab/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -44798,7 +44810,7 @@ Cash stood at A$2.23m on 30 September 2026. Operations used A$1.25m in the [quar
 
 ### Clinical dates · PAB
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 Q1 2027 · Target · [RLS-2202 Phase 1a topline results](https://announcements.asx.com.au/asxpdf/20261217/pdf/077ydk9btnnyx5.pdf)
 [Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=PAB)
@@ -44819,7 +44831,7 @@ Canonical source: https://asxbiotech.com.au/company-research/par/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -44862,7 +44874,7 @@ Canonical source: https://asxbiotech.com.au/company-research/peb/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -44891,7 +44903,7 @@ Cash stood at [NZ$7.78m](https://stockanalysis.com/quote/nze/PEB/financials/bala
 
 ### Clinical dates · PEB
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 May 2027 · Target · [LOBSTER validation study database lock](https://announcements.asx.com.au/asxpdf/20261124/pdf/076yvz31w46sn9.pdf)
 [Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=PEB)
@@ -44912,7 +44924,7 @@ Canonical source: https://asxbiotech.com.au/company-research/per/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -44941,7 +44953,7 @@ Historical cash figures. Check more recent filings before assessing current liqu
 
 ### Clinical dates · PER
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 Q1 2027 · Target · [Stanford Phase 1 recruitment start](https://announcements.asx.com.au/asxpdf/20261217/pdf/077y7fqc26l486.pdf)
 [Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=PER)
@@ -44962,7 +44974,7 @@ Canonical source: https://asxbiotech.com.au/company-research/piq/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -45007,7 +45019,7 @@ Canonical source: https://asxbiotech.com.au/company-research/pme/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -45036,7 +45048,7 @@ Cash stood at [A$146.48m](https://stockanalysis.com/quote/asx/PME/financials/bal
 
 ### Clinical dates · PME
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 Cleared 25 Nov 2026 · [US FDA · Visage 7 AI Mammography](https://announcements.asx.com.au/asxpdf/20261125/pdf/07717b4r741w06.pdf#page=1)
 [Decision history and price moves](https://asxbiotech.com.au/clinical-calendar/?issuer=PME#decisions)
@@ -45057,7 +45069,7 @@ Canonical source: https://asxbiotech.com.au/company-research/pnv/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -45086,7 +45098,7 @@ Cash stood at [A$35.42m](https://stockanalysis.com/quote/asx/PNV/financials/bala
 
 ### Clinical dates · PNV
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 Cleared 12 May 2025 · [TGA · NovoSorb MTX](https://announcements.asx.com.au/asxpdf/20250512/pdf/06jnc3y4b4slpg.pdf#page=1)
 [Decision history and price moves](https://asxbiotech.com.au/clinical-calendar/?issuer=PNV#decisions)
@@ -45107,7 +45119,7 @@ Canonical source: https://asxbiotech.com.au/company-research/ptx/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -45150,7 +45162,7 @@ Canonical source: https://asxbiotech.com.au/company-research/pyc/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -45179,7 +45191,7 @@ Cash stood at A$16.82m on 30 September 2026. Operations used A$14.86m in the [qu
 
 ### Clinical dates · PYC
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 2H 2027 · Target · [PYC-002 US IND submission](https://announcements.asx.com.au/asxpdf/20261029/pdf/075y6h4mgwcjfm.pdf)
 [Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=PYC)
@@ -45200,7 +45212,7 @@ Canonical source: https://asxbiotech.com.au/company-research/rac/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -45249,7 +45261,7 @@ Cash stood at A$30.74m on 30 September 2026. Operations used A$3.54m in the [qua
 
 ### Clinical dates · RAC
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 Early January 2027 · Target · [HARNESS-1 · St Leonards initiation visit](https://announcements.asx.com.au/asxpdf/20261218/pdf/077zxbpj2jy3tx.pdf)
 
@@ -45274,7 +45286,7 @@ Canonical source: https://asxbiotech.com.au/company-research/rad/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -45303,7 +45315,7 @@ Cash stood at A$7.46m on 30 September 2026. Operations used A$10.69m in the [qua
 
 ### Clinical dates · RAD
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 H1 2027 · Target · [RAD101 Phase 3 dosing target](https://announcements.asx.com.au/asxpdf/20261104/pdf/0766j0y9gh6xgh.pdf)
 [Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=RAD)
@@ -45324,7 +45336,7 @@ Canonical source: https://asxbiotech.com.au/company-research/rce/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -45369,7 +45381,7 @@ Canonical source: https://asxbiotech.com.au/company-research/rgt/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -45412,7 +45424,7 @@ Canonical source: https://asxbiotech.com.au/company-research/rht/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -45455,7 +45467,7 @@ Canonical source: https://asxbiotech.com.au/company-research/rmd/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -45498,7 +45510,7 @@ Canonical source: https://asxbiotech.com.au/company-research/shl/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -45541,7 +45553,7 @@ Canonical source: https://asxbiotech.com.au/company-research/sld/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -45568,7 +45580,7 @@ Cash stood at US$73.61m on 30 September 2026. Operations used US$42.67m in the [
 
 ### Clinical dates · SLD
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 Approved 30 Jun 2026 · [US FDA · CAP24](https://announcements.asx.com.au/asxpdf/20260630/pdf/07154rq663bx4x.pdf#page=1)
 
@@ -45591,7 +45603,7 @@ Canonical source: https://asxbiotech.com.au/company-research/snt/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -45622,7 +45634,7 @@ Syntara announced a recruitment pause on 10 November 2026. It was the 16 Decembe
 
 ### Clinical dates · SNT
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 H1 2027 · Target · [MESSAGE preliminary results](https://announcements.asx.com.au/asxpdf/20261030/pdf/0761jc4fjg32wz.pdf)
 [Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=SNT)
@@ -45643,7 +45655,7 @@ Canonical source: https://asxbiotech.com.au/company-research/som/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -45686,7 +45698,7 @@ Canonical source: https://asxbiotech.com.au/company-research/spl/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -45715,7 +45727,7 @@ Cash stood at A$34.37m on 30 September 2026. Operations used A$5.90m in the [qua
 
 ### Clinical dates · SPL
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 H1 2027 · Target · [DEP HER2-Lu initial imaging data](https://announcements.asx.com.au/asxpdf/20261217/pdf/077yh2bw67s820.pdf)
 
@@ -45738,7 +45750,7 @@ Canonical source: https://asxbiotech.com.au/company-research/td1/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -45781,7 +45793,7 @@ Canonical source: https://asxbiotech.com.au/company-research/tlx/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -45828,7 +45840,7 @@ The [Telix–ITM deal record](https://asxbiotech.com.au/ma-tracker/#deal-telix-i
 
 ### Clinical dates · TLX
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 January 2027 · Target · [ITM closing conditional on ITM-11 NDA resubmission or satisfactory progress toward it](https://announcements.asx.com.au/asxpdf/20261201/pdf/0779rxwvfwr8c3.pdf)
 
@@ -45859,7 +45871,7 @@ Canonical source: https://asxbiotech.com.au/company-research/trj/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -45902,7 +45914,7 @@ Canonical source: https://asxbiotech.com.au/company-research/trp/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -45945,7 +45957,7 @@ Canonical source: https://asxbiotech.com.au/company-research/ttx/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -45974,7 +45986,7 @@ Cash stood at A$26.35m on 30 September 2026. Operations used A$4.10m in the [qua
 
 ### Clinical dates · TTX
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 FY27 · Target · [FDA clearance for TegenEOS and selection of a long-term strategic partner](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760dxng1x276f.pdf)
 
@@ -45999,7 +46011,7 @@ Canonical source: https://asxbiotech.com.au/company-research/vbs/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -46042,7 +46054,7 @@ Canonical source: https://asxbiotech.com.au/company-research/vfy/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -46083,7 +46095,7 @@ Canonical source: https://asxbiotech.com.au/company-research/vls/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -46126,7 +46138,7 @@ Canonical source: https://asxbiotech.com.au/company-research/zld/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -46357,7 +46369,7 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 [ID1](https://asxbiotech.com.au/companies/id1/)
 
-### [Notification regarding unquoted securities - ID1](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03182219)
+### [Notification regarding unquoted securities - ID1](https://announcements.asx.com.au/asxpdf/20261223/pdf/0785p3r9b7czxr.pdf)
 
 23 Dec 2026 · Other
 
@@ -46562,12 +46574,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 [IDT](https://asxbiotech.com.au/companies/idt/)
 
 ### [Change of Director's Interest Notice - JR](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03180596)
-
-18 Dec 2026 · Other
-
-[OSS](https://asxbiotech.com.au/companies/oss/)
-
-### [Change of Director's Interest Notices x 2 - Options Expiry](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03180742)
 
 18 Dec 2026 · Other
 
@@ -47009,12 +47015,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 8 Dec 2026 · Other
 
-[CYV](https://asxbiotech.com.au/companies/cyv/)
-
-### [Investor Presentation](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176075)
-
-8 Dec 2026 · Other
-
 [GSS](https://asxbiotech.com.au/companies/gss/)
 
 ### [Change in substantial holding](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176523)
@@ -47164,12 +47164,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 ### [SECuRE trial update](https://announcements.asx.com.au/asxpdf/20261202/pdf/077cj88jlrklk0.pdf)
 
 2 Dec 2026 · Clinical
-
-[CYV](https://asxbiotech.com.au/companies/cyv/)
-
-### [Ceryvyn Completes First Scientific Decision Gate](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03173891)
-
-2 Dec 2026 · Other
 
 [ILA](https://asxbiotech.com.au/companies/ila/)
 
@@ -47843,12 +47837,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 17 Nov 2026 · Other
 
-[CYV](https://asxbiotech.com.au/companies/cyv/)
-
-### [Investor Presentation](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03166751)
-
-17 Nov 2026 · Other
-
 [EPI](https://asxbiotech.com.au/companies/epi/)
 
 ### [Strategic partnership with leading US EEG provider](https://announcements.asx.com.au/asxpdf/20261117/pdf/076p3n5mt462q7.pdf)
@@ -47951,12 +47939,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 13 Nov 2026 · Clinical
 
-[OSS](https://asxbiotech.com.au/companies/oss/)
-
-### [Ceasing to be a substantial holder](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03165724)
-
-13 Nov 2026 · Other
-
 [1AD](https://asxbiotech.com.au/companies/1ad/)
 
 ### [$1.4m additional RDTI refund](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03164830)
@@ -47996,12 +47978,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 [NOX](https://asxbiotech.com.au/companies/nox/)
 
 ### [Noxopharm receives $1.4 million R&D tax incentive rebate](https://announcements.asx.com.au/asxpdf/20261112/pdf/076jhxnzccnvgj.pdf)
-
-12 Nov 2026 · Other
-
-[OSS](https://asxbiotech.com.au/companies/oss/)
-
-### [Change in substantial holding](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03165033)
 
 12 Nov 2026 · Other
 
@@ -48269,12 +48245,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 4 Nov 2026 · Clinical
 
-[OSS](https://asxbiotech.com.au/companies/oss/)
-
-### [Ocean Sciences secures commitments for $700,000 Placement](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03161914)
-
-4 Nov 2026 · Other
-
 [RAD](https://asxbiotech.com.au/companies/rad/)
 
 ### [RAD Alignment with US FDA for Development of RAD101](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03161787)
@@ -48376,12 +48346,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 ### [Strongest U.S. Remplir Sales Month Since Launch](https://announcements.asx.com.au/asxpdf/20261102/pdf/0763vcp2zyh7z8.pdf)
 
 2 Nov 2026 · Guidance
-
-[OSS](https://asxbiotech.com.au/companies/oss/)
-
-### [Trading Halt](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03160982)
-
-2 Nov 2026 · Other
 
 [PIQ](https://asxbiotech.com.au/companies/piq/)
 
@@ -48521,12 +48485,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 30 Oct 2026 · Other
 
-[OSS](https://asxbiotech.com.au/companies/oss/)
-
-### [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261030/pdf/076236lmvgmcf0.pdf)
-
-30 Oct 2026 · Other
-
 [PAR](https://asxbiotech.com.au/companies/par/)
 
 ### [September 2026 Quarterly Activities Report & Appendix 4C](https://announcements.asx.com.au/asxpdf/20261030/pdf/07616s8264lg0s.pdf)
@@ -48620,12 +48578,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 [CYC](https://asxbiotech.com.au/companies/cyc/)
 
 ### [Cyclopharm Q3 2026 Update](https://announcements.asx.com.au/asxpdf/20261029/pdf/075yqyj53ww69c.pdf)
-
-29 Oct 2026 · Other
-
-[CYV](https://asxbiotech.com.au/companies/cyv/)
-
-### [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261029/pdf/075ygzh61hdwvx.pdf)
 
 29 Oct 2026 · Other
 
@@ -48800,12 +48752,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 [NXN](https://asxbiotech.com.au/companies/nxn/)
 
 ### [Quarterly Report - Q1 FY27](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03158124)
-
-28 Oct 2026 · Other
-
-[OSS](https://asxbiotech.com.au/companies/oss/)
-
-### [R&D PROGRAM TO TARGET RETIRED DATA CENTRE RECYCLING](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03158327)
 
 28 Oct 2026 · Other
 
@@ -49115,12 +49061,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 22 Oct 2026 · Results
 
-[OSS](https://asxbiotech.com.au/companies/oss/)
-
-### [Change in substantial holding](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03155685)
-
-22 Oct 2026 · Other
-
 [PAB](https://asxbiotech.com.au/companies/pab/)
 
 ### [RLS-2202 Phase 1a Trial Advances to Cohort 2](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03155467)
@@ -49211,12 +49151,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 21 Oct 2026 · Other
 
-[OSS](https://asxbiotech.com.au/companies/oss/)
-
-### [First commercial sale of Spinosum seaweed to China](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03155079)
-
-21 Oct 2026 · Other
-
 [PIQ](https://asxbiotech.com.au/companies/piq/)
 
 ### [Proteomics International receives $2.0m in R&D tax incentive](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03155075)
@@ -49246,12 +49180,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 ### [EBR Submits TGA ARTG Application for WiSE System](https://announcements.asx.com.au/asxpdf/20261020/pdf/075jd4gcpn73kw.pdf)
 
 20 Oct 2026 · Regulatory
-
-[OSS](https://asxbiotech.com.au/companies/oss/)
-
-### [Non-Binding MOU with Australia-Indonesia Centre](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03154501)
-
-20 Oct 2026 · Other
 
 [PER](https://asxbiotech.com.au/companies/per/)
 
@@ -49316,6 +49244,12 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 [ECS](https://asxbiotech.com.au/companies/ecs/)
 
 ### [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261019/pdf/075grwrh7clwgt.pdf)
+
+19 Oct 2026 · Other
+
+[ID1](https://asxbiotech.com.au/companies/id1/)
+
+### [Becoming a substantial holder](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03154149)
 
 19 Oct 2026 · Other
 
@@ -49388,6 +49322,12 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 [GSS](https://asxbiotech.com.au/companies/gss/)
 
 ### [Response to Media Speculation & BCAL letter to GSS](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03153642)
+
+16 Oct 2026 · Other
+
+[ID1](https://asxbiotech.com.au/companies/id1/)
+
+### [Becoming a substantial holder](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03153434)
 
 16 Oct 2026 · Other
 
@@ -49475,6 +49415,12 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 14 Oct 2026 · Other
 
+[ID1](https://asxbiotech.com.au/companies/id1/)
+
+### [IPO Investor Presentation](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03152254)
+
+14 Oct 2026 · Other
+
 [MYX](https://asxbiotech.com.au/companies/myx/)
 
 ### [Supreme Court Decision in Cosette Proceedings](https://announcements.asx.com.au/asxpdf/20261014/pdf/0759tbjwhnljq5.pdf)
@@ -49505,9 +49451,27 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 13 Oct 2026 · Regulatory
 
-[CYV](https://asxbiotech.com.au/companies/cyv/)
+[ID1](https://asxbiotech.com.au/companies/id1/)
 
-### [Change in substantial holding](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03151749)
+### [Becoming a substantial holder](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03151813)
+
+13 Oct 2026 · Other
+
+[ID1](https://asxbiotech.com.au/companies/id1/)
+
+### [Initial Director's Interest Notice x 4](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03151765)
+
+13 Oct 2026 · Other
+
+[ID1](https://asxbiotech.com.au/companies/id1/)
+
+### [Interim Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03151708)
+
+13 Oct 2026 · Other
+
+[ID1](https://asxbiotech.com.au/companies/id1/)
+
+### [ID1 advances US prenatal screening after $10m IPO](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03151424)
 
 13 Oct 2026 · Other
 
@@ -49607,6 +49571,12 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 9 Oct 2026 · Meeting
 
+[ID1](https://asxbiotech.com.au/companies/id1/)
+
+### [Pre-quotation Disclosure Announcement](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03150654)
+
+9 Oct 2026 · Other
+
 [CHM](https://asxbiotech.com.au/companies/chm/)
 
 ### [Ceasing to be a substantial holder from MFG](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03150175)
@@ -49616,12 +49586,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 [CU6](https://asxbiotech.com.au/companies/cu6/)
 
 ### [SECuRE update](https://announcements.asx.com.au/asxpdf/20261008/pdf/0752tmsf2l9qbm.pdf)
-
-8 Oct 2026 · Other
-
-[CYV](https://asxbiotech.com.au/companies/cyv/)
-
-### [Change in substantial holding](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03150215)
 
 8 Oct 2026 · Other
 
@@ -49688,12 +49652,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 [CHM](https://asxbiotech.com.au/companies/chm/)
 
 ### [Notice of initial substantial holder from MFG](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03149176)
-
-6 Oct 2026 · Other
-
-[CYV](https://asxbiotech.com.au/companies/cyv/)
-
-### [Change in substantial holding](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03148944)
 
 6 Oct 2026 · Other
 
@@ -49828,12 +49786,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 ### [Huntsville Hospital Health System Commercial Agreement](https://announcements.asx.com.au/asxpdf/20261002/pdf/074vgsj3cdfkx5.pdf)
 
 2 Oct 2026 · Deal
-
-[CYV](https://asxbiotech.com.au/companies/cyv/)
-
-### [Change in substantial holding](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03147904)
-
-2 Oct 2026 · Other
 
 [DVL](https://asxbiotech.com.au/companies/dvl/)
 
@@ -50038,18 +49990,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 ### [Pause in Trading](https://announcements.asx.com.au/asxpdf/20260929/pdf/074nddz24gd22z.pdf)
 
 29 Sep 2026 · Trading halt
-
-[OSS](https://asxbiotech.com.au/companies/oss/)
-
-### [Change of Director's Interest Notices - Consolidation](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03145619)
-
-29 Sep 2026 · Other
-
-[OSS](https://asxbiotech.com.au/companies/oss/)
-
-### [Annual Report to shareholders](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03145583)
-
-29 Sep 2026 · Other
 
 [PAB](https://asxbiotech.com.au/companies/pab/)
 
@@ -50495,6 +50435,12 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 7 Sep 2026 · Other
 
+[OSS](https://asxbiotech.com.au/companies/oss/)
+
+### [Final Director's Interest Notice](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03136455)
+
+7 Sep 2026 · Other
+
 [SLD](https://asxbiotech.com.au/companies/sld/)
 
 ### [CEO Transition](https://announcements.asx.com.au/asxpdf/20260907/pdf/073t5gjzkf7c1k.pdf)
@@ -50518,6 +50464,12 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 ### [PROIBS US Distribution Agreement](https://announcements.asx.com.au/asxpdf/20260904/pdf/073qg5b32l692m.pdf)
 
 4 Sep 2026 · Deal
+
+[OSS](https://asxbiotech.com.au/companies/oss/)
+
+### [Resignation of Non-Executive Director](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03135824)
+
+4 Sep 2026 · Other
 
 [VBS](https://asxbiotech.com.au/companies/vbs/)
 
@@ -50699,12 +50651,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 31 Aug 2026 · Results
 
-[CYV](https://asxbiotech.com.au/companies/cyv/)
-
-### [Appendix 4E and 2026 Annual Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03133728)
-
-31 Aug 2026 · Other
-
 [DVL](https://asxbiotech.com.au/companies/dvl/)
 
 ### [DVL June 2026 Appendix 4E and Annual Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03133763)
@@ -50764,6 +50710,12 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 ### [Appendix 4E & Annual Report](https://announcements.asx.com.au/asxpdf/20260831/pdf/073hvbb3v25dgw.pdf)
 
 31 Aug 2026 · Results
+
+[OSS](https://asxbiotech.com.au/companies/oss/)
+
+### [Preliminary Final Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03133633)
+
+31 Aug 2026 · Other
 
 [PER](https://asxbiotech.com.au/companies/per/)
 
@@ -51713,6 +51665,12 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 11 Aug 2026 · Clinical
 
+[OSS](https://asxbiotech.com.au/companies/oss/)
+
+### [Notice of General Meeting, Proxy Form & Access Letter](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03124070)
+
+11 Aug 2026 · Other
+
 [SPL](https://asxbiotech.com.au/companies/spl/)
 
 ### [Successful Completion of $32 million Entitlement Offer](https://announcements.asx.com.au/asxpdf/20260811/pdf/072mntcpyqzj0r.pdf)
@@ -51953,6 +51911,12 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 31 Jul 2026 · Results
 
+[OSS](https://asxbiotech.com.au/companies/oss/)
+
+### [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260731/pdf/072984lflhs7vg.pdf)
+
+31 Jul 2026 · Other
+
 [RGT](https://asxbiotech.com.au/companies/rgt/)
 
 ### [CannEpil Global Licence Expands into Veterinary Healthcare](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03120404)
@@ -52174,12 +52138,6 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 ### [Botanix Quarterly Activities Report and Appendix 4C Q4 FY26](https://announcements.asx.com.au/asxpdf/20260727/pdf/0722hxxgfcvbfw.pdf)
 
 27 Jul 2026 · Results
-
-[CYV](https://asxbiotech.com.au/companies/cyv/)
-
-### [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260727/pdf/0722qcvf9c0bcj.pdf)
-
-27 Jul 2026 · Other
 
 [ECS](https://asxbiotech.com.au/companies/ecs/)
 
@@ -52427,6 +52385,12 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 16 Jul 2026 · Guidance
 
+[OSS](https://asxbiotech.com.au/companies/oss/)
+
+### [Becoming a substantial holder](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03115612)
+
+16 Jul 2026 · Other
+
 [BIT](https://asxbiotech.com.au/companies/bit/)
 
 ### [Change of Director's Interest Notice](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03115294)
@@ -52516,6 +52480,12 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 ### [Quarterly Activity Report & Appendix 4C](https://announcements.asx.com.au/asxpdf/20260713/pdf/071mz1524fdpf6.pdf)
 
 13 Jul 2026 · Results
+
+[OSS](https://asxbiotech.com.au/companies/oss/)
+
+### [Seaweed Trading Results - Direct China Exports Commence](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03114295)
+
+13 Jul 2026 · Other
 
 [MSB](https://asxbiotech.com.au/companies/msb/)
 
@@ -52739,17 +52709,59 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 22 Jun 2026 · Other
 
+[CYV](https://asxbiotech.com.au/companies/cyv/)
+
+### [Ceasing to be a substantial holder](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03106566)
+
+22 Jun 2026 · Other
+
+[OSS](https://asxbiotech.com.au/companies/oss/)
+
+### [Final Director's Interest Notice](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03106483)
+
+22 Jun 2026 · Other
+
+[OSS](https://asxbiotech.com.au/companies/oss/)
+
+### [Resignation / Appointment of Chairman](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03106327)
+
+22 Jun 2026 · Other
+
 [TD1](https://asxbiotech.com.au/companies/td1/)
 
 ### [Investor Presentation](https://announcements.asx.com.au/asxpdf/20260622/pdf/070wgq4k4r9432.pdf)
 
 22 Jun 2026 · Meeting
 
+[CYV](https://asxbiotech.com.au/companies/cyv/)
+
+### [Change of Director's Interest Notice - KC & LG](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03105916)
+
+19 Jun 2026 · Other
+
 [VFY](https://asxbiotech.com.au/companies/vfy/)
 
 ### [Vitrafy Share Purchase Plan Opens - SPP Offer Booklet](https://announcements.asx.com.au/asxpdf/20260619/pdf/070sh2r550q0ly.pdf)
 
 19 Jun 2026 · Capital raising
+
+[CYV](https://asxbiotech.com.au/companies/cyv/)
+
+### [Ceasing to be a substantial holder](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03105552)
+
+18 Jun 2026 · Other
+
+[CYV](https://asxbiotech.com.au/companies/cyv/)
+
+### [Ceasing to be a substantial holder](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03105235)
+
+18 Jun 2026 · Other
+
+[CYV](https://asxbiotech.com.au/companies/cyv/)
+
+### [Change in substantial holding](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03104671)
+
+16 Jun 2026 · Other
 
 [LGP](https://asxbiotech.com.au/companies/lgp/)
 
@@ -52762,6 +52774,30 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 ### [Response to ASX Aware Letter](https://announcements.asx.com.au/asxpdf/20260615/pdf/070n1tbwqzmsm2.pdf)
 
 15 Jun 2026 · Other
+
+[CYV](https://asxbiotech.com.au/companies/cyv/)
+
+### [Change in substantial holding](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03103738)
+
+12 Jun 2026 · Other
+
+[CYV](https://asxbiotech.com.au/companies/cyv/)
+
+### [Revised Webinar Details and Investor Presentation](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03103491)
+
+12 Jun 2026 · Other
+
+[CYV](https://asxbiotech.com.au/companies/cyv/)
+
+### [Becoming a substantial holder](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03103433)
+
+12 Jun 2026 · Other
+
+[OSS](https://asxbiotech.com.au/companies/oss/)
+
+### [Investor Presentation](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03103474)
+
+12 Jun 2026 · Other
 
 [VFY](https://asxbiotech.com.au/companies/vfy/)
 
@@ -52793,6 +52829,12 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 11 Jun 2026 · Other
 
+[CYV](https://asxbiotech.com.au/companies/cyv/)
+
+### [Change in substantial holding](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03102824)
+
+10 Jun 2026 · Other
+
 [VLS](https://asxbiotech.com.au/companies/vls/)
 
 ### [Change of Director's Interest Notice](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03102511)
@@ -52804,6 +52846,12 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 ### [Alterity and FDA Agree on Phase 3 Program for ATH434 in MSA](https://announcements.asx.com.au/asxpdf/20260609/pdf/070fflvvgh6pps.pdf)
 
 9 Jun 2026 · Regulatory
+
+[CYV](https://asxbiotech.com.au/companies/cyv/)
+
+### [Change in substantial holding](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03102403)
+
+9 Jun 2026 · Other
 
 [LGP](https://asxbiotech.com.au/companies/lgp/)
 
@@ -52895,6 +52943,12 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 
 28 May 2026 · Other
 
+[OSS](https://asxbiotech.com.au/companies/oss/)
+
+### [Strong seaweed trading results A$3.33M over first 12 months](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03098468)
+
+28 May 2026 · Other
+
 [TTX](https://asxbiotech.com.au/companies/ttx/)
 
 ### [Successful Completion $15M Placement](https://announcements.asx.com.au/asxpdf/20260528/pdf/0701lxzz1r6v73.pdf)
@@ -52924,6 +52978,12 @@ Up to 12 recent disclosures per company from the coverage feed. To see how a com
 ### [Aeromedical Study De-Risks Rural & Remote Stroke Use Cases](https://announcements.asx.com.au/asxpdf/20260527/pdf/07003pnm28ltf0.pdf)
 
 27 May 2026 · Clinical
+
+[OSS](https://asxbiotech.com.au/companies/oss/)
+
+### [Becoming a substantial holder](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03098232)
+
+27 May 2026 · Other
 
 [TRJ](https://asxbiotech.com.au/companies/trj/)
 
@@ -58815,7 +58875,7 @@ The next regulatory question is how those discussions shape the path to testing 
 
 ### Clinical dates · ALA
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 By end Q1 2027 · Target · [ALA-101 first dose level completed and second started](https://announcements.asx.com.au/asxpdf/20261023/pdf/075nyk65qdk1dd.pdf)
 [Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=ALA)
@@ -58976,7 +59036,7 @@ A separate announcement would be needed to establish whether the company subsequ
 
 ### Clinical dates · CVB
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 Approved 13 Oct 2026 · [China NMPA · HiRise](https://announcements.asx.com.au/asxpdf/20261013/pdf/0757t4q7zxhxx4.pdf#page=1)
 
@@ -59168,7 +59228,7 @@ Neurizon directs holders to section 4.7 of the prospectus for the remaining term
 
 ### Clinical dates · NUZ
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 Q3 FY2027 · Target · [NIH-funded expanded access programme starts enrolling](https://announcements.asx.com.au/asxpdf/20261028/pdf/075wkwkcr6tdlb.pdf)
 
@@ -59254,7 +59314,7 @@ The final number issued will show how close the company came to the stated maxim
 
 ### Clinical dates · OIL
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 Mid 2027 · Target · [Authorised use at reference sites ahead of clearance](https://announcements.asx.com.au/asxpdf/20261123/pdf/076xck8t505j9m.pdf)
 
@@ -59427,7 +59487,7 @@ Related analysis · [How to distinguish HARNESS-1 site openings from patient enr
 
 ### Clinical dates · RAC
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 Early January 2027 · Target · [HARNESS-1 · St Leonards initiation visit](https://announcements.asx.com.au/asxpdf/20261218/pdf/077zxbpj2jy3tx.pdf)
 
@@ -59499,7 +59559,7 @@ What Retail Is Watching examines questions raised in investor discussions agains
 
 ### Clinical dates · RAC
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 Early January 2027 · Target · [HARNESS-1 · St Leonards initiation visit](https://announcements.asx.com.au/asxpdf/20261218/pdf/077zxbpj2jy3tx.pdf)
 
@@ -59567,7 +59627,7 @@ What Retail Is Watching examines questions raised in investor discussions agains
 
 ### Clinical dates · MSB
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 Mid-2027 · Target · [Rexlemestrocel-L back pain trial topline results](https://announcements.asx.com.au/asxpdf/20260827/pdf/07396nlwrrhwk1.pdf)
 
@@ -59643,7 +59703,7 @@ What Retail Is Watching examines questions raised in investor discussions agains
 
 ### Clinical dates · BOT
 
-Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 2 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 Approved 5 Sep 2025 · [South Korean MFDS · ECCLOCK](https://announcements.asx.com.au/asxpdf/20250905/pdf/06nvq796smzftk.pdf#page=1)
 
@@ -59857,9 +59917,9 @@ Community activity · 171 companies
 
 ## Retail Sentiment Tracker
 
-Hourly collection · Helix checked 01 Jan 2027, 18:55 AEDT · Latest HotCopper tag 2026-12-22
+Hourly collection · Helix checked 02 Jan 2027, 02:02 AEDT · Latest HotCopper tag 2026-12-22
 
-61 sampled HotCopper tags across 40 companies in 30 days.
+58 sampled HotCopper tags across 37 companies in 30 days.
 
 How to read the signals
 
@@ -62392,7 +62452,7 @@ Canonical source: https://asxbiotech.com.au/sector/clinical-outlook/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
@@ -62679,6 +62739,47 @@ We excluded 29 of 171 companies with a different price date or no usable compari
 
 ---
 
+# 39 of 139 ASX healthcare stocks rose over 180 days | 2 Jan 2027
+
+Canonical source: https://asxbiotech.com.au/sector/daily-2027-01-02/
+
+[← Sector analysis](https://asxbiotech.com.au/#sector-analysis)
+
+## 39 of 139 ASX healthcare stocks rose over 180 days
+
+Helix daily · Automated data analysis · 2 Jan 2027
+
+### Price changes over 180 days
+
+The median price change was -18.2%. At the 31 Dec 2026 close, 97 stocks were down and 3 were unchanged over the period.
+
+Jump to a section
+
+[Which stocks stood out?](https://asxbiotech.com.au/sector/daily-2027-01-02/#read-0) [How we calculated this](https://asxbiotech.com.au/sector/daily-2027-01-02/#read-1)
+
+### Which stocks stood out?
+
+Highest returns — AVH (+332.3%), MYX (+124.6%), RHT (+70.5%).
+
+Lowest returns — CHM (-94.8%), PTX (-79.4%), ATH (-73.9%).
+
+29 stocks gained at least 10% and 82 lost at least 10%.
+
+### How we calculated this
+
+We used Helix directory prices for 31 Dec 2026, comparing each close with the last available close on or before the comparison date. Each stock counts equally. The median is the middle return by rank. Price changes exclude dividends.
+
+We excluded 32 of 171 companies with a different price date or no usable comparison. On market holidays the figures refer to the last available session.
+
+[Explore current company returns →](https://therepublicus.github.io/asxbiotech/community/companies/)
+[Previous daily note · 1 Jan 2027](https://asxbiotech.com.au/sector/daily-2027-01-01/)
+
+### Continue researching
+
+[Compare companies](https://asxbiotech.com.au/companies/) [Previous daily note · 1 Jan 2027](https://asxbiotech.com.au/sector/daily-2027-01-01/) [Clinical milestones across the sector](https://asxbiotech.com.au/sector/clinical-outlook/)
+
+---
+
 # How quarterly operating cash outflows changed across ASX biotech
 
 Canonical source: https://asxbiotech.com.au/sector/quarterly-cash-flows/
@@ -62689,7 +62790,7 @@ Canonical source: https://asxbiotech.com.au/sector/quarterly-cash-flows/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 1 January 2027
+Snapshot 2 January 2027
 
 ### Key takeaways
 
