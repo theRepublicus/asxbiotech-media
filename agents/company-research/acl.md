@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/acl/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 28 December 2026
+Snapshot 1 January 2027
 
 ### Key takeaways
 
@@ -22,9 +22,7 @@ Jump to a section
 
 Community pathology (laboratories and collection centres) · Commercial. [Program source](https://announcements.asx.com.au/asxpdf/20260817/pdf/072t63w9hw7gq0.pdf)
 
-Company milestone · By 31 Dec 2026
-
-Bank facility renewal or refinance. [17 August 2026 disclosure](https://announcements.asx.com.au/asxpdf/20260817/pdf/072t65zr65ph87.pdf)
+Earlier context · [Bank facility renewal or refinance](https://announcements.asx.com.au/asxpdf/20260817/pdf/072t65zr65ph87.pdf) (17 August 2026).
 
 ### Net earnings fell by A$8.80m
 

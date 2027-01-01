@@ -6,19 +6,19 @@ Canonical source: https://asxbiotech.com.au/companies/avr/
 
 ASX · AVR / Cardiology
 
-A$9.25 -1.07% Close · 24 Dec 2026
+A$8.82 -1.45% Close · 31 Dec 2026
 
 Market cap
 
-A$902.60m
+A$860.60m
 
 Volume
 
-160
+2,634
 
 Day range
 
-$9.25 – $9.25
+$8.65 – $8.90
 
 52-week range
 
@@ -41,11 +41,11 @@ Develops DurAVR, a catheter-delivered heart valve for aortic stenosis, now in a 
 
 Previous close
 
-A$9.35
+A$8.95
 
 Open
 
-A$9.25
+A$8.65
 
 Shares on issue
 

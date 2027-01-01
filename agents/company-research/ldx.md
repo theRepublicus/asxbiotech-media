@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/ldx/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 28 December 2026
+Snapshot 1 January 2027
 
 ### Key takeaways
 
@@ -22,9 +22,11 @@ Jump to a section
 
 FebriDx (US, ages 12 to 64) · Approved (FDA 510(k) with CLIA waiver, 27 Mar 2026). [Program source](https://announcements.asx.com.au/asxpdf/20261215/pdf/077vf88r5fch5f.pdf)
 
-Company guidance · By end of calendar 2026
+Company guidance · By end March 2027
 
-Lumos and BARDA discuss the paediatric study parameters with the FDA. [27 October 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261027/pdf/075ttj4zx1r83r.pdf)
+Shipment of the US$4.2m PHASE order completes the Year 1 minimum and uses up the US$5.0m…. [15 December 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261215/pdf/077vf88r5fch5f.pdf)
+
+Earlier context · [Lumos and BARDA discuss the paediatric study parameters with the FDA](https://announcements.asx.com.au/asxpdf/20261027/pdf/075ttj4zx1r83r.pdf) (27 October 2026).
 
 ### The loss narrowed by US$2.23m
 
@@ -37,9 +39,7 @@ Cash stood at US$11.79m on 30 September 2026. Operations used US$4.70m in the [q
 
 ### Clinical dates · LDX
 
-Calendar snapshot on 28 Dec 2026. Targets may change. Decisions use ASX announcement dates.
-
-By end of calendar 2026 · Target · [Lumos and BARDA discuss the paediatric study parameters with the FDA](https://announcements.asx.com.au/asxpdf/20261027/pdf/075ttj4zx1r83r.pdf)
+Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 By end March 2027 · Target · [Shipment of the US$4.2m PHASE order completes the Year 1 minimum and uses up the US$5.0m…](https://announcements.asx.com.au/asxpdf/20261215/pdf/077vf88r5fch5f.pdf)
 

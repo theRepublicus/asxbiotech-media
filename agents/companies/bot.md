@@ -6,15 +6,15 @@ Canonical source: https://asxbiotech.com.au/companies/bot/
 
 ASX · BOT / Dermatology
 
-A$0.0090 -10.00% Close · 24 Dec 2026
+A$0.010 +11.11% Close · 31 Dec 2026
 
 Market cap
 
-A$24.90m
+A$27.60m
 
 Volume
 
-459,421
+334,181
 
 Day range
 
@@ -41,11 +41,11 @@ Sells Sofdra, a prescription underarm-sweating gel, in the US; loss-making and c
 
 Previous close
 
-A$0.010
+A$0.0090
 
 Open
 
-A$0.010
+A$0.0090
 
 Shares on issue
 

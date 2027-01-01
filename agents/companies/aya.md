@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/aya/
 
 ASX · AYA / Cardiology
 
-A$2.23 +1.36% Close · 24 Dec 2026
+A$2.23 +1.83% Close · 31 Dec 2026
 
 Market cap
 
@@ -14,11 +14,11 @@ A$369.60m
 
 Volume
 
-866,250
+513,989
 
 Day range
 
-$2.18 – $2.28
+$2.12 – $2.25
 
 52-week range
 
@@ -41,11 +41,11 @@ FDA-cleared AI software that reads heart CT scans for coronary disease, sold to 
 
 Previous close
 
-A$2.20
+A$2.19
 
 Open
 
-A$2.18
+A$2.20
 
 Shares on issue
 

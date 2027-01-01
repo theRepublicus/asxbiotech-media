@@ -6,15 +6,15 @@ Canonical source: https://asxbiotech.com.au/companies/pab/
 
 ASX · PAB / Life sciences
 
-A$0.021 Last price · retrieved 28 Dec 2026
+A$0.021 Last price · retrieved 1 Jan 2027
 
 Market cap
 
-A$13.51m
+A$14.93m
 
 Volume
 
-9,905
+0
 
 52-week range
 
@@ -159,7 +159,7 @@ Patrys targeted Q1 2027 for topline results from its bridging trial.
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261217/pdf/077ydk9btnnyx5.pdf)
 
-Directors · 28 Dec 2026
+Directors · 1 Jan 2027
 
 Mr Peter Christie Non Exec. Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/PAB/about)
 

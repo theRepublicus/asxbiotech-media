@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/cmp/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 28 December 2026
+Snapshot 1 January 2027
 
 ### Key takeaways
 
@@ -22,9 +22,7 @@ Jump to a section
 
 Somfit and NEXUS 360 (home sleep testing and SaaS) · Approved (FDA 510(k) cleared; Somfit D cleared Sep 2025). [Program source](https://announcements.asx.com.au/asxpdf/20261111/pdf/076glbfpnrk274.pdf)
 
-Company guidance · December 2026 quarter
-
-FDA 510(k) submission for a Somfit respiratory-effort channel and central apnoea. [11 November 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261111/pdf/076glbfpnrk274.pdf)
+Earlier context · [FDA 510(k) submission for a Somfit respiratory-effort channel and central apnoea](https://announcements.asx.com.au/asxpdf/20261111/pdf/076glbfpnrk274.pdf) (11 November 2026).
 
 ### From loss to profit
 
@@ -37,14 +35,12 @@ Cash stood at [A$6.15m](https://stockanalysis.com/quote/asx/CMP/financials/balan
 
 ### Clinical dates · CMP
 
-Calendar snapshot on 28 Dec 2026. Targets may change. Decisions use ASX announcement dates.
-
-December 2026 quarter · Target · [FDA 510(k) submission for a Somfit respiratory-effort channel and central apnoea](https://announcements.asx.com.au/asxpdf/20261111/pdf/076glbfpnrk274.pdf)
+Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 Cleared 4 Sep 2025 · [US FDA · Somfit D](https://announcements.asx.com.au/asxpdf/20250904/pdf/06nt6lpxhr5zbr.pdf#page=1)
 
 Cleared 5 Mar 2025 · [US FDA · Falcon HST](https://announcements.asx.com.au/asxpdf/20250305/pdf/06g8g80mxzrjz6.pdf#page=1)
-[Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=CMP) · [Decision history and price moves](https://asxbiotech.com.au/clinical-calendar/?issuer=CMP#decisions)
+[Decision history and price moves](https://asxbiotech.com.au/clinical-calendar/?issuer=CMP#decisions)
 
 ### Continue researching
 

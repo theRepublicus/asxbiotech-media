@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/td1/
 
 ASX · TD1 / Education software
 
-A$0.066 +0.00% Close · 24 Dec 2026
+A$0.066 +0.00% Close · 31 Dec 2026
 
 Market cap
 
@@ -14,7 +14,7 @@ A$8.90m
 
 Volume
 
-528
+84
 
 Day range
 

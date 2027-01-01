@@ -8,13 +8,13 @@ Canonical source: https://asxbiotech.com.au/sector/clinical-outlook/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 28 December 2026
+Snapshot 1 January 2027
 
 ### Key takeaways
 
-45 of 118 covered issuers have a dated clinical or regulatory milestone.
+40 of 116 covered issuers have a dated clinical or regulatory milestone.
 
-Together they account for 90 entries.
+Together they account for 78 entries.
 
 The five issuers with the most entries account for 28% of the calendar.
 
@@ -24,23 +24,7 @@ Jump to a section
 
 ### Where the calendar is busiest
 
-22 companies account for more than one entry each. A site opening, first dose and results announcement can be separate steps in the same study.
-
-#### Miro Sciences · 7
-
-[By end of CY2026](https://announcements.asx.com.au/asxpdf/20261105/pdf/0767yztzfksbry.pdf) · Australian Phase 2 trial initiated in refractory Crohn's disease
-
-[Q4 2026](https://announcements.asx.com.au/asxpdf/20261105/pdf/0767yztzfksbry.pdf) · Australian Phase 2 ethics approval
-
-[Q4 2026](https://announcements.asx.com.au/asxpdf/20261105/pdf/0767yztzfksbry.pdf) · TGA manufacturing licence for the StemSmart Phase 2 supply
-
-[Q2 2027](https://announcements.asx.com.au/asxpdf/20261105/pdf/0767yztzfksbry.pdf) · US IND submission to the FDA
-
-[2027](https://announcements.asx.com.au/asxpdf/20261105/pdf/0767yztzfksbry.pdf) · FDA Fast Track or RMAT designation sought
-
-[Q2 2028](https://announcements.asx.com.au/asxpdf/20261105/pdf/0767yztzfksbry.pdf) · Full Phase 2 enrolment
-
-[Q4 2028](https://announcements.asx.com.au/asxpdf/20261105/pdf/0767yztzfksbry.pdf) · Phase 2 clinical results
+19 companies account for more than one entry each. A site opening, first dose and results announcement can be separate steps in the same study.
 
 #### Island Pharmaceuticals · 5
 
@@ -76,6 +60,16 @@ Jump to a section
 
 [H2 CY27](https://announcements.asx.com.au/asxpdf/20261026/pdf/075rp9y45214g6.pdf) · Mobile Stroke Unit Stage 2 and Standard Road Ambulance studies commence
 
+#### Miro Sciences · 4
+
+[Q2 2027](https://announcements.asx.com.au/asxpdf/20261105/pdf/0767yztzfksbry.pdf) · US IND submission to the FDA
+
+[2027](https://announcements.asx.com.au/asxpdf/20261105/pdf/0767yztzfksbry.pdf) · FDA Fast Track or RMAT designation sought
+
+[Q2 2028](https://announcements.asx.com.au/asxpdf/20261105/pdf/0767yztzfksbry.pdf) · Full Phase 2 enrolment
+
+[Q4 2028](https://announcements.asx.com.au/asxpdf/20261105/pdf/0767yztzfksbry.pdf) · Phase 2 clinical results
+
 #### Racura Oncology · 4
 
 [Early January 2027](https://announcements.asx.com.au/asxpdf/20261218/pdf/077zxbpj2jy3tx.pdf) · HARNESS-1 · St Leonards initiation visit
@@ -88,7 +82,7 @@ Jump to a section
 
 ### What the count leaves out
 
-The other 73 issuers have no eligible entry. We exclude undated watch points and commercial targets. A stated window can change and does not establish a trial outcome.
+The other 76 issuers have no eligible entry. We exclude undated watch points and commercial targets. A stated window can change and does not establish a trial outcome.
 [See the full clinical calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
 ### Continue researching

@@ -6,15 +6,15 @@ Canonical source: https://asxbiotech.com.au/companies/imu/
 
 ASX · IMU / Life sciences
 
-A$0.026 Last price · retrieved 28 Dec 2026
+A$0.027 Last price · retrieved 1 Jan 2027
 
 Market cap
 
-A$14.62m
+A$14.05m
 
 Volume
 
-2,862,214
+550,142
 
 52-week range
 
@@ -176,7 +176,7 @@ Imugene planned to report additional cohort three data as enrolment continued an
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760wfx539bc2r.pdf)
 
-Directors · 28 Dec 2026
+Directors · 1 Jan 2027
 
 Mr Paul Hopper Executive Chair, Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/IMU/about)
 

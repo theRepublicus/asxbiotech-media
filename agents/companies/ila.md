@@ -6,19 +6,19 @@ Canonical source: https://asxbiotech.com.au/companies/ila/
 
 ASX · ILA / Infectious disease
 
-A$0.305 -1.61% Close · 24 Dec 2026
+A$0.390 +0.00% Close · 31 Dec 2026
 
 Market cap
 
-A$96.20m
+A$123.10m
 
 Volume
 
-52,497
+0
 
 Day range
 
-$0.300 – $0.310
+$0.390 – $0.390
 
 52-week range
 
@@ -41,11 +41,11 @@ Developing galidesivir, an antiviral for Marburg and Ebola outbreaks, targeting 
 
 Previous close
 
-A$0.310
+A$0.390
 
 Open
 
-A$0.310
+A$0.390
 
 Shares on issue
 
@@ -55,13 +55,17 @@ Shares on issue
 
 [All filings](https://www.asx.com.au/markets/company/ila)
 
+31 Dec 2026 [Trading Halt](https://announcements.asx.com.au/asxpdf/20261231/pdf/078cg93mm9bvtg.pdf)
+
+30 Dec 2026 [Response to ASX Price Query](https://announcements.asx.com.au/asxpdf/20261230/pdf/078bw1w4xsx7f8.pdf)
+
 2 Dec 2026 [Galidesivir Marburg dose optimisation study commences](https://announcements.asx.com.au/asxpdf/20261202/pdf/077cjv9qm9j7dk.pdf)
+
+Earlier announcements (9)
 
 17 Nov 2026 [Investor webinar presentation](https://announcements.asx.com.au/asxpdf/20261117/pdf/076pbftw1zccq1.pdf)
 
 4 Nov 2026 [NHP Surgeries Commence Ahead of Galidesivir Marburg Study](https://announcements.asx.com.au/asxpdf/20261104/pdf/0766ngds58ww9t.pdf)
-
-Earlier announcements (9)
 
 26 Oct 2026 [Quarterly Appendix 4C and Activities Report](https://announcements.asx.com.au/asxpdf/20261026/pdf/075rzjszykc9dk.pdf)
 
@@ -76,10 +80,6 @@ Earlier announcements (9)
 21 Aug 2026 [Island boosts Galidesivir supply as Ebola surges](https://announcements.asx.com.au/asxpdf/20260821/pdf/07312f6zzpqlkb.pdf)
 
 30 Jul 2026 [Quarterly Appendix 4C and Activities Report](https://announcements.asx.com.au/asxpdf/20260730/pdf/0726vqz7wtd3gs.pdf)
-
-13 Jul 2026 [Texas Biomed SOW accelerates pivotal FDA pathway](https://announcements.asx.com.au/asxpdf/20260713/pdf/071n50758mt5kj.pdf)
-
-8 Jul 2026 [Investor Presentation - Ebola Clinical Program](https://announcements.asx.com.au/asxpdf/20260708/pdf/071hmqlg97mgh0.pdf)
 
 ### Upcoming catalysts
 

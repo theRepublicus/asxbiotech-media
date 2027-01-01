@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/cmp/
 
 ASX · CMP / Sleep and neurology
 
-A$0.215 +0.00% Close · 24 Dec 2026
+A$0.215 +0.00% Close · 31 Dec 2026
 
 Market cap
 
@@ -25,9 +25,9 @@ $0.215 – $0.215
 $0.180 – $0.450
 
 [View price chart ↓](https://asxbiotech.com.au/companies/cmp/#chart)
-[Cash on hand ↘ 6.146m Annual](https://asxbiotech.com.au/companies/cmp/#funds) [Ownership dilution ↘ 3.78% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/cmp/#ownership) [Next milestone ↘ December 2026 quarter · Company guidance FDA 510(k) submission for a Somfit respiratory-effort channel and central apnoea](https://asxbiotech.com.au/companies/cmp/#catalysts)
+[Cash on hand ↘ 6.146m Annual](https://asxbiotech.com.au/companies/cmp/#funds) [Ownership dilution ↘ 3.78% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/cmp/#ownership)
 
-[Filings](https://asxbiotech.com.au/companies/cmp/#announcements) [Catalysts](https://asxbiotech.com.au/companies/cmp/#catalysts) [Financials](https://asxbiotech.com.au/companies/cmp/#financials) [Dilution](https://asxbiotech.com.au/companies/cmp/#ownership) [Company](https://asxbiotech.com.au/companies/cmp/#company) [Guidance history](https://asxbiotech.com.au/companies/cmp/#guidance)
+[Filings](https://asxbiotech.com.au/companies/cmp/#announcements) [Watch](https://asxbiotech.com.au/companies/cmp/#catalysts) [Financials](https://asxbiotech.com.au/companies/cmp/#financials) [Dilution](https://asxbiotech.com.au/companies/cmp/#ownership) [Company](https://asxbiotech.com.au/companies/cmp/#company) [Guidance history](https://asxbiotech.com.au/companies/cmp/#guidance)
 
 ### Share price
 
@@ -81,11 +81,11 @@ Earlier announcements (9)
 
 27 Aug 2025 [Business Update FY26](https://announcements.asx.com.au/asxpdf/20250827/pdf/06ndw9lx6n2dk3.pdf)
 
-### Upcoming catalysts
+### What to watch
 
 [Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
-December 2026 quarter · Company guidance [FDA 510(k) submission for a Somfit respiratory-effort channel and central apnoea](https://announcements.asx.com.au/asxpdf/20261111/pdf/076glbfpnrk274.pdf)
+No open milestone window in the reviewed disclosures.
 
 ### Cash position
 

@@ -959,21 +959,6 @@
       "url": "https://asxbiotech.com.au/companies/imu/"
     }
   },
-  "IVG": {
-    "analysis": {
-      "markdown": "https://asxbiotech.com.au/agents/company-research/ivg.md",
-      "title": "Invert Graphite (ASX:IVG) · Curtin research and commercialisation",
-      "url": "https://asxbiotech.com.au/company-research/ivg/"
-    },
-    "exchange": "ASX",
-    "filings": "https://asxbiotech.com.au/agents/filings/ivg.json",
-    "name": "INVERT GRAPHITE LIMITED",
-    "profile": {
-      "markdown": "https://asxbiotech.com.au/agents/companies/ivg.md",
-      "title": "Invert Graphite (ASX:IVG) · Share price and announcements",
-      "url": "https://asxbiotech.com.au/companies/ivg/"
-    }
-  },
   "IVX": {
     "analysis": {
       "markdown": "https://asxbiotech.com.au/agents/company-research/ivx.md",
@@ -1392,21 +1377,6 @@
       "markdown": "https://asxbiotech.com.au/agents/companies/piq.md",
       "title": "Proteomics International Laboratories (ASX:PIQ) · Share price and announcements",
       "url": "https://asxbiotech.com.au/companies/piq/"
-    }
-  },
-  "PKP": {
-    "analysis": {
-      "markdown": "https://asxbiotech.com.au/agents/company-research/pkp.md",
-      "title": "Peak Processing (ASX:PKP) · Beverage production and cash flow",
-      "url": "https://asxbiotech.com.au/company-research/pkp/"
-    },
-    "exchange": "ASX",
-    "filings": "https://asxbiotech.com.au/agents/filings/pkp.json",
-    "name": "PEAK PROCESSING LIMITED",
-    "profile": {
-      "markdown": "https://asxbiotech.com.au/agents/companies/pkp.md",
-      "title": "Peak Processing (ASX:PKP) · Share price and announcements",
-      "url": "https://asxbiotech.com.au/companies/pkp/"
     }
   },
   "PME": {

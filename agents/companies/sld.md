@@ -6,28 +6,28 @@ Canonical source: https://asxbiotech.com.au/companies/sld/
 
 ASX · SLD / Neuromodulation
 
-A$0.210 +5.00% Close · 24 Dec 2026
+A$0.225 +2.27% Close · 31 Dec 2026
 
 Market cap
 
-A$53.40m
+A$57.20m
 
 Volume
 
-917,724
+7,302
 
 Day range
 
-$0.180 – $0.210
+$0.215 – $0.225
 
 52-week range
 
 $0.165 – $1.46
 
 [View price chart ↓](https://asxbiotech.com.au/companies/sld/#chart)
-[Cash on hand ↘ 73.605m Quarterly](https://asxbiotech.com.au/companies/sld/#funds) [Cash runway ↘ 5.2 months At reported outflow from Quarterly](https://asxbiotech.com.au/companies/sld/#funds) [Ownership dilution ↘ 0.00% 31 Dec 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/sld/#ownership) [Next milestone ↘ By 31 December 2026 · Company milestone Last day to draw the third US$25m Perceptive loan tranche (subject to conditions)](https://asxbiotech.com.au/companies/sld/#catalysts)
+[Cash on hand ↘ 73.605m Quarterly](https://asxbiotech.com.au/companies/sld/#funds) [Cash runway ↘ 5.2 months At reported outflow from Quarterly](https://asxbiotech.com.au/companies/sld/#funds) [Ownership dilution ↘ 0.00% 31 Dec 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/sld/#ownership)
 
-[Filings](https://asxbiotech.com.au/companies/sld/#announcements) [Catalysts](https://asxbiotech.com.au/companies/sld/#catalysts) [Financials](https://asxbiotech.com.au/companies/sld/#financials) [Dilution](https://asxbiotech.com.au/companies/sld/#ownership) [Company](https://asxbiotech.com.au/companies/sld/#company) [Guidance history](https://asxbiotech.com.au/companies/sld/#guidance)
+[Filings](https://asxbiotech.com.au/companies/sld/#announcements) [Watch](https://asxbiotech.com.au/companies/sld/#catalysts) [Financials](https://asxbiotech.com.au/companies/sld/#financials) [Dilution](https://asxbiotech.com.au/companies/sld/#ownership) [Company](https://asxbiotech.com.au/companies/sld/#company) [Guidance history](https://asxbiotech.com.au/companies/sld/#guidance)
 
 ### Share price
 
@@ -41,11 +41,11 @@ Sells Evoke, a self-adjusting spinal cord stimulator implant for chronic back an
 
 Previous close
 
-A$0.200
+A$0.220
 
 Open
 
-A$0.210
+A$0.217
 
 Shares on issue
 
@@ -81,11 +81,11 @@ Earlier announcements (9)
 
 26 Feb 2026 [Half Yearly Report and Accounts](https://announcements.asx.com.au/asxpdf/20260226/pdf/06wsng5vylfnx0.pdf)
 
-### Upcoming catalysts
+### What to watch
 
 [Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
-By 31 December 2026 · Company milestone [Last day to draw the third US$25m Perceptive loan tranche (subject to conditions)](https://announcements.asx.com.au/asxpdf/20260701/pdf/07173zqqs01jc0.pdf)
+No open milestone window in the reviewed disclosures.
 
 ### Cash position
 

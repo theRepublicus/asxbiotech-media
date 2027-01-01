@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/occ/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 28 December 2026
+Snapshot 1 January 2027
 
 ### Key takeaways
 
@@ -22,9 +22,9 @@ Jump to a section
 
 Remplir nerve wrap · Marketed (US FDA 510(k) Apr 2025; Australia, NZ, Singapore, Canada, Hong Kong, Thailand). [Program source](https://announcements.asx.com.au/asxpdf/20261022/pdf/075mk3pph8dq5x.pdf)
 
-Company guidance · FY27; US regulatory study starts 1H CY27
+Company guidance · 1H CY27
 
-SmrtWrap tendon repair US pre-submission with FDA. [6 November 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261106/pdf/0769l3kbr8b75z.pdf)
+SmrtWrap US regulatory study starts. [6 November 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261106/pdf/0769l3kbr8b75z.pdf)
 
 ### The loss widened by A$5.34m despite higher revenue
 
@@ -37,9 +37,7 @@ Cash stood at A$5.23m on 30 September 2026. Operations used A$4.47m in the [quar
 
 ### Clinical dates · OCC
 
-Calendar snapshot on 28 Dec 2026. Targets may change. Decisions use ASX announcement dates.
-
-FY27; US regulatory study starts 1H CY27 · Target · [SmrtWrap tendon repair US pre-submission with FDA](https://announcements.asx.com.au/asxpdf/20261106/pdf/0769l3kbr8b75z.pdf)
+Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 1H CY27 · Target · [SmrtWrap US regulatory study starts](https://announcements.asx.com.au/asxpdf/20261106/pdf/0769l3kbr8b75z.pdf)
 

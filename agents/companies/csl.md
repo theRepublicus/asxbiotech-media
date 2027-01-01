@@ -6,19 +6,19 @@ Canonical source: https://asxbiotech.com.au/companies/csl/
 
 ASX · CSL / Plasma & vaccines
 
-A$199.85 +0.38% Close · 24 Dec 2026
+A$202.58 -0.46% Close · 31 Dec 2026
 
 Market cap
 
-A$95,710.60m
+A$97,018.00m
 
 Volume
 
-302,137
+759,632
 
 Day range
 
-$198.85 – $200.50
+$201.66 – $204.41
 
 52-week range
 
@@ -41,11 +41,11 @@ Global maker of medicines from donated blood plasma, plus flu vaccines (Seqirus)
 
 Previous close
 
-A$199.09
+A$203.51
 
 Open
 
-A$200.00
+A$202.80
 
 Shares on issue
 

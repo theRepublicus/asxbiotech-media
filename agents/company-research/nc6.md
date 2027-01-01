@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/nc6/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 28 December 2026
+Snapshot 1 January 2027
 
 ### Key takeaways
 
@@ -22,9 +22,11 @@ Jump to a section
 
 Nullarbor fibre: microbial cellulose pulp for lyocell · Pilot scale; Stage 1 equipment ordered and paid, Stage 2 not funded. [Program source](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760pvh8ckx0n7.pdf)
 
-Company milestone · By about Dec 2026
+Timing unconfirmed
 
-Final Stage 1 pilot equipment deliveries. [26 October 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261026/pdf/075rrhhch6bhpr.pdf)
+Stage 1 pilot equipment commissioned and first operating data. [30 October 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760pvh8ckx0n7.pdf)
+
+Earlier context · [Final Stage 1 pilot equipment deliveries](https://announcements.asx.com.au/asxpdf/20261026/pdf/075rrhhch6bhpr.pdf) (26 October 2026).
 
 ### The loss widened by A$960,000
 

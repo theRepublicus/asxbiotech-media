@@ -6,23 +6,23 @@ Canonical source: https://asxbiotech.com.au/companies/eiq/
 
 ASX · EIQ / Cardiology
 
-A$0.435 +2.35% Close · 24 Dec 2026
+A$0.440 +2.33% Close · 31 Dec 2026
 
 Market cap
 
-A$326.20m
+A$329.90m
 
 Volume
 
-3,533,141
+1,724,208
 
 Day range
 
-$0.430 – $0.455
+$0.420 – $0.440
 
 52-week range
 
-$0.240 – $1.88
+$0.250 – $1.88
 
 [View price chart ↓](https://asxbiotech.com.au/companies/eiq/#chart)
 [Cash on hand ↘ A$107.784m 30 Sep 2026](https://asxbiotech.com.au/companies/eiq/#funds) [Cash runway ↘ 55.0 months At reported outflow from 30 Sep 2026](https://asxbiotech.com.au/companies/eiq/#funds) [Ownership dilution ↘ 2.37% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/eiq/#ownership) [Next milestone ↘ 2027 · Company guidance US health outcomes study commences](https://asxbiotech.com.au/companies/eiq/#catalysts)
@@ -41,11 +41,11 @@ AI software that helps US hospital cardiologists detect severe aortic stenosis o
 
 Previous close
 
-A$0.425
+A$0.430
 
 Open
 
-A$0.435
+A$0.420
 
 Shares on issue
 

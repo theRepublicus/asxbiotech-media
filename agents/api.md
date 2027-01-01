@@ -2,11 +2,11 @@
 
 Canonical source: https://asxbiotech.com.au/api/
 
-Open access · JSON v1 · Snapshot 2026-12-28
+Open access · JSON v1 · Snapshot 2027-01-01
 
 ## ASX biotech data API
 
-Look up one company or compare 118 ASX issuers across eight datasets.
+Look up one company or compare 116 ASX issuers across eight datasets.
 Read-only HTTPS requests work without an account or API key.
 
 [Open RAC JSON →](https://asxbiotech.com.au/api/v1/companies/rac.json)

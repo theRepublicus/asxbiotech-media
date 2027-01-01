@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/msx/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 28 December 2026
+Snapshot 1 January 2027
 
 ### Key takeaways
 
@@ -22,9 +22,9 @@ Jump to a section
 
 StemSmart in refractory Crohn's disease · Phase 2 (planned). [Program source](https://announcements.asx.com.au/asxpdf/20261105/pdf/0767yztzfksbry.pdf)
 
-Company guidance · By end of CY2026
+Company guidance · Q2 2027
 
-Australian Phase 2 trial initiated in refractory Crohn's disease. [5 November 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261105/pdf/0767yztzfksbry.pdf)
+US IND submission to the FDA. [5 November 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261105/pdf/0767yztzfksbry.pdf)
 
 ### The loss widened by A$2.84m despite higher revenue
 
@@ -37,13 +37,13 @@ Cash stood at [A$2.63m](https://stockanalysis.com/quote/asx/MSX/financials/balan
 
 ### Clinical dates · MSX
 
-Calendar snapshot on 28 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
-By end of CY2026 · Target · [Australian Phase 2 trial initiated in refractory Crohn's disease](https://announcements.asx.com.au/asxpdf/20261105/pdf/0767yztzfksbry.pdf)
+Q2 2027 · Target · [US IND submission to the FDA](https://announcements.asx.com.au/asxpdf/20261105/pdf/0767yztzfksbry.pdf)
 
-Q4 2026 · Target · [Australian Phase 2 ethics approval](https://announcements.asx.com.au/asxpdf/20261105/pdf/0767yztzfksbry.pdf)
+2027 · Target · [FDA Fast Track or RMAT designation sought](https://announcements.asx.com.au/asxpdf/20261105/pdf/0767yztzfksbry.pdf)
 
-Q4 2026 · Target · [TGA manufacturing licence for the StemSmart Phase 2 supply](https://announcements.asx.com.au/asxpdf/20261105/pdf/0767yztzfksbry.pdf)
+Q2 2028 · Target · [Full Phase 2 enrolment](https://announcements.asx.com.au/asxpdf/20261105/pdf/0767yztzfksbry.pdf)
 [Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=MSX)
 
 ### Continue researching

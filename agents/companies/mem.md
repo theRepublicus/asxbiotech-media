@@ -6,15 +6,15 @@ Canonical source: https://asxbiotech.com.au/companies/mem/
 
 ASX · MEM / Life sciences
 
-A$0.044 Last price · retrieved 28 Dec 2026
+A$0.038 Last price · retrieved 1 Jan 2027
 
 Market cap
 
-A$13.62m
+A$11.45m
 
 Volume
 
-22,727
+8,920
 
 52-week range
 
@@ -177,7 +177,7 @@ Memphasys targeted US clearance in 2027, subject to FDA feedback.
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261209/pdf/077n25gpfmtn5g.pdf)
 
-Directors · 28 Dec 2026
+Directors · 1 Jan 2027
 
 Mr David Tasker Non Exec. Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/MEM/about)
 

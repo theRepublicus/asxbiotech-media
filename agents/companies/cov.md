@@ -6,11 +6,11 @@ Canonical source: https://asxbiotech.com.au/companies/cov/
 
 ASX · COV / Life sciences
 
-A$0.230 Last price · retrieved 28 Dec 2026
+A$0.260 Last price · retrieved 1 Jan 2027
 
 Market cap
 
-A$32.75m
+A$37.02m
 
 Volume
 
@@ -167,7 +167,7 @@ CLEO expected an FDA submission and commercial launch in 2027.
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261112/pdf/076j16k8172r1q.pdf)
 
-Directors · 28 Dec 2026
+Directors · 1 Jan 2027
 
 Mr Adrien Wing Chair, Non Exec. Director, Investor Relations [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/COV/about)
 

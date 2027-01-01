@@ -6,19 +6,19 @@ Canonical source: https://asxbiotech.com.au/companies/emv/
 
 ASX · EMV / Brain imaging
 
-A$1.42 -0.70% Close · 24 Dec 2026
+A$1.39 -3.81% Close · 31 Dec 2026
 
 Market cap
 
-A$132.00m
+A$129.20m
 
 Volume
 
-17,731
+3,311
 
 Day range
 
-$1.42 – $1.47
+$1.39 – $1.45
 
 52-week range
 
@@ -41,11 +41,11 @@ Developing portable radio-wave brain scanners for hospitals and ambulances to tr
 
 Previous close
 
-A$1.43
+A$1.45
 
 Open
 
-A$1.47
+A$1.45
 
 Shares on issue
 

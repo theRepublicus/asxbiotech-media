@@ -6,26 +6,26 @@ Canonical source: https://asxbiotech.com.au/companies/occ/
 
 ASX · OCC / Tissue repair
 
-A$0.700 +0.00% Close · 24 Dec 2026
+A$0.705 +2.17% Close · 31 Dec 2026
 
 Market cap
 
-A$191.00m
+A$192.40m
 
 Volume
 
-68,549
+34,078
 
 Day range
 
-$0.680 – $0.715
+$0.685 – $0.715
 
 52-week range
 
 $0.490 – $1.16
 
 [View price chart ↓](https://asxbiotech.com.au/companies/occ/#chart)
-[Cash on hand ↘ A$5.234m 30 Sep 2026](https://asxbiotech.com.au/companies/occ/#funds) [Cash runway ↘ 3.5 months At reported outflow from 30 Sep 2026](https://asxbiotech.com.au/companies/occ/#funds) [Ownership dilution ↘ 10.62% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/occ/#ownership) [Next milestone ↘ FY27; US regulatory study starts 1H CY27 · Company guidance SmrtWrap tendon repair US pre-submission with FDA](https://asxbiotech.com.au/companies/occ/#catalysts)
+[Cash on hand ↘ A$5.234m 30 Sep 2026](https://asxbiotech.com.au/companies/occ/#funds) [Cash runway ↘ 3.5 months At reported outflow from 30 Sep 2026](https://asxbiotech.com.au/companies/occ/#funds) [Ownership dilution ↘ 10.62% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/occ/#ownership) [Next milestone ↘ 1H CY27 · Company guidance SmrtWrap US regulatory study starts](https://asxbiotech.com.au/companies/occ/#catalysts)
 
 [Filings](https://asxbiotech.com.au/companies/occ/#announcements) [Catalysts](https://asxbiotech.com.au/companies/occ/#catalysts) [Financials](https://asxbiotech.com.au/companies/occ/#financials) [Dilution](https://asxbiotech.com.au/companies/occ/#ownership) [Company](https://asxbiotech.com.au/companies/occ/#company) [Guidance history](https://asxbiotech.com.au/companies/occ/#guidance)
 
@@ -41,11 +41,11 @@ Makes and sells Remplir collagen nerve wraps to surgeons, mainly in Australia an
 
 Previous close
 
-A$0.700
+A$0.690
 
 Open
 
-A$0.685
+A$0.690
 
 Shares on issue
 
@@ -84,8 +84,6 @@ Earlier announcements (9)
 ### Upcoming catalysts
 
 [Calendar →](https://asxbiotech.com.au/clinical-calendar/)
-
-FY27; US regulatory study starts 1H CY27 · Company guidance [SmrtWrap tendon repair US pre-submission with FDA](https://announcements.asx.com.au/asxpdf/20261106/pdf/0769l3kbr8b75z.pdf)
 
 1H CY27 · Company guidance [SmrtWrap US regulatory study starts](https://announcements.asx.com.au/asxpdf/20261106/pdf/0769l3kbr8b75z.pdf)
 

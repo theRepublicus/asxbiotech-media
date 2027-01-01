@@ -6,7 +6,7 @@ ASXBiotech research · 23 December 2026 · Sector benchmark
 
 ## Biotech health leaderboard
 
-118 companies ranked by overall score out of 5. Expand a row to see the calculation and sources.
+116 companies ranked by overall score out of 5. Expand a row to see the calculation and sources. InVert Graphite and Peak Processing were removed on 28 December 2026 because they are not biotech or medtech companies.
 
 How scores and grades work
 
@@ -58,7 +58,7 @@ For the follow-up, 13 new clinical grades matched after aligning the exact indic
 
 The historical funding screen uses June and September operating cash flows, adjusted for verified receipts. A negative stressed buffer means a shortfall under that scenario. Eligibility for mixed businesses applies only to the named therapeutic programme. Earlier grades remain dated to their original assessment.
 
-118 of 118 companies shown
+116 of 116 companies shown
 
 Company
 
@@ -2274,35 +2274,6 @@ Resilience — Outside model
 
 Life sciences Outside the pre-commercial therapeutic comparison.
 
-[PKP](https://asxbiotech.com.au/companies/pkp/) PEAK PROCESSING LIMITED
-
-Milestone 5/5 Commercial
-
-Profit history 1/5 0 of 2 years
-
-Breadth 1/5 One identified
-
-Overall 2.6/5 C
-
-Score breakdown & sources
-
-Grade C · 5 × 40% + 1 × 40% + 1 × 20% = 2.6/5
-
-Annual results · [FY25 A$-8.35m](https://asx.api.markitdigital.com/asx-research/1.0/companies/PKP/key-statistics) · [FY26 A$-7.79m](https://asx.api.markitdigital.com/asx-research/1.0/companies/PKP/key-statistics)
-
-[Beverage production](https://announcements.asx.com.au/asxpdf/20261030/pdf/0762hlj6hgst6l.pdf) · Commercial manufacturing
-
-September cash cover · No matched pair
-Specialist review · Outside model
-
-Evidence — Outside model
-
-Funding — Outside model
-
-Resilience — Outside model
-
-Life sciences Outside the pre-commercial therapeutic comparison.
-
 [SLD](https://asxbiotech.com.au/companies/sld/) Saluda Medical
 
 Milestone 5/5 Commercial
@@ -3602,35 +3573,6 @@ Resilience U Unrated
 Amsulostat · myelofibrosis · Phase IIa The open-label combination study reported symptom improvement among evaluable patients. Attrition and the lack of a control limit interpretation. SNT-9465 discontinuation concerns a different candidate.
 Resilience check pending. Confirm prospective programme allocation after stopping SNT-9465.
 [Filing 1](https://announcements.asx.com.au/asxpdf/20261216/pdf/077x3k8s3tsv4v.pdf) · [Filing 2](https://announcements.asx.com.au/asxpdf/20250930/pdf/06pvq6zn3cwrhb.pdf)
-
-[IVG](https://asxbiotech.com.au/companies/ivg/) INVERT GRAPHITE LIMITED
-
-Milestone 1/5 Early / unclear
-
-Profit history 1/5 0 of 2 years
-
-Breadth 1/5 One identified
-
-Overall 1.0/5 E
-
-Score breakdown & sources
-
-Grade E · 1 × 40% + 1 × 40% + 1 × 20% = 1.0/5
-
-Annual results · [FY24 A$-1.23m](https://asx.api.markitdigital.com/asx-research/1.0/companies/IVG/key-statistics) · [FY25 A$-1.59m](https://asx.api.markitdigital.com/asx-research/1.0/companies/IVG/key-statistics)
-
-[RapidGraphite research with Curtin University](https://announcements.asx.com.au/asxpdf/20261021/pdf/075l51gv5fhgnw.pdf) · Non-clinical materials research
-
-September cash cover · No matched pair
-Specialist review · Outside model
-
-Evidence — Outside model
-
-Funding — Outside model
-
-Resilience — Outside model
-
-Life sciences Outside the pre-commercial therapeutic comparison.
 
 [IXC](https://asxbiotech.com.au/companies/ixc/) INVEX THERAPEUTICS LTD
 

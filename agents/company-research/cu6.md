@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/cu6/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 28 December 2026
+Snapshot 1 January 2027
 
 ### Key takeaways
 
@@ -22,9 +22,11 @@ Jump to a section
 
 64Cu-SAR-bisPSMA (AMPLIFY trial) · Phase 3. [Program source](https://announcements.asx.com.au/asxpdf/20261119/pdf/076s8cdbb8db0l.pdf)
 
-Scheduled · Coming weeks from 25 Nov 2026
+Company guidance · First half of CY2027
 
-Last CLARIFY participants complete follow-up. [25 November 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261125/pdf/0771408z01jdpf.pdf)
+CLARIFY Phase 3 topline results (staging before surgery, against pathology). [27 October 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261027/pdf/075tm0qd756xz4.pdf)
+
+Earlier context · [Last CLARIFY participants complete follow-up](https://announcements.asx.com.au/asxpdf/20261125/pdf/0771408z01jdpf.pdf) (25 November 2026).
 
 ### The loss widened by A$42.94m despite higher revenue
 
@@ -37,9 +39,7 @@ Cash stood at A$152.90m on 30 September 2026. Operations used A$23.15m in the [q
 
 ### Clinical dates · CU6
 
-Calendar snapshot on 28 Dec 2026. Targets may change. Decisions use ASX announcement dates.
-
-Coming weeks from 25 Nov 2026 · Target · [Last CLARIFY participants complete follow-up](https://announcements.asx.com.au/asxpdf/20261125/pdf/0771408z01jdpf.pdf)
+Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 First half of CY2027 · Target · [CLARIFY Phase 3 topline results (staging before surgery, against pathology)](https://announcements.asx.com.au/asxpdf/20261027/pdf/075tm0qd756xz4.pdf)
 

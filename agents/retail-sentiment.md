@@ -6,9 +6,9 @@ Community activity · 171 companies
 
 ## Retail Sentiment Tracker
 
-Hourly collection · Helix checked 28 Dec 2026, 09:25 AEDT · Latest HotCopper tag 2026-12-22
+Hourly collection · Helix checked 01 Jan 2027, 16:36 AEDT · Latest HotCopper tag 2026-12-22
 
-67 sampled HotCopper tags across 44 companies in 30 days.
+61 sampled HotCopper tags across 40 companies in 30 days.
 
 How to read the signals
 
@@ -24,7 +24,7 @@ ASXBiotech research · Historical sample · 19 Nov – 18 Dec 2026
 
 ### Original research sample
 
-How did investors label their own HotCopper posts? We found 81 tagged posts across 52 of 118 companies. Each tag describes one post. It cannot establish a consensus.
+How did investors label their own HotCopper posts? We found 81 tagged posts across 52 of 116 companies. Each tag describes one post. It cannot establish a consensus.
 
 53 Buy tags
 
@@ -1896,16 +1896,6 @@ Close change +0.0%
 
 Health E2 · U · R0
 
-[IVG](https://asxbiotech.com.au/companies/ivg/) · INVERT GRAPHITE LIMITED
-
-No sample
-
-Weekly posts —
-
-Close change —
-
-Health Outside model
-
 [IVX](https://asxbiotech.com.au/companies/ivx/) · INVION LIMITED
 
 No sample
@@ -2063,16 +2053,6 @@ No sample
 Weekly posts —
 
 Close change -8.1%
-
-Health Outside model
-
-[PKP](https://asxbiotech.com.au/companies/pkp/) · PEAK PROCESSING LIMITED
-
-No sample
-
-Weekly posts —
-
-Close change -12.0%
 
 Health Outside model
 

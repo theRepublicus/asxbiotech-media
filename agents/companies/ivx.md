@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/ivx/
 
 ASX · IVX / Life sciences
 
-A$0.034 Last price · retrieved 28 Dec 2026
+A$0.034 Last price · retrieved 1 Jan 2027
 
 Market cap
 
@@ -14,11 +14,11 @@ A$3.85m
 
 Volume
 
-29,000
+4,901
 
 52-week range
 
-$0.032 – $0.099
+$0.032 – $0.097
 
 [View price chart ↓](https://asxbiotech.com.au/companies/ivx/#chart)
 [Cash on hand ↘ 0.512m Quarterly](https://asxbiotech.com.au/companies/ivx/#funds) [Ownership dilution ↘ 22.28% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/ivx/#ownership) [Next milestone ↘ Timing unconfirmed Further wet AMD preclinical results](https://asxbiotech.com.au/companies/ivx/#catalysts)
@@ -168,7 +168,7 @@ Invion said Sangmyung would continue evaluating the program after the initial pr
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261130/pdf/0777krt7yz2bbr.pdf)
 
-Directors · 28 Dec 2026
+Directors · 1 Jan 2027
 
 Mr Thian Chew Chair, CEO [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/IVX/about)
 

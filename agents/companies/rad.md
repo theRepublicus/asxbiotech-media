@@ -6,19 +6,19 @@ Canonical source: https://asxbiotech.com.au/companies/rad/
 
 ASX · RAD / Life sciences
 
-A$0.0030 Last price · retrieved 28 Dec 2026
+A$0.0020 Last price · retrieved 1 Jan 2027
 
 Market cap
 
-A$10.47m
+A$13.08m
 
 Volume
 
-204,975
+270,000
 
 52-week range
 
-$0.0020 – $0.027
+$0.0020 – $0.026
 
 [View price chart ↓](https://asxbiotech.com.au/companies/rad/#chart)
 [Cash on hand ↘ 7.462m Quarterly](https://asxbiotech.com.au/companies/rad/#funds) [Cash runway ↘ 2.1 months At reported outflow from Quarterly](https://asxbiotech.com.au/companies/rad/#funds) [Ownership dilution ↘ 33.27% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/rad/#ownership) [Next milestone ↘ H1 2027 · Company target RAD101 Phase 3 dosing target](https://asxbiotech.com.au/companies/rad/#catalysts)
@@ -176,7 +176,7 @@ Radiopharm targeted the first half of 2027 to begin dosing.
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261104/pdf/0766j0y9gh6xgh.pdf)
 
-Directors · 28 Dec 2026
+Directors · 1 Jan 2027
 
 Mr Paul Hopper Executive Chair, Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/RAD/about)
 

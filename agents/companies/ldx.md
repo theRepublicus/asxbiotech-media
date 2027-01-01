@@ -6,26 +6,26 @@ Canonical source: https://asxbiotech.com.au/companies/ldx/
 
 ASX · LDX / Diagnostics
 
-A$0.066 +1.54% Close · 24 Dec 2026
+A$0.069 +1.47% Close · 31 Dec 2026
 
 Market cap
 
-A$65.20m
+A$68.20m
 
 Volume
 
-3,807
+117,025
 
 Day range
 
-$0.066 – $0.066
+$0.066 – $0.069
 
 52-week range
 
 $0.055 – $0.330
 
 [View price chart ↓](https://asxbiotech.com.au/companies/ldx/#chart)
-[Cash on hand ↘ 11.791m Quarterly](https://asxbiotech.com.au/companies/ldx/#funds) [Cash runway ↘ 7.5 months At reported outflow from Quarterly](https://asxbiotech.com.au/companies/ldx/#funds) [Ownership dilution ↘ 20.74% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/ldx/#ownership) [Next milestone ↘ By end of calendar 2026 · Company guidance Lumos and BARDA discuss the paediatric study parameters with the FDA](https://asxbiotech.com.au/companies/ldx/#catalysts)
+[Cash on hand ↘ 11.791m Quarterly](https://asxbiotech.com.au/companies/ldx/#funds) [Cash runway ↘ 7.5 months At reported outflow from Quarterly](https://asxbiotech.com.au/companies/ldx/#funds) [Ownership dilution ↘ 20.74% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/ldx/#ownership) [Next milestone ↘ By end March 2027 · Company guidance Shipment of the US$4.2m PHASE order completes the Year 1 minimum and uses up the US$5.0m…](https://asxbiotech.com.au/companies/ldx/#catalysts)
 
 [Filings](https://asxbiotech.com.au/companies/ldx/#announcements) [Catalysts](https://asxbiotech.com.au/companies/ldx/#catalysts) [Financials](https://asxbiotech.com.au/companies/ldx/#financials) [Dilution](https://asxbiotech.com.au/companies/ldx/#ownership) [Company](https://asxbiotech.com.au/companies/ldx/#company) [Guidance history](https://asxbiotech.com.au/companies/ldx/#guidance)
 
@@ -41,7 +41,7 @@ Makes FebriDx, a 10-minute fingerstick test that guides antibiotic decisions, so
 
 Previous close
 
-A$0.065
+A$0.068
 
 Open
 
@@ -84,8 +84,6 @@ Earlier announcements (9)
 ### Upcoming catalysts
 
 [Calendar →](https://asxbiotech.com.au/clinical-calendar/)
-
-By end of calendar 2026 · Company guidance [Lumos and BARDA discuss the paediatric study parameters with the FDA](https://announcements.asx.com.au/asxpdf/20261027/pdf/075ttj4zx1r83r.pdf)
 
 By end March 2027 · Company guidance [Shipment of the US$4.2m PHASE order completes the Year 1 minimum and uses up the US$5.0m…](https://announcements.asx.com.au/asxpdf/20261215/pdf/077vf88r5fch5f.pdf)
 

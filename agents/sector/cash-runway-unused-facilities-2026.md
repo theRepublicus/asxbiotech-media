@@ -141,7 +141,7 @@ ASX | Currency | Cash | Outflow | Unused | Months | PDF
 
 [PIQ](https://asxbiotech.com.au/companies/piq/) | AUD | 1,831 | 1,605 | 0 | 3.42 → 3.42 | [p. 8](https://announcements.asx.com.au/asxpdf/20261030/pdf/07625c3cw5tlz3.pdf#page=8)
 
-[PKP](https://asxbiotech.com.au/companies/pkp/) | AUD | 813 | 317 | 0 | 7.69 → 7.69 | [p. 11](https://announcements.asx.com.au/asxpdf/20261030/pdf/0762hlj6hgst6l.pdf#page=11)
+PKP | AUD | 813 | 317 | 0 | 7.69 → 7.69 | [p. 11](https://announcements.asx.com.au/asxpdf/20261030/pdf/0762hlj6hgst6l.pdf#page=11)
 
 [PTX](https://asxbiotech.com.au/companies/ptx/) | AUD | 5,786 | 3,215 | 0 | 5.40 → 5.40 | [p. 7](https://announcements.asx.com.au/asxpdf/20261013/pdf/0757wycx471znb.pdf#page=7)
 

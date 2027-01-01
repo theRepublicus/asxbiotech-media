@@ -6,23 +6,23 @@ Canonical source: https://asxbiotech.com.au/companies/cgs/
 
 ASX · CGS / Clinical trial services
 
-A$3.90 +1.04% Close · 24 Dec 2026
+A$3.94 -0.51% Close · 31 Dec 2026
 
 Market cap
 
-A$673.20m
+A$680.10m
 
 Volume
 
-264,857
+62,836
 
 Day range
 
-$3.84 – $3.99
+$3.86 – $4.02
 
 52-week range
 
-$2.01 – $4.01
+$2.01 – $4.02
 
 [View price chart ↓](https://asxbiotech.com.au/companies/cgs/#chart)
 [Cash on hand ↘ 34.781m Annual](https://asxbiotech.com.au/companies/cgs/#funds) [Ownership dilution ↘ 0.58% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/cgs/#ownership) [Next milestone ↘ Year end 30 Jun 2027 · Company milestone FY27 year end: US$56.8m of FY27 revenue contracted and EBITDA margin held near FY26](https://asxbiotech.com.au/companies/cgs/#catalysts)
@@ -41,11 +41,11 @@ Sells digital cognitive tests and trial-quality services to drug developers test
 
 Previous close
 
-A$3.86
+A$3.96
 
 Open
 
-A$3.99
+A$3.96
 
 Shares on issue
 

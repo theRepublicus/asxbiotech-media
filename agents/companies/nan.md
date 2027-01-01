@@ -6,19 +6,19 @@ Canonical source: https://asxbiotech.com.au/companies/nan/
 
 ASX · NAN / Infection prevention
 
-A$3.12 -1.27% Close · 24 Dec 2026
+A$3.11 -1.58% Close · 31 Dec 2026
 
 Market cap
 
-A$934.30m
+A$931.30m
 
 Volume
 
-73,719
+164,032
 
 Day range
 
-$3.12 – $3.17
+$3.11 – $3.17
 
 52-week range
 
@@ -45,7 +45,7 @@ A$3.16
 
 Open
 
-A$3.15
+A$3.16
 
 Shares on issue
 

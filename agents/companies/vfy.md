@@ -6,28 +6,28 @@ Canonical source: https://asxbiotech.com.au/companies/vfy/
 
 ASX · VFY / Cryopreservation
 
-A$2.90 +0.00% Close · 24 Dec 2026
+A$2.93 +1.03% Close · 31 Dec 2026
 
 Market cap
 
-A$221.10m
+A$223.40m
 
 Volume
 
-6,494
+58,236
 
 Day range
 
-$2.87 – $2.90
+$2.90 – $3.00
 
 52-week range
 
 $1.28 – $4.66
 
 [View price chart ↓](https://asxbiotech.com.au/companies/vfy/#chart)
-[Cash on hand ↘ 23.174m Quarterly](https://asxbiotech.com.au/companies/vfy/#funds) [Cash runway ↘ 14.3 months At reported outflow from Quarterly](https://asxbiotech.com.au/companies/vfy/#funds) [Ownership dilution ↘ 15.31% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/vfy/#ownership) [Next milestone ↘ By end of 1H FY27 · Company guidance FDA Class II medical device listing for the Guardion](https://asxbiotech.com.au/companies/vfy/#catalysts)
+[Cash on hand ↘ 23.174m Quarterly](https://asxbiotech.com.au/companies/vfy/#funds) [Cash runway ↘ 14.3 months At reported outflow from Quarterly](https://asxbiotech.com.au/companies/vfy/#funds) [Ownership dilution ↘ 15.31% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/vfy/#ownership)
 
-[Filings](https://asxbiotech.com.au/companies/vfy/#announcements) [Catalysts](https://asxbiotech.com.au/companies/vfy/#catalysts) [Financials](https://asxbiotech.com.au/companies/vfy/#financials) [Dilution](https://asxbiotech.com.au/companies/vfy/#ownership) [Company](https://asxbiotech.com.au/companies/vfy/#company) [Guidance history](https://asxbiotech.com.au/companies/vfy/#guidance)
+[Filings](https://asxbiotech.com.au/companies/vfy/#announcements) [Watch](https://asxbiotech.com.au/companies/vfy/#catalysts) [Financials](https://asxbiotech.com.au/companies/vfy/#financials) [Dilution](https://asxbiotech.com.au/companies/vfy/#ownership) [Company](https://asxbiotech.com.au/companies/vfy/#company) [Guidance history](https://asxbiotech.com.au/companies/vfy/#guidance)
 
 ### Share price
 
@@ -45,7 +45,7 @@ A$2.90
 
 Open
 
-A$2.90
+A$2.93
 
 Shares on issue
 
@@ -81,11 +81,11 @@ Earlier announcements (9)
 
 12 Jun 2026 [Vitrafy Placement Completion and SPP Announcement](https://announcements.asx.com.au/asxpdf/20260612/pdf/070khv1963ydm6.pdf)
 
-### Upcoming catalysts
+### What to watch
 
 [Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
-By end of 1H FY27 · Company guidance [FDA Class II medical device listing for the Guardion](https://announcements.asx.com.au/asxpdf/20261117/pdf/076pj4vsgzgx7p.pdf)
+No open milestone window in the reviewed disclosures.
 
 ### Cash position
 

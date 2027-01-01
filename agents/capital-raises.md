@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/capital-raises/
 
 Search IPOs, placements and other financings by ticker or currency. Amounts and prices use the currencies in each filing. Commitments may change before settlement. [Compare share counts →](https://asxbiotech.com.au/share-inflation/) · [Annual issuance proceeds ↓](https://asxbiotech.com.au/capital-raises/#annual-issuance)
 
-296 disclosures from 101 companies. We screened 118 companies for the five years from 19 Dec 2021 to 18 Dec 2026. Selected filings only. A missing entry does not rule out an event.
+294 disclosures from 99 companies. We screened 118 companies for the five years from 19 Dec 2021 to 18 Dec 2026. Selected filings only. A missing entry does not rule out an event.
 
 [CAN](https://asxbiotech.com.au/companies/can/) CANN GROUP LIMITED
 21 Dec 2026 [ASX PDF · p. 1-3](https://announcements.asx.com.au/asxpdf/20261221/pdf/0782h573vx3n5c.pdf)
@@ -921,17 +921,6 @@ A$0.68 per share
 
 Placement component only. Excludes the entitlement offer.
 
-[PKP](https://asxbiotech.com.au/companies/pkp/) PEAK PROCESSING LIMITED
-2 Feb 2026 [ASX PDF · p. 1](https://announcements.asx.com.au/asxpdf/20260202/pdf/06vvrxn5n5yj5f.pdf)
-
-Placement commitments · AUD gross
-
-#### A$2,720,000
-
-A$0.017 per share
-
-Includes A$170,000 from directors and management. Director participation required approval.
-
 [IVX](https://asxbiotech.com.au/companies/ivx/) INVION LIMITED
 30 Jan 2026 [ASX PDF · p. 1](https://announcements.asx.com.au/asxpdf/20260130/pdf/06vt1k1ln1dcdz.pdf)
 
@@ -1613,17 +1602,6 @@ Conditional placement · NZD gross
 Price not captured
 
 Placement increased by NZ$1m, subject to shareholder approval. Excludes the purchase plan.
-
-[IVG](https://asxbiotech.com.au/companies/ivg/) INVERT GRAPHITE LIMITED
-29 May 2025 [ASX PDF · p. 1](https://announcements.asx.com.au/asxpdf/20250529/pdf/06k794q16src68.pdf)
-
-Public offer · AUD gross
-
-#### A$3,500,000
-
-A$0.03 per share
-
-Maximum subscription under the InVert Graphite prospectus.
 
 [OSL](https://asxbiotech.com.au/companies/osl/) ONCOSIL MEDICAL LTD
 26 May 2025 [ASX PDF · p. 1](https://announcements.asx.com.au/asxpdf/20250526/pdf/06k3706bywfw8b.pdf)

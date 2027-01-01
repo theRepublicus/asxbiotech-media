@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/avh/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 28 December 2026
+Snapshot 1 January 2027
 
 ### Key takeaways
 
@@ -22,9 +22,7 @@ Jump to a section
 
 RECELL system (RECELL and RECELL GO) · Marketed. [Program source](https://announcements.asx.com.au/asxpdf/20261106/pdf/0769b2p1xrdk35.pdf)
 
-Company milestone · Q4 2026
-
-Cash-flow breakeven in Q4 2026. [6 November 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261106/pdf/0769b2p1xrdk35.pdf)
+Earlier context · [Cash-flow breakeven in Q4 2026](https://announcements.asx.com.au/asxpdf/20261106/pdf/0769b2p1xrdk35.pdf) (6 November 2026).
 
 ### The loss narrowed by US$13.26m
 
@@ -37,7 +35,7 @@ Cash stood at [US$10.24m](https://stockanalysis.com/stocks/rcel/financials/balan
 
 ### Clinical dates · AVH
 
-Calendar snapshot on 28 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 Cleared 30 Apr 2026 · [TGA · RECELL GO](https://announcements.asx.com.au/asxpdf/20260430/pdf/06z0wr80qdhw7k.pdf#page=1)
 

@@ -6,26 +6,26 @@ Canonical source: https://asxbiotech.com.au/companies/msx/
 
 ASX · MSX / Cell therapy
 
-A$0.041 +0.00% Close · 24 Dec 2026
+A$0.042 +0.00% Close · 31 Dec 2026
 
 Market cap
 
-A$20.00m
+A$20.50m
 
 Volume
 
-0
+439,961
 
 Day range
 
-$0.041 – $0.041
+$0.042 – $0.042
 
 52-week range
 
 $0.040 – $0.180
 
 [View price chart ↓](https://asxbiotech.com.au/companies/msx/#chart)
-[Cash on hand ↘ 2.630m Annual](https://asxbiotech.com.au/companies/msx/#funds) [Cash runway ↘ 11.4 months At reported outflow from Annual](https://asxbiotech.com.au/companies/msx/#funds) [Ownership dilution ↘ 14.66% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/msx/#ownership) [Next milestone ↘ By end of CY2026 · Company guidance Australian Phase 2 trial initiated in refractory Crohn's disease](https://asxbiotech.com.au/companies/msx/#catalysts)
+[Cash on hand ↘ 2.630m Annual](https://asxbiotech.com.au/companies/msx/#funds) [Cash runway ↘ 11.4 months At reported outflow from Annual](https://asxbiotech.com.au/companies/msx/#funds) [Ownership dilution ↘ 14.66% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/msx/#ownership) [Next milestone ↘ Q2 2027 · Company guidance US IND submission to the FDA](https://asxbiotech.com.au/companies/msx/#catalysts)
 
 [Filings](https://asxbiotech.com.au/companies/msx/#announcements) [Catalysts](https://asxbiotech.com.au/companies/msx/#catalysts) [Financials](https://asxbiotech.com.au/companies/msx/#financials) [Dilution](https://asxbiotech.com.au/companies/msx/#ownership) [Company](https://asxbiotech.com.au/companies/msx/#company) [Guidance history](https://asxbiotech.com.au/companies/msx/#guidance)
 
@@ -41,11 +41,11 @@ Developing StemSmart, a donor stem cell infusion for Crohn's disease patients wh
 
 Previous close
 
-A$0.041
+A$0.042
 
 Open
 
-A$0.041
+A$0.042
 
 Shares on issue
 
@@ -63,19 +63,13 @@ Shares on issue
 
 [Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
-By end of CY2026 · Company guidance [Australian Phase 2 trial initiated in refractory Crohn's disease](https://announcements.asx.com.au/asxpdf/20261105/pdf/0767yztzfksbry.pdf)
-
-Q4 2026 · Company guidance [Australian Phase 2 ethics approval](https://announcements.asx.com.au/asxpdf/20261105/pdf/0767yztzfksbry.pdf)
-
-Q4 2026 · Company guidance [TGA manufacturing licence for the StemSmart Phase 2 supply](https://announcements.asx.com.au/asxpdf/20261105/pdf/0767yztzfksbry.pdf)
-
-More milestones (4)
-
 Q2 2027 · Company guidance [US IND submission to the FDA](https://announcements.asx.com.au/asxpdf/20261105/pdf/0767yztzfksbry.pdf)
 
 2027 · Company guidance [FDA Fast Track or RMAT designation sought](https://announcements.asx.com.au/asxpdf/20261105/pdf/0767yztzfksbry.pdf)
 
 Q2 2028 · Company guidance [Full Phase 2 enrolment](https://announcements.asx.com.au/asxpdf/20261105/pdf/0767yztzfksbry.pdf)
+
+More milestones (1)
 
 Q4 2028 · Company guidance [Phase 2 clinical results](https://announcements.asx.com.au/asxpdf/20261105/pdf/0767yztzfksbry.pdf)
 

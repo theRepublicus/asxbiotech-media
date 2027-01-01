@@ -6,19 +6,19 @@ Canonical source: https://asxbiotech.com.au/companies/bls/
 
 ASX · BLS / Medicinal cannabis
 
-A$0.835 -0.60% Close · 24 Dec 2026
+A$0.830 +1.84% Close · 31 Dec 2026
 
 Market cap
 
-A$197.40m
+A$196.30m
 
 Volume
 
-5,515
+17,548
 
 Day range
 
-$0.825 – $0.855
+$0.825 – $0.850
 
 52-week range
 
@@ -41,11 +41,11 @@ Makes medicinal cannabis, MDMA and psilocybin medicines under GMP licences for p
 
 Previous close
 
-A$0.840
+A$0.815
 
 Open
 
-A$0.855
+A$0.850
 
 Shares on issue
 

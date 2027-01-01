@@ -6,19 +6,19 @@ Canonical source: https://asxbiotech.com.au/companies/4dx/
 
 ASX · 4DX / Lung imaging
 
-A$2.14 -0.93% Close · 24 Dec 2026
+A$2.08 -0.95% Close · 31 Dec 2026
 
 Market cap
 
-A$1,302.00m
+A$1,265.50m
 
 Volume
 
-1,075,746
+2,495,766
 
 Day range
 
-$2.12 – $2.19
+$2.07 – $2.12
 
 52-week range
 
@@ -41,11 +41,11 @@ Software turning routine CT scans into lung function maps, sold to US hospitals 
 
 Previous close
 
-A$2.16
+A$2.10
 
 Open
 
-A$2.19
+A$2.10
 
 Shares on issue
 

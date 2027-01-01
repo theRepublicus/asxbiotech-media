@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/afp/
 
 ASX · AFP / Specialty pharma
 
-A$4.92 +0.00% Close · 24 Dec 2026
+A$4.92 +0.00% Close · 31 Dec 2026
 
 Market cap
 
@@ -14,7 +14,7 @@ A$516.00m
 
 Volume
 
-0
+169
 
 Day range
 

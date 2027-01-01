@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/fph/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 28 December 2026
+Snapshot 1 January 2027
 
 ### Key takeaways
 
@@ -22,9 +22,7 @@ Jump to a section
 
 Hospital: nasal high flow (Optiflow, Airvo 3, F&P 950), humidification and surgical products · Commercial. [Program source](https://announcements.asx.com.au/asxpdf/20260526/pdf/06zymdlgjkwk32.pdf)
 
-Company milestone · December 2026
-
-Final NZ$15.0m settlement for the Karaka land for the second New Zealand campus. [26 November 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261126/pdf/0772krlmvdc5q7.pdf)
+Earlier context · [Final NZ$15.0m settlement for the Karaka land for the second New Zealand campus](https://announcements.asx.com.au/asxpdf/20261126/pdf/0772krlmvdc5q7.pdf) (26 November 2026).
 
 ### Net earnings rose by NZ$91.30m
 

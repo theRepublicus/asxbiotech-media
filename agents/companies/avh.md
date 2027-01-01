@@ -6,28 +6,28 @@ Canonical source: https://asxbiotech.com.au/companies/avh/
 
 ASX · AVH / Wound care
 
-A$5.89 +1.03% Close · 24 Dec 2026
+A$6.03 -1.31% Close · 31 Dec 2026
 
 Market cap
 
-A$945.00m
+A$967.50m
 
 Volume
 
-109,166
+174,350
 
 Day range
 
-$5.85 – $5.91
+$6.00 – $6.09
 
 52-week range
 
-$1.00 – $5.91
+$1.00 – $6.15
 
 [View price chart ↓](https://asxbiotech.com.au/companies/avh/#chart)
-[Cash on hand ↘ 10.243m Annual](https://asxbiotech.com.au/companies/avh/#funds) [Cash runway ↘ 3.9 months At reported outflow from Annual](https://asxbiotech.com.au/companies/avh/#funds) [Ownership dilution ↘ 1.52% 30 Sep 2025 to 30 Sep 2026](https://asxbiotech.com.au/companies/avh/#ownership) [Next milestone ↘ Q4 2026 · Company milestone Cash-flow breakeven in Q4 2026](https://asxbiotech.com.au/companies/avh/#catalysts)
+[Cash on hand ↘ 10.243m Annual](https://asxbiotech.com.au/companies/avh/#funds) [Cash runway ↘ 3.9 months At reported outflow from Annual](https://asxbiotech.com.au/companies/avh/#funds) [Ownership dilution ↘ 1.52% 30 Sep 2025 to 30 Sep 2026](https://asxbiotech.com.au/companies/avh/#ownership)
 
-[Filings](https://asxbiotech.com.au/companies/avh/#announcements) [Catalysts](https://asxbiotech.com.au/companies/avh/#catalysts) [Financials](https://asxbiotech.com.au/companies/avh/#financials) [Dilution](https://asxbiotech.com.au/companies/avh/#ownership) [Company](https://asxbiotech.com.au/companies/avh/#company) [Guidance history](https://asxbiotech.com.au/companies/avh/#guidance)
+[Filings](https://asxbiotech.com.au/companies/avh/#announcements) [Watch](https://asxbiotech.com.au/companies/avh/#catalysts) [Financials](https://asxbiotech.com.au/companies/avh/#financials) [Dilution](https://asxbiotech.com.au/companies/avh/#ownership) [Company](https://asxbiotech.com.au/companies/avh/#company) [Guidance history](https://asxbiotech.com.au/companies/avh/#guidance)
 
 ### Share price
 
@@ -41,11 +41,11 @@ Sells RECELL spray-on skin and two wound matrices to US burn centres; US-domicil
 
 Previous close
 
-A$5.83
+A$6.11
 
 Open
 
-A$5.86
+A$6.06
 
 Shares on issue
 
@@ -81,11 +81,11 @@ Earlier announcements (9)
 
 1 May 2026 [AVITA Medical Names Cary Vance as Chief Executive Officer](https://announcements.asx.com.au/asxpdf/20260501/pdf/06z3mn4kc36mkm.pdf)
 
-### Upcoming catalysts
+### What to watch
 
 [Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
-Q4 2026 · Company milestone [Cash-flow breakeven in Q4 2026](https://announcements.asx.com.au/asxpdf/20261106/pdf/0769b2p1xrdk35.pdf)
+No open milestone window in the reviewed disclosures.
 
 ### Cash position
 

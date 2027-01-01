@@ -6,28 +6,28 @@ Canonical source: https://asxbiotech.com.au/companies/atx/
 
 ASX · ATX / Oncology
 
-A$0.086 +1.18% Close · 24 Dec 2026
+A$0.084 -1.18% Close · 31 Dec 2026
 
 Market cap
 
-A$44.20m
+A$43.20m
 
 Volume
 
-156,748
+108,374
 
 Day range
 
-$0.084 – $0.086
+$0.082 – $0.085
 
 52-week range
 
 $0.070 – $0.275
 
 [View price chart ↓](https://asxbiotech.com.au/companies/atx/#chart)
-[Cash on hand ↘ A$20.773m 30 Sep 2026](https://asxbiotech.com.au/companies/atx/#funds) [Cash runway ↘ 20.2 months At reported outflow from 30 Sep 2026](https://asxbiotech.com.au/companies/atx/#funds) [Ownership dilution ↘ 0.05% 30 Sep 2025 to 30 Sep 2026](https://asxbiotech.com.au/companies/atx/#ownership) [Next milestone ↘ Late 2026 · Company guidance First patient dosed in the Lilly olomorasib lung trial](https://asxbiotech.com.au/companies/atx/#catalysts)
+[Cash on hand ↘ A$20.773m 30 Sep 2026](https://asxbiotech.com.au/companies/atx/#funds) [Cash runway ↘ 20.2 months At reported outflow from 30 Sep 2026](https://asxbiotech.com.au/companies/atx/#funds) [Ownership dilution ↘ 0.05% 30 Sep 2025 to 30 Sep 2026](https://asxbiotech.com.au/companies/atx/#ownership) [Next milestone ↘ Timing unconfirmed Likely equity raise to fund the registrational Phase 2b](https://asxbiotech.com.au/companies/atx/#catalysts)
 
-[Filings](https://asxbiotech.com.au/companies/atx/#announcements) [Catalysts](https://asxbiotech.com.au/companies/atx/#catalysts) [Financials](https://asxbiotech.com.au/companies/atx/#financials) [Dilution](https://asxbiotech.com.au/companies/atx/#ownership) [Company](https://asxbiotech.com.au/companies/atx/#company) [Guidance history](https://asxbiotech.com.au/companies/atx/#guidance)
+[Filings](https://asxbiotech.com.au/companies/atx/#announcements) [Watch](https://asxbiotech.com.au/companies/atx/#catalysts) [Financials](https://asxbiotech.com.au/companies/atx/#financials) [Dilution](https://asxbiotech.com.au/companies/atx/#ownership) [Company](https://asxbiotech.com.au/companies/atx/#company) [Guidance history](https://asxbiotech.com.au/companies/atx/#guidance)
 
 ### Share price
 
@@ -45,7 +45,7 @@ A$0.085
 
 Open
 
-A$0.084
+A$0.085
 
 Shares on issue
 
@@ -81,13 +81,12 @@ Earlier announcements (9)
 
 7 Apr 2026 [Amplia Therapeutics Halts Recruitment in AMPLICITY Trial](https://announcements.asx.com.au/asxpdf/20260407/pdf/06y66z6920grgc.pdf)
 
-### Upcoming catalysts
+### What to watch
 
 [Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
-Late 2026 · Company guidance [First patient dosed in the Lilly olomorasib lung trial](https://announcements.asx.com.au/asxpdf/20261127/pdf/0774ss8jx9r2pm.pdf)
-
-Q4 2026 · Company guidance [Ethics submission for the Lilly olomorasib lung trial](https://announcements.asx.com.au/asxpdf/20261013/pdf/0757lrqbs1p32f.pdf)
+Timing unconfirmed [Likely equity raise to fund the registrational Phase 2b](https://announcements.asx.com.au/asxpdf/20261127/pdf/0774ss8jx9r2pm.pdf)
+Watch point from 27 Nov 2026. Check later filings for changes.
 
 ### Cash position
 

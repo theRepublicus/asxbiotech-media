@@ -684,12 +684,6 @@ Automated selections may miss context. Check the original wording and later upda
 
 30 Oct 2026 · Automated filing match
 
-[PKP](https://asxbiotech.com.au/companies/pkp/)
-
-### [Peak expected wage support to continue into the second quarter of FY27.](https://announcements.asx.com.au/asxpdf/20261030/pdf/0762hlj6hgst6l.pdf)
-
-30 Oct 2026 · Filing summary
-
 [RCE](https://asxbiotech.com.au/companies/rce/)
 
 ### [Recce Pharmaceuticals Q1 FY27: cash A$1.0m, operating outflow A$3.8m, A$3.6m R&D rebate received with about A$7.5m more expected, A$6.4m raised via placement and SPP, Phase 3 diabetic foot infection trial amended to 208 patients with interim at 104.](https://announcements.asx.com.au/asxpdf/20261030/pdf/0761bp8xktr6mh.pdf)
@@ -959,12 +953,6 @@ Automated selections may miss context. Check the original wording and later upda
 ### [Base salary £1,500,000 a year; FY27 STI target 120% and maximum 240% of base, 30% deferred two years as equity.](https://announcements.asx.com.au/asxpdf/20261021/pdf/075ls88gvn0xhw.pdf)
 
 21 Oct 2026 · Automated filing match
-
-[IVG](https://asxbiotech.com.au/companies/ivg/)
-
-### [The company reported that the research collaboration runs to September 2027.](https://announcements.asx.com.au/asxpdf/20261021/pdf/075l51gv5fhgnw.pdf)
-
-21 Oct 2026 · Filing summary
 
 [PME](https://asxbiotech.com.au/companies/pme/)
 

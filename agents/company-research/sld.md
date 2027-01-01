@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/sld/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 28 December 2026
+Snapshot 1 January 2027
 
 ### Key takeaways
 
@@ -22,9 +22,7 @@ Jump to a section
 
 Evoke closed-loop spinal cord stimulator (percutaneous leads, with EVA programming) · Marketed (FDA PMA; US soft launch Dec 2022; EVA automated programming FDA Dec 2024, CE mark Dec 2025). [Program source](https://announcements.asx.com.au/asxpdf/20261029/pdf/075yfmz0bhmvdf.pdf)
 
-Company milestone · By 31 December 2026
-
-Last day to draw the third US$25m Perceptive loan tranche (subject to conditions). [1 July 2026 disclosure](https://announcements.asx.com.au/asxpdf/20260701/pdf/07173zqqs01jc0.pdf)
+Earlier context · [Last day to draw the third US$25m Perceptive loan tranche (subject to conditions)](https://announcements.asx.com.au/asxpdf/20260701/pdf/07173zqqs01jc0.pdf) (1 July 2026).
 
 ### The loss widened by US$270,000 despite higher revenue
 
@@ -37,7 +35,7 @@ Cash stood at US$73.61m on 30 September 2026. Operations used US$42.67m in the [
 
 ### Clinical dates · SLD
 
-Calendar snapshot on 28 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 Approved 30 Jun 2026 · [US FDA · CAP24](https://announcements.asx.com.au/asxpdf/20260630/pdf/07154rq663bx4x.pdf#page=1)
 

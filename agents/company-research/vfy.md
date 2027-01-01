@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/vfy/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 28 December 2026
+Snapshot 1 January 2027
 
 ### Key takeaways
 
@@ -16,15 +16,13 @@ Separate the device listing from installed freezers and paying LifeChain users. 
 
 Jump to a section
 
-[Evidence to follow](https://asxbiotech.com.au/company-research/vfy/#read-0) [The loss narrowed by A$16.54m](https://asxbiotech.com.au/company-research/vfy/#read-1) [Operating cash flow](https://asxbiotech.com.au/company-research/vfy/#read-2) [Trial dates](https://asxbiotech.com.au/company-research/vfy/#read-3)
+[Evidence to follow](https://asxbiotech.com.au/company-research/vfy/#read-0) [The loss narrowed by A$16.54m](https://asxbiotech.com.au/company-research/vfy/#read-1) [Operating cash flow](https://asxbiotech.com.au/company-research/vfy/#read-2)
 
 ### Evidence to follow
 
 Guardion freezer and LifeChain software: US blood (platelets, red cells, plasma) · Pre-commercial: research-use units placed; FDA Class II device listing pending. [Program source](https://announcements.asx.com.au/asxpdf/20261028/pdf/075w2696vdjbq8.pdf)
 
-Company guidance · By end of 1H FY27
-
-FDA Class II medical device listing for the Guardion. [17 November 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261117/pdf/076pj4vsgzgx7p.pdf)
+Earlier context · [FDA Class II medical device listing for the Guardion](https://announcements.asx.com.au/asxpdf/20261117/pdf/076pj4vsgzgx7p.pdf) (17 November 2026).
 
 ### The loss narrowed by A$16.54m
 
@@ -34,13 +32,6 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20260804/pdf/072d7f66vqpz
 
 Cash stood at A$23.17m on 30 September 2026. Operations used A$4.86m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261028/pdf/075w2696vdjbq8.pdf) . That outflow was 21.0% of closing cash. The comparison excludes subsequent funding and changes in spending.
 [VFY company profile →](https://asxbiotech.com.au/companies/vfy/)
-
-### Clinical dates · VFY
-
-Calendar snapshot on 28 Dec 2026. Targets may change. Decisions use ASX announcement dates.
-
-By end of 1H FY27 · Target · [FDA Class II medical device listing for the Guardion](https://announcements.asx.com.au/asxpdf/20261117/pdf/076pj4vsgzgx7p.pdf)
-[Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=VFY)
 
 ### Continue researching
 

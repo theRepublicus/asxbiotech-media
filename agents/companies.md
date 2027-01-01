@@ -202,9 +202,6 @@ Company profile Analysis Watchlist
 [IMU IMUGENE LIMITED](https://asxbiotech.com.au/companies/imu/)
 [How much follow-up supports the Azer-cel response data?](https://asxbiotech.com.au/company-research/imu/)
 
-[IVG INVERT GRAPHITE LIMITED](https://asxbiotech.com.au/companies/ivg/)
-[What would turn the Curtin research into a commercial asset?](https://asxbiotech.com.au/company-research/ivg/)
-
 [IVX INVION LIMITED](https://asxbiotech.com.au/companies/ivx/)
 [What can the next INV386 results say about wet AMD?](https://asxbiotech.com.au/company-research/ivx/)
 
@@ -288,9 +285,6 @@ Company profile Analysis Watchlist
 
 [PIQ PROTEOMICS INTERNATIONAL LABORATORIES LTD](https://asxbiotech.com.au/companies/piq/)
 [Will the PromarkerEndo launch translate into paid tests?](https://asxbiotech.com.au/company-research/piq/)
-
-[PKP PEAK PROCESSING LIMITED](https://asxbiotech.com.au/companies/pkp/)
-[Does beverage production growth release or consume cash?](https://asxbiotech.com.au/company-research/pkp/)
 
 [PME Pro Medicus](https://asxbiotech.com.au/companies/pme/)
 [How much of a Visage contract reaches annual revenue?](https://asxbiotech.com.au/company-research/pme/)

@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/can/
 
 ASX · CAN / Life sciences
 
-A$0.0050 Last price · retrieved 28 Dec 2026
+A$0.0050 Last price · retrieved 1 Jan 2027
 
 Market cap
 
@@ -14,7 +14,7 @@ A$8.30m
 
 Volume
 
-393
+1,963
 
 52-week range
 
@@ -180,7 +180,7 @@ Cann Group expected the timing of September invoicing to benefit receipts in the
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261030/pdf/076134l78vg6tt.pdf)
 
-Directors · 28 Dec 2026
+Directors · 1 Jan 2027
 
 Mr Peter Kopanidis Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/CAN/about)
 

@@ -6,19 +6,19 @@ Canonical source: https://asxbiotech.com.au/companies/cvb/
 
 ASX · CVB / Orthopaedic imaging
 
-A$0.015 +0.00% Close · 24 Dec 2026
+A$0.020 +5.26% Close · 31 Dec 2026
 
 Market cap
 
-A$13.20m
+A$17.50m
 
 Volume
 
-0
+1,637,536
 
 Day range
 
-$0.015 – $0.015
+$0.018 – $0.020
 
 52-week range
 
@@ -41,11 +41,11 @@ Makes HiRise, a standing CT scanner for legs and feet, sold in the US, Europe an
 
 Previous close
 
-A$0.015
+A$0.019
 
 Open
 
-A$0.015
+A$0.018
 
 Shares on issue
 

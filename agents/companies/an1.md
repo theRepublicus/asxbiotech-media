@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/an1/
 
 ASX · AN1 / Life sciences
 
-A$0.0040 Last price · retrieved 28 Dec 2026
+A$0.0050 Last price · retrieved 1 Jan 2027
 
 Market cap
 
@@ -14,7 +14,7 @@ A$3.98m
 
 Volume
 
-0
+193,333
 
 52-week range
 
@@ -172,7 +172,7 @@ Anagenics announced the sale of its haircare technology and said it would contin
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261105/pdf/07686z8kbtrlym.pdf)
 
-Directors · 28 Dec 2026
+Directors · 1 Jan 2027
 
 Mr Sandy Beard Non Exec. Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/AN1/about)
 

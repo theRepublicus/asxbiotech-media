@@ -6,28 +6,28 @@ Canonical source: https://asxbiotech.com.au/companies/ath/
 
 ASX · ATH / Neurology
 
-A$0.165 +3.12% Close · 24 Dec 2026
+A$0.175 -5.41% Close · 31 Dec 2026
 
 Market cap
 
-A$37.80m
+A$40.10m
 
 Volume
 
-219,425
+385,498
 
 Day range
 
-$0.160 – $0.165
+$0.165 – $0.180
 
 52-week range
 
 $0.160 – $0.785
 
 [View price chart ↓](https://asxbiotech.com.au/companies/ath/#chart)
-[Cash on hand ↘ A$41.308m 30 Sep 2026](https://asxbiotech.com.au/companies/ath/#funds) [Cash runway ↘ 92.5 months At reported outflow from 30 Sep 2026](https://asxbiotech.com.au/companies/ath/#funds) [Ownership dilution ↘ 16.07% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/ath/#ownership) [Next milestone ↘ By the end of 2026 · Company guidance Start-up work on the approval-enabling Phase 3](https://asxbiotech.com.au/companies/ath/#catalysts)
+[Cash on hand ↘ A$41.308m 30 Sep 2026](https://asxbiotech.com.au/companies/ath/#funds) [Cash runway ↘ 92.5 months At reported outflow from 30 Sep 2026](https://asxbiotech.com.au/companies/ath/#funds) [Ownership dilution ↘ 16.07% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/ath/#ownership)
 
-[Filings](https://asxbiotech.com.au/companies/ath/#announcements) [Catalysts](https://asxbiotech.com.au/companies/ath/#catalysts) [Financials](https://asxbiotech.com.au/companies/ath/#financials) [Dilution](https://asxbiotech.com.au/companies/ath/#ownership) [Company](https://asxbiotech.com.au/companies/ath/#company) [Guidance history](https://asxbiotech.com.au/companies/ath/#guidance)
+[Filings](https://asxbiotech.com.au/companies/ath/#announcements) [Watch](https://asxbiotech.com.au/companies/ath/#catalysts) [Financials](https://asxbiotech.com.au/companies/ath/#financials) [Dilution](https://asxbiotech.com.au/companies/ath/#ownership) [Company](https://asxbiotech.com.au/companies/ath/#company) [Guidance history](https://asxbiotech.com.au/companies/ath/#guidance)
 
 ### Share price
 
@@ -41,11 +41,11 @@ Developing ATH434, a twice-daily pill to slow multiple system atrophy, a rare fa
 
 Previous close
 
-A$0.160
+A$0.185
 
 Open
 
-A$0.165
+A$0.175
 
 Shares on issue
 
@@ -81,11 +81,11 @@ Earlier announcements (9)
 
 30 Mar 2026 [Alterity Receives Positive FDA Feedback From Type C Meeting](https://announcements.asx.com.au/asxpdf/20260330/pdf/06xygk2btr3m36.pdf)
 
-### Upcoming catalysts
+### What to watch
 
 [Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
-By the end of 2026 · Company guidance [Start-up work on the approval-enabling Phase 3](https://announcements.asx.com.au/asxpdf/20261120/pdf/076vb0q8tbx3q1.pdf)
+No open milestone window in the reviewed disclosures.
 
 ### Cash position
 

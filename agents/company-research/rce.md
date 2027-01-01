@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/rce/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 28 December 2026
+Snapshot 1 January 2027
 
 ### Key takeaways
 
@@ -16,15 +16,17 @@ Check whether the committee recommends continuing, modifying or stopping the stu
 
 Jump to a section
 
-[Evidence to follow](https://asxbiotech.com.au/company-research/rce/#read-0) [The loss narrowed by A$6.47m](https://asxbiotech.com.au/company-research/rce/#read-1) [Operating cash flow](https://asxbiotech.com.au/company-research/rce/#read-2) [Trial dates](https://asxbiotech.com.au/company-research/rce/#read-3)
+[Evidence to follow](https://asxbiotech.com.au/company-research/rce/#read-0) [The loss narrowed by A$6.47m](https://asxbiotech.com.au/company-research/rce/#read-1) [Operating cash flow](https://asxbiotech.com.au/company-research/rce/#read-2)
 
 ### Evidence to follow
 
 R327G topical gel, diabetic foot infection (Indonesia Phase 3) · Phase 3 (registrational). [Program source](https://www.sharecafe.com.au/2026/12/03/recce-pharmaceuticals-phase-3-recruitment-surpasses-130-patients-ahead-of-independent-data-monitoring-committee-review/)
 
-Company guidance · Later in December 2026
+Timing unconfirmed
 
-Independent DMC unblinds 75 patients and gives its recommendation. [3 December 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261203/pdf/077f5xn0lxvzsv.pdf)
+Avenue loan interest-only period extension options. [16 October 2026 disclosure](https://announcements.asx.com.au/asxpdf/20261016/pdf/075f12y1h5rkcz.pdf)
+
+Earlier context · [Independent DMC unblinds 75 patients and gives its recommendation](https://announcements.asx.com.au/asxpdf/20261203/pdf/077f5xn0lxvzsv.pdf) (3 December 2026).
 
 ### The loss narrowed by A$6.47m
 
@@ -34,13 +36,6 @@ Between [FY25](https://announcements.asx.com.au/asxpdf/20250829/pdf/06nmh8rn1qq1
 
 Cash stood at A$1.04m on 30 September 2026. Operations used A$3.83m in the [quarter to that date](https://announcements.asx.com.au/asxpdf/20261030/pdf/0761bp8xktr6mh.pdf) . That outflow was 368.3% of closing cash. The comparison excludes subsequent funding and changes in spending.
 [RCE company profile →](https://asxbiotech.com.au/companies/rce/)
-
-### Clinical dates · RCE
-
-Calendar snapshot on 28 Dec 2026. Targets may change. Decisions use ASX announcement dates.
-
-Later in December 2026 · Target · [Independent DMC unblinds 75 patients and gives its recommendation](https://announcements.asx.com.au/asxpdf/20261203/pdf/077f5xn0lxvzsv.pdf)
-[Upcoming dates](https://asxbiotech.com.au/clinical-calendar/?q=RCE)
 
 ### Continue researching
 

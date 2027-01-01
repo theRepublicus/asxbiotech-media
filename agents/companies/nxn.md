@@ -6,11 +6,11 @@ Canonical source: https://asxbiotech.com.au/companies/nxn/
 
 ASX · NXN / Life sciences
 
-A$0.115 Last price · retrieved 28 Dec 2026
+A$0.130 Last price · retrieved 1 Jan 2027
 
 Market cap
 
-A$23.23m
+A$26.26m
 
 Volume
 
@@ -155,7 +155,7 @@ Nexsen moved its US submission target to early 2027.
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261028/pdf/075w529ymrcst6.pdf)
 
-Directors · 28 Dec 2026
+Directors · 1 Jan 2027
 
 Mr Reece O¿Connell Executive Chair [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/NXN/about)
 

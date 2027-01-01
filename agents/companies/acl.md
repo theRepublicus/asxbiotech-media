@@ -6,28 +6,28 @@ Canonical source: https://asxbiotech.com.au/companies/acl/
 
 ASX · ACL / Pathology
 
-A$3.59 -0.28% Close · 24 Dec 2026
+A$3.57 -1.38% Close · 31 Dec 2026
 
 Market cap
 
-A$669.60m
+A$665.90m
 
 Volume
 
-67,610
+85,841
 
 Day range
 
-$3.57 – $3.61
+$3.57 – $3.65
 
 52-week range
 
-$1.83 – $3.64
+$1.83 – $3.65
 
 [View price chart ↓](https://asxbiotech.com.au/companies/acl/#chart)
-[Cash on hand ↘ 24.733m Annual](https://asxbiotech.com.au/companies/acl/#funds) [Ownership dilution ↘ 5.09% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/acl/#ownership) [Next milestone ↘ By 31 Dec 2026 · Company milestone Bank facility renewal or refinance](https://asxbiotech.com.au/companies/acl/#catalysts)
+[Cash on hand ↘ 24.733m Annual](https://asxbiotech.com.au/companies/acl/#funds) [Ownership dilution ↘ 5.09% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/acl/#ownership)
 
-[Filings](https://asxbiotech.com.au/companies/acl/#announcements) [Catalysts](https://asxbiotech.com.au/companies/acl/#catalysts) [Financials](https://asxbiotech.com.au/companies/acl/#financials) [Dilution](https://asxbiotech.com.au/companies/acl/#ownership) [Company](https://asxbiotech.com.au/companies/acl/#company) [Guidance history](https://asxbiotech.com.au/companies/acl/#guidance)
+[Filings](https://asxbiotech.com.au/companies/acl/#announcements) [Watch](https://asxbiotech.com.au/companies/acl/#catalysts) [Financials](https://asxbiotech.com.au/companies/acl/#financials) [Dilution](https://asxbiotech.com.au/companies/acl/#ownership) [Company](https://asxbiotech.com.au/companies/acl/#company) [Guidance history](https://asxbiotech.com.au/companies/acl/#guidance)
 
 ### Share price
 
@@ -41,11 +41,11 @@ Private pathology provider: 43 labs and 1,273 collection centres testing samples
 
 Previous close
 
-A$3.60
+A$3.62
 
 Open
 
-A$3.60
+A$3.63
 
 Shares on issue
 
@@ -81,11 +81,11 @@ Earlier announcements (9)
 
 26 Aug 2025 [Appendix 4E and Financial Report 30 June 2025](https://announcements.asx.com.au/asxpdf/20250826/pdf/06nb3h72hc6hsn.pdf)
 
-### Upcoming catalysts
+### What to watch
 
 [Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
-By 31 Dec 2026 · Company milestone [Bank facility renewal or refinance](https://announcements.asx.com.au/asxpdf/20260817/pdf/072t65zr65ph87.pdf)
+No open milestone window in the reviewed disclosures.
 
 ### Cash position
 

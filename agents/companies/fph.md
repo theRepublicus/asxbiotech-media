@@ -6,28 +6,28 @@ Canonical source: https://asxbiotech.com.au/companies/fph/
 
 ASX · FPH / Respiratory care
 
-A$40.96 -0.12% Close · 24 Dec 2026
+A$40.43 -1.29% Close · 31 Dec 2026
 
 Market cap
 
-A$24,095.40m
+A$23,783.60m
 
 Volume
 
-136,227
+131,061
 
 Day range
 
-$40.51 – $41.28
+$40.43 – $41.03
 
 52-week range
 
 $26.51 – $42.11
 
 [View price chart ↓](https://asxbiotech.com.au/companies/fph/#chart)
-[Cash on hand ↘ 461.100m Annual](https://asxbiotech.com.au/companies/fph/#funds) [Ownership dilution ↘ 0.17% 30 Sep 2025 to 30 Sep 2026](https://asxbiotech.com.au/companies/fph/#ownership) [Next milestone ↘ December 2026 · Company milestone Final NZ$15.0m settlement for the Karaka land for the second New Zealand campus](https://asxbiotech.com.au/companies/fph/#catalysts)
+[Cash on hand ↘ 461.100m Annual](https://asxbiotech.com.au/companies/fph/#funds) [Ownership dilution ↘ 0.17% 30 Sep 2025 to 30 Sep 2026](https://asxbiotech.com.au/companies/fph/#ownership)
 
-[Filings](https://asxbiotech.com.au/companies/fph/#announcements) [Catalysts](https://asxbiotech.com.au/companies/fph/#catalysts) [Financials](https://asxbiotech.com.au/companies/fph/#financials) [Dilution](https://asxbiotech.com.au/companies/fph/#ownership) [Company](https://asxbiotech.com.au/companies/fph/#company) [Guidance history](https://asxbiotech.com.au/companies/fph/#guidance)
+[Filings](https://asxbiotech.com.au/companies/fph/#announcements) [Watch](https://asxbiotech.com.au/companies/fph/#catalysts) [Financials](https://asxbiotech.com.au/companies/fph/#financials) [Dilution](https://asxbiotech.com.au/companies/fph/#ownership) [Company](https://asxbiotech.com.au/companies/fph/#company) [Guidance history](https://asxbiotech.com.au/companies/fph/#guidance)
 
 ### Share price
 
@@ -41,11 +41,11 @@ Makes nasal high flow therapy for hospitals and masks for sleep apnea, sold in o
 
 Previous close
 
-A$41.01
+A$40.96
 
 Open
 
-A$41.24
+A$40.86
 
 Shares on issue
 
@@ -77,11 +77,11 @@ Earlier announcements (7)
 
 3 Feb 2025 [Costs forecast to increase under new US tariff regime](https://announcements.asx.com.au/asxpdf/20250203/pdf/06f3cy354fbljh.pdf)
 
-### Upcoming catalysts
+### What to watch
 
 [Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
-December 2026 · Company milestone [Final NZ$15.0m settlement for the Karaka land for the second New Zealand campus](https://announcements.asx.com.au/asxpdf/20261126/pdf/0772krlmvdc5q7.pdf)
+No open milestone window in the reviewed disclosures.
 
 ### Cash position
 

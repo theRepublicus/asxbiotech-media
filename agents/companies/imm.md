@@ -6,23 +6,23 @@ Canonical source: https://asxbiotech.com.au/companies/imm/
 
 ASX · IMM / Oncology
 
-A$0.020 +0.00% Close · 24 Dec 2026
+A$0.019 +0.00% Close · 31 Dec 2026
 
 Market cap
 
-A$29.50m
+A$28.00m
 
 Volume
 
-771,500
+5,257,061
 
 Day range
 
-$0.019 – $0.020
+$0.018 – $0.020
 
 52-week range
 
-$0.019 – $0.470
+$0.018 – $0.470
 
 [View price chart ↓](https://asxbiotech.com.au/companies/imm/#chart)
 [Cash on hand ↘ 48.409m Quarterly](https://asxbiotech.com.au/companies/imm/#funds) [Cash runway ↘ 7.6 months At reported outflow from Quarterly](https://asxbiotech.com.au/companies/imm/#funds) [Ownership dilution ↘ 0.90% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/imm/#ownership) [Next milestone ↘ H2 CY2027 · Company guidance Possible IMP761 Phase II start (for example in rheumatoid arthritis)](https://asxbiotech.com.au/companies/imm/#catalysts)
@@ -41,11 +41,11 @@ Australian developer of efti, an immune-boosting add-on to cancer immunotherapy,
 
 Previous close
 
-A$0.020
+A$0.019
 
 Open
 
-A$0.020
+A$0.019
 
 Shares on issue
 

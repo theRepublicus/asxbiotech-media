@@ -6,23 +6,23 @@ Canonical source: https://asxbiotech.com.au/companies/peb/
 
 ASX · PEB / Diagnostics
 
-A$0.275 +0.00% Close · 24 Dec 2026
+A$0.345 +18.97% Close · 31 Dec 2026
 
 Market cap
 
-A$341.50m
+A$428.40m
 
 Volume
 
-0
+255,376
 
 Day range
 
-$0.275 – $0.275
+$0.315 – $0.345
 
 52-week range
 
-$0.140 – $0.295
+$0.140 – $0.345
 
 [View price chart ↓](https://asxbiotech.com.au/companies/peb/#chart)
 [Cash on hand ↘ 7.776m Annual](https://asxbiotech.com.au/companies/peb/#funds) [Cash runway ↘ 2.9 months At reported outflow from Annual](https://asxbiotech.com.au/companies/peb/#funds) [Ownership dilution ↘ 17.69% 30 Sep 2025 to 30 Sep 2026](https://asxbiotech.com.au/companies/peb/#ownership) [Next milestone ↘ May 2027 · Company guidance LOBSTER validation study database lock](https://asxbiotech.com.au/companies/peb/#catalysts)
@@ -41,11 +41,11 @@ Urine genomic tests that help doctors decide who needs a bladder camera exam, so
 
 Previous close
 
-A$0.275
+A$0.290
 
 Open
 
-A$0.275
+A$0.320
 
 Shares on issue
 
@@ -55,13 +55,15 @@ Shares on issue
 
 [All filings](https://www.asx.com.au/markets/company/peb)
 
+31 Dec 2026 [Triage Plus Medicare Price To Rise 50.4% To US$1,997.50](https://announcements.asx.com.au/asxpdf/20261231/pdf/078c8trnw8230r.pdf)
+
 7 Dec 2026 [Pacific Edge to Join the S&P/NZX 50 Index](https://announcements.asx.com.au/asxpdf/20261207/pdf/077jcnbp7gcf69.pdf)
 
 24 Nov 2026 [Financial Results for the Half Year to 30 September 2026](https://announcements.asx.com.au/asxpdf/20261124/pdf/076yvz31w46sn9.pdf)
 
-6 Nov 2026 [Medicare Coverage for Triage & Triage Plus Confirmed](https://announcements.asx.com.au/asxpdf/20261106/pdf/0769670qn8td2k.pdf)
-
 Earlier announcements (9)
+
+6 Nov 2026 [Medicare Coverage for Triage & Triage Plus Confirmed](https://announcements.asx.com.au/asxpdf/20261106/pdf/0769670qn8td2k.pdf)
 
 19 Oct 2026 [Pacific Edge Advances US Commercial Recovery](https://announcements.asx.com.au/asxpdf/20261019/pdf/075gd8nt4g4gy0.pdf)
 
@@ -78,8 +80,6 @@ Earlier announcements (9)
 15 May 2026 [Draft LCD Proposes Medicare Coverage for Triage and Triage](https://announcements.asx.com.au/asxpdf/20260515/pdf/06zm113th0w8mn.pdf)
 
 14 May 2026 [Pacific Edge Opens NZ$6 Million Retail Offer](https://announcements.asx.com.au/asxpdf/20260514/pdf/06zkqcwc2rv2d3.pdf)
-
-13 May 2026 [Pacific Edge Placement Increased to NZ$25.4 Million](https://announcements.asx.com.au/asxpdf/20260513/pdf/06zjn84scrfjkx.pdf)
 
 ### Upcoming catalysts
 

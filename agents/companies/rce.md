@@ -6,28 +6,28 @@ Canonical source: https://asxbiotech.com.au/companies/rce/
 
 ASX · RCE / Infectious disease
 
-A$0.340 -8.11% Close · 24 Dec 2026
+A$0.355 +0.00% Close · 31 Dec 2026
 
 Market cap
 
-A$104.00m
+A$108.60m
 
 Volume
 
-36,028
+8,990
 
 Day range
 
-$0.340 – $0.360
+$0.345 – $0.355
 
 52-week range
 
 $0.265 – $0.730
 
 [View price chart ↓](https://asxbiotech.com.au/companies/rce/#chart)
-[Cash on hand ↘ 1.040m Quarterly](https://asxbiotech.com.au/companies/rce/#funds) [Cash runway ↘ 0.8 months At reported outflow from Quarterly](https://asxbiotech.com.au/companies/rce/#funds) [Ownership dilution ↘ 0.28% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/rce/#ownership) [Next milestone ↘ Later in December 2026 · Company guidance Independent DMC unblinds 75 patients and gives its recommendation](https://asxbiotech.com.au/companies/rce/#catalysts)
+[Cash on hand ↘ 1.040m Quarterly](https://asxbiotech.com.au/companies/rce/#funds) [Cash runway ↘ 0.8 months At reported outflow from Quarterly](https://asxbiotech.com.au/companies/rce/#funds) [Ownership dilution ↘ 0.28% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/rce/#ownership) [Next milestone ↘ Timing unconfirmed Avenue loan interest-only period extension options](https://asxbiotech.com.au/companies/rce/#catalysts)
 
-[Filings](https://asxbiotech.com.au/companies/rce/#announcements) [Catalysts](https://asxbiotech.com.au/companies/rce/#catalysts) [Financials](https://asxbiotech.com.au/companies/rce/#financials) [Dilution](https://asxbiotech.com.au/companies/rce/#ownership) [Company](https://asxbiotech.com.au/companies/rce/#company) [Guidance history](https://asxbiotech.com.au/companies/rce/#guidance)
+[Filings](https://asxbiotech.com.au/companies/rce/#announcements) [Watch](https://asxbiotech.com.au/companies/rce/#catalysts) [Financials](https://asxbiotech.com.au/companies/rce/#financials) [Dilution](https://asxbiotech.com.au/companies/rce/#ownership) [Company](https://asxbiotech.com.au/companies/rce/#company) [Guidance history](https://asxbiotech.com.au/companies/rce/#guidance)
 
 ### Share price
 
@@ -41,11 +41,11 @@ Developing R327G, a topical gel for infected diabetic foot ulcers and resistant 
 
 Previous close
 
-A$0.370
+A$0.355
 
 Open
 
-A$0.360
+A$0.355
 
 Shares on issue
 
@@ -81,11 +81,12 @@ Earlier announcements (9)
 
 26 Jun 2026 [Placement & SPP to raise $8 million](https://announcements.asx.com.au/asxpdf/20260626/pdf/0711brs67kp4k0.pdf)
 
-### Upcoming catalysts
+### What to watch
 
 [Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
-Later in December 2026 · Company guidance [Independent DMC unblinds 75 patients and gives its recommendation](https://announcements.asx.com.au/asxpdf/20261203/pdf/077f5xn0lxvzsv.pdf)
+Timing unconfirmed [Avenue loan interest-only period extension options](https://announcements.asx.com.au/asxpdf/20261016/pdf/075f12y1h5rkcz.pdf)
+Watch point from 16 Oct 2026. Check later filings for changes.
 
 ### Cash position
 

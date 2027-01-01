@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/sector/quarterly-cash-flows/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 28 December 2026
+Snapshot 1 January 2027
 
 ### Key takeaways
 
@@ -92,7 +92,7 @@ AN1 · -88.1% [A$84,000](https://announcements.asx.com.au/asxpdf/20260730/pdf/07
 
 ### How to read the comparison
 
-Of 118 issuers, 84 lacked a matched pair of reconciled reports for these quarters. The median gives every company equal weight. A one-off receipt can lower net outflow even when spending rises. These figures alone cannot establish a financing need.
+Of 116 issuers, 82 lacked a matched pair of reconciled reports for these quarters. The median gives every company equal weight. A one-off receipt can lower net outflow even when spending rises. These figures alone cannot establish a financing need.
 
 ### Continue researching
 

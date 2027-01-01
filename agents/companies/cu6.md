@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/cu6/
 
 ASX · CU6 / Oncology
 
-A$2.10 -1.41% Close · 24 Dec 2026
+A$2.10 +1.94% Close · 31 Dec 2026
 
 Market cap
 
@@ -14,18 +14,18 @@ A$783.50m
 
 Volume
 
-588,081
+1,685,140
 
 Day range
 
-$2.08 – $2.17
+$1.98 – $2.12
 
 52-week range
 
 $1.34 – $4.26
 
 [View price chart ↓](https://asxbiotech.com.au/companies/cu6/#chart)
-[Cash on hand ↘ 152.898m Quarterly](https://asxbiotech.com.au/companies/cu6/#funds) [Cash runway ↘ 19.8 months At reported outflow from Quarterly](https://asxbiotech.com.au/companies/cu6/#funds) [Ownership dilution ↘ 13.81% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/cu6/#ownership) [Next milestone ↘ Coming weeks from 25 Nov 2026 · Scheduled Last CLARIFY participants complete follow-up](https://asxbiotech.com.au/companies/cu6/#catalysts)
+[Cash on hand ↘ 152.898m Quarterly](https://asxbiotech.com.au/companies/cu6/#funds) [Cash runway ↘ 19.8 months At reported outflow from Quarterly](https://asxbiotech.com.au/companies/cu6/#funds) [Ownership dilution ↘ 13.81% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/cu6/#ownership) [Next milestone ↘ First half of CY2027 · Company guidance CLARIFY Phase 3 topline results (staging before surgery, against pathology)](https://asxbiotech.com.au/companies/cu6/#catalysts)
 
 [Filings](https://asxbiotech.com.au/companies/cu6/#announcements) [Catalysts](https://asxbiotech.com.au/companies/cu6/#catalysts) [Financials](https://asxbiotech.com.au/companies/cu6/#financials) [Dilution](https://asxbiotech.com.au/companies/cu6/#ownership) [Company](https://asxbiotech.com.au/companies/cu6/#company) [Guidance history](https://asxbiotech.com.au/companies/cu6/#guidance)
 
@@ -41,11 +41,11 @@ Australian developer of copper-based radioactive drugs to find and treat cancer;
 
 Previous close
 
-A$2.13
+A$2.06
 
 Open
 
-A$2.10
+A$2.01
 
 Shares on issue
 
@@ -84,8 +84,6 @@ Earlier announcements (9)
 ### Upcoming catalysts
 
 [Calendar →](https://asxbiotech.com.au/clinical-calendar/)
-
-Coming weeks from 25 Nov 2026 · Scheduled [Last CLARIFY participants complete follow-up](https://announcements.asx.com.au/asxpdf/20261125/pdf/0771408z01jdpf.pdf)
 
 First half of CY2027 · Company guidance [CLARIFY Phase 3 topline results (staging before surgery, against pathology)](https://announcements.asx.com.au/asxpdf/20261027/pdf/075tm0qd756xz4.pdf)
 

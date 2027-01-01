@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/fre/
 
 ASX · FRE / Infection prevention
 
-A$0.027 +0.00% Close · 24 Dec 2026
+A$0.027 -6.90% Close · 31 Dec 2026
 
 Market cap
 
@@ -14,7 +14,7 @@ A$8.30m
 
 Volume
 
-0
+3,117
 
 Day range
 
@@ -25,9 +25,9 @@ $0.027 – $0.027
 $0.024 – $0.070
 
 [View price chart ↓](https://asxbiotech.com.au/companies/fre/#chart)
-[Cash on hand ↘ A$0.875m 30 Sep 2026](https://asxbiotech.com.au/companies/fre/#funds) [Cash runway ↘ 6.6 months At reported outflow from 30 Sep 2026](https://asxbiotech.com.au/companies/fre/#funds) [Ownership dilution ↘ 21.26% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/fre/#ownership) [Next milestone ↘ Dec 2026 quarter · Company milestone R&D tax incentive refund of A$259,078 due](https://asxbiotech.com.au/companies/fre/#catalysts)
+[Cash on hand ↘ A$0.875m 30 Sep 2026](https://asxbiotech.com.au/companies/fre/#funds) [Cash runway ↘ 6.6 months At reported outflow from 30 Sep 2026](https://asxbiotech.com.au/companies/fre/#funds) [Ownership dilution ↘ 21.26% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/fre/#ownership)
 
-[Filings](https://asxbiotech.com.au/companies/fre/#announcements) [Catalysts](https://asxbiotech.com.au/companies/fre/#catalysts) [Financials](https://asxbiotech.com.au/companies/fre/#financials) [Dilution](https://asxbiotech.com.au/companies/fre/#ownership) [Company](https://asxbiotech.com.au/companies/fre/#company) [Guidance history](https://asxbiotech.com.au/companies/fre/#guidance)
+[Filings](https://asxbiotech.com.au/companies/fre/#announcements) [Watch](https://asxbiotech.com.au/companies/fre/#catalysts) [Financials](https://asxbiotech.com.au/companies/fre/#financials) [Dilution](https://asxbiotech.com.au/companies/fre/#ownership) [Company](https://asxbiotech.com.au/companies/fre/#company) [Guidance history](https://asxbiotech.com.au/companies/fre/#guidance)
 
 ### Share price
 
@@ -41,7 +41,7 @@ Sells a povidone-iodine nasal antiseptic spray online in the US and Singapore; a
 
 Previous close
 
-A$0.027
+A$0.029
 
 Open
 
@@ -81,11 +81,11 @@ Earlier announcements (9)
 
 27 Mar 2026 [Trading Halt](https://announcements.asx.com.au/asxpdf/20260327/pdf/06xw2r1tddkt8f.pdf)
 
-### Upcoming catalysts
+### What to watch
 
 [Calendar →](https://asxbiotech.com.au/clinical-calendar/)
 
-Dec 2026 quarter · Company milestone [R&D tax incentive refund of A$259,078 due](https://announcements.asx.com.au/asxpdf/20260831/pdf/073jjfk6k2hfhg.pdf)
+No open milestone window in the reviewed disclosures.
 
 ### Cash position
 

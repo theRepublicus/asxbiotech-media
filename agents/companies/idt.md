@@ -6,7 +6,7 @@ Canonical source: https://asxbiotech.com.au/companies/idt/
 
 ASX · IDT / Life sciences
 
-A$0.048 Last price · retrieved 28 Dec 2026
+A$0.052 Last price · retrieved 1 Jan 2027
 
 Market cap
 
@@ -14,7 +14,7 @@ A$21.49m
 
 Volume
 
-2,222
+321,837
 
 52-week range
 
@@ -158,7 +158,7 @@ IDT forecast FY27 revenue of A$19–20 million and EBITDA of A$1–1.5 million.
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261118/pdf/076qsnrvznjq0z.pdf)
 
-Directors · 28 Dec 2026
+Directors · 1 Jan 2027
 
 Mr Mark Simari Chair, Executive Chair, Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/IDT/about)
 

@@ -6,19 +6,19 @@ Canonical source: https://asxbiotech.com.au/companies/epn/
 
 ASX · EPN / Life sciences
 
-A$0.025 Last price · retrieved 28 Dec 2026
+A$0.026 Last price · retrieved 1 Jan 2027
 
 Market cap
 
-A$9.98m
+A$10.14m
 
 Volume
 
-0
+5,842
 
 52-week range
 
-$0.019 – $0.040
+$0.019 – $0.038
 
 [View price chart ↓](https://asxbiotech.com.au/companies/epn/#chart)
 [Cash on hand ↘ 0.997m Quarterly](https://asxbiotech.com.au/companies/epn/#funds) [Cash runway ↘ 6.0 months At reported outflow from Quarterly](https://asxbiotech.com.au/companies/epn/#funds) [Ownership dilution ↘ 4.50% 30 Jun 2025 to 30 Jun 2026](https://asxbiotech.com.au/companies/epn/#ownership) [Next milestone ↘ Timing unconfirmed Expansion of contract manufacturing dosage forms](https://asxbiotech.com.au/companies/epn/#catalysts)
@@ -37,7 +37,7 @@ EPN is a diversified global healthcare and pharmaceuticals company. EPN owns a n
 
 Shares on issue
 
-399.10m
+405.60m
 
 Listed
 
@@ -162,7 +162,7 @@ Epsilon expected to add dosage forms to its contract development and manufacturi
 
 [Filing summary](https://announcements.asx.com.au/asxpdf/20261030/pdf/07617993q0dvm8.pdf)
 
-Directors · 28 Dec 2026
+Directors · 1 Jan 2027
 
 Mr Alan Preston Beasley Non Exec. Chair, Deputy Chair, Non Exec. Director [Source](https://asx.api.markitdigital.com/asx-research/1.0/companies/EPN/about)
 

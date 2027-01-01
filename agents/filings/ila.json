@@ -4,6 +4,20 @@
   "scope": "ASX PDFs cited on profile, analysis and sector trackers. Selected public ASX disclosures. Cite the canonical page and original PDF. Filing dates may differ from reporting periods. Keep annual issuance separate from financings. Preserve currencies, conditions and clinical limitations.",
   "filings": [
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20261231/pdf/078cg93mm9bvtg.pdf",
+      "asxPathDate": "2026-12-31",
+      "citedBy": [
+        "https://asxbiotech.com.au/companies/ila/"
+      ]
+    },
+    {
+      "url": "https://announcements.asx.com.au/asxpdf/20261230/pdf/078bw1w4xsx7f8.pdf",
+      "asxPathDate": "2026-12-30",
+      "citedBy": [
+        "https://asxbiotech.com.au/companies/ila/"
+      ]
+    },
+    {
       "url": "https://announcements.asx.com.au/asxpdf/20261214/pdf/077td80lb5x459.pdf",
       "asxPathDate": "2026-12-14",
       "citedBy": [
@@ -122,20 +136,6 @@
     {
       "url": "https://announcements.asx.com.au/asxpdf/20260730/pdf/0726vqz7wtd3gs.pdf",
       "asxPathDate": "2026-07-30",
-      "citedBy": [
-        "https://asxbiotech.com.au/companies/ila/"
-      ]
-    },
-    {
-      "url": "https://announcements.asx.com.au/asxpdf/20260713/pdf/071n50758mt5kj.pdf",
-      "asxPathDate": "2026-07-13",
-      "citedBy": [
-        "https://asxbiotech.com.au/companies/ila/"
-      ]
-    },
-    {
-      "url": "https://announcements.asx.com.au/asxpdf/20260708/pdf/071hmqlg97mgh0.pdf",
-      "asxPathDate": "2026-07-08",
       "citedBy": [
         "https://asxbiotech.com.au/companies/ila/"
       ]

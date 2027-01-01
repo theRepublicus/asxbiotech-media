@@ -8,11 +8,11 @@ Canonical source: https://asxbiotech.com.au/cash-runway/
 
 [Capital raises →](https://asxbiotech.com.au/capital-raises/)
 
-As of 28 Dec 2026 · Historical cash scenarios. The ranked comparison uses reconciled AUD quarterly reports only.
+As of 1 Jan 2027 · Historical cash scenarios. The ranked comparison uses reconciled AUD quarterly reports only.
 
-45 of 118 in quarterly comparison
+44 of 116 in quarterly comparison
 
-9 under 12 months, unflagged
+8 under 12 months, unflagged
 
 28 for review
 
@@ -166,7 +166,7 @@ Appendix 4C filed 30 Oct 2026 · Available funding $4.329m · [Model spending ch
 Disclosures to check
 18 Dec 2026 · [Voluntary Administration Update](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03180638)
 
-[OSS](https://asxbiotech.com.au/companies/oss/#funds) OCEAN SCIENCES LTD Check later filings
+[OSS](https://asxbiotech.com.au/companies/oss/#funds) OCEAN SCIENCES LTD
 
 $0.072m
 
@@ -187,10 +187,6 @@ Appendix 4C filed 30 Oct 2026 · Available funding $0.072m · [Model spending ch
 [30 Sep 2026](https://announcements.asx.com.au/asxpdf/20261030/pdf/076236lmvgmcf0.pdf) · Cash $0.072m · Outflow $0.177m
 
 [30 Jun 2026](https://announcements.asx.com.au/asxpdf/20260731/pdf/072984lflhs7vg.pdf) · Cash $0.253m · Outflow $0.468m
-Disclosures to check
-4 Nov 2026 · [Ocean Sciences secures commitments for $700,000 Placement](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03161914)
-
-2 Nov 2026 · [Trading Halt](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03160982)
 
 [IMU](https://asxbiotech.com.au/companies/imu/#funds) IMUGENE LIMITED
 
@@ -464,7 +460,7 @@ Appendix 4C filed 30 Oct 2026 · Available funding $0.758m · [Model spending ch
 
 [31 Mar 2026](https://announcements.asx.com.au/asxpdf/20260430/pdf/06z34ccl4zbqs7.pdf) · Cash $0.494m · Outflow $0.099m
 
-[ILA](https://asxbiotech.com.au/companies/ila/#funds) Island Pharmaceuticals
+[ILA](https://asxbiotech.com.au/companies/ila/#funds) Island Pharmaceuticals Check later filings
 
 $7.828m
 
@@ -487,6 +483,8 @@ Appendix 4C filed 26 Oct 2026 · Available funding $7.828m · [Model spending ch
 [30 Jun 2026](https://announcements.asx.com.au/asxpdf/20260730/pdf/0726vqz7wtd3gs.pdf) · Cash $12.871m · Outflow $1.526m
 
 [31 Mar 2026](https://announcements.asx.com.au/asxpdf/20260427/pdf/06ywn9j9st4rbs.pdf) · Cash $14.180m · Outflow $1.325m
+Disclosures to check
+31 Dec 2026 · [Trading Halt](https://announcements.asx.com.au/asxpdf/20261231/pdf/078cg93mm9bvtg.pdf)
 
 [CMB](https://asxbiotech.com.au/companies/cmb/#funds) CAMBIUM BIO LIMITED Funding differs from cash
 
@@ -579,28 +577,6 @@ Appendix 4C filed 23 Oct 2026 · Available funding $0.875m · [Model spending ch
 [30 Jun 2026](https://announcements.asx.com.au/asxpdf/20260727/pdf/0722l771z698ft.pdf) · Cash $1.322m · Outflow $0.768m
 
 [31 Mar 2026](https://announcements.asx.com.au/asxpdf/20260421/pdf/06yq3sgc6htlt3.pdf) · Cash $0.791m · Outflow $0.746m
-
-[PKP](https://asxbiotech.com.au/companies/pkp/#funds) PEAK PROCESSING LIMITED
-
-$0.813m
-
-$0.317m
-
-—
-
-2.56 qtrs
-
-7.7 mo
-
-[30 Sep 2026](https://announcements.asx.com.au/asxpdf/20261030/pdf/0762hlj6hgst6l.pdf)
-
-Cash history & filings
-
-Appendix 4C filed 30 Oct 2026 · Available funding $0.813m · [Model spending changes →](https://asxbiotech.com.au/companies/pkp/#funds)
-
-[30 Sep 2026](https://announcements.asx.com.au/asxpdf/20261030/pdf/0762hlj6hgst6l.pdf) · Cash $0.813m · Outflow $0.317m
-
-[31 Mar 2026](https://announcements.asx.com.au/asxpdf/20260429/pdf/06yzcm80vd7tms.pdf) · Cash $0.538m · Outflow $2.630m
 
 [BOT](https://asxbiotech.com.au/companies/bot/#funds) Botanix Pharmaceuticals Funding differs from cash
 
@@ -1271,9 +1247,6 @@ Quarter ended 30 Sep 2026 · AUD 7.6 mo
 
 [IMR Imricor Medical Systems](https://asxbiotech.com.au/companies/imr/#funds)
 Year ended 31 Dec 2025 · USD 12.3 mo
-
-[IVG INVERT GRAPHITE LIMITED](https://asxbiotech.com.au/companies/ivg/#funds)
-Quarter ended 30 Sep 2026 · AUD 21.1 mo
 
 [IVX INVION LIMITED](https://asxbiotech.com.au/companies/ivx/#funds)
 Quarter ended 30 Sep 2026 · AUD No net burn

@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/bb1/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 28 December 2026
+Snapshot 1 January 2027
 
 ### Key takeaways
 
@@ -37,7 +37,7 @@ Cash stood at A$16.21m on 30 September 2026. Operations used A$1.80m in the [qua
 
 ### Clinical dates · BB1
 
-Calendar snapshot on 28 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 Q1 CY2027 · Target · [Dx 1 510(k) submission to the FDA](https://announcements.asx.com.au/asxpdf/20261029/pdf/075ycfz7bb7wdw.pdf)
 

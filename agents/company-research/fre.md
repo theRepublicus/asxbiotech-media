@@ -8,7 +8,7 @@ Canonical source: https://asxbiotech.com.au/company-research/fre/
 
 By [Jonathan Retsani](https://asxbiotech.com.au/authors/) Published 18 December 2026
 
-Snapshot 28 December 2026
+Snapshot 1 January 2027
 
 ### Key takeaways
 
@@ -22,9 +22,7 @@ Jump to a section
 
 Nasodine Nasal Spray (0.5% povidone-iodine) · Commercial (early). [Program source](https://announcements.asx.com.au/asxpdf/20261016/pdf/075d74n0qz65rm.pdf)
 
-Company milestone · Dec 2026 quarter
-
-R&D tax incentive refund of A$259,078 due. [31 August 2026 disclosure](https://announcements.asx.com.au/asxpdf/20260831/pdf/073jjfk6k2hfhg.pdf)
+Earlier context · [R&D tax incentive refund of A$259,078 due](https://announcements.asx.com.au/asxpdf/20260831/pdf/073jjfk6k2hfhg.pdf) (31 August 2026).
 
 ### The loss widened by A$430,000
 
@@ -37,7 +35,7 @@ Cash stood at A$875,000 on 30 September 2026. Operations used A$398,000 in the [
 
 ### Clinical dates · FRE
 
-Calendar snapshot on 28 Dec 2026. Targets may change. Decisions use ASX announcement dates.
+Calendar snapshot on 1 Jan 2027. Targets may change. Decisions use ASX announcement dates.
 
 Approved 16 Oct 2026 · [Philippines FDA · Nasodine Nasal Spray](https://announcements.asx.com.au/asxpdf/20261016/pdf/075d74n0qz65rm.pdf#page=1)
 
