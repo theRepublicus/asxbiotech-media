@@ -55,27 +55,27 @@ Price source
 
 30 Oct 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261030/pdf/0762694ln536cr.pdf)
 
-31 Jul 2026 [Quarterly Activities Report and Appendix 4C](https://announcements.asx.com.au/asxpdf/20260731/pdf/07287crx3sy2y7.pdf)
+20 Aug 2026 [Appointment of Group Chief Financial Officer](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03127450)
 
 Earlier announcements (9)
 
+31 Jul 2026 [Quarterly Activities Report and Appendix 4C](https://announcements.asx.com.au/asxpdf/20260731/pdf/07287crx3sy2y7.pdf)
+
+24 Jul 2026 [Resignation of Chief Financial Officer](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03117760)
+
+7 Jul 2026 [Investor Presentation - Path to Global Leadership](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03112317)
+
+16 Jun 2026 [Notice of ceasing to be a substantial holder](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03104490)
+
+9 Jun 2026 [Final Directors Interest Notice x3](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03102117)
+
+9 Jun 2026 [Change of Directors Interest Notice x2](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03102116)
+
+9 Jun 2026 [Initial Directors Interest Notice x3](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03102114)
+
+3 Jun 2026 [Change in substantial holding from Tiga Trading Pty Ltd](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03100758)
+
 1 Jun 2026 [Implementation of Merger between LGP and Cannatrek](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03099593)
-
-25 May 2026 [Court Approves the Scheme and Scheme Becomes Effective](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03097292)
-
-21 May 2026 [Appendix 4E and 2026 Annual Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03096236)
-
-12 May 2026 [Investor Presentation - March 2026 Quarterly and Appendix 4C](https://announcements.asx.com.au/asxpdf/20260512/pdf/06zhm8nbx4gfvt.pdf)
-
-11 May 2026 [Transaction Update and General Meeting Update](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03092435)
-
-6 May 2026 [Investor webinar invitation - March 2026 Quarterly & 4C](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03090994)
-
-30 Apr 2026 [Quarterly Activities Report and Appendix 4C](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03088413)
-
-23 Apr 2026 [Updated second court date and indicative timetable](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03085561)
-
-21 Apr 2026 [Scheme Update](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03084628)
 
 ### What to watch
 

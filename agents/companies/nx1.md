@@ -51,31 +51,31 @@ Price source
 
 [All filings](https://www.asx.com.au/markets/company/nx1)
 
-29 Jan 2026 [Dec25 Quarterly Activities Report](https://announcements.asx.com.au/asxpdf/20260129/pdf/06vq3s4w60hkrj.pdf)
-
-29 Jan 2026 [Dec25 Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260129/pdf/06vq3l651jwmyq.pdf)
-
 14 Dec 2026 [PATH CLEARED AND RDTI FORWARD FUNDING SECURED](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03178254)
-
-Earlier announcements (9)
 
 10 Dec 2026 [SETTLEMENT WITH CRO PARTNER FOR IRX-211 AND IRX-616A](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177261)
 
 30 Oct 2026 [Sep26 Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760lzwsg44fyd.pdf)
 
-30 Oct 2026 [Sep26 Quarterly Activities Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03159838)
+Earlier announcements (9)
+
+30 Oct 2026 [Sep26 Quarterly Activities Report](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760l94jlh0p8z.pdf)
+
+6 Oct 2026 [Change of Director's Interest Notice - Darryl Davies](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03148935)
+
+6 Oct 2026 [Final Director's Interest Notice - Sean Williams](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03148914)
+
+6 Oct 2026 [Initial Director's Interest Notice - Niv Dagan](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03148913)
+
+2 Oct 2026 [Chair Appointment/Resignation](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03147723)
 
 1 Sep 2026 [Removal of draft wording in the directors report HY accounts](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03134268)
 
 31 Aug 2026 [Half Yearly Report and Accounts](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03133691)
 
-31 Jul 2026 [Jun26 Appendix 4C Cash Flow Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03120659)
+31 Jul 2026 [Jun26 Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260731/pdf/072901nvfg1vpy.pdf)
 
 31 Jul 2026 [Jun26 Quarterly Activities Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03120654)
-
-6 Jul 2026 [Update on Funding Facility and Clinical Program](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03112058)
-
-28 May 2026 [Reinstatement to Official Quotation](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03098471)
 
 ### What to watch
 

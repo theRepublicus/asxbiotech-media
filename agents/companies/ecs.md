@@ -55,9 +55,11 @@ Price source
 
 23 Dec 2026 [Notification of buy-back - ECS](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03182164)
 
-19 Oct 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261019/pdf/075grwrh7clwgt.pdf)
+21 Oct 2026 [Investor Presentation Tip Conference](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03155226)
 
 Earlier announcements (9)
+
+19 Oct 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261019/pdf/075grwrh7clwgt.pdf)
 
 7 Oct 2026 [ECS Launches UK Branded Portfolio with Curaleaf](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03149359)
 
@@ -65,17 +67,15 @@ Earlier announcements (9)
 
 28 Aug 2026 [Appendix 4E & Annual Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03131917)
 
+28 Jul 2026 [ECS Investor Presentation](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03118862)
+
 27 Jul 2026 [ECS launches All-In-One Vapes](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03118187)
 
 20 Jul 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260720/pdf/071vh17n9q6gvn.pdf)
 
 3 Jul 2026 [German GMP Update Reinforces ECS Manufacturing Strategy](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03111331)
 
-22 Jun 2026 [ECS Launches First Australian-Grown Terphogz Product](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03106151)
-
-28 Apr 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260428/pdf/06yx8c74p73lvs.pdf)
-
-27 Feb 2026 [H1 FY26 Results-Return to Profitability & Positive Cashflow](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03066518)
+1 Jul 2026 [Change of Director's Interest Notice](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03110227)
 
 ### What to watch
 

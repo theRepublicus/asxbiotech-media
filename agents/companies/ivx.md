@@ -51,31 +51,31 @@ Price source
 
 [All filings](https://www.asx.com.au/markets/company/ivx)
 
+17 Dec 2026 [Change of Director's Interest Notice - Paul Field](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179934)
+
+8 Dec 2026 [Change of Directors' Interest Notices x 2](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176242)
+
 30 Nov 2026 [Positive Early Wet AMD Results Drive Next Phase Studies](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03172457)
+
+Earlier announcements (9)
+
+26 Nov 2026 [Initial Director's Interest Notice - Philip Wood](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03171398)
+
+26 Nov 2026 [Final Director's Interest Notice - Melanie Leydin](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03171396)
+
+23 Nov 2026 [Appendix 3Y and Explanatory Note - Alan Yamashita](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03169283)
 
 19 Nov 2026 [Invion Receives $0.5m R&D Tax Incentive Rebate](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03167666)
 
-29 Oct 2026 [Appendix 4C and Quarterly Activities Report - September 2026](https://announcements.asx.com.au/asxpdf/20261029/pdf/075ybnvt9gjzh4.pdf)
+18 Nov 2026 [Change of Director's Interest Notice - Thian Chew](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03167340)
 
-Earlier announcements (9)
+11 Nov 2026 [IVX Director Appointment/Resignation & New Company Secretary](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03164428)
+
+29 Oct 2026 [Appendix 4C and Quarterly Activities Report - September 2026](https://announcements.asx.com.au/asxpdf/20261029/pdf/075ybnvt9gjzh4.pdf)
 
 21 Oct 2026 [Funding Agreements Cover Up to 85% of Clinical Trials Costs](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03154979)
 
 19 Oct 2026 [Recruitment Conclusion for Ph 1 NMSC Trial & Advance to Ph 2](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03153958)
-
-26 Aug 2026 [Appendix 4E and Annual Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03130701)
-
-31 Jul 2026 [Appendix 4C and Quarterly Activities Report - June 2026](https://announcements.asx.com.au/asxpdf/20260731/pdf/0728z2bjvwt9s9.pdf)
-
-19 May 2026 [Photosoft Platform Expands to Eye Diseases Via Partnership](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03095260)
-
-30 Apr 2026 [Appendix 4C and Quarterly Activities Report - March 2026](https://announcements.asx.com.au/asxpdf/20260430/pdf/06z2503jhycfxg.pdf)
-
-21 Apr 2026 [Skin Cancer Trial Moves to BCC With More Encouraging Signals](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03084643)
-
-27 Feb 2026 [Appendix 4D and Half Year Financial Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03066298)
-
-30 Jan 2026 [Appendix 4C and Quarterly Activities Report - December 2025](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03055302)
 
 ### What to watch
 

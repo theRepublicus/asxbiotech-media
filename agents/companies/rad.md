@@ -55,27 +55,27 @@ Price source
 
 16 Dec 2026 [DSMC Recommends Cohort 5 for Ph 1 177Lu-RAD202 HEAT Trial](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179562)
 
-4 Nov 2026 [RAD Alignment with US FDA for Development of RAD101](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03161787)
+7 Dec 2026 [Change of Director's Interest Notice - HL](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03175760)
 
 Earlier announcements (9)
+
+2 Dec 2026 [Change of Director's Interest Notices x 3](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03174150)
+
+11 Nov 2026 [Change of Director's Interest Notices x 4](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03164605)
+
+4 Nov 2026 [RAD Alignment with US FDA for Development of RAD101](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03161787)
 
 30 Oct 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261030/pdf/07620p3xf4sxd2.pdf)
 
 26 Oct 2026 [Radiopharm receives $8M advance on FY26 R&D tax incentive](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03157188)
 
-28 Aug 2026 [Appendix 4E and Preliminary Final Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03132475)
+20 Oct 2026 [Change of Director's Interest Notices x 4](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03154664)
 
-26 Aug 2026 [RAD Doses First Patient in Second Cohort of BetaBart (RV-01)](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03130209)
+1 Oct 2026 [Change of Director's Interest Notice (RC)](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03147360)
 
-20 Aug 2026 [RAD advances to Cohort 4 in 177Lu-RAD202 Phase 1 HEAT Trial](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03127406)
+30 Sep 2026 [Annual Report and Form 20-F](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03146374)
 
-17 Aug 2026 [RAD to meet with US FDA to align on RAD 101 Phase 3 Trial](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03125680)
-
-31 Jul 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260731/pdf/0728qncfkmpf0h.pdf)
-
-24 Jul 2026 [Reinstatement to Quotation](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03118085)
-
-24 Jul 2026 [RAD completes A$12.5 M placement and launches A$6 M SPP](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03118081)
+22 Sep 2026 [Change of Director's Interest Notices x 4](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03142208)
 
 ### Upcoming catalysts
 

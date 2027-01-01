@@ -55,27 +55,27 @@ Price source
 
 3 Dec 2026 [Algorae Receives $472,070 R&D Tax Incentive Refund](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03174435)
 
-30 Oct 2026 [Quarterly Activities Report and Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760kqt0bvyh30.pdf)
+17 Nov 2026 [Change of Director's Interest Notice - DH](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03166631)
 
 Earlier announcements (9)
+
+11 Nov 2026 [Change of Director's Interest Notice - DH, DG, TV](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03164747)
+
+30 Oct 2026 [Quarterly Activities Report and Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760kqt0bvyh30.pdf)
 
 19 Oct 2026 [Algorae executes Licence & Supply Agreement with Umedica](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03153801)
 
 16 Oct 2026 [Peter Mac partners with Algorae on 3rd AI validation program](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03153194)
 
+30 Sep 2026 [Change of Director's Interest Notice - DH](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03146501)
+
 31 Aug 2026 [Appendix 4E and 2026 Annual Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03133451)
 
 31 Jul 2026 [Quarterly Activities Report/Appendix 4C Cashflow Statement](https://announcements.asx.com.au/asxpdf/20260731/pdf/07289yky02wmn3.pdf)
 
-3 Jul 2026 [Peter Mac Testing Validates AlgoraeOS v2](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03111297)
+21 Jul 2026 [Initial Director's Interest Notice - TV](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03116846)
 
-2 Jul 2026 [Updated - NSW Health Public Hospital Supply Contract](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03110786)
-
-1 Jul 2026 [Algorae Awarded NSW Health Public Hospital Supply Contract](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03110023)
-
-18 May 2026 [Algorae Expands AI Drug Combination Pipeline](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03094712)
-
-6 May 2026 [1AI Executes License & Supply Agreement with Torrent Pharma](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03090883)
+21 Jul 2026 [Final Director's Interest Notice - BD](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03116844)
 
 ### Upcoming catalysts
 

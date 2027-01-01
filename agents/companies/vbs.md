@@ -51,31 +51,31 @@ Price source
 
 [All filings](https://www.asx.com.au/markets/company/vbs)
 
+17 Dec 2026 [Ceasing to be a substantial holder](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03180201)
+
 10 Dec 2026 [Vectus completes Placement](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177334)
 
 8 Dec 2026 [Trading Halt](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176223)
 
-29 Oct 2026 [Quarterly Activities & Appendix 4C Cash Flow Reports](https://announcements.asx.com.au/asxpdf/20261029/pdf/075zh5nkf724m8.pdf)
-
 Earlier announcements (9)
 
+9 Nov 2026 [Appointment of Prof Tamera Corte as Chief Clinical Advisor](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03163627)
+
+29 Oct 2026 [Quarterly Activities & Appendix 4C Cash Flow Reports](https://announcements.asx.com.au/asxpdf/20261029/pdf/075zh5nkf724m8.pdf)
+
 30 Sep 2026 [FDA Pre-IND Meeting Request Granted for VB0004](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03145898)
+
+18 Sep 2026 [Annual Report to shareholders](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03141102)
+
+4 Sep 2026 [Change of Director's Interest Notice - MS](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03136039)
 
 31 Aug 2026 [Preliminary Final Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03132769)
 
 28 Jul 2026 [Quarterly Activities & Appendix 4C Cash Flow Reports](https://announcements.asx.com.au/asxpdf/20260728/pdf/0724j1sbls9bqk.pdf)
 
-22 May 2026 [Placement of Shares](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03096750)
+29 May 2026 [Change in substantial holding](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03099267)
 
-7 May 2026 [Appointment of Dr Tara Speranza as CEO & CTO](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03091759)
-
-30 Apr 2026 [Quarterly Activities & Appendix 4C Cash Flow Reports](https://announcements.asx.com.au/asxpdf/20260430/pdf/06z2nngt84z735.pdf)
-
-14 Apr 2026 [VB4-P5 Renal Compound Transaction Settled](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03082128)
-
-26 Feb 2026 [Half Year Report & Appendix 4D](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03065708)
-
-30 Jan 2026 [Quarterly Activities & Appendix 4C Cash Flow Reports](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03055015)
+28 May 2026 [Change in substantial holding KHPL](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03098485)
 
 ### What to watch
 

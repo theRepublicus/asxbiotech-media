@@ -51,15 +51,21 @@ Price source
 
 [All filings](https://www.asx.com.au/markets/company/snt)
 
+30 Dec 2026 [Change in substantial holding](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183509)
+
 16 Dec 2026 [Syntara stops development of SNT-9465 for skin scarring](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179383)
 
 11 Dec 2026 [Syntara presents new amsulostat symptom analyses at ASH 2026](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03178000)
 
-10 Nov 2026 [Syntara Pauses SNT-9465 Phase 1b Recruitment](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03164005)
-
 Earlier announcements (9)
 
+23 Nov 2026 [Change of Director's Interest Notice](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03169087)
+
+10 Nov 2026 [Syntara Pauses SNT-9465 Phase 1b Recruitment](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03164005)
+
 30 Oct 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261030/pdf/0761jc4fjg32wz.pdf)
+
+13 Oct 2026 [Investor Presentation Canaccord Drug & Device Conference](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03151482)
 
 7 Oct 2026 [Further significant results from SNT-4728 iRBD Phase 2 trial](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03149405)
 
@@ -67,15 +73,9 @@ Earlier announcements (9)
 
 27 Aug 2026 [Appendix 4E and Annual Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03131517)
 
+27 Jul 2026 [Investor Presentation](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03118334)
+
 27 Jul 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260727/pdf/0722jn3z51j90v.pdf)
-
-6 Jul 2026 [Encouraging SNT-4728 Phase 2 iRBD results](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03111981)
-
-3 Jul 2026 [Trading Halt](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03111315)
-
-10 Jun 2026 [Results of Share Purchase Plan](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03102757)
-
-14 May 2026 [Share Purchase Plan Offer Booklet](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03093800)
 
 ### Upcoming catalysts
 

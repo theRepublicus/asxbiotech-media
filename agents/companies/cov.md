@@ -71,11 +71,11 @@ Earlier announcements (9)
 
 3 Sep 2026 [CLEO Receives First Batch of Commercial Test Kits](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03135170)
 
+24 Aug 2026 [Change of Director's Interest Notice x 4](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03129124)
+
+21 Aug 2026 [Change in Director's Interest Notice](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03128372)
+
 20 Aug 2026 [Appendix 4E and 2026 Annual Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03127780)
-
-29 Jul 2026 [Quarterly activities and cashflow report](https://announcements.asx.com.au/asxpdf/20260729/pdf/0725bk3h1v57mw.pdf)
-
-13 Jul 2026 [CLEO Enters Analytical Validation Phase](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03114225)
 
 ### Upcoming catalysts
 

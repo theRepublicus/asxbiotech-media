@@ -61,21 +61,21 @@ Earlier announcements (9)
 
 18 Nov 2026 [Australian Felix Implementation Phase Success](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03167095)
 
+12 Nov 2026 [Change of Director's Interest Notices x2](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03165087)
+
 9 Nov 2026 [Felix Global Commercial Momentum Extends to New Zealand](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03163462)
 
 13 Oct 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261013/pdf/0757scxnh319yp.pdf)
+
+6 Oct 2026 [Initial Director's Interest Notice](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03148694)
 
 29 Sep 2026 [Memphasys receives A$3.5 million from Peters Investments](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03145220)
 
 25 Sep 2026 [Potential Expedited FDA Pathway to US IVF Market](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03143890)
 
+21 Sep 2026 [Change of Director's Interest Notice](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03141672)
+
 18 Sep 2026 [Memphasys Secures European Felix Agreement](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03140877)
-
-3 Sep 2026 [Felix Registration Achieved in Turkey, Sales Commence](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03135243)
-
-1 Sep 2026 [EUR526,500 Nordic Agreement Expands Felix European Footprint](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03134067)
-
-31 Aug 2026 [Appendix 4E and 2026 Annual Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03133754)
 
 ### Upcoming catalysts
 

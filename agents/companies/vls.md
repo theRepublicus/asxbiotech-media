@@ -53,15 +53,29 @@ Price source
 
 10 Dec 2026 [Profit Guidance](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177452)
 
+6 Oct 2026 [Change of Director's Interest Notice](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03148982)
+
+3 Sep 2026 [Change of Director's Interest Notice](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03135335)
+
+Earlier announcements (9)
+
 17 Aug 2026 [Half Yearly Report and Accounts](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03125999)
 
 12 Jun 2026 [Guidance](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03103547)
 
-Earlier announcements (2)
+10 Jun 2026 [Change of Director's Interest Notice](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03102511)
+
+5 Jun 2026 [Change of Director's Interest Notice](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03101687)
+
+29 May 2026 [Change of Director's Interest Notice](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03099217)
 
 28 May 2026 [Results of Meeting](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03098622)
 
-16 Feb 2026 [Preliminary Final Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03060730)
+11 May 2026 [Change of Director's Interest Notice](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03092724)
+
+30 Apr 2026 [Change of Director's Interest Notice](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03088747)
+
+21 Apr 2026 [Change of Director's Interest Notice](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03084599)
 
 ### What to watch
 

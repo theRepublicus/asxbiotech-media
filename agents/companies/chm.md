@@ -47,27 +47,27 @@ Price source
 
 29 Oct 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261029/pdf/075zjdwmbptf4p.pdf)
 
-1 Oct 2026 [Suspension from Quotation](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03147109)
+8 Oct 2026 [Ceasing to be a substantial holder from MFG](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03150175)
 
 Earlier announcements (9)
+
+6 Oct 2026 [Notice of initial substantial holder from MFG](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03149176)
+
+5 Oct 2026 [Final Director's Interest Notice - LR](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03148492)
+
+5 Oct 2026 [Final Director's Interest Notice - BG](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03148489)
+
+5 Oct 2026 [Initial Director's Interest Notice - RM](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03148488)
+
+1 Oct 2026 [FY2026 Annual Report, creditor update and Board changes](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03147157)
+
+1 Oct 2026 [Suspension from Quotation](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03147109)
 
 31 Aug 2026 [Appendix 4E and Preliminary Final Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03133644)
 
 19 Aug 2026 [CHM ceases enrolment in Phase 1 trial and Company update](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03126806)
 
 17 Aug 2026 [Trading Halt](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03125779)
-
-31 Jul 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260731/pdf/072974n6yvtcf1.pdf)
-
-29 Jul 2026 [Chimeric receives $1.62M advance on FY26 R&D tax incentive](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03119438)
-
-16 Jul 2026 [CHM CDH17 Phase 1 clinical trial update - New DL 3 data](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03115473)
-
-1 Jul 2026 [Appointment of Financial Adviser for Strategic Review](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03110018)
-
-1 Jun 2026 [CHM announces positive Phase 1/2 data at ASCO](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03099454)
-
-29 Apr 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260429/pdf/06z05k82bp53qk.pdf)
 
 ### What to watch
 

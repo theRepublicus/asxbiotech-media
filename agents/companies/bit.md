@@ -59,23 +59,23 @@ Price source
 
 Earlier announcements (9)
 
+23 Oct 2026 [Annual Report/Notice of AGM/Proxy Form](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03156159)
+
+19 Oct 2026 [Director Appointment Michael Thurn & Appendix 3X](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03153774)
+
 14 Oct 2026 [Appointment of CEO and Executive Director](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03152145)
 
 14 Sep 2026 [Resignation of Managing Director and Appendix 3Z](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03139151)
 
+3 Sep 2026 [Investor Presentation](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03135305)
+
 27 Aug 2026 [Full Year Statutory Accounts and Appendix 4E](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03131455)
+
+18 Aug 2026 [Change in substantial holding](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03126412)
 
 21 Jul 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260721/pdf/071x2g8jgk6n20.pdf)
 
-13 Jul 2026 [Sedarex First Milestone Met](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03114341)
-
-4 Jun 2026 [$525K R&D Rebate Received](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03101010)
-
-29 Apr 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260429/pdf/06yzq6d45ys243.pdf)
-
-18 Mar 2026 [Hepatitis B Virus Program Update](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03073358)
-
-26 Feb 2026 [Half Yearly Report and Accounts](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03065839)
+15 Jul 2026 [Change of Director's Interest Notice](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03115294)
 
 ### What to watch
 

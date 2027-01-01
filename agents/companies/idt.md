@@ -51,21 +51,31 @@ Price source
 
 [All filings](https://www.asx.com.au/markets/company/idt)
 
+18 Dec 2026 [Change of Director's Interest Notice - GS](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03180598)
+
+18 Dec 2026 [Change of Director's Interest Notice - JR](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03180596)
+
+14 Dec 2026 [Change in substantial holding](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03178586)
+
+Earlier announcements (9)
+
 18 Nov 2026 [FY27 Earnings Guidance & Operating Update](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03167086)
+
+6 Oct 2026 [Change in substantial holding](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03149115)
+
+24 Aug 2026 [Change of Director's Interest Notice - GS](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03129157)
 
 20 Aug 2026 [FY26 Appendix 4E and Annual Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03127642)
 
+10 Aug 2026 [Change of Director's Interest Notice - JR](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03123580)
+
+10 Aug 2026 [Change of Director's Interest Notice - MS](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03123576)
+
+10 Aug 2026 [Change of Director's Interest Notice - GS](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03123575)
+
 21 Jul 2026 [Upgrade to FY26 Guidance](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03116761)
 
-Earlier announcements (4)
-
-28 Apr 2026 [March Quarter Update & Positive FY26 Guidance](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03086937)
-
-18 Feb 2026 [1HFY26 Results Presentation](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03061636)
-
-18 Feb 2026 [1HFY26 Results](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03061635)
-
-18 Feb 2026 [1HFY26 Appendix 4D and Half Year Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03061633)
+6 May 2026 [Change of Director's Interest Notice - GS](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03091087)
 
 ### What to watch
 

@@ -53,29 +53,29 @@ Price source
 
 17 Dec 2026 [Stanford Medicine to conduct clinical trial of HMBD-002](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179750)
 
-20 Oct 2026 [Quarterly Activities Report and Appendix 4C](https://announcements.asx.com.au/asxpdf/20261020/pdf/075jqjk0ywhgws.pdf)
+6 Nov 2026 [Change of Director's Interest Notice](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03163000)
 
-1 Sep 2026 [Percheron raises $2.3m to fully fund clinical trial in AML](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03134028)
+20 Oct 2026 [Quarterly Activities Report and Appendix 4C](https://announcements.asx.com.au/asxpdf/20261020/pdf/075jqjk0ywhgws.pdf)
 
 Earlier announcements (9)
 
+15 Oct 2026 [Change of Director's Interest Notice](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03152760)
+
+8 Oct 2026 [Change of Director's Interest Notice](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03150107)
+
+5 Oct 2026 [Final Director's Interest Notice](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03148226)
+
+5 Oct 2026 [Initial Director's Interest Notice](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03148225)
+
+1 Sep 2026 [Percheron raises $2.3m to fully fund clinical trial in AML](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03134028)
+
+31 Aug 2026 [Initial Director's Interest Notice](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03133624)
+
+31 Aug 2026 [Transitional appointment of Executive Director](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03133613)
+
+31 Aug 2026 [Change of Director's Interest Notice](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03133559)
+
 28 Aug 2026 [Trading Halt](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03131993)
-
-28 Aug 2026 [Vanderbilt Health to conduct clinical trial of HMBD-002](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03131838)
-
-19 Aug 2026 [Appendix 4E and Annual Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03127103)
-
-19 Aug 2026 [Appendix 4E and Annual Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03126943)
-
-10 Aug 2026 [Percheron Therapeutics Announces CEO Succession](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03123298)
-
-31 Jul 2026 [Quarterly Activities Report and Appendix 4C](https://announcements.asx.com.au/asxpdf/20260731/pdf/07280sgc52r789.pdf)
-
-30 Apr 2026 [Quarterly Activities Report and Appendix 4C](https://announcements.asx.com.au/asxpdf/20260430/pdf/06z1bzpl077ffc.pdf)
-
-14 Apr 2026 [Results of Entitlement Offer](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03082378)
-
-16 Mar 2026 [Prospectus - Non-renounceable Entitlement Offer](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03072469)
 
 ### Upcoming catalysts
 

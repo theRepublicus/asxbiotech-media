@@ -67,15 +67,15 @@ Earlier announcements (9)
 
 26 Aug 2026 [Appendix 4D and Half-year Financial Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03130095)
 
+24 Aug 2026 [Avecho strengthens BD capability with senior appointment](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03128933)
+
 29 Jul 2026 [June 2026 Quarterly Activities Report & Appendix 4C](https://announcements.asx.com.au/asxpdf/20260729/pdf/0725bxl39dhrh3.pdf)
 
 24 Jun 2026 [Positive interim results from Phase III insomnia program](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03107127)
 
 22 Jun 2026 [Trading Halt](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03106194)
 
-22 May 2026 [Receipt of Research & Development Tax Incentive](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03096632)
-
-21 May 2026 [Avecho completes treatment for Phase III interim analysis](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03096258)
+1 Jun 2026 [Final Director's Interest Notice](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03099569)
 
 ### What to watch
 

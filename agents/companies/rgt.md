@@ -53,11 +53,13 @@ Price source
 
 1 Dec 2026 [Positive Independent U.S Preclinical Results Support CimetrA](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03173129)
 
+11 Nov 2026 [Becoming a substantial holder](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03164636)
+
 27 Oct 2026 [RGT Executes Global Licence for Non-Core Cannabis Genetics](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03157408)
 
-23 Oct 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261023/pdf/075nsslggxbytq.pdf)
-
 Earlier announcements (9)
+
+23 Oct 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261023/pdf/075nsslggxbytq.pdf)
 
 1 Oct 2026 [Execution of Loan Facility Agreement](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03146995)
 
@@ -74,8 +76,6 @@ Earlier announcements (9)
 28 Jul 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260728/pdf/0723lc2n10gdkc.pdf)
 
 7 Jul 2026 [RGT Executes Global CannEpil Licensing Deal for US$5.5M](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03112422)
-
-29 Apr 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260429/pdf/06yzdxzv0y8q8y.pdf)
 
 ### What to watch
 

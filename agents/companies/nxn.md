@@ -51,13 +51,23 @@ Price source
 
 [All filings](https://www.asx.com.au/markets/company/nxn)
 
+11 Dec 2026 [Change in substantial holding](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03178006)
+
+27 Nov 2026 [Change of Director's Interest Notice](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03171580)
+
+25 Nov 2026 [Change of Director's Interest Notice](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03170118)
+
+Earlier announcements (9)
+
+24 Nov 2026 [Change of Director's Interest Notice](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03169607)
+
+16 Nov 2026 [Nexsen Appointments to Advisory Board](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03165937)
+
 2 Nov 2026 [ISO 13485 Certification brings StrepSure closer to market](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03160955)
 
 28 Oct 2026 [Quarterly Report - Q1 FY27](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03158124)
 
 25 Sep 2026 [Reinstatement to Quotation](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03143900)
-
-Earlier announcements (9)
 
 25 Sep 2026 [Proposed FlashDx joint venture builds on CE-marked GBS test](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03143899)
 
@@ -66,16 +76,6 @@ Earlier announcements (9)
 24 Sep 2026 [Clear pathway defined to optimise StrepSure](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03143297)
 
 22 Sep 2026 [Trading Halt](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03142032)
-
-31 Aug 2026 [Annual Report - FY 2026](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03132778)
-
-29 Jul 2026 [Quarterly Report - Q4 FY26](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03119166)
-
-25 Jun 2026 [$1.5m non-dilutive ARC funding for manufacturing](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03107599)
-
-13 May 2026 [Nexsen secures first hospital partner in Asia](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03093364)
-
-4 May 2026 [Nexsen and Universiti Malaya launch joint facility](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03089744)
 
 ### Upcoming catalysts
 

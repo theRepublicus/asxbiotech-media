@@ -51,31 +51,31 @@ Price source
 
 [All filings](https://www.asx.com.au/markets/company/bdx)
 
+26 Nov 2026 [Investor Presentation November 2026](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03171098)
+
 23 Nov 2026 [TOV: GSS - Panel Application Withdrawn](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03169039)
 
 19 Nov 2026 [BCAL Position on GSS-MAP Merger](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03167965)
 
+Earlier announcements (9)
+
+18 Nov 2026 [Change of Director's Interest Notice](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03167195)
+
 13 Nov 2026 [TOV: GSS - Panel Receives Application](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03165687)
 
-Earlier announcements (9)
+11 Nov 2026 [Change of Director's Interest Notice](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03164664)
 
 30 Oct 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261030/pdf/076190l2gcb5mz.pdf)
 
+28 Oct 2026 [BCAL Welcomes Dr John Melki's Appointment to GSS Board](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03158591)
+
 16 Oct 2026 [GSS: Response to Media Speculation & BCAL letter to GSS](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03153642)
 
+6 Oct 2026 [Investor Presentation - Transforming Cancer Detection](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03148843)
+
+1 Oct 2026 [Change in substantial holding](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03147467)
+
 30 Sep 2026 [BREASTESTplus 2 clinically validated](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03145834)
-
-23 Sep 2026 [BCAL Introduces Avantect Multi-Cancer Early Detection Test](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03142730)
-
-28 Aug 2026 [Appendix 4E and Annual Report to shareholders](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03132454)
-
-26 Aug 2026 [BCAL Takes Interest in Genetic Signatures to 18.46%](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03130203)
-
-21 Aug 2026 [BCAL Secures Funding for FY2027 Update](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03128486)
-
-30 Jul 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260730/pdf/0726k24cmsdld4.pdf)
-
-2 Jul 2026 [BCAL to Acquire Shares in Genetic Signatures](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03110817)
 
 ### What to watch
 

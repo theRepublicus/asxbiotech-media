@@ -51,6 +51,14 @@ Shares on issue
 
 [All filings](https://www.asx.com.au/markets/company/id1)
 
+23 Dec 2026 [Notification regarding unquoted securities - ID1](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03182219)
+
+11 Dec 2026 [Initial Director's Interest Notice](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177755)
+
+11 Dec 2026 [Final Director's Interest Notice](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177751)
+
+Earlier announcements (1)
+
 11 Dec 2026 [Board Changes](https://announcements.asx.com.au/asxpdf/20261211/pdf/077qvhlznx9jnq.pdf)
 
 ### Upcoming catalysts

@@ -51,31 +51,31 @@ Price source
 
 [All filings](https://www.asx.com.au/markets/company/osl)
 
+10 Dec 2026 [Investor Presentation G-BA Trial Update](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177476)
+
 10 Dec 2026 [G-BA Appoints Study Partners for Major German Clinical Trial](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177257)
 
 9 Dec 2026 [Trading Halt](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176796)
 
+Earlier announcements (9)
+
+8 Dec 2026 [Change in substantial holding](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176541)
+
 8 Dec 2026 [FDA approves OncoSil post approval study in the US](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176237)
 
-Earlier announcements (9)
+26 Nov 2026 [Change of Director's Interest Notice](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03171214)
+
+23 Nov 2026 [Change in substantial holding](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03169277)
 
 30 Oct 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760p4yct1xt44.pdf)
 
-9 Sep 2026 [Australian Manufacturing Facility Achieves ISO 13485](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03137454)
+27 Oct 2026 [Annual Report (Typeset)](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03157804)
 
-7 Sep 2026 [OSL Secures $5.6 million from Major Institutional Investors](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03136732)
+26 Oct 2026 [Change of Director's Interest Notice](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03157168)
 
-28 Aug 2026 [Appendix 4E and Annual Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03132466)
+14 Sep 2026 [Change in substantial holding](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03139328)
 
-17 Aug 2026 [OncoSil Receives FDA Approval for Distal Cholangiocarcinoma](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03125632)
-
-30 Jul 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260730/pdf/0726kkkff32q3l.pdf)
-
-13 Jul 2026 [OncoSil Medical Completes Manufacturing Validation](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03114180)
-
-3 Jul 2026 [OncoSil Medical Files for FDA Approval](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03111259)
-
-2 Jul 2026 [OncoSil Selected for Major European Pancreatic Cancer Study](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03110671)
+14 Sep 2026 [Change in substantial shareholding from AEF](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03138980)
 
 ### Upcoming catalysts
 

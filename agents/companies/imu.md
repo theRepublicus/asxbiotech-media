@@ -55,27 +55,27 @@ Price source
 
 3 Dec 2026 [Further Complete Response in Mantle Cell Lymphoma](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03174499)
 
-30 Oct 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760wfx539bc2r.pdf)
+20 Nov 2026 [Change of Director's Interest Notice x2 - KD & JD](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03168566)
 
 Earlier announcements (9)
+
+18 Nov 2026 [Final Director's Interest Notice - LR](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03167356)
+
+11 Nov 2026 [Director Resignation and Committee Changes](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03164618)
+
+30 Oct 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760wfx539bc2r.pdf)
 
 19 Oct 2026 [Further Responses in azer-cel Phase 1b Trial](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03153895)
 
 5 Oct 2026 [azer-cel BTKi Cohort Reports new Complete & Partial Response](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03148259)
 
+1 Oct 2026 [Change of Director's Interest Notice - JD](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03147414)
+
+1 Sep 2026 [Change of Director's Interest Notice x4](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03134310)
+
 28 Aug 2026 [Appendix 4E and Annual Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03132619)
 
-31 Jul 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260731/pdf/07289d85zs6jcs.pdf)
-
-27 Jul 2026 [Third response in concurrent BTKi Cohort of azer-cel Trial](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03118397)
-
-27 Jul 2026 [CEO Resignation](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03118355)
-
-7 Jul 2026 [$11.1 Million Placement Completed to Advance azer-cel](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03112470)
-
-3 Jul 2026 [Trading Halt](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03111330)
-
-1 Jul 2026 [New Complete Response in the Concurrent BTKi azer-cel Cohort](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03110158)
+27 Aug 2026 [Notice of Initial Substantial Holding from SOL](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03131736)
 
 ### What to watch
 

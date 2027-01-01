@@ -51,13 +51,17 @@ Price source
 
 [All filings](https://www.asx.com.au/markets/company/anr)
 
+23 Oct 2026 [Annual Report to shareholders](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03156396)
+
 13 Oct 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261013/pdf/07582jfp0yndtg.pdf)
 
 15 Sep 2026 [Anatara receives $318,402 in R&D Tax Incentive for FY26](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03139622)
 
-18 Aug 2026 [Appendix 4E & Financial Report 30 June 2026](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03126520)
+Earlier announcements (7)
 
-Earlier announcements (5)
+24 Aug 2026 [Change of Director's Interest Notice](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03129159)
+
+18 Aug 2026 [Appendix 4E & Financial Report 30 June 2026](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03126520)
 
 31 Jul 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260731/pdf/0729j1pkyhpkj0.pdf)
 

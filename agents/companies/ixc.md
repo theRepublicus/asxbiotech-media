@@ -51,15 +51,23 @@ Price source
 
 [All filings](https://www.asx.com.au/markets/company/ixc)
 
+23 Dec 2026 [Change in substantial holding](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03182465)
+
 23 Dec 2026 [Bonus Issue Prospectus](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03182070)
+
+21 Dec 2026 [Initial Director's Interest Notice x 2](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181416)
+
+Earlier announcements (9)
+
+21 Dec 2026 [Completion of Rekover Acquisition and Board Appointments](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181413)
 
 14 Dec 2026 [Investor Presentation - Rekover Acquistion](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03178410)
 
 14 Dec 2026 [$9.1 Million Placement Oversubscribed and CEO Appointment](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03178343)
 
-Earlier announcements (9)
-
 10 Dec 2026 [Trading Halt](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177254)
+
+25 Nov 2026 [Ceasing to be a substantial holder](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03170580)
 
 30 Oct 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261030/pdf/0761bwyylj2b1s.pdf)
 
@@ -68,14 +76,6 @@ Earlier announcements (9)
 22 Oct 2026 [Trading Halt](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03155598)
 
 31 Aug 2026 [Appendix 4E and Annual Report to shareholders](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03133795)
-
-23 Jul 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260723/pdf/071zzwsbjhlwq3.pdf)
-
-24 Apr 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260424/pdf/06ytwgrgjsf8pq.pdf)
-
-12 Feb 2026 [Appendix 4D and Half Year Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03059627)
-
-22 Jan 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03052089)
 
 ### What to watch
 

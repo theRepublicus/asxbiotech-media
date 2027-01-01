@@ -53,11 +53,17 @@ Price source
 
 22 Dec 2026 [dorsaVi Cuts RRAM RESET Energy by 50% in Device Testing](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181636)
 
+17 Dec 2026 [Final Director's Interest Notice](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179984)
+
+17 Dec 2026 [Initial Director's Interest Notice](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179983)
+
+Earlier announcements (9)
+
+17 Dec 2026 [Initial Director's Interest Notice](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179982)
+
 19 Nov 2026 [dorsaVi Appoints First French Distributor, Expands in Europe](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03167641)
 
 23 Oct 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261023/pdf/075pbx5k4j8btl.pdf)
-
-Earlier announcements (9)
 
 6 Oct 2026 [dorsaVi Raises A$3M for Robotics Strategy and RRAM Tape-Out](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03148734)
 
@@ -70,12 +76,6 @@ Earlier announcements (9)
 31 Aug 2026 [DVL June 2026 Appendix 4E and Annual Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03133763)
 
 24 Aug 2026 [dorsaVi Completes CMOS Fabrication for RRAM Validation Chip](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03128766)
-
-12 Aug 2026 [dorsaVi Commences Fabrication of First RRAM-CMOS Chip](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03124338)
-
-30 Jul 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260730/pdf/0726qg05v1b9ns.pdf)
-
-28 Jul 2026 [dorsaVi v6.5 Sensor Advances Physical AI Strategy](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03118714)
 
 ### What to watch
 

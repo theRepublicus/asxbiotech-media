@@ -53,29 +53,29 @@ Price source
 
 21 Dec 2026 [R&D Loan Extended and A$1.1 Million Drawdown Received](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181047)
 
-15 Dec 2026 [$2,000,712 R&D Tax Incentive received](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03178837)
+18 Dec 2026 [Change of Director's Interest Notice - JC](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03180548)
 
-10 Dec 2026 [US patent grant strengthens TRP-8803 protection](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177248)
+15 Dec 2026 [$2,000,712 R&D Tax Incentive received](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03178837)
 
 Earlier announcements (9)
 
+10 Dec 2026 [US patent grant strengthens TRP-8803 protection](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177248)
+
+7 Dec 2026 [Investor Presentation](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03175708)
+
+4 Dec 2026 [Change of Director's Interest Notice - CN, DT, GJ, HJ & JC](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03175155)
+
+26 Nov 2026 [Change of Director's Interest Notice - JC](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03171158)
+
 28 Oct 2026 [Quarterly Activities Report and Appendix 4C](https://announcements.asx.com.au/asxpdf/20261028/pdf/075w5pd3kvncpr.pdf)
+
+14 Oct 2026 [Change of Director's Interest Notice - HJ](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03152241)
 
 7 Oct 2026 [TRP-8803 60-Minute Infusion Achieved in Phase 2 BED Study](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03149341)
 
 14 Sep 2026 [All Patients Improve, 50% Achieve 12-Week BED Remission](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03138986)
 
 28 Aug 2026 [Appendix 4E and 2026 Annual Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03132134)
-
-26 Aug 2026 [Entropy Advances TRP-8803 to US Phase 2 in Depression](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03130412)
-
-24 Aug 2026 [Trading Halt](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03128887)
-
-19 Aug 2026 [TRP 8803 manufacturing secured for Phase 2/3 advancement](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03126696)
-
-4 Aug 2026 [72-Patient Trial Fast-Tracks TRP-8803 Commercialisation](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03121659)
-
-31 Jul 2026 [Trading Halt](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03120378)
 
 ### What to watch
 

@@ -51,13 +51,21 @@ Price source
 
 [All filings](https://www.asx.com.au/markets/company/pab)
 
+22 Dec 2026 [Change of Director's Interest Notice - BL](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181946)
+
 17 Dec 2026 [Phase 1a Clinical Trial Dosing Completed](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179821)
+
+8 Dec 2026 [Strategic Appointments](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176202)
+
+Earlier announcements (9)
 
 27 Nov 2026 [First Participants Dosed in Cohort 2 Phase 1a Clinical Trial](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03171694)
 
-29 Oct 2026 [Appendix 4C - Quarterly - 30 September 2026](https://announcements.asx.com.au/asxpdf/20261029/pdf/075xypmjckm9f1.pdf)
+9 Nov 2026 [Change in substantial holding](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03163765)
 
-Earlier announcements (9)
+9 Nov 2026 [Change of Director's Interest Notice x2](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03163763)
+
+29 Oct 2026 [Appendix 4C - Quarterly - 30 September 2026](https://announcements.asx.com.au/asxpdf/20261029/pdf/075xypmjckm9f1.pdf)
 
 22 Oct 2026 [RLS-2202 Phase 1a Trial Advances to Cohort 2](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03155467)
 
@@ -68,14 +76,6 @@ Earlier announcements (9)
 29 Sep 2026 [Patrys Completes Cohort 1 Dosing and Follow-Up](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03145049)
 
 28 Sep 2026 [Appendix 4E Variance Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03144890)
-
-23 Sep 2026 [First Participants Dosed in RLS-2202 Phase 1A Clinical Trial](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03142593)
-
-17 Sep 2026 [PAB Establishes Clinical Advisory Committee](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03140407)
-
-31 Aug 2026 [Appendix 4E - Preliminary Final Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03133782)
-
-28 Aug 2026 [Ethics Approval Secured for Phase 1A Clinical Trial](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03131848)
 
 ### Upcoming catalysts
 

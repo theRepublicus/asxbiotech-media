@@ -51,13 +51,21 @@ Price source
 
 [All filings](https://www.asx.com.au/markets/company/piq)
 
+3 Dec 2026 [Ceasing to be a substantial holder](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03174310)
+
+2 Dec 2026 [Change of Director's Interest Notice x2](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03174068)
+
+30 Nov 2026 [Final Director's Interest Notice](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03172982)
+
+Earlier announcements (9)
+
 27 Nov 2026 [Results of Share Purchase Plan](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03171689)
+
+11 Nov 2026 [Change of Director's Interest Notice](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03164385)
 
 2 Nov 2026 [Proteomics International Launches Share Purchase Plan](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03160934)
 
 30 Oct 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261030/pdf/07625c3cw5tlz3.pdf)
-
-Earlier announcements (9)
 
 23 Oct 2026 [National Rollout of PromarkerD and PromarkerEso](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03156057)
 
@@ -65,17 +73,9 @@ Earlier announcements (9)
 
 13 Oct 2026 [PromarkerEndo Validation and Refinement Complete](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03151483)
 
+23 Sep 2026 [Investor Presentation](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03142705)
+
 14 Sep 2026 [PromarkerD and PromarkerEso Commercial Rollout Update](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03139112)
-
-31 Aug 2026 [Appendix 4E and Annual Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03133490)
-
-13 Aug 2026 [Australian patent for PromarkerEndo](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03124723)
-
-27 Jul 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260727/pdf/0722nmwc1wp6k0.pdf)
-
-22 Jul 2026 [Proteomics signs national distribution deal with Healius](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03117015)
-
-8 Jul 2026 [US patent secured for PromarkerEndo](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03112965)
 
 ### Upcoming catalysts
 

@@ -51,31 +51,31 @@ Price source
 
 [All filings](https://www.asx.com.au/markets/company/acr)
 
-15 Dec 2026 [Acrux sells pre-FDA portfolio for US$1.8m (A$2.763m)](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03178934)
+22 Dec 2026 [Appendix 3Y Oldham](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181772)
 
-19 Oct 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261019/pdf/075gy469kxc6s0.pdf)
+22 Dec 2026 [Appendix 3Y Brumley](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181771)
 
-12 Oct 2026 [FDA clears regulatory pathway for Female Testosterone MDTS](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03151043)
+22 Dec 2026 [Appendix 3Y Brooke](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181769)
 
 Earlier announcements (9)
 
-2 Oct 2026 [Acrux has received $1.977m RDTI rebate for FY26](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03147552)
+22 Dec 2026 [Appendix 3Y Dobinson](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181768)
 
-26 Aug 2026 [FY26 Annual Report and Appendix 4E](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03130306)
+17 Dec 2026 [Appendix 3Y Dobinson](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179786)
 
-6 Aug 2026 [Investor Presentation - Female Testosterone for HSDD](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03122490)
+17 Dec 2026 [Appendix 3Y Oldham](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179785)
 
-31 Jul 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260731/pdf/0728m7dx2xm4rg.pdf)
+15 Dec 2026 [Appointment of Joint Company Secretary](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179040)
 
-29 May 2026 [Update - Licensing Lenzetto for Australia for AUD5.4m](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03099037)
+15 Dec 2026 [Acrux sells pre-FDA portfolio for US$1.8m (A$2.763m)](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03178934)
 
-28 May 2026 [Acrux licenses Lenzetto for Australian market for AUD5.4m](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03098390)
+23 Nov 2026 [Appendix 3Y Brooke](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03168910)
 
-14 May 2026 [Capital Gains Tax exemptions remain in place for Acrux](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03093832)
+23 Nov 2026 [Appendix 3Y Brumley](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03168908)
 
-11 May 2026 [Acrux raises $1.6 million via Share Placement](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03092586)
+19 Nov 2026 [Company Secretary/CFO Appointment/Resignation](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03167998)
 
-7 May 2026 [Trading Halt](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03091423)
+19 Oct 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261019/pdf/075gy469kxc6s0.pdf)
 
 ### What to watch
 

@@ -51,23 +51,31 @@ Price source
 
 [All filings](https://www.asx.com.au/markets/company/epn)
 
+24 Dec 2026 [Change in substantial holding](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03182893)
+
+23 Dec 2026 [Change of Director's Interest Notice - Alan Beasley](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03182483)
+
+23 Dec 2026 [Becoming a substantial holder](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03182479)
+
+Earlier announcements (9)
+
 30 Oct 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261030/pdf/07617993q0dvm8.pdf)
 
 25 Sep 2026 [Update to Appendix 4C Managing Director Loan](https://announcements.asx.com.au/asxpdf/20260925/pdf/074hr5vhkhv5jb.pdf)
 
-31 Aug 2026 [Half Yearly Report and Accounts](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03133661)
+17 Sep 2026 [Change of Director's Interest Notice - Zoe Hutchings](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03140691)
 
-Earlier announcements (5)
+10 Sep 2026 [Change of Director's Interest Notice - Alan Beasley](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03138218)
+
+31 Aug 2026 [Half Yearly Report and Accounts](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03133661)
 
 30 Jul 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260730/pdf/07275jp9csxpy0.pdf)
 
-30 Apr 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03088410)
+9 Jul 2026 [Change in substantial holding](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03113354)
 
-27 Feb 2026 [Preliminary Final Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03066818)
+8 Jul 2026 [Becoming a substantial holder](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03113206)
 
-5 Feb 2026 [Epsilon Pharma signs manufacturing agreement with Puro NZ](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03057146)
-
-28 Jan 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03053443)
+6 Jul 2026 [Change of Director's Interest Notice - Zoe Hutchings](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03112263)
 
 ### What to watch
 

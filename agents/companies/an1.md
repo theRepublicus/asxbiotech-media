@@ -51,27 +51,31 @@ Price source
 
 [All filings](https://www.asx.com.au/markets/company/an1)
 
+3 Dec 2026 [Appendix 3Z - Director's final interest](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03174491)
+
+3 Dec 2026 [Appendix 3X - Director's Interest](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03174488)
+
 3 Dec 2026 [Withdrawal of S203D and 249D Notices, Special Dividend, and](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03174481)
+
+Earlier announcements (9)
+
+30 Nov 2026 [Appendix 3X Correction](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03172573)
+
+25 Nov 2026 [Appendix 3X - Constatin Scrinis](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03170435)
+
+25 Nov 2026 [Appendix 3Z - Scott Greasley](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03170433)
+
+24 Nov 2026 [AGM update Withdrawal of Resolution 3 & Director Appointment](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03170022)
 
 5 Nov 2026 [Sale of Intellectual Property and Earn-Out Arrangement](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03162406)
 
 5 Nov 2026 [Pause in Trading](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03162379)
 
-Earlier announcements (7)
-
 22 Oct 2026 [AN1 - Appendix 4C & Activity Report for Q1 FY2027](https://announcements.asx.com.au/asxpdf/20261022/pdf/075n8w6dy315f8.pdf)
 
+28 Aug 2026 [AN1 2026 Annual Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03132656)
+
 28 Aug 2026 [AN1 FY26-Appendix-4E-](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03132653)
-
-30 Jul 2026 [Appendix 4C & Activity Report for Q4 FY2026](https://announcements.asx.com.au/asxpdf/20260730/pdf/0726z85859khpc.pdf)
-
-27 Apr 2026 [AN1 - Appendix 4C & Activity Report for Q3 FY2026](https://announcements.asx.com.au/asxpdf/20260427/pdf/06ywq55w452vm9.pdf)
-
-25 Feb 2026 [Anagenics - 1H FY26 Result Highlights](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03064546)
-
-25 Feb 2026 [Appendix 4D 1H FY26 DEC 2025](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03064544)
-
-29 Jan 2026 [Appendix 4C & Activity Report for Q2 FY2026](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03054049)
 
 ### What to watch
 

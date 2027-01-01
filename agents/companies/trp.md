@@ -51,13 +51,19 @@ Price source
 
 [All filings](https://www.asx.com.au/markets/company/trp)
 
+23 Dec 2026 [Resignation of Chief Financial Officer](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03182290)
+
 24 Nov 2026 [Company Update](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03169687)
+
+2 Nov 2026 [Becoming a substantial holder](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03161198)
+
+Earlier announcements (9)
 
 29 Oct 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261029/pdf/075yy2qj2djy0f.pdf)
 
-2 Sep 2026 [TRP to resume direct distribution of TR Pro in ANZ](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03134679)
+10 Sep 2026 [Appointment of Chief Financial Officer](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03138157)
 
-Earlier announcements (6)
+2 Sep 2026 [TRP to resume direct distribution of TR Pro in ANZ](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03134679)
 
 31 Aug 2026 [Appendix 4E and Annual Report 30 June 2026](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03133463)
 
@@ -67,9 +73,9 @@ Earlier announcements (6)
 
 30 Apr 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260430/pdf/06z2jqpp651hyw.pdf)
 
-27 Feb 2026 [Appendix 4D and Half Year Report to 31 December 2025](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03066583)
+20 Apr 2026 [Initial Director's Interest Notice - PS](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03084370)
 
-30 Jan 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03054949)
+20 Apr 2026 [Director Appointment](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03084367)
 
 ### What to watch
 

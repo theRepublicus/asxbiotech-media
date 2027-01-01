@@ -51,31 +51,31 @@ Price source
 
 [All filings](https://www.asx.com.au/markets/company/ado)
 
+4 Dec 2026 [Change of Director's Interest Notice](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03175013)
+
+12 Nov 2026 [Change of Director's Interest Notice x 3](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03165000)
+
 29 Oct 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261029/pdf/075ygxcfsq6v10.pdf)
+
+Earlier announcements (9)
+
+28 Oct 2026 [Appointment of CFO and Company Secretary](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03158304)
+
+22 Oct 2026 [ADO October 2026 Investor Presentation](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03155614)
 
 30 Sep 2026 [Full Year Results and Business Update Presentation](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03145912)
 
 29 Sep 2026 [$1.9 million R&D Tax Incentive Received](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03145366)
 
-Earlier announcements (9)
+28 Sep 2026 [Annual Report to shareholders](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03144509)
 
 16 Sep 2026 [Update to Appendix 4E - Preliminary Final Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03139993)
+
+9 Sep 2026 [Resignation of Chief Financial Officer and Company Secretary](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03137503)
 
 31 Aug 2026 [Appendix 4E and Unaudited Financial Statements](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03133132)
 
 20 Aug 2026 [Anteo S Strategic Collaboration and Sales Agreement Executed](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03127545)
-
-20 Jul 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260720/pdf/071vqcwf1sbvmr.pdf)
-
-30 Jun 2026 [New Product- Anteo C - launched and Shipped for Scale Trials](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03109312)
-
-29 May 2026 [Underwriting of Listed Options](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03098972)
-
-21 May 2026 [ULTRANODE 95 VALIDATED IN CELL FORMAT SUITED FOR DRONE USE](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03096181)
-
-20 Apr 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260420/pdf/06ynfsz8txrx24.pdf)
-
-25 Feb 2026 [Half Yearly Report and Accounts](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03064670)
 
 ### Upcoming catalysts
 

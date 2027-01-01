@@ -53,29 +53,31 @@ Price source
 
 [All filings](https://www.asx.com.au/markets/company/cmb)
 
+27 Nov 2026 [Change in substantial holding Wu Yi Chi](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03172103)
+
+27 Nov 2026 [Change in substantial holding - Wu Chun Yi](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03172102)
+
+27 Nov 2026 [Change in substantial holding - ZYBT](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03172101)
+
+Earlier announcements (9)
+
+27 Nov 2026 [Corrected Substantial Holder Notices](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03172100)
+
 25 Nov 2026 [Corporate Presentation and Phase 3 Timeline Update](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03170375)
+
+24 Nov 2026 [Appendix 3Y ST - Correction](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03169876)
+
+19 Nov 2026 [Change in substantial holding](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03167832)
+
+19 Nov 2026 [Becoming a substantial holder](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03167831)
+
+19 Nov 2026 [Change in substantial holding](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03167830)
 
 28 Oct 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261028/pdf/075xkc3pzjt97b.pdf)
 
 16 Sep 2026 [Cambium Bio Secures A$10.85 Million Funding Package](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03140114)
 
-Earlier announcements (8)
-
-28 Aug 2026 [FY26 Appendix 4E and Annual Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03132566)
-
-30 Jul 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260730/pdf/0726m1nj49prdd.pdf)
-
-22 Jul 2026 [Cambium Bio Raises A$1.0 Million via Placement](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03117044)
-
-28 Apr 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260428/pdf/06yxmzg4d9k82l.pdf)
-
-23 Apr 2026 [FDA Confirms Single Pivotal Trial Pathway for Elate Ocular](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03085663)
-
-20 Feb 2026 [Half Year Report and Accounts](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03062663)
-
-23 Jan 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03052269)
-
-20 Jan 2026 [Cambium Bio Secures A$2.4 Million Strategic Investment](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03051131)
+16 Sep 2026 [Notice of ceasing to be a substantial holder](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03140059)
 
 ### Upcoming catalysts
 

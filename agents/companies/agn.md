@@ -55,27 +55,27 @@ Price source
 
 19 Nov 2026 [FDA Feedback Received, Requests Additional Rat Study](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03168042)
 
-30 Oct 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760m6ch08w9c1.pdf)
+5 Nov 2026 [Becoming a substantial holder](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03162567)
 
 Earlier announcements (9)
 
+30 Oct 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261030/pdf/0760m6ch08w9c1.pdf)
+
 20 Oct 2026 [New Mechanism Findings Offer Insights Into Phase 2 Signal](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03154388)
 
+29 Sep 2026 [Change of Director's Interest Notice](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03145271)
+
 26 Aug 2026 [Appendix 4E & Annual Report to 30 June 2026](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03130629)
+
+27 Jul 2026 [Investor Presentation - Techknow Conference](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03118312)
 
 24 Jul 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260724/pdf/0720gqlkzjg0t0.pdf)
 
 16 Jul 2026 [ARG007 Shows Significant Neuroprotection in Concussion Study](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03115437)
 
+11 Jun 2026 [Investor Presentation](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03102950)
+
 11 Jun 2026 [ARG007 (Xaranetide) Completes All Three FDA Requested Assays](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03102947)
-
-10 Jun 2026 [WHO Confirms Xaranetide as INN for ARG-007](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03102467)
-
-21 May 2026 [IND Application Advanced With Successful Completion of Assay](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03096160)
-
-14 May 2026 [Clinical Advisory Committee Established to Advance Phase 2b](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03093816)
-
-29 Apr 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260429/pdf/06yz13ydc9z7lw.pdf)
 
 ### What to watch
 

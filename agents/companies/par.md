@@ -55,6 +55,8 @@ Earlier announcements (9)
 
 28 Oct 2026 [Convening Period Extended to 27 January 2027](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03158634)
 
+23 Oct 2026 [Deferral of AGM and Financial Reporting Obligations](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03156083)
+
 23 Oct 2026 [Extension of Convening Period](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03156082)
 
 15 Oct 2026 [PPS Shows Significant Pain Benefit in Rest of World Analysis](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03152905)
@@ -66,8 +68,6 @@ Earlier announcements (9)
 30 Sep 2026 [Board Initiates Voluntary Administration](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03145958)
 
 28 Sep 2026 [Continuation of Voluntary Suspension](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03144589)
-
-24 Sep 2026 [Agreement to Return US$2M to Obsidian](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03143425)
 
 ### Upcoming catalysts
 

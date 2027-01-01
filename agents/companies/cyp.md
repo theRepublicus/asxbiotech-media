@@ -51,31 +51,31 @@ Price source
 
 [All filings](https://www.asx.com.au/markets/company/cyp)
 
-13 Nov 2026 [Update on Proposed Placement and Corporate Activities](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03165363)
+15 Dec 2026 [Appendix 3Y-Ms Janine Rolfe](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179023)
 
-4 Nov 2026 [Commitments received for further $550k via placement](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03161817)
+15 Dec 2026 [Appendix 3Y-Dr Kilian Kelly](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179021)
 
-30 Oct 2026 [Results of Fully Underwritten Entitlement Offer](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03159810)
+15 Dec 2026 [Appendix 3Y-Dr Geoffrey Brooke](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179019)
 
 Earlier announcements (9)
 
-27 Oct 2026 [September 2026 Quarterly Activity Report & Appendix 4C](https://announcements.asx.com.au/asxpdf/20261027/pdf/075ts9g6hvpq55.pdf)
+9 Dec 2026 [Becoming a substantial holder](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176895)
 
-8 Oct 2026 [Prospectus](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03149946)
+25 Nov 2026 [Appendix 3X-Geoffrey Pocock](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03170678)
 
-8 Oct 2026 [Entitlement Offer & Unmarketable Parcel Sale Facility](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03149938)
+25 Nov 2026 [Appendix 3Z-Dr Paul Wotton](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03170671)
 
-8 Oct 2026 [Termination of At-the-Market Subscription Deed](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03149871)
+13 Nov 2026 [Update on Proposed Placement and Corporate Activities](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03165363)
 
-7 Oct 2026 [Cynata Receives R&D TI Refund & Repays R&D TI Loan](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03149541)
+5 Nov 2026 [Change in substantial holding](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03162637)
 
-30 Sep 2026 [R&D Tax Incentive Loan Facility Extension](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03146111)
+4 Nov 2026 [Commitments received for further $550k via placement](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03161817)
 
-24 Sep 2026 [Notification under Listing Rule 4.3D](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03143252)
+3 Nov 2026 [Appendix 3Y-Ms Janine Rolfe](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03161525)
 
-31 Aug 2026 [Appendix 4E & Preliminary Final Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03133211)
+3 Nov 2026 [Appendix 3Y-Dr Kilian Kelly](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03161523)
 
-30 Jul 2026 [June 2026 Quarterly Activity Report & Appendix 4C](https://announcements.asx.com.au/asxpdf/20260730/pdf/07270j986w0198.pdf)
+3 Nov 2026 [Appendix 3Y-Dr Geoffrey Brooke](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03161521)
 
 ### What to watch
 

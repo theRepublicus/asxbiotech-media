@@ -61,6 +61,8 @@ Earlier announcements (9)
 
 30 Oct 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261030/pdf/076134l78vg6tt.pdf)
 
+30 Sep 2026 [Annual Report to shareholders](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03146026)
+
 31 Aug 2026 [FY26 Results](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03133371)
 
 31 Aug 2026 [Preliminary Final Report](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03133369)
@@ -71,11 +73,9 @@ Earlier announcements (9)
 
 30 Jun 2026 [Early Redemption of Convertible Notes](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03109373)
 
-5 May 2026 [Cann announces leadership transition](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03090440)
+29 Jun 2026 [Ceasing to be a substantial holder](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03109041)
 
-29 Apr 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20260429/pdf/06yzjfsklgzh4z.pdf)
-
-16 Mar 2026 [Cann Raises $750k via Convertible Note](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03072402)
+26 May 2026 [Change in substantial holding](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03097737)
 
 ### Upcoming catalysts
 

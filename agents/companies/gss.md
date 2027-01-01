@@ -51,31 +51,31 @@ Price source
 
 [All filings](https://www.asx.com.au/markets/company/gss)
 
+8 Dec 2026 [Change in substantial holding](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176523)
+
 23 Nov 2026 [TOV: GSS - Panel Application Withdrawn](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03169039)
+
+20 Nov 2026 [Board Changes and Final Director's Interest Notice](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03168327)
+
+Earlier announcements (9)
 
 18 Nov 2026 [End of Proposed Merger with Microba Life Sciences](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03167127)
 
 16 Nov 2026 [Trading Halt](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03165924)
 
-Earlier announcements (9)
-
 13 Nov 2026 [TOV: GSS - Panel Receives Application](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03165687)
+
+2 Nov 2026 [3X Initial Directors Interest Notice](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03160899)
+
+28 Oct 2026 [BDX: BCAL Welcomes Dr John Melki's Appointment to GSS Board](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03158591)
+
+28 Oct 2026 [Results of 2026 EGM and Appointment of Director](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03158404)
 
 23 Oct 2026 [Addendum to Notice of Annual General Meeting](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03156672)
 
 21 Oct 2026 [Update on Commercial Terms for the Proposed Merger with MAP](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03155025)
 
 16 Oct 2026 [Response to Media Speculation & BCAL letter to GSS](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03153642)
-
-8 Oct 2026 [Quarterly Activities/Appendix 4C Cash Flow Report](https://announcements.asx.com.au/asxpdf/20261008/pdf/075307199c6bkp.pdf)
-
-22 Sep 2026 [GSS Investor Presentation - Proposed Merger with MAP](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03142094)
-
-22 Sep 2026 [GSS and MAP agree to Commercial Terms for Merger](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03142045)
-
-17 Sep 2026 [Receipt of Section 249D Notice from BCAL Diagnostics](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03140531)
-
-3 Sep 2026 [BDX Holdings of GSS Shares and receipt of Section 249D](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03135259)
 
 ### What to watch
 
